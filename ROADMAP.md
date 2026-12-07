@@ -44,3 +44,10 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Sinkron otomatis** belum ada; sengaja manual (keputusan 77). Pertimbangkan ulang bila riwayat sering tidak tersinkron.
 - **Timer 100 menit** masih satu nilai untuk semua mode. Perlu dibuat per mode.
 
+## Rencana besar (disetujui 2026-12-08)
+- **Selesai:** sinkron Drive v2 (skor, progres, streak, favorit). Lihat keputusan 78.
+- **Berikutnya:** pipeline verifikasi AI (metadata verifikasi per kartu, kutipan verbatim, tanggal dan standar yang dipakai), lalu pengecekan terjadwal setiap 3 hari.
+- **Berikutnya:** bank soal untuk TWK, TIU, TKP, SKB, TOEFL (termasuk Listening sebagai bacaan, keputusan 80), dan psikotes diperbesar sesuai target di rencana.
+- **Berikutnya:** mode tryout diselaraskan dengan format terbaru yang diverifikasi; timer per mode; analisis skor per bagian.
+- **Catatan:** tombstone untuk favorit yang dihapus, dan UI verifikasi di halaman Review.
+

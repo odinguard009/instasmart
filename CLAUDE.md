@@ -77,6 +77,7 @@ Pengguna menghafal isi kartu untuk ujian. Kartu yang salah lebih buruk daripada 
 
 - **Jangan mengarang pasal.** Jangan menulis nomor pasal, nomor UU, atau isi norma kecuali yakin. Jika ragu: tulis konsepnya saja, isi `source.reference` dengan nama peraturan tanpa nomor pasal, dan set `needsVerification: true`.
 - Setiap kartu wajib punya `source` (ditolak skema bila tidak ada). Humor wajib punya `teaches`.
+- (Diperbarui 2026-12-08, lihat docs/DECISIONS.md 79) Pemilik meminta verifikasi oleh AI dan pengecekan standar terbaru setiap 3 hari. Sampai pipeline verifikasi dibuat, aturan di bawah tetap berlaku.
 - Semua kartu buatan model berstatus `draft`. **Jangan pernah menulis `status: "approved"`**; itu hak manusia setelah memeriksa sumber (lewat halaman Review atau dengan mengedit JSON sendiri).
 - Lencana "Belum diverifikasi: cek sumbernya sebelum dihafal" pada kartu draft tidak boleh dihilangkan atau disamarkan.
 - Peraturan berubah. KUHP Nasional (UU 1/2023) dan KUHAP baru (UU 20/2025) berlaku sejak 2 Januari 2026. Jangan menulis kartu pidana/acara pidana berdasarkan versi lama tanpa label "versi lama". Ragu versi mana yang berlaku: `needsVerification: true`.

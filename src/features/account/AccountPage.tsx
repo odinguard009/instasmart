@@ -12,7 +12,7 @@ import { clearAccount, readAccount, readLastSync, saveAccount, saveLastSync } fr
 import { loadGoogleIdentity, requestDriveToken } from '@/lib/googleIdentity';
 import { browserStorage } from '@/state/persistence';
 import { useActions, useStore } from '@/state/store';
-import { pullAndPush } from './syncHistory';
+import { pullAndPush } from './syncState';
 
 const storage = browserStorage();
 const dateFmt = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
@@ -32,7 +32,7 @@ export function AccountPage() {
   const [syncError, setSyncError] = useState<string | null>(null);
   const [lastSync, setLastSync] = useState<string | null>(() => readLastSync(storage));
   const buttonRef = useRef<HTMLDivElement>(null);
-  const { mergeTryoutHistory } = useActions();
+  const { mergeRemoteState } = useActions();
 
   useEffect(() => {
     if (!GOOGLE_CLIENT_ID || account) return;
@@ -81,12 +81,13 @@ export function AccountPage() {
     setSyncError(null);
     try {
       const token = await requestDriveToken(GOOGLE_CLIENT_ID, account.sub);
-      const outcome = await pullAndPush(token, useStore.getState().tryoutHistory);
-      mergeTryoutHistory(outcome.remote);
+      const s = useStore.getState();
+      const outcome = await pullAndPush(token, { tryoutHistory: s.tryoutHistory, progress: s.progress, favorites: s.favorites, streak: s.streak });
+      mergeRemoteState(outcome.remote);
       const now = new Date().toISOString();
       saveLastSync(storage, now);
       setLastSync(now);
-      const parts = [`Riwayat tersinkron. ${outcome.remote.length} catatan dibaca dari Drive.`];
+      const parts = [`Data tersinkron. ${outcome.remote.tryoutHistory.length} catatan riwayat dan ${Object.keys(outcome.remote.progress).length} kartu berprogres dibaca dari Drive.`];
       if (outcome.dropped > 0) parts.push(`${outcome.dropped} catatan rusak dilewati.`);
       if (!outcome.saved) parts.push('Tarik berhasil, tetapi menyimpan ke Drive gagal. Coba sinkron lagi.');
       setSyncNote(parts.join(' '));
@@ -123,7 +124,7 @@ export function AccountPage() {
             </div>
 
             <div className="space-y-2 rounded-xl border border-line p-4">
-              <p className="font-bold">Riwayat tryout di Google Drive</p>
+              <p className="font-bold">Skor, progres, dan favorit di Google Drive</p>
               <p className="text-xs text-muted">
                 {lastSync ? `Terakhir sinkron: ${dateFmt.format(new Date(lastSync))}` : 'Belum pernah sinkron.'}
               </p>
@@ -133,7 +134,7 @@ export function AccountPage() {
                 disabled={syncing}
                 className="min-h-11 w-full rounded-xl bg-brand text-sm font-black text-white disabled:opacity-60"
               >
-                {syncing ? 'Menyinkronkan…' : 'Sinkronkan riwayat ke Google Drive'}
+                {syncing ? 'Menyinkronkan…' : 'Sinkronkan sekarang'}
               </button>
               {syncNote && <p role="status" className="text-sm text-emerald-600 dark:text-emerald-400">{syncNote}</p>}
               {syncError && <p role="alert" className="text-sm text-red-600 dark:text-red-400">{syncError}</p>}
@@ -154,7 +155,7 @@ export function AccountPage() {
           <p className="font-bold text-ink">Apa yang terjadi saat masuk?</p>
           <ul className="list-disc space-y-1 pl-5">
             <li>Nama dan foto profilmu disimpan di perangkat ini saja.</li>
-            <li>Sinkron riwayat tryout memakai folder tersembunyi aplikasi di Google Drive milikmu sendiri. Hanya dilakukan saat kamu menekan tombol.</li>
+            <li>Sinkron (skor tryout, progres belajar, streak, dan favorit) memakai folder tersembunyi aplikasi di Google Drive milikmu sendiri. Hanya dilakukan saat kamu menekan tombol.</li>
             <li>Tidak ada server kami yang memverifikasi login. Ini identitas lokal, bukan keamanan.</li>
             <li>Email tidak diambil dan tidak disimpan.</li>
           </ul>

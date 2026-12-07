@@ -2,7 +2,7 @@
  * Klien kecil Google Drive v3 untuk folder tersembunyi appDataFolder. Hanya berkas riwayat milik aplikasi ini.
  * Status HTTP dipetakan ke pesan yang bisa dipahami pengguna; data lokal tidak pernah diubah di sini.
  */
-import { DRIVE_FILE_NAME } from '@/domain/historySync';
+import { DRIVE_FILE_NAME } from '@/domain/stateSync';
 
 const API = 'https://www.googleapis.com/drive/v3/files';
 const UPLOAD = 'https://www.googleapis.com/upload/drive/v3/files';

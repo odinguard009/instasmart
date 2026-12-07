@@ -6,7 +6,7 @@ import { FEED_CONFIG } from '@/config/feed';
 import { TRYOUT_CONFIG } from '@/config/tryout';
 import type { Card } from '@/content/schema';
 import { buildDailyPlan, extendPlan } from '@/domain/feedBuilder';
-import { mergeHistory } from '@/domain/historySync';
+import { mergeData, type SyncData } from '@/domain/stateSync';
 import { eligibleCards } from '@/domain/moderation';
 import { sm2Next } from '@/domain/sm2';
 import { bumpStreak } from '@/domain/streak';
@@ -144,9 +144,13 @@ export function recordTryout(state: UserState, entry: TryoutEntry): UserState {
   return { ...state, tryoutHistory: [entry, ...state.tryoutHistory].slice(0, TRYOUT_CONFIG.historyLimit) };
 }
 
-/** Menggabungkan riwayat dari Drive ke state yang berlaku SAAT INI (bukan snapshot lama), agar catatan baru tidak tertimpa. */
-export function mergeTryoutHistory(state: UserState, remote: readonly TryoutEntry[]): UserState {
-  return { ...state, tryoutHistory: mergeHistory(state.tryoutHistory, remote) };
+/** Menggabungkan data dari Drive ke state yang berlaku SAAT INI (bukan snapshot lama), agar perubahan baru tidak tertimpa. */
+export function mergeRemoteState(state: UserState, remote: SyncData): UserState {
+  const merged = mergeData(
+    { tryoutHistory: state.tryoutHistory, progress: state.progress, favorites: state.favorites, streak: state.streak },
+    remote,
+  );
+  return { ...state, ...merged };
 }
 
 export function setApproved(state: UserState, cardId: string, approved: boolean): UserState {

@@ -2,6 +2,7 @@
 import { create } from 'zustand';
 import { library } from '@/content';
 import { todayKey } from '@/lib/date';
+import type { SyncData } from '@/domain/stateSync';
 import { browserStorage, loadState, saveState } from './persistence';
 import * as reducers from './reducers';
 import { createInitialState, type Settings, type TryoutEntry, type UserState } from './schema';
@@ -14,7 +15,7 @@ interface Actions {
   markStorySeen(storyId: string): void;
   recordAnswer(input: reducers.AnswerInput): void;
   recordTryout(entry: TryoutEntry): void;
-  mergeTryoutHistory(remote: TryoutEntry[]): void;
+  mergeRemoteState(remote: SyncData): void;
   toggleFavorite(cardId: string, field: 'liked' | 'saved'): void;
   setApproved(cardId: string, approved: boolean): void;
   reportCard(cardId: string, note: string): void;
@@ -41,7 +42,7 @@ export const useStore = create<Store>()((set) => {
       markStorySeen: (storyId) => apply((s) => reducers.markStorySeen(s, storyId, todayKey())),
       recordAnswer: (input) => apply((s) => reducers.recordAnswer(s, input, todayKey())),
       recordTryout: (entry) => apply((s) => reducers.recordTryout(s, entry)),
-      mergeTryoutHistory: (remote) => apply((s) => reducers.mergeTryoutHistory(s, remote)),
+      mergeRemoteState: (remote) => apply((s) => reducers.mergeRemoteState(s, remote)),
       toggleFavorite: (cardId, field) => apply((s) => reducers.toggleFavorite(s, cardId, field, nowIso())),
       setApproved: (cardId, approved) => apply((s) => reducers.setApproved(s, cardId, approved)),
       reportCard: (cardId, note) => apply((s) => reducers.reportCard(s, cardId, note, nowIso())),

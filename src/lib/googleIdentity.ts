@@ -4,7 +4,7 @@
  * Dua alur: tombol masuk (renderButton) untuk identitas, dan token client untuk izin Drive (appDataFolder).
  * Token akses disimpan HANYA di memori, tidak pernah di penyimpanan lokal.
  */
-import { DRIVE_SCOPE } from '@/domain/historySync';
+import { DRIVE_SCOPE } from '@/domain/stateSync';
 import { DriveError } from './driveAppData';
 
 const GIS_SRC = 'https://accounts.google.com/gsi/client';

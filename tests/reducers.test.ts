@@ -115,12 +115,12 @@ describe('jawaban', () => {
 });
 
 describe('favorit dan moderasi', () => {
-  it('suka dan simpan terpisah; entri dihapus bila keduanya mati', () => {
+  it('suka dan simpan terpisah; pencabutan disimpan sebagai tombstone agar tersinkron', () => {
     let state = r.toggleFavorite(createInitialState(), 'a', 'liked', 't1');
     state = r.toggleFavorite(state, 'a', 'saved', 't2');
     expect(state.favorites['a']).toEqual({ liked: true, saved: true, updatedAt: 't2' });
     state = r.toggleFavorite(r.toggleFavorite(state, 'a', 'liked', 't3'), 'a', 'saved', 't4');
-    expect(state.favorites).toEqual({});
+    expect(state.favorites['a']).toEqual({ liked: false, saved: false, updatedAt: 't4' });
   });
 
   it('status efektif: draft -> approved -> reported -> laporan dicabut', () => {

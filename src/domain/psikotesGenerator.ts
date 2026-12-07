@@ -64,6 +64,25 @@ export function generateDeret(rng: Rng): GeneratedQuestion {
   };
 }
 
+/**
+ * Latihan bergaya Kraepelin: deret angka satu digit, peserta menjumlahkan dua angka berurutan.
+ * Ini bentuk umum penjumlahan berurutan, bukan soal tes asli.
+ */
+export function generateKraepelin(rng: Rng): GeneratedQuestion {
+  const digits = Array.from({ length: 6 }, () => int(rng, 1, 9));
+  const k = int(rng, 0, digits.length - 2);
+  const a = digits[k] ?? 0;
+  const b = digits[k + 1] ?? 0;
+  const jumlah = a + b;
+  return {
+    question: `Pada deret ${digits.join(' ')}, berapa hasil penjumlahan angka ke-${k + 1} dan ke-${k + 2}?`,
+    correct: String(jumlah),
+    wrongs: numericWrongs(jumlah, [], rng),
+    explanation: `Angka ke-${k + 1} adalah ${a} dan ke-${k + 2} adalah ${b}. ${a} + ${b} = ${jumlah}.`,
+    simple: 'Cari dua angka yang berdampingan, lalu jumlahkan. Kerjakan cepat dan jangan lompat.',
+  };
+}
+
 export function generateHitung(rng: Rng): GeneratedQuestion {
   const a = int(rng, 2, 20);
   const b = int(rng, 2, 20);
@@ -81,11 +100,13 @@ export function generateHitung(rng: Rng): GeneratedQuestion {
   };
 }
 
-/** Komposisi psikotes: sekitar 60% deret angka, sisanya hitung cepat; urutan diacak. */
+/** Komposisi psikotes: 40% deret angka, 30% hitung cepat, 30% Kraepelin; urutan diacak. */
 export function generatePsikotes(count: number, rng: Rng): GeneratedQuestion[] {
-  const deret = Math.round(count * 0.6);
+  const deret = Math.round(count * 0.4);
+  const hitung = Math.round(count * 0.3);
   const out: GeneratedQuestion[] = [];
   for (let i = 0; i < deret; i++) out.push(generateDeret(rng));
-  for (let i = deret; i < count; i++) out.push(generateHitung(rng));
+  for (let i = 0; i < hitung; i++) out.push(generateHitung(rng));
+  while (out.length < count) out.push(generateKraepelin(rng));
   return shuffle(out, rng);
 }

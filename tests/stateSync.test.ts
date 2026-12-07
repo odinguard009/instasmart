@@ -88,3 +88,12 @@ describe('reducer gabung ke state saat ini', () => {
     expect(merged.progress.p?.seenCount).toBe(7);
   });
 });
+
+describe('tombstone favorit', () => {
+  it('pencabutan di perangkat A menang atas favorit lama di Drive', () => {
+    const dicabut = { x: { liked: false, saved: false, updatedAt: '2026-12-09T10:00:00Z' } };
+    const lama = { x: { liked: true, saved: false, updatedAt: '2026-12-01T10:00:00Z' } };
+    expect(mergeFavorites(dicabut, lama).x?.liked).toBe(false);
+    expect(mergeFavorites(lama, dicabut).x?.liked).toBe(false);
+  });
+});

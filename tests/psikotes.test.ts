@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { generateDeret, generateHitung, generatePsikotes } from '@/domain/psikotesGenerator';
+import { generateDeret, generateHitung, generateKraepelin, generatePsikotes } from '@/domain/psikotesGenerator';
 import { createRng } from '@/lib/rng';
 
 describe('generator psikotes', () => {
@@ -26,5 +26,17 @@ describe('generator psikotes', () => {
 
   it('komposisi psikotes berjumlah sesuai permintaan', () => {
     expect(generatePsikotes(60, createRng('psi'))).toHaveLength(60);
+  });
+
+  it('Kraepelin: jumlah dua angka berurutan benar dan pengecoh unik', () => {
+    for (let i = 0; i < 200; i++) {
+      const q = generateKraepelin(createRng(`kr-${i}`));
+      const m = /deret ([\d ]+), berapa hasil penjumlahan angka ke-(\d) dan ke-(\d)/.exec(q.question);
+      expect(m).not.toBeNull();
+      const digits = (m?.[1] ?? '').split(' ').map(Number);
+      const k = Number(m?.[2]) - 1;
+      expect(Number(q.correct)).toBe((digits[k] ?? 0) + (digits[k + 1] ?? 0));
+      expect(new Set([q.correct, ...q.wrongs]).size).toBe(4);
+    }
   });
 });

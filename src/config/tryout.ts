@@ -42,13 +42,13 @@ export const TRYOUT_CONFIG = {
     },
     toefl: {
       label: 'TOEFL ITP (latihan)',
-      description: '30 soal acak dari bank Structure dan Reading (bank belum lengkap). Belum meniru proporsi ETS (ITP: 40 Structure, 50 Reading); Listening dan Written Expression belum ada. Hasilnya jumlah benar, bukan skor ETS.',
+      description: '30 soal acak dari bank Structure, Reading, dan Listening (Listening disajikan sebagai teks, tanpa audio). Belum meniru proporsi ETS; Written Expression belum ada. Hasilnya jumlah benar, bukan skor ETS.',
       counts: { toefl: 30 },
       timerMinutes: 115,
     },
     psikotes: {
       label: 'Psikotes (latihan)',
-      description: '60 soal deret angka dan hitung cepat buatan program. Bentuk lazim, bukan kisi-kisi resmi; tidak ada ambang lulus.',
+      description: '60 soal deret angka, hitung cepat, dan penjumlahan gaya Kraepelin, buatan program. Bentuk lazim, bukan kisi-kisi resmi; tidak ada ambang lulus.',
       counts: { psikotes: 60 },
       timerMinutes: 30,
     },

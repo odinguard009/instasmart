@@ -130,9 +130,10 @@ export function recordAnswer(state: UserState, input: AnswerInput, today: DateKe
 
 export function toggleFavorite(state: UserState, cardId: string, field: 'liked' | 'saved', now: string): UserState {
   const current: Favorite = state.favorites[cardId] ?? { liked: false, saved: false, updatedAt: now };
+  // Entri tidak dihapus saat keduanya mati: entri "tidak suka/tidak simpan" (tombstone) ikut tersinkron,
+  // sehingga pencabutan di satu perangkat tidak kembali dari perangkat lain.
   const next: Favorite = { ...current, [field]: !current[field], updatedAt: now };
-  const { [cardId]: _removed, ...others } = state.favorites;
-  return { ...state, favorites: next.liked || next.saved ? { ...others, [cardId]: next } : others };
+  return { ...state, favorites: { ...state.favorites, [cardId]: next } };
 }
 
 function patchModeration(state: UserState, cardId: string, patch: Moderation): UserState {

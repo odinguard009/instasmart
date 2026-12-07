@@ -37,4 +37,9 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Psikotes**: analogi kata, bentuk figural, dan tes kepribadian belum ada. Yang ada: deret angka dan hitung cepat buatan program, serta materi bentuk tes. Tes kepribadian dan gambar tidak dinilai benar-salah.
 - **Latihan Kraepelin** (kolom penjumlahan berurutan) belum dibuat; bisa dibuat dari generator tanpa melanggar aturan.
 - **Timer 100 menit** masih satu nilai untuk semua mode. Perlu dibuat per mode.
-- **Kemajuan skor** (riwayat tryout di localStorage) belum dibuat; hasil tryout masih hilang setelah ditutup.
+
+## Login dan riwayat
+- **Login Google belum diuji dari ujung ke ujung.** Halaman Masuk menunggu `GOOGLE_CLIENT_ID` (lihat keputusan 76). Tanpa ID itu, halaman hanya menampilkan pesan.
+- **Sinkronisasi riwayat antarperangkat belum ada.** Pilihan: Google Drive `appDataFolder` (butuh scope dan layar persetujuan), atau tetap lokal dengan Cadangan progres (lihat keputusan 77).
+- **Timer 100 menit** masih satu nilai untuk semua mode. Perlu dibuat per mode.
+

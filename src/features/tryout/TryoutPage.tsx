@@ -2,10 +2,11 @@ import { useMemo, useState } from 'react';
 import { TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
 import { library } from '@/content';
 import { effectiveStatus } from '@/domain/moderation';
-import { buildTryout, type TryoutQuestion } from '@/domain/tryout';
+import { buildTryout, scoreTryout, type TryoutQuestion } from '@/domain/tryout';
+import { toHistoryEntry } from '@/domain/tryoutHistory';
 import { createRng } from '@/lib/rng';
 import { SubPageHeader } from '@/components/SubPageHeader';
-import { useStore } from '@/state/store';
+import { useActions, useStore } from '@/state/store';
 import { TryoutExam } from './TryoutExam';
 import { TryoutResult } from './TryoutResult';
 import { TryoutStart } from './TryoutStart';
@@ -26,6 +27,7 @@ function freshSeed(): string {
 
 export function TryoutPage() {
   const moderation = useStore((s) => s.moderation);
+  const { recordTryout } = useActions();
   const [session, setSession] = useState<Session | null>(null);
   const [answers, setAnswers] = useState<(number | undefined)[] | null>(null);
 
@@ -43,14 +45,18 @@ export function TryoutPage() {
 
   return (
     <div>
-      <SubPageHeader title="Tryout SKD + SKB" fallback="/profil" />
+      <SubPageHeader title="Tryout" fallback="/profil" />
       {!session && <TryoutStart onStart={start} />}
       {session && !answers && (
         <TryoutExam
           key={session.seed}
           questions={session.questions}
           timer={session.timer}
-          onFinish={setAnswers}
+          onFinish={(finished) => {
+            // Dicatat hanya di sini: satu kali per sesi, dan tidak saat keluar sebelum selesai.
+            recordTryout(toHistoryEntry(session.seed, session.mode, scoreTryout(session.questions, finished), new Date().toISOString()));
+            setAnswers(finished);
+          }}
           onQuit={() => setSession(null)}
         />
       )}

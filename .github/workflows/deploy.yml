@@ -27,6 +27,9 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+        env:
+          # ID klien OAuth Web (publik, bukan rahasia). Diatur di Settings → Variables → GOOGLE_CLIENT_ID.
+          VITE_GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
       # Cek asap di Chromium sungguhan terhadap hasil build; deploy batal bila ada error konsol.
       - run: npx playwright install --with-deps chromium
       - name: Smoke check (Playwright)

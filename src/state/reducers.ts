@@ -3,6 +3,7 @@
  * Store (store.ts) hanya membungkus fungsi-fungsi ini; logika jangan ditaruh di komponen.
  */
 import { FEED_CONFIG } from '@/config/feed';
+import { TRYOUT_CONFIG } from '@/config/tryout';
 import type { Card } from '@/content/schema';
 import { buildDailyPlan, extendPlan } from '@/domain/feedBuilder';
 import { eligibleCards } from '@/domain/moderation';
@@ -16,6 +17,7 @@ import {
   type Favorite,
   type Moderation,
   type Settings,
+  type TryoutEntry,
   type UserState,
 } from './schema';
 
@@ -134,6 +136,11 @@ export function toggleFavorite(state: UserState, cardId: string, field: 'liked' 
 
 function patchModeration(state: UserState, cardId: string, patch: Moderation): UserState {
   return { ...state, moderation: { ...state.moderation, [cardId]: { ...state.moderation[cardId], ...patch } } };
+}
+
+/** Mencatat satu tryout yang selesai di depan riwayat; batasnya dari TRYOUT_CONFIG.historyLimit. */
+export function recordTryout(state: UserState, entry: TryoutEntry): UserState {
+  return { ...state, tryoutHistory: [entry, ...state.tryoutHistory].slice(0, TRYOUT_CONFIG.historyLimit) };
 }
 
 export function setApproved(state: UserState, cardId: string, approved: boolean): UserState {

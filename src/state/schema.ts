@@ -4,6 +4,7 @@
  */
 import { z } from 'zod';
 import { FEED_CONFIG } from '@/config/feed';
+import { TRYOUT_MODES, TRYOUT_SECTIONS } from '@/config/tryout';
 
 const dateKey = z.iso.date();
 const count = z.number().int().min(0);
@@ -94,6 +95,25 @@ export type Streak = z.infer<typeof streakSchema>;
 
 export const historyEntrySchema = z.strictObject({ items: count, correct: count, wrong: count });
 
+export const tryoutSectionEntrySchema = z.strictObject({
+  section: z.enum(TRYOUT_SECTIONS),
+  correct: count,
+  total: count,
+  points: count,
+  maxPoints: count,
+  unit: z.enum(['benar', 'poin']),
+});
+export const tryoutEntrySchema = z.strictObject({
+  id: z.string().min(1).max(40),
+  /** Waktu selesai (ISO), dicatat saat tryout diselesaikan. */
+  at: z.string(),
+  mode: z.enum(TRYOUT_MODES),
+  correct: count,
+  total: count,
+  sections: z.array(tryoutSectionEntrySchema),
+});
+export type TryoutEntry = z.infer<typeof tryoutEntrySchema>;
+
 export const STATE_VERSION = 1;
 export const userStateSchema = z.strictObject({
   version: z.literal(STATE_VERSION),
@@ -104,6 +124,8 @@ export const userStateSchema = z.strictObject({
   streak: streakSchema,
   day: dayStateSchema.nullable(),
   history: z.record(dateKey, historyEntrySchema),
+  /** Riwayat skor tryout di perangkat ini, terbaru di depan. Ikut export/import. */
+  tryoutHistory: z.array(tryoutEntrySchema),
 });
 export type UserState = z.infer<typeof userStateSchema>;
 
@@ -117,5 +139,6 @@ export function createInitialState(): UserState {
     streak: { current: 0, best: 0, lastActiveDate: null },
     day: null,
     history: {},
+    tryoutHistory: [],
   };
 }

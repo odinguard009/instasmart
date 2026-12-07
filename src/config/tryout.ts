@@ -4,8 +4,10 @@
  * SKD resmi 2026 = 110 soal (TWK 30, TIU 35, TKP 45); jumlah soal SKB CAT BKN belum diumumkan.
  * TOEFL dan psikotes bukan bagian seleksi CPNS; keduanya latihan terpisah dengan jumlah soal sendiri.
  */
-export type TryoutSection = 'twk' | 'tiu' | 'tkp' | 'skb' | 'toefl' | 'psikotes';
-export type TryoutMode = 'gabungan' | 'skd' | 'skb' | 'toefl' | 'psikotes';
+export const TRYOUT_SECTIONS = ['twk', 'tiu', 'tkp', 'skb', 'toefl', 'psikotes'] as const;
+export type TryoutSection = (typeof TRYOUT_SECTIONS)[number];
+export const TRYOUT_MODES = ['gabungan', 'skd', 'skb', 'toefl', 'psikotes'] as const;
+export type TryoutMode = (typeof TRYOUT_MODES)[number];
 
 export interface ModeConfig {
   label: string;
@@ -57,6 +59,10 @@ export const TRYOUT_CONFIG = {
   excludedWording: /versi lama|sudah dicabut/i,
   /** Kelompok topik yang menjadi bahan SKB. */
   skbGroup: 'hukum',
+  /** Jumlah riwayat tryout yang disimpan di perangkat; yang lebih lama dibuang. */
+  historyLimit: 200,
+  /** Target total SKD pribadi (saran, bukan ambang resmi), dari panduan belajar: 380 lalu 450. */
+  skdTarget: 450,
 } as const;
 
 /** Jumlah soal sebuah mode, dijumlahkan dari komposisinya. */

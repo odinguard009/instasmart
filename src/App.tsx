@@ -13,6 +13,7 @@ const ProfilePage = lazy(() => import('@/features/profile/ProfilePage').then((m)
 const SettingsPage = lazy(() => import('@/features/profile/SettingsPage').then((m) => ({ default: m.SettingsPage })));
 const ReviewPage = lazy(() => import('@/features/review/ReviewPage').then((m) => ({ default: m.ReviewPage })));
 const TryoutPage = lazy(() => import('@/features/tryout/TryoutPage').then((m) => ({ default: m.TryoutPage })));
+const AccountPage = lazy(() => import('@/features/account/AccountPage').then((m) => ({ default: m.AccountPage })));
 const RenderPage = lazy(() => import('@/features/reels/RenderPage').then((m) => ({ default: m.RenderPage })));
 
 /** Menerapkan tema ke <html> dan mengikuti preferensi sistem bila dipilih. */
@@ -93,6 +94,7 @@ export function App() {
           <Route path="pengaturan" element={<SettingsPage />} />
           <Route path="review" element={<ReviewPage />} />
           <Route path="tryout" element={<TryoutPage />} />
+          <Route path="masuk" element={<AccountPage />} />
           <Route path="kartu/:id" element={<CardDetailPage />} />
         </Route>
       </Routes>

@@ -4,7 +4,7 @@ import { library } from '@/content';
 import { todayKey } from '@/lib/date';
 import { browserStorage, loadState, saveState } from './persistence';
 import * as reducers from './reducers';
-import { createInitialState, type Settings, type UserState } from './schema';
+import { createInitialState, type Settings, type TryoutEntry, type UserState } from './schema';
 
 interface Actions {
   startDay(): void;
@@ -13,6 +13,7 @@ interface Actions {
   viewCard(cardId: string): void;
   markStorySeen(storyId: string): void;
   recordAnswer(input: reducers.AnswerInput): void;
+  recordTryout(entry: TryoutEntry): void;
   toggleFavorite(cardId: string, field: 'liked' | 'saved'): void;
   setApproved(cardId: string, approved: boolean): void;
   reportCard(cardId: string, note: string): void;
@@ -38,6 +39,7 @@ export const useStore = create<Store>()((set) => {
       viewCard: (cardId) => apply((s) => reducers.viewCard(s, cardId, todayKey())),
       markStorySeen: (storyId) => apply((s) => reducers.markStorySeen(s, storyId, todayKey())),
       recordAnswer: (input) => apply((s) => reducers.recordAnswer(s, input, todayKey())),
+      recordTryout: (entry) => apply((s) => reducers.recordTryout(s, entry)),
       toggleFavorite: (cardId, field) => apply((s) => reducers.toggleFavorite(s, cardId, field, nowIso())),
       setApproved: (cardId, approved) => apply((s) => reducers.setApproved(s, cardId, approved)),
       reportCard: (cardId, note) => apply((s) => reducers.reportCard(s, cardId, note, nowIso())),

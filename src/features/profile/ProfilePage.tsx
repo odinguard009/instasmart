@@ -14,15 +14,19 @@ import { useStore } from '@/state/store';
 import { CharacterSvg } from '@/visuals/characters/mascots';
 import { PALETTES } from '@/visuals/palettes';
 import { percent, StatsPanel } from './StatsPanel';
+import { TryoutHistoryPanel } from './TryoutHistoryPanel';
+import { readAccount } from '@/lib/accountStorage';
+import { browserStorage } from '@/state/persistence';
 
 const TABS = [
   { id: 'disimpan', label: 'Disimpan', icon: 'bookmark' },
   { id: 'disukai', label: 'Disukai', icon: 'heart' },
+  { id: 'riwayat', label: 'Riwayat tryout', icon: 'grid' },
   { id: 'statistik', label: 'Statistik', icon: 'grid' },
 ] as const satisfies readonly { id: string; label: string; icon: IconName }[];
 type TabId = (typeof TABS)[number]['id'];
 
-const FIELD_BY_TAB: Record<Exclude<TabId, 'statistik'>, FavoriteField> = { disimpan: 'saved', disukai: 'liked' };
+const FIELD_BY_TAB: Record<Exclude<TabId, 'statistik' | 'riwayat'>, FavoriteField> = { disimpan: 'saved', disukai: 'liked' };
 
 function isTab(value: string | null): value is TabId {
   return TABS.some((tab) => tab.id === value);
@@ -71,7 +75,7 @@ export function ProfilePage() {
   const requested = params.get('tab');
   const tab: TabId = isTab(requested) ? requested : 'disimpan';
   const sum = totals(library.cards, progress);
-  const cards = tab === 'statistik' ? [] : favoriteCards(library.cardById, favorites, FIELD_BY_TAB[tab]);
+  const cards = tab === 'statistik' || tab === 'riwayat' ? [] : favoriteCards(library.cardById, favorites, FIELD_BY_TAB[tab]);
 
   return (
     <div>
@@ -99,8 +103,11 @@ export function ProfilePage() {
         <p className="text-muted">Sedang smart-scrolling. {sum.cardsSeen} dari {sum.cardsTotal} kartu sudah dilihat · streak terbaik {streak.best} hari · {sum.answers.correct + sum.answers.wrong} jawaban.</p>
       </div>
       <div className="px-4 pb-2">
+        <Link to="/masuk" className="mb-2 grid h-11 place-items-center rounded-xl bg-raised text-sm font-bold">
+          {readAccount(browserStorage())?.name ? `Masuk sebagai ${readAccount(browserStorage())?.name}` : 'Masuk dengan Google'}
+        </Link>
         <Link to="/tryout" className="grid h-12 place-items-center rounded-xl bg-brand text-sm font-black text-white">
-          Tryout SKD + SKB (100 soal acak)
+          Tryout (CPNS, TOEFL, psikotes)
         </Link>
       </div>
       <div className="flex gap-2 px-4 pb-4">
@@ -137,6 +144,8 @@ export function ProfilePage() {
       <div role="tabpanel" aria-label={TABS.find((item) => item.id === tab)?.label}>
         {tab === 'statistik' ? (
           <StatsPanel />
+        ) : tab === 'riwayat' ? (
+          <TryoutHistoryPanel />
         ) : cards.length > 0 ? (
           <CardGrid cards={cards} resetKey={tab} />
         ) : (

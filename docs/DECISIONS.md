@@ -101,4 +101,5 @@ Format: keputusan, lalu alasannya dalam satu baris. Tambahkan baris baru di bawa
 80. **Listening TOEFL diganti bacaan.** Tidak ada audio. Bagian Listening menjadi bacaan percakapan dan pengumuman yang harus dijawab, tanpa audio. Sumber suara tidak lagi dibutuhkan.
 81. **Timer simulasi ditetapkan per mode:** CPNS 100 menit (SKD resmi), TOEFL 115 menit (sesuai ETS Level 1), psikotes 30 menit (perkiraan). Tetap opsional dan tidak menghentikan ujian.
 82. **Verifikasi AI disimpan sebagai metadata per kartu (`verification`) dan dicek mekanis.** `scripts/verify-quotes.ts` memastikan setiap kutipan ada verbatim di `content/sources/`, dan dijalankan di CI sebelum deploy. Verifikasi tidak mengubah `status` atau lencana. Enam kartu SKB yang kutipannya cocok sudah diberi metadata (2026-12-08); sumbernya masih sekunder dan ditandai begitu di kolom `standard`.
+83. **Figural TIU disajikan sebagai deskripsi teks, bukan gambar.** Skema opsi hanya menerima teks; soal bergambar butuh tipe opsi baru dan templat SVG, yang belum dibuat. Kunci dihitung dari pola (jumlah sisi, titik berlipat, rotasi, warna). Label di aplikasi menyebut ini.
 

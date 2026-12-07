@@ -26,6 +26,7 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm test
+      - run: npm run verify:quotes
       - run: npm run build
         env:
           # ID klien OAuth Web (publik, bukan rahasia). Diatur di Settings → Variables → GOOGLE_CLIENT_ID.

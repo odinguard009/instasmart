@@ -52,6 +52,7 @@ export function TryoutPage() {
           key={session.seed}
           questions={session.questions}
           timer={session.timer}
+          minutes={TRYOUT_CONFIG.modes[session.mode].timerMinutes}
           onFinish={(finished) => {
             // Dicatat hanya di sini: satu kali per sesi, dan tidak saat keluar sebelum selesai.
             recordTryout(toHistoryEntry(session.seed, session.mode, scoreTryout(session.questions, finished), new Date().toISOString()));

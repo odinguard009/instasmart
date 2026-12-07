@@ -36,13 +36,14 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Bank TOEFL masih kecil** (30 Structure, 18 Reading dari 6 bacaan). Target format penuh ETS per tes: 40 Structure dan 50 Reading.
 - **Psikotes**: analogi kata, bentuk figural, dan tes kepribadian belum ada. Yang ada: deret angka dan hitung cepat buatan program, serta materi bentuk tes. Tes kepribadian dan gambar tidak dinilai benar-salah.
 - **Latihan Kraepelin** (kolom penjumlahan berurutan) belum dibuat; bisa dibuat dari generator tanpa melanggar aturan.
-- **Timer 100 menit** masih satu nilai untuk semua mode. Perlu dibuat per mode.
+- **Timer** sekarang per mode (keputusan 81).
 
 ## Login dan riwayat
 - **Login Google belum diuji dari ujung ke ujung.** Halaman Masuk menunggu `GOOGLE_CLIENT_ID` (lihat keputusan 76). Tanpa ID itu, halaman hanya menampilkan pesan.
 - **Sinkron Drive belum diuji end-to-end.** Butuh Client ID, API Google Drive aktif di proyek yang sama, dan scope `drive.appdata` di layar persetujuan. Klasifikasi scope (sensitif atau tidak) belum dipastikan. Lihat keputusan 77.
+- **Verifikasi AI:** pemeriksaan kutipan sudah jalan (6 kartu). Standar terbaru per kartu dan pengecekan 3 harian belum otomatis; lihat keputusan 82.
 - **Sinkron otomatis** belum ada; sengaja manual (keputusan 77). Pertimbangkan ulang bila riwayat sering tidak tersinkron.
-- **Timer 100 menit** masih satu nilai untuk semua mode. Perlu dibuat per mode.
+- **Timer** sekarang per mode (keputusan 81).
 
 ## Rencana besar (disetujui 2026-12-08)
 - **Selesai:** sinkron Drive v2 (skor, progres, streak, favorit). Lihat keputusan 78.

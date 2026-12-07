@@ -13,6 +13,8 @@ export interface ModeConfig {
   label: string;
   description: string;
   counts: Partial<Record<TryoutSection, number>>;
+  /** Durasi simulasi (opsional, menit). Mode CPNS 100 menit; TOEFL 115 menit sesuai ETS; psikotes perkiraan. */
+  timerMinutes: number;
 }
 
 export const TRYOUT_CONFIG = {
@@ -24,26 +26,31 @@ export const TRYOUT_CONFIG = {
       label: 'Gabungan SKD + SKB',
       description: '40 soal SKD (TWK, TIU, TKP) dan 60 soal SKB hukum, meniru bobot 40:60 seleksi MA 2026.',
       counts: { twk: 11, tiu: 13, tkp: 16, skb: 60 },
+      timerMinutes: 100,
     },
     skd: {
       label: 'SKD saja',
       description: '100 soal TWK, TIU, dan TKP dengan perbandingan mengikuti SKD resmi 30:35:45.',
       counts: { twk: 27, tiu: 32, tkp: 41 },
+      timerMinutes: 100,
     },
     skb: {
       label: 'SKB Kehakiman saja',
       description: '100 soal materi hukum menurut materi pokok SKB Analis Perkara Peradilan (Calon Hakim) MA.',
       counts: { skb: 100 },
+      timerMinutes: 100,
     },
     toefl: {
       label: 'TOEFL ITP (latihan)',
       description: '30 soal acak dari bank Structure dan Reading (bank belum lengkap). Belum meniru proporsi ETS (ITP: 40 Structure, 50 Reading); Listening dan Written Expression belum ada. Hasilnya jumlah benar, bukan skor ETS.',
       counts: { toefl: 30 },
+      timerMinutes: 115,
     },
     psikotes: {
       label: 'Psikotes (latihan)',
       description: '60 soal deret angka dan hitung cepat buatan program. Bentuk lazim, bukan kisi-kisi resmi; tidak ada ambang lulus.',
       counts: { psikotes: 60 },
+      timerMinutes: 30,
     },
   } satisfies Record<TryoutMode, ModeConfig>,
   /** Ambang batas SKD formasi umum 2026 (KepmenPANRB 674/2026) dan skor maksimal resminya. */
@@ -53,8 +60,6 @@ export const TRYOUT_CONFIG = {
     tkp: { questions: 45, max: 225, passing: 166 },
   },
   pointsPerCorrect: 5,
-  /** Timer hanya simulasi ujian: opsional, mati secara bawaan, tidak pernah menghentikan ujian. */
-  timerMinutes: 100,
   /** Kartu yang menandai dirinya sebagai peraturan lama dibuang dari Tryout. */
   excludedWording: /versi lama|sudah dicabut/i,
   /** Kelompok topik yang menjadi bahan SKB. */

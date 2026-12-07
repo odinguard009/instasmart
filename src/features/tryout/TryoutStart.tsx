@@ -30,7 +30,7 @@ export function TryoutStart({ onStart }: { onStart: (mode: TryoutMode, timer: bo
       </fieldset>
       <label className="flex min-h-11 items-center gap-2 text-sm">
         <input type="checkbox" checked={timer} onChange={(e) => setTimer(e.target.checked)} />
-        Tampilkan penghitung waktu {TRYOUT_CONFIG.timerMinutes} menit (opsional, tidak menghentikan ujian)
+        Tampilkan penghitung waktu {TRYOUT_CONFIG.modes[mode].timerMinutes} menit (opsional, tidak menghentikan ujian)
       </label>
       <button type="button" onClick={() => onStart(mode, timer)} className="h-12 w-full rounded-xl bg-brand text-base font-black text-white">
         Mulai tryout

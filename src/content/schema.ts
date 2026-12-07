@@ -188,6 +188,19 @@ const cardBase = {
   createdAt: z.iso.date(),
   /** `kejutan` = kandidat "kejutan harian" (kasus unik / fakta aneh-tapi-benar). */
   tags: z.array(z.enum(CARD_TAGS)).optional(),
+  /**
+   * Hasil verifikasi AI (keputusan 79). Setiap kutipan harus ada secara verbatim di content/sources/<sourceFile>;
+   * itu dicek scripts/verify-quotes.ts, bukan skema. Tidak mengubah `status`.
+   */
+  verification: z
+    .strictObject({
+      by: z.literal('AI'),
+      checkedAt: z.iso.date(),
+      /** Standar atau versi peraturan yang dipakai saat memeriksa, mis. "UU 1/2023 (berlaku 2 Jan 2026)". */
+      standard: text(200),
+      quotes: z.array(z.strictObject({ sourceFile: text(200), quote: text(800) })).min(1),
+    })
+    .optional(),
 };
 
 const question = {

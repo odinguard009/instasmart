@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { TRYOUT_CONFIG } from '@/config/tryout';
 import { SECTION_LABEL } from '@/config/tryout';
 import type { TryoutQuestion } from '@/domain/tryout';
 
@@ -15,8 +14,8 @@ function useElapsedSeconds(enabled: boolean): number {
   return seconds;
 }
 
-function clock(totalSeconds: number): string {
-  const remaining = TRYOUT_CONFIG.timerMinutes * 60 - totalSeconds;
+function clock(totalSeconds: number, minutes: number): string {
+  const remaining = minutes * 60 - totalSeconds;
   const abs = Math.abs(remaining);
   const mm = String(Math.floor(abs / 60)).padStart(2, '0');
   const ss = String(abs % 60).padStart(2, '0');
@@ -26,11 +25,13 @@ function clock(totalSeconds: number): string {
 interface Props {
   questions: TryoutQuestion[];
   timer: boolean;
+  /** Durasi simulasi mode ini (menit). */
+  minutes: number;
   onFinish: (answers: (number | undefined)[]) => void;
   onQuit: () => void;
 }
 
-export function TryoutExam({ questions, timer, onFinish, onQuit }: Props) {
+export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Props) {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<(number | undefined)[]>(() => questions.map(() => undefined));
   const [confirming, setConfirming] = useState(false);
@@ -48,7 +49,7 @@ export function TryoutExam({ questions, timer, onFinish, onQuit }: Props) {
       <div className="flex items-center justify-between text-sm">
         <span className="font-bold">Soal {index + 1} / {questions.length}</span>
         <span className="rounded-full bg-raised px-2 py-0.5 text-xs font-semibold">{SECTION_LABEL[q.section]}</span>
-        {timer && <span aria-label="Waktu" className="tabular-nums text-muted">{clock(seconds)}</span>}
+        {timer && <span aria-label="Waktu" className="tabular-nums text-muted">{clock(seconds, minutes)}</span>}
       </div>
       {q.passage && <p className="whitespace-pre-line rounded-xl bg-raised p-3 text-sm leading-relaxed">{q.passage}</p>}
       <p className="text-base font-semibold leading-snug">{q.question}</p>

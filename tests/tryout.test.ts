@@ -20,6 +20,12 @@ describe('komposisi mode', () => {
   });
 });
 
+describe('durasi per mode', () => {
+  it.each(modes)('mode %s punya durasi simulasi positif', (mode) => {
+    expect(TRYOUT_CONFIG.modes[mode].timerMinutes).toBeGreaterThan(0);
+  });
+});
+
 describe('buildTryout', () => {
   it.each(modes)('mode %s menghasilkan soal unik sesuai total, kunci valid, tiap soal berpenjelasan', (mode) => {
     const qs = buildTryout(source, mode, createRng(`uji-${mode}`));

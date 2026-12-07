@@ -6,6 +6,7 @@
 import type { Rng } from '@/lib/rng';
 import { shuffle } from '@/lib/rng';
 import { generateFigural as figural } from './figuralGenerator';
+import { generateAnalogi as analogi } from './analogiGenerator';
 
 export interface GeneratedQuestion {
   question: string;
@@ -233,7 +234,7 @@ function urutan(rng: Rng): GeneratedQuestion {
   };
 }
 
-const GENERATORS = [aritmetika, geometri, selisihBertingkat, selangSeling, persen, perbandingan, kecepatan, umur, pekerjaan, rataRata, silogisme, urutan, figural] as const;
+const GENERATORS = [aritmetika, geometri, selisihBertingkat, selangSeling, persen, perbandingan, kecepatan, umur, pekerjaan, rataRata, silogisme, urutan, figural, analogi] as const;
 
 export const TIU_GENERATOR_COUNT = GENERATORS.length;
 

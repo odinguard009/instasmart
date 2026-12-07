@@ -44,7 +44,7 @@ export function TryoutStart({ onStart }: { onStart: (mode: TryoutMode, timer: bo
             Materi SKB mengacu materi pokok CAT Analis Perkara Peradilan MA 2024 (materi 2026 belum terbit), disesuaikan ke KUHP
             Nasional dan KUHAP baru yang berlaku sejak 2 Januari 2026.
           </li>
-          <li>Figural TIU disajikan sebagai deskripsi teks, bukan gambar. Belum tersedia: Written Expression TOEFL, analogi verbal, serta tes kepribadian dan gambar. TIU dan psikotes dibuat otomatis dengan kunci dihitung program.</li>
+          <li>Figural TIU disajikan sebagai deskripsi teks, bukan gambar. Analogi verbal dibuat otomatis dari tabel relasi. Belum tersedia: Written Expression TOEFL, serta tes kepribadian dan gambar. TIU dan psikotes dibuat otomatis dengan kunci dihitung program.</li>
         </ul>
       </section>
     </div>

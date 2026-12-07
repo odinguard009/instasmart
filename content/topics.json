@@ -663,5 +663,39 @@
         "name": "Seleksi & SKD"
       }
     ]
+  },
+  {
+    "id": "toefl",
+    "group": "bahasa",
+    "name": "TOEFL ITP (Bahasa Inggris)",
+    "shortName": "TOEFL",
+    "palette": "nila",
+    "subTopics": [
+      {
+        "id": "structure",
+        "name": "Structure & Written Expression"
+      },
+      {
+        "id": "reading",
+        "name": "Reading Comprehension"
+      }
+    ]
+  },
+  {
+    "id": "psikotes",
+    "group": "psikologi",
+    "name": "Psikotes",
+    "shortName": "Psikotes",
+    "palette": "hutan",
+    "subTopics": [
+      {
+        "id": "deret-hitung",
+        "name": "Deret & Hitung Cepat"
+      },
+      {
+        "id": "bentuk-tes",
+        "name": "Bentuk Tes & Konsistensi"
+      }
+    ]
   }
 ]

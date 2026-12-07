@@ -72,7 +72,7 @@ function useParts(card: Card, onOpenStory: (() => void) | undefined, answerKey: 
     case 'poll':
       return {
         ref,
-        parts: { media: <QuestionBlock question={card} cardId={card.id} answerKey={answerKey} topicPalette={palette} variant={card.type} />, caption: card.caption },
+        parts: { media: <QuestionBlock question={card} cardId={card.id} answerKey={answerKey} topicPalette={palette} variant={card.type} passage={card.type === 'quiz' ? card.passage : undefined} />, caption: card.caption },
       };
     case 'review':
       return { ref, parts: { media: <FlashcardMedia card={card} answerKey={answerKey} topicPalette={palette} />, caption: card.caption } };

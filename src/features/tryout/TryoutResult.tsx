@@ -25,7 +25,7 @@ export function TryoutResult({ mode, seed, questions, answers, onRestart, onMenu
             <li key={s.section} className="rounded-xl border border-line p-3 text-sm">
               <div className="flex justify-between font-bold">
                 <span>{s.label}</span>
-                <span>{s.points} / {s.maxPoints}{s.section === 'skb' ? ' benar' : ' poin'} ({pct(s.ratio)})</span>
+                <span>{s.points} / {s.maxPoints} {s.unit} ({pct(s.ratio)})</span>
               </div>
               {s.passingRatio !== undefined && (
                 <p className={`mt-1 text-xs font-semibold ${s.meetsScaledPassing ? 'text-good' : 'text-bad'}`}>

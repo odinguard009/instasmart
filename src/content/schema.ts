@@ -238,6 +238,8 @@ const quizCard = z.strictObject({
    * Hanya soal yang punya field ini yang masuk bank Tryout; `explanation` tetap uraian resminya.
    */
   simpleExplanation: text(600).optional(),
+  /** Bacaan (Reading TOEFL): teks pendukung yang tampil di atas pertanyaan; kosong untuk soal biasa. */
+  passage: text(1500).optional(),
   caption: text(600).optional(),
 });
 
@@ -350,10 +352,15 @@ export const subTopicSchema = z.strictObject({ id: slug, name: text(60) });
 export type SubTopic = z.infer<typeof subTopicSchema>;
 
 /** Kelompok besar materi: ilmu hukum (seleksi hakim) atau SKD CPNS. */
-export const TOPIC_GROUPS = ['hukum', 'cpns'] as const;
+export const TOPIC_GROUPS = ['hukum', 'cpns', 'bahasa', 'psikologi'] as const;
 export const topicGroupSchema = z.enum(TOPIC_GROUPS);
 export type TopicGroup = z.infer<typeof topicGroupSchema>;
-export const TOPIC_GROUP_LABELS: Record<TopicGroup, string> = { hukum: 'Ilmu Hukum', cpns: 'CPNS (SKD)' };
+export const TOPIC_GROUP_LABELS: Record<TopicGroup, string> = {
+  hukum: 'Ilmu Hukum',
+  cpns: 'CPNS (SKD)',
+  bahasa: 'Bahasa Inggris (TOEFL)',
+  psikologi: 'Psikotes',
+};
 
 export const topicSchema = z.strictObject({
   id: slug,

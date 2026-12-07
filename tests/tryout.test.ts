@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
+import { modeTotal, TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
 import { library } from '@/content';
-import { buildTryout, scoreTryout, type TryoutSource } from '@/domain/tryout';
+import { buildTryout, fromCard, scoreTryout, type TryoutSource } from '@/domain/tryout';
 import { generateTiu, TIU_GENERATOR_COUNT } from '@/domain/tiuGenerator';
 import { createRng } from '@/lib/rng';
 
@@ -9,18 +9,22 @@ const skbTopicIds = new Set(library.topics.filter((t) => t.group === TRYOUT_CONF
 const source: TryoutSource = { cards: library.cards, skbTopicIds, excludeIds: new Set() };
 const modes = Object.keys(TRYOUT_CONFIG.modes) as TryoutMode[];
 
+const TOTAL: Record<TryoutMode, number> = { gabungan: 100, skd: 100, skb: 100, toefl: 30, psikotes: 60 };
+
 describe('komposisi mode', () => {
-  it.each(modes)('mode %s berjumlah tepat 100 soal', (mode) => {
-    const sum = Object.values(TRYOUT_CONFIG.modes[mode].counts).reduce((s, n) => s + n, 0);
-    expect(sum).toBe(TRYOUT_CONFIG.totalQuestions);
+  it.each(modes)('mode %s berjumlah sesuai tabel total', (mode) => {
+    expect(modeTotal(mode)).toBe(TOTAL[mode]);
+  });
+  it('mode CPNS tetap 100 soal', () => {
+    for (const mode of ['gabungan', 'skd', 'skb'] as const) expect(modeTotal(mode)).toBe(TRYOUT_CONFIG.totalQuestions);
   });
 });
 
 describe('buildTryout', () => {
-  it.each(modes)('mode %s menghasilkan 100 soal unik, kunci valid, tiap soal berpenjelasan', (mode) => {
+  it.each(modes)('mode %s menghasilkan soal unik sesuai total, kunci valid, tiap soal berpenjelasan', (mode) => {
     const qs = buildTryout(source, mode, createRng(`uji-${mode}`));
-    expect(qs).toHaveLength(100);
-    expect(new Set(qs.map((q) => q.id)).size).toBe(100);
+    expect(qs).toHaveLength(TOTAL[mode]);
+    expect(new Set(qs.map((q) => q.id)).size).toBe(TOTAL[mode]);
     for (const q of qs) {
       expect(q.options.length).toBeGreaterThanOrEqual(4);
       expect(q.answerIndex).toBeGreaterThanOrEqual(0);
@@ -125,7 +129,7 @@ describe('bank soal terkurasi', () => {
   const curated = library.cards.filter(
     (c): c is Extract<typeof c, { type: 'quiz' }> => c.type === 'quiz' && Boolean(c.simpleExplanation),
   );
-  const bySection = (sec: 'twk' | 'tkp' | 'skb') =>
+  const bySection = (sec: 'twk' | 'tkp' | 'skb' | 'toefl') =>
     curated.filter((c) => (sec === 'skb' ? skbTopicIds.has(c.topicId) : c.topicId === sec));
 
   it.each(['gabungan', 'skd'] as const)('mode %s tidak memakai soal cadangan di 20 seed berbeda', (mode) => {
@@ -151,8 +155,20 @@ describe('bank soal terkurasi', () => {
     }
   });
 
+  it('bank TOEFL memuat bacaan dan cukup untuk mode TOEFL', () => {
+    expect(bySection('toefl').length).toBeGreaterThanOrEqual(TRYOUT_CONFIG.modes.toefl.counts.toefl ?? 0);
+    const bacaan = bySection('toefl').filter((c) => c.passage);
+    expect(bacaan.length).toBeGreaterThan(0);
+  });
+
+  it('mode psikotes dan toefl tidak memakai soal cadangan', () => {
+    const qs = buildTryout(source, 'toefl', createRng('bank-toefl-1'));
+    expect(qs.filter((q) => !q.simple)).toEqual([]);
+    expect(buildTryout(source, 'psikotes', createRng('bank-psi')).every((q) => q.generated)).toBe(true);
+  });
+
   it('kunci tidak bocor lewat panjang opsi: kunci terpanjang tunggal di bawah 45% per bagian', () => {
-    for (const sec of ['twk', 'tkp', 'skb'] as const) {
+    for (const sec of ['twk', 'tkp', 'skb', 'toefl'] as const) {
       const cards = bySection(sec);
       const bocor = cards.filter((c) => {
         const len = c.options.map((o) => o.length);
@@ -161,5 +177,17 @@ describe('bank soal terkurasi', () => {
       }).length;
       expect(bocor / cards.length, `bagian ${sec}`).toBeLessThan(0.45);
     }
+  });
+});
+
+describe('bacaan TOEFL', () => {
+  it('fromCard menyalin passage dari kartu; soal biasa tidak punya passage', () => {
+    const bacaan = library.cards.find((c) => c.type === 'quiz' && Boolean(c.passage));
+    expect(bacaan).toBeDefined();
+    if (bacaan?.type !== 'quiz') return;
+    const q = fromCard(bacaan, 'toefl', createRng('bacaan'));
+    expect(q.passage).toBe(bacaan.passage);
+    const biasa = library.cards.find((c) => c.type === 'quiz' && !c.passage && c.topicId === 'twk');
+    if (biasa?.type === 'quiz') expect(fromCard(biasa, 'twk', createRng('biasa')).passage).toBeUndefined();
   });
 });

@@ -29,3 +29,12 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Sinkronisasi antar perangkat.** Sekarang hanya export/import JSON manual. Pilihan: berkas di penyimpanan awan milik pengguna, atau backend kecil dengan akun.
 - **Paket konten terpisah dari aplikasi**, supaya kartu bisa diperbarui tanpa build ulang.
 - **Statistik retensi** (kurva lupa per topik, prediksi kesiapan ujian).
+
+## TOEFL dan psikotes (belum lengkap)
+- **Listening TOEFL** belum ada: butuh bank audio atau TTS yang tersedia offline di Android. Belum dibuat.
+- **Written Expression TOEFL** (error identification, 25 dari 40 soal Structure ITP) belum ada. Semua 30 soal Structure yang ada berbentuk melengkapi kalimat.
+- **Bank TOEFL masih kecil** (30 Structure, 18 Reading dari 6 bacaan). Target format penuh ETS per tes: 40 Structure dan 50 Reading.
+- **Psikotes**: analogi kata, bentuk figural, dan tes kepribadian belum ada. Yang ada: deret angka dan hitung cepat buatan program, serta materi bentuk tes. Tes kepribadian dan gambar tidak dinilai benar-salah.
+- **Latihan Kraepelin** (kolom penjumlahan berurutan) belum dibuat; bisa dibuat dari generator tanpa melanggar aturan.
+- **Timer 100 menit** masih satu nilai untuk semua mode. Perlu dibuat per mode.
+- **Kemajuan skor** (riwayat tryout di localStorage) belum dibuat; hasil tryout masih hilang setelah ditutup.

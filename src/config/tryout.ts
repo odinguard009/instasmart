@@ -1,10 +1,11 @@
 /**
  * SEMUA angka Tryout ada di sini.
- * Komposisi 100 soal adalah PROPORSIONAL dan perkiraan, BUKAN komposisi resmi:
+ * Komposisi mode adalah PROPORSIONAL dan perkiraan, BUKAN komposisi resmi:
  * SKD resmi 2026 = 110 soal (TWK 30, TIU 35, TKP 45); jumlah soal SKB CAT BKN belum diumumkan.
+ * TOEFL dan psikotes bukan bagian seleksi CPNS; keduanya latihan terpisah dengan jumlah soal sendiri.
  */
-export type TryoutSection = 'twk' | 'tiu' | 'tkp' | 'skb';
-export type TryoutMode = 'gabungan' | 'skd' | 'skb';
+export type TryoutSection = 'twk' | 'tiu' | 'tkp' | 'skb' | 'toefl' | 'psikotes';
+export type TryoutMode = 'gabungan' | 'skd' | 'skb' | 'toefl' | 'psikotes';
 
 export interface ModeConfig {
   label: string;
@@ -13,6 +14,7 @@ export interface ModeConfig {
 }
 
 export const TRYOUT_CONFIG = {
+  /** Total mode CPNS (gabungan, skd, skb) berjumlah 100 soal. Mode TOEFL dan psikotes punya jumlah sendiri. */
   totalQuestions: 100,
   /** Pengumuman MA 34/2026: SKD 40%, SKB 60%. Gabungan meniru bobot itu dalam jumlah soal. */
   modes: {
@@ -31,6 +33,16 @@ export const TRYOUT_CONFIG = {
       description: '100 soal materi hukum menurut materi pokok SKB Analis Perkara Peradilan (Calon Hakim) MA.',
       counts: { skb: 100 },
     },
+    toefl: {
+      label: 'TOEFL ITP (latihan)',
+      description: '30 soal acak dari bank Structure dan Reading (bank belum lengkap). Belum meniru proporsi ETS (ITP: 40 Structure, 50 Reading); Listening dan Written Expression belum ada. Hasilnya jumlah benar, bukan skor ETS.',
+      counts: { toefl: 30 },
+    },
+    psikotes: {
+      label: 'Psikotes (latihan)',
+      description: '60 soal deret angka dan hitung cepat buatan program. Bentuk lazim, bukan kisi-kisi resmi; tidak ada ambang lulus.',
+      counts: { psikotes: 60 },
+    },
   } satisfies Record<TryoutMode, ModeConfig>,
   /** Ambang batas SKD formasi umum 2026 (KepmenPANRB 674/2026) dan skor maksimal resminya. */
   skdOfficial: {
@@ -47,9 +59,16 @@ export const TRYOUT_CONFIG = {
   skbGroup: 'hukum',
 } as const;
 
+/** Jumlah soal sebuah mode, dijumlahkan dari komposisinya. */
+export function modeTotal(mode: TryoutMode): number {
+  return Object.values(TRYOUT_CONFIG.modes[mode].counts).reduce((s, n) => s + (n ?? 0), 0);
+}
+
 export const SECTION_LABEL: Record<TryoutSection, string> = {
   twk: 'TWK',
   tiu: 'TIU',
   tkp: 'TKP',
   skb: 'SKB Hukum',
+  toefl: 'TOEFL',
+  psikotes: 'Psikotes',
 };

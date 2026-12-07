@@ -32,5 +32,5 @@ describe('teks visual tidak terpotong saat dirender', () => {
       }
     }
     expect(cut).toEqual([]);
-  });
+  }, 30_000); // merender seluruh visual di setiap bingkai; batas bawaan 5 detik terlalu ketat di mesin lambat
 });

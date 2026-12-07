@@ -9,7 +9,7 @@ export function TryoutStart({ onStart }: { onStart: (mode: TryoutMode, timer: bo
   return (
     <div className="space-y-4 p-4">
       <p className="text-sm text-muted">
-        Setiap tryout dibuka, 100 soal diacak ulang. Setelah selesai kamu mendapat kunci jawaban dan penjelasan bahasa bayi.
+        Setiap tryout dibuka, soalnya diacak ulang (mode CPNS 100 soal). Setelah selesai kamu mendapat kunci jawaban dan penjelasan bahasa bayi.
       </p>
       <fieldset className="space-y-2">
         <legend className="mb-1 text-sm font-bold">Pilih paket</legend>
@@ -44,7 +44,7 @@ export function TryoutStart({ onStart }: { onStart: (mode: TryoutMode, timer: bo
             Materi SKB mengacu materi pokok CAT Analis Perkara Peradilan MA 2024 (materi 2026 belum terbit), disesuaikan ke KUHP
             Nasional dan KUHAP baru yang berlaku sejak 2 Januari 2026.
           </li>
-          <li>Soal figural (gambar) dan psikotes belum tersedia. TIU di sini dibuat otomatis dan kuncinya dihitung program.</li>
+          <li>Belum tersedia: soal figural TIU, Listening dan Written Expression TOEFL, serta tes kepribadian dan gambar. Psikotes yang ada hanya deret angka dan hitung cepat; TIU dan psikotes dibuat otomatis dengan kunci dihitung program.</li>
         </ul>
       </section>
     </div>

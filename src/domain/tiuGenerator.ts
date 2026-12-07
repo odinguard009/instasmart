@@ -19,7 +19,7 @@ const pick = <T,>(items: readonly T[], rng: Rng): T => items[Math.floor(rng() * 
 const rp = (n: number) => `Rp${n.toLocaleString('id-ID')}`;
 
 /** Menyusun tiga pengecoh unik yang berbeda dari kunci; menambah selisih bila bentrok. */
-function numericWrongs(correct: number, candidates: number[], rng: Rng): [string, string, string] {
+export function numericWrongs(correct: number, candidates: number[], rng: Rng): [string, string, string] {
   const seen = new Set<number>([correct]);
   const out: number[] = [];
   for (const c of candidates) {

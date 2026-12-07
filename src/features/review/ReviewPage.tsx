@@ -20,7 +20,7 @@ function summary(card: Card): string {
   switch (card.type) {
     case 'quiz':
     case 'poll':
-      return `${card.question} → ${card.options[card.answerIndex] ?? ''}. ${card.explanation}`;
+      return `${card.type === 'quiz' && card.passage ? `${card.passage} ` : ''}${card.question} → ${card.options[card.answerIndex] ?? ''}. ${card.explanation}`;
     case 'review':
       return `${card.front} → ${card.back}`;
     case 'humor':

@@ -16,9 +16,11 @@ interface QuestionBlockProps {
   schedule?: boolean;
   /** Tinggi mengikuti isi (untuk daftar), bukan kotak persegi. */
   compact?: boolean;
+  /** Bacaan pendukung (TOEFL Reading); tampil di atas pertanyaan. */
+  passage?: string;
 }
 
-export function QuestionBlock({ question, cardId, answerKey, topicPalette, variant, schedule = true, compact = false }: QuestionBlockProps) {
+export function QuestionBlock({ question, cardId, answerKey, topicPalette, variant, schedule = true, compact = false, passage }: QuestionBlockProps) {
   const selected = useStore((s) => s.day?.answers[answerKey]);
   const { recordAnswer } = useActions();
   const palette = PALETTES[topicPalette];
@@ -41,6 +43,7 @@ export function QuestionBlock({ question, cardId, answerKey, topicPalette, varia
       <p className="w-fit rounded-full px-3 py-1 text-xs font-extrabold uppercase tracking-wider" style={{ background: palette.accent, color: palette.accentInk }}>
         {variant === 'poll' ? 'Kamu pilih mana?' : graded ? 'Soal TKP · skor 1-5' : 'Kuis'}
       </p>
+      {passage && <p className="whitespace-pre-line rounded-xl bg-black/10 p-3 text-sm font-medium leading-relaxed">{passage}</p>}
       <h3 className="text-xl font-extrabold leading-snug">{question.question}</h3>
       <div className="mt-1 space-y-2.5">
         {question.options.map((option, index) => {

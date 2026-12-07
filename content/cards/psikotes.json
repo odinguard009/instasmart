@@ -1,0 +1,200 @@
+[
+  {
+    "id": "psi-kraepelin-bentuk",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Dalam tes Kraepelin (Pauli), peserta biasanya diminta apa?",
+    "options": [
+      "menjumlahkan dua angka yang berdampingan pada deret, baris demi baris",
+      "menebak pola gambar dari berbagai bentuk",
+      "menjawab pertanyaan kepribadian dengan skala 1 sampai 5",
+      "menyusun kalimat dari kata-kata yang diacak"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kraepelin (Pauli) menguji kecepatan dan ketahanan kerja: peserta menjumlahkan pasangan angka bersebelahan dalam baris panjang. Yang dinilai biasanya pola kerja dan konsistensi, bukan sekadar hasil akhir.",
+    "simpleExplanation": "Ini tes hitung cepat yang diulang. Jumlahkan dua angka sebelahan, lanjut terus, jangan berhenti.",
+    "source": {
+      "title": "Materi buatan sendiri: bentuk lazim psikotes, bukan kisi-kisi resmi MA",
+      "reference": "Bentuk tes psikotes"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "psi-inventori-konsisten",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Saat mengisi tes kepribadian (inventori), sikap yang paling dianjurkan adalah…",
+    "options": [
+      "memilih jawaban yang paling terlihat baik di semua soal",
+      "menjawab jujur dan konsisten, tidak menebak jawaban yang dianggap \"ideal\"",
+      "menjawab cepat tanpa membaca pernyataan",
+      "menyesuaikan jawaban dengan teman di sebelah"
+    ],
+    "answerIndex": 1,
+    "explanation": "Inventori kepribadian sering memuat pernyataan yang saling berulang dengan kata lain. Jawaban yang bertentangan lebih merugikan daripada jawaban yang sederhana tetapi jujur.",
+    "simpleExplanation": "Jawab sesuai dirimu sendiri. Kalau kamu menebak \"jawaban ideal\", pertanyaan yang diulang bisa bikin jawabanmu terlihat tidak konsisten.",
+    "source": {
+      "title": "Materi buatan sendiri: bentuk lazim psikotes, bukan kisi-kisi resmi MA",
+      "reference": "Bentuk tes psikotes"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "psi-persiapan-fisik",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Persiapan yang paling dianjurkan sebelum hari psikotes adalah…",
+    "options": [
+      "begadang untuk mengulang semua soal",
+      "makan berat tepat sebelum tes",
+      "tidur cukup dan datang dengan tenang",
+      "tidak membawa kartu identitas agar lebih ringan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Psikotes menguji kewaspadaan dan ketahanan kerja. Kurang tidur sangat berpengaruh pada tes yang menuntut kecepatan dan konsentrasi.",
+    "simpleExplanation": "Tidur cukup itu kunci. Otak yang lelah jadi lambat menghitung dan lebih mudah salah.",
+    "source": {
+      "title": "Materi buatan sendiri: bentuk lazim psikotes, bukan kisi-kisi resmi MA",
+      "reference": "Bentuk tes psikotes"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "psi-deret-kali",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Pada deret 2, 6, 18, 54, … angka berikutnya adalah…",
+    "options": [
+      "60",
+      "72",
+      "108",
+      "162"
+    ],
+    "answerIndex": 3,
+    "explanation": "Setiap angka dikali 3 untuk mendapatkan angka berikutnya: 2×3=6, 6×3=18, 18×3=54, 54×3=162.",
+    "simpleExplanation": "Lihat hubungan dari angka ke angka: selalu dikali 3. Kalikan 54 dengan 3 dapat 162.",
+    "source": {
+      "title": "Materi buatan sendiri: bentuk lazim psikotes, bukan kisi-kisi resmi MA",
+      "reference": "Bentuk tes psikotes"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "psi-hitung-cepat",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Hasil dari (12 + 8) × 3 − 15 adalah…",
+    "options": [
+      "45",
+      "30",
+      "60",
+      "75"
+    ],
+    "answerIndex": 0,
+    "explanation": "Urutan operasi: kurung dulu (12+8=20), lalu dikali 3 (60), lalu dikurangi 15 (45).",
+    "simpleExplanation": "Kerjakan kurung dulu, lalu kali, lalu kurang. Jangan langsung mengurangi.",
+    "source": {
+      "title": "Materi buatan sendiri: bentuk lazim psikotes, bukan kisi-kisi resmi MA",
+      "reference": "Bentuk tes psikotes"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "psi-tes-gambar",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Pada tes gambar seperti menggambar orang atau pohon, penguji biasanya menilai…",
+    "options": [
+      "kemampuan menggambar yang paling rapi",
+      "cara peserta menampilkan diri dan konsistensi gambarnya, bukan gambar yang paling bagus",
+      "kesesuaian gambar dengan contoh di buku",
+      "lamanya waktu yang dipakai untuk mewarnai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tes proyeksi dan gambar dibaca sebagai gambaran cara berpikir dan merespons, bukan sebagai ujian seni. Karena itu tidak ada gambar yang \"benar\".",
+    "simpleExplanation": "Gambar tidak dinilai bagus atau jeleknya. Yang dilihat itu cara kamu menaruh dan menggambar hal-hal di kertas.",
+    "source": {
+      "title": "Materi buatan sendiri: bentuk lazim psikotes, bukan kisi-kisi resmi MA",
+      "reference": "Bentuk tes psikotes"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "psikotes-story-tenang",
+    "type": "story",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "title": "Psikotes: tetap tenang",
+    "slides": [
+      {
+        "visual": {
+          "template": "cover",
+          "kicker": "Story",
+          "title": "Psikotes",
+          "subtitle": "Bentuk tes dan cara menghadapinya",
+          "character": "kancil",
+          "expression": "happy"
+        }
+      },
+      {
+        "visual": {
+          "template": "bigtype",
+          "kicker": "Kraepelin",
+          "text": "Hitung berurutan, jangan berhenti",
+          "sub": "Yang dinilai pola kerja dan ketahanan."
+        }
+      },
+      {
+        "visual": {
+          "template": "infographic",
+          "title": "Tiga kebiasaan",
+          "points": [
+            "Tidur cukup sebelum hari H",
+            "Jawab sesuai diri sendiri, bukan jawaban ideal",
+            "Tes gambar dilihat dari cara, bukan dari bagusnya gambar"
+          ]
+        }
+      },
+      {
+        "visual": {
+          "template": "bigtype",
+          "kicker": "Ingat",
+          "text": "Tidak ada jawaban yang dinilai bagus atau jelek",
+          "sub": "Yang dicari adalah konsistensi dan kejujuran."
+        }
+      }
+    ],
+    "source": {
+      "title": "Materi buatan sendiri",
+      "reference": "Bentuk tes psikotes"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  }
+]

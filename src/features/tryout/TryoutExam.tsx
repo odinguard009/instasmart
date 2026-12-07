@@ -50,6 +50,7 @@ export function TryoutExam({ questions, timer, onFinish, onQuit }: Props) {
         <span className="rounded-full bg-raised px-2 py-0.5 text-xs font-semibold">{SECTION_LABEL[q.section]}</span>
         {timer && <span aria-label="Waktu" className="tabular-nums text-muted">{clock(seconds)}</span>}
       </div>
+      {q.passage && <p className="whitespace-pre-line rounded-xl bg-raised p-3 text-sm leading-relaxed">{q.passage}</p>}
       <p className="text-base font-semibold leading-snug">{q.question}</p>
       <ul className="space-y-2" aria-label="Pilihan jawaban">
         {q.options.map((opt, i) => {

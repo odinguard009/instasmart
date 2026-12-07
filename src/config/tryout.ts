@@ -48,7 +48,7 @@ export const TRYOUT_CONFIG = {
     },
     psikotes: {
       label: 'Psikotes (latihan)',
-      description: '60 soal deret angka, hitung cepat, dan penjumlahan gaya Kraepelin, buatan program. Bentuk lazim, bukan kisi-kisi resmi; tidak ada ambang lulus.',
+      description: '60 soal deret angka, hitung cepat, penjumlahan gaya Kraepelin, dan analogi verbal, buatan program. Bentuk lazim, bukan kisi-kisi resmi; tidak ada ambang lulus.',
       counts: { psikotes: 60 },
       timerMinutes: 30,
     },

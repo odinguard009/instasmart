@@ -5,6 +5,7 @@
  */
 import { shuffle, type Rng } from '@/lib/rng';
 import { numericWrongs, type GeneratedQuestion } from './tiuGenerator';
+import { generateAnalogi } from './analogiGenerator';
 
 const int = (rng: Rng, min: number, max: number) => min + Math.floor(rng() * (max - min + 1));
 
@@ -100,13 +101,15 @@ export function generateHitung(rng: Rng): GeneratedQuestion {
   };
 }
 
-/** Komposisi psikotes: 40% deret angka, 30% hitung cepat, 30% Kraepelin; urutan diacak. */
+/** Komposisi psikotes: 30% deret angka, 20% hitung cepat, 25% Kraepelin, 25% analogi verbal; urutan diacak. */
 export function generatePsikotes(count: number, rng: Rng): GeneratedQuestion[] {
-  const deret = Math.round(count * 0.4);
-  const hitung = Math.round(count * 0.3);
+  const deret = Math.round(count * 0.3);
+  const hitung = Math.round(count * 0.2);
+  const kraepelin = Math.round(count * 0.25);
   const out: GeneratedQuestion[] = [];
   for (let i = 0; i < deret; i++) out.push(generateDeret(rng));
   for (let i = 0; i < hitung; i++) out.push(generateHitung(rng));
-  while (out.length < count) out.push(generateKraepelin(rng));
+  for (let i = 0; i < kraepelin; i++) out.push(generateKraepelin(rng));
+  while (out.length < count) out.push(generateAnalogi(rng));
   return shuffle(out, rng);
 }

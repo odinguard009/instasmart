@@ -197,3 +197,15 @@ describe('bacaan TOEFL', () => {
     if (biasa?.type === 'quiz') expect(fromCard(biasa, 'twk', createRng('biasa')).passage).toBeUndefined();
   });
 });
+
+describe('figural bergambar di Tryout', () => {
+  it('mode skd memuat figural bergambar dengan pilihan dan kunci yang konsisten', () => {
+    const qs = buildTryout(source, 'skd', createRng('figural-skd'));
+    const figs = qs.filter((q) => q.figure);
+    expect(figs.length).toBeGreaterThan(0);
+    for (const q of figs) {
+      expect(q.figure?.options).toHaveLength(q.options.length);
+      expect(q.options[q.answerIndex]).toBe(`segi-${q.figure?.options[q.answerIndex]?.sisi} ${q.figure?.options[q.answerIndex]?.isi}`);
+    }
+  });
+});

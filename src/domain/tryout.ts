@@ -4,6 +4,7 @@ import type { Card, CardOf } from '@/content/schema';
 import { shuffle, type Rng } from '@/lib/rng';
 import { generatePsikotes } from './psikotesGenerator';
 import { generateTiu, type GeneratedQuestion } from './tiuGenerator';
+import { describeFigur, generateFiguralVisual, type Figur, type FiguralVisual } from './figuralVisual';
 
 export interface TryoutQuestion {
   id: string;
@@ -22,6 +23,8 @@ export interface TryoutQuestion {
   needsVerification: boolean;
   /** Soal buatan program: kunci dihitung, bukan dari kartu. */
   generated: boolean;
+  /** Figural bergambar: data figur untuk dirender (opsi tetap berupa deskripsi teks). */
+  figure?: { stem: Figur[]; options: Figur[] };
 }
 
 export interface TryoutSource {
@@ -79,6 +82,22 @@ const GENERATED_SOURCE: Record<'tiu' | 'psikotes', string> = {
   psikotes: 'Soal psikotes buatan program; bentuk lazim, bukan kisi-kisi resmi; kunci dihitung otomatis',
 };
 
+function fromFiguralVisual(n: number, v: FiguralVisual): TryoutQuestion {
+  return {
+    id: `tiu-fig-${n}`,
+    section: 'tiu',
+    question: 'Figur kelima dari pola berikut adalah…',
+    options: v.options.map(describeFigur),
+    answerIndex: v.answerIndex,
+    explanation: v.explanation,
+    simple: v.simple,
+    sourceLabel: 'Figural TIU bergambar buatan program; kunci dihitung dari pola sisi dan warna',
+    needsVerification: false,
+    generated: true,
+    figure: { stem: v.stem, options: v.options },
+  };
+}
+
 function fromGenerated(section: 'tiu' | 'psikotes', n: number, rng: Rng, g: GeneratedQuestion): TryoutQuestion {
   const order = shuffle([g.correct, ...g.wrongs].map((text, i) => ({ text, key: i === 0 })), rng);
   return {
@@ -115,7 +134,10 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
     const need = counts[section] ?? 0;
     if (need === 0) continue;
     if (section === 'tiu') {
-      generateTiu(need, rng).forEach((g, n) => out.push(fromGenerated('tiu', n + 1, rng, g)));
+      // Sekitar sepertiga soal TIU berupa figural bergambar (satu dari empat), sisanya dari generator teks.
+      const visuals = Math.floor(need / 4);
+      generateTiu(need - visuals, rng).forEach((g, n) => out.push(fromGenerated('tiu', n + 1, rng, g)));
+      for (let n = 0; n < visuals; n++) out.push(fromFiguralVisual(n + 1, generateFiguralVisual(rng)));
     } else if (section === 'psikotes') {
       generatePsikotes(need, rng).forEach((g, n) => out.push(fromGenerated('psikotes', n + 1, rng, g)));
     } else {

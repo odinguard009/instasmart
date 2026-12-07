@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { SECTION_LABEL } from '@/config/tryout';
 import type { TryoutQuestion } from '@/domain/tryout';
+import { FigureSvg } from './FigureSvg';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -53,6 +54,14 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
       </div>
       {q.passage && <p className="whitespace-pre-line rounded-xl bg-raised p-3 text-sm leading-relaxed">{q.passage}</p>}
       <p className="text-base font-semibold leading-snug">{q.question}</p>
+      {q.figure && (
+        <div className="flex flex-wrap items-center gap-2" aria-label="Pola figur">
+          {q.figure.stem.map((f, i) => (
+            <FigureSvg key={`stem-${i}`} figur={f} size={48} />
+          ))}
+          <span className="text-lg font-black">?</span>
+        </div>
+      )}
       <ul className="space-y-2" aria-label="Pilihan jawaban">
         {q.options.map((opt, i) => {
           const chosen = answers[index] === i;
@@ -65,6 +74,7 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
                 className={`flex min-h-11 w-full items-start gap-2 rounded-xl border p-3 text-left text-sm ${chosen ? 'border-brand bg-raised font-semibold' : 'border-line'}`}
               >
                 <span className="font-black">{LETTERS[i]}.</span>
+                {q.figure && <FigureSvg figur={q.figure.options[i] ?? { sisi: 3, isi: 'putih' }} size={40} />}
                 <span>{opt}</span>
               </button>
             </li>

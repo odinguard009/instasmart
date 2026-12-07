@@ -1,0 +1,166 @@
+/** Perakitan dan penilaian Tryout. Fungsi murni: seluruh keacakan datang dari `rng`. */
+import { SECTION_LABEL, TRYOUT_CONFIG, type TryoutMode, type TryoutSection } from '@/config/tryout';
+import type { Card, CardOf } from '@/content/schema';
+import { shuffle, type Rng } from '@/lib/rng';
+import { generateTiu } from './tiuGenerator';
+
+export interface TryoutQuestion {
+  id: string;
+  section: TryoutSection;
+  question: string;
+  options: string[];
+  answerIndex: number;
+  /** Skor per pilihan (TKP); tidak ada untuk soal benar/salah. */
+  scores?: number[];
+  explanation: string;
+  /** Penjelasan "bahasa bayi". Kosong bila soal berasal dari cadangan tanpa versi sederhana. */
+  simple?: string;
+  sourceLabel: string;
+  needsVerification: boolean;
+  /** Soal TIU buatan program: kunci dihitung, bukan dari kartu. */
+  generated: boolean;
+}
+
+export interface TryoutSource {
+  cards: readonly Card[];
+  /** Topik yang menjadi bahan SKB (kelompok "hukum"). */
+  skbTopicIds: ReadonlySet<string>;
+  /** Kartu yang dilaporkan pengguna: tidak boleh dipakai. */
+  excludeIds: ReadonlySet<string>;
+}
+
+type QuizCard = CardOf<'quiz'>;
+
+function isEligible(card: Card, excluded: ReadonlySet<string>): card is QuizCard {
+  if (card.type !== 'quiz' || excluded.has(card.id)) return false;
+  const text = `${card.question} ${card.explanation} ${card.options.join(' ')}`;
+  return !TRYOUT_CONFIG.excludedWording.test(text);
+}
+
+function sectionOf(card: QuizCard, source: TryoutSource): TryoutSection | undefined {
+  if (card.topicId === 'twk') return 'twk';
+  if (card.topicId === 'tkp') return 'tkp';
+  return source.skbTopicIds.has(card.topicId) ? 'skb' : undefined;
+}
+
+/** Mengacak urutan pilihan dan memetakan ulang kunci serta skor. */
+export function fromCard(card: QuizCard, section: TryoutSection, rng: Rng): TryoutQuestion {
+  const order = shuffle(card.options.map((_, i) => i), rng);
+  return {
+    id: card.id,
+    section,
+    question: card.question,
+    options: order.map((i) => card.options[i] ?? ''),
+    answerIndex: order.indexOf(card.answerIndex),
+    scores: card.scores ? order.map((i) => card.scores?.[i] ?? 1) : undefined,
+    explanation: card.explanation,
+    simple: card.simpleExplanation,
+    sourceLabel: card.source.reference ? `${card.source.title}, ${card.source.reference}` : card.source.title,
+    needsVerification: card.needsVerification === true || card.status !== 'approved',
+    generated: false,
+  };
+}
+
+function fromGenerated(n: number, rng: Rng, g: ReturnType<typeof generateTiu>[number]): TryoutQuestion {
+  const order = shuffle([g.correct, ...g.wrongs].map((text, i) => ({ text, key: i === 0 })), rng);
+  return {
+    id: `tiu-gen-${n}`,
+    section: 'tiu',
+    question: g.question,
+    options: order.map((o) => o.text),
+    answerIndex: order.findIndex((o) => o.key),
+    explanation: g.explanation,
+    simple: g.simple,
+    sourceLabel: 'Soal TIU buatan program; kunci dihitung otomatis (kisi-kisi numerik/verbal/logika SKD)',
+    needsVerification: false,
+    generated: true,
+  };
+}
+
+/** Pilih `count` kartu: kartu dengan penjelasan sederhana lebih dulu, cadangan menyusul bila kurang. */
+function drawCards(pool: QuizCard[], count: number, rng: Rng): QuizCard[] {
+  const curated = shuffle(pool.filter((c) => c.simpleExplanation), rng);
+  const fallback = shuffle(pool.filter((c) => !c.simpleExplanation), rng);
+  return [...curated, ...fallback].slice(0, count);
+}
+
+export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): TryoutQuestion[] {
+  const counts = TRYOUT_CONFIG.modes[mode].counts as Partial<Record<TryoutSection, number>>;
+  const pools: Record<TryoutSection, QuizCard[]> = { twk: [], tiu: [], tkp: [], skb: [] };
+  for (const card of source.cards) {
+    if (!isEligible(card, source.excludeIds)) continue;
+    const section = sectionOf(card, source);
+    if (section) pools[section].push(card);
+  }
+  const out: TryoutQuestion[] = [];
+  for (const section of ['twk', 'tiu', 'tkp', 'skb'] as const) {
+    const need = counts[section] ?? 0;
+    if (need === 0) continue;
+    if (section === 'tiu') {
+      generateTiu(need, rng).forEach((g, n) => out.push(fromGenerated(n + 1, rng, g)));
+    } else {
+      for (const card of drawCards(pools[section], need, rng)) out.push(fromCard(card, section, rng));
+    }
+  }
+  return out;
+}
+
+export interface SectionResult {
+  section: TryoutSection;
+  label: string;
+  total: number;
+  answered: number;
+  correct: number;
+  /** Skor mentah: benar x 5 (TWK, TIU), jumlah skor 1-5 (TKP), jumlah benar (SKB). */
+  points: number;
+  maxPoints: number;
+  ratio: number;
+  /** Rasio ambang batas SKD resmi (formasi umum); tidak ada untuk SKB. */
+  passingRatio?: number;
+  meetsScaledPassing?: boolean;
+}
+
+export interface TryoutResult {
+  sections: SectionResult[];
+  totalCorrect: number;
+  totalAnswered: number;
+  total: number;
+}
+
+function pointsFor(q: TryoutQuestion, selected: number | undefined): { points: number; correct: boolean } {
+  if (selected === undefined) return { points: 0, correct: false };
+  const correct = q.scores ? (q.scores[selected] ?? 0) >= 4 : selected === q.answerIndex;
+  if (q.section === 'tkp') return { points: q.scores?.[selected] ?? (correct ? 5 : 1), correct };
+  if (q.section === 'skb') return { points: correct ? 1 : 0, correct };
+  return { points: correct ? TRYOUT_CONFIG.pointsPerCorrect : 0, correct };
+}
+
+/** `answers[i]` = indeks pilihan untuk soal ke-i; undefined = tidak dijawab. */
+export function scoreTryout(questions: readonly TryoutQuestion[], answers: readonly (number | undefined)[]): TryoutResult {
+  const sections: SectionResult[] = [];
+  for (const section of ['twk', 'tiu', 'tkp', 'skb'] as const) {
+    const items = questions.map((q, i) => ({ q, a: answers[i] })).filter(({ q }) => q.section === section);
+    if (items.length === 0) continue;
+    let points = 0, correct = 0, answered = 0;
+    for (const { q, a } of items) {
+      const r = pointsFor(q, a);
+      points += r.points;
+      if (r.correct) correct++;
+      if (a !== undefined) answered++;
+    }
+    const maxPoints = items.length * (section === 'skb' ? 1 : TRYOUT_CONFIG.pointsPerCorrect);
+    const ratio = points / maxPoints;
+    const official = section === 'skb' ? undefined : TRYOUT_CONFIG.skdOfficial[section];
+    const passingRatio = official ? official.passing / official.max : undefined;
+    sections.push({
+      section, label: SECTION_LABEL[section], total: items.length, answered, correct, points, maxPoints, ratio,
+      passingRatio, meetsScaledPassing: passingRatio === undefined ? undefined : ratio >= passingRatio,
+    });
+  }
+  return {
+    sections,
+    totalCorrect: sections.reduce((s, r) => s + r.correct, 0),
+    totalAnswered: sections.reduce((s, r) => s + r.answered, 0),
+    total: questions.length,
+  };
+}

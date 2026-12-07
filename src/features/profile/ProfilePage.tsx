@@ -98,6 +98,11 @@ export function ProfilePage() {
         <p className="font-bold">Calon hakim &amp; CPNS</p>
         <p className="text-muted">Sedang smart-scrolling. {sum.cardsSeen} dari {sum.cardsTotal} kartu sudah dilihat · streak terbaik {streak.best} hari · {sum.answers.correct + sum.answers.wrong} jawaban.</p>
       </div>
+      <div className="px-4 pb-2">
+        <Link to="/tryout" className="grid h-12 place-items-center rounded-xl bg-brand text-sm font-black text-white">
+          Tryout SKD + SKB (100 soal acak)
+        </Link>
+      </div>
       <div className="flex gap-2 px-4 pb-4">
         <Link to="/pengaturan" className="grid h-11 flex-1 place-items-center rounded-xl bg-raised text-sm font-bold">
           Pengaturan

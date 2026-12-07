@@ -1,0 +1,112 @@
+import { useEffect, useState } from 'react';
+import { TRYOUT_CONFIG } from '@/config/tryout';
+import { SECTION_LABEL } from '@/config/tryout';
+import type { TryoutQuestion } from '@/domain/tryout';
+
+const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+function useElapsedSeconds(enabled: boolean): number {
+  const [seconds, setSeconds] = useState(0);
+  useEffect(() => {
+    if (!enabled) return;
+    const id = window.setInterval(() => setSeconds((s) => s + 1), 1000);
+    return () => window.clearInterval(id);
+  }, [enabled]);
+  return seconds;
+}
+
+function clock(totalSeconds: number): string {
+  const remaining = TRYOUT_CONFIG.timerMinutes * 60 - totalSeconds;
+  const abs = Math.abs(remaining);
+  const mm = String(Math.floor(abs / 60)).padStart(2, '0');
+  const ss = String(abs % 60).padStart(2, '0');
+  return `${remaining < 0 ? '+' : ''}${mm}:${ss}`;
+}
+
+interface Props {
+  questions: TryoutQuestion[];
+  timer: boolean;
+  onFinish: (answers: (number | undefined)[]) => void;
+  onQuit: () => void;
+}
+
+export function TryoutExam({ questions, timer, onFinish, onQuit }: Props) {
+  const [index, setIndex] = useState(0);
+  const [answers, setAnswers] = useState<(number | undefined)[]>(() => questions.map(() => undefined));
+  const [confirming, setConfirming] = useState(false);
+  const seconds = useElapsedSeconds(timer);
+  const q = questions[index];
+  if (!q) return null;
+  const unanswered = answers.filter((a) => a === undefined).length;
+  const go = (i: number) => {
+    setIndex(Math.max(0, Math.min(questions.length - 1, i)));
+    setConfirming(false);
+  };
+
+  return (
+    <div className="space-y-3 p-4">
+      <div className="flex items-center justify-between text-sm">
+        <span className="font-bold">Soal {index + 1} / {questions.length}</span>
+        <span className="rounded-full bg-raised px-2 py-0.5 text-xs font-semibold">{SECTION_LABEL[q.section]}</span>
+        {timer && <span aria-label="Waktu" className="tabular-nums text-muted">{clock(seconds)}</span>}
+      </div>
+      <p className="text-base font-semibold leading-snug">{q.question}</p>
+      <ul className="space-y-2" aria-label="Pilihan jawaban">
+        {q.options.map((opt, i) => {
+          const chosen = answers[index] === i;
+          return (
+            <li key={`${q.id}-${i}`}>
+              <button
+                type="button"
+                aria-pressed={chosen}
+                onClick={() => setAnswers((prev) => prev.map((a, n) => (n === index ? i : a)))}
+                className={`flex min-h-11 w-full items-start gap-2 rounded-xl border p-3 text-left text-sm ${chosen ? 'border-brand bg-raised font-semibold' : 'border-line'}`}
+              >
+                <span className="font-black">{LETTERS[i]}.</span>
+                <span>{opt}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      <div className="flex gap-2">
+        <button type="button" disabled={index === 0} onClick={() => go(index - 1)} className="h-11 flex-1 rounded-xl bg-raised text-sm font-bold disabled:opacity-40">
+          Sebelumnya
+        </button>
+        <button type="button" disabled={index === questions.length - 1} onClick={() => go(index + 1)} className="h-11 flex-1 rounded-xl bg-raised text-sm font-bold disabled:opacity-40">
+          Berikutnya
+        </button>
+      </div>
+      <nav aria-label="Daftar soal" className="grid grid-cols-10 gap-1">
+        {questions.map((item, i) => (
+          <button
+            key={item.id}
+            type="button"
+            aria-label={`Soal ${i + 1}${answers[i] === undefined ? ', belum dijawab' : ', sudah dijawab'}`}
+            aria-current={i === index}
+            onClick={() => go(i)}
+            className={`h-8 rounded text-[11px] font-bold ${i === index ? 'ring-2 ring-brand' : ''} ${answers[i] === undefined ? 'bg-raised text-muted' : 'bg-brand/80 text-white'}`}
+          >
+            {i + 1}
+          </button>
+        ))}
+      </nav>
+      {!confirming ? (
+        <div className="flex gap-2">
+          <button type="button" onClick={onQuit} className="h-11 flex-1 rounded-xl border border-line text-sm font-bold">Keluar</button>
+          <button type="button" onClick={() => setConfirming(true)} className="h-11 flex-1 rounded-xl bg-brand text-sm font-black text-white">Selesai</button>
+        </div>
+      ) : (
+        <div role="alertdialog" aria-label="Konfirmasi selesai" className="space-y-2 rounded-xl bg-warn/15 p-3 text-sm">
+          <p className="font-semibold">
+            {unanswered > 0 ? `Masih ${unanswered} soal belum dijawab (bernilai 0). ` : ''}Akhiri tryout dan lihat kunci jawaban?
+          </p>
+          <div className="flex gap-2">
+            <button type="button" onClick={() => setConfirming(false)} className="h-11 flex-1 rounded-xl border border-line font-bold">Lanjut mengerjakan</button>
+            <button type="button" onClick={() => onFinish(answers)} className="h-11 flex-1 rounded-xl bg-brand font-black text-white">Ya, selesai</button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

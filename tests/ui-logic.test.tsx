@@ -126,7 +126,7 @@ describe('render seluruh konten (tanpa peramban)', () => {
       }
       expect(visualAltText(visual).length, id).toBeGreaterThan(0);
     }
-  });
+  }, 30_000); // merender ribuan visual dua kali; batas bawaan 5 detik terlalu ketat di mesin lambat
 
   it('setiap scene reel dirender di awal, tengah, dan akhir tanpa error', () => {
     for (const card of library.cards) {

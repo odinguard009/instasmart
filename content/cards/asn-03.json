@@ -1,0 +1,296 @@
+[
+  {
+    "id": "asn26-skd-durasi",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "SKD CPNS 2026 terdiri atas… soal dengan waktu pengerjaan…",
+    "options": [
+      "100 soal (TWK 30, TIU 30, TKP 40) selama 90 menit",
+      "110 soal (TWK 35, TIU 30, TKP 45) selama 120 menit",
+      "120 soal (TWK 35, TIU 35, TKP 50) selama 100 menit",
+      "110 soal (TWK 30, TIU 35, TKP 45) selama 100 menit"
+    ],
+    "answerIndex": 3,
+    "explanation": "Menurut ringkasan Tirto atas KepmenPANRB 674/2026: 110 soal, waktu 100 menit (130 menit untuk disabilitas sensorik netra). Teks keputusan belum dibaca langsung.",
+    "simpleExplanation": "Total 110 soal: 30 + 35 + 45. Waktunya 100 menit, jadi kira-kira sedikit lebih dari 1 menit per soal.",
+    "source": {
+      "title": "KepmenPANRB No. 674 Tahun 2026 (nilai ambang batas SKD)",
+      "reference": "Jumlah soal dan waktu",
+      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-passing-umum",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Nilai ambang batas SKD CPNS 2026 untuk formasi umum adalah…",
+    "options": [
+      "TWK 65, TIU 80, TKP 166",
+      "TWK 75, TIU 80, TKP 143",
+      "TWK 65, TIU 85, TKP 156",
+      "TWK 70, TIU 75, TKP 170"
+    ],
+    "answerIndex": 0,
+    "explanation": "KepmenPANRB 674/2026 (menurut Tirto, Beritasatu, dan Eduinsights). Ketiganya wajib terpenuhi; lolos ambang batas belum otomatis lolos SKD karena ada peringkat.",
+    "simpleExplanation": "Tiga angka yang harus terlewati sekaligus: 65 (TWK), 80 (TIU), 166 (TKP). Kurang satu saja, tidak lolos.",
+    "source": {
+      "title": "KepmenPANRB No. 674 Tahun 2026 (nilai ambang batas SKD)",
+      "reference": "Nilai ambang batas formasi umum",
+      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-cumlaude",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Nilai ambang batas SKD 2026 untuk kategori cum laude dan diaspora adalah…",
+    "options": [
+      "nilai kumulatif minimal 286 dan nilai TIU minimal 60",
+      "nilai kumulatif minimal 311 dan nilai TIU minimal 85",
+      "nilai kumulatif minimal 271 dan nilai TIU minimal 80",
+      "nilai kumulatif minimal 350 dan nilai TIU minimal 90"
+    ],
+    "answerIndex": 1,
+    "explanation": "KepmenPANRB 674/2026 menurut Tirto, Beritasatu, dan Eduinsights.",
+    "simpleExplanation": "Kategori cum laude dan diaspora: total 311, dan TIU minimal 85. Kategori ini tidak memakai syarat TWK dan TKP terpisah.",
+    "source": {
+      "title": "KepmenPANRB No. 674 Tahun 2026 (nilai ambang batas SKD)",
+      "reference": "Kategori cum laude dan diaspora",
+      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-disabilitas",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Nilai ambang batas SKD 2026 untuk penyandang disabilitas dan putra-putri Papua adalah…",
+    "options": [
+      "nilai kumulatif minimal 311 dan nilai TIU minimal 85",
+      "nilai kumulatif minimal 260 dan nilai TIU minimal 50",
+      "nilai kumulatif minimal 286 dan nilai TIU minimal 60",
+      "nilai kumulatif minimal 300 dan nilai TIU minimal 70"
+    ],
+    "answerIndex": 2,
+    "explanation": "KepmenPANRB 674/2026 menurut Tirto, Beritasatu, dan Eduinsights.",
+    "simpleExplanation": "Disabilitas dan putra-putri Papua: total 286 dan TIU minimal 60. Lebih rendah dari cum laude agar akses lebih adil.",
+    "source": {
+      "title": "KepmenPANRB No. 674 Tahun 2026 (nilai ambang batas SKD)",
+      "reference": "Kategori disabilitas dan putra-putri Papua",
+      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-usia",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Batas usia pelamar CPNS menurut PermenPANRB 18/2026 adalah paling rendah… tahun dan paling tinggi… tahun pada saat melamar.",
+    "options": [
+      "17 dan 30",
+      "20 dan 40",
+      "21 dan 35",
+      "18 dan 35"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pasal 20 ayat (2) PermenPANRB 18/2026 menurut Tirto; pengecualian sampai 40 tahun untuk jabatan tertentu seperti dokter spesialis dan dosen/peneliti/perekayasa berkualifikasi doktor.",
+    "simpleExplanation": "Boleh melamar CPNS dari 18 sampai 35 tahun. Ada pengecualian sampai 40 tahun untuk jabatan khusus.",
+    "source": {
+      "title": "PermenPANRB No. 18 Tahun 2026 tentang Pengadaan Pegawai ASN",
+      "reference": "Pasal 20 ayat (2)",
+      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-bobot",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Pada seleksi CPNS Mahkamah Agung 2026, bobot nilai akhir terdiri atas…",
+    "options": [
+      "SKD 40 persen dan SKB 60 persen",
+      "SKD 60 persen dan SKB 40 persen",
+      "SKD 50 persen dan SKB 50 persen",
+      "SKD 30 persen dan SKB 70 persen"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pengumuman MA 34/2026: SKD dengan bobot 40% dan SKB dengan bobot 60%.",
+    "simpleExplanation": "SKB lebih berat daripada SKD: 60 banding 40. Jadi penguasaan materi hukum menentukan sekali.",
+    "source": {
+      "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
+      "reference": "Bagian VI, angka 3 dan 4",
+      "url": "https://www.mahkamahagung.go.id/media/15383"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-skb-hakim",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Komposisi SKB untuk Analis Perkara Peradilan/Calon Hakim Umum dan TUN pada CPNS MA 2026 adalah…",
+    "options": [
+      "CAT BKN 60%, potensi akademik 20%, psikotes 10%, wawancara 10%",
+      "CAT BKN 50%, potensi akademik tertulis 25%, psikotes 15%, wawancara 10%",
+      "CAT BKN 40%, potensi akademik 30%, psikotes 20%, wawancara 10%",
+      "CAT BKN 50%, kesamaptaan 30%, psikotes 10%, wawancara 10%"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pengumuman MA 34/2026 bagian VI angka 4 huruf a. Untuk calon hakim agama, bobot 10% terdiri atas wawancara dan membaca kitab kuning.",
+    "simpleExplanation": "Ingat 50-25-15-10. CAT paling berat (setengahnya), lalu tes potensi akademik, psikotes, wawancara. Total 100.",
+    "source": {
+      "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
+      "reference": "Bagian VI angka 4 huruf a",
+      "url": "https://www.mahkamahagung.go.id/media/15383"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-hakim-agama",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Pada calon hakim peradilan agama, bobot SKB 10% yang bagi calon hakim umum dan TUN berupa wawancara terdiri atas…",
+    "options": [
+      "wawancara dan tes kebugaran",
+      "wawancara dan bahasa Arab tertulis",
+      "wawancara dan membaca kitab kuning",
+      "tes kesamaptaan dan wawancara"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pengumuman MA 34/2026 bagian VI angka 4 huruf a.",
+    "simpleExplanation": "Calon hakim agama punya satu ujian tambahan di jatah 10% itu: membaca kitab kuning. Calon hakim umum dan TUN cukup wawancara.",
+    "source": {
+      "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
+      "reference": "Bagian VI angka 4 huruf a",
+      "url": "https://www.mahkamahagung.go.id/media/15383"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-tiga-kali",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Peserta yang dinyatakan lulus SKD dan berhak mengikuti SKB jumlahnya paling banyak…",
+    "options": [
+      "sama dengan jumlah kebutuhan jabatan",
+      "dua kali jumlah kebutuhan jabatan",
+      "sepuluh kali jumlah kebutuhan jabatan",
+      "tiga kali jumlah kebutuhan jabatan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pengumuman MA 34/2026 bagian VII.B.2 dan Pasal 45 PermenPANRB 18/2026 menurut Tirto.",
+    "simpleExplanation": "Kalau butuh 10 orang, hanya 30 peserta teratas yang boleh ikut SKB. Lolos nilai minimal saja tidak cukup, harus peringkat atas.",
+    "source": {
+      "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
+      "reference": "Bagian VII.B angka 2",
+      "url": "https://www.mahkamahagung.go.id/media/15383"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-syarat-hakim",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Syarat khusus pelamar calon hakim pada CPNS MA 2026 mencakup IPK paling rendah… dan sertifikat bahasa Inggris dengan skor minimal…",
+    "options": [
+      "3,00 pada skala 4,00; TOEFL PBT/ITP 475, TOEFL iBT 50, atau IELTS 5,0",
+      "2,75 pada skala 4,00; TOEFL PBT/ITP 450, TOEFL iBT 45, atau IELTS 5,0",
+      "3,25 pada skala 4,00; TOEFL PBT/ITP 500, TOEFL iBT 60, atau IELTS 6,0",
+      "3,00 pada skala 4,00; tanpa syarat sertifikat bahasa Inggris"
+    ],
+    "answerIndex": 0,
+    "explanation": "Berita resmi MA 28 November 2026: sertifikat diterbitkan paling lama dua tahun sebelum tanggal pendaftaran. Menurut Dandapala, sertifikat dilengkapi setelah lulus SKD.",
+    "simpleExplanation": "Calon hakim butuh nilai kuliah minimal 3,00 dan bukti bahasa Inggris. Pelamar jabatan lain skornya sedikit lebih rendah (IPK 2,75, TOEFL 450).",
+    "source": {
+      "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
+      "reference": "Persyaratan khusus calon hakim",
+      "url": "https://www.mahkamahagung.go.id/media/15383"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-formasi-hakim",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "Formasi Analis Perkara Peradilan/Calon Hakim pada CPNS MA 2026 berjumlah 1.600, terdiri atas…",
+    "options": [
+      "600 peradilan umum, 850 peradilan agama, dan 150 peradilan tata usaha negara",
+      "850 peradilan umum, 600 peradilan agama, dan 150 peradilan tata usaha negara",
+      "800 peradilan umum, 500 peradilan agama, dan 300 peradilan tata usaha negara",
+      "1.000 peradilan umum, 400 peradilan agama, dan 200 peradilan tata usaha negara"
+    ],
+    "answerIndex": 1,
+    "explanation": "Berita resmi MA 28 November 2026 dan MARINews 27 November 2026.",
+    "simpleExplanation": "Total formasi 4.430 untuk semua jabatan, dan 1.600 untuk calon hakim: 850 umum, 600 agama, 150 TUN.",
+    "source": {
+      "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
+      "reference": "Rincian formasi",
+      "url": "https://www.mahkamahagung.go.id/media/15383"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "asn26-permen",
+    "type": "quiz",
+    "topicId": "asn",
+    "subTopicId": "seleksi-skd",
+    "account": "asn.berakhlak",
+    "question": "PermenPANRB 18/2026 tentang Pengadaan Pegawai ASN menggantikan…",
+    "options": [
+      "PermenPANRB No. 27 Tahun 2021",
+      "UU No. 5 Tahun 2014",
+      "PermenPANRB No. 6 Tahun 2024",
+      "PP No. 11 Tahun 2017"
+    ],
+    "answerIndex": 2,
+    "explanation": "Menurut Tirto, PermenPANRB 18/2026 diterbitkan menggantikan PermenPANRB 6/2024. Teks aslinya belum dibaca langsung.",
+    "simpleExplanation": "Aturan baru menggantikan aturan 2024. Kalau ada soal \"peraturan terbaru pengadaan ASN\", jawabannya PermenPANRB 18/2026.",
+    "source": {
+      "title": "PermenPANRB No. 18 Tahun 2026 tentang Pengadaan Pegawai ASN",
+      "reference": "Dasar hukum pengadaan ASN",
+      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  }
+]

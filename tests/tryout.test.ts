@@ -1,0 +1,122 @@
+import { describe, expect, it } from 'vitest';
+import { TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
+import { library } from '@/content';
+import { buildTryout, scoreTryout, type TryoutSource } from '@/domain/tryout';
+import { generateTiu, TIU_GENERATOR_COUNT } from '@/domain/tiuGenerator';
+import { createRng } from '@/lib/rng';
+
+const skbTopicIds = new Set(library.topics.filter((t) => t.group === TRYOUT_CONFIG.skbGroup).map((t) => t.id));
+const source: TryoutSource = { cards: library.cards, skbTopicIds, excludeIds: new Set() };
+const modes = Object.keys(TRYOUT_CONFIG.modes) as TryoutMode[];
+
+describe('komposisi mode', () => {
+  it.each(modes)('mode %s berjumlah tepat 100 soal', (mode) => {
+    const sum = Object.values(TRYOUT_CONFIG.modes[mode].counts).reduce((s, n) => s + n, 0);
+    expect(sum).toBe(TRYOUT_CONFIG.totalQuestions);
+  });
+});
+
+describe('buildTryout', () => {
+  it.each(modes)('mode %s menghasilkan 100 soal unik, kunci valid, tiap soal berpenjelasan', (mode) => {
+    const qs = buildTryout(source, mode, createRng(`uji-${mode}`));
+    expect(qs).toHaveLength(100);
+    expect(new Set(qs.map((q) => q.id)).size).toBe(100);
+    for (const q of qs) {
+      expect(q.options.length).toBeGreaterThanOrEqual(4);
+      expect(q.answerIndex).toBeGreaterThanOrEqual(0);
+      expect(q.answerIndex).toBeLessThan(q.options.length);
+      expect(new Set(q.options).size).toBe(q.options.length);
+      expect(q.explanation.length).toBeGreaterThan(5);
+      if (q.scores) expect(q.scores[q.answerIndex]).toBe(Math.max(...q.scores));
+    }
+  });
+
+  it('seed berbeda menghasilkan set soal berbeda; seed sama menghasilkan set yang sama', () => {
+    const a = buildTryout(source, 'gabungan', createRng('a')).map((q) => q.question);
+    const b = buildTryout(source, 'gabungan', createRng('b')).map((q) => q.question);
+    const a2 = buildTryout(source, 'gabungan', createRng('a')).map((q) => q.question);
+    expect(a).toEqual(a2);
+    expect(a).not.toEqual(b);
+  });
+
+  it('mode default (gabungan) tidak memakai cadangan: semua soal punya penjelasan bahasa bayi', () => {
+    for (let n = 0; n < 20; n++) {
+      const qs = buildTryout(source, 'gabungan', createRng(`s${n}`));
+      expect(qs.filter((q) => !q.simple)).toHaveLength(0);
+    }
+  });
+
+  it('membuang kartu yang dilaporkan dan kartu berlabel peraturan lama', () => {
+    const first = buildTryout(source, 'skb', createRng('x'));
+    const excluded = new Set(first.slice(0, 30).map((q) => q.id));
+    const second = buildTryout({ ...source, excludeIds: excluded }, 'skb', createRng('x'));
+    expect(second.some((q) => excluded.has(q.id))).toBe(false);
+    for (const q of first) expect(TRYOUT_CONFIG.excludedWording.test(`${q.question} ${q.explanation}`)).toBe(false);
+  });
+
+  it('posisi kunci tersebar, tidak menumpuk di satu huruf', () => {
+    const counts = [0, 0, 0, 0, 0];
+    for (let n = 0; n < 10; n++) for (const q of buildTryout(source, 'gabungan', createRng(`p${n}`))) counts[q.answerIndex] = (counts[q.answerIndex] ?? 0) + 1;
+    for (const c of counts.slice(0, 4)) expect(c / 1000).toBeLessThan(0.4);
+  });
+});
+
+describe('scoreTryout', () => {
+  const qs = buildTryout(source, 'gabungan', createRng('skor'));
+  it('semua benar: TWK/TIU x5, TKP skor tertinggi, SKB 1 per benar', () => {
+    const answers = qs.map((q) => q.answerIndex);
+    const r = scoreTryout(qs, answers);
+    const by = Object.fromEntries(r.sections.map((s) => [s.section, s]));
+    expect(by.twk?.points).toBe(55);
+    expect(by.tiu?.points).toBe(65);
+    expect(by.tkp?.points).toBe(80);
+    expect(by.skb?.points).toBe(60);
+    expect(r.totalCorrect).toBe(100);
+    expect(by.twk?.meetsScaledPassing).toBe(true);
+  });
+  it('tanpa jawaban bernilai nol dan tidak lolos ambang batas', () => {
+    const r = scoreTryout(qs, []);
+    expect(r.totalAnswered).toBe(0);
+    for (const s of r.sections) {
+      expect(s.points).toBe(0);
+      if (s.section !== 'skb') expect(s.meetsScaledPassing).toBe(false);
+    }
+  });
+  it('TKP memberi skor sesuai pilihan, bukan hanya benar/salah', () => {
+    const idx = qs.findIndex((q) => q.section === 'tkp');
+    const q = qs[idx];
+    const worst = q?.scores ? q.scores.indexOf(Math.min(...q.scores)) : 0;
+    const answers = qs.map(() => undefined) as (number | undefined)[];
+    answers[idx] = worst;
+    const tkp = scoreTryout(qs, answers).sections.find((s) => s.section === 'tkp');
+    expect(tkp?.points).toBe(Math.min(...(q?.scores ?? [1])));
+  });
+});
+
+describe('generator TIU', () => {
+  it('menghasilkan soal valid: empat pilihan unik, kunci ada, bukan pengecoh ganda', () => {
+    for (let n = 0; n < 400; n++) {
+      for (const g of generateTiu(TIU_GENERATOR_COUNT, createRng(`g${n}`))) {
+        const all = [g.correct, ...g.wrongs];
+        expect(new Set(all).size, g.question).toBe(4);
+        expect(g.simple.length).toBeGreaterThan(20);
+      }
+    }
+  });
+  it('kunci deret aritmetika, persen, kecepatan, dan umur dihitung ulang secara mandiri', () => {
+    for (let n = 0; n < 300; n++) {
+      for (const g of generateTiu(TIU_GENERATOR_COUNT, createRng(`v${n}`))) {
+        const nums = (g.question.match(/\d+/g) ?? []).map(Number);
+        const deret = /^Tentukan angka berikutnya dari deret: ([\d, ]+), …$/.exec(g.question);
+        if (deret && /Selisih tiap suku tetap/.test(g.explanation)) {
+          const s = (deret[1] ?? '').split(', ').map(Number);
+          expect(Number(g.correct)).toBe((s[4] ?? 0) + ((s[1] ?? 0) - (s[0] ?? 0)));
+        }
+        if (/^\d+% dari/.test(g.question)) expect(Number(g.correct)).toBe(((nums[0] ?? 0) * (nums[1] ?? 0)) / 100);
+        if (/km\/jam selama/.test(g.question)) expect(Number(g.correct)).toBe((nums[0] ?? 0) * (nums[1] ?? 0));
+        const umur = /^Umur Ayah (\d+) kali umur Dani. Jumlah umur mereka (\d+)/.exec(g.question);
+        if (umur) expect(Number(g.correct)).toBe((Number(umur[2]) / (Number(umur[1]) + 1)) * Number(umur[1]));
+      }
+    }
+  });
+});

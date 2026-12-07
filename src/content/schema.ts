@@ -233,6 +233,11 @@ const quizCard = z.strictObject({
    * Panjang = jumlah options; answerIndex harus menunjuk skor tertinggi.
    */
   scores: z.array(z.number().int().min(1).max(5)).optional(),
+  /**
+   * Penjelasan "bahasa bayi" (kalimat pendek, perumpamaan sehari-hari) yang tampil di Tryout.
+   * Hanya soal yang punya field ini yang masuk bank Tryout; `explanation` tetap uraian resminya.
+   */
+  simpleExplanation: text(600).optional(),
   caption: text(600).optional(),
 });
 

@@ -1,0 +1,962 @@
+[
+  {
+    "id": "tkp-p-disiplin",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Anda melihat rekan kerja datang terlambat berulang kali tanpa alasan yang jelas. Anda…",
+    "options": [
+      "menegurnya pribadi dan menanyakan kendalanya",
+      "mencatat jamnya lalu melaporkannya ke atasan tanpa bicara dulu",
+      "membiarkannya karena itu urusan pribadinya",
+      "menegurnya di depan rekan lain agar ia jera",
+      "ikut terlambat juga agar tidak sendirian"
+    ],
+    "answerIndex": 0,
+    "explanation": "Teguran yang baik itu pribadi dan membantu; pelaporan dilakukan setelah jalur wajar dicoba.",
+    "simpleExplanation": "Tegur berdua, tanyakan apa yang terjadi. Mungkin ada masalah yang bisa dibantu.",
+    "scores": [
+      5,
+      3,
+      1,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-p-kualitas",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Hasil kerja Anda ternyata masih punya kesalahan kecil setelah dikirim ke atasan. Anda…",
+    "options": [
+      "menunggu sampai atasan menanyakannya",
+      "memberi tahu atasan lalu memperbaiki dan mengirim ulang",
+      "memperbaiki diam-diam tanpa memberi tahu atasan atau rekan yang ikut menyusun berkas",
+      "menyalahkan format berkas yang dipakai",
+      "menganggap kesalahan kecil tidak perlu diperbaiki"
+    ],
+    "answerIndex": 1,
+    "explanation": "Akuntabilitas: akui kesalahan, perbaiki, dan beri tahu.",
+    "simpleExplanation": "Salah itu wajar. Yang penting cepat bilang dan cepat dibetulkan.",
+    "scores": [
+      2,
+      5,
+      3,
+      1,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-p-target",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Target kerja tim bulan ini terasa mustahil dicapai. Anda…",
+    "options": [
+      "menyerah lebih dulu karena target itu jelas tidak mungkin",
+      "mengerjakan sendiri semua pekerjaan agar target tercapai",
+      "membuat rencana bertahap dan membahasnya dengan atasan",
+      "meminta target diturunkan tanpa penjelasan",
+      "menunggu sampai akhir bulan untuk melihat hasilnya"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kerja terencana dan komunikasi dengan atasan.",
+    "simpleExplanation": "Pecah target besar jadi langkah kecil, lalu bicarakan prioritasnya.",
+    "scores": [
+      1,
+      3,
+      5,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-p-etika",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Anda mengetahui rekan menggunakan fasilitas kantor untuk kepentingan pribadi. Anda…",
+    "options": [
+      "pura-pura tidak tahu karena menganggap itu bukan urusan Anda di unit ini",
+      "ikut memakainya agar tidak dianggap kaku",
+      "menyebarkan informasinya kepada rekan lain",
+      "menyampaikan kekhawatiran dengan sopan kepada rekan",
+      "mengambil foto sebagai bukti tanpa bicara"
+    ],
+    "answerIndex": 3,
+    "explanation": "Menjaga aset dan integritas dengan jalur yang sopan.",
+    "simpleExplanation": "Kalau tahu ada yang salah, bicara dulu baik-baik. Jangan diam, jangan ikut, jangan sebar.",
+    "scores": [
+      1,
+      1,
+      2,
+      5,
+      3
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-p-prioritas",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Dua pekerjaan mendesak datang dari dua atasan pada waktu yang sama. Anda…",
+    "options": [
+      "mengerjakan yang paling mudah dulu agar cepat selesai",
+      "memilih satu tanpa memberi tahu yang lain",
+      "menunda keduanya sampai ada kejelasan sendiri",
+      "mengerjakan keduanya setengah-setengah",
+      "minta arahan kedua atasan untuk menentukan prioritas"
+    ],
+    "answerIndex": 4,
+    "explanation": "Komunikasi prioritas dengan atasan bila tugas bentrok.",
+    "simpleExplanation": "Jangan diam-diam pilih satu. Bilang ke dua-duanya, lalu minta urutan.",
+    "scores": [
+      2,
+      1,
+      1,
+      2,
+      5
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-p-berkas",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Berkas rahasia tertinggal di meja ruang rapat sementara semua orang sudah pulang. Anda…",
+    "options": [
+      "mengamankan berkas dan menyerahkannya ke bagian berwenang",
+      "membawanya pulang ke rumah dan menyimpannya dulu sampai kantor dibuka besok pagi",
+      "membiarkannya di meja karena ruangan sudah dikunci",
+      "membacanya dulu untuk tahu isinya",
+      "membuangnya karena dianggap tidak penting"
+    ],
+    "answerIndex": 0,
+    "explanation": "Menjaga kerahasiaan dokumen dan melaporkan kejadian.",
+    "simpleExplanation": "Dokumen rahasia itu harus aman dan dilaporkan, jangan dibawa pulang atau dibaca.",
+    "scores": [
+      5,
+      2,
+      2,
+      1,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-j-bantu",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "jejaring-kerja",
+    "account": "tkp.bijak",
+    "question": "Unit lain meminta bantuan mendadak, padahal pekerjaan Anda sendiri sedang padat. Anda…",
+    "options": [
+      "menolak karena pekerjaan sendiri lebih penting",
+      "menjelaskan kondisi lalu membantu yang paling mendesak",
+      "membantu seadanya tanpa sungguh-sungguh",
+      "meminta imbalan dulu sebelum membantu",
+      "meneruskan permintaan itu ke rekan lain yang sedang sibuk tanpa bertanya kepadanya lebih dulu"
+    ],
+    "answerIndex": 1,
+    "explanation": "Kerja sama lintas unit dengan komunikasi jelas.",
+    "simpleExplanation": "Bilang kondisi kamu, tetap bantu yang paling penting, lalu atur jadwal.",
+    "scores": [
+      2,
+      5,
+      1,
+      1,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-j-pengumuman",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "jejaring-kerja",
+    "account": "tkp.bijak",
+    "question": "Anda mengetahui informasi penting yang belum disampaikan kepada tim lain. Anda…",
+    "options": [
+      "menyimpannya sampai ada yang bertanya",
+      "menyampaikannya hanya kepada rekan dekat yang Anda sukai, sementara yang lain tidak tahu",
+      "menyampaikannya kepada tim lain dengan jelas dan tepat waktu",
+      "menunggu atasan menyampaikannya lebih dulu",
+      "menulis di grup pribadi saja"
+    ],
+    "answerIndex": 2,
+    "explanation": "Berbagi informasi yang dibutuhkan tim.",
+    "simpleExplanation": "Informasi penting itu milik tim. Bagikan dengan jelas dan tepat waktu.",
+    "scores": [
+      2,
+      1,
+      5,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-j-konflik",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "jejaring-kerja",
+    "account": "tkp.bijak",
+    "question": "Dua rekan Anda berselisih dan proyek bersama jadi terganggu. Anda…",
+    "options": [
+      "memihak salah satu yang Anda anggap benar",
+      "menjauh agar tidak ikut terseret",
+      "langsung melaporkan keduanya ke atasan tanpa pernah mencoba menengahi perselisihan itu",
+      "mengajak keduanya bicara bersama dan mencari titik temu",
+      "menyuruh mereka menyelesaikan sendiri-sendiri"
+    ],
+    "answerIndex": 3,
+    "explanation": "Menengahi konflik dengan netral dan konstruktif.",
+    "simpleExplanation": "Duduk bareng, dengar dua-duanya, cari jalan tengah. Jangan memihak.",
+    "scores": [
+      1,
+      2,
+      3,
+      5,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-j-kerjasama",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "jejaring-kerja",
+    "account": "tkp.bijak",
+    "question": "Rapat tim memutuskan hal yang tidak Anda setujui sepenuhnya. Anda…",
+    "options": [
+      "menolak melaksanakan keputusan itu",
+      "mengerjakannya setengah hati",
+      "membicarakan ketidaksetujuan Anda di luar rapat kepada rekan",
+      "diam dan melakukan tanpa pernah menyampaikan pendapat",
+      "mendukung keputusan sambil menyampaikan catatan santun"
+    ],
+    "answerIndex": 4,
+    "explanation": "Loyal pada keputusan bersama sambil tetap menyampaikan masukan.",
+    "simpleExplanation": "Setuju atau tidak, keputusan bersama dijalankan. Boleh kasih catatan dengan sopan.",
+    "scores": [
+      1,
+      2,
+      2,
+      3,
+      5
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-j-umpan",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "jejaring-kerja",
+    "account": "tkp.bijak",
+    "question": "Rekan Anda memberikan kritik pedas pada hasil kerja Anda. Anda…",
+    "options": [
+      "menanggapi tenang dan memilah isi kritik yang berguna",
+      "membalas kritiknya dengan kritik serupa",
+      "mengabaikannya sepenuhnya",
+      "mengeluh ke rekan lain tentang sikapnya",
+      "menunda pekerjaan sendiri sampai suasana kantor membaik dan rekan itu lebih tenang"
+    ],
+    "answerIndex": 0,
+    "explanation": "Menerima masukan dengan terbuka.",
+    "simpleExplanation": "Ambil isi kritiknya, abaikan nadanya. Kritik yang baik bikin kerja lebih baik.",
+    "scores": [
+      5,
+      1,
+      2,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-s-bhinneka",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "sosial-budaya",
+    "account": "tkp.bijak",
+    "question": "Di grup percakapan kantor, seseorang menyebarkan candaan yang merendahkan suku tertentu. Anda…",
+    "options": [
+      "tertawa kecil agar suasana tidak canggung",
+      "menegur dengan sopan dan tidak ikut menyebarkannya",
+      "diam saja karena tidak ingin ribut di grup",
+      "ikut membalas dengan candaan serupa tentang suku lain",
+      "keluar dari grup tanpa berkomentar"
+    ],
+    "answerIndex": 1,
+    "explanation": "Menolak diskriminasi dan menjaga persatuan.",
+    "simpleExplanation": "Candaan yang merendahkan suku itu bukan lucu. Tegur dengan sopan dan jangan ikut.",
+    "scores": [
+      1,
+      5,
+      2,
+      1,
+      3
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-s-adat",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "sosial-budaya",
+    "account": "tkp.bijak",
+    "question": "Dalam acara adat setempat, ada tata krama yang berbeda dari kebiasaan Anda. Anda…",
+    "options": [
+      "mengikuti kebiasaan sendiri karena terbiasa begitu dan menganggap cara orang lain kurang tepat",
+      "menolak ikut karena merasa tidak nyaman",
+      "bertanya kepada tuan rumah dan mengikuti tata krama yang sopan",
+      "mengkritik tata krama itu di depan tamu lain",
+      "pura-pura ikut tanpa memahami maknanya"
+    ],
+    "answerIndex": 2,
+    "explanation": "Menghormati adat setempat dengan bertanya dan mengikuti.",
+    "simpleExplanation": "Tanya dulu, ikuti dengan sopan. Adat orang itu punya makna.",
+    "scores": [
+      2,
+      2,
+      5,
+      1,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-s-disabilitas",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "sosial-budaya",
+    "account": "tkp.bijak",
+    "question": "Seorang rekan difabel ingin ikut kegiatan luar kantor yang lokasinya sulit dijangkau. Anda…",
+    "options": [
+      "memberi tahu bahwa kegiatan itu tidak mungkin diikuti",
+      "menyuruhnya tidak ikut demi keamanannya tanpa bertanya",
+      "mengirim dokumentasi saja tanpa berusaha mengajaknya",
+      "mencari cara agar ia bisa ikut, misalnya pendampingan",
+      "mengajaknya tetapi tidak membantu persiapannya"
+    ],
+    "answerIndex": 3,
+    "explanation": "Inklusi: cari solusi, bukan membatasi.",
+    "simpleExplanation": "Jangan langsung bilang tidak bisa. Cari caranya bersama.",
+    "scores": [
+      2,
+      1,
+      3,
+      5,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-s-gender",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "sosial-budaya",
+    "account": "tkp.bijak",
+    "question": "Dalam rapat, peserta perempuan jarang diberi kesempatan bicara. Anda…",
+    "options": [
+      "membiarkannya karena rapat sudah berjalan",
+      "berbicara terus agar rapat cepat selesai",
+      "menegur peserta laki-laki di depan semua orang",
+      "menyimpulkan sendiri pendapat mereka tanpa bertanya",
+      "mengajak yang diam ikut bicara dan memberi giliran"
+    ],
+    "answerIndex": 4,
+    "explanation": "Kesetaraan kesempatan dalam diskusi.",
+    "simpleExplanation": "Semua orang berhak didengar. Undang yang diam untuk ikut bicara.",
+    "scores": [
+      2,
+      1,
+      2,
+      1,
+      5
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-s-lingkungan",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "sosial-budaya",
+    "account": "tkp.bijak",
+    "question": "Di lingkungan rumah, ada warga yang sering membuang sampah sembarangan. Anda…",
+    "options": [
+      "mengajak warga bicara dan mengusulkan jadwal bersama",
+      "ikut membuang sampah sembarangan juga agar tidak kelihatan berbeda dari warga lain",
+      "memotret dan memposting di media sosial agar malu",
+      "membiarkannya karena bukan tugas Anda",
+      "menegurnya dengan keras di depan warga lain"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mengajak warga lewat dialog dan kebersamaan.",
+    "simpleExplanation": "Ajak ngobrol dan usul solusi bersama. Ngasih malu cuma bikin marah.",
+    "scores": [
+      5,
+      1,
+      2,
+      2,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-tik-data",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "tik",
+    "account": "tkp.bijak",
+    "question": "Anda menerima berkas kerja yang berisi data pribadi dari luar instansi. Anda…",
+    "options": [
+      "menyimpannya di komputer pribadi agar mudah dicari",
+      "melindungi data, membatasi akses, dan lapor sesuai prosedur",
+      "mengirimkannya lewat pesan pribadi ke rekan",
+      "mengunggahnya ke layanan penyimpanan umum tanpa sandi agar rekan di rumah bisa mengaksesnya",
+      "menghapusnya saja tanpa memberi tahu siapa pun"
+    ],
+    "answerIndex": 1,
+    "explanation": "Perlindungan data pribadi sesuai prosedur.",
+    "simpleExplanation": "Data orang harus dijaga. Jangan dibagi lewat jalur tidak resmi.",
+    "scores": [
+      1,
+      5,
+      2,
+      1,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-tik-sandi",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "tik",
+    "account": "tkp.bijak",
+    "question": "Anda menerima pesan singkat yang meminta kode verifikasi akun untuk \"keperluan kantor\". Anda…",
+    "options": [
+      "memberikan kode agar cepat selesai",
+      "membalas dengan kode lama yang sudah tidak dipakai",
+      "tidak membagikan kode dan cek langsung lewat kontak resmi",
+      "mengabaikan pesan tanpa melapor",
+      "meminta orang itu mengirim kode lewat email pribadi karena lebih cepat daripada pesan singkat"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kode verifikasi itu rahasia; cek lewat jalur resmi.",
+    "simpleExplanation": "Kode itu seperti kunci rumah. Jangan dikasih ke siapa pun, apalagi lewat pesan.",
+    "scores": [
+      1,
+      2,
+      5,
+      3,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-tik-aplikasi",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "tik",
+    "account": "tkp.bijak",
+    "question": "Aplikasi kerja baru belum dipahami rekan-rekan dan pekerjaan jadi melambat. Anda…",
+    "options": [
+      "menunggu pelatihan resmi saja",
+      "meminta rekan belajar sendiri",
+      "kembali memakai cara lama tanpa memberi tahu tim bahwa perubahan aplikasi itu tidak dijalankan",
+      "membuat panduan singkat dan mengadakan sesi belajar bersama",
+      "menuliskan keluhan di grup tanpa solusi"
+    ],
+    "answerIndex": 3,
+    "explanation": "Berbagi kemampuan teknologi untuk kerja tim.",
+    "simpleExplanation": "Bikin panduan singkat dan ajarin bareng. Itu lebih cepat daripada menunggu.",
+    "scores": [
+      2,
+      1,
+      2,
+      5,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-tik-cadangan",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "tik",
+    "account": "tkp.bijak",
+    "question": "Komputer kantor sering macet dan Anda khawatir data pekerjaan hilang. Anda…",
+    "options": [
+      "membiarkan saja sampai benar-benar rusak",
+      "menyimpan semua data di flashdisk pribadi",
+      "menunggu bagian TI datang sendiri",
+      "mematikan dan menghidupkan komputer setiap jam agar tidak macet, tanpa menyimpan pekerjaan dahulu",
+      "membuat cadangan rutin dan lapor kerusakan ke TI"
+    ],
+    "answerIndex": 4,
+    "explanation": "Pencadangan dan pelaporan kerusakan sesuai prosedur.",
+    "simpleExplanation": "Cadangkan rutin dan laporkan kalau ada masalah. Jangan tunggu sampai hilang.",
+    "scores": [
+      1,
+      2,
+      2,
+      1,
+      5
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-tik-medsos",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "tik",
+    "account": "tkp.bijak",
+    "question": "Anda hendak mengunggah foto kegiatan kantor yang juga memperlihatkan dokumen internal. Anda…",
+    "options": [
+      "tidak mengunggah foto itu dan mematuhi kebijakan kantor",
+      "mengunggahnya karena fotonya bagus",
+      "mengunggahnya setelah menutup sebagian dokumen saja, dengan harapan bagian yang tersisa tidak terbaca",
+      "bertanya ke teman apakah boleh diunggah",
+      "menyimpannya saja tanpa mengunggah apa pun"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kehati-hatian membagikan informasi internal di media sosial.",
+    "simpleExplanation": "Dokumen kantor bukan konten. Kalau ragu, jangan unggah.",
+    "scores": [
+      5,
+      1,
+      3,
+      2,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-ar-ujaran",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "anti-radikalisme",
+    "account": "tkp.bijak",
+    "question": "Di grup kenalan, seseorang menyebarkan ujaran kebencian terhadap kelompok tertentu. Anda…",
+    "options": [
+      "ikut menyebarkannya ke grup lain karena semua orang di grup itu juga melakukannya",
+      "menegur sopan, menolak menyebarkan, dan lapor bila perlu",
+      "membiarkannya karena itu bukan urusan Anda",
+      "membalas dengan kebencian serupa",
+      "keluar dari grup tanpa berkata apa-apa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Menolak ujaran kebencian dan melawannya secara bijak.",
+    "simpleExplanation": "Benci itu bukan jawaban. Tegur, jangan ikut, dan laporkan kalau berbahaya.",
+    "scores": [
+      1,
+      5,
+      2,
+      1,
+      3
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-ar-tokoh",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "anti-radikalisme",
+    "account": "tkp.bijak",
+    "question": "Seorang tokoh di lingkungan Anda menyerukan hal yang mengarah pada kekerasan terhadap kelompok lain. Anda…",
+    "options": [
+      "ikut berdiskusi dulu untuk memahami alasannya",
+      "diam karena tokoh itu dihormati warga",
+      "menolak seruan itu dan melapor ke pihak berwenang",
+      "menyebarkan seruan itu ke grup lain dan media sosial agar pembahasannya ramai dan mendapat perhatian",
+      "menulis komentar pedas tanpa melapor"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kekerasan tidak dapat dibenarkan; lapor ke jalur resmi.",
+    "simpleExplanation": "Kalau seruannya mengarah ke kekerasan, itu bahaya. Jangan ikut dan laporkan.",
+    "scores": [
+      2,
+      1,
+      5,
+      1,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-ar-nkri",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "anti-radikalisme",
+    "account": "tkp.bijak",
+    "question": "Anda diminta menandatangani petisi yang isinya bertentangan dengan Pancasila. Anda…",
+    "options": [
+      "menandatangani karena teman-teman sudah ikut",
+      "menandatangani lalu meminta penghapusan nanti",
+      "menolak tanpa memberi penjelasan sama sekali",
+      "menolak dengan sopan dan menjelaskan alasan Anda",
+      "menyarankan petisi itu diperbaiki isinya tanpa menolak"
+    ],
+    "answerIndex": 3,
+    "explanation": "Menjaga ideologi dengan sikap jelas dan santun.",
+    "simpleExplanation": "Tolak dengan sopan, tegas pada dasar negara. Jangan ikut meski teman ikut.",
+    "scores": [
+      1,
+      2,
+      3,
+      5,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-ar-toleransi",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "anti-radikalisme",
+    "account": "tkp.bijak",
+    "question": "Rekan Anda sering bercanda tentang kelompok agama tertentu dengan nada menghina. Anda…",
+    "options": [
+      "tertawa agar tidak merusak suasana",
+      "menjauh tanpa mengatakan apa pun",
+      "ikut membalas dengan candaan serupa",
+      "meminta atasan menegurnya di depan semua orang",
+      "menegur sopan bahwa candaan itu menyakiti"
+    ],
+    "answerIndex": 4,
+    "explanation": "Toleransi dan menghormati keyakinan.",
+    "simpleExplanation": "Candaan yang menghina keyakinan orang tidak lucu. Tegur dengan baik, dan tegas pada hinaan.",
+    "scores": [
+      1,
+      2,
+      1,
+      2,
+      5
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-ar-literasi",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "anti-radikalisme",
+    "account": "tkp.bijak",
+    "question": "Anda menemukan kabar bohong yang memicu kebencian antar-golongan di grup kantor. Anda…",
+    "options": [
+      "mengingatkan bahwa kabar itu belum tentu benar",
+      "meneruskannya agar semua tahu",
+      "menanggapinya dengan kemarahan di grup",
+      "menghapus pesan itu tanpa penjelasan",
+      "diam saja karena menganggap itu bukan urusan kantor selama tidak menyangkut pekerjaan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Literasi digital untuk melawan hoaks dan kebencian.",
+    "simpleExplanation": "Cek dulu sumbernya sebelum percaya atau meneruskan. Itu cara melawan hoaks.",
+    "scores": [
+      5,
+      1,
+      2,
+      3,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-pel-antre",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "pelayanan-publik",
+    "account": "tkp.bijak",
+    "question": "Antrean layanan sangat panjang dan beberapa warga mulai marah. Anda…",
+    "options": [
+      "menutup loket dan pergi sebentar",
+      "menenangkan dengan informasi jelas dan membantu yang mendesak",
+      "memarahi warga yang paling vokal",
+      "membiarkan mereka berdebat sendiri sampai antrean selesai, tanpa mencoba menenangkan",
+      "meminta warga datang lagi besok"
+    ],
+    "answerIndex": 1,
+    "explanation": "Mengelola antrean dengan komunikasi dan prioritas.",
+    "simpleExplanation": "Jelaskan, tenangkan, dan bantu yang paling butuh dulu. Orang marah biasanya ingin tahu kapan giliran mereka.",
+    "scores": [
+      1,
+      5,
+      1,
+      2,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-pel-cacat",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "pelayanan-publik",
+    "account": "tkp.bijak",
+    "question": "Formulir layanan ditolak karena ada kesalahan kecil yang sebenarnya bisa dibetulkan di tempat. Anda…",
+    "options": [
+      "menolak formulir itu tanpa penjelasan",
+      "meminta pemohon kembali lain hari",
+      "menunjukkan kesalahannya dan membantu memperbaikinya",
+      "membetulkan sendiri formulirnya tanpa memberi tahu pemohon apa yang sudah diubah",
+      "menyuruh pemohon membaca aturan sendiri"
+    ],
+    "answerIndex": 2,
+    "explanation": "Layanan yang membantu tanpa melanggar aturan.",
+    "simpleExplanation": "Kalau salahnya kecil dan bisa dibetulkan, bantu betulkan. Jangan bikin orang bolak-balik.",
+    "scores": [
+      2,
+      2,
+      5,
+      3,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-pel-jam",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "pelayanan-publik",
+    "account": "tkp.bijak",
+    "question": "Pemohon datang di luar jam layanan dengan alasan yang mendesak. Anda…",
+    "options": [
+      "melayani diam-diam tanpa mencatat",
+      "menyuruhnya pergi tanpa penjelasan",
+      "menyuruhnya kembali besok apa pun alasannya",
+      "menjelaskan jam layanan dan mencari jalan sah bila mendesak",
+      "meminta pemohon membayar lebih agar dilayani lebih cepat dari antrean yang sudah menunggu"
+    ],
+    "answerIndex": 3,
+    "explanation": "Kebijakan jam layanan dijalankan dengan jalan sah dan transparan.",
+    "simpleExplanation": "Aturan jam harus jelas. Tapi kalau mendesak, cari jalan yang sah dan tetap sopan.",
+    "scores": [
+      2,
+      1,
+      2,
+      5,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp-pel-bahasa",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "pelayanan-publik",
+    "account": "tkp.bijak",
+    "question": "Seorang warga asing kesulitan memahami prosedur layanan dalam bahasa Indonesia. Anda…",
+    "options": [
+      "menyuruhnya pulang dan belajar bahasa dulu",
+      "menjelaskan dengan cepat berulang kali tanpa mengubah cara",
+      "meminta orang lain menangani tanpa penjelasan",
+      "menolaknya karena merepotkan",
+      "mencari cara komunikasi yang dipahami, misalnya tulisan"
+    ],
+    "answerIndex": 4,
+    "explanation": "Layanan yang bisa diakses semua orang.",
+    "simpleExplanation": "Coba cara lain bicaranya: tulis, gambar, atau cari bantuan. Jangan menyerah.",
+    "scores": [
+      1,
+      2,
+      2,
+      1,
+      5
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  }
+]

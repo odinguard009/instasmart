@@ -42,7 +42,7 @@ export const TRYOUT_CONFIG = {
     },
     toefl: {
       label: 'TOEFL ITP (latihan)',
-      description: '30 soal acak dari bank Structure, Reading, dan Listening (Listening disajikan sebagai teks, tanpa audio). Belum meniru proporsi ETS; Written Expression belum ada. Hasilnya jumlah benar, bukan skor ETS.',
+      description: '30 soal acak dari bank Structure, Reading, dan Listening (Listening disajikan sebagai teks, tanpa audio). Belum meniru proporsi ETS; Written Expression baru 14 soal pilih bagian salah. Hasilnya jumlah benar, bukan skor ETS.',
       counts: { toefl: 30 },
       timerMinutes: 115,
     },

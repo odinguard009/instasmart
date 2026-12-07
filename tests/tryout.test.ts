@@ -120,3 +120,46 @@ describe('generator TIU', () => {
     }
   });
 });
+
+describe('bank soal terkurasi', () => {
+  const curated = library.cards.filter(
+    (c): c is Extract<typeof c, { type: 'quiz' }> => c.type === 'quiz' && Boolean(c.simpleExplanation),
+  );
+  const bySection = (sec: 'twk' | 'tkp' | 'skb') =>
+    curated.filter((c) => (sec === 'skb' ? skbTopicIds.has(c.topicId) : c.topicId === sec));
+
+  it.each(['gabungan', 'skd'] as const)('mode %s tidak memakai soal cadangan di 20 seed berbeda', (mode) => {
+    for (let i = 0; i < 20; i++) {
+      const qs = buildTryout(source, mode, createRng(`bank-${mode}-${i}`));
+      const tanpaSederhana = qs.filter((q) => !q.generated && !q.simple);
+      expect(tanpaSederhana.map((q) => q.id)).toEqual([]);
+    }
+  });
+
+  it('mode skb: soal cadangan hanya menutup selisih bank terkurasi, tidak lebih', () => {
+    const selisih = Math.max(0, TRYOUT_CONFIG.modes.skb.counts.skb - bySection('skb').length);
+    const qs = buildTryout(source, 'skb', createRng('bank-skb'));
+    expect(qs.filter((q) => !q.simple).length).toBeLessThanOrEqual(selisih + 5);
+  });
+
+  it('bank terkurasi cukup untuk kebutuhan mode gabungan dan skd per bagian', () => {
+    for (const mode of ['gabungan', 'skd'] as const) {
+      const { counts } = TRYOUT_CONFIG.modes[mode];
+      expect(bySection('twk').length).toBeGreaterThanOrEqual(counts.twk ?? 0);
+      expect(bySection('tkp').length).toBeGreaterThanOrEqual(counts.tkp ?? 0);
+      expect(bySection('skb').length).toBeGreaterThanOrEqual('skb' in counts ? counts.skb : 0);
+    }
+  });
+
+  it('kunci tidak bocor lewat panjang opsi: kunci terpanjang tunggal di bawah 45% per bagian', () => {
+    for (const sec of ['twk', 'tkp', 'skb'] as const) {
+      const cards = bySection(sec);
+      const bocor = cards.filter((c) => {
+        const len = c.options.map((o) => o.length);
+        const max = Math.max(...len);
+        return len[c.answerIndex] === max && len.filter((l) => l === max).length === 1;
+      }).length;
+      expect(bocor / cards.length, `bagian ${sec}`).toBeLessThan(0.45);
+    }
+  });
+});

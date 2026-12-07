@@ -17,10 +17,10 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Cek di ponsel fisik:** inset area aman atas (`pt-safe`) dan gestur geser story baru dites di Chromium dengan emulasi sentuh, belum di perangkat Android sungguhan.
 - **Tes komponen terperinci di peramban.** `npm run smoke` sudah jalan di CI sebelum deploy, tetapi hanya cek kasar (error konsol, beberapa teks, screenshot).
 
-- **Perpanjang pengecoh soal Tryout baru.** Pada 88 soal SKB, 35 soal TWK, dan 30 soal TKP bank terkurasi, kunci cenderung pilihan terpanjang (lihat keputusan 68).
+- **Periksa ulang bocoran panjang opsi** bila bank diperbesar (tes `bank soal terkurasi` menjaga batas 45% per bagian).
 - **Perbarui materi pokok SKB begitu MA menerbitkannya** (SKB CAT 30 Maret - 6 April 2027). Sekarang dipakai daftar 2024. Tambah juga: soal TIU figural, psikotes, potensi akademik tertulis, dan membaca kitab kuning (calon hakim agama) belum ada.
 - **Teks resmi PermenPANRB 18/2026, KepmenPANRB 674/2026, dan UU Perampasan Aset** belum dibaca langsung (hanya ringkasan media).
-- **Bank Tryout masih kecil** (88 SKB, 35 TWK, 30 TKP, TIU generator). Mode SKD-saja dan SKB-saja mengambil soal cadangan tanpa penjelasan bahasa bayi bila bank kurang.
+- **Bank Tryout masih kecil** (94 SKB, 35 TWK, 42 TKP, TIU generator). Mode SKB-saja (100 soal) masih kurang beberapa soal terkurasi dan memakai soal cadangan tanpa penjelasan bahasa bayi. 88 soal SKB belum punya kutipan verbatim dan masih ditandai belum diverifikasi. Materi pokok SKB 2026, teks resmi PermenPANRB 18/2026 dan KepmenPANRB 674/2026 belum dapat dibaca langsung; psikotes, potensi akademik, kitab kuning, dan TIU figural belum ada.
 
 ## Fase lanjutan
 

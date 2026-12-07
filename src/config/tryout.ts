@@ -42,7 +42,7 @@ export const TRYOUT_CONFIG = {
   /** Timer hanya simulasi ujian: opsional, mati secara bawaan, tidak pernah menghentikan ujian. */
   timerMinutes: 100,
   /** Kartu yang menandai dirinya sebagai peraturan lama dibuang dari Tryout. */
-  excludedWording: /versi lama|kuhap 1981|uu 8\/1981|sudah dicabut/i,
+  excludedWording: /versi lama|sudah dicabut/i,
   /** Kelompok topik yang menjadi bahan SKB. */
   skbGroup: 'hukum',
 } as const;

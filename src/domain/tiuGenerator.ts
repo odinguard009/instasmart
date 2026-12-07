@@ -182,6 +182,13 @@ const GROUPS: readonly (readonly [string, string, string])[] = [
   ['apel', 'buah', 'makanan sehat'],
 ];
 
+/** Premis 1 pada varian "tidak ada" harus benar di dunia nyata: X dan Z saling lepas, Y termasuk Z. */
+const DISJOINT_GROUPS: readonly (readonly [string, string, string])[] = [
+  ['batu', 'kucing', 'hewan'],
+  ['besi', 'mawar', 'tumbuhan'],
+  ['meja', 'apel', 'buah'],
+];
+
 function silogisme(rng: Rng): GeneratedQuestion {
   const [x, y, z] = pick(GROUPS, rng);
   const variant = int(rng, 0, 2);
@@ -203,12 +210,13 @@ function silogisme(rng: Rng): GeneratedQuestion {
       simple: `Semua ${x} masuk ke kelompok ${y}. Si Q tidak masuk kelompok ${y}. Berarti Q pasti bukan ${x}, karena kalau ${x}, ia pasti masuk ${y}.`,
     };
   }
+  const [dx, dy, dz] = pick(DISJOINT_GROUPS, rng);
   return {
-    question: `Premis 1: Tidak ada ${x} yang menjadi ${z}. Premis 2: Semua ${y} adalah ${z}. Kesimpulan yang pasti benar adalah …`,
-    correct: `Tidak ada ${y} yang merupakan ${x}.`,
-    wrongs: [`Semua ${y} adalah ${x}.`, `Sebagian ${x} adalah ${y}.`, `Semua ${x} adalah ${y}.`],
-    explanation: `${x} tidak pernah menjadi ${z}, sedangkan semua ${y} adalah ${z}. Maka ${y} tidak mungkin merupakan ${x}.`,
-    simple: `${x} dan ${z} tidak pernah bertemu. Semua ${y} tinggal di wilayah ${z}. Jadi ${y} juga tidak pernah bertemu ${x}. Tidak ada ${y} yang jadi ${x}.`,
+    question: `Premis 1: Tidak ada ${dx} yang menjadi ${dz}. Premis 2: Semua ${dy} adalah ${dz}. Kesimpulan yang pasti benar adalah …`,
+    correct: `Tidak ada ${dy} yang merupakan ${dx}.`,
+    wrongs: [`Semua ${dy} adalah ${dx}.`, `Sebagian ${dx} adalah ${dy}.`, `Semua ${dx} adalah ${dy}.`],
+    explanation: `${dx} tidak pernah menjadi ${dz}, sedangkan semua ${dy} adalah ${dz}. Maka ${dy} tidak mungkin merupakan ${dx}.`,
+    simple: `${dx} dan ${dz} tidak pernah bertemu. Semua ${dy} tinggal di wilayah ${dz}. Jadi ${dy} juga tidak pernah bertemu ${dx}. Tidak ada ${dy} yang jadi ${dx}.`,
   };
 }
 

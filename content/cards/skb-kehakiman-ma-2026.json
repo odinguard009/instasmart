@@ -8,7 +8,7 @@
     "question": "Menurut Pasal 24 ayat (1) UUD 1945, kekuasaan kehakiman adalah kekuasaan yang…",
     "options": [
       "merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan",
-      "tunduk pada arahan Presiden dalam menyelenggarakan peradilan sehari-hari",
+      "tunduk pada arahan Presiden dan DPR dalam menyelenggarakan peradilan sehari-hari demi keselarasan pemerintahan",
       "dijalankan bersama oleh DPR dan Presiden untuk menegakkan undang-undang",
       "dibatasi pada perkara pidana yang diajukan oleh jaksa penuntut umum"
     ],
@@ -177,7 +177,7 @@
     "options": [
       "perkara kecil boleh diputus tanpa memeriksa bukti sama sekali",
       "hakim bebas memangkas hak para pihak untuk didengar demi waktu",
-      "biaya perkara ditanggung penuh oleh pihak yang mengajukan perkara",
+      "biaya perkara ditanggung penuh oleh pihak yang mengajukan perkara, tanpa keringanan bagi yang tidak mampu",
       "perkara diperiksa tanpa acara berbelit, selesai tidak berlarut-larut, dan biayanya terjangkau"
     ],
     "answerIndex": 3,
@@ -226,7 +226,7 @@
       "dibacakan penuntut umum dalam surat dakwaan",
       "menyatakan kesalahannya dan telah memperoleh kekuatan hukum tetap",
       "dijatuhkan pada tingkat pertama dalam sidang terbuka",
-      "didasarkan pada dua alat bukti yang dikumpulkan penyidik"
+      "didasarkan pada dua alat bukti yang telah dikumpulkan penyidik sebelum perkara dilimpahkan"
     ],
     "answerIndex": 1,
     "explanation": "Pasal 8 ayat (1) UU 48/2009 (asas praduga tak bersalah): tidak bersalah sampai ada putusan yang menyatakan kesalahannya dan telah berkekuatan hukum tetap.",
@@ -325,11 +325,11 @@
       "boleh, dan putusannya dieksekusi langsung oleh arbiter tanpa pengadilan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 58-60 UU 48/2009: upaya penyelesaian di luar pengadilan melalui arbitrase tetap diperbolehkan; putusan arbitrase bersifat final dan mengikat; pelaksanaannya atas perintah ketua pengadilan negeri.",
+    "explanation": "Pasal 58-59 UU 48/2009: upaya penyelesaian di luar pengadilan melalui arbitrase tetap diperbolehkan; putusan arbitrase bersifat final dan mengikat; pelaksanaannya atas perintah ketua pengadilan negeri.",
     "simpleExplanation": "Arbiter itu hakim swasta yang dipilih para pihak. Putusannya sudah final. Kalau yang kalah membandel, baru minta bantuan ketua PN untuk \"memaksa\".",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 58-60"
+      "reference": "Pasal 58-59"
     },
     "needsVerification": true,
     "status": "draft",
@@ -344,7 +344,7 @@
     "question": "Campur tangan pihak luar dalam urusan peradilan dilarang, kecuali dalam hal yang disebut dalam…",
     "options": [
       "Peraturan Presiden tentang pengawasan peradilan",
-      "Peraturan Mahkamah Agung tentang administrasi perkara",
+      "Peraturan Mahkamah Agung tentang administrasi perkara, yang mengikat seluruh pengadilan",
       "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
       "Kitab Undang-Undang Hukum Acara yang berlaku"
     ],
@@ -368,7 +368,7 @@
     "question": "Permohonan kasasi diajukan kepada Mahkamah Agung dalam tenggang waktu…",
     "options": [
       "7 hari sesudah putusan diucapkan oleh majelis hakim",
-      "30 hari sesudah putusan memperoleh kekuatan hukum tetap",
+      "30 hari sesudah putusan memperoleh kekuatan hukum tetap diberitahukan kepada para pihak",
       "180 hari sesudah putusan banding diterima para pihak",
       "14 hari sesudah putusan atau penetapan pengadilan diberitahukan kepada pemohon"
     ],
@@ -417,7 +417,7 @@
     "options": [
       "14 hari sejak putusan kasasi diucapkan",
       "180 hari sejak surat bukti baru itu ditemukan, pada hari ditemukannya",
-      "30 hari sejak putusan berkekuatan hukum tetap",
+      "30 hari sejak putusan berkekuatan hukum tetap dan diterima oleh pemohon",
       "1 tahun sejak surat bukti baru dibuat"
     ],
     "answerIndex": 1,
@@ -439,7 +439,7 @@
     "account": "konstitusi.kece",
     "question": "Menurut UU Mahkamah Agung, permohonan peninjauan kembali dalam perkara perdata…",
     "options": [
-      "dapat diajukan berulang kali selama ada bukti baru",
+      "dapat diajukan berulang kali selama ada bukti baru yang ditemukan oleh pemohon sendiri",
       "otomatis menunda eksekusi sampai MA memutus",
       "hanya dapat diajukan satu kali dan tidak menangguhkan pelaksanaan putusan",
       "harus diajukan lewat Mahkamah Konstitusi"
@@ -485,7 +485,7 @@
     "topicId": "htn",
     "subTopicId": "kekuasaan-kehakiman",
     "account": "konstitusi.kece",
-    "question": "Jumlah hakim agung pada Mahkamah Agung menurut UU 3/2009 paling banyak…",
+    "question": "Jumlah hakim agung pada Mahkamah Agung menurut UU 5/2004 (perubahan UU MA) paling banyak…",
     "options": [
       "60 orang",
       "30 orang",
@@ -493,11 +493,11 @@
       "100 orang"
     ],
     "answerIndex": 0,
-    "explanation": "UU 3/2009 (perubahan kedua UU MA): hakim agung paling banyak 60 orang.",
-    "simpleExplanation": "Angka plafon hakim agung = 60. Ingat \"enam puluh\", seperti usia pensiun orang tua.",
+    "explanation": "Pasal 4 ayat (3) UU 14/1985 sebagaimana diubah UU 5/2004: jumlah hakim agung paling banyak 60 (enam puluh) orang (sumber: peraturan.bpk.go.id, UU 5/2004).",
+    "simpleExplanation": "Batas atas jumlah hakim agung = 60 orang, jadi MA tidak boleh punya lebih dari itu.",
     "source": {
       "title": "UU No. 14 Tahun 1985 tentang Mahkamah Agung (jo. UU 5/2004 dan UU 3/2009)",
-      "reference": "Pasal 4 ayat (4) UU 14/1985 sebagaimana diubah UU 3/2009"
+      "reference": "Pasal 4 ayat (3) UU 14/1985 sebagaimana diubah UU 5/2004"
     },
     "needsVerification": true,
     "status": "draft",
@@ -535,14 +535,14 @@
     "account": "konstitusi.kece",
     "question": "Menurut UU Grasi (UU 22/2002 jo. UU 5/2010), grasi dapat diajukan terhadap putusan pemidanaan berupa…",
     "options": [
-      "pidana denda dan pidana penjara berapa pun lamanya",
+      "pidana denda dan pidana penjara berapa pun lamanya, asalkan terpidana sudah menjalani sebagian hukuman",
       "hanya pidana mati",
       "pidana mati, pidana penjara seumur hidup, atau pidana penjara paling rendah 2 tahun",
       "pidana penjara paling rendah 6 bulan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 2 ayat (2) UU 22/2002 sebagaimana diubah UU 5/2010. Grasi diajukan dalam 1 tahun sejak putusan berkekuatan hukum tetap dan diputus Presiden dengan memperhatikan pertimbangan tertulis Mahkamah Agung.",
-    "simpleExplanation": "Grasi itu \"ampunan dari Presiden\", tapi bukan untuk hukuman ringan. Syaratnya berat: mati, seumur hidup, atau penjara minimal 2 tahun.",
+    "explanation": "Pasal 2 ayat (2) UU 22/2002 sebagaimana diubah UU 5/2010. Batas waktu 1 tahun dalam Pasal 7 ayat (2) UU 5/2010 sudah dibatalkan Putusan MK 107/PUU-XIII/2015, sehingga permohonan grasi tidak lagi dibatasi waktu. Grasi diputus Presiden dengan memperhatikan pertimbangan Mahkamah Agung.",
+    "simpleExplanation": "Grasi itu \"ampunan dari Presiden\", tapi bukan untuk hukuman ringan. Syaratnya berat: mati, seumur hidup, atau penjara minimal 2 tahun. Dulu ada batas 1 tahun untuk mengajukan, tapi batas itu sudah dibatalkan MK.",
     "source": {
       "title": "UU No. 22 Tahun 2002 tentang Grasi jo. UU No. 5 Tahun 2010",
       "reference": "Pasal 2 ayat (2)"
@@ -607,7 +607,7 @@
     "account": "ktun.final",
     "question": "Pengadilan Tata Usaha Negara bertugas memeriksa, memutus, dan menyelesaikan sengketa…",
     "options": [
-      "perdata antara dua orang mengenai utang piutang yang jatuh tempo",
+      "perdata antara dua orang mengenai utang piutang yang jatuh tempo atau ganti rugi kontrak biasa",
       "tata usaha negara antara orang atau badan hukum perdata dengan badan atau pejabat TUN akibat dikeluarkannya keputusan TUN",
       "pidana jabatan yang dilakukan oleh pejabat negara tingkat pusat",
       "kewenangan antar lembaga negara yang kewenangannya diberikan UUD"
@@ -631,7 +631,7 @@
     "account": "ktun.final",
     "question": "Gugatan terhadap keputusan TUN dapat diajukan dalam tenggang waktu…",
     "options": [
-      "14 hari sejak keputusan ditandatangani pejabat",
+      "14 hari sejak keputusan ditandatangani oleh pejabat yang berwenang menerbitkannya",
       "30 hari sejak gugatan didaftarkan",
       "90 hari sejak diterimanya atau diumumkannya keputusan badan atau pejabat TUN",
       "180 hari sejak pejabat dilantik"
@@ -657,7 +657,7 @@
     "options": [
       "mempunyai satu kreditor dan utangnya melebihi seluruh hartanya",
       "tidak membayar pajak dalam dua tahun pajak berturut-turut",
-      "sedang dalam proses pidana karena penipuan terhadap kreditornya",
+      "sedang dalam proses pidana karena penipuan terhadap kreditornya dan telah ditahan oleh penyidik",
       "mempunyai dua atau lebih kreditor dan tidak membayar lunas sedikitnya satu utang yang telah jatuh waktu dan dapat ditagih"
     ],
     "answerIndex": 3,
@@ -680,7 +680,7 @@
     "question": "Pengadilan Hubungan Industrial berwenang memeriksa dan memutus perselisihan…",
     "options": [
       "hak, kepentingan, pemutusan hubungan kerja, dan antar serikat pekerja dalam satu perusahaan",
-      "pajak, kepabeanan, cukai, dan retribusi daerah di tingkat pertama",
+      "pajak, kepabeanan, cukai, dan retribusi daerah di tingkat pertama serta kasasi",
       "pidana ketenagakerjaan dan pelanggaran lalu lintas pengangkutan",
       "jual beli tanah, sewa menyewa, dan utang piutang antar perusahaan"
     ],
@@ -706,7 +706,7 @@
       "banding ke pengadilan tinggi lalu kasasi",
       "kasasi langsung ke Mahkamah Agung, tanpa banding",
       "peninjauan kembali saja tanpa kasasi",
-      "tidak ada upaya hukum karena putusannya final"
+      "tidak ada upaya hukum apa pun karena putusannya langsung berkekuatan hukum tetap dan final"
     ],
     "answerIndex": 1,
     "explanation": "UU 2/2004: perselisihan hak dan PHK putusan PHI dapat dikasasi; perselisihan kepentingan dan antar serikat pekerja bersifat final di tingkat PHI.",
@@ -727,13 +727,13 @@
     "account": "ham.harian",
     "question": "Pengadilan HAM menurut UU 26/2000 berwenang memeriksa perkara pelanggaran HAM yang berat, yaitu…",
     "options": [
-      "pembunuhan biasa dan penganiayaan berat",
+      "pembunuhan biasa dan penganiayaan berat yang dilakukan oleh pelaku biasa",
       "korupsi dan pencucian uang",
       "kejahatan genosida dan kejahatan terhadap kemanusiaan",
       "kejahatan perang dan agresi saja"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 7 UU 26/2000: pelanggaran HAM yang berat meliputi kejahatan genosida dan kejahatan terhadap kemanusiaan. Penyelidik adalah Komnas HAM; penyidik dan penuntut adalah Jaksa Agung.",
+    "explanation": "Pasal 7 UU 26/2000: pelanggaran HAM yang berat meliputi kejahatan genosida dan kejahatan terhadap kemanusiaan. Catatan: Pasal 8, 9, dan 36-40 UU 26/2000 dicabut UU 1/2023 (rumusan dan ancaman pidananya dipindah ke KUHP Nasional), sedangkan Pasal 7 tetap (lihat content/sources/kuhp-2023-pencabutan.md).",
     "simpleExplanation": "Pengadilan HAM hanya untuk kejahatan yang sangat besar terhadap kelompok manusia: genosida (membasmi suatu kelompok) dan kejahatan terhadap kemanusiaan.",
     "source": {
       "title": "UU No. 26 Tahun 2000 tentang Pengadilan HAM",
@@ -749,19 +749,44 @@
     "topicId": "pidana-khusus",
     "subTopicId": "korupsi",
     "account": "anti.rasuah",
-    "question": "Susunan majelis hakim perkara korupsi pada Pengadilan Tipikor menurut UU 46/2009 terdiri dari…",
+    "question": "Majelis hakim yang memeriksa perkara korupsi pada Pengadilan Tipikor menurut UU 46/2009 berjumlah ganjil, paling sedikit … dan paling banyak …",
     "options": [
-      "hakim karier saja tanpa hakim ad hoc",
-      "hakim ad hoc saja tanpa hakim karier",
-      "hakim karier lebih banyak daripada hakim ad hoc",
-      "hakim karier dan hakim ad hoc, dengan hakim ad hoc lebih banyak"
+      "1 orang dan 3 orang, seluruhnya hakim karier",
+      "5 orang dan 9 orang, seluruhnya hakim ad hoc",
+      "3 orang dan 7 orang, terdiri dari hakim karier saja",
+      "3 orang dan 5 orang, terdiri dari hakim karier dan hakim ad hoc"
     ],
     "answerIndex": 3,
-    "explanation": "UU 46/2009 tentang Pengadilan Tindak Pidana Korupsi: Pengadilan Tipikor berada di lingkungan peradilan umum; majelis terdiri atas hakim karier dan hakim ad hoc. Jumlah dan komposisi tepatnya perlu dicek di Pasal 26.",
-    "simpleExplanation": "Di pengadilan korupsi, hakimnya campuran: hakim \"profesional tetap\" (karier) dan hakim \"tamu ahli\" (ad hoc). Tamu ahlinya lebih banyak.",
+    "explanation": "Pasal 26 ayat (1)-(2) UU 46/2009: majelis ganjil sekurang-kurangnya 3 dan sebanyak-banyaknya 5 hakim, terdiri dari Hakim Karier dan Hakim ad hoc; komposisi 3:2 (untuk 5 hakim) atau 2:1 (untuk 3 hakim). Teks ada di content/sources/uu-46-2009-pengadilan-tipikor.md.",
+    "simpleExplanation": "Majelis hakim korupsi selalu ganjil: 3 atau 5 orang. Campurannya hakim karier (hakim tetap) dan hakim ad hoc (hakim tamu ahli). Kalau 5 hakim, perbandingannya 3 lawan 2; kalau 3 hakim, 2 lawan 1.",
     "source": {
       "title": "UU No. 46 Tahun 2009 tentang Pengadilan Tindak Pidana Korupsi",
-      "reference": "Ketentuan susunan majelis (Pasal 26)"
+      "reference": "Pasal 26 ayat (1)-(2)",
+      "url": "https://id.wikisource.org/wiki/Halaman:UU_Nomor_46_Tahun_2009.pdf/11",
+      "quote": "Dalam memeriksa, mengadili, dan memutus perkara tindak pidana korupsi dilakukan dengan majelis hakim berjumlah ganjil sekurang-kurangnya 3 (tiga) orang hakim dan sebanyak-banyaknya 5 (lima) orang hakim, terdiri dari Hakim Karier dan Hakim ad hoc."
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "skb-tipikor-wewenang",
+    "type": "quiz",
+    "topicId": "pidana-khusus",
+    "subTopicId": "korupsi",
+    "account": "anti.rasuah",
+    "question": "Pengadilan Tipikor menurut Pasal 6 UU 46/2009 berwenang memeriksa perkara tindak pidana korupsi, tindak pidana pencucian uang…",
+    "options": [
+      "yang tindak pidana asalnya adalah korupsi, dan tindak pidana lain yang tegas ditentukan UU lain sebagai korupsi",
+      "dari tindak pidana asal apa pun, termasuk narkotika dan perdagangan orang, tanpa batasan jenis kejahatan tertentu",
+      "yang dilakukan oleh penyelenggara negara saja",
+      "yang nilainya di atas satu miliar rupiah saja"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pasal 6 UU 46/2009: tindak pidana korupsi; TPPU yang tindak pidana asalnya korupsi; dan/atau tindak pidana yang secara tegas dalam undang-undang lain ditentukan sebagai tindak pidana korupsi. Pasal 5: satu-satunya pengadilan yang berwenang memeriksa perkara korupsi.",
+    "simpleExplanation": "Pengadilan Tipikor bukan hanya untuk korupsi biasa. Kalau ada pencucian uang dari hasil korupsi, ia juga yang mengadili. Pencucian uang dari narkotika bukan di sini.",
+    "source": {
+      "title": "UU No. 46 Tahun 2009 tentang Pengadilan Tindak Pidana Korupsi",
+      "reference": "Pasal 5 dan Pasal 6"
     },
     "needsVerification": true,
     "status": "draft",
@@ -775,12 +800,12 @@
     "account": "anti.rasuah",
     "question": "Pengadilan Perikanan menurut UU 31/2004 jo. UU 45/2009 berada di lingkungan…",
     "options": [
-      "peradilan umum, dan memeriksa perkara tindak pidana di bidang perikanan",
       "peradilan militer, khusus untuk nelayan prajurit",
+      "peradilan umum, dan memeriksa perkara tindak pidana di bidang perikanan",
       "peradilan tata usaha negara, khusus izin kapal",
-      "peradilan agama, khusus sengketa bagi hasil nelayan"
+      "peradilan agama, khusus sengketa bagi hasil antara nelayan dan pemilik kapal perikanan"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "UU 31/2004 jo. UU 45/2009 tentang Perikanan: Pengadilan Perikanan adalah pengadilan khusus di lingkungan peradilan umum yang berwenang memeriksa, mengadili, dan memutus tindak pidana di bidang perikanan.",
     "simpleExplanation": "Pengadilan Perikanan = \"kelas khusus ikan\" di dalam pengadilan umum. Yang diadili orang yang melanggar aturan perikanan, misalnya mencuri ikan.",
     "source": {
@@ -800,11 +825,11 @@
     "question": "Putusan Pengadilan Pajak dapat diajukan upaya hukum…",
     "options": [
       "banding ke pengadilan tinggi tata usaha negara",
-      "peninjauan kembali ke Mahkamah Agung",
       "kasasi ke Mahkamah Agung",
+      "peninjauan kembali ke Mahkamah Agung",
       "keberatan kepada Direktur Jenderal Pajak"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "UU 14/2002: Pengadilan Pajak adalah badan peradilan khusus di lingkungan peradilan TUN; terhadap putusannya hanya dapat diajukan peninjauan kembali ke MA. Pembinaan teknis peradilan oleh MA, organisasi dan keuangan oleh Menteri Keuangan.",
     "simpleExplanation": "Pengadilan Pajak itu unik: putusannya langsung boleh diuji lewat PK di MA. Tidak ada banding, tidak ada kasasi.",
     "source": {
@@ -825,10 +850,10 @@
     "options": [
       "pengadilan adat di luar sistem peradilan nasional",
       "pengadilan khusus di bawah Komisi Yudisial",
-      "pengadilan agama di Aceh yang kewenangannya diperluas sesuai UU Pemerintahan Aceh",
-      "lingkungan peradilan kelima setelah peradilan militer"
+      "lingkungan peradilan kelima yang berdiri sendiri setelah peradilan militer, berpuncak di Mahkamah Agung",
+      "pengadilan agama di Aceh yang kewenangannya diperluas sesuai UU Pemerintahan Aceh"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "UU 3/2006 dan UU 11/2006 tentang Pemerintahan Aceh: Mahkamah Syar'iyah adalah pengadilan agama di Aceh dengan kewenangan yang diperluas.",
     "simpleExplanation": "Di Aceh, \"Pengadilan Agama\" namanya Mahkamah Syar'iyah. Tetap bagian dari peradilan agama nasional, hanya kewenangannya lebih luas.",
     "source": {
@@ -847,12 +872,12 @@
     "account": "ruang.anak",
     "question": "Anak yang berhadapan dengan hukum dalam UU SPPA (UU 11/2012) adalah anak yang telah berumur…",
     "options": [
+      "12 tahun tetapi belum berumur 18 tahun yang diduga melakukan tindak pidana",
       "8 tahun tetapi belum berumur 16 tahun",
-      "14 tahun tetapi belum berumur 21 tahun",
-      "10 tahun tetapi belum berumur 17 tahun",
-      "12 tahun tetapi belum berumur 18 tahun yang diduga melakukan tindak pidana"
+      "14 tahun tetapi belum berumur 21 tahun yang diduga melakukan tindak pidana",
+      "10 tahun tetapi belum berumur 17 tahun"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Pasal 1 angka 3 UU 11/2012: anak yang berkonflik dengan hukum adalah anak yang telah berumur 12 tahun tetapi belum 18 tahun yang diduga melakukan tindak pidana.",
     "simpleExplanation": "Batas anak untuk SPPA: mulai 12, belum 18. Di bawah 12 tahun tidak dibawa ke pengadilan pidana, tapi dibina.",
     "source": {
@@ -871,12 +896,12 @@
     "account": "ruang.anak",
     "question": "Diversi wajib diupayakan dalam perkara anak apabila tindak pidananya…",
     "options": [
-      "diancam pidana penjara di bawah 7 tahun dan bukan merupakan pengulangan tindak pidana",
       "diancam pidana penjara 7 tahun atau lebih dan merupakan pengulangan",
+      "diancam pidana penjara di bawah 7 tahun dan bukan merupakan pengulangan tindak pidana",
       "berupa pembunuhan dan korbannya meninggal dunia",
       "dilakukan anak di atas 16 tahun apa pun ancamannya"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 7 ayat (2) UU 11/2012: diversi dilaksanakan dalam hal tindak pidana dipidana penjara di bawah 7 tahun dan bukan pengulangan tindak pidana.",
     "simpleExplanation": "Diversi = \"damai di luar sidang\". Syaratnya dua: ancaman hukuman di bawah 7 tahun DAN bukan kejadian yang diulang-ulang.",
     "source": {
@@ -896,11 +921,11 @@
     "question": "HIR dan RBg sebagai hukum acara perdata berlaku masing-masing untuk…",
     "options": [
       "perkara pidana (HIR) dan perkara perdata (RBg)",
-      "wilayah Jawa dan Madura (HIR) dan di luar Jawa-Madura (RBg)",
       "golongan Eropa (HIR) dan golongan pribumi (RBg) di seluruh Indonesia",
+      "wilayah Jawa dan Madura (HIR) dan di luar Jawa-Madura (RBg)",
       "pengadilan tingkat pertama (HIR) dan tingkat banding (RBg)"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "HIR (Herzien Inlandsch Reglement) untuk Jawa dan Madura; RBg (Rechtsreglement voor de Buitengewesten) untuk daerah di luar Jawa dan Madura.",
     "simpleExplanation": "HIR untuk \"pulau Jawa dan Madura\", RBg untuk \"luar Jawa-Madura\". Sama-sama aturan beracara perdata, beda wilayah berlakunya.",
     "source": {
@@ -921,10 +946,10 @@
     "options": [
       "tinggal penggugat",
       "terjadinya perkara pidana yang terkait",
-      "tinggal tergugat",
-      "kantor pusat Mahkamah Agung"
+      "kantor pusat Mahkamah Agung",
+      "tinggal tergugat"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Pasal 118 ayat (1) HIR: gugatan diajukan kepada ketua PN tempat tinggal tergugat. Bila tergugat banyak, di tempat salah satu tergugat atas pilihan penggugat; sengketa benda tetap di tempat benda berada.",
     "simpleExplanation": "Mau menggugat orang? Datangi pengadilan di tempat DIA tinggal, bukan tempatmu. Pembelaan tergugat dimudahkan.",
     "source": {
@@ -943,12 +968,12 @@
     "account": "hir.hari.ini",
     "question": "Jika tergugat tidak hadir pada sidang pertama tanpa alasan sah padahal telah dipanggil patut, hakim dapat menjatuhkan putusan…",
     "options": [
+      "verstek, dan tergugat dapat mengajukan perlawanan (verzet) dalam 14 hari",
       "gugur, dan penggugat harus mengajukan gugatan baru",
       "kontradiktoir dengan menunggu kehadiran tergugat tanpa batas",
-      "damai otomatis dengan akta perdamaian",
-      "verstek, dan tergugat dapat mengajukan perlawanan (verzet) dalam 14 hari"
+      "damai otomatis dengan akta perdamaian"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Pasal 125 ayat (1) dan Pasal 129 HIR: putusan verstek; perlawanan (verzet) dalam 14 hari setelah pemberitahuan putusan.",
     "simpleExplanation": "Verstek = putusan saat tergugat \"bolos sidang\". Kalau tergugat menyesal, ia boleh melawan (verzet) dalam 14 hari.",
     "source": {
@@ -967,12 +992,12 @@
     "account": "hir.hari.ini",
     "question": "Alat bukti dalam hukum acara perdata menurut Pasal 164 HIR adalah…",
     "options": [
-      "bukti surat, saksi, persangkaan, pengakuan, dan sumpah",
       "surat, saksi, ahli, petunjuk, dan keterangan terdakwa",
+      "bukti surat, saksi, persangkaan, pengakuan, dan sumpah",
       "surat, saksi, pengamatan hakim, rekaman, dan barang bukti",
       "saksi, ahli, persangkaan, pengakuan, dan putusan terdahulu"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 164 HIR: bukti tulisan, bukti saksi, persangkaan, pengakuan, dan sumpah (lima alat bukti).",
     "simpleExplanation": "Hafal \"S-S-P-P-S\": Surat, Saksi, Persangkaan, Pengakuan, Sumpah. Perdata punya 5, tidak ada \"keterangan terdakwa\" karena itu urusan pidana.",
     "source": {
@@ -992,11 +1017,11 @@
     "question": "Menurut Pasal 163 HIR, siapa yang mendalilkan mempunyai suatu hak atau peristiwa…",
     "options": [
       "tidak perlu membuktikan, cukup disumpah hakim",
-      "wajib membuktikan hak atau peristiwa itu",
       "dibuktikan oleh pihak lawan sepenuhnya",
+      "wajib membuktikan hak atau peristiwa itu",
       "dibuktikan oleh panitera pengadilan"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Pasal 163 HIR (beban pembuktian): barang siapa mengaku mempunyai hak atau menyebut suatu peristiwa untuk meneguhkan haknya atau membantah hak orang lain, wajib membuktikannya.",
     "simpleExplanation": "Kalau kamu bilang \"dia punya utang padaku\", kamulah yang harus menunjukkan buktinya. Yang bicara yang membuktikan.",
     "source": {
@@ -1017,10 +1042,10 @@
     "options": [
       "verstek",
       "deklaratoir",
-      "serta merta (uitvoerbaar bij voorraad)",
-      "komdemnatoir murni"
+      "komdemnatoir murni",
+      "serta merta (uitvoerbaar bij voorraad)"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Pasal 180 HIR: putusan serta merta dapat dijalankan lebih dulu, misalnya bila gugatan didasarkan akta otentik atau ada putusan yang sudah berkekuatan hukum tetap; penerapannya dibatasi SEMA.",
     "simpleExplanation": "Serta merta = \"jalankan dulu, banding belakangan\". Seperti dibayar dulu, urusan protes nanti.",
     "source": {
@@ -1039,12 +1064,12 @@
     "account": "hir.hari.ini",
     "question": "Menurut Perma 1/2016, apabila para pihak tidak menempuh mediasi padahal wajib, akibatnya…",
     "options": [
+      "putusan batal demi hukum",
       "gugatan otomatis ditolak pada sidang yang sama",
       "putusan tetap sah karena mediasi hanya anjuran",
-      "hakim pemeriksa dihukum mengulang pemeriksaan di pengadilan tinggi",
-      "putusan batal demi hukum"
+      "hakim pemeriksa dihukum mengulang pemeriksaan di pengadilan tinggi"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Pasal 2 ayat (3) Perma 1/2016 tentang Prosedur Mediasi di Pengadilan: tidak menempuh mediasi berdasarkan Perma ini merupakan pelanggaran terhadap ketentuan hukum acara yang mengakibatkan putusan batal demi hukum.",
     "simpleExplanation": "Mediasi itu wajib, seperti cuci tangan sebelum makan. Kalau dilewati, seluruh putusannya bisa dianggap tidak sah.",
     "source": {
@@ -1063,12 +1088,12 @@
     "account": "hir.hari.ini",
     "question": "Jangka waktu proses mediasi di pengadilan menurut Perma 1/2016 paling lama…",
     "options": [
-      "30 hari kerja sejak penetapan perintah melakukan mediasi, dapat diperpanjang 30 hari kerja",
       "14 hari kerja dan tidak dapat diperpanjang",
+      "30 hari kerja sejak penetapan perintah melakukan mediasi, dapat diperpanjang 30 hari kerja",
       "60 hari kalender tanpa perpanjangan",
-      "90 hari kerja langsung sejak gugatan didaftarkan"
+      "90 hari kerja langsung sejak gugatan didaftarkan, tanpa dapat diperpanjang dalam keadaan apa pun"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 24 ayat (2) dan (3) Perma 1/2016: 30 hari kerja, dapat diperpanjang paling lama 30 hari kerja atas kesepakatan para pihak.",
     "simpleExplanation": "Waktu mediasi: 30 hari kerja (sekitar sebulan lebih). Kalau butuh tambah, boleh sekali lagi 30 hari kerja kalau para pihak setuju.",
     "source": {
@@ -1088,11 +1113,11 @@
     "question": "Gugatan sederhana (Perma 4/2019) dibatasi nilai gugatan materiil paling banyak…",
     "options": [
       "Rp100.000.000 dan diperiksa oleh tiga hakim",
-      "Rp500.000.000 dan diperiksa oleh hakim tunggal",
       "Rp1.000.000.000 dan diperiksa oleh dua hakim",
+      "Rp500.000.000 dan diperiksa oleh hakim tunggal",
       "Rp50.000.000 dan diperiksa panitera pengganti"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Perma 4/2019 (perubahan atas Perma 2/2015): nilai gugatan materiil paling banyak Rp500 juta, diperiksa hakim tunggal, penyelesaian paling lama 25 hari kerja sejak sidang pertama.",
     "simpleExplanation": "Gugatan sederhana = \"perkara kecil, cara cepat\": nilainya maksimal 500 juta rupiah dan hakimnya cuma satu orang.",
     "source": {
@@ -1111,12 +1136,12 @@
     "account": "hir.hari.ini",
     "question": "Administrasi perkara dan persidangan secara elektronik (e-Court dan e-Litigation) diatur dalam…",
     "options": [
-      "Perma 1/2016 tentang mediasi",
+      "Peraturan Mahkamah Agung tentang prosedur mediasi di pengadilan",
       "SEMA tentang kamar pidana",
-      "Perma 1/2019 sebagaimana diubah Perma 7/2022",
-      "KUHAP lama (UU 8/1981)"
+      "KUHAP lama (UU 8/1981)",
+      "Perma 1/2019 sebagaimana diubah Perma 7/2022"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Perma 1/2019 tentang Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik, diubah dengan Perma 7/2022. Fitur: pendaftaran daring, pembayaran daring, pemanggilan elektronik, dan persidangan elektronik.",
     "simpleExplanation": "e-Court itu \"pengadilan lewat internet\": daftar online, bayar online, dipanggil lewat surat elektronik, sidang bisa online.",
     "source": {
@@ -1135,12 +1160,12 @@
     "account": "ngopi.kuhp",
     "question": "KUHP Nasional (UU 1/2023) mulai berlaku sejak…",
     "options": [
+      "2 Januari 2026",
       "2 Januari 2023",
       "17 Agustus 2025",
-      "1 Januari 2027",
-      "2 Januari 2026"
+      "1 Januari 2027"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "UU 1/2023 diundangkan 2 Januari 2023 dan berlaku tiga tahun kemudian, yaitu 2 Januari 2026, berdampingan dengan KUHAP baru (UU 20/2025).",
     "simpleExplanation": "KUHP baru \"lahir\" 2 Januari 2023, lalu menunggu 3 tahun seperti masa persiapan, baru dipakai 2 Januari 2026.",
     "source": {
@@ -1159,12 +1184,12 @@
     "account": "ngopi.kuhp",
     "question": "Asas legalitas dalam Pasal 1 ayat (1) KUHP Nasional berarti seseorang tidak dapat dipidana kecuali…",
     "options": [
-      "perbuatannya telah ditentukan sebagai tindak pidana oleh peraturan perundang-undangan sebelum perbuatan dilakukan",
       "perbuatannya dianggap tercela oleh masyarakat setempat setelah perbuatan dilakukan",
+      "perbuatannya telah ditentukan sebagai tindak pidana oleh peraturan perundang-undangan sebelum perbuatan dilakukan",
       "hakim menilai perbuatan itu berbahaya walau belum ada aturannya",
       "ada laporan dari korban meskipun belum ada aturan tertulis"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 1 ayat (1) UU 1/2023: tidak ada seorang pun dapat dipidana atau dikenai tindakan kecuali perbuatan yang dilakukan telah ditetapkan sebagai tindak pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan.",
     "simpleExplanation": "Tidak boleh dihukum untuk sesuatu yang \"waktu dilakukan belum dilarang\". Seperti permainan: aturan harus dibuat sebelum bermain, bukan setelah kamu terlanjur main.",
     "source": {
@@ -1184,11 +1209,11 @@
     "question": "Pasal 2 KUHP Nasional mengakui berlakunya hukum yang hidup dalam masyarakat dengan syarat…",
     "options": [
       "hanya berlaku bila disahkan oleh DPRD setempat",
+      "berlaku bila lebih ringan daripada KUHP tanpa syarat lain, termasuk bila bertentangan dengan Pancasila dan UUD",
       "tidak diatur dalam undang-undang dan sesuai dengan Pancasila, UUD 1945, hak asasi manusia, dan asas hukum umum",
-      "berlaku bila lebih ringan daripada KUHP tanpa syarat lain",
       "berlaku di seluruh Indonesia tanpa memandang tempat"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Pasal 2 UU 1/2023: hukum yang hidup dalam masyarakat berlaku di tempat hukum itu hidup dan sepanjang tidak diatur dalam undang-undang ini dan sesuai dengan Pancasila, UUD 1945, hak asasi manusia, dan asas hukum umum yang diakui masyarakat bangsa-bangsa.",
     "simpleExplanation": "Aturan adat boleh dipakai di tempat adat itu hidup, tapi tidak boleh bertabrakan dengan Pancasila, UUD, HAM, dan tidak boleh sudah diatur UU.",
     "source": {
@@ -1209,10 +1234,10 @@
     "options": [
       "selalu ketentuan yang berlaku saat perbuatan dilakukan",
       "selalu ketentuan baru walau lebih memberatkan",
-      "ketentuan yang paling menguntungkan bagi pelaku, kecuali ditentukan lain",
-      "ketentuan yang dipilih penuntut umum"
+      "ketentuan yang dipilih penuntut umum",
+      "ketentuan yang paling menguntungkan bagi pelaku, kecuali ditentukan lain"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Pasal 3 ayat (1) UU 1/2023: dalam hal ada perubahan peraturan setelah perbuatan dilakukan, diterapkan peraturan yang baru, kecuali ketentuan lama menguntungkan pelaku.",
     "simpleExplanation": "Kalau hukumannya diganti jadi lebih ringan, pelaku boleh ikut yang ringan. Kalau yang baru lebih berat, ia tetap pakai yang lama. Yang dipilih selalu yang lebih menguntungkan.",
     "source": {
@@ -1231,12 +1256,12 @@
     "account": "ngopi.kuhp",
     "question": "Pidana pokok dalam KUHP Nasional terdiri atas…",
     "options": [
+      "pidana penjara, tutupan, pengawasan, denda, dan kerja sosial",
       "pidana penjara, kurungan, denda, tutupan, dan pencabutan hak",
       "pidana mati, penjara, kurungan, denda, dan ganti rugi",
-      "pidana penjara, perampasan barang, pengumuman putusan, denda, dan kurungan",
-      "pidana penjara, tutupan, pengawasan, denda, dan kerja sosial"
+      "pidana penjara, perampasan barang, pengumuman putusan, denda, dan kurungan"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Pasal 65 UU 1/2023: pidana pokok adalah penjara, tutupan, pengawasan, denda, dan kerja sosial. Pidana mati diatur terpisah sebagai pidana yang bersifat khusus dan diancamkan secara alternatif.",
     "simpleExplanation": "Daftar baru pidana pokok: PENJARA, TUTUPAN, PENGAWASAN, DENDA, KERJA SOSIAL. Kata \"kurungan\" sudah tidak ada. Pidana mati dipisah karena sifatnya khusus.",
     "source": {
@@ -1255,12 +1280,12 @@
     "account": "ngopi.kuhp",
     "question": "Pidana mati dalam KUHP Nasional diancamkan…",
     "options": [
+      "sebagai pidana pokok yang paling utama untuk semua kejahatan berat tanpa masa percobaan atau upaya lain",
       "secara alternatif, sebagai pidana yang bersifat khusus, dengan masa percobaan 10 tahun",
-      "sebagai pidana pokok yang paling utama untuk semua kejahatan",
       "tunggal tanpa alternatif untuk setiap pembunuhan",
       "hanya untuk terdakwa di atas 60 tahun"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "UU 1/2023: pidana mati bersifat khusus dan selalu diancamkan secara alternatif; dapat dijatuhkan dengan masa percobaan 10 tahun, dan bila terpidana berkelakuan terpuji dapat diubah menjadi penjara seumur hidup.",
     "simpleExplanation": "Pidana mati sekarang \"pilihan terakhir\", bukan satu-satunya. Hakim memberi masa percobaan 10 tahun; kalau terpidana berubah baik, bisa diubah jadi penjara seumur hidup.",
     "source": {
@@ -1280,11 +1305,11 @@
     "question": "Menurut KUHP Nasional, anak yang pada waktu melakukan tindak pidana belum berumur … tahun tidak dapat dipidana.",
     "options": [
       "10",
-      "12",
       "14",
+      "12",
       "16"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "UU 1/2023 menetapkan batas minimum usia pertanggungjawaban pidana anak 12 tahun, sejalan dengan UU SPPA.",
     "simpleExplanation": "Anak di bawah 12 tahun belum dianggap bisa \"dihukum pidana\". Ia dibina, bukan dipenjara.",
     "source": {
@@ -1303,12 +1328,12 @@
     "account": "ngopi.kuhp",
     "question": "Dalam KUHP Nasional, korporasi…",
     "options": [
-      "bukan subjek tindak pidana, hanya pengurusnya",
+      "bukan subjek tindak pidana, hanya pengurusnya yang dapat dipidana secara pribadi sesuai perannya",
       "hanya dapat digugat perdata",
-      "merupakan subjek tindak pidana yang dapat dimintai pertanggungjawaban pidana",
-      "hanya dikenai sanksi administratif"
+      "hanya dikenai sanksi administratif",
+      "merupakan subjek tindak pidana yang dapat dimintai pertanggungjawaban pidana"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "UU 1/2023 mengatur korporasi sebagai subjek tindak pidana beserta pengurus, pemberi perintah, atau pemegang kendali.",
     "simpleExplanation": "Perusahaan juga bisa \"dihukum\", bukan hanya direkturnya. Misalnya didenda atau izin usahanya dicabut.",
     "source": {
@@ -1327,12 +1352,12 @@
     "account": "saksi.cicak",
     "question": "KUHAP baru (UU 20/2025) mencabut dan menggantikan KUHAP lama, yaitu…",
     "options": [
+      "UU No. 8 Tahun 1981 tentang Hukum Acara Pidana, mulai berlaku 2 Januari 2026",
       "UU No. 2 Tahun 1986 tentang Peradilan Umum, mulai berlaku 2 Januari 2023",
       "UU No. 14 Tahun 1985 tentang Mahkamah Agung, mulai berlaku 1 Januari 2025",
-      "HIR sebagai hukum acara pidana, mulai berlaku 17 Desember 2025",
-      "UU No. 8 Tahun 1981 tentang Hukum Acara Pidana, mulai berlaku 2 Januari 2026"
+      "HIR sebagai hukum acara pidana, mulai berlaku 17 Desember 2025"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "UU 20/2025 ditetapkan dan diundangkan 17 Desember 2025, berlaku 2 Januari 2026, dan mencabut UU 8/1981 (sumber: Database Peraturan BPK, lihat content/sources/kuhap-2025.md).",
     "simpleExplanation": "KUHAP lama (tahun 1981) sudah pensiun. Pengganti barunya mulai bekerja 2 Januari 2026, hari yang sama dengan KUHP baru.",
     "source": {
@@ -1352,12 +1377,12 @@
     "account": "saksi.cicak",
     "question": "Menurut KUHAP baru, penetapan tersangka oleh penyidik didasarkan pada paling sedikit…",
     "options": [
-      "2 alat bukti",
       "1 alat bukti dan keyakinan penyidik",
+      "2 alat bukti",
       "3 alat bukti",
       "laporan korban saja"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 90 ayat (1) UU 20/2025 (menurut kutipan di content/sources/kuhap-2025-upaya-paksa-praperadilan.md; teks UU belum dicocokkan langsung).",
     "simpleExplanation": "Menunjuk orang jadi tersangka tidak boleh asal. Harus ada minimal DUA bukti sah, seperti dua kunci untuk membuka satu pintu.",
     "source": {
@@ -1377,11 +1402,11 @@
     "question": "Penangkapan menurut KUHAP baru dilakukan paling lama…",
     "options": [
       "7 x 24 jam tanpa pengecualian",
+      "3 x 24 jam sejak surat perintah penangkapan dikeluarkan oleh penyidik yang berwenang",
       "1 x 24 jam, kecuali ditentukan lain oleh undang-undang",
-      "3 x 24 jam sejak surat dikeluarkan",
       "20 hari dengan perpanjangan"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Pasal 96 UU 20/2025 (menurut kutipan di content/sources; teks UU belum dicocokkan langsung).",
     "simpleExplanation": "Ditangkap itu paling lama satu hari satu malam (24 jam). Habis itu harus jelas statusnya: dilepas atau ditahan sesuai aturan.",
     "source": {
@@ -1402,10 +1427,10 @@
     "options": [
       "20 hari",
       "30 hari",
-      "40 hari",
-      "60 hari"
+      "60 hari",
+      "40 hari"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Pasal 102 ayat (1)-(2) UU 20/2025 (menurut kutipan di content/sources; teks UU belum dicocokkan langsung).",
     "simpleExplanation": "Tahanan di kantor polisi: 20 hari dulu, boleh ditambah jaksa 40 hari. Total paling lama 60 hari. Jangan tertukar dengan tahanan oleh jaksa (20 + 30).",
     "source": {
@@ -1424,12 +1449,12 @@
     "account": "saksi.cicak",
     "question": "Perjanjian Penundaan Penuntutan (Deferred Prosecution Agreement) dalam KUHAP baru dapat dilakukan terhadap…",
     "options": [
+      "korporasi, bukan pelaku perorangan",
       "perorangan yang ancaman pidananya paling ringan",
       "siapa saja asalkan korban memaafkan",
-      "hanya pelaku anak",
-      "korporasi, bukan pelaku perorangan"
+      "hanya pelaku anak"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Pasal 1 angka 17 dan Pasal 328 UU 20/2025 (menurut Hukumonline di content/sources/kuhap-2025-praperadilan-rj-dpa.md; teks UU belum dicocokkan).",
     "simpleExplanation": "DPA itu \"tunda dituntut asal perusahaan memperbaiki diri\". Hanya untuk perusahaan. Orang per orang tidak bisa pakai DPA.",
     "source": {
@@ -1448,12 +1473,12 @@
     "account": "saksi.cicak",
     "question": "Penanganan perkara yang dibiarkan berlarut-larut tanpa alasan sah (undue delay) menurut KUHAP baru dapat dimohonkan ke…",
     "options": [
-      "praperadilan",
       "kasasi di Mahkamah Agung",
+      "praperadilan",
       "sidang etik hakim pengawas",
       "Komisi Yudisial"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 158 UU 20/2025 menambahkan penundaan penanganan perkara tanpa alasan sah sebagai objek praperadilan (menurut ulasan MARINews; teks UU belum dicocokkan).",
     "simpleExplanation": "Kalau polisi membiarkan kasusmu \"mengambang\" tanpa alasan, kamu boleh minta hakim praperadilan menegur.",
     "source": {
@@ -1473,11 +1498,11 @@
     "question": "Orang yang termasuk lingkup rumah tangga menurut UU PKDRT (UU 23/2004) adalah…",
     "options": [
       "hanya suami dan istri yang sah menurut hukum",
+      "tetangga yang sering berkunjung ke rumah dan tamu yang menginap dengan sepengetahuan keluarga",
       "suami, istri, anak, orang yang berhubungan keluarga, dan orang yang bekerja membantu rumah tangga serta menetap di rumah itu",
-      "tetangga yang sering berkunjung dan tamu yang menginap",
       "semua orang yang tinggal satu RT"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Pasal 2 ayat (1) UU 23/2004.",
     "simpleExplanation": "\"Rumah tangga\" di UU ini luas: suami, istri, anak, keluarga, dan pekerja rumah tangga yang tinggal di situ. Tamu dan tetangga tidak termasuk.",
     "source": {
@@ -1498,10 +1523,10 @@
     "options": [
       "hanya kekerasan fisik dan kekerasan ekonomi",
       "kekerasan fisik, politik, budaya, dan lingkungan",
-      "kekerasan fisik, kekerasan psikis, kekerasan seksual, dan penelantaran rumah tangga",
-      "kekerasan fisik, verbal, siber, dan perdagangan orang"
+      "kekerasan fisik, verbal, siber, dan perdagangan orang di dalam rumah tangga ataupun di luar",
+      "kekerasan fisik, kekerasan psikis, kekerasan seksual, dan penelantaran rumah tangga"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Pasal 5 UU 23/2004.",
     "simpleExplanation": "Ada 4 bentuk: FISIK (memukul), PSIKIS (menekan batin), SEKSUAL (memaksa), dan PENELANTARAN (tidak dinafkahi).",
     "source": {
@@ -1520,12 +1545,12 @@
     "account": "anti.rasuah",
     "question": "Ketua pengadilan wajib mengeluarkan penetapan perintah perlindungan dalam waktu paling lama… sejak permohonan diterima.",
     "options": [
+      "7 hari",
       "1 hari",
       "14 hari",
-      "30 hari",
-      "7 hari"
+      "30 hari"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Pasal 28 UU 23/2004: 7 hari sejak diterimanya permohonan. Perintah perlindungan berlaku paling lama 1 tahun dan dapat diperpanjang (Pasal 32).",
     "simpleExplanation": "Korban KDRT butuh perlindungan cepat. Pengadilan wajib memberi perintah perlindungan paling lambat 7 hari, satu minggu.",
     "source": {
@@ -1544,12 +1569,12 @@
     "account": "anti.rasuah",
     "question": "UU TPKS (UU 12/2022) menyebut jumlah jenis tindak pidana kekerasan seksual sebanyak…",
     "options": [
-      "9 jenis, antara lain pelecehan seksual fisik dan nonfisik serta kekerasan seksual berbasis elektronik",
       "4 jenis saja, yaitu perkosaan, pencabulan, pelecehan, dan eksploitasi",
+      "9 jenis, antara lain pelecehan seksual fisik dan nonfisik serta kekerasan seksual berbasis elektronik",
       "12 jenis termasuk perzinaan dan kumpul kebo",
       "2 jenis, yaitu fisik dan nonfisik"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 4 ayat (1) UU 12/2022: pelecehan seksual nonfisik, fisik, pemaksaan kontrasepsi, pemaksaan sterilisasi, pemaksaan perkawinan, penyiksaan seksual, eksploitasi seksual, perbudakan seksual, dan kekerasan seksual berbasis elektronik.",
     "simpleExplanation": "UU TPKS menyebut 9 jenis. Termasuk yang lewat internet (berbasis elektronik) dan pemaksaan perkawinan.",
     "source": {
@@ -1569,11 +1594,11 @@
     "question": "Perkara tindak pidana kekerasan seksual menurut UU TPKS…",
     "options": [
       "boleh didamaikan bila korban dan pelaku sepakat",
+      "selalu boleh diselesaikan lewat keadilan restoratif apabila pelaku dan korban sudah sepakat berdamai",
       "tidak dapat diselesaikan di luar proses peradilan, kecuali terhadap pelaku anak",
-      "selalu boleh diselesaikan lewat keadilan restoratif",
       "hanya diproses bila korban lebih dari satu"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Pasal 23 UU 12/2022: perkara TPKS tidak dapat dilakukan penyelesaian di luar proses peradilan, kecuali terhadap pelaku anak sebagaimana diatur dalam UU.",
     "simpleExplanation": "\"Sudah damai, ya sudah\" TIDAK berlaku untuk kasus kekerasan seksual dewasa. Prosesnya tetap lanjut di pengadilan. Pengecualian cuma untuk pelaku anak.",
     "source": {
@@ -1592,12 +1617,12 @@
     "account": "anti.rasuah",
     "question": "Menurut UU TPKS, keterangan saksi dan/atau korban cukup membuktikan bahwa terdakwa bersalah apabila…",
     "options": [
-      "didukung minimal tiga saksi yang melihat langsung",
+      "didukung minimal tiga saksi yang melihat langsung kejadian dan bersedia hadir di sidang pengadilan",
       "disertai pengakuan terdakwa saja",
-      "disertai satu alat bukti lainnya dan keyakinan hakim",
-      "berasal dari lebih dari satu orang korban"
+      "berasal dari lebih dari satu orang korban",
+      "disertai satu alat bukti lainnya dan keyakinan hakim"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Pasal 25 UU 12/2022: keterangan saksi dan/atau korban cukup membuktikan kesalahan terdakwa jika disertai satu alat bukti lain dan keyakinan hakim.",
     "simpleExplanation": "Kekerasan seksual biasanya tidak ada saksi lain. Jadi kata korban boleh jadi bukti kuat, asal ditambah satu bukti lain dan hakim yakin.",
     "source": {
@@ -1616,12 +1641,12 @@
     "account": "anti.rasuah",
     "question": "Persetujuan korban dalam tindak pidana perdagangan orang (UU 21/2007)…",
     "options": [
+      "tidak menghilangkan penuntutan tindak pidana perdagangan orang",
       "menghapus pidana bagi pelaku",
       "menjadikan perkara hanya bisa diproses bila ada laporan",
-      "menjadikan pelaku hanya dikenai sanksi administratif",
-      "tidak menghilangkan penuntutan tindak pidana perdagangan orang"
+      "menjadikan pelaku hanya dikenai sanksi administratif"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Pasal 26 UU 21/2007.",
     "simpleExplanation": "Walau korban awalnya \"mau ikut\", pelaku tetap bisa dihukum, karena korban ditipu atau ditekan. Persetujuan tidak membersihkan kesalahan.",
     "source": {
@@ -1640,12 +1665,12 @@
     "account": "anti.rasuah",
     "question": "Jaminan fidusia lahir pada tanggal…",
     "options": [
-      "dicatatnya jaminan fidusia dalam Buku Daftar Fidusia",
       "ditandatanganinya perjanjian pokok oleh para pihak",
+      "dicatatnya jaminan fidusia dalam Buku Daftar Fidusia",
       "jatuh temponya utang debitur",
       "diterimanya barang oleh kreditur"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 14 ayat (3) UU 42/1999; sertifikat jaminan fidusia mencantumkan irah-irah \"Demi Keadilan Berdasarkan Ketuhanan Yang Maha Esa\" dan memiliki kekuatan eksekutorial (Pasal 15). Putusan MK 18/PUU-XVII/2019 membatasi eksekusi sepihak bila debitur keberatan.",
     "simpleExplanation": "Fidusia \"resmi lahir\" saat dicatat di buku daftar, bukan saat tanda tangan. Seperti bayi: ada akta kelahiran dulu baru sah.",
     "source": {
@@ -1665,11 +1690,11 @@
     "question": "Sertifikat Hak Tanggungan memiliki kekuatan eksekutorial yang sama dengan…",
     "options": [
       "akta jual beli yang dibuat PPAT",
-      "putusan pengadilan yang telah berkekuatan hukum tetap",
       "putusan verstek yang belum diverzet",
+      "putusan pengadilan yang telah berkekuatan hukum tetap",
       "surat keterangan kepala desa"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Pasal 14 UU 4/1996: sertifikat Hak Tanggungan memuat irah-irah \"Demi Keadilan Berdasarkan Ketuhanan Yang Maha Esa\" dan mempunyai kekuatan eksekutorial yang sama dengan putusan pengadilan yang telah berkekuatan hukum tetap.",
     "simpleExplanation": "Sertifikat Hak Tanggungan itu \"sakti\": bisa langsung dieksekusi seperti putusan hakim yang sudah final, tanpa gugat lagi.",
     "source": {
@@ -1690,10 +1715,10 @@
     "options": [
       "pengadilan negeri tetap berwenang memeriksa lebih dulu",
       "sengketa wajib diperiksa dua kali, di arbitrase dan di pengadilan",
-      "pengadilan negeri tidak berwenang mengadili sengketa para pihak yang termuat dalam perjanjian itu",
-      "perjanjian itu batal demi hukum"
+      "perjanjian itu batal demi hukum",
+      "pengadilan negeri tidak berwenang mengadili sengketa para pihak yang termuat dalam perjanjian itu"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Pasal 3 dan Pasal 11 UU 30/1999 tentang Arbitrase dan APS: pengadilan negeri tidak berwenang mengadili sengketa para pihak yang terikat perjanjian arbitrase.",
     "simpleExplanation": "Kalau di kontrak tertulis \"kalau berselisih, ke arbitrase\", jangan lari ke pengadilan. Pengadilan akan bilang \"ini bukan wewenang saya\".",
     "source": {
@@ -1712,12 +1737,12 @@
     "account": "anti.rasuah",
     "question": "Sengketa informasi publik pertama-tama diselesaikan melalui…",
     "options": [
+      "Komisi Informasi setelah keberatan kepada atasan pejabat pengelola informasi",
       "langsung gugatan pidana ke pengadilan negeri",
       "pengaduan kepada Ombudsman saja",
-      "sidang adat di tingkat desa",
-      "Komisi Informasi setelah keberatan kepada atasan pejabat pengelola informasi"
+      "sidang adat di tingkat desa"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "UU 14/2008 tentang Keterbukaan Informasi Publik: pemohon mengajukan keberatan ke atasan PPID, lalu penyelesaian sengketa melalui Komisi Informasi; putusan Komisi Informasi dapat digugat ke PTUN (badan publik negara) atau PN (badan publik non-negara).",
     "simpleExplanation": "Mau minta data pemerintah tapi ditolak? Urutannya: protes ke atasan dulu, lalu lapor ke Komisi Informasi. Baru terakhir ke pengadilan.",
     "source": {
@@ -1736,12 +1761,12 @@
     "account": "anti.rasuah",
     "question": "Hutan negara menurut UU Kehutanan (UU 41/1999) adalah hutan yang berada pada…",
     "options": [
-      "tanah yang tidak dibebani hak atas tanah",
       "tanah yang dibebani hak milik perorangan",
+      "tanah yang tidak dibebani hak atas tanah",
       "tanah yang dimiliki masyarakat hukum adat",
       "kawasan yang hanya dikelola BUMN"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Pasal 1 angka 4 UU 41/1999. Hutan hak berada pada tanah yang dibebani hak atas tanah.",
     "simpleExplanation": "Hutan negara = hutan di tanah yang belum ada pemilik haknya. Kalau tanahnya sudah ada hak milik orang, itu hutan hak.",
     "source": {
@@ -1761,11 +1786,11 @@
     "question": "UU Perampasan Aset yang disahkan DPR pada 19 November 2026 menurut ulasan DW dikenakan terhadap tindak pidana…",
     "options": [
       "yang dilakukan sebelum dan sesudah undang-undang itu berlaku",
-      "yang dilakukan setelah undang-undang itu berlaku",
       "yang dilakukan sejak tahun 1998 saja",
+      "yang dilakukan setelah undang-undang itu berlaku",
       "korupsi saja tanpa tindak pidana lain"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Menurut DW, Pasal 72 UU Perampasan Aset: hanya dapat dikenakan terhadap tindak pidana yang dilakukan setelah undang-undang ini diberlakukan. Nomor UU dan teks resmi belum diperiksa (lihat content/sources/cpns-2026-skd-dan-skb-ma.md).",
     "simpleExplanation": "UU ini tidak berlaku \"mundur\". Perbuatan sebelum UU berlaku tidak bisa dijerat memakai UU ini. Aturan baru untuk kejadian baru.",
     "source": {
@@ -1786,10 +1811,10 @@
     "options": [
       "setiap orang kaya maupun miskin dengan biaya penuh dari negara",
       "hanya terdakwa perkara pidana oleh advokat swasta pilihan sendiri",
-      "orang atau kelompok orang miskin oleh pemberi bantuan hukum yang telah lulus verifikasi dan akreditasi",
-      "hanya pegawai negeri yang berperkara"
+      "hanya pegawai negeri yang berperkara",
+      "orang atau kelompok orang miskin oleh pemberi bantuan hukum yang telah lulus verifikasi dan akreditasi"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "UU 16/2011: penerima bantuan hukum adalah orang atau kelompok orang miskin; pemberi bantuan hukum adalah lembaga bantuan hukum atau organisasi kemasyarakatan yang memenuhi syarat. Posbakum di pengadilan diatur lebih lanjut dalam Perma 1/2014.",
     "simpleExplanation": "Bantuan hukum gratis itu untuk orang yang tidak mampu bayar pengacara, diberikan oleh lembaga yang sudah diakui negara.",
     "source": {
@@ -1808,12 +1833,12 @@
     "account": "teori.hukum.santai",
     "question": "Asas lex specialis derogat legi generali berarti…",
     "options": [
+      "peraturan yang khusus mengesampingkan peraturan yang umum",
       "peraturan yang baru mengesampingkan peraturan yang lama",
       "peraturan yang tinggi mengesampingkan peraturan yang rendah",
-      "peraturan yang tertulis mengesampingkan kebiasaan",
-      "peraturan yang khusus mengesampingkan peraturan yang umum"
+      "peraturan yang tertulis mengesampingkan kebiasaan"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Asas penafsiran konflik norma: ketentuan khusus didahulukan atas ketentuan umum, misalnya UU Tipikor atas KUHP dalam perkara korupsi.",
     "simpleExplanation": "Kalau ada aturan umum dan aturan khusus yang bentrok, pakai yang KHUSUS. Contoh: aturan \"dilarang parkir\" umum, tapi ada tanda \"boleh parkir ambulans\": ambulans ikut yang khusus.",
     "source": {
@@ -1832,12 +1857,12 @@
     "account": "teori.hukum.santai",
     "question": "Asas lex posterior derogat legi priori berarti…",
     "options": [
-      "peraturan yang baru mengesampingkan peraturan yang lama dengan tingkat yang sama",
       "peraturan yang lama selalu lebih kuat karena sudah teruji",
+      "peraturan yang baru mengesampingkan peraturan yang lama dengan tingkat yang sama",
       "peraturan yang khusus mengesampingkan peraturan yang umum",
-      "peraturan yang rendah mengesampingkan peraturan yang tinggi"
+      "peraturan yang lebih rendah mengesampingkan peraturan yang lebih tinggi bila lebih baru"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Asas penyelesaian konflik norma sederajat: yang terbaru didahulukan atas yang lama.",
     "simpleExplanation": "Dua aturan setingkat bentrok? Yang lebih BARU menang, seperti jadwal baru menggantikan jadwal lama.",
     "source": {
@@ -1856,12 +1881,12 @@
     "account": "teori.hukum.santai",
     "question": "Asas lex superior derogat legi inferiori berarti…",
     "options": [
-      "peraturan yang lebih rendah menyesuaikan kebiasaan setempat",
-      "peraturan yang lebih tinggi mengesampingkan peraturan yang lebih rendah",
+      "peraturan yang lebih rendah mengikuti kebiasaan setempat bila hakim menilai aturan atas kurang adil",
       "peraturan yang lebih luas wilayahnya selalu kalah",
+      "peraturan yang lebih tinggi mengesampingkan peraturan yang lebih rendah",
       "peraturan yang lebih pendek selalu dipakai"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Asas hierarki norma: UUD 1945 di atas undang-undang, di atas peraturan di bawahnya.",
     "simpleExplanation": "Bos tertinggi menang. UUD lebih tinggi dari UU, UU lebih tinggi dari Perda. Kalau bertabrakan, yang di bawah kalah.",
     "source": {
@@ -1882,10 +1907,10 @@
     "options": [
       "doktrin",
       "traktat",
-      "yurisprudensi",
-      "konvensi ketatanegaraan"
+      "konvensi ketatanegaraan",
+      "yurisprudensi"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Yurisprudensi adalah putusan pengadilan yang telah berkekuatan hukum tetap dan diikuti secara tetap oleh hakim lain, sehingga menjadi sumber hukum.",
     "simpleExplanation": "Yurisprudensi = \"contoh jawaban dari hakim sebelumnya\" yang dicontek hakim berikutnya karena dianggap tepat.",
     "source": {
@@ -1904,12 +1929,12 @@
     "account": "teori.hukum.santai",
     "question": "Perjanjian antar negara yang mengikat negara-negara pesertanya sebagai sumber hukum formal disebut…",
     "options": [
+      "traktat",
       "yurisprudensi",
       "doktrin",
-      "kebiasaan lokal",
-      "traktat"
+      "kebiasaan lokal"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Traktat (perjanjian internasional) adalah salah satu sumber hukum formal; pengesahannya di Indonesia diatur UU 24/2000.",
     "simpleExplanation": "Traktat = \"kontrak antar negara\". Isinya mengikat negara yang ikut menandatangani.",
     "source": {
@@ -1928,12 +1953,12 @@
     "account": "teori.hukum.santai",
     "question": "Pendapat para ahli hukum terkemuka yang dijadikan rujukan hakim disebut…",
     "options": [
-      "doktrin",
       "traktat",
+      "doktrin",
       "yurisprudensi",
       "konvensi"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Doktrin adalah pendapat sarjana hukum yang berpengaruh dan menjadi salah satu sumber hukum formal.",
     "simpleExplanation": "Doktrin = \"kata profesor hukum\" yang diikuti hakim karena dianggap berwibawa.",
     "source": {
@@ -1953,11 +1978,11 @@
     "question": "Hukum yang mengatur hubungan antara perseorangan dengan perseorangan disebut hukum…",
     "options": [
       "publik, misalnya hukum pidana dan hukum tata negara",
-      "privat, misalnya hukum perdata dan hukum dagang",
       "publik, misalnya hukum administrasi negara",
+      "privat, misalnya hukum perdata dan hukum dagang",
       "internasional, misalnya hukum perang"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Pembagian hukum menurut fungsinya: hukum privat (perdata, dagang) mengatur hubungan antarindividu; hukum publik (pidana, tata negara, administrasi negara) mengatur hubungan negara dengan warga.",
     "simpleExplanation": "PRIVAT = urusan antar orang biasa (jual beli, utang). PUBLIK = urusan negara dengan warga (pidana, pejabat, pemerintahan).",
     "source": {
@@ -1978,10 +2003,10 @@
     "options": [
       "hukum perdata",
       "hukum dagang",
-      "hukum pidana",
-      "hukum perkawinan perdata"
+      "hukum perkawinan perdata",
+      "hukum pidana"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Hukum pidana, hukum tata negara, dan hukum administrasi negara adalah hukum publik.",
     "simpleExplanation": "Kalau yang beracara melibatkan NEGARA melawan warga (misalnya jaksa menuntut terdakwa), itu hukum publik.",
     "source": {
@@ -2000,12 +2025,12 @@
     "account": "hir.hari.ini",
     "question": "Yang termasuk upaya hukum luar biasa adalah…",
     "options": [
+      "peninjauan kembali dan perlawanan pihak ketiga (derden verzet)",
       "banding dan kasasi",
-      "verzet terhadap putusan verstek dan banding",
-      "eksepsi dan rekonvensi",
-      "peninjauan kembali dan perlawanan pihak ketiga (derden verzet)"
+      "verzet terhadap putusan verstek, banding, dan kasasi yang diajukan oleh pihak tergugat",
+      "eksepsi dan rekonvensi"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Upaya hukum biasa: perlawanan terhadap verstek, banding, kasasi. Upaya hukum luar biasa: peninjauan kembali dan derden verzet (serta kasasi demi kepentingan hukum).",
     "simpleExplanation": "Upaya BIASA = banding, kasasi (jalur normal). Upaya LUAR BIASA = PK dan perlawanan pihak ketiga (jalur darurat setelah putusan final).",
     "source": {
@@ -2017,24 +2042,24 @@
     "createdAt": "2026-12-07"
   },
   {
-    "id": "skb-pembuktian-pidana-negatif",
+    "id": "skb-pembuktian-terdakwa",
     "type": "quiz",
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Sistem pembuktian dalam hukum acara pidana Indonesia adalah…",
+    "question": "Menurut KUHAP baru, keterangan terdakwa saja…",
     "options": [
-      "negatief wettelijk: pidana dijatuhkan bila ada minimal dua alat bukti yang sah dan hakim memperoleh keyakinan",
-      "positif wettelijk: cukup dua alat bukti tanpa keyakinan hakim",
-      "conviction intime: cukup keyakinan hakim tanpa alat bukti",
-      "bebas mutlak: hakim memilih alat bukti apa saja"
+      "cukup membuktikan kesalahan bila terdakwa mengaku dengan sukarela di depan majelis hakim di persidangan",
+      "tidak cukup untuk membuktikan terdakwa bersalah, harus disertai alat bukti sah lainnya",
+      "cukup bila disertai keyakinan penuntut umum",
+      "cukup bila diberikan di bawah sumpah di depan hakim"
     ],
-    "answerIndex": 0,
-    "explanation": "Sistem negatief wettelijk bewijstheorie, diwarisi dari KUHAP lama (Pasal 183) dan dipertahankan KUHAP baru (menurut ulasan di content/sources/kuhap-2025.md).",
-    "simpleExplanation": "Dua syarat sekaligus: ada paling sedikit dua bukti sah DAN hakim yakin. Kurang salah satunya, tidak boleh dihukum.",
+    "answerIndex": 1,
+    "explanation": "Pasal 240 ayat (4) UU 20/2025 menurut tabel Hukumonline (content/sources/kuhap-2025.md bagian C): keterangan terdakwa saja tidak cukup untuk membuktikan bahwa terdakwa bersalah, harus disertai alat bukti sah lainnya. Teks UU belum dicocokkan langsung.",
+    "simpleExplanation": "Pengakuan terdakwa saja belum cukup untuk menghukum. Harus ada bukti lain yang menguatkan, supaya tidak ada orang dihukum hanya karena mengaku (misalnya karena ditekan).",
     "source": {
-      "title": "KUHAP (UU 20/2025) dan doktrin pembuktian",
-      "reference": "Sistem pembuktian pidana"
+      "title": "UU No. 20 Tahun 2025 tentang KUHAP",
+      "reference": "Pasal 240 ayat (4)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -2046,19 +2071,19 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "KUHAP baru memperluas alat bukti dari lima menjadi delapan jenis; KUHAP lama (Pasal 184) hanya mengenal…",
+    "question": "Alat bukti yang ada dalam KUHAP baru tetapi tidak ada dalam daftar lima alat bukti KUHAP lama adalah…",
     "options": [
-      "barang bukti, bukti elektronik, surat, saksi, dan ahli",
-      "keterangan saksi, keterangan ahli, surat, petunjuk, dan keterangan terdakwa",
-      "saksi, ahli, surat, sumpah, dan persangkaan",
-      "surat, saksi, pengakuan, sumpah, dan persangkaan"
+      "sumpah, persangkaan, dan pengakuan para pihak",
+      "keterangan ahli, surat, dan keterangan terdakwa",
+      "barang bukti, bukti elektronik, dan pengamatan hakim",
+      "saksi mahkota, saksi korban, dan saksi pelapor"
     ],
-    "answerIndex": 1,
-    "explanation": "Menurut ulasan Dandapala di content/sources/kuhap-2025.md, KUHAP lama (Pasal 184 ayat (1)) mengenal lima alat bukti; KUHAP baru (Pasal 235 ayat (1)) menjadi delapan. Daftar lengkapnya perlu dicek di teks UU 20/2025.",
-    "simpleExplanation": "Dulu ada 5 alat bukti pidana: saksi, ahli, surat, petunjuk, terdakwa. Sekarang bertambah jadi 8, misalnya barang bukti dan bukti elektronik.",
+    "answerIndex": 2,
+    "explanation": "Menurut ulasan Dandapala (content/sources/kuhap-2025.md bagian B): KUHAP lama (Pasal 184 ayat (1)) mengenal lima alat bukti; KUHAP baru (Pasal 235 ayat (1)) menjadi delapan, dengan tambahan barang bukti, bukti elektronik, pengamatan hakim, dan segala sesuatu yang dapat digunakan untuk pembuktian. Daftar lengkap perlu dicek di teks UU 20/2025.",
+    "simpleExplanation": "Dulu alat buktinya cuma 5 macam. Sekarang bertambah, di antaranya barang bukti, bukti elektronik (misalnya rekaman dan pesan digital), dan pengamatan hakim (yang hakim lihat sendiri di sidang).",
     "source": {
-      "title": "UU No. 20 Tahun 2025 tentang KUHAP; UU 8/1981 (versi lama)",
-      "reference": "Pasal 235 ayat (1); Pasal 184 ayat (1) versi lama"
+      "title": "UU No. 20 Tahun 2025 tentang KUHAP",
+      "reference": "Pasal 235 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -2074,10 +2099,10 @@
     "options": [
       "Mahkamah Agung dan Dewan Perwakilan Rakyat",
       "Komisi Yudisial dan Mahkamah Konstitusi",
-      "Mahkamah Agung dan Komisi Yudisial",
-      "Presiden dan Ikatan Hakim Indonesia"
+      "Presiden dan Ikatan Hakim Indonesia",
+      "Mahkamah Agung dan Komisi Yudisial"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Keputusan Bersama Ketua MA dan Ketua KY No. 047/KMA/SKB/IV/2009 dan 02/SKB/P.KY/IV/2009 tentang KEPPH (rujukan di content/sources/kepph-2009.md).",
     "simpleExplanation": "Aturan sopan santun hakim dibuat berdua oleh dua \"penjaga hakim\": MA dan KY.",
     "source": {
@@ -2096,12 +2121,12 @@
     "account": "pakhoot.bijak",
     "question": "Prinsip dasar perilaku hakim dalam KEPPH berjumlah…",
     "options": [
-      "lima prinsip, yaitu hanya adil, jujur, mandiri, rajin, dan sopan",
+      "sepuluh prinsip, antara lain berperilaku adil, jujur, arif dan bijaksana, mandiri, dan berintegritas tinggi",
+      "lima prinsip, yaitu hanya adil, jujur, mandiri, rajin, dan sopan; selebihnya tidak diatur",
       "tiga belas prinsip, termasuk loyal kepada atasan",
-      "tujuh prinsip yang semuanya tentang administrasi perkara",
-      "sepuluh prinsip, antara lain berperilaku adil, jujur, arif dan bijaksana, mandiri, dan berintegritas tinggi"
+      "tujuh prinsip yang semuanya tentang administrasi perkara"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "KEPPH memuat sepuluh prinsip: berperilaku adil, jujur, arif dan bijaksana, mandiri, berintegritas tinggi, bertanggung jawab, menjunjung tinggi harga diri, berdisiplin tinggi, berperilaku rendah hati, dan bersikap profesional.",
     "simpleExplanation": "Hakim punya 10 \"sifat wajib\": adil, jujur, bijak, mandiri, berintegritas, bertanggung jawab, menjaga harga diri, disiplin, rendah hati, profesional.",
     "source": {
@@ -2109,6 +2134,126 @@
       "reference": "Sepuluh prinsip perilaku hakim"
     },
     "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "skb-kip-batas-sengketa",
+    "type": "quiz",
+    "topicId": "pidana-khusus",
+    "subTopicId": "pidana-lain",
+    "account": "anti.rasuah",
+    "question": "Permohonan penyelesaian sengketa informasi kepada Komisi Informasi diajukan paling lambat … setelah menerima tanggapan tertulis atasan PPID.",
+    "options": [
+      "7 hari kalender",
+      "14 hari kerja",
+      "30 hari kerja",
+      "90 hari kalender"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pasal 37 ayat (2) UU 14/2008: upaya penyelesaian sengketa informasi publik diajukan paling lambat 14 hari kerja setelah diterimanya tanggapan tertulis atasan pejabat.",
+    "simpleExplanation": "Setelah atasan menjawab, kamu punya waktu 14 hari kerja untuk lanjut ke Komisi Informasi. Lewat dari itu, kesempatannya hilang.",
+    "source": {
+      "title": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
+      "reference": "Pasal 37 ayat (2)",
+      "quote": "Upaya penyelesaian Sengketa Informasi Publik diajukan dalam waktu paling lambat 14 (empat belas) hari kerja setelah diterimanya tanggapan tertulis dari atasan pejabat sebagaimana dimaksud dalam Pasal 36 ayat (2)."
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "skb-kip-keberatan",
+    "type": "quiz",
+    "topicId": "pidana-khusus",
+    "subTopicId": "pidana-lain",
+    "account": "anti.rasuah",
+    "question": "Salah satu alasan pemohon dapat mengajukan keberatan tertulis kepada atasan PPID menurut UU 14/2008 adalah…",
+    "options": [
+      "putusan pengadilan sudah berkekuatan hukum tetap",
+      "pemohon belum membayar pajak tahunan",
+      "tidak ditanggapinya permintaan informasi",
+      "badan publik tidak memiliki gedung kantor sendiri"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pasal 35 ayat (1) UU 14/2008 menyebut antara lain: penolakan berdasarkan alasan pengecualian, tidak disediakannya informasi berkala, tidak ditanggapinya permintaan informasi, tanggapan tidak sesuai permintaan, biaya tidak wajar, dan keterlambatan penyampaian.",
+    "simpleExplanation": "Minta data tapi tidak dijawab sama sekali? Itu alasan sah untuk protes ke atasan petugas informasi.",
+    "source": {
+      "title": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
+      "reference": "Pasal 35 ayat (1) huruf c",
+      "quote": "Setiap Pemohon Informasi Publik dapat mengajukan keberatan secara tertulis kepada atasan Pejabat Pengelola Informasi dan Dokumentasi berdasarkan alasan berikut: a. penolakan atas permintaan informasi berdasarkan alasan pengecualian sebagaimana dimaksud dalam Pasal 17; b. tidak disediakannya informasi berkala sebagaimana dimaksud dalam Pasal 9; c. tidak ditanggapinya permintaan informasi;"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "skb-ham-kedudukan",
+    "type": "quiz",
+    "topicId": "ham",
+    "subTopicId": "pengadilan-ham",
+    "account": "ham.harian",
+    "question": "Menurut UU 26/2000, Pengadilan HAM merupakan…",
+    "options": [
+      "lingkungan peradilan tersendiri di luar empat lingkungan peradilan",
+      "pengadilan khusus di lingkungan peradilan militer",
+      "bagian dari lingkungan peradilan tata usaha negara",
+      "pengadilan khusus di lingkungan peradilan umum"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pasal 2 UU 26/2000: Pengadilan HAM adalah pengadilan khusus yang berada di lingkungan Peradilan Umum.",
+    "simpleExplanation": "Pengadilan HAM itu \"kelas khusus\" yang tinggal di dalam gedung peradilan umum, bukan peradilan sendiri.",
+    "source": {
+      "title": "UU No. 26 Tahun 2000 tentang Pengadilan HAM",
+      "reference": "Pasal 2",
+      "quote": "Pengadilan HAM merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum."
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "skb-ham-hukum-acara",
+    "type": "quiz",
+    "topicId": "ham",
+    "subTopicId": "pengadilan-ham",
+    "account": "ham.harian",
+    "question": "Hukum acara untuk perkara pelanggaran HAM yang berat, bila tidak ditentukan lain dalam UU 26/2000, mengikuti…",
+    "options": [
+      "ketentuan hukum acara pidana",
+      "ketentuan hukum acara perdata",
+      "ketentuan hukum acara tata usaha negara",
+      "ketentuan hukum acara peradilan militer"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pasal 10 UU 26/2000: hukum acara atas perkara pelanggaran HAM yang berat dilakukan berdasarkan ketentuan hukum acara pidana, kecuali ditentukan lain dalam UU tersebut. Catatan: hukum acara pidana yang berlaku kini adalah KUHAP baru (UU 20/2025).",
+    "simpleExplanation": "Kalau UU HAM tidak mengatur sendiri caranya, ikut cara sidang pidana pada umumnya.",
+    "source": {
+      "title": "UU No. 26 Tahun 2000 tentang Pengadilan HAM",
+      "reference": "Pasal 10",
+      "quote": "Dalam hal tidak ditentukan lain dalam Undang-Undang ini, hukum acara atas perkara pelanggaran hak asasi manusia yang berat dilakukan berdasarkan ketentuan hukum acara pidana."
+    },
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "skb-ham-penangkapan",
+    "type": "quiz",
+    "topicId": "ham",
+    "subTopicId": "pengadilan-ham",
+    "account": "ham.harian",
+    "question": "Penangkapan untuk kepentingan penyidikan terhadap orang yang diduga keras melakukan pelanggaran HAM yang berat menurut UU 26/2000 dilakukan oleh…",
+    "options": [
+      "Kepala Kepolisian sebagai penyelidik tunggal",
+      "Jaksa Agung sebagai penyidik",
+      "Komnas HAM sebagai penyidik",
+      "Ketua Mahkamah Agung"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pasal 11 ayat (1) UU 26/2000: Jaksa Agung sebagai penyidik berwenang melakukan penangkapan berdasarkan bukti permulaan yang cukup.",
+    "simpleExplanation": "Untuk perkara HAM berat, yang menangkap dalam penyidikan adalah jaksa agung, bukan polisi biasa.",
+    "source": {
+      "title": "UU No. 26 Tahun 2000 tentang Pengadilan HAM",
+      "reference": "Pasal 11 ayat (1)",
+      "quote": "Jaksa Agung sebagai penyidik berwenang melakukan penangkapan untuk kepentingan penyidikan terhadap seseorang yang diduga keras melakukan pelanggaran hak asasi manusia yang berat berdasarkan bukti permulaan yang cukup."
+    },
     "status": "draft",
     "createdAt": "2026-12-07"
   }

@@ -40,6 +40,7 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 ## Login dan riwayat
 - **Login Google belum diuji dari ujung ke ujung.** Halaman Masuk menunggu `GOOGLE_CLIENT_ID` (lihat keputusan 76). Tanpa ID itu, halaman hanya menampilkan pesan.
-- **Sinkronisasi riwayat antarperangkat belum ada.** Pilihan: Google Drive `appDataFolder` (butuh scope dan layar persetujuan), atau tetap lokal dengan Cadangan progres (lihat keputusan 77).
+- **Sinkron Drive belum diuji end-to-end.** Butuh Client ID, API Google Drive aktif di proyek yang sama, dan scope `drive.appdata` di layar persetujuan. Klasifikasi scope (sensitif atau tidak) belum dipastikan. Lihat keputusan 77.
+- **Sinkron otomatis** belum ada; sengaja manual (keputusan 77). Pertimbangkan ulang bila riwayat sering tidak tersinkron.
 - **Timer 100 menit** masih satu nilai untuk semua mode. Perlu dibuat per mode.
 

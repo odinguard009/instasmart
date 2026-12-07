@@ -6,3 +6,5 @@ export const GOOGLE_CLIENT_ID: string = String(import.meta.env.VITE_GOOGLE_CLIEN
 
 /** Kunci penyimpanan identitas lokal. Sengaja TERPISAH dari state pengguna agar tidak ikut export. */
 export const ACCOUNT_STORAGE_KEY = 'instasmart:akun:v1';
+
+export const LAST_SYNC_STORAGE_KEY = 'instasmart:sinkron:v1';

@@ -6,6 +6,7 @@ import { FEED_CONFIG } from '@/config/feed';
 import { TRYOUT_CONFIG } from '@/config/tryout';
 import type { Card } from '@/content/schema';
 import { buildDailyPlan, extendPlan } from '@/domain/feedBuilder';
+import { mergeHistory } from '@/domain/historySync';
 import { eligibleCards } from '@/domain/moderation';
 import { sm2Next } from '@/domain/sm2';
 import { bumpStreak } from '@/domain/streak';
@@ -141,6 +142,11 @@ function patchModeration(state: UserState, cardId: string, patch: Moderation): U
 /** Mencatat satu tryout yang selesai di depan riwayat; batasnya dari TRYOUT_CONFIG.historyLimit. */
 export function recordTryout(state: UserState, entry: TryoutEntry): UserState {
   return { ...state, tryoutHistory: [entry, ...state.tryoutHistory].slice(0, TRYOUT_CONFIG.historyLimit) };
+}
+
+/** Menggabungkan riwayat dari Drive ke state yang berlaku SAAT INI (bukan snapshot lama), agar catatan baru tidak tertimpa. */
+export function mergeTryoutHistory(state: UserState, remote: readonly TryoutEntry[]): UserState {
+  return { ...state, tryoutHistory: mergeHistory(state.tryoutHistory, remote) };
 }
 
 export function setApproved(state: UserState, cardId: string, approved: boolean): UserState {

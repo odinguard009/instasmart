@@ -126,7 +126,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "UUD 1945 Pasal 24A ayat (1) (salinan di content/sources/uud-1945-kekuasaan-negara.md; Pasal 24C tidak dikutip)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-kekuasaan-negara.md",
+          "quote": "Mahkamah Agung berwenang mengadili pada tingkat kasasi, menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lainnya yang diberikan oleh undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "skb-uud-calon-ha",
@@ -2190,7 +2201,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "UU 41/1999 Kehutanan, Pasal 1 angka 4 (cuplikan BPK di content/sources/uu-41-1999-kehutanan.md; belum dicek ke Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-41-1999-kehutanan.md",
+          "quote": "Hutan negara adalah hutan yang berada pada tanah yang tidak dibebani hak atas tanah."
+        }
+      ]
+    }
   },
   {
     "id": "skb-perampasan-aset-retro",

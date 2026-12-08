@@ -1,0 +1,130 @@
+[
+  {
+    "id": "tkp10-pel-tanda-terima",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "pelayanan-publik",
+    "account": "tkp.bijak",
+    "question": "Pemohon meminta tanda terima tetapi formulirnya belum lengkap. Anda…",
+    "options": [
+      "beri tahu yang kurang, tanda terima menyusul",
+      "membuat tanda terima palsu agar pemohon tenang",
+      "menolak memberi penjelasan apa pun kepadanya",
+      "menyuruh pemohon kembali tanpa memberi tanda apa-apa",
+      "memberi tanda terima untuk formulir yang belum diisi lengkap"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tanda terima hanya diberikan setelah berkas lengkap.",
+    "simpleExplanation": "Kalau berkas belum lengkap, bilang yang kurang dan tanda terima menyusul.",
+    "scores": [
+      5,
+      1,
+      2,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp10-jejaring-jadwal-bersama",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "jejaring-kerja",
+    "account": "tkp.bijak",
+    "question": "Jadwal rapat lintas unit bentrok dengan tugas lapangan rekan. Anda…",
+    "options": [
+      "memaksa rekan hadir tanpa mempertimbangkan tugasnya",
+      "usul jadwal lain yang disepakati unit",
+      "membatalkan rapat tanpa memberi tahu unit lain",
+      "hadir sendiri dan mengatur keputusan tanpa rekan",
+      "menyuruh rekan menyusul nanti tanpa kepastian"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jadwal bersama dicari dengan kesepakatan semua unit.",
+    "simpleExplanation": "Usulkan jadwal lain yang disepakati semua unit.",
+    "scores": [
+      1,
+      5,
+      2,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp10-sosbud-pakaian-kerja",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "sosial-budaya",
+    "account": "tkp.bijak",
+    "question": "Rekan mengenakan busana yang menurut Anda kurang sesuai dengan etika kantor. Anda…",
+    "options": [
+      "menegur busananya di depan semua rekan",
+      "menertawakan busananya bersama teman lain",
+      "sampaikan masukan pribadi dengan santun",
+      "diam sepanjang hari tanpa memberi tahu apa pun",
+      "melaporkannya ke atasan tanpa bicara dulu dengannya"
+    ],
+    "answerIndex": 2,
+    "explanation": "Masukan tentang busana disampaikan secara pribadi dan santun.",
+    "simpleExplanation": "Kalau ada yang kurang sesuai aturan, sampaikan pribadi dengan santun.",
+    "scores": [
+      1,
+      1,
+      5,
+      2,
+      2
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "tkp10-tik-cadangan-berkas",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "tik",
+    "account": "tkp.bijak",
+    "question": "Berkas penting di laptop kerja belum dicadangkan dan laptop akan dibawa ke servis. Anda…",
+    "options": [
+      "menyerahkan laptop begitu saja tanpa mencadangkan apa pun",
+      "menghapus berkas itu sebelum servis agar lebih aman",
+      "menyimpan berkas di flashdisk tanpa catatan",
+      "cadangkan berkas sebelum diservis",
+      "meminta teknisi mencari berkas itu nanti"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cadangkan berkas penting sebelum perangkat diservis.",
+    "simpleExplanation": "Cadangkan dulu sebelum laptop diserahkan ke servis.",
+    "scores": [
+      2,
+      1,
+      2,
+      5,
+      1
+    ],
+    "source": {
+      "title": "Latihan TKP buatan sendiri; skor mengikuti logika umum aspek TKP, bukan kunci resmi",
+      "reference": "Aspek TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-07"
+  }
+]

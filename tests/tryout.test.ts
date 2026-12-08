@@ -209,3 +209,12 @@ describe('figural bergambar di Tryout', () => {
     }
   });
 });
+
+describe('kualitas pilihan kartu', () => {
+  it('setiap kartu kuis punya pilihan yang unik', () => {
+    const duplikat = library.cards
+      .filter((c) => c.type === 'quiz' && new Set(c.options).size !== c.options.length)
+      .map((c) => c.id);
+    expect(duplikat).toEqual([]);
+  });
+});

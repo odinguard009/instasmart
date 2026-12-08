@@ -2028,7 +2028,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "UU 42/1999 Jaminan Fidusia, Pasal 14 ayat (3) (salinan BPK di content/sources/uu-42-1999-fidusia.md; belum dicek ke Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-42-1999-fidusia.md",
+          "quote": "Jaminan Fidusia lahir pada tanggal yang sama dengan tanggal dicatatnya Jaminan Fidusia dalam Buku Daftar Fidusia."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ht-eksekutorial",

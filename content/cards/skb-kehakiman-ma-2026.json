@@ -1402,21 +1402,32 @@
     "account": "hir.hari.ini",
     "question": "Gugatan sederhana (Perma 4/2019) dibatasi nilai gugatan materiil paling banyak…",
     "options": [
-      "Rp100.000.000 dan diperiksa oleh tiga hakim",
-      "Rp1.000.000.000 dan diperiksa oleh dua hakim",
-      "Rp500.000.000 dan diperiksa oleh hakim tunggal",
-      "Rp50.000.000 dan diperiksa panitera pengganti"
+      "Rp100.000.000",
+      "Rp1.000.000.000",
+      "Rp500.000.000",
+      "Rp50.000.000"
     ],
     "answerIndex": 2,
-    "explanation": "Perma 4/2019 (perubahan atas Perma 2/2015): nilai gugatan materiil paling banyak Rp500 juta, diperiksa hakim tunggal, penyelesaian paling lama 25 hari kerja sejak sidang pertama.",
+    "explanation": "Pasal 1 angka 1 Perma 4/2019: nilai gugatan materiil paling banyak Rp500.000.000 (lima ratus juta rupiah). Pasal 1 angka 3: hakim dalam gugatan sederhana adalah hakim tunggal.",
     "simpleExplanation": "Gugatan sederhana = \"perkara kecil, cara cepat\": nilainya maksimal 500 juta rupiah dan hakimnya cuma satu orang.",
     "source": {
       "title": "Perma No. 4 Tahun 2019 jo. Perma 2/2015",
-      "reference": "Nilai gugatan dan hakim tunggal"
+      "reference": "Pasal 1 angka 1 dan angka 3 (Perma 4/2019)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "Perma 4/2019 (perubahan Perma 2/2015), Pasal 1 angka 1 (salinan BPK di content/sources/perma-4-2019-gugatan-sederhana.md; belum dicek ke Berita Negara)",
+      "quotes": [
+        {
+          "sourceFile": "perma-4-2019-gugatan-sederhana.md",
+          "quote": "Penyelesaian Gugatan Sederhana adalah tata cara pemeriksaan di persidangan terhadap gugatan perdata dengan nilai gugatan materiil paling banyak Rp500.000.000,00 (lima ratus juta rupiah) yang diselesaikan dengan tata cara dan pembuktiannya sederhana."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ecourt",

@@ -57,9 +57,9 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 
 ## Status terbaru (2026-12-08)
-- **Verifikasi SKB:** 71 dari 137 kartu SKB berkutipan verbatim (66 sebelumnya, ditambah 3 KUHAP: tersangka Pasal 90 ayat (1), penahanan Pasal 102 ayat (1)-(2), dan undue delay lewat Pasal 159 ayat (1), karena kata kunci "praperadilan" hanya ada di Pasal 159). Kutipan penahanan saat ini hanya memuat ayat (1) dan (2) sesuai kartu.
-- **Sisa 68 kartu SKB tanpa kutipan**, dibagi dua jenis:
-  - Sumber sudah ada di `content/sources/` tetapi pasalnya belum dikutip: SPPA Pasal 7 ayat (2) (kutipan terpisah per butir, belum bisa lolos ambang kunci), Pengadilan Tipikor Pasal 6 (tidak ditemukan di berkas), Pengadilan Pajak (upaya hukum), dan KUHP Pasal 1, 3, 65 (tidak ada di berkas).
+- **Verifikasi SKB:** 71 dari 137 kartu SKB berkutipan verbatim. Terakhir ditambah: tiga kartu KUHAP (tersangka Pasal 90 ayat (1), penahanan Pasal 102 ayat (1)-(2), undue delay lewat Pasal 159 ayat (1)) dan dua kartu lain (arbitrase lewat Pasal 59 ayat (3) UU 48/2009, yang pertanyaan dan jawabannya ditulis ulang agar sesuai teks; HAM berat lewat Pasal 7 UU 26/2000, yang kini ada di `content/sources/`).
+- **Sisa 66 kartu SKB tanpa kutipan**, dibagi dua jenis:
+  - Sumber sudah ada di `content/sources/` tetapi pasalnya belum dikutip atau tidak cocok: sebagian besar pasal UU 48/2009 yang dirujuk kartu (Pasal 2, 3, 8, 13, 27) tidak ada di berkas parsialnya; UU 14/1985 (Pasal 30 judex juris tidak memuat istilah yang dimaksud; Pasal 31, 46, 47, 69 belum ada); Pasal 56 UU 2/2004 tidak memuat aturan kasasi; SPPA Pasal 7 ayat (2) (kutipan terpisah per butir, belum bisa lolos ambang kunci); Pengadilan Tipikor Pasal 5-6 (berkas UU 46/2009 belum ada; URL JDIH yang dicoba mengembalikan 404); Pengadilan Pajak; dan KUHP Pasal 1, 3, 65 (tidak ada di berkas).
   - Sumber belum ada: HIR, RBg, Perma, UU Grasi, UU TPKS, UU PKDRT, UU Fidusia, UU Kehutanan, UUD 1945 Pasal 24C, dan UU Perampasan Aset (hanya ringkasan media).
 - **Bank SKB** belum mencapai ±300 soal. Penambahan soal baru butuh sumber teks lengkap.
 - **Desktop (≥1024 px):** navigasi samping (`SideNav`); feed dan Reels tetap 480 px, Tryout dan Tinjauan 760 px. Ponsel tidak berubah.

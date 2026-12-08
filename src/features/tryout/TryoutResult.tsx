@@ -4,19 +4,48 @@ import { scoreTryout, type TryoutQuestion } from '@/domain/tryout';
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 const pct = (n: number) => `${Math.round(n * 100)}%`;
 
+/** Keadaan tombol simpan nilai ke akun Google (Drive). */
+export interface SaveState {
+  signedIn: boolean;
+  /** Catatan yang belum tersimpan ke akun. */
+  pending: number;
+  busy: boolean;
+  note: string | null;
+  error: string | null;
+  onSave: () => void;
+}
+
 interface Props {
   mode: TryoutMode;
   seed: string;
   questions: TryoutQuestion[];
   answers: (number | undefined)[];
+  save: SaveState;
   onRestart: () => void;
   onMenu: () => void;
 }
 
-export function TryoutResult({ mode, seed, questions, answers, onRestart, onMenu }: Props) {
+export function TryoutResult({ mode, seed, questions, answers, save, onRestart, onMenu }: Props) {
   const result = scoreTryout(questions, answers);
   return (
     <div className="space-y-4 p-4">
+      <section aria-label="Simpan nilai" className="space-y-2 rounded-xl border border-line p-3 text-sm">
+        {save.signedIn ? (
+          <>
+            <p className="font-bold">Simpan nilai ke akun Google</p>
+            <p className="text-xs text-muted">{save.pending > 0 ? `${save.pending} hasil belum tersimpan ke akun.` : 'Semua hasil sudah tersimpan ke akun.'}</p>
+            <button type="button" onClick={save.onSave} disabled={save.busy} className="min-h-11 w-full rounded-xl bg-brand font-black text-white disabled:opacity-60">
+              {save.busy ? 'Menyimpan…' : 'Simpan nilai ke Google Drive'}
+            </button>
+          </>
+        ) : (
+          <p className="text-muted">
+            <a href="#/masuk" className="font-bold text-brand underline">Masuk untuk menyimpan nilai ke akun</a>, supaya riwayat tidak hilang saat data peramban dihapus.
+          </p>
+        )}
+        {save.note && <p role="status" className="text-emerald-600 dark:text-emerald-400">{save.note}</p>}
+        {save.error && <p role="alert" className="text-red-600 dark:text-red-400">{save.error}</p>}
+      </section>
       <section aria-label="Ringkasan hasil" className="space-y-2">
         <h2 className="text-lg font-black">Hasil: {result.totalCorrect} benar dari {result.total}</h2>
         <p className="text-xs text-muted">Paket {TRYOUT_CONFIG.modes[mode].label} · kode soal {seed} · dijawab {result.totalAnswered}</p>

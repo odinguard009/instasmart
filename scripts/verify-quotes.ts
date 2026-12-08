@@ -4,9 +4,21 @@ import { join } from 'node:path';
 import { checkQuotes } from '../src/content/verification';
 
 const root = join(import.meta.dirname, '..', 'content');
+interface Raw {
+  id: string;
+  type?: string;
+  options?: string[];
+  answerIndex?: number;
+  verification?: { quotes: { sourceFile: string; quote: string }[] };
+}
 const cards = readdirSync(join(root, 'cards'))
   .filter((f) => f.endsWith('.json'))
-  .flatMap((f) => JSON.parse(readFileSync(join(root, 'cards', f), 'utf8')) as { id: string; verification?: { quotes: { sourceFile: string; quote: string }[] } }[]);
+  .flatMap((f) => JSON.parse(readFileSync(join(root, 'cards', f), 'utf8')) as Raw[])
+  .map((c) => ({
+    id: c.id,
+    verification: c.verification,
+    keyText: c.type === 'quiz' && c.options && c.answerIndex !== undefined ? c.options[c.answerIndex] : undefined,
+  }));
 const readSource = (file: string) => {
   const path = join(root, 'sources', file);
   return existsSync(path) ? readFileSync(path, 'utf8') : undefined;

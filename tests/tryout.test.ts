@@ -218,3 +218,26 @@ describe('kualitas pilihan kartu', () => {
     expect(duplikat).toEqual([]);
   });
 });
+
+describe('bentuk dan panjang kunci TKP', () => {
+  // Bank tryout = kartu TKP yang punya penjelasan sederhana (yang diutamakan saat menyusun soal).
+  const tkp = library.cards.filter((c): c is Extract<typeof c, { type: 'quiz' }> => c.type === 'quiz' && c.topicId === 'tkp' && Boolean(c.simpleExplanation));
+  const MEN = /^(me|mem|men|meng|meny|menge|ber|be)/i;
+
+  it('kunci yang satu-satunya bukan kata kerja meN-/ber- tetap jarang (di bawah 6%)', () => {
+    const odd = tkp.filter((c) => {
+      const flags = c.options.map((o) => MEN.test(o));
+      return flags.filter((f) => !f).length === 1 && !flags[c.answerIndex];
+    });
+    expect(odd.length / tkp.length).toBeLessThan(0.06);
+  });
+
+  it('kunci yang satu-satunya paling pendek tetap jarang (di bawah 6%)', () => {
+    const shortest = tkp.filter((c) => {
+      const lens = c.options.map((o) => o.length);
+      const min = Math.min(...lens);
+      return lens[c.answerIndex] === min && lens.filter((l) => l === min).length === 1;
+    });
+    expect(shortest.length / tkp.length).toBeLessThan(0.06);
+  });
+});

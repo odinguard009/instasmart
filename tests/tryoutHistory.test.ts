@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { createInitialState, type TryoutEntry } from '@/state/schema';
 import { reviveState } from '@/state/persistence';
 import { recordTryout } from '@/state/reducers';
-import { pointRatio, skdEstimate, summarizeMode, toHistoryEntry } from '@/domain/tryoutHistory';
+import { pendingCount, pointRatio, skdEstimate, summarizeMode, toHistoryEntry } from '@/domain/tryoutHistory';
 import { TRYOUT_CONFIG } from '@/config/tryout';
 import type { TryoutResult } from '@/domain/tryout';
 
@@ -66,5 +66,13 @@ describe('riwayat tryout', () => {
     ]);
     expect(skdEstimate(tkpOnly)).toBe(505);
     expect(pointRatio(tkpOnly)).toBeCloseTo(505 / 550, 2);
+  });
+
+  it('pendingCount: catatan lebih baru dari sinkron terakhir saja; tanpa sinkron semuanya', () => {
+    const at = (id: string, when: string): TryoutEntry => ({ id, at: when, mode: 'skd', correct: 1, total: 2, sections: [] });
+    const list = [at('p1', '2026-12-07T10:00:00.000Z'), at('p2', '2026-12-08T10:00:00.000Z'), at('p3', '2026-12-09T10:00:00.000Z')];
+    expect(pendingCount(list, null)).toBe(3);
+    expect(pendingCount(list, '2026-12-08T10:00:00.000Z')).toBe(1);
+    expect(pendingCount(list, '2026-12-10T00:00:00.000Z')).toBe(0);
   });
 });

@@ -52,3 +52,7 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Berikutnya:** mode tryout diselaraskan dengan format terbaru yang diverifikasi; timer per mode; analisis skor per bagian.
 - **Catatan:** tombstone untuk favorit yang dihapus, dan UI verifikasi di halaman Review.
 
+## Status login dan nilai (diperbarui)
+- **GOOGLE_CLIENT_ID belum diatur di repo GitHub (variabel `total_count: 0`).** Tanpa variabel itu, login dan simpan nilai tidak bisa dipakai di situs. Langkah: buat OAuth Client ID tipe Web application di Google Cloud, tambahkan origin `https://odinguard009.github.io` (plus localhost untuk uji lokal), lalu di GitHub: Settings → Secrets and variables → Actions → Variables → `GOOGLE_CLIENT_ID`. Deploy ulang setelahnya.
+- Tombol simpan nilai dan halaman Masuk sudah dibangun; belum diuji dari ujung ke ujung dengan akun asli.
+

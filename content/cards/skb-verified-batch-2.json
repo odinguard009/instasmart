@@ -7,16 +7,16 @@
     "account": "anti.rasuah",
     "question": "Penyedia jasa keuangan wajib menyampaikan laporan Transaksi Keuangan Mencurigakan kepada PPATK paling lama…",
     "options": [
-      "3 (tiga) hari kerja setelah transaksi diketahui",
+      "paling lama 3 (tiga) hari kerja",
       "14 (empat belas) hari kalender",
       "1 (satu) bulan sejak transaksi",
       "30 (tiga puluh) hari kerja sejak transaksi dilakukan oleh bank pelapor"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 23 ayat (1) UU 8/2010 menetapkan Transaksi Keuangan Mencurigakan dilaporkan sesegera mungkin paling lama 3 (tiga) hari kerja setelah diketahui. Rujukan pasal perlu dicek ulang.",
+    "explanation": "ketentuan pelaporan ayat (1) UU 8/2010 menetapkan Transaksi Keuangan Mencurigakan dilaporkan sesegera mungkin paling lama 3 (tiga) hari kerja setelah diketahui. Rujukan .",
     "simpleExplanation": "Laporan transaksi mencurigakan ke PPATK paling lama 3 hari kerja.",
     "source": {
-      "title": "UU 8/2010 Pasal 24",
+      "title": "UU 8/2010",
       "reference": "Ketentuan dalam uu-8-2010-tppu.md",
       "quote": "paling lama 3 (tiga) hari kerja setelah penyedia jasa keuangan"
     },
@@ -26,7 +26,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-08",
-      "standard": "UU 8/2010 Pasal 24 (salinan dari uu-8-2010-tppu.md; belum dicek ke JDIH resmi)",
+      "standard": "UU 8/2010  (salinan dari uu-8-2010-tppu.md; belum dicek ke JDIH resmi)",
       "quotes": [
         {
           "sourceFile": "uu-8-2010-tppu.md",
@@ -81,7 +81,7 @@
     "options": [
       "hiburan dan pesta masyarakat",
       "penambahan tenaga kerja industri",
-      "pelayanan kesehatan dan/atau ilmu pengetahuan",
+      "pelayanan kesehatan dan/atau pengembangan ilmu pengetahuan dan teknologi",
       "promosi perdagangan barang impor ke pasar luar negeri tanpa izin resmi"
     ],
     "answerIndex": 2,
@@ -270,7 +270,7 @@
     "source": {
       "title": "UU 4/1996 tentang Hak Tanggungan (sifat)",
       "reference": "Ketentuan dalam uu-4-1996-hak-tanggungan.md",
-      "quote": "tidak dapat dibagi-bagi"
+      "quote": "l 2 \"(1) Hak Tanggungan mempunyai sifat tidak dapat dibagi-bagi, kecuali jika diperjanjikan dalam Akta Pemberian Hak Tanggu"
     },
     "needsVerification": true,
     "status": "draft",
@@ -282,7 +282,7 @@
       "quotes": [
         {
           "sourceFile": "uu-4-1996-hak-tanggungan.md",
-          "quote": "tidak dapat dibagi-bagi"
+          "quote": "l 2 \"(1) Hak Tanggungan mempunyai sifat tidak dapat dibagi-bagi, kecuali jika diperjanjikan dalam Akta Pemberian Hak Tanggu"
         }
       ]
     }
@@ -293,9 +293,9 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "anti.rasuah",
-    "question": "Hak atas tanah yang dapat dibebani Hak Tanggungan adalah…",
+    "question": "Salah satu hak atas tanah yang dapat dibebani Hak Tanggungan adalah…",
     "options": [
-      "Hak Milik, Hak Guna Usaha, dan Hak Guna Bangunan",
+      "Hak Milik",
       "Hak Sewa untuk Bangunan saja",
       "Hak Ulayat dan semua jenis Hak Pakai tanpa pembatasan jangka waktu",
       "Hak Pengelolaan dan hak adat"
@@ -306,7 +306,7 @@
     "source": {
       "title": "UU 4/1996 Pasal 4 ayat (1)",
       "reference": "Ketentuan dalam uu-4-1996-hak-tanggungan.md",
-      "quote": "Hak Milik"
+      "quote": "a. Hak Milik; b. Hak Guna Usaha; c. Hak Guna Bangunan"
     },
     "needsVerification": true,
     "status": "draft",
@@ -318,7 +318,7 @@
       "quotes": [
         {
           "sourceFile": "uu-4-1996-hak-tanggungan.md",
-          "quote": "Hak Milik"
+          "quote": "a. Hak Milik; b. Hak Guna Usaha; c. Hak Guna Bangunan"
         }
       ]
     }
@@ -369,7 +369,7 @@
     "options": [
       "bersalah sampai ada bukti sebaliknya",
       "bersalah jika ada saksi tunggal",
-      "tidak bersalah sampai dibuktikan kesalahannya secara sah",
+      "tidak bersalah, sampai dibuktikan kesalahannya secara sah",
       "tidak bersalah tanpa perlu sidang asalkan ada pengakuan tertulis dari tersangka"
     ],
     "answerIndex": 2,
@@ -439,7 +439,7 @@
     "account": "anti.rasuah",
     "question": "Ombudsman merupakan lembaga negara yang bersifat…",
     "options": [
-      "mandiri dan tidak memiliki hubungan organik dengan lembaga negara lain",
+      "mandiri dan tidak memiliki hubungan organik",
       "bagian dari kementerian dalam negeri",
       "unit kerja Mahkamah Agung yang mengurus administrasi perkara di seluruh daerah",
       "cabang partai politik tertentu"
@@ -517,7 +517,7 @@
       "tingkat kasasi dari Mahkamah Agung setelah putusan banding di pengadilan negeri"
     ],
     "answerIndex": 2,
-    "explanation": "UU 14/2002 Pasal 6 ayat (1): Pengadilan Pajak merupakan Pengadilan tingkat pertama dan terakhir dalam memeriksa dan memutus Sengketa Pajak. Pasal ini perlu dicek ulang ke teks terbaru.",
+    "explanation": "UU 14/2002 Ketentuan tingkat pengadilan: Pengadilan Pajak merupakan Pengadilan tingkat pertama dan terakhir dalam memeriksa dan memutus Sengketa Pajak. Pasal ini perlu dicek ulang ke teks terbaru.",
     "simpleExplanation": "Pengadilan Pajak tingkat pertama dan terakhir.",
     "source": {
       "title": "UU 14/2002 tentang Pengadilan Pajak (tingkat)",

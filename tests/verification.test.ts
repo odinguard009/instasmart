@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkQuotes, normalizeForQuote } from '@/content/verification';
+import { checkQuotes, keyOverlap, normalizeForQuote } from '@/content/verification';
 
 const sources: Record<string, string> = {
   'uu.md': '## Pasal 2\n\n"Pengadilan HAM merupakan  pengadilan khusus\nyang berada di lingkungan Peradilan Umum."',
@@ -25,5 +25,21 @@ describe('pemeriksa kutipan verifikasi', () => {
   it('kartu tanpa verifikasi diabaikan; tanda kutip miring disamakan', () => {
     expect(checkQuotes([{ id: 'polos' }], read)).toEqual([]);
     expect(normalizeForQuote('Hakim\u2019s  “kata”')).toBe("Hakim's \"kata\"");
+  });
+});
+
+describe('aturan kualitas kutipan', () => {
+  it('kutipan di bawah 25 karakter ditolak sebagai terlalu pendek', () => {
+    const cards = [{ id: 'pendek', verification: { quotes: [{ sourceFile: 'uu.md', quote: 'Hak Milik' }] } }];
+    expect(checkQuotes(cards, read)[0]?.reason).toBe('kutipan-terlalu-pendek');
+  });
+
+  it('kunci yang tidak muncul di kutipan ditandai', () => {
+    const cards = [{ id: 'salah-kunci', keyText: 'Bank Indonesia menerbitkan uang', verification: { quotes: [{ sourceFile: 'uu.md', quote: 'Pengadilan HAM merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum.' }] } }];
+    expect(checkQuotes(cards, read).map((p) => p.reason)).toEqual(['kunci-tidak-di-kutipan']);
+  });
+
+  it('keyOverlap: kunci yang kata-katanya ada di kutipan lolos', () => {
+    expect(keyOverlap('pengadilan khusus', 'Pengadilan HAM merupakan pengadilan khusus yang berada')).toBe(1);
   });
 });

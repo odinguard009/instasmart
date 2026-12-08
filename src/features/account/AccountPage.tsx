@@ -7,21 +7,13 @@ import { useEffect, useRef, useState } from 'react';
 import { GOOGLE_CLIENT_ID } from '@/config/account';
 import { SubPageHeader } from '@/components/SubPageHeader';
 import { parseCredential, type Account } from '@/domain/account';
-import { DriveError } from '@/lib/driveAppData';
-import { clearAccount, readAccount, readLastSync, saveAccount, saveLastSync } from '@/lib/accountStorage';
-import { loadGoogleIdentity, requestDriveToken } from '@/lib/googleIdentity';
+import { clearAccount, readAccount, readLastSync, saveAccount } from '@/lib/accountStorage';
+import { loadGoogleIdentity } from '@/lib/googleIdentity';
 import { browserStorage } from '@/state/persistence';
-import { useActions, useStore } from '@/state/store';
-import { pullAndPush } from './syncState';
+import { runDriveSync, syncErrorMessage } from './driveSync';
 
 const storage = browserStorage();
 const dateFmt = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-
-function syncErrorMessage(error: unknown): string {
-  if (error instanceof DriveError) return error.message;
-  if (error instanceof TypeError) return 'Tidak bisa terhubung ke Google Drive. Periksa koneksi internetmu, lalu coba lagi.';
-  return 'Sinkron gagal. Data di perangkat ini tidak diubah.';
-}
 
 export function AccountPage() {
   const [account, setAccount] = useState<Account | null>(() => readAccount(storage));
@@ -32,7 +24,6 @@ export function AccountPage() {
   const [syncError, setSyncError] = useState<string | null>(null);
   const [lastSync, setLastSync] = useState<string | null>(() => readLastSync(storage));
   const buttonRef = useRef<HTMLDivElement>(null);
-  const { mergeRemoteState } = useActions();
 
   useEffect(() => {
     if (!GOOGLE_CLIENT_ID || account) return;
@@ -80,16 +71,11 @@ export function AccountPage() {
     setSyncNote(null);
     setSyncError(null);
     try {
-      const token = await requestDriveToken(GOOGLE_CLIENT_ID, account.sub);
-      const s = useStore.getState();
-      const outcome = await pullAndPush(token, { tryoutHistory: s.tryoutHistory, progress: s.progress, favorites: s.favorites, streak: s.streak });
-      mergeRemoteState(outcome.remote);
-      const now = new Date().toISOString();
-      saveLastSync(storage, now);
-      setLastSync(now);
-      const parts = [`Data tersinkron. ${outcome.remote.tryoutHistory.length} catatan riwayat dan ${Object.keys(outcome.remote.progress).length} kartu berprogres dibaca dari Drive.`];
-      if (outcome.dropped > 0) parts.push(`${outcome.dropped} catatan rusak dilewati.`);
-      if (!outcome.saved) parts.push('Tarik berhasil, tetapi menyimpan ke Drive gagal. Coba sinkron lagi.');
+      const sum = await runDriveSync(GOOGLE_CLIENT_ID, account.sub);
+      setLastSync(sum.syncedAt);
+      const parts = [`Data tersinkron. ${sum.remoteRecords} catatan riwayat dibaca dari Drive.`];
+      if (sum.dropped > 0) parts.push(`${sum.dropped} catatan rusak dilewati.`);
+      if (!sum.saved) parts.push('Tarik berhasil, tetapi menyimpan ke Drive gagal. Coba sinkron lagi.');
       setSyncNote(parts.join(' '));
     } catch (err) {
       setSyncError(syncErrorMessage(err));

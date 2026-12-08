@@ -56,3 +56,13 @@ export function summarizeMode(entries: readonly TryoutEntry[], mode: TryoutMode)
   const best = same.reduce<TryoutEntry | undefined>((b, e) => (b === undefined || pointRatio(e) > pointRatio(b) ? e : b), undefined);
   return { count: same.length, latest: same[0], best };
 }
+
+/**
+ * Jumlah catatan yang belum tersimpan ke akun: yang waktunya lebih baru daripada sinkron terakhir.
+ * Tanpa sinkron sebelumnya (null), semua catatan dihitung belum tersimpan.
+ */
+export function pendingCount(entries: readonly TryoutEntry[], lastSync: string | null): number {
+  if (lastSync === null) return entries.length;
+  return entries.filter((e) => e.at > lastSync).length;
+}
+

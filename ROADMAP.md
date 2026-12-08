@@ -57,7 +57,7 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 
 ## Status terbaru (2026-12-08)
-- **Verifikasi SKB:** 69 dari 137 kartu SKB berkutipan verbatim (66 sebelumnya, ditambah 3 KUHAP: tersangka Pasal 90 ayat (1), penahanan Pasal 102 ayat (1)-(2), dan undue delay lewat Pasal 159 ayat (1), karena kata kunci "praperadilan" hanya ada di Pasal 159). Kutipan penahanan saat ini hanya memuat ayat (1) dan (2) sesuai kartu.
+- **Verifikasi SKB:** 71 dari 137 kartu SKB berkutipan verbatim (66 sebelumnya, ditambah 3 KUHAP: tersangka Pasal 90 ayat (1), penahanan Pasal 102 ayat (1)-(2), dan undue delay lewat Pasal 159 ayat (1), karena kata kunci "praperadilan" hanya ada di Pasal 159). Kutipan penahanan saat ini hanya memuat ayat (1) dan (2) sesuai kartu.
 - **Sisa 68 kartu SKB tanpa kutipan**, dibagi dua jenis:
   - Sumber sudah ada di `content/sources/` tetapi pasalnya belum dikutip: SPPA Pasal 7 ayat (2) (kutipan terpisah per butir, belum bisa lolos ambang kunci), Pengadilan Tipikor Pasal 6 (tidak ditemukan di berkas), Pengadilan Pajak (upaya hukum), dan KUHP Pasal 1, 3, 65 (tidak ada di berkas).
   - Sumber belum ada: HIR, RBg, Perma, UU Grasi, UU TPKS, UU PKDRT, UU Fidusia, UU Kehutanan, UUD 1945 Pasal 24C, dan UU Perampasan Aset (hanya ringkasan media).

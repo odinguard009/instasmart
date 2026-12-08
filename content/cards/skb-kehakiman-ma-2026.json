@@ -394,15 +394,15 @@
     "topicId": "htn",
     "subTopicId": "kekuasaan-kehakiman",
     "account": "konstitusi.kece",
-    "question": "Penyelesaian sengketa melalui arbitrase menurut UU Kekuasaan Kehakiman…",
+    "question": "Jika para pihak tidak melaksanakan putusan arbitrase secara sukarela, menurut UU Kekuasaan Kehakiman putusan itu…",
     "options": [
-      "dilarang karena hanya pengadilan negara yang boleh memutus sengketa",
-      "tetap diperbolehkan; putusannya final dan mengikat, dan bila tidak dijalankan sukarela dieksekusi atas perintah ketua pengadilan negeri",
-      "boleh, tetapi putusannya harus selalu dikuatkan lewat banding ke pengadilan tinggi",
-      "boleh, dan putusannya dieksekusi langsung oleh arbiter tanpa pengadilan"
+      "dieksekusi langsung oleh arbiter tanpa perintah pengadilan",
+      "dilaksanakan atas perintah ketua pengadilan negeri, atas permohonan salah satu pihak yang bersengketa",
+      "dibatalkan otomatis karena arbitrase dilarang oleh UU Kekuasaan Kehakiman",
+      "harus diajukan banding ke pengadilan tinggi sebelum dapat dijalankan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 58-59 UU 48/2009: upaya penyelesaian di luar pengadilan melalui arbitrase tetap diperbolehkan; putusan arbitrase bersifat final dan mengikat; pelaksanaannya atas perintah ketua pengadilan negeri.",
+    "explanation": "Pasal 59 ayat (3) UU 48/2009: jika para pihak tidak melaksanakan putusan arbitrase secara sukarela, putusan dilaksanakan berdasarkan perintah ketua pengadilan negeri atas permohonan salah satu pihak. Putusan arbitrase bersifat final dan mengikat (Pasal 59 ayat (2)).",
     "simpleExplanation": "Arbiter itu hakim swasta yang dipilih para pihak. Putusannya sudah final. Kalau yang kalah membandel, baru minta bantuan ketua PN untuk \"memaksa\".",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
@@ -410,7 +410,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "UU 48/2009 Kekuasaan Kehakiman, Pasal 59 ayat (3) (salinan di content/sources/uu-48-2009-kekuasaan-kehakiman.md; teks JDIH Kemenkeu; belum dicek ke JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kekuasaan-kehakiman.md",
+          "quote": "Dalam hal para pihak tidak melaksanakan putusan arbitrase secara sukarela, putusan dilaksanakan berdasarkan perintah ketua pengadilan negeri atas permohonan salah satu pihak yang bersengketa."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kk-campur-tangan",
@@ -862,7 +873,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "UU 26/2000 tentang Pengadilan HAM, Pasal 7 (salinan JDIH Kemenkeu di content/sources/uu-26-2000-pengadilan-ham.md; belum dicek ke JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham.md",
+          "quote": "Pelanggaran hak asasi manusia yang berat meliputi: a. kejahatan genosida; b. kejahatan terhadap kemanusiaan."
+        }
+      ]
+    }
   },
   {
     "id": "skb-tipikor-hakim",

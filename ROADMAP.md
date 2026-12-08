@@ -4,9 +4,9 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 ## Segera berguna (masih PWA)
 
-- **Verifikasi konten oleh manusia.** Semua kartu masih `draft`. Cocokkan dengan teks resmi, lalu ubah `status` menjadi `approved` di JSON (atau setujui lewat halaman Review). Prioritas: 2329 dari 3113 kartu bertanda `needsVerification`.
+- **Verifikasi konten oleh manusia.** Semua kartu masih `draft`. Cocokkan dengan teks resmi, lalu ubah `status` menjadi `approved` di JSON (atau setujui lewat halaman Review). Prioritas: 2937 dari 3733 kartu bertanda `needsVerification`.
 - **Kutipan teks resmi di `content/sources/`.** Saat fondasi dibuat, situs peraturan resmi menolak akses otomatis. Isi folder ini dengan teks pasal yang disalin dari sumber resmi, lalu pakai generator.
-- **Lebih banyak kartu per sub-topik.** Pustaka sekarang 3113 kartu di 33 topik; banyak topik baru baru berisi 8-16 kartu. Feed tanpa batas akan mendaur ulang kartu lebih cepat untuk topik tipis.
+- **Lebih banyak kartu per sub-topik.** Pustaka sekarang 3733 kartu di 33 topik; banyak topik baru baru berisi 8-16 kartu. Feed tanpa batas akan mendaur ulang kartu lebih cepat untuk topik tipis.
 - **Peta cakupan (jujur).** Belum "seluruh ilmu hukum". Sudah ada: pengantar ilmu hukum, HTN, HAN/PTUN, perdata, acara perdata, pidana, acara pidana, pidana khusus, peradilan anak, peradilan militer, peradilan agama, keluarga & waris, dagang/bisnis, internasional, HAM, agraria, ketenagakerjaan, lingkungan, adat, HKI, konsumen & persaingan, etika hakim, ilmu perundang-undangan, pemilu, pajak, siber & PDP, perbankan & pasar modal, hukum kesehatan (enam terakhir masih tipis, 10-17 kartu). Acara pidana KUHAP baru: praperadilan, upaya paksa, keadilan restoratif, dan DPA ditulis dari artikel ulasan (`content/sources/kuhap-2025-praperadilan-rj-dpa.md`), belum dari teks UU; pengakuan bersalah (plea bargain) dan sidang DPA menurut SEMA 1/2026 ditulis dari berita Hukumonline (`content/sources/sema-1-2026-plea-dpa.md`), teks SEMA belum dibaca langsung; upaya hukum atas putusan bebas ditulis sebagai perdebatan dari artikel MARINews dan kolom Hukumonline (`content/sources/kuhap-2025-upaya-hukum-putusan-bebas.md`), nomor pasal belum dicocokkan dengan teks UU; saksi mahkota ditulis dari kolom Hukumonline dan artikel MARINews (`content/sources/kuhap-2025-saksi-mahkota.md`), nomor pasal juga belum dicocokkan; kritik keadilan restoratif di tahap penyelidikan dari artikel opini MARINews (`content/sources/kuhap-2025-rj-penyelidikan.md`); lima penyaring kasasi Pasal 299 ayat (2) dan PERMA 2/2026 (pedoman pemidanaan terorisme) dari MARINews (`content/sources/kuhap-2025-pembatasan-kasasi.md`). SEMA 4/2026 disebut di artikel tetapi belum dibaca. Alasan PK Pasal 318 ayat (5)-(6), PK kedua, dan usulan enam lapis disiplin pemeriksaan PK dari MARINews (`content/sources/kuhap-2025-peninjauan-kembali.md`). Permufakatan jahat, persiapan, dan percobaan KUHP Nasional (Pasal 13-19) beserta indikator batas persiapan/pelaksanaan dari MARINews (`content/sources/kuhp-2023-persiapan-percobaan.md`); plafon sepertiga untuk permufakatan jahat disimpulkan dari urutan dalam artikel, belum dicek ke teks Pasal 13. UU 1/2026 tentang Penyesuaian Pidana (minimum khusus dihapus kecuali HAM berat/terorisme/korupsi/TPPU, pola kumulatif-alternatif, Pasal 3 ayat (7), eksekusi denda) dari dua artikel MARINews (`content/sources/uu-1-2026-penyesuaian-pidana.md`); daftar pasal UU Narkotika yang dicabut berbeda antara metadata BPK dan artikel, belum dicek ke teks resmi. Belum: hukum laut lebih dalam, teknik perancangan peraturan, yurisprudensi pilihan, SEMA/PERMA selain SEMA 1/2026.
 - **CPNS: TIU figural** sudah ada di Tryout sebagai gambar (keputusan 84); kartu di feed masih teks (keputusan 83). TIU dan TKP masih sedikit soal per sub-topik.
 - **Ekspor status review.** Persetujuan di halaman Review tersimpan lokal; belum ada cara menuliskannya kembali ke file JSON repo selain mengedit manual.
@@ -18,7 +18,7 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Tes komponen terperinci di peramban.** `npm run smoke` sudah jalan di CI sebelum deploy, tetapi hanya cek kasar (error konsol, beberapa teks, screenshot).
 
 - **Periksa ulang bocoran panjang opsi** bila bank diperbesar (tes `bank soal terkurasi` menjaga batas 45% per bagian).
-- **Perbarui materi pokok SKB begitu MA menerbitkannya** (SKB CAT 30 Maret - 6 April 2027). Sekarang dipakai daftar 2024. Tambah juga: soal TIU figural, psikotes, potensi akademik tertulis, dan membaca kitab kuning (calon hakim agama) belum ada.
+- **Perbarui materi pokok SKB begitu MA menerbitkannya** (SKB CAT 30 Maret - 6 April 2027). Sekarang dipakai daftar 2024. Tambah juga: potensi akademik tertulis dan membaca kitab kuning (calon hakim agama) belum ada.
 - **Teks resmi PermenPANRB 18/2026, KepmenPANRB 674/2026, dan UU Perampasan Aset** belum dibaca langsung (hanya ringkasan media).
 - **Bank Tryout** (lihat status terbaru di bagian paling bawah). Materi pokok SKB 2026, teks resmi PermenPANRB 18/2026 dan KepmenPANRB 674/2026 belum dapat dibaca langsung. Potensi akademik dan kitab kuning belum ada.
 
@@ -32,8 +32,8 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 ## TOEFL dan psikotes (belum lengkap)
 - **Listening TOEFL** disajikan sebagai bacaan, tanpa audio (keputusan 80; `toefl-listening.json`).
-- **Written Expression TOEFL**: ada 14 kartu (`toefl-written.json`). Bentuk error identification penuh belum dibuat.
-- **Bank TOEFL**: Reading mencapai target 50 bacaan. Structure belum mencapai target 40 (cek dengan `npm run validate:content`).
+- **Written Expression TOEFL** (error identification): 14 kartu di `toefl-written.json`. Target 25 soal per tes belum tercapai.
+- **Bank TOEFL**: Reading 50 soal (18 + 12 + 20 kartu), sudah mencapai target. Structure 31 kartu melengkapi kalimat dan 14 error identification; format per tes perlu dicocokkan dengan `content/sources/toefl-itp-level1-format.md`.
 - **Psikotes**: deret angka, hitung cepat, Kraepelin, dan analogi verbal sudah dibuat program (`psikotes.test.ts`, `analogi.test.ts`); figural bergambar ada di Tryout. Tes kepribadian belum ada.
 - **Timer** sekarang per mode (keputusan 81).
 
@@ -46,9 +46,9 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 ## Rencana besar (disetujui 2026-12-08)
 - **Selesai:** sinkron Drive v2 (skor, progres, streak, favorit). Lihat keputusan 78.
-- **Berikutnya:** pipeline verifikasi AI (metadata verifikasi per kartu, kutipan verbatim, tanggal dan standar yang dipakai), lalu pengecekan terjadwal setiap 3 hari.
+- **Selesai:** pipeline verifikasi AI (metadata verifikasi per kartu, kutipan verbatim, tanggal dan standar yang dipakai). Pengecekan terjadwal 3 harian dibuat sebagai tugas terjadwal.
 - **Berikutnya:** bank soal untuk TWK, TIU, TKP, SKB, TOEFL (termasuk Listening sebagai bacaan, keputusan 80), dan psikotes diperbesar sesuai target di rencana.
-- **Berikutnya:** mode tryout diselaraskan dengan format terbaru yang diverifikasi; timer per mode; analisis skor per bagian.
+- **Sebagian selesai:** timer per mode dan skor per bagian sudah ada. Penyelarasan dengan format terbaru menunggu dokumen resmi.
 - **Catatan:** tombstone untuk favorit yang dihapus, dan UI verifikasi di halaman Review.
 
 ## Status login dan nilai (diperbarui)
@@ -57,13 +57,13 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 
 ## Status terbaru (2026-12-08)
-- **Verifikasi SKB:** 64 dari 137 kartu SKB berkutipan verbatim (49 sebelumnya, ditambah 15 di `skb-kehakiman-ma-2026.json`: Pasal 24, 24A, 2, 5, 10, 11, MA PK, PHI, HT, arbitrase, kepailitan, PA, KEPPH, KUHP Pasal 2). Penjelasan kartu pailit dipangkas agar hanya memuat yang ada di kutipan.
-- **Sisa 73 kartu SKB tanpa kutipan**, dibagi dua jenis:
-  - Sumber sudah ada di `content/sources/` tetapi pasalnya belum dikutip: SPPA Pasal 7 ayat (2) (kutipan terpisah per butir, belum bisa lolos ambang kunci), Pengadilan Tipikor Pasal 6, Pengadilan Pajak (upaya hukum), KUHAP 2025 (berkas berupa ulasan, bukan teks pasal), dan KUHP Pasal 1, 3, 65 (tidak ada di berkas).
+- **Verifikasi SKB:** 66 dari 137 kartu SKB berkutipan verbatim (49 sebelumnya, ditambah 17 di `skb-kehakiman-ma-2026.json`: Pasal 24, 24A, 2, 5, 10, 11, MA PK, PHI, HT, arbitrase, kepailitan, PA, KEPPH, KUHP Pasal 2, SPPA Pasal 1 angka 3, KUHAP Pasal 96). Penjelasan kartu pailit dipangkas agar hanya memuat yang ada di kutipan.
+- **Sisa 71 kartu SKB tanpa kutipan**, dibagi dua jenis:
+  - Sumber sudah ada di `content/sources/` tetapi pasalnya belum dikutip: SPPA Pasal 7 ayat (2) (kutipan terpisah per butir, belum bisa lolos ambang kunci), Pengadilan Tipikor Pasal 6 (tidak ditemukan di berkas), Pengadilan Pajak (upaya hukum), KUHAP 2025 Pasal 90, 102, 158 (ada di `kuhap-2025-upaya-paksa-praperadilan.md` tetapi belum dikutip), dan KUHP Pasal 1, 3, 65 (tidak ada di berkas).
   - Sumber belum ada: HIR, RBg, Perma, UU Grasi, UU TPKS, UU PKDRT, UU Fidusia, UU Kehutanan, UUD 1945 Pasal 24C, dan UU Perampasan Aset (hanya ringkasan media).
 - **Bank SKB** belum mencapai ±300 soal. Penambahan soal baru butuh sumber teks lengkap.
 - **Desktop (≥1024 px):** navigasi samping (`SideNav`); feed dan Reels tetap 480 px, Tryout dan Tinjauan 760 px. Ponsel tidak berubah.
 - **Pintasan keyboard tryout:** panah kiri/kanan pindah soal, huruf A–E memilih jawaban. Angka tidak dipakai (lihat keputusan 89).
-- **Smoke test lokal:** seluruh langkah berjalan kecuali `16-review-setujui` (klik "Tandai sudah diverifikasi" menggantung di Playwright lokal, dan versi tanpa perubahan ini juga gagal di sana). Penyebab belum dipastikan; kemungkinan karena peramban uji lokal yang baru dipasang. CI perlu dicek setelah push.
+- **Smoke test:** CI (run 48078662903) lolos penuh, termasuk langkah `16-review-setujui`. Di lingkungan lokal langkah itu menggantung pada klik "Tandai sudah diverifikasi", dan versi tanpa perubahan ini juga gagal di titik yang sama. Penyebabnya belum diselidiki di lingkungan lokal.
 - **Verifikasi 2026 terhadap JDIH/Lembaran Negara resmi:** belum dilakukan; butuh dokumen resmi.
 - **Ditunda atas permintaan pemilik:** login Google (`GOOGLE_CLIENT_ID`).

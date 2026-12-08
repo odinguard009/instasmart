@@ -1018,7 +1018,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-08",
+      "standard": "UU 11/2012 tentang SPPA, Pasal 1 angka 3 (salinan di content/sources/uu-11-2012-sppa-diversi.md; belum dicek ke JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-diversi.md",
+          "quote": "Anak yang Berkonflik dengan Hukum yang selanjutnya disebut Anak adalah anak yang telah berumur 12 (dua belas) tahun, tetapi belum berumur 18 (delapan belas) tahun yang diduga melakukan tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "skb-sppa-diversi",
@@ -1558,7 +1569,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-08",
+      "standard": "UU 20/2025 KUHAP baru, Pasal 96 (salinan DataHukum, agregator; belum dicek ke JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhap-2025-upaya-paksa-praperadilan.md",
+          "quote": "Penangkapan dilakukan paling lama 1x24 (satu kali dua puluh empat) jam, kecuali ditentukan lain oleh Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhap-tahan",

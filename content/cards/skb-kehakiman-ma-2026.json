@@ -944,7 +944,22 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "UU 46/2009 tentang Pengadilan Tipikor, Pasal 6 huruf b dan c (salinan PDF di content/sources/uu-46-2009-pengadilan-tipikor.md; belum dicek ke JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-46-2009-pengadilan-tipikor.md",
+          "quote": "tindak pidana pencucian uang yang tindak pidana asalnya adalah tindak pidana korupsi; dan/atau"
+        },
+        {
+          "sourceFile": "uu-46-2009-pengadilan-tipikor.md",
+          "quote": "tindak pidana yang secara tegas dalam undang-undang lain ditentukan sebagai tindak pidana korupsi."
+        }
+      ]
+    }
   },
   {
     "id": "skb-perikanan",

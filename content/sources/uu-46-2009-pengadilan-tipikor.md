@@ -12,3 +12,16 @@
 ## Pasal 26
 
 "(1) Dalam memeriksa, mengadili, dan memutus perkara tindak pidana korupsi dilakukan dengan majelis hakim berjumlah ganjil sekurang-kurangnya 3 (tiga) orang hakim dan sebanyak-banyaknya 5 (lima) orang hakim, terdiri dari Hakim Karier dan Hakim ad hoc. (2) Dalam hal majelis hakim sebagaimana dimaksud pada ayat (1) berjumlah 5 (lima) orang hakim, maka komposisi majelis hakim adalah 3 (tiga) banding 2 (dua) dan dalam hal majelis hakim berjumlah 3 (tiga) orang hakim, maka komposisi majelis hakim adalah 2 (dua) banding 1 (satu)."
+
+## Pasal 6
+
+> Pengadilan Tindak Pidana Korupsi sebagaimana dimaksud dalam Pasal 5 berwenang memeriksa, mengadili, dan memutus perkara:
+
+> a. tindak pidana korupsi;
+
+> b. tindak pidana pencucian uang yang tindak pidana asalnya adalah tindak pidana korupsi; dan/atau
+
+> c. tindak pidana yang secara tegas dalam undang-undang lain ditentukan sebagai tindak pidana korupsi.
+
+
+<!-- Ditambahkan 2026-12-09 dari salinan PDF UNUD (ppid.unud.ac.id), baris PDF digabung menjadi satu baris per butir. -->

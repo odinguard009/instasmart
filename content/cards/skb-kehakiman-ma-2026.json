@@ -1127,7 +1127,7 @@
       "tinggal penggugat",
       "terjadinya perkara pidana yang terkait",
       "kantor pusat Mahkamah Agung",
-      "tinggal tergugat"
+      "diam tergugat (domisili)"
     ],
     "answerIndex": 3,
     "explanation": "Pasal 118 ayat (1) HIR: gugatan diajukan kepada ketua PN tempat tinggal tergugat. Bila tergugat banyak, di tempat salah satu tergugat atas pilihan penggugat; sengketa benda tetap di tempat benda berada.",
@@ -1138,7 +1138,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "HIR (Reglemen Indonesia yang Diperbarui), Pasal 118 ayat (1) (salinan JDIH MA di content/sources/hir-1926.md; belum dicek ke Staatsblad 1941-44)",
+      "quotes": [
+        {
+          "sourceFile": "hir-1926.md",
+          "quote": "kepada ketua pengadilan negeri di tempat diam si tergugat"
+        }
+      ]
+    }
   },
   {
     "id": "skb-hir-verstek",
@@ -1148,7 +1159,7 @@
     "account": "hir.hari.ini",
     "question": "Jika tergugat tidak hadir pada sidang pertama tanpa alasan sah padahal telah dipanggil patut, hakim dapat menjatuhkan putusan…",
     "options": [
-      "verstek, dan tergugat dapat mengajukan perlawanan (verzet) dalam 14 hari",
+      "verstek",
       "gugur, dan penggugat harus mengajukan gugatan baru",
       "kontradiktoir dengan menunggu kehadiran tergugat tanpa batas",
       "damai otomatis dengan akta perdamaian"
@@ -1162,7 +1173,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "HIR (Reglemen Indonesia yang Diperbarui), Pasal 125 ayat (1) (salinan JDIH MA di content/sources/hir-1926.md; belum dicek ke Staatsblad 1941-44)",
+      "quotes": [
+        {
+          "sourceFile": "hir-1926.md",
+          "quote": "Jika tergugat, meskipun dipanggil dengan sah, tidak datang pada hari yang ditentukan, dan tidak menyuruh orang lain menghadap sebagai wakilnya, maka tuntutan itu diterima dengan keputusan tanpa kehadiran (verstek), kecuali kalau nyata bagi pengadilan negeri bahwa tuntutan itu melawan hak atau tiada beralasan."
+        }
+      ]
+    }
   },
   {
     "id": "skb-hir-bukti",
@@ -1173,7 +1195,7 @@
     "question": "Alat bukti dalam hukum acara perdata menurut Pasal 164 HIR adalah…",
     "options": [
       "surat, saksi, ahli, petunjuk, dan keterangan terdakwa",
-      "bukti surat, saksi, persangkaan, pengakuan, dan sumpah",
+      "bukti tertulis, saksi, persangkaan, pengakuan, dan sumpah",
       "surat, saksi, pengamatan hakim, rekaman, dan barang bukti",
       "saksi, ahli, persangkaan, pengakuan, dan putusan terdahulu"
     ],
@@ -1186,7 +1208,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "HIR (Reglemen Indonesia yang Diperbarui), Pasal 164 (salinan JDIH MA di content/sources/hir-1926.md; belum dicek ke Staatsblad 1941-44)",
+      "quotes": [
+        {
+          "sourceFile": "hir-1926.md",
+          "quote": "Alat-alat bukti, Yaitu: bukti tertulis, (KUHPerd. 1867 dst.; IR. 165, 168; S. 1867-29.) bukti saksi, (KUHPerd. 1895; IR. 168 dst.) persangkaan, (KUHPerd. 1915; IR. 173.) pengakuan, (KUHPerd. 1923 dst.; IR. 174 dst.) sumpah, (KUHPerd. 1929 dst.; IR. 155 dst., 177, 381.)"
+        }
+      ]
+    }
   },
   {
     "id": "skb-hir-beban-bukti",
@@ -1198,7 +1231,7 @@
     "options": [
       "tidak perlu membuktikan, cukup disumpah hakim",
       "dibuktikan oleh pihak lawan sepenuhnya",
-      "wajib membuktikan hak atau peristiwa itu",
+      "yang mendalilkan harus membuktikan adanya hak atau kejadian itu",
       "dibuktikan oleh panitera pengadilan"
     ],
     "answerIndex": 2,
@@ -1210,7 +1243,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "HIR (Reglemen Indonesia yang Diperbarui), Pasal 163 (salinan JDIH MA di content/sources/hir-1926.md; belum dicek ke Staatsblad 1941-44)",
+      "quotes": [
+        {
+          "sourceFile": "hir-1926.md",
+          "quote": "Barangsiapa mengaku mempunyai suatu hak, atau menyebutkan suatu kejadian untuk meneguhkan hak itu atau untuk membantah hak orang lain, harus membuktikan adanya hak itu atau adanya kejadian itu."
+        }
+      ]
+    }
   },
   {
     "id": "skb-hir-serta-merta",

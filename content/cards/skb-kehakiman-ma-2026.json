@@ -1330,23 +1330,34 @@
     "topicId": "acara-perdata",
     "subTopicId": "gugatan-kompetensi",
     "account": "hir.hari.ini",
-    "question": "Menurut Perma 1/2016, apabila para pihak tidak menempuh mediasi padahal wajib, akibatnya…",
+    "question": "Menurut Perma 1/2016, jika hakim pemeriksa perkara tidak memerintahkan para pihak menempuh mediasi padahal wajib, lalu diajukan upaya hukum, pengadilan tingkat banding atau Mahkamah Agung…",
     "options": [
-      "putusan batal demi hukum",
-      "gugatan otomatis ditolak pada sidang yang sama",
-      "putusan tetap sah karena mediasi hanya anjuran",
-      "hakim pemeriksa dihukum mengulang pemeriksaan di pengadilan tinggi"
+      "memerintahkan pengadilan tingkat pertama melakukan proses mediasi",
+      "langsung membatalkan putusan dan menolak gugatan tanpa pemeriksaan ulang",
+      "membiarkan putusan tetap berlaku karena mediasi hanya anjuran",
+      "menghukum hakim pemeriksa dengan pemeriksaan ulang di pengadilan tinggi"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 2 ayat (3) Perma 1/2016 tentang Prosedur Mediasi di Pengadilan: tidak menempuh mediasi berdasarkan Perma ini merupakan pelanggaran terhadap ketentuan hukum acara yang mengakibatkan putusan batal demi hukum.",
+    "explanation": "Pasal 3 ayat (3) dan (4) Perma 1/2016: hakim yang tidak memerintahkan mediasi melanggar ketentuan, dan jika diajukan upaya hukum, pengadilan banding atau MA dengan putusan sela memerintahkan pengadilan tingkat pertama melakukan mediasi. Perma ini tidak memakai sanksi \"batal demi hukum\" seperti Perma 1/2008.",
     "simpleExplanation": "Mediasi itu wajib, seperti cuci tangan sebelum makan. Kalau dilewati, seluruh putusannya bisa dianggap tidak sah.",
     "source": {
       "title": "Perma No. 1 Tahun 2016 tentang Prosedur Mediasi di Pengadilan",
-      "reference": "Pasal 2 ayat (3)"
+      "reference": "Pasal 3 ayat (3) dan ayat (4)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "Perma 1/2016 Prosedur Mediasi, Pasal 3 ayat (4) (salinan PDF Media Justitia di content/sources/perma-1-2016-mediasi.md; belum dicek ke Berita Negara)",
+      "quotes": [
+        {
+          "sourceFile": "perma-1-2016-mediasi.md",
+          "quote": "Dalam hal terjadi pelanggaran terhadap ketentuan sebagaimana dimaksud pada ayat (3), apabila diajukan upaya hukum maka Pengadilan Tingkat Banding atau Mahkamah Agung dengan putusan sela memerintahkan Pengadilan Tingkat Pertama untuk melakukan proses Mediasi."
+        }
+      ]
+    }
   },
   {
     "id": "skb-perma-mediasi-waktu",
@@ -1357,7 +1368,7 @@
     "question": "Jangka waktu proses mediasi di pengadilan menurut Perma 1/2016 paling lama…",
     "options": [
       "14 hari kerja dan tidak dapat diperpanjang",
-      "30 hari kerja sejak penetapan perintah melakukan mediasi, dapat diperpanjang 30 hari kerja",
+      "30 hari sejak penetapan perintah melakukan mediasi, dapat diperpanjang 30 hari",
       "60 hari kalender tanpa perpanjangan",
       "90 hari kerja langsung sejak gugatan didaftarkan, tanpa dapat diperpanjang dalam keadaan apa pun"
     ],
@@ -1370,7 +1381,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-09",
+      "standard": "Perma 1/2016 Prosedur Mediasi, Pasal 24 ayat (2) (salinan PDF Media Justitia di content/sources/perma-1-2016-mediasi.md; belum dicek ke Berita Negara)",
+      "quotes": [
+        {
+          "sourceFile": "perma-1-2016-mediasi.md",
+          "quote": "Proses Mediasi berlangsung paling lama 30 (tiga puluh) hari terhitung sejak penetapan perintah melakukan Mediasi."
+        }
+      ]
+    }
   },
   {
     "id": "skb-perma-gugat-sederhana",

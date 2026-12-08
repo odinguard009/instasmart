@@ -57,9 +57,9 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 
 
 ## Status terbaru (2026-12-08)
-- **Verifikasi SKB:** 66 dari 137 kartu SKB berkutipan verbatim (49 sebelumnya, ditambah 17 di `skb-kehakiman-ma-2026.json`: Pasal 24, 24A, 2, 5, 10, 11, MA PK, PHI, HT, arbitrase, kepailitan, PA, KEPPH, KUHP Pasal 2, SPPA Pasal 1 angka 3, KUHAP Pasal 96). Penjelasan kartu pailit dipangkas agar hanya memuat yang ada di kutipan.
-- **Sisa 71 kartu SKB tanpa kutipan**, dibagi dua jenis:
-  - Sumber sudah ada di `content/sources/` tetapi pasalnya belum dikutip: SPPA Pasal 7 ayat (2) (kutipan terpisah per butir, belum bisa lolos ambang kunci), Pengadilan Tipikor Pasal 6 (tidak ditemukan di berkas), Pengadilan Pajak (upaya hukum), KUHAP 2025 Pasal 90, 102, 158 (ada di `kuhap-2025-upaya-paksa-praperadilan.md` tetapi belum dikutip), dan KUHP Pasal 1, 3, 65 (tidak ada di berkas).
+- **Verifikasi SKB:** 69 dari 137 kartu SKB berkutipan verbatim (66 sebelumnya, ditambah 3 KUHAP: tersangka Pasal 90 ayat (1), penahanan Pasal 102 ayat (1)-(2), dan undue delay lewat Pasal 159 ayat (1), karena kata kunci "praperadilan" hanya ada di Pasal 159). Kutipan penahanan saat ini hanya memuat ayat (1) dan (2) sesuai kartu.
+- **Sisa 68 kartu SKB tanpa kutipan**, dibagi dua jenis:
+  - Sumber sudah ada di `content/sources/` tetapi pasalnya belum dikutip: SPPA Pasal 7 ayat (2) (kutipan terpisah per butir, belum bisa lolos ambang kunci), Pengadilan Tipikor Pasal 6 (tidak ditemukan di berkas), Pengadilan Pajak (upaya hukum), dan KUHP Pasal 1, 3, 65 (tidak ada di berkas).
   - Sumber belum ada: HIR, RBg, Perma, UU Grasi, UU TPKS, UU PKDRT, UU Fidusia, UU Kehutanan, UUD 1945 Pasal 24C, dan UU Perampasan Aset (hanya ringkasan media).
 - **Bank SKB** belum mencapai ±300 soal. Penambahan soal baru butuh sumber teks lengkap.
 - **Desktop (≥1024 px):** navigasi samping (`SideNav`); feed dan Reels tetap 480 px, Tryout dan Tinjauan 760 px. Ponsel tidak berubah.

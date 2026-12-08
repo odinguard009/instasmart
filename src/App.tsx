@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef } from 'react';
 import { HashRouter, Navigate, Outlet, Route, Routes, useLocation } from 'react-router-dom';
 import { BottomNav } from '@/components/BottomNav';
+import { SideNav } from '@/components/SideNav';
 import { CardDetailPage } from '@/features/explore/CardDetailPage';
 import { ExplorePage } from '@/features/explore/ExplorePage';
 import { HomePage } from '@/features/home/HomePage';
@@ -60,12 +61,20 @@ function RouteScroller({ pathname }: { pathname: string }) {
   );
 }
 
+/** Ponsel: satu kolom dengan navigasi bawah. Layar lebar (≥1024 px): navigasi samping dan kolom konten yang lebih lebar. */
+// Layar yang butuh ruang lebar di desktop (tryout dengan daftar soal, tinjauan). Feed dan reels tetap sempit.
+const WIDE_ROUTES = new Set(['/tryout', '/review']);
+
 function Shell() {
   const { pathname } = useLocation();
+  const wide = WIDE_ROUTES.has(pathname);
   return (
-    <div className="pt-safe mx-auto flex h-full max-w-[480px] flex-col bg-bg">
-      <RouteScroller key={pathname} pathname={pathname} />
-      <BottomNav />
+    <div className="pt-safe flex h-full bg-bg">
+      <SideNav />
+      <div className={`mx-auto flex h-full w-full max-w-[480px] flex-col bg-bg ${wide ? 'lg:max-w-[760px]' : 'lg:max-w-[480px]'}`}>
+        <RouteScroller key={pathname} pathname={pathname} />
+        <BottomNav />
+      </div>
     </div>
   );
 }

@@ -15,7 +15,7 @@ export function BottomNav() {
     if (pathname === to) document.querySelector('main')?.scrollTo({ top: 0, behavior: 'smooth' });
   };
   return (
-    <nav aria-label="Navigasi utama" className="pb-safe z-40 shrink-0 border-t border-line bg-bg">
+    <nav aria-label="Navigasi utama" className="pb-safe z-40 shrink-0 border-t border-line bg-bg lg:hidden">
       <ul className="flex h-14">
         {TABS.map((tab) => (
           <li key={tab.to} className="flex-1">

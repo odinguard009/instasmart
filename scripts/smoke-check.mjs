@@ -87,13 +87,20 @@ await visit('08-favorit-dialihkan', '/favorit', () => expectText('Disimpan'));
 await visit('09-profil', '/profil', () => expectText('hari streak'));
 await visit('09-profil-statistik', '/profil?tab=statistik', () => expectText('Topik terlemah'));
 await visit('09-pengaturan', '/pengaturan', () => expectText('Target harian'));
-await visit('10-review', '/review', () => expectText('Lapor salah'));
+// Daftar tinjauan berisi ribuan kartu; beri waktu render sebelum memeriksa teks (bukan 700 ms bawaan visit).
+await visit('10-review', '/review', () =>
+  page.getByText('Lapor salah').first().waitFor({ timeout: 15000 }).catch(() => errors.push('[cek] teks "Lapor salah" tidak muncul di /review')),
+);
 
 await visit('10-tryout', '/tryout', async () => {
   await expectText('Pilih paket');
   await page.getByRole('button', { name: 'Mulai tryout' }).click();
   await page.waitForTimeout(400);
   await expectText('Soal 1 / 100');
+  // Pintasan keyboard: huruf A dipilih lalu panah kanan pindah ke soal 2.
+  await page.keyboard.press('a');
+  await page.keyboard.press('ArrowRight');
+  await expectText('Soal 2 / 100');
   await page.getByRole('button', { name: 'Selesai' }).click();
   await page.getByRole('button', { name: 'Ya, selesai' }).click();
   await page.waitForTimeout(400);

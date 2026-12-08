@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { SECTION_LABEL } from '@/config/tryout';
 import type { TryoutQuestion } from '@/domain/tryout';
 import { FigureSvg } from './FigureSvg';
+import { choiceFromKey } from './answerKeys';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -38,15 +39,36 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
   const [confirming, setConfirming] = useState(false);
   const seconds = useElapsedSeconds(timer);
   const q = questions[index];
-  if (!q) return null;
-  const unanswered = answers.filter((a) => a === undefined).length;
   const go = (i: number) => {
     setIndex(Math.max(0, Math.min(questions.length - 1, i)));
     setConfirming(false);
   };
 
+  // Pintasan keyboard (desktop): panah kiri/kanan pindah soal, huruf A–E memilih jawaban.
+  // Diabaikan saat fokus di kolom isian agar tidak mengganggu pengetikan.
+  const optionCount = q?.options.length ?? 0;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (target && (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === 'ArrowLeft') go(index - 1);
+      else if (e.key === 'ArrowRight') go(index + 1);
+      else {
+        const choice = choiceFromKey(e.key, optionCount);
+        if (choice !== undefined) setAnswers((prev) => prev.map((a, n) => (n === index ? choice : a)));
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+
+  if (!q) return null;
+  const unanswered = answers.filter((a) => a === undefined).length;
+
   return (
-    <div className="space-y-3 p-4">
+    <div className="space-y-3 p-4 lg:grid lg:grid-cols-[minmax(0,1fr)_15rem] lg:items-start lg:gap-6 lg:space-y-0">
+      <div className="min-w-0 space-y-3">
       <div className="flex items-center justify-between text-sm">
         <span className="font-bold">Soal {index + 1} / {questions.length}</span>
         <span className="rounded-full bg-raised px-2 py-0.5 text-xs font-semibold">{SECTION_LABEL[q.section]}</span>
@@ -89,7 +111,10 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
           Berikutnya
         </button>
       </div>
-      <nav aria-label="Daftar soal" className="grid grid-cols-10 gap-1">
+      </div>
+      <aside className="space-y-3 lg:sticky lg:top-4">
+        <p className="hidden text-xs text-muted lg:block">Pintasan: ← → pindah soal, A–E pilih jawaban.</p>
+      <nav aria-label="Daftar soal" className="grid grid-cols-10 gap-1 lg:grid-cols-5">
         {questions.map((item, i) => (
           <button
             key={item.id}
@@ -119,6 +144,7 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
           </div>
         </div>
       )}
+      </aside>
     </div>
   );
 }

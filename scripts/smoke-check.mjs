@@ -142,6 +142,21 @@ await visit('17-tema-terang', '/pengaturan', async () => {
 await visit('18-beranda-terang', '/');
 await visit('19-render-frame', '/render/perdata-wanprestasi-vs-pmh?t=9000');
 
+// Desktop (≥1024 px): navigasi samping tampil, navigasi bawah tersembunyi, dan Tryout punya panel nomor soal.
+const desktopContext = await browser.newContext({ viewport: { width: 1440, height: 900 }, serviceWorkers: 'block' });
+const desktop = await desktopContext.newPage();
+desktop.on('pageerror', (error) => errors.push(`[pageerror] desktop ${error.message}`));
+await desktop.goto(`${BASE}#/tryout`);
+await desktop.waitForTimeout(900);
+if (!(await desktop.getByRole('navigation', { name: 'Navigasi samping' }).isVisible())) errors.push('[cek] navigasi samping tidak tampil di 1440 px');
+if (await desktop.getByRole('navigation', { name: 'Navigasi utama' }).isVisible()) errors.push('[cek] navigasi bawah masih tampil di 1440 px');
+await desktop.getByRole('button', { name: 'Mulai tryout' }).click();
+await desktop.waitForTimeout(400);
+if ((await desktop.locator('aside').count()) === 0) errors.push('[cek] panel nomor soal Tryout tidak tampil di 1440 px');
+await desktop.screenshot({ path: `${OUT}/20-desktop-tryout.png` });
+console.log('ok   desktop 1440 px (navigasi samping, tanpa navigasi bawah)');
+await desktopContext.close();
+
 // Offline: konteks terpisah dengan service worker aktif, lalu putuskan jaringan dan muat ulang.
 const offlineContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
 const offlinePage = await offlineContext.newPage();

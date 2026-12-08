@@ -64,6 +64,6 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Bank SKB** belum mencapai ±300 soal. Penambahan soal baru butuh sumber teks lengkap.
 - **Desktop (≥1024 px):** navigasi samping (`SideNav`); feed dan Reels tetap 480 px, Tryout dan Tinjauan 760 px. Ponsel tidak berubah.
 - **Pintasan keyboard tryout:** panah kiri/kanan pindah soal, huruf A–E memilih jawaban. Angka tidak dipakai (lihat keputusan 89).
-- **Smoke test:** CI (run 48078662903) lolos penuh, termasuk langkah `16-review-setujui`. Di lingkungan lokal langkah itu menggantung pada klik "Tandai sudah diverifikasi", dan versi tanpa perubahan ini juga gagal di titik yang sama. Penyebabnya belum diselidiki di lingkungan lokal.
+- **Smoke test:** CI lolos penuh. Di lingkungan lokal, langkah `16-review-setujui` sempat menggantung; pada putaran berikutnya lolos penuh tanpa perubahan kode, jadi kemungkinan besar masalah waktu atau keadaan peramban lokal (belum dipastikan). Ditambah cek desktop 1440 px: navigasi samping tampil, navigasi bawah tersembunyi, dan panel nomor soal Tryout tampil.
 - **Verifikasi 2026 terhadap JDIH/Lembaran Negara resmi:** belum dilakukan; butuh dokumen resmi.
 - **Ditunda atas permintaan pemilik:** login Google (`GOOGLE_CLIENT_ID`).

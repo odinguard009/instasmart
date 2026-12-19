@@ -574,7 +574,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-70.md",
+          "quote": "Terhadap penetapan sebagaimana yang dimaksud dalam ayat (1), istri dapat mengajukan banding."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-ikrar-6-bulan",

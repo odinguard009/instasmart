@@ -111,3 +111,5 @@ Format: keputusan, lalu alasannya dalam satu baris. Tambahkan baris baru di bawa
 89. **Tryout mendukung pintasan keyboard: panah kiri/kanan pindah soal, huruf A–E memilih jawaban. Angka tidak dipakai untuk memilih.** Di soal berhitung, angka yang diketik (mis. "4" sebagai hasil) akan terbaca sebagai pilihan D. Pintasan diabaikan saat fokus di kolom isian. Pemetaan ada di `answerKeys.ts` dan diuji di `tests/answerKeys.test.ts`.
 
 90. **Rute yang sedang dimuat memakai kerangka pemuat (`RouteSkeleton`), bukan teks "Memuat…" saja.** Teks tetap ada untuk pembaca layar; animasi hanya bila gerak tidak dikurangi. Tidak mengubah tata letak layar yang sudah jadi.
+
+91. **Persetujuan Review ditulis ke repo lewat cadangan JSON.** Pemilik menandai kartu di Review, lalu mengekspor cadangan dari Pengaturan; `scripts/apply-approvals.ts <cadangan.json>` menaikkan kartu draft yang disetujui menjadi `approved`. Persetujuan tetap datang dari pemilik, bukan dari AI.

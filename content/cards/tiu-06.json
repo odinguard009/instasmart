@@ -1,0 +1,186 @@
+[
+  {
+    "id": "tiu-deret-selisih-dua-kali",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Deret: 3, 5, 9, 17, 33, …. Bilangan berikutnya adalah…",
+    "options": [
+      "49",
+      "57",
+      "65",
+      "67"
+    ],
+    "answerIndex": 2,
+    "explanation": "Selisih berlipat dua: +2, +4, +8, +16, maka +32 menghasilkan 65.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret selisih)",
+      "reference": "Deret selisih berlipat dua"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-persen-240",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "15% dari 240 adalah…",
+    "options": [
+      "30",
+      "34",
+      "36",
+      "40"
+    ],
+    "answerIndex": 2,
+    "explanation": "15/100 × 240 = 36.",
+    "source": {
+      "title": "Latihan buatan sendiri (persentase)",
+      "reference": "Persentase dasar"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-umur-tiga-kali",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Umur A tiga kali umur B. Jumlah umur mereka 48 tahun. Umur B adalah…",
+    "options": [
+      "10 tahun",
+      "12 tahun",
+      "14 tahun",
+      "16 tahun"
+    ],
+    "answerIndex": 1,
+    "explanation": "3B + B = 48, maka 4B = 48 dan B = 12.",
+    "source": {
+      "title": "Latihan buatan sendiri (umur)",
+      "reference": "Persamaan umur"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-silogisme-sebagian",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "logika",
+    "account": "tiu.ngebut",
+    "question": "Premis: (1) Sebagian A adalah B. (2) Semua B adalah C. Kesimpulan yang pasti benar adalah…",
+    "options": [
+      "Semua A adalah C",
+      "Sebagian A adalah C",
+      "Semua C adalah A",
+      "Tidak ada A yang C"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jika sebagian A adalah B dan semua B adalah C, maka sebagian A pasti C.",
+    "source": {
+      "title": "Latihan buatan sendiri (silogisme)",
+      "reference": "Silogisme sebagian-semua"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-analogi-pisau",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "verbal",
+    "account": "tiu.ngebut",
+    "question": "Pisau : Memotong = Pena : …",
+    "options": [
+      "Menulis",
+      "Kertas",
+      "Tinta",
+      "Buku"
+    ],
+    "answerIndex": 0,
+    "explanation": "Fungsi pisau adalah memotong; fungsi pena adalah menulis.",
+    "source": {
+      "title": "Latihan buatan sendiri (analogi fungsi)",
+      "reference": "Analogi fungsi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-lawan-optimis",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "verbal",
+    "account": "tiu.ngebut",
+    "question": "Lawan kata dari \"optimis\" adalah…",
+    "options": [
+      "realistis",
+      "pesimis",
+      "idealis",
+      "pasif"
+    ],
+    "answerIndex": 1,
+    "explanation": "Optimis berlawanan dengan pesimis.",
+    "source": {
+      "title": "Latihan buatan sendiri (antonim)",
+      "reference": "Antonim"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-modus-tollens-rajin",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "logika",
+    "account": "tiu.ngebut",
+    "question": "Premis: Semua siswa rajin lulus ujian. Budi tidak lulus ujian. Kesimpulan yang pasti benar adalah…",
+    "options": [
+      "Budi rajin",
+      "Budi bukan siswa yang rajin",
+      "Budi pasti lulus",
+      "Budi sudah belajar"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jika semua siswa rajin lulus, dan Budi tidak lulus, maka Budi bukan siswa yang rajin.",
+    "source": {
+      "title": "Latihan buatan sendiri (logika)",
+      "reference": "Modus tollens"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-pekerja-120-orang-hari",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "12 orang menyelesaikan pekerjaan dalam 10 hari. Jika 20 orang bekerja dengan kecepatan sama, waktu penyelesaiannya…",
+    "options": [
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "8 hari"
+    ],
+    "answerIndex": 2,
+    "explanation": "Orang × hari = 12 × 10 = 120. Maka 20 × x = 120, x = 6 hari.",
+    "source": {
+      "title": "Latihan buatan sendiri (perbandingan terbalik)",
+      "reference": "Orang-hari"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

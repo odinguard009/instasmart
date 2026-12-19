@@ -1,0 +1,140 @@
+[
+  {
+    "id": "psi-deret-rasio-2-32",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 2, 4, 8, 16, …. Bilangan berikutnya adalah…",
+    "options": [
+      "24",
+      "28",
+      "32",
+      "64"
+    ],
+    "answerIndex": 2,
+    "explanation": "Setiap suku dikali 2: 16 × 2 = 32.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret geometri)",
+      "reference": "Rasio 2"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-deret-turun-5",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 100, 95, 90, 85, …. Bilangan berikutnya adalah…",
+    "options": [
+      "75",
+      "80",
+      "81",
+      "70"
+    ],
+    "answerIndex": 1,
+    "explanation": "Selisih -5: 85 - 5 = 80.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret hitung)",
+      "reference": "Deret menurun"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-deret-fibonacci",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 1, 1, 2, 3, 5, 8, …. Bilangan berikutnya adalah…",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ],
+    "answerIndex": 2,
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya: 5 + 8 = 13.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret Fibonacci)",
+      "reference": "Deret Fibonacci"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-beda-batu",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Manakah yang paling berbeda: mawar, melati, anggrek, batu?",
+    "options": [
+      "mawar",
+      "melati",
+      "anggrek",
+      "batu"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tiga pilihan lain adalah tumbuhan berbunga; batu bukan tumbuhan.",
+    "source": {
+      "title": "Latihan buatan sendiri (klasifikasi)",
+      "reference": "Klasifikasi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-analogi-pangkat",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "2 : 8 = 3 : ?",
+    "options": [
+      "9",
+      "18",
+      "27",
+      "81"
+    ],
+    "answerIndex": 2,
+    "explanation": "2 pangkat 3 = 8; 3 pangkat 3 = 27.",
+    "source": {
+      "title": "Latihan buatan sendiri (analogi angka)",
+      "reference": "Analogi pangkat tiga"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-hitung-campur",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Hitunglah: 12 ÷ 3 + 5 × 2",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answerIndex": 1,
+    "explanation": "12 ÷ 3 = 4; 5 × 2 = 10; 4 + 10 = 14.",
+    "source": {
+      "title": "Latihan buatan sendiri (hitung campur)",
+      "reference": "Urutan operasi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

@@ -467,7 +467,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-59.md",
+          "quote": "Tidak terpenuhinya ketentuan sebagaimana yang dimaksud dalam ayat (1) mengakibatkan seluruh pemeriksaan beserta penetapan atau putusannya batal menurut hukum."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-tertutup-terbuka",

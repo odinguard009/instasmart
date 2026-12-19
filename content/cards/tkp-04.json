@@ -1,0 +1,215 @@
+[
+  {
+    "id": "tkp-antrean-loket",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "pelayanan-publik",
+    "account": "tkp.bijak",
+    "question": "Antrean loket layanan panjang dan seorang warga tampak gelisah. Anda sebagai petugas akan…",
+    "options": [
+      "Tetap melayani sesuai urutan tanpa menyapa",
+      "Menyapa, menjelaskan perkiraan waktu, dan mengarahkan ke layanan mandiri bila memungkinkan",
+      "Meminta warga menunggu di luar gedung",
+      "Menutup loket sebentar",
+      "Menyerahkan antrean ke rekan tanpa penjelasan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jawaban terbaik memberi informasi dan alternatif tanpa melanggar urutan layanan.",
+    "scores": [
+      3,
+      5,
+      1,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan buatan sendiri (TKP pelayanan publik)",
+      "reference": "Pedoman umum TKP pelayanan publik"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tkp-rekan-kerja-beda-pendapat",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "jejaring-kerja",
+    "account": "tkp.bijak",
+    "question": "Dalam rapat tim, rekan Anda menolak usulan Anda dengan keras. Anda akan…",
+    "options": [
+      "Membalas dengan kritik pribadi",
+      "Mendengarkan alasannya, lalu mencari titik temu berbasis data",
+      "Diam dan tidak ikut rapat berikutnya",
+      "Mengadukan rekan ke atasan",
+      "Mengalah tanpa bicara"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pendekatan kolaboratif berbasis data menjaga hubungan kerja dan hasil.",
+    "scores": [
+      1,
+      5,
+      1,
+      2,
+      3
+    ],
+    "source": {
+      "title": "Latihan buatan sendiri (TKP jejaring kerja)",
+      "reference": "Pedoman umum TKP jejaring kerja"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tkp-keberagaman-tim",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "sosial-budaya",
+    "account": "tkp.bijak",
+    "question": "Di unit kerja, ada rekan yang berbeda suku dan keyakinan. Anda melihat candaan yang merendahkan kelompok tertentu. Anda akan…",
+    "options": [
+      "Ikut tertawa agar suasana tetap cair",
+      "Menegur dengan sopan dan menjelaskan dampaknya",
+      "Membiarkan karena bukan urusan Anda",
+      "Menyebarkan candaan itu ke grup lain",
+      "Menjauhi rekan yang bersangkutan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Menghargai keberagaman berarti menegur secara sopan dan tidak membiarkan perendahan.",
+    "scores": [
+      1,
+      5,
+      1,
+      1,
+      2
+    ],
+    "source": {
+      "title": "Latihan buatan sendiri (TKP sosial budaya)",
+      "reference": "Pedoman umum TKP sosial budaya"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tkp-tik-data-pribadi",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "tik",
+    "account": "tkp.bijak",
+    "question": "Anda menerima pesan berisi tautan yang meminta data pribadi untuk \"verifikasi akun\". Anda akan…",
+    "options": [
+      "Mengisi data karena pesan terlihat resmi",
+      "Tidak membuka tautan, lalu memverifikasi lewat kanal resmi instansi",
+      "Meneruskan pesan ke grup kerja",
+      "Membalas meminta penjelasan lewat tautan tersebut"
+    ],
+    "answerIndex": 1,
+    "explanation": "Verifikasi lewat kanal resmi mencegah phishing.",
+    "scores": [
+      1,
+      5,
+      1,
+      2
+    ],
+    "source": {
+      "title": "Latihan buatan sendiri (TKP pemanfaatan TIK)",
+      "reference": "Pedoman umum keamanan informasi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tkp-profesional-tenggat",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Tenggat laporan tinggal satu hari, tetapi Anda kekurangan data dari unit lain. Anda akan…",
+    "options": [
+      "Menyerahkan laporan kosong",
+      "Memberi tahu atasan dan unit terkait, lalu menyusun laporan dengan data yang ada serta catatan keterbatasannya",
+      "Mengarang data agar tenggat terpenuhi",
+      "Menunda tanpa memberi kabar",
+      "Menyerahkan tugas ke rekan tanpa koordinasi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Transparan tentang keterbatasan data dan tetap menyelesaikan tugas adalah sikap profesional.",
+    "scores": [
+      1,
+      5,
+      1,
+      1,
+      2
+    ],
+    "source": {
+      "title": "Latihan buatan sendiri (TKP profesionalisme)",
+      "reference": "Pedoman umum TKP profesionalisme"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tkp-anti-radikal-medsos",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "anti-radikalisme",
+    "account": "tkp.bijak",
+    "question": "Di media sosial, Anda menemukan unggahan yang mengajak kebencian terhadap kelompok lain. Anda akan…",
+    "options": [
+      "Ikut berkomentar agar terlihat tegas",
+      "Tidak menyebarkan, melaporkan sesuai mekanisme, dan mengajak diskusi yang sehat",
+      "Membagikan ke keluarga",
+      "Mengabaikan karena tidak ada hubungannya dengan kerja",
+      "Membalas dengan ujaran serupa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tidak menyebarkan dan melaporkan adalah sikap anti-radikalisme yang tepat.",
+    "scores": [
+      1,
+      5,
+      1,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan buatan sendiri (TKP anti radikalisme)",
+      "reference": "Pedoman umum TKP anti radikalisme"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tkp-kritik-atasan",
+    "type": "quiz",
+    "topicId": "tkp",
+    "subTopicId": "profesionalisme",
+    "account": "tkp.bijak",
+    "question": "Atasan mengambil keputusan yang menurut Anda kurang tepat. Anda akan…",
+    "options": [
+      "Menyampaikan pendapat secara tertulis atau di forum yang tepat, dengan alasan yang jelas",
+      "Menyebarkan keluhan ke rekan",
+      "Menjalankan tanpa suara",
+      "Menolak tugas itu secara terbuka"
+    ],
+    "answerIndex": 0,
+    "explanation": "Menyampaikan pendapat lewat jalur yang tepat sesuai etika kerja.",
+    "scores": [
+      5,
+      1,
+      2,
+      1
+    ],
+    "source": {
+      "title": "Latihan buatan sendiri (TKP profesionalisme)",
+      "reference": "Pedoman umum TKP"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

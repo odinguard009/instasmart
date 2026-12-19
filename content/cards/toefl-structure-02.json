@@ -1,0 +1,186 @@
+[
+  {
+    "id": "toefl-s-library-is",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "The library ______ open every day except Monday.",
+    "options": [
+      "is",
+      "are",
+      "be",
+      "being"
+    ],
+    "answerIndex": 0,
+    "explanation": "Subjek \"The library\" tunggal, maka kata kerja bantu \"is\".",
+    "source": {
+      "title": "Latihan buatan sendiri (subject-verb agreement)",
+      "reference": "Kesesuaian subjek dan kata kerja"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "toefl-s-since-2010",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "She has lived here ______ 2010.",
+    "options": [
+      "for",
+      "since",
+      "during",
+      "while"
+    ],
+    "answerIndex": 1,
+    "explanation": "\"Since\" dipakai dengan titik waktu (2010). \"For\" dipakai dengan rentang waktu.",
+    "source": {
+      "title": "Latihan buatan sendiri (preposisi waktu)",
+      "reference": "Since vs for"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "toefl-s-if-were",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "If I ______ you, I would apologize immediately.",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "be"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pengandaian (conditional type 2) memakai \"were\" untuk semua subjek.",
+    "source": {
+      "title": "Latihan buatan sendiri (conditional)",
+      "reference": "Second conditional"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "toefl-s-had-known",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "Had he known the truth, he ______ differently.",
+    "options": [
+      "would act",
+      "would have acted",
+      "acts",
+      "had acted"
+    ],
+    "answerIndex": 1,
+    "explanation": "Inversi \"Had he known\" (third conditional) diikuti \"would have + V3\".",
+    "source": {
+      "title": "Latihan buatan sendiri (third conditional)",
+      "reference": "Third conditional dengan inversi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "toefl-s-each-is",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "Each of the candidates ______ required to submit the documents.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+    ],
+    "answerIndex": 1,
+    "explanation": "\"Each\" adalah subjek tunggal, maka \"is\".",
+    "source": {
+      "title": "Latihan buatan sendiri (each)",
+      "reference": "Each sebagai subjek tunggal"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "toefl-s-book-was",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "The book that I borrowed yesterday ______ very interesting.",
+    "options": [
+      "were",
+      "is",
+      "was",
+      "are"
+    ],
+    "answerIndex": 2,
+    "explanation": "Subjek \"The book\" tunggal dan keterangan waktu \"yesterday\" memakai bentuk lampau \"was\".",
+    "source": {
+      "title": "Latihan buatan sendiri (past tense)",
+      "reference": "Past tense dan subjek tunggal"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "toefl-s-along-with-report",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "The report, along with the charts, ______ on the desk.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "answerIndex": 1,
+    "explanation": "Frasa \"along with\" tidak mengubah jumlah subjek; subjek utama \"The report\" tunggal, maka \"is\".",
+    "source": {
+      "title": "Latihan buatan sendiri (along with)",
+      "reference": "Subjek utama dan frasa penyerta"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "toefl-s-despite-rain",
+    "type": "quiz",
+    "topicId": "toefl",
+    "subTopicId": "structure",
+    "account": "toefl.santai",
+    "question": "______ the heavy rain, the festival continued as planned.",
+    "options": [
+      "Despite",
+      "Although",
+      "However",
+      "Because"
+    ],
+    "answerIndex": 0,
+    "explanation": "\"Despite\" diikuti kata benda/frasa benda. \"Although\" diikuti klausa lengkap.",
+    "source": {
+      "title": "Latihan buatan sendiri (despite vs although)",
+      "reference": "Despite + frasa benda"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

@@ -109,3 +109,12 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 - **Peradilan agama, Pasal 66 ayat (2) dan 73 ayat (1) (2026-12-19):** kartu tempat pengajuan cerai diverifikasi dengan salinan BPHN (`content/sources/uu-7-1989-peradilan-agama-pasal-66-73.md`). Opsi "Termohon (istri)" dan "Penggugat (isteri)" disesuaikan menjadi "Termohon" dan "Penggugat (istri)" mengikuti kata dalam UU. `verify:quotes` 106 terverifikasi.
 - **Awig-awig (2026-12-19):** kartu adat diverifikasi dengan definisi di Peraturan Gubernur Bali Nomor 4 Tahun 2020 (`content/sources/pergub-bali-4-2020-awig-awig.md`). Opsi jawaban dan penjelasan diubah mengikuti definisi resmi, karena versi sebelumnya memuat klaim tentang sanksi yang tidak ada di definisi itu. `verify:quotes` 106 terverifikasi.
 - **Status pemeriksaan (2026-12-19):** lint, build, `npm test` (230 tes), `verify:quotes` (106 terverifikasi, 0 masalah), dan `validate:content` (3.814 kartu, semua draft) lulus pada `main`. Belum ada perubahan materi baru yang bisa diverifikasi dari sumber resmi.
+- **Batch SKD/SKB/psikotes/TOEFL (2026-12-19):** 47 kartu kuis baru, semua `draft` dan `needsVerification: true`:
+  - SKB (`content/cards/skb-ma-2024-02.json`, 8 kartu): topik dari materi pokok resmi MA TA 2024 (Pengumuman No. 41/SEK/PENG.KP1.1.6/XI/2024, `https://www.mahkamahagung.go.id/media/13210`). Isi kartu berupa hukum umum (UUD 24 ayat (2), KUHAP 183 dan 184, UU 46/2009, UU 11/2012, UU 37/2004), belum dicek satu per satu ke naskah.
+  - TWK (`content/cards/twk-04.json`, 8 kartu): pasal UUD 1945 dan pedoman umum. Belum ada kutipan terverifikasi.
+  - TIU (`content/cards/tiu-05.json`, 10 kartu): soal hitung dan logika buatan sendiri. Jawaban sudah dihitung ulang.
+  - TKP (`content/cards/tkp-04.json`, 7 kartu): skor 1 sampai 5, jawaban di skor tertinggi. Tidak ada rujukan resmi.
+  - Psikotes (`content/cards/psikotes-02.json`, 6 kartu): deret dan klasifikasi buatan sendiri.
+  - TOEFL struktur (`content/cards/toefl-structure-02.json`, 8 kartu): tata bahasa umum.
+  - **Batas:** aturan SKD 2026 (KepmenPANRB 674/2026: 110 soal, TWK 30, TIU 35, TKP 45, ambang TWK 65, TIU 80, TKP 166) hanya ditemukan di pemberitaan media. Naskah resminya belum dibaca, dan belum dipakai untuk kartu. Tidak ditemukan aturan SKB 2027.
+  - `validate:content` 3.861 kartu, `npm test` 230 lulus, `npm run lint` lulus.

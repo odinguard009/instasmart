@@ -1,0 +1,232 @@
+[
+  {
+    "id": "tiu-deret-x3",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Perhatikan deret: 2, 6, 18, 54, …. Suku berikutnya adalah…",
+    "options": [
+      "108",
+      "148",
+      "162",
+      "216"
+    ],
+    "answerIndex": 2,
+    "explanation": "Setiap suku dikali 3: 54 × 3 = 162.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret geometri)",
+      "reference": "Deret geometri rasio 3"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-persen-naik-turun",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Harga suatu barang naik 20% lalu kemudian turun 20% dari harga baru. Dibanding harga awal, harga akhirnya…",
+    "options": [
+      "tetap",
+      "turun 4%",
+      "naik 4%",
+      "turun 2%"
+    ],
+    "answerIndex": 1,
+    "explanation": "Misal harga awal 100. Naik 20% menjadi 120. Turun 20% dari 120 menjadi 96. Jadi turun 4%.",
+    "source": {
+      "title": "Latihan buatan sendiri (persentase)",
+      "reference": "Persentase berantai"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-kecepatan-60km",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Sebuah kendaraan menempuh 60 km dalam waktu 45 menit. Kecepatan rata-ratanya adalah…",
+    "options": [
+      "60 km/jam",
+      "75 km/jam",
+      "80 km/jam",
+      "90 km/jam"
+    ],
+    "answerIndex": 2,
+    "explanation": "45 menit = 0,75 jam. 60 : 0,75 = 80 km/jam.",
+    "source": {
+      "title": "Latihan buatan sendiri (kecepatan)",
+      "reference": "Jarak, waktu, kecepatan"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-rata-rata-lima",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Rata-rata lima bilangan adalah 12. Jumlah kelima bilangan tersebut adalah…",
+    "options": [
+      "50",
+      "55",
+      "60",
+      "72"
+    ],
+    "answerIndex": 2,
+    "explanation": "Jumlah = rata-rata × banyak bilangan = 12 × 5 = 60.",
+    "source": {
+      "title": "Latihan buatan sendiri (statistika dasar)",
+      "reference": "Rata-rata"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-huruf-u",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Perhatikan deret huruf: A, C, F, J, O, …. Huruf berikutnya adalah…",
+    "options": [
+      "S",
+      "T",
+      "U",
+      "V"
+    ],
+    "answerIndex": 2,
+    "explanation": "Posisi huruf: 1, 3, 6, 10, 15, lalu 21. Huruf ke-21 adalah U. Selisih naik 2, 3, 4, 5, 6.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret huruf)",
+      "reference": "Deret huruf selisih naik"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-silogisme-semua",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "logika",
+    "account": "tiu.ngebut",
+    "question": "Premis: (1) Semua A adalah B. (2) Semua B adalah C. Kesimpulan yang pasti benar adalah…",
+    "options": [
+      "Semua C adalah A",
+      "Sebagian A bukan C",
+      "Semua A adalah C",
+      "Tidak ada A yang B"
+    ],
+    "answerIndex": 2,
+    "explanation": "Dari dua premis semua, berlaku transitif: semua A adalah C.",
+    "source": {
+      "title": "Latihan buatan sendiri (silogisme)",
+      "reference": "Silogisme kategoris"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-logika-modus-tollens",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "logika",
+    "account": "tiu.ngebut",
+    "question": "Premis: Jika hujan, maka jalan basah. Ternyata jalan tidak basah. Kesimpulan yang pasti benar adalah…",
+    "options": [
+      "Hujan turun",
+      "Hujan tidak turun",
+      "Jalan kering karena panas",
+      "Tidak dapat ditentukan sama sekali"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ini bentuk modus tollens: jika p maka q; bukan q, maka bukan p. Jadi tidak hujan.",
+    "source": {
+      "title": "Latihan buatan sendiri (logika proposisi)",
+      "reference": "Modus tollens"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-kerja-berbanding-terbalik",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "4 orang menyelesaikan pekerjaan dalam 6 hari. Jika 6 orang bekerja dengan kecepatan yang sama, waktu penyelesaiannya…",
+    "options": [
+      "9 hari",
+      "4 hari",
+      "8 hari",
+      "3 hari"
+    ],
+    "answerIndex": 1,
+    "explanation": "Orang × hari tetap: 4 × 6 = 24. Maka 6 × x = 24, x = 4 hari.",
+    "source": {
+      "title": "Latihan buatan sendiri (perbandingan terbalik)",
+      "reference": "Perbandingan berbalik nilai"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-peluang-dadu-7",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Dua dadu dilempar sekali. Peluang jumlah mata dadu sama dengan 7 adalah…",
+    "options": [
+      "1/12",
+      "1/6",
+      "7/36",
+      "1/4"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ada 6 pasangan (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) dari 36 kemungkinan. 6/36 = 1/6.",
+    "source": {
+      "title": "Latihan buatan sendiri (peluang)",
+      "reference": "Peluang dua dadu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-analogi-dokter",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "verbal",
+    "account": "tiu.ngebut",
+    "question": "Dokter : Rumah sakit = Guru : …",
+    "options": [
+      "Murid",
+      "Sekolah",
+      "Buku",
+      "Kapur"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hubungan kerja: dokter bekerja di rumah sakit; guru bekerja di sekolah.",
+    "source": {
+      "title": "Latihan buatan sendiri (analogi)",
+      "reference": "Analogi tempat kerja"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "psi-deret-selisih-naik",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 3, 7, 11, 15, …. Bilangan berikutnya adalah…",
+    "options": [
+      "17",
+      "18",
+      "19",
+      "21"
+    ],
+    "answerIndex": 2,
+    "explanation": "Selisih tetap 4. 15 + 4 = 19.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret hitung)",
+      "reference": "Deret aritmetika beda 4"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-deret-kuadrat",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 1, 4, 9, 16, 25, …. Bilangan berikutnya adalah…",
+    "options": [
+      "30",
+      "36",
+      "49",
+      "32"
+    ],
+    "answerIndex": 1,
+    "explanation": "Deret kuadrat bilangan asli: 6² = 36.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret hitung)",
+      "reference": "Deret kuadrat"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-deret-kali-2",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 5, 10, 20, 40, …. Bilangan berikutnya adalah…",
+    "options": [
+      "60",
+      "70",
+      "80",
+      "90"
+    ],
+    "answerIndex": 2,
+    "explanation": "Setiap suku dikali 2: 40 × 2 = 80.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret geometri)",
+      "reference": "Deret geometri rasio 2"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-nilai-ekspresi",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Jika A = 2 dan B = 3, maka nilai dari A × B + 1 adalah…",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 2,
+    "explanation": "A × B + 1 = 2 × 3 + 1 = 7.",
+    "source": {
+      "title": "Latihan buatan sendiri (hitung cepat)",
+      "reference": "Substitusi nilai"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-beda-kata",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Manakah yang paling berbeda dari yang lain?",
+    "options": [
+      "Kucing",
+      "Anjing",
+      "Harimau",
+      "Meja"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tiga pilihan lain adalah hewan; meja adalah benda mati.",
+    "source": {
+      "title": "Latihan buatan sendiri (klasifikasi)",
+      "reference": "Tes klasifikasi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-lawan-kata",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Lawan kata dari \"rajin\" adalah…",
+    "options": [
+      "giat",
+      "malas",
+      "pintar",
+      "cepat"
+    ],
+    "answerIndex": 1,
+    "explanation": "Rajin berlawanan dengan malas.",
+    "source": {
+      "title": "Latihan buatan sendiri (sinonim/antonim)",
+      "reference": "Antonim"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

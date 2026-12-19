@@ -432,7 +432,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (teks asli, BPK); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-54.md",
+          "quote": "Hukum Acara yang berlaku pada Pengadilan dalam lingkungan Peradilan Agama adalah Hukum Acara Perdata yang berlaku pada Pengadilan dalam lingkungan Peradilan Umum, kecuali yang telah diatur secara khusus dalam Undang-undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-tak-terbuka-batal",

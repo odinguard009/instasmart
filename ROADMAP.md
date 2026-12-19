@@ -67,3 +67,22 @@ Hal-hal di bawah ini sengaja BELUM dikerjakan. Urutannya kira-kira dari yang pal
 - **Smoke test:** CI lolos penuh. Di lingkungan lokal, langkah `16-review-setujui` sempat menggantung; pada putaran berikutnya lolos penuh tanpa perubahan kode, jadi kemungkinan besar masalah waktu atau keadaan peramban lokal (belum dipastikan). Ditambah cek desktop 1440 px: navigasi samping tampil, navigasi bawah tersembunyi, dan panel nomor soal Tryout tampil.
 - **Verifikasi 2026 terhadap JDIH/Lembaran Negara resmi:** belum dilakukan; butuh dokumen resmi.
 - **Ditunda atas permintaan pemilik:** login Google (`GOOGLE_CLIENT_ID`).
+
+## Rencana update (2026-12-19)
+
+Dibuat dari pemeriksaan repo dan saran advisor. Cakupan: materi, sistem, UI/UX. Hal di luar repo (hukum di luar isi kartu, politik) tidak masuk rencana ini.
+
+Kondisi awal (pemeriksaan 2026-12-19): build, lint, `npm test` (227 tes), `validate:content` (3.733 kartu, semua draft), `verify:quotes` (91 kartu terverifikasi, 0 masalah kutipan), dan `npm run smoke` (tanpa error konsol) lulus.
+
+Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi bukan prioritas kartu), adat 57, perbankan-pasar-modal 58, siber 60, perundang-undangan 62, asn 64, pajak 67, konsumen-persaingan 70, kebangsaan 72, hki 73, kesehatan 73, agraria 74, peradilan-militer 77, peradilan-agama 80.
+
+**Urutan kerja:**
+
+1. **Verifikasi materi (dampak tertinggi).** 2.937 kartu masih `needsVerification`. Sumber teks resmi diambil satu per satu lewat `content/sources/`. Kartu hanya dinaikkan ke terverifikasi bila kutipan lolos `verify:quotes` (keputusan 82 dan 87). Bila situs resmi menolak akses otomatis, dicatat di sini dan tidak dipaksa.
+2. **Kartu baru untuk topik tipis.** Batch 20-30 kartu per commit. Setiap batch: `validate:content` dan `npm test` lulus. Kartu tetap `draft`, wajib `source`, tanpa nomor pasal yang tidak diyakini (`needsVerification: true` bila ragu). Jumlah di README dan ROADMAP disamakan dengan `validate:content` setiap batch.
+3. **Sistem.** Penulisan persetujuan dari halaman Review kembali ke JSON (membuka jalan verifikasi manusia). Statistik kesiapan per topik sebagai fungsi murni di `src/domain` dengan tes.
+4. **UI/UX.** Skeleton loader untuk layar lambat. Perbaikan dari screenshot smoke. Batasan anti-doomscroll tetap: tanpa angka sosial, notifikasi, timer sesi, dan feed tetap tanpa batas. Tiap perubahan UI punya screenshot sebelum dan sesudah.
+
+**Batasan:** deploy berjalan saat push ke `main`, jadi semua perubahan dikerjakan di branch `update/rencana-2027` dan tidak langsung ke `main`. Subagent dilarang oleh CLAUDE.md repo ini.
+
+**Status:** rencana ini belum dikerjakan isinya. Baseline di atas sudah dijalankan; batch kartu pertama belum dimulai.

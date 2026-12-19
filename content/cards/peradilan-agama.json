@@ -526,7 +526,22 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-68-80-84.md",
+          "quote": "Pemeriksaan permohonan cerai talak dilakukan oleh Majelis Hakim selambat-lambatnya 30 (tiga puluh) hari setelah berkas atau surat permohonan cerai talak didaftarkan di Kepaniteraan."
+        },
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-68-80-84.md",
+          "quote": "Pemeriksaan gugatan perceraian dilakukan oleh Majelis Hakim selambat-lambatnya 30 (tiga puluh) hari setelah berkas atau surat gugatan perceraian didaftarkan di Kepaniteraan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-cerai-talak-tempat",
@@ -597,7 +612,7 @@
     "options": [
       "Hakim mengucapkan ikrar",
       "Istri dapat mengikrarkan sendiri",
-      "Penetapan gugur",
+      "Kekuatan penetapan gugur",
       "Ikrar dianggap diucapkan"
     ],
     "answerIndex": 2,
@@ -609,7 +624,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-70-6.md",
+          "quote": "maka gugurlah kekuatan penetapan tersebut, dan perceraian tidak dapat diajukan lagi berdasarkan alasan yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-ikrar-final",
@@ -621,7 +647,7 @@
     "options": [
       "Dapat diperiksa ulang oleh pengadilan tinggi agama",
       "Dapat dibanding istri",
-      "Tidak dapat dibanding atau dikasasi",
+      "Tidak dapat dimintakan banding atau kasasi",
       "Hanya dapat dikasasi"
     ],
     "answerIndex": 2,
@@ -633,7 +659,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-71-79.md",
+          "quote": "Hakim membuat penetapan yang isinya menyatakan bahwa perkawinan putus sejak ikrar talak diucapkan dan penetapan tersebut tidak dapat dimintakan banding atau kasasi."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-cerai-gugat-kapan",
@@ -681,7 +718,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-71-79.md",
+          "quote": "Gugatan perceraian gugur apabila suami atau istri meninggal sebelum adanya putusan Pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-damai-hadir-pribadi",
@@ -753,7 +801,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-68-80-84.md",
+          "quote": "Panitera berkewajiban memberikan akta cerai sebagai surat bukti cerai kepada para pihak selambat-lambatnya 7 (tujuh) hari terhitung setelah putusan yang memperoleh kekuatan hukum tetap tersebut diberitahukan kepada para pihak."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-harta-bersama-pihak-ketiga",

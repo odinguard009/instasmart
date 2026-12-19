@@ -46,6 +46,20 @@ function useDailyPlan(): void {
   }, [startDay]);
 }
 
+/** Kerangka pemuat saat rute baru diunduh. Teks "Memuat…" tetap untuk pembaca layar; animasi berhenti bila pengguna minta gerak dikurangi. */
+function RouteSkeleton() {
+  return (
+    <div role="status" aria-live="polite" className="space-y-4 p-4">
+      <span className="sr-only">Memuat…</span>
+      <div className="motion-safe:animate-pulse space-y-3" aria-hidden="true">
+        <div className="h-4 w-1/3 rounded bg-muted/20" />
+        <div className="aspect-square w-full rounded-xl bg-muted/20" />
+        <div className="h-3 w-2/3 rounded bg-muted/20" />
+      </div>
+    </div>
+  );
+}
+
 /** Area gulir satu rute. Di-remount per rute (key) supaya tiap layar mulai bersih, lalu posisi lamanya dipulihkan. */
 function RouteScroller({ pathname }: { pathname: string }) {
   const ref = useRef<HTMLElement>(null);
@@ -54,7 +68,7 @@ function RouteScroller({ pathname }: { pathname: string }) {
   const fullBleed = pathname === '/reels';
   return (
     <main ref={ref} className={`min-h-0 flex-1 ${fullBleed ? 'overflow-hidden' : 'overflow-y-auto'}`}>
-      <Suspense fallback={<p className="p-6 text-center text-sm text-muted">Memuat…</p>}>
+      <Suspense fallback={<RouteSkeleton />}>
         <Outlet />
       </Suspense>
     </main>

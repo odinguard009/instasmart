@@ -109,3 +109,5 @@ Format: keputusan, lalu alasannya dalam satu baris. Tambahkan baris baru di bawa
 
 88. **Layar lebar (≥1024 px) memakai navigasi samping; ponsel tetap navigasi bawah.** `SideNav` menampilkan Beranda, Jelajah, Reels, Tryout, dan Profil. Feed dan Reels tetap 480 px di tengah; Tryout dan Tinjauan memakai 760 px. Di ponsel, Tryout hanya bisa dibuka dari Profil (dan dari riwayat di Profil), jadi di desktop ditambahkan ke sidebar. Panel daftar nomor soal pindah ke kolom kanan (5 kolom) pada layar lebar. Tidak ada metrik atau notifikasi baru di layar lebar.
 89. **Tryout mendukung pintasan keyboard: panah kiri/kanan pindah soal, huruf A–E memilih jawaban. Angka tidak dipakai untuk memilih.** Di soal berhitung, angka yang diketik (mis. "4" sebagai hasil) akan terbaca sebagai pilihan D. Pintasan diabaikan saat fokus di kolom isian. Pemetaan ada di `answerKeys.ts` dan diuji di `tests/answerKeys.test.ts`.
+
+90. **Rute yang sedang dimuat memakai kerangka pemuat (`RouteSkeleton`), bukan teks "Memuat…" saja.** Teks tetap ada untuk pembaca layar; animasi hanya bila gerak tidak dikurangi. Tidak mengubah tata letak layar yang sudah jadi.

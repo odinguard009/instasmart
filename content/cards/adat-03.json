@@ -64,7 +64,7 @@
     "account": "adat.nusantara",
     "question": "Perlindungan identitas budaya dan hak masyarakat tradisional yang selaras dengan perkembangan zaman terdapat dalam UUD 1945 Pasal…",
     "options": [
-      "28I ayat (3)",
+      "28I (3)",
       "28A",
       "29 ayat (2)",
       "30 ayat (1)"
@@ -72,12 +72,23 @@
     "answerIndex": 0,
     "explanation": "Pasal 28I ayat (3) menyebut identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman dan peradaban.",
     "source": {
-      "title": "UUD NRI Tahun 1945",
+      "title": "UUD NRI Tahun 1945 (naskah MK)",
       "reference": "Pasal 28I ayat (3)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UUD NRI 1945 perubahan keempat, naskah resmi MK",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-28i-masyarakat-tradisional.md",
+          "quote": "Pasal 28I (3) Identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman dan peradaban."
+        }
+      ]
+    }
   },
   {
     "id": "adat-03-uupa-sumber",

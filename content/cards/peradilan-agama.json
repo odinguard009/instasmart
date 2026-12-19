@@ -128,7 +128,7 @@
     "options": [
       "Tergugat (suami)",
       "Tempat akad nikah",
-      "Penggugat (isteri)",
+      "Penggugat (istri)",
       "Kantor KUA terdekat"
     ],
     "answerIndex": 2,
@@ -138,7 +138,18 @@
       "reference": "Pasal 73 ayat (1)"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-66-73.md",
+          "quote": "Gugatan perceraian diajukan oleh istri atau kuasanya kepada Pengadilan yang daerah hukumnya meliputi tempat kediaman penggugat, kecuali apabila penggugat dengan sengaja meninggalkan tempat kediaman bersama tanpa izin tergugat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-itsbat-nikah",
@@ -552,7 +563,7 @@
     "question": "Permohonan cerai talak pada asasnya diajukan ke pengadilan yang daerah hukumnya meliputi tempat kediaman…",
     "options": [
       "Pemohon (suami)",
-      "Termohon (istri)",
+      "Termohon",
       "Orang tua suami",
       "Tempat akad nikah"
     ],
@@ -565,7 +576,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-pasal-66-73.md",
+          "quote": "Permohonan sebagaimana yang dimaksud dalam ayat (1) diajukan kepada Pengadilan yang daerah hukumnya meliputi tempat kediaman termohon, kecuali apabila termohon dengan sengaja meninggalkan tempat kediaman yang ditentukan bersama tanpa izin pemohon."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-banding-istri",

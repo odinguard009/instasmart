@@ -96,7 +96,7 @@
     "explanation": "UUPA (UU 5/1960) menempatkan hukum adat sebagai dasar hukum agraria nasional, selama tidak bertentangan dengan kepentingan nasional dan negara.",
     "source": {
       "title": "UU 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria",
-      "reference": "Ketentuan tentang hukum adat sebagai dasar hukum agraria (pasal belum dicek)"
+      "reference": "UUPA Pasal 5. Dua salinan belum sama: BPK (peraturan.bpk.go.id) tanpa frasa sepanjang tidak bertentangan dengan kepentingan nasional dan negara; Wikisource dengan frasa itu. Perlu dicek ke naskah resmi."
     },
     "needsVerification": true,
     "status": "draft",
@@ -141,12 +141,23 @@
     "answerIndex": 1,
     "explanation": "Putusan MK 35/2012 menyatakan hutan adat bukan hutan negara. Yang dimaksud hutan yang berada di wilayah masyarakat hukum adat.",
     "source": {
-      "title": "Putusan Mahkamah Konstitusi Nomor 35/PUU-X/2012",
-      "reference": "Amar putusan tentang hutan adat (kutipan belum dicek)"
+      "title": "Putusan Mahkamah Konstitusi Nomor 35/PUU-X/2012 (ikhtisar resmi MK)",
+      "reference": "Amar: hutan negara tidak termasuk hutan adat"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "Putusan MK 35/PUU-X/2012 (ikhtisar resmi MK)",
+      "quotes": [
+        {
+          "sourceFile": "mk-35-puu-x-2012-hutan-adat.md",
+          "quote": "Hutan negara sebagaimana dimaksud pada ayat (1) huruf a, tidak termasuk hutan adat"
+        }
+      ]
+    }
   },
   {
     "id": "adat-03-delik-keseimbangan",

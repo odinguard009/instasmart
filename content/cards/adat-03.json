@@ -212,20 +212,31 @@
     "account": "adat.nusantara",
     "question": "Awig-awig adalah istilah untuk…",
     "options": [
-      "aturan tertulis hakim pengadilan negeri",
-      "aturan adat desa adat di Bali",
-      "undang-undang daerah tentang pajak",
-      "sistem pemilihan kepala desa"
+      "Aturan yang dibuat oleh Desa Adat dan/atau Banjar Adat bagi krama desa adat",
+      "Aturan tertulis hakim pengadilan negeri",
+      "Undang-undang daerah tentang pajak",
+      "Sistem pemilihan kepala desa"
     ],
-    "answerIndex": 1,
-    "explanation": "Awig-awig adalah aturan adat desa adat di Bali yang mengatur kehidupan warga, termasuk kewajiban adat dan sanksi.",
+    "answerIndex": 0,
+    "explanation": "Menurut definisi dalam Peraturan Gubernur Bali Nomor 4 Tahun 2020, awig-awig adalah aturan yang dibuat oleh Desa Adat dan/atau Banjar Adat yang berlaku bagi krama desa adat.",
     "source": {
-      "title": "Materi buatan sendiri: istilah hukum adat daerah",
-      "reference": "Awig-awig desa adat Bali"
+      "title": "Peraturan Gubernur Bali Nomor 4 Tahun 2020 (salinan BPK)",
+      "reference": "Definisi awig-awig"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-19",
+      "standard": "Peraturan Gubernur Bali Nomor 4 Tahun 2020, salinan BPK",
+      "quotes": [
+        {
+          "sourceFile": "pergub-bali-4-2020-awig-awig.md",
+          "quote": "Awig-Awig adalah aturan yang dibuat oleh Desa Adat dan/atau Banjar Adat yang berlaku bagi Krama Desa Adat, Krama Tamiu, dan Tamiu."
+        }
+      ]
+    }
   },
   {
     "id": "adat-03-sasi",

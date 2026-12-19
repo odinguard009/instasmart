@@ -1,0 +1,117 @@
+[
+  {
+    "id": "psi-deret-bagi-3-nol",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 81, 27, 9, 3, …. Bilangan berikutnya adalah…",
+    "options": [
+      "1",
+      "0,5",
+      "2",
+      "0"
+    ],
+    "answerIndex": 0,
+    "explanation": "Setiap suku dibagi 3: 3 ÷ 3 = 1.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret pembagian)",
+      "reference": "Deret bagi tiga"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-deret-kali-2-48",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "deret-hitung",
+    "account": "psikotes.tenang",
+    "question": "Deret: 3, 6, 12, 24, …. Bilangan berikutnya adalah…",
+    "options": [
+      "36",
+      "42",
+      "48",
+      "54"
+    ],
+    "answerIndex": 2,
+    "explanation": "Setiap suku dikali 2: 24 × 2 = 48.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret geometri)",
+      "reference": "Rasio 2"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-beda-ikan",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Manakah yang paling berbeda: sepeda, motor, mobil, ikan?",
+    "options": [
+      "sepeda",
+      "motor",
+      "mobil",
+      "ikan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tiga pilihan lain adalah kendaraan darat; ikan bukan kendaraan.",
+    "source": {
+      "title": "Latihan buatan sendiri (klasifikasi)",
+      "reference": "Klasifikasi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-analogi-kali-2",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "5 : 10 = 7 : ?",
+    "options": [
+      "12",
+      "14",
+      "21",
+      "7"
+    ],
+    "answerIndex": 1,
+    "explanation": "Setiap angka dikali 2: 7 × 2 = 14.",
+    "source": {
+      "title": "Latihan buatan sendiri (analogi angka)",
+      "reference": "Analogi pengali"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "psi-bentuk-hitung-kurang",
+    "type": "quiz",
+    "topicId": "psikotes",
+    "subTopicId": "bentuk-tes",
+    "account": "psikotes.tenang",
+    "question": "Hitunglah: 20 − 4 × 3",
+    "options": [
+      "8",
+      "48",
+      "24",
+      "4"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kali lebih dulu: 4 × 3 = 12; lalu 20 − 12 = 8.",
+    "source": {
+      "title": "Latihan buatan sendiri (urutan operasi)",
+      "reference": "Urutan operasi"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

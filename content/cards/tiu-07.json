@@ -1,0 +1,186 @@
+[
+  {
+    "id": "tiu-deret-prima-17",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Deret: 2, 3, 5, 7, 11, 13, …. Bilangan berikutnya adalah…",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "19"
+    ],
+    "answerIndex": 2,
+    "explanation": "Deret bilangan prima. Bilangan prima setelah 13 adalah 17.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret prima)",
+      "reference": "Bilangan prima"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-harga-naik-25",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Harga barang Rp80.000 naik 25%. Harga barang sekarang adalah…",
+    "options": [
+      "Rp90.000",
+      "Rp100.000",
+      "Rp105.000",
+      "Rp120.000"
+    ],
+    "answerIndex": 1,
+    "explanation": "25% dari 80.000 = 20.000. 80.000 + 20.000 = 100.000.",
+    "source": {
+      "title": "Latihan buatan sendiri (persentase)",
+      "reference": "Kenaikan persentase"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-jarak-90-2jam",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Kendaraan melaju dengan kecepatan 90 km/jam selama 2 jam. Jarak yang ditempuh adalah…",
+    "options": [
+      "120 km",
+      "150 km",
+      "180 km",
+      "200 km"
+    ],
+    "answerIndex": 2,
+    "explanation": "Jarak = kecepatan × waktu = 90 × 2 = 180 km.",
+    "source": {
+      "title": "Latihan buatan sendiri (jarak)",
+      "reference": "Jarak, kecepatan, waktu"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-silogisme-negatif-b4",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "logika",
+    "account": "tiu.ngebut",
+    "question": "Premis: (1) Tidak ada A yang B. (2) Semua C adalah B. Kesimpulan yang pasti benar adalah…",
+    "options": [
+      "Semua A adalah C",
+      "Tidak ada C yang A",
+      "Sebagian C adalah A",
+      "Semua B adalah A"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jika tidak ada A yang B dan semua C adalah B, maka tidak ada C yang A.",
+    "source": {
+      "title": "Latihan buatan sendiri (silogisme negatif)",
+      "reference": "Silogisme negatif"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-analogi-api-es",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "verbal",
+    "account": "tiu.ngebut",
+    "question": "Api : Panas = Es : …",
+    "options": [
+      "Dingin",
+      "Air",
+      "Beku",
+      "Cair"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sifat khas api adalah panas; sifat khas es adalah dingin.",
+    "source": {
+      "title": "Latihan buatan sendiri (analogi sifat)",
+      "reference": "Analogi sifat"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-huruf-mundur-l",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Deret huruf: Z, X, U, Q, …. Huruf berikutnya adalah…",
+    "options": [
+      "L",
+      "M",
+      "K",
+      "N"
+    ],
+    "answerIndex": 0,
+    "explanation": "Posisi huruf: 26, 24, 21, 17, lalu 12. Huruf ke-12 adalah L. Selisih turun: -2, -3, -4, -5.",
+    "source": {
+      "title": "Latihan buatan sendiri (deret huruf)",
+      "reference": "Deret huruf menurun"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-modus-tollens-dokter",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "logika",
+    "account": "tiu.ngebut",
+    "question": "Premis: Jika ia dokter, maka ia lulus S1 kedokteran. Ia tidak lulus S1 kedokteran. Kesimpulan yang pasti benar adalah…",
+    "options": [
+      "Ia dokter",
+      "Ia bukan dokter",
+      "Ia lulus S1 kedokteran",
+      "Tidak dapat ditentukan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bentuk modus tollens: jika p maka q; bukan q, maka bukan p.",
+    "source": {
+      "title": "Latihan buatan sendiri (logika)",
+      "reference": "Modus tollens"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "tiu-peluang-tiga-gambar",
+    "type": "quiz",
+    "topicId": "tiu",
+    "subTopicId": "numerik",
+    "account": "tiu.ngebut",
+    "question": "Sebuah koin dilempar tiga kali. Peluang muncul gambar pada ketiga lemparan adalah…",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "3/8"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ada 8 kemungkinan hasil, hanya satu yang tiga-tiganya gambar: 1/8.",
+    "source": {
+      "title": "Latihan buatan sendiri (peluang)",
+      "reference": "Peluang koin"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-19"
+  }
+]

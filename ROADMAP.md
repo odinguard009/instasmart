@@ -279,3 +279,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** etika-hakim-g5 +30 kartu (etika-hakim 323/500).
 
 **Goal materi 500 per topik (2026-12-20):** peradilan-militer-g7 +29 kartu (peradilan-militer 319/500).
+
+**Goal materi 500 per topik (2026-12-20):** lingkungan-g7 +28 kartu (lingkungan 321/500).

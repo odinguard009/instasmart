@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "kesehatan-g5-001",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien berhak menyetujui atau menolak rencana tindakan setelah mendapat…",
+    "options": [
+      "penjelasan yang memadai",
+      "paksaan keluarga dalam ketentuan yang berlaku",
+      "tekanan atasan",
+      "undangan RT",
+      "tawaran diskon"
+    ],
+    "answerIndex": 0,
+    "explanation": "Informed consent.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-002",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Hak pasien atas kerahasiaan kondisi kesehatannya termasuk dalam…",
+    "options": [
+      "hak mengatur kampanye",
+      "hak memungut pajak",
+      "hak memiliki tanah",
+      "hak privasi medis",
+      "hak berdagang"
+    ],
+    "answerIndex": 3,
+    "explanation": "Kerahasiaan medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-003",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien berhak mendapat informasi tentang biaya pengobatan sebelum…",
+    "options": [
+      "tindakan dilakukan",
+      "tindakan selesai",
+      "pasien pulang",
+      "pasien meninggal",
+      "pasien bayar utang"
+    ],
+    "answerIndex": 0,
+    "explanation": "Informasi biaya (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-004",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Rekam medis merupakan dokumen yang berisi catatan…",
+    "options": [
+      "hobi pasien",
+      "identitas, pemeriksaan, dan tindakan terhadap pasien",
+      "menu makan pasien",
+      "jadwal kerja pegawai",
+      "alamat tetangga pasien dalam ketentuan yang berlaku dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 1,
+    "explanation": "Isi rekam medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-005",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Rekam medis harus dibuat segera setelah pasien mendapat…",
+    "options": [
+      "pensiun",
+      "pulang ke rumah",
+      "pelayanan",
+      "liburan",
+      "naik pangkat"
+    ],
+    "answerIndex": 2,
+    "explanation": "Waktu pembuatan rekam medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-006",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Rekam medis dapat dimusnahkan setelah melewati masa simpan sesuai…",
+    "options": [
+      "kemauan dokter saja",
+      "ketentuan peraturan",
+      "keinginan pejabat",
+      "kehendak petugas parkir",
+      "permintaan tetangga"
+    ],
+    "answerIndex": 1,
+    "explanation": "Masa simpan rekam medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-007",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Keterangan dalam rekam medis dapat dibuka untuk kepentingan…",
+    "options": [
+      "undian",
+      "peradilan atau kepentingan kesehatan sesuai aturan",
+      "gosip",
+      "hiburan",
+      "iklan produk dalam ketentuan yang berlaku dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pembukaan rekam medis (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-008",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Kewajiban tenaga medis untuk menyimpan rahasia pasien berlaku…",
+    "options": [
+      "selama dan setelah hubungan pelayanan berakhir",
+      "tidak berlaku",
+      "hanya saat bekerja dalam ketentuan yang berlaku",
+      "hanya saat libur",
+      "hanya saat cuti"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kerahasiaan berkelanjutan (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-009",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter wajib memberi pelayanan sesuai…",
+    "options": [
+      "selera pasien",
+      "kemauan pribadi",
+      "standar profesi dan prosedur operasional",
+      "kebiasaan tetangga dalam ketentuan yang berlaku",
+      "kebijakan pasar"
+    ],
+    "answerIndex": 2,
+    "explanation": "Standar profesi.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-010",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter yang tidak memiliki kompetensi untuk tindakan tertentu wajib…",
+    "options": [
+      "merujuk pasien kepada tenaga yang kompeten",
+      "menunda pelayanan tanpa alasan dalam ketentuan yang berlaku",
+      "menyuruh pasien pulang",
+      "tetap melakukan sendiri",
+      "menjual obat"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kewajiban merujuk.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-011",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tenaga kesehatan wajib menghormati hak pasien untuk…",
+    "options": [
+      "memilih harga pasar",
+      "memilih cuaca",
+      "memilih lagu RT",
+      "memilih bentuk iklan dalam ketentuan yang berlaku",
+      "menentukan pilihan pelayanan"
+    ],
+    "answerIndex": 4,
+    "explanation": "Hak menentukan pilihan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-012",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Kelalaian medis terbukti jika…",
+    "options": [
+      "biaya murah",
+      "ruang periksa bersih dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "pasien sembuh cepat",
+      "dokter tampil rapi",
+      "tindakan tidak sesuai standar dan menimbulkan kerugian"
+    ],
+    "answerIndex": 4,
+    "explanation": "Unsur kelalaian medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-013",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Pembuktian kelalaian medis biasanya memerlukan…",
+    "options": [
+      "undian",
+      "keterangan ahli dan rekam medis",
+      "sumpah tetangga dalam ketentuan yang berlaku",
+      "gosip",
+      "pesan singkat"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pembuktian malpraktik.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-014",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter wajib memberi pertolongan darurat kepada pasien tanpa menanyakan…",
+    "options": [
+      "keluhan pasien",
+      "alamat darurat",
+      "nama keluarga",
+      "identitas pasien dalam ketentuan yang berlaku",
+      "kemampuan membayar lebih dulu"
+    ],
+    "answerIndex": 4,
+    "explanation": "Pertolongan darurat.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-015",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tanggung jawab rumah sakit atas kualitas pelayanan diatur dalam…",
+    "options": [
+      "UU 44/2009",
+      "UU 20/2003",
+      "UU 5/1960",
+      "UU 1/1974",
+      "UU 36/1999"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tanggung jawab RS.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-016",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Rumah sakit wajib memiliki…",
+    "options": [
+      "kolam renang",
+      "taman bermain dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "kantin mewah",
+      "lapangan golf",
+      "izin operasional dan sarana pelayanan yang memadai"
+    ],
+    "answerIndex": 4,
+    "explanation": "Persyaratan RS (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-017",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter spesialis wajib memiliki…",
+    "options": [
+      "kartu pelanggan",
+      "surat ijazah SD",
+      "kartu anggota klub dalam ketentuan yang berlaku",
+      "sertifikat kompetensi sesuai bidang",
+      "surat undangan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Kompetensi dokter spesialis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-018",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Pengawasan praktik kedokteran dilakukan oleh…",
+    "options": [
+      "Konsil Kedokteran Indonesia dan pemerintah",
+      "pedagang",
+      "RT setempat",
+      "petugas parkir dalam ketentuan yang berlaku",
+      "kepala dusun"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pengawasan praktik (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-019",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter yang melanggar disiplin dapat diperiksa oleh…",
+    "options": [
+      "Majelis Kehormatan Disiplin Kedokteran Indonesia",
+      "Komisi Yudisial",
+      "KPU",
+      "Mahkamah Konstitusi dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "Bawaslu"
+    ],
+    "answerIndex": 0,
+    "explanation": "MKDKI.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-020",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Sanksi administratif kepada tenaga medis dapat berupa…",
+    "options": [
+      "penghargaan",
+      "pencabutan surat izin praktik sementara atau tetap",
+      "gelar kehormatan dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "bonus kinerja",
+      "kenaikan gaji"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sanksi administratif (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-021",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tenaga kesehatan yang melakukan tindakan tanpa keahlian dapat dipidana berdasarkan…",
+    "options": [
+      "kesediaan pasien membayar dalam ketentuan yang berlaku",
+      "pujian pasien",
+      "kelalaian yang mengakibatkan luka atau kematian",
+      "keberhasilan tindakan",
+      "kebaikan hati"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pidana kelalaian medis (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-022",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Kewajiban dokter untuk mengikuti pendidikan berkelanjutan disebut…",
+    "options": [
+      "tunjangan rumah dalam ketentuan yang berlaku",
+      "cuti tahunan",
+      "bonus kinerja",
+      "continuing professional development (CPD)",
+      "jaminan pensiun"
+    ],
+    "answerIndex": 3,
+    "explanation": "CPD (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-023",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Hak pasien untuk menolak dirawat di rumah sakit tertentu termasuk dalam…",
+    "options": [
+      "kewajiban pulang",
+      "kewajiban memilih dokter dalam ketentuan yang berlaku",
+      "kewajiban diam",
+      "hak memilih fasilitas kesehatan",
+      "kewajiban membayar denda"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hak memilih fasilitas.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-024",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien berhak atas keamanan dan keselamatan selama dirawat di…",
+    "options": [
+      "fasilitas pelayanan kesehatan",
+      "pasar",
+      "terminal bus dalam ketentuan yang berlaku",
+      "stasiun",
+      "pasar malam"
+    ],
+    "answerIndex": 0,
+    "explanation": "Keselamatan pasien.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-025",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Pasien yang tidak sadar dapat diberi tindakan darurat tanpa persetujuan karena…",
+    "options": [
+      "dokter ingin cepat pulang",
+      "kondisi gawat darurat",
+      "pasien tidak bisa bicara sopan",
+      "pasien tidak punya uang",
+      "keluarga tidak hadir"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tindakan darurat.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-026",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Persetujuan tindakan medis untuk anak di bawah umur diberikan oleh…",
+    "options": [
+      "pedagang",
+      "sopir",
+      "orang tua atau wali sah",
+      "tetangga",
+      "petugas RT dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 2,
+    "explanation": "Persetujuan anak.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-027",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien berhak mendapat pendampingan keluarga selama pelayanan sesuai…",
+    "options": [
+      "keinginan petugas parkir dalam ketentuan yang berlaku",
+      "kehendak sopir",
+      "kebijakan fasilitas kesehatan",
+      "kebiasaan pasar",
+      "undian"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pendampingan keluarga (perlu dicek kebijakan RS).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-028",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Dokumen persetujuan tindakan medis disimpan sebagai bagian dari…",
+    "options": [
+      "daftar belanja",
+      "kartu pelanggan",
+      "buku harian",
+      "rekam medis",
+      "catatan arisan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Persetujuan dalam rekam medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-029",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pelayanan kesehatan yang diberikan tanpa persetujuan dapat dikategorikan sebagai…",
+    "options": [
+      "pelayanan gratis",
+      "program sosial",
+      "pelayanan terbaik dalam ketentuan yang berlaku",
+      "pelanggaran hak pasien",
+      "prestasi medis"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pelanggaran persetujuan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-030",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien berhak atas informasi tentang hasil pemeriksaan laboratorium yang…",
+    "options": [
+      "dibacakan di pasar",
+      "ditempel di jalan",
+      "dibagikan ke tetangga dalam ketentuan yang berlaku",
+      "diumumkan di RT",
+      "diberikan kepada pasien atau keluarga yang berhak"
+    ],
+    "answerIndex": 4,
+    "explanation": "Informasi hasil lab.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-031",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien yang mengalami kesalahan pelayanan berhak atas…",
+    "options": [
+      "penjelasan dan penyelesaian pengaduan",
+      "tiket wisata",
+      "hadiah dari RS",
+      "pemecatan dokter tanpa dasar dalam ketentuan yang berlaku",
+      "penghapusan rekam medis"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hak pengaduan pasien.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-032",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter wajib menjaga martabat pasien dengan…",
+    "options": [
+      "tidak mempermalukan pasien di hadapan umum",
+      "menceritakan penyakit ke tetangga dalam ketentuan yang berlaku",
+      "menyebarkan foto pasien",
+      "menertawakan pasien",
+      "membentak pasien"
+    ],
+    "answerIndex": 0,
+    "explanation": "Martabat pasien.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-033",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien berhak mendapat layanan kesehatan tanpa diskriminasi berdasarkan…",
+    "options": [
+      "suku, agama, dan status sosial",
+      "warna baju",
+      "tinggi badan dalam ketentuan yang berlaku",
+      "hobi",
+      "lama tinggal"
+    ],
+    "answerIndex": 0,
+    "explanation": "Non-diskriminasi.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-034",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tenaga medis yang merekam pasien tanpa izin dapat melanggar…",
+    "options": [
+      "hak tunjangan dalam ketentuan yang berlaku",
+      "hak pensiun",
+      "hak privasi pasien",
+      "hak kerja",
+      "hak libur"
+    ],
+    "answerIndex": 2,
+    "explanation": "Rekaman tanpa izin.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-035",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Penyakit tertentu yang wajib dilaporkan harus diberitahukan kepada…",
+    "options": [
+      "kantor pos",
+      "dinas kesehatan setempat",
+      "tetangga",
+      "bank",
+      "kepolisian lalu lintas dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laporan penyakit.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-036",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter memberikan surat keterangan sakit yang…",
+    "options": [
+      "dibuat karena diminta teman dalam ketentuan yang berlaku",
+      "harus sesuai kondisi yang sebenarnya",
+      "dibuat untuk berlibur",
+      "dibuat tanpa tanda tangan",
+      "dibuat tanpa pemeriksaan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Surat sakit benar.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-037",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Pemalsuan surat keterangan dokter dapat dikenai sanksi…",
+    "options": [
+      "bonus",
+      "hadiah",
+      "penghargaan dalam ketentuan yang berlaku",
+      "pidana sesuai ketentuan",
+      "gelar"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pemalsuan surat medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-038",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien yang tidak mampu berhak atas pelayanan dasar melalui…",
+    "options": [
+      "kerja paksa",
+      "tagihan tambahan dalam ketentuan yang berlaku",
+      "uang muka",
+      "jaminan kesehatan dan program pemerintah",
+      "bunga pinjaman"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bantuan kesehatan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-039",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Pengobatan tradisional yang aman dan bermanfaat diatur oleh…",
+    "options": [
+      "pemerintah melalui peraturan kesehatan",
+      "pedagang jamu",
+      "kepala desa semata dalam ketentuan yang berlaku",
+      "RT setempat",
+      "warung kopi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pengobatan tradisional (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-040",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Layanan kesehatan jiwa wajib memberikan…",
+    "options": [
+      "penelantaran",
+      "kekerasan",
+      "pengurungan tanpa alasan dalam ketentuan yang berlaku",
+      "perlakuan manusiawi dan bermartabat",
+      "pemasungan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Kesehatan jiwa (UU 18/2014).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-041",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter yang memberi resep obat kepada pasien harus memperhatikan…",
+    "options": [
+      "harga paling murah dalam ketentuan yang berlaku",
+      "ukuran kertas",
+      "nama pabrik",
+      "warna kemasan",
+      "indikasi, dosis, dan kemungkinan efek samping"
+    ],
+    "answerIndex": 4,
+    "explanation": "Resep obat.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-042",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Ketentuan penyimpanan obat narkotika di fasilitas kesehatan diatur secara…",
+    "options": [
+      "sesuai selera petugas dalam ketentuan yang berlaku",
+      "tanpa aturan",
+      "ketat sesuai peraturan",
+      "terbuka untuk umum",
+      "bebas"
+    ],
+    "answerIndex": 2,
+    "explanation": "Narkotika di fasilitas (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-043",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pelayanan kesehatan maternal berhak atas…",
+    "options": [
+      "penolakan layanan dalam ketentuan yang berlaku",
+      "penelantaran",
+      "pengusiran",
+      "pengabaian",
+      "pemeriksaan dan perlindungan sesuai standar"
+    ],
+    "answerIndex": 4,
+    "explanation": "Kesehatan ibu.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-044",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Tenaga kesehatan harus menjelaskan efek samping obat kepada pasien karena…",
+    "options": [
+      "hak pasien untuk tahu",
+      "agar pasien berhenti berobat",
+      "agar pasien membeli lagi",
+      "agar pasien takut",
+      "agar pasien tidak minum"
+    ],
+    "answerIndex": 0,
+    "explanation": "Informasi efek samping.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-045",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Pelayanan transfusi darah wajib memastikan…",
+    "options": [
+      "ukuran jarum",
+      "tanggal ulang tahun dalam ketentuan yang berlaku",
+      "keamanan darah dan kesesuaian golongan",
+      "merek kantong",
+      "warna kantong"
+    ],
+    "answerIndex": 2,
+    "explanation": "Transfusi darah.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-046",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Penolakan pelayanan kepada pasien gawat darurat oleh fasilitas kesehatan dapat dikenai…",
+    "options": [
+      "penghargaan dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "sanksi administratif dan pidana sesuai UU",
+      "hadiah",
+      "bonus",
+      "gelar"
+    ],
+    "answerIndex": 1,
+    "explanation": "Penolakan gawat darurat.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-047",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Hak pasien untuk tidak menjadi objek penelitian tanpa persetujuan dijamin dalam…",
+    "options": [
+      "aturan RT",
+      "aturan kantor",
+      "aturan sekolah dalam ketentuan yang berlaku",
+      "aturan pasar",
+      "ketentuan etik penelitian"
+    ],
+    "answerIndex": 4,
+    "explanation": "Etik penelitian.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-048",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Dokter yang menjalani praktik tanpa STR yang masih berlaku dinyatakan…",
+    "options": [
+      "melanggar ketentuan praktik",
+      "berhak gelar",
+      "dapat naik pangkat dalam ketentuan yang berlaku",
+      "berprestasi",
+      "berhak bonus"
+    ],
+    "answerIndex": 0,
+    "explanation": "Masa berlaku STR (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-049",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Dokumen rekam medis elektronik harus dilindungi dari…",
+    "options": [
+      "suara bising",
+      "debu jalan",
+      "akses dan perubahan tanpa izin",
+      "hujan ringan",
+      "cahaya matahari dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 2,
+    "explanation": "Keamanan data RME.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-050",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tenaga kesehatan asing yang praktik di Indonesia harus lulus…",
+    "options": [
+      "tes lari",
+      "adaptasi dan izin praktik sesuai ketentuan",
+      "tes menggambar dalam ketentuan yang berlaku",
+      "ujian memasak",
+      "tes menyanyi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tenaga kesehatan asing (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-051",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pemberian informasi kesehatan kepada masyarakat dilakukan agar…",
+    "options": [
+      "masyarakat takut",
+      "masyarakat dapat mencegah penyakit",
+      "masyarakat membeli obat sendiri dalam ketentuan yang berlaku",
+      "masyarakat panik",
+      "masyarakat berhenti berobat"
+    ],
+    "answerIndex": 1,
+    "explanation": "Edukasi kesehatan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-052",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Penanganan limbah medis di rumah sakit wajib sesuai…",
+    "options": [
+      "standar lingkungan dan kesehatan",
+      "kebiasaan pasar",
+      "kehendak tetangga dalam ketentuan yang berlaku",
+      "hobi pekerja",
+      "keinginan petugas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Limbah medis.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-053",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien mendapat kompensasi jika terbukti menderita kerugian akibat…",
+    "options": [
+      "kesalahan pelayanan kesehatan",
+      "takdir semata dalam ketentuan yang berlaku",
+      "kebetulan",
+      "keberuntungan",
+      "cuaca buruk"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kompensasi pasien (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-054",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pelayanan kesehatan yang aman bagi ibu hamil termasuk…",
+    "options": [
+      "olahraga ekstrem tanpa pengawasan",
+      "tidak pernah diperiksa",
+      "pemberian obat tanpa resep",
+      "pemotretan bebas",
+      "pemeriksaan kehamilan berkala"
+    ],
+    "answerIndex": 4,
+    "explanation": "Kesehatan ibu hamil.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-055",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien berhak menerima rujukan ke fasilitas yang lebih lengkap apabila…",
+    "options": [
+      "pasien ingin jalan-jalan dalam ketentuan yang berlaku",
+      "pasien sedang tidur",
+      "pasien bosan",
+      "pasien tidak suka dokter",
+      "kondisi memerlukan pelayanan lanjutan"
+    ],
+    "answerIndex": 4,
+    "explanation": "Rujukan pasien.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-056",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Hak pasien atas kebebasan untuk menentukan dokter pribadi dibatasi oleh…",
+    "options": [
+      "kebiasaan tetangga",
+      "keinginan pasien tanpa dasar dalam ketentuan yang berlaku",
+      "ketersediaan tenaga dan kompetensi",
+      "hobi dokter",
+      "kehendak sopir"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pembatasan pilihan dokter (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-057",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien yang menjalani perawatan jangka panjang berhak atas…",
+    "options": [
+      "janji lisan tanpa dokumen",
+      "tidak diberitahu apa-apa",
+      "rencana perawatan yang jelas",
+      "perawatan tanpa catatan",
+      "perawatan tanpa biaya jelas dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 2,
+    "explanation": "Rencana perawatan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-058",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Penolakan pengobatan oleh pasien dengan sadar harus didokumentasikan dalam…",
+    "options": [
+      "kartu nama",
+      "buku tamu",
+      "rekam medis",
+      "kuitansi parkir",
+      "daftar belanja"
+    ],
+    "answerIndex": 2,
+    "explanation": "Penolakan pengobatan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-059",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tenaga medis dilarang memberi janji kesembuhan yang tidak berdasar karena…",
+    "options": [
+      "menambah pendapatan",
+      "mempercepat pemeriksaan",
+      "menaikkan kepercayaan",
+      "menyesatkan pasien",
+      "membuat pasien senang"
+    ],
+    "answerIndex": 3,
+    "explanation": "Janji kesembuhan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-060",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Dokter memberi informasi tentang kemungkinan hasil tindakan agar pasien…",
+    "options": [
+      "menolak obat",
+      "menyalahkan dokter dalam ketentuan yang berlaku",
+      "dapat mengambil keputusan dengan benar",
+      "takut berobat",
+      "pindah rumah sakit"
+    ],
+    "answerIndex": 2,
+    "explanation": "Informasi hasil tindakan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-061",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Penyelenggara layanan kesehatan wajib menyediakan sarana aduan bagi pasien untuk…",
+    "options": [
+      "mengumpulkan massa",
+      "menyampaikan keluhan secara resmi",
+      "menyebarkan rumor",
+      "membuat kegaduhan",
+      "mencari kesalahan orang lain dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sarana aduan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-062",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pasien yang sudah pulang berhak memperoleh…",
+    "options": [
+      "dokumen kosong",
+      "catatan yang dirahasiakan",
+      "tagihan yang tidak dirinci dalam ketentuan yang berlaku",
+      "ringkasan pulang dan resep yang jelas",
+      "kuitansi palsu"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ringkasan pulang (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-063",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Kewajiban tenaga medis membuat laporan kematian pasien sesuai…",
+    "options": [
+      "keinginan keluarga dalam ketentuan yang berlaku",
+      "kebiasaan pasar",
+      "kehendak tetangga",
+      "ketentuan peraturan dan prosedur",
+      "hobi petugas"
+    ],
+    "answerIndex": 3,
+    "explanation": "Laporan kematian (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-064",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Penolakan tindakan medis oleh pasien harus tetap memperoleh…",
+    "options": [
+      "paksaan",
+      "ceramah panjang tanpa isi dalam ketentuan yang berlaku",
+      "hukuman",
+      "ancaman",
+      "penjelasan risiko dan alternatif"
+    ],
+    "answerIndex": 4,
+    "explanation": "Penolakan dan penjelasan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-065",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tenaga kesehatan yang bekerja di daerah terpencil berhak atas…",
+    "options": [
+      "pemecatan",
+      "perlindungan dan dukungan sesuai ketentuan",
+      "pengasingan",
+      "pemotongan gaji",
+      "hukuman tambahan dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nakes di daerah terpencil (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-066",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pelayanan kesehatan reproduksi remaja harus memperhatikan…",
+    "options": [
+      "kebiasaan pasar",
+      "kepentingan pedagang dalam ketentuan yang berlaku",
+      "hobi petugas",
+      "keinginan tetangga",
+      "hak privasi dan kepentingan terbaik remaja"
+    ],
+    "answerIndex": 4,
+    "explanation": "Kesehatan reproduksi remaja (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-067",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "hak-pasien",
+    "account": "rekam.medis",
+    "question": "Pemeriksaan kesehatan sebelum menikah bertujuan untuk…",
+    "options": [
+      "menunda nikah",
+      "menaikkan mahar",
+      "mengurangi undangan dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "menambah biaya",
+      "mencegah risiko kesehatan bagi pasangan dan keturunan"
+    ],
+    "answerIndex": 4,
+    "explanation": "Pemeriksaan pranikah (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-068",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Kewenangan tenaga kesehatan dibatasi pada…",
+    "options": [
+      "kemauan pasien",
+      "keinginan teman",
+      "permintaan tetangga dalam ketentuan yang berlaku",
+      "kompetensi dan izin yang dimiliki",
+      "keinginan atasan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Batas kewenangan.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "kesehatan-g5-069",
+    "type": "quiz",
+    "topicId": "kesehatan",
+    "subTopicId": "tanggung-jawab-medis",
+    "account": "rekam.medis",
+    "question": "Tenaga kesehatan wajib menolak perintah yang melanggar…",
+    "options": [
+      "pelayanan biasa",
+      "jadwal kerja biasa",
+      "standar profesi dan hukum",
+      "tugas rutin",
+      "aturan kantor yang sah dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 2,
+    "explanation": "Perintah melanggar.",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
+      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  }
+]

@@ -211,3 +211,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** tiu-g2 +48 kartu (tiu 366/500): sinonim, antonim, analogi, penalaran, dan hitungan dasar yang ditulis dan diperiksa manual.
 
 **Goal materi 500 per topik (2026-12-20):** peradilan-agama-g5 +48 kartu (peradilan-agama 301/500). Satu kartu tentang wali nikah dihapus sebelum commit karena jawabannya belum tentu tunggal.
+
+**Goal materi 500 per topik (2026-12-20):** toefl-g3 +47 kartu (toefl 300/500): soal Structure (tata bahasa), bukan membaca bacaan.

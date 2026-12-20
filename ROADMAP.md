@@ -235,3 +235,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** internasional-g4 +34 kartu (internasional 298/500): sumber hukum, perjanjian, yurisdiksi, dan mahkamah internasional.
 
 **Goal materi 500 per topik (2026-12-20):** htn-g4 +34 kartu (htn 299/500): lembaga negara, kekuasaan kehakiman, dan pembentukan undang-undang menurut UUD 1945.
+
+**Goal materi 500 per topik (2026-12-20):** peradilan-anak-g5 +32 kartu (peradilan-anak 300/500): diversi, batas umur, dan acara anak menurut UU SPPA.

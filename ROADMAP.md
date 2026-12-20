@@ -257,3 +257,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** perbankan-pasar-modal-g5 +29 kartu (perbankan-pasar-modal 305/500): perbankan, OJK, LPS, dan pasar modal.
 
 **Goal materi 500 per topik (2026-12-20):** agraria-g5 +30 kartu (agraria 308/500): UUPA, hak atas tanah, dan pendaftaran tanah.
+
+**Goal materi 500 per topik (2026-12-20):** ketenagakerjaan-g5 +29 kartu (ketenagakerjaan 307/500). Satu kartu tentang jam kerja dihapus sebelum commit karena rumusannya belum tepat.

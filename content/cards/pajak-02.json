@@ -1,0 +1,761 @@
+[
+  {
+    "id": "pajak-gen-001",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Sistem pemungutan pajak yang dianut Indonesia adalah…",
+    "options": [
+      "self assessment",
+      "official assessment",
+      "withholding saja",
+      "tanpa pemungutan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Self assessment: wajib pajak menghitung, memperhitungkan, membayar, dan melaporkan sendiri pajaknya.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-002",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak yang bebannya dapat dialihkan kepada pihak lain disebut pajak…",
+    "options": [
+      "tidak langsung",
+      "langsung",
+      "daerah saja",
+      "pribadi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pajak tidak langsung (misalnya PPN) bebannya dapat dialihkan kepada pihak lain.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-003",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak Penghasilan termasuk jenis pajak…",
+    "options": [
+      "langsung",
+      "tidak langsung",
+      "bea",
+      "cukai"
+    ],
+    "answerIndex": 0,
+    "explanation": "PPh dikenakan atas penghasilan dan dipikul langsung oleh wajib pajak.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-004",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak Pertambahan Nilai termasuk jenis pajak…",
+    "options": [
+      "tidak langsung",
+      "langsung",
+      "daerah saja",
+      "bea masuk"
+    ],
+    "answerIndex": 0,
+    "explanation": "PPN dikenakan atas konsumsi barang dan jasa dan dapat dialihkan.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-005",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Surat Ketetapan Pajak Kurang Bayar (SKPKB) diterbitkan jika…",
+    "options": [
+      "jumlah pajak yang terutang lebih besar dari yang dibayar",
+      "pajak lebih bayar",
+      "tidak ada kewajiban sama sekali",
+      "pajak telah dibayar lunas"
+    ],
+    "answerIndex": 0,
+    "explanation": "SKPKB diterbitkan bila pajak terutang kurang dibayar.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-006",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Surat Ketetapan Pajak Lebih Bayar (SKPLB) diterbitkan jika…",
+    "options": [
+      "jumlah pajak yang dibayar lebih besar dari yang terutang",
+      "wajib pajak belum punya NPWP",
+      "pajak belum dihitung",
+      "ada tunggakan"
+    ],
+    "answerIndex": 0,
+    "explanation": "SKPLB menunjukkan kelebihan bayar yang dapat dikembalikan.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-007",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Surat Ketetapan Pajak Nihil (SKPN) menyatakan bahwa…",
+    "options": [
+      "jumlah pajak terutang sama dengan nol dan tidak ada kurang atau lebih bayar",
+      "pajak harus dibayar dua kali",
+      "wajib pajak diperiksa",
+      "pajak sudah kadaluarsa"
+    ],
+    "answerIndex": 0,
+    "explanation": "SKPN menyatakan pajak terutang nihil dan tidak ada kurang atau lebih bayar.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-008",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Jangka waktu daluwarsa penetapan pajak secara umum adalah…",
+    "options": [
+      "lima tahun",
+      "satu tahun",
+      "sepuluh tahun",
+      "tidak ada daluwarsa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pasal 13 UU KUP mengatur daluwarsa penetapan pajak lima tahun sejak terutang, dengan pengecualian tertentu.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-009",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak Pertambahan Nilai dikenakan atas…",
+    "options": [
+      "penyerahan Barang Kena Pajak dan Jasa Kena Pajak",
+      "penerimaan warisan saja",
+      "pendapatan bunga deposito saja",
+      "hibah"
+    ],
+    "answerIndex": 0,
+    "explanation": "PPN dikenakan atas penyerahan BKP dan JKP di dalam daerah pabean.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-010",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Subjek pajak penghasilan meliputi…",
+    "options": [
+      "orang pribadi dan badan",
+      "hanya badan usaha milik negara",
+      "hanya pejabat negara",
+      "hanya perusahaan asing"
+    ],
+    "answerIndex": 0,
+    "explanation": "Subjek pajak PPh adalah orang pribadi dan badan, termasuk bentuk usaha tertentu.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-011",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Wajib pajak yang belum menyampaikan SPT tepat waktu dapat dikenai…",
+    "options": [
+      "sanksi administrasi",
+      "hukuman mati",
+      "penarikan paspor saja",
+      "hukuman pidana seketika"
+    ],
+    "answerIndex": 0,
+    "explanation": "Keterlambatan SPT dikenai sanksi administrasi sesuai UU KUP.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-012",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Surat Tagihan Pajak (STP) diterbitkan untuk…",
+    "options": [
+      "jumlah pajak yang tidak atau kurang dibayar atau bunga dan denda",
+      "penetapan NPWP",
+      "pendaftaran usaha",
+      "pengurangan tarif"
+    ],
+    "answerIndex": 0,
+    "explanation": "STP menagih pajak kurang bayar, bunga, atau denda administrasi.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-013",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "sengketa-pajak",
+    "account": "npwp.santai",
+    "question": "Tujuan pengajuan keberatan atas ketetapan pajak adalah…",
+    "options": [
+      "meminta peninjauan kembali ketetapan kepada Direktur Jenderal Pajak",
+      "meminta NPWP baru",
+      "menunda pelaporan",
+      "membatalkan UU KUP"
+    ],
+    "answerIndex": 0,
+    "explanation": "Keberatan diajukan kepada Direktur Jenderal Pajak atas SKP.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-014",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "sengketa-pajak",
+    "account": "npwp.santai",
+    "question": "Upaya hukum banding atas putusan keberatan diajukan ke…",
+    "options": [
+      "Pengadilan Pajak",
+      "Mahkamah Konstitusi",
+      "Komisi Yudisial",
+      "Pengadilan Tipikor"
+    ],
+    "answerIndex": 0,
+    "explanation": "Banding atas keputusan keberatan diajukan ke Pengadilan Pajak.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-015",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "sengketa-pajak",
+    "account": "npwp.santai",
+    "question": "Pengadilan Pajak diatur dalam undang-undang nomor…",
+    "options": [
+      "14 Tahun 2002",
+      "8 Tahun 1981",
+      "2 Tahun 1986",
+      "46 Tahun 2009"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pengadilan Pajak diatur dalam UU 14/2002.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-016",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "sengketa-pajak",
+    "account": "npwp.santai",
+    "question": "Batas waktu mengajukan keberatan atas SKP secara umum adalah…",
+    "options": [
+      "tiga bulan sejak tanggal surat ketetapan",
+      "satu hari",
+      "satu tahun",
+      "tidak dibatasi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Keberatan diajukan paling lama tiga bulan sejak tanggal surat ketetapan pajak diterima.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-017",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "sengketa-pajak",
+    "account": "npwp.santai",
+    "question": "Batas waktu mengajukan banding ke Pengadilan Pajak adalah…",
+    "options": [
+      "tiga bulan sejak keputusan keberatan",
+      "satu minggu",
+      "dua tahun",
+      "tidak ada batas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Banding diajukan paling lama tiga bulan sejak tanggal keputusan keberatan diterima.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-018",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak yang dipungut oleh pemerintah daerah disebut pajak…",
+    "options": [
+      "daerah",
+      "pusat saja",
+      "bea",
+      "cukai"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pajak daerah dipungut dan dikelola oleh pemerintah daerah.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-019",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak yang dipungut dengan memotong penghasilan oleh pemberi kerja disebut…",
+    "options": [
+      "pemotongan PPh pasal 21",
+      "pemungutan langsung saja",
+      "pajak daerah",
+      "bea materai"
+    ],
+    "answerIndex": 0,
+    "explanation": "PPh Pasal 21 adalah pemotongan atas penghasilan pegawai.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-020",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Bea materai dikenakan atas…",
+    "options": [
+      "dokumen tertentu sesuai undang-undang bea materai",
+      "semua barang impor",
+      "penghasilan dividen saja",
+      "tanah dan bangunan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bea materai dikenakan atas dokumen sesuai UU Bea Meterai.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-021",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Nomor Pokok Wajib Pajak (NPWP) berfungsi untuk…",
+    "options": [
+      "identitas wajib pajak dalam administrasi perpajakan",
+      "menggantikan KTP",
+      "izin usaha",
+      "surat keterangan lahir"
+    ],
+    "answerIndex": 0,
+    "explanation": "NPWP adalah identitas wajib pajak dalam administrasi perpajakan.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-022",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak bumi dan bangunan (PBB) secara umum termasuk pajak…",
+    "options": [
+      "daerah",
+      "pusat",
+      "bea masuk",
+      "cukai"
+    ],
+    "answerIndex": 0,
+    "explanation": "PBB adalah pajak yang dikelola pemerintah daerah.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-023",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak atas barang mewah dikenal dengan istilah…",
+    "options": [
+      "PPnBM",
+      "PPh 21",
+      "PBB",
+      "BPHTB"
+    ],
+    "answerIndex": 0,
+    "explanation": "PPnBM adalah pajak penjualan atas barang mewah.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-024",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Bea Masuk dikenakan atas…",
+    "options": [
+      "barang yang diimpor ke dalam daerah pabean",
+      "barang yang diekspor saja",
+      "penghasilan karyawan",
+      "tanah dan bangunan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bea masuk dipungut atas barang impor.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-025",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Cukai dikenakan atas barang tertentu seperti…",
+    "options": [
+      "hasil tembakau dan minuman beralkohol",
+      "beras",
+      "buku pelajaran",
+      "ikan segar"
+    ],
+    "answerIndex": 0,
+    "explanation": "Barang kena cukai antara lain hasil tembakau dan minuman beralkohol.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-026",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Sanksi bunga atas keterlambatan pembayaran pajak dikenakan kepada…",
+    "options": [
+      "wajib pajak yang terlambat membayar",
+      "petugas pajak",
+      "bank",
+      "pembeli saja"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sanksi bunga dikenakan kepada wajib pajak yang terlambat membayar.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-027",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Penghindaran pajak yang sah secara hukum disebut…",
+    "options": [
+      "tax avoidance",
+      "tax evasion",
+      "tax fraud",
+      "tax smuggling"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tax avoidance adalah penghindaran pajak yang tidak melanggar ketentuan, berbeda dengan tax evasion yang ilegal.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-028",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Penggelapan pajak adalah…",
+    "options": [
+      "tindakan melanggar hukum untuk menghindari pajak",
+      "penghindaran pajak yang sah",
+      "pembayaran lebih awal",
+      "penetapan NPWP"
+    ],
+    "answerIndex": 0,
+    "explanation": "Penggelapan pajak (tax evasion) dilakukan secara melawan hukum.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-029",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pajak penghasilan orang pribadi dihitung dari…",
+    "options": [
+      "penghasilan kena pajak setelah dikurangi PTKP dan biaya",
+      "seluruh harta kekayaan",
+      "tanah yang dimiliki",
+      "hutang keluarga"
+    ],
+    "answerIndex": 0,
+    "explanation": "PPh orang pribadi dihitung dari penghasilan kena pajak setelah pengurangan yang diatur undang-undang.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-030",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Lembaga yang berwenang menetapkan kebijakan perpajakan di Indonesia adalah…",
+    "options": [
+      "pemerintah bersama DPR",
+      "Mahkamah Agung saja",
+      "Komisi Yudisial",
+      "KPU"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kebijakan dan undang-undang perpajakan dibahas pemerintah bersama DPR.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-031",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pemeriksaan pajak dilakukan oleh…",
+    "options": [
+      "pejabat yang berwenang dari DJP",
+      "notaris",
+      "pengacara wajib pajak",
+      "penyidik KPK saja"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pemeriksaan pajak dilakukan oleh pejabat DJP yang berwenang.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-032",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "sengketa-pajak",
+    "account": "npwp.santai",
+    "question": "Wajib pajak berhak mengajukan…",
+    "options": [
+      "keberatan dan banding sesuai ketentuan",
+      "gugatan di MK terhadap SKP",
+      "izin ke Presiden",
+      "laporan ke KPK saja"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hak keberatan dan banding diatur dalam UU KUP dan UU Pengadilan Pajak.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pajak-gen-033",
+    "type": "quiz",
+    "topicId": "pajak",
+    "subTopicId": "dasar-pajak",
+    "account": "npwp.santai",
+    "question": "Pembetulan SPT dilakukan oleh wajib pajak apabila…",
+    "options": [
+      "ada kesalahan dalam SPT yang disampaikan",
+      "wajib pajak ingin pindah kota",
+      "pajak sudah lunas",
+      "NPWP hilang"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pembetulan SPT dilakukan bila terdapat kesalahan.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
+      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  }
+]

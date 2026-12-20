@@ -289,3 +289,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** asn-g11 +30 kartu (asn 326/500).
 
 **Goal materi 500 per topik (2026-12-20):** konsumen-persaingan-g8 +30 kartu (konsumen-persaingan 327/500).
+
+**Goal materi 500 per topik (2026-12-20):** internasional-g5 +31 kartu (internasional 329/500).

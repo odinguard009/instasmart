@@ -296,3 +296,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** pemilu-g6 +32 kartu (pemilu 359/500).
 **Goal materi 500 per topik (2026-12-20):** siber-g8 +34 kartu (siber 332/500).
 **Goal materi 500 per topik (2026-12-20):** dagang-bisnis-g6 +30 kartu (dagang-bisnis 329/500).
+**Goal materi 500 per topik (2026-12-20):** htn-g5 +27 kartu (htn 326/500).

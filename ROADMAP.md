@@ -245,3 +245,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** dagang-bisnis-g5 +28 kartu (dagang-bisnis 299/500). Satu kartu tentang harta pailit dihapus sebelum commit karena rumusannya keliru menurut UU 37/2004.
 
 **Goal materi 500 per topik (2026-12-20):** lingkungan-g6 +29 kartu (lingkungan 293/500): asas, Amdal/izin, penegakan, dan B3.
+
+**Goal materi 500 per topik (2026-12-20):** kesehatan-g6 +29 kartu (kesehatan 298/500): hak pasien, rekam medis, STR/SIP, dan tanggung jawab medis.

@@ -273,3 +273,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** keluarga-waris-g6 +30 kartu (keluarga-waris 319/500): bagian ahli waris dalam hukum Islam, perkawinan, dan waris KUH Perdata.
 
 **Goal materi 500 per topik (2026-12-20):** adat-g7 +30 kartu (adat 319/500): sistem kekerabatan, perkawinan adat, tokoh hukum adat, dan contoh daerah.
+
+**Goal materi 500 per topik (2026-12-20):** acara-pidana-g5 +34 kartu (acara-pidana 326/500). Semua kartu batch ini memakai satu subtopik (asas-peradilan-pidana), seperti batch sebelumnya.

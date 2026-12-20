@@ -255,3 +255,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** pidana-g4 +29 kartu (pidana 302/500): asas umum hukum pidana, jenis pidana, dan teori pemidanaan.
 
 **Goal materi 500 per topik (2026-12-20):** perbankan-pasar-modal-g5 +29 kartu (perbankan-pasar-modal 305/500): perbankan, OJK, LPS, dan pasar modal.
+
+**Goal materi 500 per topik (2026-12-20):** agraria-g5 +30 kartu (agraria 308/500): UUPA, hak atas tanah, dan pendaftaran tanah.

@@ -213,3 +213,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** peradilan-agama-g5 +48 kartu (peradilan-agama 301/500). Satu kartu tentang wali nikah dihapus sebelum commit karena jawabannya belum tentu tunggal.
 
 **Goal materi 500 per topik (2026-12-20):** toefl-g3 +47 kartu (toefl 300/500): soal Structure (tata bahasa), bukan membaca bacaan.
+
+**Goal materi 500 per topik (2026-12-20):** keluarga-waris-g5 +34 kartu (keluarga-waris 289/500). Dua kartu dihapus sebelum commit: satu pilihan jawabannya ganda, satu memakai istilah yang belum pasti.

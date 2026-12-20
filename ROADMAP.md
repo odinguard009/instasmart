@@ -299,3 +299,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** htn-g5 +27 kartu (htn 326/500).
 **Goal materi 500 per topik (2026-12-20):** pajak-g6 +28 kartu (pajak 327/500).
 **Goal materi 500 per topik (2026-12-20):** toefl-g4 +25 kartu (toefl 325/500, structure dan reading).
+**Goal materi 500 per topik (2026-12-20):** peradilan-anak-g6 +16 kartu (peradilan-anak 316/500).

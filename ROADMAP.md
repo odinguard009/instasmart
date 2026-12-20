@@ -269,3 +269,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** pidana-khusus-g5 +32 kartu (pidana-khusus 319/500): tipikor, TPPU, narkotika, dan tindak pidana khusus lain.
 
 **Goal materi 500 per topik (2026-12-20):** kebangsaan-g9 +32 kartu (kebangsaan 322/500): Pancasila, simbol negara, dan sejarah konstitusi. Satu kartu tentang GBHN dihapus sebelum commit karena rumusannya belum tepat.
+
+**Goal materi 500 per topik (2026-12-20):** keluarga-waris-g6 +30 kartu (keluarga-waris 319/500): bagian ahli waris dalam hukum Islam, perkawinan, dan waris KUH Perdata.

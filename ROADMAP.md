@@ -309,3 +309,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** agraria-g6 +22 kartu (agraria 330/500).
 **Goal materi 500 per topik (2026-12-20):** acara-perdata-g6 +26 kartu (acara-perdata 338/500).
 **Goal materi 500 per topik (2026-12-20):** pengantar-hukum-g6 +28 kartu (pengantar-hukum 342/500).
+**Goal materi 500 per topik (2026-12-20):** peradilan-anak-g7 +26 kartu (peradilan-anak 342/500).

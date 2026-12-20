@@ -231,3 +231,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** peradilan-militer-g6 +29 kartu (peradilan-militer 290/500). Enam kartu dihapus sebelum commit karena rujukan belum bisa dipastikan.
 
 **Goal materi 500 per topik (2026-12-20):** siber-g7 +35 kartu (siber 298/500): UU ITE dan UU Pelindungan Data Pribadi.
+
+**Goal materi 500 per topik (2026-12-20):** internasional-g4 +34 kartu (internasional 298/500): sumber hukum, perjanjian, yurisdiksi, dan mahkamah internasional.

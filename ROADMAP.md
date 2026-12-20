@@ -312,3 +312,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** peradilan-anak-g7 +26 kartu (peradilan-anak 342/500).
 **Goal materi 500 per topik (2026-12-20):** perdata-g6 +27 kartu (perdata 345/500).
 **Goal materi 500 per topik (2026-12-20):** adat-g8 +22 kartu (adat 341/500).
+**Goal materi 500 per topik (2026-12-20):** keluarga-waris-g7 +25 kartu (keluarga-waris 344/500).

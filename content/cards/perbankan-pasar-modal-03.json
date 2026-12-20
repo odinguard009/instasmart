@@ -1,0 +1,784 @@
+[
+  {
+    "id": "bank-gen-001",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Otoritas yang mengawasi sektor jasa keuangan termasuk perbankan dan pasar modal adalah…",
+    "options": [
+      "Otoritas Jasa Keuangan (OJK)",
+      "Bank Indonesia saja",
+      "Kementerian Keuangan saja",
+      "Bursa Efek Indonesia"
+    ],
+    "answerIndex": 0,
+    "explanation": "OJK menyelenggarakan pengaturan dan pengawasan sektor jasa keuangan (UU 21/2011).",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-002",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Lembaga yang menjamin simpanan nasabah bank adalah…",
+    "options": [
+      "Lembaga Penjamin Simpanan (LPS)",
+      "Bank Indonesia",
+      "OJK",
+      "Bursa Efek"
+    ],
+    "answerIndex": 0,
+    "explanation": "LPS menjamin simpanan nasabah sesuai UU 24/2004.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-003",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Undang-undang yang mengatur pokok perbankan dengan perubahan UU 7/1992 adalah…",
+    "options": [
+      "UU 10/1998",
+      "UU 8/1995",
+      "UU 21/2011",
+      "UU 23/1999"
+    ],
+    "answerIndex": 0,
+    "explanation": "UU 10/1998 mengubah UU 7/1992 tentang Perbankan.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-004",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Undang-undang tentang pasar modal adalah…",
+    "options": [
+      "UU 8/1995",
+      "UU 10/1998",
+      "UU 24/2004",
+      "UU 1/1987"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pasar modal diatur dalam UU 8/1995.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-005",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Bank yang melakukan kegiatan usaha secara konvensional dan memberi jasa lalu lintas pembayaran disebut…",
+    "options": [
+      "bank umum",
+      "BPR",
+      "bank syariah saja",
+      "koperasi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bank umum memberi layanan lalu lintas pembayaran; BPR tidak.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-006",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Bank Perkreditan Rakyat (BPR) menjalankan kegiatan…",
+    "options": [
+      "penghimpunan dana dan penyaluran kredit tanpa lalu lintas pembayaran",
+      "hanya perdagangan valuta asing",
+      "penjaminan simpanan",
+      "emisi saham"
+    ],
+    "answerIndex": 0,
+    "explanation": "BPR tidak memberi jasa lalu lintas pembayaran.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-007",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Saham yang memberi hak atas dividen dan suara dalam RUPS disebut…",
+    "options": [
+      "saham biasa",
+      "obligasi",
+      "reksa dana",
+      "warrant"
+    ],
+    "answerIndex": 0,
+    "explanation": "Saham biasa memberi hak suara dan dividen, tergantung laba.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-008",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Saham yang memberi hak dividen tetap dan prioritas atas dividen disebut…",
+    "options": [
+      "saham preferen",
+      "saham biasa",
+      "surat utang",
+      "bukti hutang"
+    ],
+    "answerIndex": 0,
+    "explanation": "Saham preferen memberi prioritas dividen dengan ketentuan tertentu.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-009",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Obligasi adalah…",
+    "options": [
+      "surat utang jangka panjang yang memberi bunga kepada pemegangnya",
+      "kepemilikan atas perusahaan secara penuh",
+      "saham dengan hak suara",
+      "tabungan berjangka"
+    ],
+    "answerIndex": 0,
+    "explanation": "Obligasi adalah surat utang yang menjanjikan bunga dan pelunasan pokok.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-010",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Reksa dana adalah wadah untuk…",
+    "options": [
+      "menghimpun dana masyarakat untuk diinvestasikan dalam portofolio efek",
+      "menyimpan uang tunai",
+      "menjamin utang",
+      "membeli tanah"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reksa dana menghimpun dana untuk investasi kolektif dalam efek.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-011",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Penawaran umum perdana saham dikenal dengan istilah…",
+    "options": [
+      "Initial Public Offering (IPO)",
+      "Rights Issue",
+      "buyback",
+      "merger"
+    ],
+    "answerIndex": 0,
+    "explanation": "IPO adalah penawaran saham kepada publik untuk pertama kali.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-012",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Penambahan modal dengan menawarkan saham baru kepada pemegang saham lama disebut…",
+    "options": [
+      "rights issue",
+      "IPO",
+      "stock split",
+      "buyback"
+    ],
+    "answerIndex": 0,
+    "explanation": "Rights issue memberi hak membeli saham baru kepada pemegang saham yang ada.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-013",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Bursa Efek di Indonesia yang menyelenggarakan perdagangan saham adalah…",
+    "options": [
+      "Bursa Efek Indonesia (BEI)",
+      "Bank Indonesia",
+      "OJK",
+      "LPS"
+    ],
+    "answerIndex": 0,
+    "explanation": "Perdagangan efek di Indonesia diselenggarakan BEI.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-014",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Non Performing Loan (NPL) menunjukkan…",
+    "options": [
+      "kredit bermasalah dibanding total kredit",
+      "jumlah nasabah baru",
+      "laba bersih bank",
+      "suku bunga acuan"
+    ],
+    "answerIndex": 0,
+    "explanation": "NPL adalah rasio kredit bermasalah terhadap total kredit.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-015",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Bank Indonesia berwenang menetapkan…",
+    "options": [
+      "kebijakan moneter",
+      "kebijakan pajak",
+      "kebijakan pendidikan",
+      "kebijakan pertahanan"
+    ],
+    "answerIndex": 0,
+    "explanation": "BI menetapkan kebijakan moneter dan mengatur sistem pembayaran.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-016",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Prinsip kehati-hatian dalam perbankan berarti…",
+    "options": [
+      "bank wajib menjalankan usaha dengan prinsip kehati-hatian",
+      "bank bebas memberi kredit tanpa jaminan",
+      "bank tidak perlu laporan",
+      "bank boleh membuka rahasia nasabah"
+    ],
+    "answerIndex": 0,
+    "explanation": "Prinsip kehati-hatian wajib dijalankan bank (UU 10/1998).",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-017",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Rahasia bank berarti…",
+    "options": [
+      "keterangan tentang nasabah dan simpanannya wajib dirahasiakan kecuali ketentuan tertentu",
+      "semua transaksi diumumkan",
+      "nasabah tidak punya rekening",
+      "laporan keuangan tidak perlu dibuat"
+    ],
+    "answerIndex": 0,
+    "explanation": "Rahasia bank wajib dijaga kecuali ada pengecualian dalam UU.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-018",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Pasar perdana adalah tempat…",
+    "options": [
+      "efek pertama kali ditawarkan kepada investor",
+      "efek diperdagangkan antar investor",
+      "bank menyalurkan kredit",
+      "pemerintah membeli emas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pasar perdana adalah penawaran efek pertama kali.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-019",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Pasar sekunder adalah tempat…",
+    "options": [
+      "efek diperdagangkan antar investor setelah penawaran perdana",
+      "bank mencetak uang",
+      "pemerintah menerbitkan APBN",
+      "perusahaan menabung"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pasar sekunder memperdagangkan efek yang sudah beredar.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-020",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Dividen adalah…",
+    "options": [
+      "bagian laba yang dibagikan kepada pemegang saham",
+      "bunga kredit",
+      "biaya administrasi bank",
+      "pajak penghasilan karyawan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dividen adalah pembagian laba kepada pemegang saham.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-021",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Stock split adalah…",
+    "options": [
+      "pemecahan saham menjadi lebih banyak lembar dengan nilai nominal lebih kecil",
+      "pembelian kembali saham",
+      "penggabungan dua perusahaan",
+      "penerbitan obligasi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Stock split menambah jumlah lembar saham tanpa mengubah nilai total modal.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-022",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Buyback saham berarti…",
+    "options": [
+      "perusahaan membeli kembali sahamnya sendiri",
+      "investor menjual saham ke bank",
+      "bank membeli obligasi pemerintah",
+      "pemerintah menerbitkan saham"
+    ],
+    "answerIndex": 0,
+    "explanation": "Buyback adalah pembelian kembali saham oleh emiten.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-023",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Kredit usaha rakyat (KUR) diberikan oleh…",
+    "options": [
+      "bank pelaksana kepada UMKM",
+      "OJK langsung kepada petani saja",
+      "BI langsung kepada nasabah ritel",
+      "LPS kepada pegawai negeri"
+    ],
+    "answerIndex": 0,
+    "explanation": "KUR disalurkan bank pelaksana kepada UMKM sesuai ketentuan pemerintah.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-024",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Likuiditas bank berarti kemampuan bank…",
+    "options": [
+      "memenuhi kewajiban jangka pendek",
+      "memberi bunga tinggi",
+      "membangun cabang baru",
+      "menjual saham"
+    ],
+    "answerIndex": 0,
+    "explanation": "Likuiditas adalah kemampuan memenuhi kewajiban jangka pendek.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-025",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Modal inti bank termasuk…",
+    "options": [
+      "modal disetor dan cadangan",
+      "utang kepada nasabah",
+      "kredit macet",
+      "biaya operasional"
+    ],
+    "answerIndex": 0,
+    "explanation": "Modal inti terdiri dari modal disetor dan cadangan tertentu.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-026",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Pinjaman yang dijamin dengan agunan disebut kredit…",
+    "options": [
+      "secured atau dengan jaminan",
+      "tanpa jaminan",
+      "tanpa bunga",
+      "tanpa batas waktu"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kredit dengan agunan memberi perlindungan bagi bank.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-027",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Bursa Efek memperdagangkan…",
+    "options": [
+      "efek seperti saham dan obligasi",
+      "mata uang kertas",
+      "emas batangan",
+      "rumah"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bursa Efek memperdagangkan efek.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-028",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Investor yang membeli saham dengan harapan kenaikan harga dalam jangka pendek disebut…",
+    "options": [
+      "trader atau spekulan",
+      "pemegang saham pendiri",
+      "kreditor",
+      "pemasok"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trader mencari keuntungan dari fluktuasi harga jangka pendek.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-029",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Kredit usaha yang melewati jatuh tempo tanpa pembayaran disebut…",
+    "options": [
+      "kredit macet",
+      "kredit lancar",
+      "kredit konsumtif",
+      "kredit investasi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kredit macet adalah kredit yang gagal dibayar sesuai jadwal.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-030",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Surat berharga yang diterbitkan pemerintah jangka pendek disebut…",
+    "options": [
+      "SBN jangka pendek atau surat utang negara",
+      "saham BUMN",
+      "tabungan haji",
+      "kartu kredit"
+    ],
+    "answerIndex": 0,
+    "explanation": "Surat Berharga Negara (SBN) diterbitkan pemerintah.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-031",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Lembaga keuangan non-bank yang diawasi OJK antara lain…",
+    "options": [
+      "perusahaan pembiayaan",
+      "Bank Indonesia",
+      "Mahkamah Agung",
+      "KPK"
+    ],
+    "answerIndex": 0,
+    "explanation": "IKNB (termasuk pembiayaan) diawasi OJK.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-032",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Tingkat suku bunga acuan ditetapkan oleh…",
+    "options": [
+      "Bank Indonesia",
+      "OJK",
+      "LPS",
+      "Bursa Efek"
+    ],
+    "answerIndex": 0,
+    "explanation": "BI menetapkan suku bunga acuan sebagai bagian kebijakan moneter.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-033",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "pasar-modal",
+    "account": "saldo.aman",
+    "question": "Investor institusi yang menghimpun dana pensiun disebut…",
+    "options": [
+      "dana pensiun",
+      "bank komersial",
+      "koperasi simpan pinjam",
+      "asuransi umum"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dana pensiun menghimpun dan mengelola dana pensiun.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bank-gen-034",
+    "type": "quiz",
+    "topicId": "perbankan-pasar-modal",
+    "subTopicId": "perbankan",
+    "account": "saldo.aman",
+    "question": "Transaksi bank yang memisahkan nasabah dan uang tunai disebut…",
+    "options": [
+      "transaksi non-tunai",
+      "transaksi tunai langsung",
+      "pinjaman tanpa agunan",
+      "barter"
+    ],
+    "answerIndex": 0,
+    "explanation": "Transaksi non-tunai memakai sarana pembayaran elektronik.",
+    "source": {
+      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
+      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  }
+]

@@ -201,3 +201,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 - **Goal materi 500 per topik (2026-12-20):** tiu +90 kartu numerik (`tiu-numerik-g2.json`, dibangkitkan skrip dengan jawaban terhitung: rata-rata, persen, sistem dua persamaan, perbandingan, jumlah bilangan berurutan). Subtopik verbal dan logika belum dibuat. `validate:content` 9.696 kartu, `npm test` 230 lulus.
 
 **Goal materi 500 per topik (2026-12-20):** han-ptun-g4 +57 kartu (han-ptun 306/500).
+
+**Goal materi 500 per topik (2026-12-20):** tkp-g2 +57 kartu (tkp 446/500).

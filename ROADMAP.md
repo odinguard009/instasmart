@@ -303,3 +303,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** ham-g7 +21 kartu (ham 323/500).
 **Goal materi 500 per topik (2026-12-20):** peradilan-agama-g6 +27 kartu (peradilan-agama 328/500).
 **Goal materi 500 per topik (2026-12-20):** perbankan-pasar-modal-g6 +26 kartu (perbankan-pasar-modal 331/500).
+**Goal materi 500 per topik (2026-12-20):** pidana-g5 +26 kartu (pidana 328/500).

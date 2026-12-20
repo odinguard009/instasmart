@@ -225,3 +225,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** hki-g7 +36 kartu (hki 294/500): hak cipta, paten, merek, desain industri, dan rahasia dagang.
 
 **Goal materi 500 per topik (2026-12-20):** adat-g6 +30 kartu (adat 289/500). Empat kartu dihapus sebelum commit karena rumusannya belum bisa dipastikan.
+
+**Goal materi 500 per topik (2026-12-20):** etika-hakim-g4 +32 kartu (etika-hakim 293/500): KEPPH, Komisi Yudisial, dan asas peradilan.

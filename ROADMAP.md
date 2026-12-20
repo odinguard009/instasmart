@@ -293,3 +293,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** internasional-g5 +31 kartu (internasional 329/500).
 
 **Goal materi 500 per topik (2026-12-20):** kesehatan-g7 +31 kartu (kesehatan 329/500).
+**Goal materi 500 per topik (2026-12-20):** pemilu-g6 +32 kartu (pemilu 359/500).

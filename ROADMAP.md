@@ -205,3 +205,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** tkp-g2 +57 kartu (tkp 446/500).
 
 **Goal materi 500 per topik (2026-12-20):** twk-g2 +48 kartu (twk 415/500). Lima kartu dihapus sebelum commit karena fakta belum tepat (ibu kota, VOC, wilayah NKRI, wajib militer, kata baku).
+
+**Goal materi 500 per topik (2026-12-20):** psikotes-g3 +48 kartu (psikotes 382/500): deret angka dan huruf yang jawabannya dihitung manual, analogi, dan penalaran sederhana.

@@ -247,3 +247,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** lingkungan-g6 +29 kartu (lingkungan 293/500): asas, Amdal/izin, penegakan, dan B3.
 
 **Goal materi 500 per topik (2026-12-20):** kesehatan-g6 +29 kartu (kesehatan 298/500): hak pasien, rekam medis, STR/SIP, dan tanggung jawab medis.
+
+**Goal materi 500 per topik (2026-12-20):** pemilu-g5 +31 kartu (pemilu 300/500): asas, penyelenggara, sengketa, dan hak pilih. Satu kartu tentang syarat kemenangan pilpres dihapus sebelum commit karena rumusannya belum lengkap.

@@ -306,3 +306,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** pidana-g5 +26 kartu (pidana 328/500).
 **Goal materi 500 per topik (2026-12-20):** han-ptun-g5 +27 kartu (han-ptun 333/500).
 **Goal materi 500 per topik (2026-12-20):** ketenagakerjaan-g6 +26 kartu (ketenagakerjaan 333/500).
+**Goal materi 500 per topik (2026-12-20):** agraria-g6 +22 kartu (agraria 330/500).

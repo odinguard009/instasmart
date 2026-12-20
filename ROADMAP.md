@@ -251,3 +251,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** pemilu-g5 +31 kartu (pemilu 300/500): asas, penyelenggara, sengketa, dan hak pilih. Satu kartu tentang syarat kemenangan pilpres dihapus sebelum commit karena rumusannya belum lengkap.
 
 **Goal materi 500 per topik (2026-12-20):** ham-g6 +31 kartu (ham 302/500): konsep HAM, pasal UUD 1945 tentang hak, dan Pengadilan HAM.
+
+**Goal materi 500 per topik (2026-12-20):** pidana-g4 +29 kartu (pidana 302/500): asas umum hukum pidana, jenis pidana, dan teori pemidanaan.

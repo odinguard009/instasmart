@@ -1,0 +1,818 @@
+[
+  {
+    "id": "siber-g8-001",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Data pribadi yang bersifat spesifik dalam UU PDP mencakup antara lain…",
+    "options": [
+      "warna favorit",
+      "hobi semata",
+      "nama panggilan semata dalam ketentuan yang berlaku",
+      "data kesehatan dan catatan kejahatan",
+      "tanggal lahir semata"
+    ],
+    "answerIndex": 3,
+    "explanation": "Data pribadi spesifik (perlu dicek Pasal 4 UU PDP).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-002",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Pengendali data pribadi wajib memberitahukan kepada subjek data jika terjadi…",
+    "options": [
+      "pemadaman listrik semata dalam ketentuan yang berlaku",
+      "pergantian kantor",
+      "libur nasional",
+      "kegagalan pelindungan data pribadi",
+      "hujan lebat"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pemberitahuan kebocoran (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-003",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Hak subjek data pribadi untuk meminta data miliknya dihapus disebut…",
+    "options": [
+      "hak pilih",
+      "hak untuk menghapus data",
+      "hak cipta",
+      "hak paten",
+      "hak milik tanah dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hak subjek data (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-004",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Pemrosesan data pribadi harus didasarkan pada…",
+    "options": [
+      "keinginan pengendali semata",
+      "undian",
+      "perintah atasan semata",
+      "kebiasaan semata",
+      "dasar pemrosesan yang sah"
+    ],
+    "answerIndex": 4,
+    "explanation": "Dasar pemrosesan (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-005",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Pengendali data pribadi yang memproses data dalam skala besar wajib menunjuk…",
+    "options": [
+      "sopir",
+      "bendahara semata dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "kurir",
+      "pejabat atau petugas pelindungan data pribadi",
+      "satpam semata"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pejabat PDP (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-006",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Transfer data pribadi ke luar wilayah Indonesia harus memperhatikan…",
+    "options": [
+      "warna bendera",
+      "harga makanan",
+      "jumlah penduduk",
+      "cuaca negara tujuan dalam ketentuan yang berlaku",
+      "tingkat pelindungan negara tujuan"
+    ],
+    "answerIndex": 4,
+    "explanation": "Transfer lintas negara (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-007",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Subjek data pribadi berhak mengajukan keberatan atas…",
+    "options": [
+      "harga sembako",
+      "pengambilan keputusan otomatis yang berdampak signifikan",
+      "iklan di televisi semata dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "jadwal angkutan",
+      "cuaca"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hak keberatan (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-008",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Pelindungan data pribadi di Indonesia pertama kali diatur secara komprehensif melalui…",
+    "options": [
+      "UU Nomor 36 Tahun 1999",
+      "UU Nomor 27 Tahun 2022",
+      "UU Nomor 5 Tahun 1960",
+      "UU Nomor 8 Tahun 1981",
+      "UU Nomor 1 Tahun 1946"
+    ],
+    "answerIndex": 1,
+    "explanation": "UU PDP (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-009",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Istilah 'pengendali data pribadi' berarti…",
+    "options": [
+      "pihak pengawas pemilu",
+      "pihak yang menentukan tujuan dan cara pemrosesan data pribadi",
+      "pemilik data",
+      "pihak yang hanya menyimpan kertas dalam ketentuan yang berlaku",
+      "petugas sensus semata"
+    ],
+    "answerIndex": 1,
+    "explanation": "Definisi pengendali (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-010",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Istilah 'prosesor data pribadi' berarti…",
+    "options": [
+      "pemilik data sendiri",
+      "pihak yang menentukan tujuan dalam ketentuan yang berlaku",
+      "pengawas independen",
+      "penegak hukum semata",
+      "pihak yang memproses data pribadi atas nama pengendali"
+    ],
+    "answerIndex": 4,
+    "explanation": "Definisi prosesor (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-011",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Setiap orang dilarang memperoleh atau mengumpulkan data pribadi yang bukan miliknya secara melawan hukum, menurut UU PDP, dengan tujuan…",
+    "options": [
+      "mengisi formulir kantor",
+      "menjaga kesehatan",
+      "menyelamatkan lingkungan dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "menguntungkan diri sendiri atau orang lain yang merugikan subjek data",
+      "membantu pemerintah"
+    ],
+    "answerIndex": 3,
+    "explanation": "Larangan perolehan data (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-012",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Dalam UU ITE, informasi elektronik adalah…",
+    "options": [
+      "hanya kertas cetak",
+      "hanya gambar di dinding",
+      "hanya lisan",
+      "satu atau sekumpulan data elektronik",
+      "hanya dokumen pemerintah dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 3,
+    "explanation": "Definisi informasi elektronik (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-013",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Dalam UU ITE, dokumen elektronik adalah informasi elektronik yang…",
+    "options": [
+      "dicetak tanpa salinan",
+      "diucapkan langsung",
+      "dibuat, diteruskan, dikirim, atau disimpan dalam bentuk digital",
+      "dipahat di batu",
+      "ditulis di atas kertas dalam ketentuan yang berlaku dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 2,
+    "explanation": "Definisi dokumen elektronik (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-014",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Penyelenggara sistem elektronik wajib menjaga keandalan dan keamanan sistem elektroniknya, sesuai…",
+    "options": [
+      "kebiasaan pasar",
+      "instruksi lisan semata",
+      "hasil undian",
+      "ketentuan peraturan perundang-undangan",
+      "kehendak pengguna semata dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 3,
+    "explanation": "Kewajiban penyelenggara (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-015",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Tanda tangan elektronik yang memenuhi syarat memiliki kekuatan hukum…",
+    "options": [
+      "hanya untuk urusan rumah tangga dalam ketentuan yang berlaku",
+      "hanya sebagai hiasan",
+      "hanya untuk hiburan",
+      "yang sah sebagaimana tanda tangan konvensional",
+      "yang tidak mengikat sama sekali"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tanda tangan elektronik (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-016",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Penghinaan atau pencemaran nama baik melalui media elektronik diatur dalam UU ITE dan menjadi…",
+    "options": [
+      "delik biasa tanpa aduan",
+      "bukan tindak pidana",
+      "delik aduan",
+      "tindak pidana ringan semata",
+      "delik kebiasaan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Delik aduan (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-017",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Penyebaran berita bohong yang menimbulkan keonaran dalam UU ITE diatur pada…",
+    "options": [
+      "Pasal 30",
+      "Pasal 1 angka 1 dalam ketentuan yang berlaku",
+      "Pasal 5",
+      "Pasal 28 ayat (2)",
+      "Pasal 15"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pasal 28 ayat (2) (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-018",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Akses ilegal ke sistem elektronik orang lain termasuk perbuatan yang…",
+    "options": [
+      "tidak diatur sama sekali",
+      "wajib dilakukan pemerintah",
+      "dilarang dan dapat dipidana",
+      "diperbolehkan untuk penelitian semata",
+      "hanya dianjurkan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Akses ilegal (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-019",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Dalam UU ITE, kontrak elektronik dianggap sah apabila…",
+    "options": [
+      "dibuat tanpa kesepakatan",
+      "memenuhi syarat sahnya perjanjian",
+      "dibuat untuk tujuan terlarang",
+      "tidak tertulis sama sekali",
+      "dibuat tanpa identitas para pihak"
+    ],
+    "answerIndex": 1,
+    "explanation": "Kontrak elektronik (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-020",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Penyelenggara sistem elektronik yang berada di luar wilayah Indonesia tetap dapat dikenai UU ITE jika…",
+    "options": [
+      "dibuat dalam bahasa asing",
+      "server dimatikan semata",
+      "tidak ada akibat di Indonesia",
+      "pemilik berada di luar negeri semata dalam ketentuan yang berlaku",
+      "akibat hukumnya dirasakan di wilayah Indonesia"
+    ],
+    "answerIndex": 4,
+    "explanation": "Yurisdiksi UU ITE (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-021",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Informasi elektronik yang bermuatan pornografi dilarang untuk…",
+    "options": [
+      "dipelajari di sekolah kedokteran",
+      "dibaca dalam ruang kuliah",
+      "disebarluaskan melalui sistem elektronik",
+      "disimpan untuk penelitian ilmiah yang sah",
+      "diarsip oleh aparat penegak hukum semata"
+    ],
+    "answerIndex": 2,
+    "explanation": "Larangan konten (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-022",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Kewajiban penyelenggara sistem elektronik untuk menghapus informasi yang dilarang disebut…",
+    "options": [
+      "kewajiban membeli lisensi",
+      "kewajiban membuka kantor",
+      "kewajiban takedown atau penghapusan konten",
+      "kewajiban mengganti server semata dalam ketentuan yang berlaku",
+      "kewajiban cetak ulang"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kewajiban takedown (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-023",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Serangan siber berupa membanjiri server dengan lalu lintas palsu sehingga layanan tidak bisa diakses disebut…",
+    "options": [
+      "distributed denial of service (DDoS)",
+      "phishing",
+      "sniffing semata dalam ketentuan yang berlaku",
+      "keylogging",
+      "spamming semata"
+    ],
+    "answerIndex": 0,
+    "explanation": "DDoS (istilah umum, perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-024",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Phishing adalah teknik untuk…",
+    "options": [
+      "menyimpan arsip fisik",
+      "membangun jaringan kabel",
+      "memperbaiki perangkat keras dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "menipu korban agar memberikan data sensitif dengan menyamar sebagai pihak tepercaya",
+      "mencetak kartu nama"
+    ],
+    "answerIndex": 3,
+    "explanation": "Phishing (istilah umum).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-025",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Malware yang mengenkripsi data korban dan meminta tebusan disebut…",
+    "options": [
+      "router",
+      "proxy",
+      "ransomware",
+      "repeater dalam ketentuan yang berlaku",
+      "firewall"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ransomware (istilah umum).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-026",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Autentikasi dua faktor (two-factor authentication) bertujuan untuk…",
+    "options": [
+      "memperbesar layar",
+      "menghapus cache semata dalam ketentuan yang berlaku",
+      "mempercepat internet",
+      "mengganti bahasa",
+      "menambah lapisan verifikasi identitas"
+    ],
+    "answerIndex": 4,
+    "explanation": "Two-factor authentication (istilah umum).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-027",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Enkripsi data bertujuan untuk…",
+    "options": [
+      "memperbesar ukuran file semata dalam ketentuan yang berlaku dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "mempercepat pengiriman",
+      "menghapus data",
+      "mengubah warna layar",
+      "menjaga kerahasiaan data dengan mengubahnya menjadi bentuk yang tidak terbaca tanpa kunci"
+    ],
+    "answerIndex": 4,
+    "explanation": "Enkripsi (istilah umum).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-028",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Pembaruan perangkat lunak (patch) penting karena…",
+    "options": [
+      "menghabiskan kuota",
+      "menutup celah keamanan yang diketahui",
+      "memperbanyak iklan",
+      "memperlambat perangkat",
+      "menambah warna tampilan semata dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 1,
+    "explanation": "Patch keamanan (istilah umum).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-029",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Kata sandi yang kuat sebaiknya…",
+    "options": [
+      "panjang, unik, dan tidak mudah ditebak",
+      "ditulis di catatan publik dalam ketentuan yang berlaku",
+      "berisi nama lengkap saja",
+      "sama untuk semua akun",
+      "dibagikan kepada teman"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kata sandi (praktik umum).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-030",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Rekayasa sosial (social engineering) dalam keamanan siber berarti…",
+    "options": [
+      "memanipulasi manusia agar membocorkan informasi atau melakukan tindakan tertentu",
+      "merancang bangunan",
+      "merekayasa jaringan kabel",
+      "memperbaiki mesin",
+      "membuat aplikasi permainan dalam ketentuan yang berlaku dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 0,
+    "explanation": "Social engineering (istilah umum).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-031",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "ite",
+    "account": "data.pribadi",
+    "question": "Pelaporan insiden siber dapat dilakukan kepada…",
+    "options": [
+      "pemilik kos semata dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
+      "lembaga yang berwenang di bidang keamanan siber",
+      "pengelola parkir",
+      "penjual makanan",
+      "penjaga toko"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pelaporan insiden (perlu dicek lembaga berwenang).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-032",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Sebelum mengunggah data pribadi orang lain ke internet, tindakan yang paling tepat adalah…",
+    "options": [
+      "mengunggahnya tanpa nama",
+      "meminta persetujuan dari orang yang bersangkutan",
+      "mengunggahnya karena mudah didapat dalam ketentuan yang berlaku",
+      "mengunggahnya karena ada kabar",
+      "mengunggahnya agar terkenal"
+    ],
+    "answerIndex": 1,
+    "explanation": "Persetujuan subjek data (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-033",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Pemrosesan data anak dalam UU PDP mensyaratkan…",
+    "options": [
+      "persetujuan dari orang tua atau wali",
+      "persetujuan dari pedagang",
+      "persetujuan dari tetangga",
+      "tanpa persetujuan apa pun",
+      "persetujuan dari guru semata dalam ketentuan yang berlaku"
+    ],
+    "answerIndex": 0,
+    "explanation": "Data anak (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "siber-g8-034",
+    "type": "quiz",
+    "topicId": "siber",
+    "subTopicId": "pdp",
+    "account": "data.pribadi",
+    "question": "Kebocoran data pribadi oleh pengendali dapat menimbulkan…",
+    "options": [
+      "hadiah dari pemerintah dalam ketentuan yang berlaku",
+      "penghargaan nasional",
+      "pengurangan pajak",
+      "izin usaha baru",
+      "kewajiban pemberitahuan dan sanksi sesuai UU PDP"
+    ],
+    "answerIndex": 4,
+    "explanation": "Akibat kebocoran (perlu dicek).",
+    "source": {
+      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
+      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+    },
+    "needsVerification": true,
+    "status": "draft",
+    "createdAt": "2026-12-20"
+  }
+]

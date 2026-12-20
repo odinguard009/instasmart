@@ -209,3 +209,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** psikotes-g3 +48 kartu (psikotes 382/500): deret angka dan huruf yang jawabannya dihitung manual, analogi, dan penalaran sederhana.
 
 **Goal materi 500 per topik (2026-12-20):** tiu-g2 +48 kartu (tiu 366/500): sinonim, antonim, analogi, penalaran, dan hitungan dasar yang ditulis dan diperiksa manual.
+
+**Goal materi 500 per topik (2026-12-20):** peradilan-agama-g5 +48 kartu (peradilan-agama 301/500). Satu kartu tentang wali nikah dihapus sebelum commit karena jawabannya belum tentu tunggal.

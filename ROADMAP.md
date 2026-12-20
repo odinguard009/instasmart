@@ -219,3 +219,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** perundang-undangan-g6 +38 kartu (perundang-undangan 293/500). Tiga kartu dihapus sebelum commit karena rumusannya belum tepat.
 
 **Goal materi 500 per topik (2026-12-20):** acara-pidana-g4 +35 kartu (acara-pidana 292/500). Semua kartu batch ini memakai satu subtopik (asas-peradilan-pidana); pemisahan subtopik ditunda.
+
+**Goal materi 500 per topik (2026-12-20):** asn-g10 +38 kartu (asn 296/500): nilai BerAKHLAK, UU 5/2014, dan tahapan seleksi SKD/SKB.

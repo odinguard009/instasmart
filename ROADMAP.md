@@ -319,3 +319,4 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** kebangsaan-g10 +26 kartu (kebangsaan 348/500).
 **Goal materi 500 per topik (2026-12-20):** perundang-undangan-g8 +26 kartu (perundang-undangan 348/500).
 **Goal materi 500 per topik (2026-12-20):** etika-hakim-g6 +22 kartu (etika-hakim 345/500).
+**Goal materi 500 per topik (2026-12-20):** ham-g8 +23 kartu (ham 346/500).

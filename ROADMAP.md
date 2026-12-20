@@ -215,3 +215,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** toefl-g3 +47 kartu (toefl 300/500): soal Structure (tata bahasa), bukan membaca bacaan.
 
 **Goal materi 500 per topik (2026-12-20):** keluarga-waris-g5 +34 kartu (keluarga-waris 289/500). Dua kartu dihapus sebelum commit: satu pilihan jawabannya ganda, satu memakai istilah yang belum pasti.
+
+**Goal materi 500 per topik (2026-12-20):** perundang-undangan-g6 +38 kartu (perundang-undangan 293/500). Tiga kartu dihapus sebelum commit karena rumusannya belum tepat.

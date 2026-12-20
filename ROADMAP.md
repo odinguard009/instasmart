@@ -263,3 +263,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** acara-perdata-g5 +32 kartu (acara-perdata 312/500): gugatan dan kompetensi, pembuktian, putusan, dan upaya hukum.
 
 **Goal materi 500 per topik (2026-12-20):** pengantar-hukum-g5 +33 kartu (pengantar-hukum 314/500): sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum.
+
+**Goal materi 500 per topik (2026-12-20):** perdata-g5 +32 kartu (perdata 318/500): perjanjian, PMH, pembuktian, dan daluwarsa. Satu kartu yang mengulang pertanyaan lain dihapus sebelum commit.

@@ -227,3 +227,5 @@ Topik paling tipis (jumlah kartu): psikotes 7 (dibantu generator program, jadi b
 **Goal materi 500 per topik (2026-12-20):** adat-g6 +30 kartu (adat 289/500). Empat kartu dihapus sebelum commit karena rumusannya belum bisa dipastikan.
 
 **Goal materi 500 per topik (2026-12-20):** etika-hakim-g4 +32 kartu (etika-hakim 293/500): KEPPH, Komisi Yudisial, dan asas peradilan.
+
+**Goal materi 500 per topik (2026-12-20):** peradilan-militer-g6 +29 kartu (peradilan-militer 290/500). Enam kartu dihapus sebelum commit karena rujukan belum bisa dipastikan.

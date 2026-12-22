@@ -100,7 +100,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UUD 1945 satu naskah (JDIH Kemenkeu), Pasal 14 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "*) Pasal 14 (1) Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-keterbukaan-uu14",

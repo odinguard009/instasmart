@@ -484,7 +484,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 11/2012 (SPPA) Pasal 33 ayat (1)-(2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa.md",
+          "quote": "(1) Penahanan sebagaimana dimaksud dalam Pasal 32 untuk kepentingan penyidikan dilakukan paling lama 7 (tujuh) hari.\n\n> (2) Jangka waktu penahanan sebagaimana dimaksud pada ayat (1) atas permintaan Penyidik dapat diperpanjang oleh Penuntut Umum paling lama 8 (delapan) hari.\n\n> (3) Dalam hal jangka waktu sebagaimana dimaksud pada ayat (2) telah berakhir, Anak wajib dikeluarkan demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-019",

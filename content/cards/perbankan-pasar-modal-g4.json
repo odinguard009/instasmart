@@ -185,7 +185,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 4 UU Perbankan)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1992-perbankan.md",
+          "quote": "Bank Umum adalah Bank yang melaksanakan kegiatan usaha secara konvensional dan/atau berdasarkan Prinsip Syariah yang dalam kegiatannya memberikan jasa dalam lalu lintas pembayaran.  \n> (4)  \n> Bank Perekonomian Rakyat yang selanjutnya disingkat BPR adalah Bank yang melaksanakan kegiatan usaha secara konvensional atau berdasarkan Prinsip Syariah yang dalam kegiatannya tidak memberikan jasa dalam lalu lintas giral secara langsung."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g4-007",

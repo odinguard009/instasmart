@@ -122,7 +122,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 17/2023 Pasal 276 huruf a-b",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "Pasien mempunyai hak:\n\n> a. mendapatkan informasi mengenai Kesehatan dirinya;\n\n> b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya;"
+        }
+      ]
+    }
   },
   {
     "id": "kes-gen-005",

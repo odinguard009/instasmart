@@ -139,7 +139,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 7/2017 Pasal 155 ayat (2) (salinan PDF MK mkri.id, teks dengan penjelasan, hasil OCR; belum dicek terhadap JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-penyelenggara.md",
+          "quote": "DKPP dibentuk untuk memeriksa dan memutus aduan dan/atau laporan adanya dugaan pelanggaran kode etik yang dilakukan oleh anggota KPU, anggota KPU Provinsi, anggota KPU Kabupaten/Kota, anggota Bawaslu, anggota Bawaslu Provinsi dan anggota Bawaslu Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-006",

@@ -55,3 +55,7 @@
 ## UU 5/1986 Pasal 71
 
 > (1) Dalam hal penggugat atau kuasanya tidak hadir di persidangan pada hari pertama dan pada hari yang ditentukan dalam panggilan yang kedua tanpa alasan yang dapat dipertanggungjawabkan, meskipun setiap kali dipanggil dengan patut, gugatan dinyatakan gugur dan penggugat harus membayar biaya perkara.
+
+## UU 5/1986 Pasal 3
+
+> (3) Dalam hal peraturan perundang-undangan yang bersangkutan tidak menentukan jangka waktu sebagaimana dimaksud dalam ayat (2), maka setelah lewat jangka waktu empat bulan sejak diterimnya permohonan, Badan atau Pejabat Tata Usaha Negara yang bersangkutan dianggap telah mengeluarkan keputusan penolakan.

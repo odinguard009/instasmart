@@ -19,3 +19,7 @@
 ## UU 27/2022 Pasal 43
 
 > Pengendali Data Pribadi wajib menghapus Data Pribadi dalam hal: Data Pribadi tidak lagi diperlukan untuk pencapaian tujuan pemrosesan Data Pribadi;
+
+## UU 27/2022 Pasal 57
+
+> (1) berupa: peringatan tertulis; penghentian sementara kegiatan pemrosesan Data Pribadi; penghapusan atau pemusnahan Data Pribadi; dan/atau denda administratif. Sanksi administratif berupa denda administratif sebagaimana dimaksud pada ayat

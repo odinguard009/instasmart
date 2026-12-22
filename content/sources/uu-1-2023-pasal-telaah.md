@@ -55,3 +55,7 @@
 ## UU 1/2023 Pasal 32
 
 > Pasal 32 Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.
+
+## UU 1/2023 Pasal 42
+
+> Pasal 42 Setiap Orang yang melakukan Tindak Pidana tidak dipidana karena: a. dipaksa oleh kekuatan yang tidak dapat ditahan; atau b. dipaksa oleh adanya ancarnan, tekanan, atau kekuatan yang tidak dapat dihindari.

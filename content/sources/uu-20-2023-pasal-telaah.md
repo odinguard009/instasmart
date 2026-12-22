@@ -59,3 +59,7 @@
 ## UU 20/2023 Pasal 60
 
 > (1) dalam waktu paling lambat 5 (lima) tahun PNS yang bersangkutan diberhentikan dengan hormat. Pasal 61 ... SK No 202826 A PRESIDEN REPUBLIK INDONESIA - 27 -
+
+## UU 20/2023 Pasal 21
+
+> (2) huruf a dapat berupa: a. gaji; atau b. upah.

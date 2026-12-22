@@ -50,6 +50,7 @@ describe('aturan kualitas kutipan', () => {
 
   it('singkatan tidak cocok dengan lembaga lain yang namanya mirip', () => {
     expect(keyOverlap('DPR', 'Dewan Perwakilan Daerah dapat mengajukan rancangan undang-undang.')).toBe(0);
+    expect(keyOverlap('Dewan Perwakilan Rakyat Daerah', 'Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang.')).toBeLessThan(0.6);
     expect(keyOverlap('DPRD', 'Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang.')).toBe(0);
   });
 });

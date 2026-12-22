@@ -39,14 +39,8 @@ const ALIASES: readonly [RegExp, string][] = [
 ];
 
 function words(text: string): string[] {
-  // Token alias ditambahkan, kata aslinya tetap dihitung.
-  let rest = normalizeForQuote(text).toLowerCase();
-  const out = rest.match(/[a-z0-9]{3,}/g) ?? [];
-  for (const [re, token] of ALIASES) {
-    if (rest.search(re) >= 0) out.push(token);
-    rest = rest.replace(re, ' ');
-  }
-  return out;
+  const plain = ALIASES.reduce((s, [re, token]) => s.replace(re, token), normalizeForQuote(text).toLowerCase());
+  return plain.match(/[a-z0-9]{3,}/g) ?? [];
 }
 
 export function keyOverlap(key: string, quote: string): number {

@@ -51,3 +51,27 @@
 ## Pasal 74
 
 > (1) Perkara penyalahgunaan dan peredaran gelap Narkotika dan Prekursor Narkotika, termasuk perkara yang didahulukan dari perkara lain untuk diajukan ke pengadilan guna penyelesaian secepatnya.
+
+## UU 35/2009 Pasal 6 ayat (1)
+
+> (1) Narkotika sebagaimana dimaksud dalam Pasal 5 digolongkan ke dalam: a.
+
+## UU 35/2009 Pasal 1 angka 2
+
+> Prekursor Narkotika adalah zat atau bahan pemula atau bahan kimia yang dapat digunakan dalam pembuatan Narkotika yang dibedakan dalam tabel sebagaimana terlampir dalam Undang-Undang ini.
+
+## UU 35/2009 Pasal 64 ayat (1)
+
+> (1) Dalam rangka pencegahan dan pemberantasan penyalahgunaan dan peredaran gelap Narkotika dan Prekursor Narkotika, dengan Undang-Undang ini dibentuk Badan Narkotika Nasional, yang selanjutnya disingkat BNN.
+
+## UU 35/2009 Pasal 7
+
+> Narkotika hanya dapat digunakan untuk kepentingan pelayanan kesehatan dan/atau pengembangan ilmu pengetahuan dan teknologi.
+
+## UU 35/2009 Pasal 8 ayat (1)
+
+> (1) Narkotika Golongan I dilarang digunakan untuk kepentingan pelayanan kesehatan.
+
+## UU 35/2009 Pasal 77 ayat (2)
+
+> (2) Penyadapan sebagaimana dimaksud pada ayat (1) hanya dilaksanakan atas izin tertulis dari ketua pengadilan.

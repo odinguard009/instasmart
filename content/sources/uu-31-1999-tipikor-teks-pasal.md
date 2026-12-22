@@ -55,3 +55,11 @@
 ## Pasal 41
 
 > hak untuk memperoleh jawaban atas pertanyaan tentang laporannya yang diberikan kepada penegak hukum dalam waktu paling lama 30 (tiga puluh) hari;
+
+## UU 31/1999 Pasal 18 ayat (1) huruf a
+
+> perampasan barang bergerak yang berwujud atau yang tidak berwujud atau barang tidak bergerak yang digunakan untuk atau yang diperoleh dari tindak pidana korupsi, termasuk perusahaan milik terpidana di mana tindak pidana korupsi dilakukan, begitu pula dari barang yang menggantikan barang-barang tersebut;
+
+## UU 31/1999 Pasal 18 ayat (1) huruf b
+
+> pembayaran uang pengganti yang jumlahnya sebayak-banyaknya sama dengan harta benda yag diperoleh dari tindak pidana korupsi;

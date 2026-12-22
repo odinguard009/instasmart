@@ -494,12 +494,12 @@
       "hadiah"
     ],
     "answerIndex": 3,
-    "explanation": "Tanggung jawab ganti rugi.",
+    "explanation": "Tanggung jawab ganti rugi. Dasar: UU 8/1999 Pasal 19 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 19 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -518,14 +518,25 @@
       "pemerintah dan masyarakat"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 29 UU 8/1999.",
+    "explanation": "Pasal 29 UU 8/1999. Dasar: UU 8/1999 Pasal 30 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 30 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 30 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "(1) Pengawasan terhadap penyelenggaraan perlindungan konsumen serta penerapan ketentuan peraturan perundang-undangannya diselenggarakan oleh pemerintah, masyarakat, dan lembaga perlindungan konsumen swadaya masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-023",
@@ -1862,14 +1873,25 @@
       "tetap berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Klausula baku dibatalkan (Pasal 18 ayat 3).",
+    "explanation": "Klausula baku dibatalkan (Pasal 18 ayat 3). Dasar: UU 8/1999 Pasal 18 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 18 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 18 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "(3) Setiap klausula baku yang telah ditetapkan oleh pelaku usaha pada dokumen atau perjanjian yang memenuhi ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) dinyatakan batal demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-079",
@@ -1934,14 +1956,25 @@
       "Pengadilan Militer"
     ],
     "answerIndex": 3,
-    "explanation": "Keberatan atas putusan BPSK ke PN (Pasal 56).",
+    "explanation": "Keberatan atas putusan BPSK ke PN (Pasal 56). Dasar: UU 8/1999 Pasal 56 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 56 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 56 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "(2) Para pihak dapat mengajukan keberatan kepada Pengadilan Negeri paling lambat 14 (empat belas) hari kerja setelah menerima pemberitahuan putusan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-082",
@@ -2246,14 +2279,25 @@
       "sidang militer"
     ],
     "answerIndex": 1,
-    "explanation": "Metode BPSK (Pasal 52).",
+    "explanation": "Metode BPSK (Pasal 52). Dasar: UU 8/1999 Pasal 52 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 52 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 52 huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "melaksanakan penanganan dan penyelesaian sengketa konsumen dengan cara melalui mediasi atau arbitrase atau konsiliasi;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-095",

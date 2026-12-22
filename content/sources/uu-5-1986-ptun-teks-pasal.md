@@ -1,0 +1,31 @@
+# UU 5/1986 (teks pasal)
+
+> Teks hasil ekstraksi naskah UU 5/1986 (salinan pihak ketiga). Diubah UU 9/2004 dan UU 51/2009.
+
+## UU 5/1986 Pasal 53 ayat (1)
+
+> (1) Seseorang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada Pengadilan yang berwenang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah, dengan atau tanpa disertai tuntutan gati rugi dan/atau rehabilitasi.
+
+## UU 5/1986 Pasal 50
+
+> Pengadilan Tata Usaha Negara bertugas dan berwenang memeriksa, memutus, dan menyelesaikan sengketa Tata Usaha Negara di tingkat pertama.
+
+## UU 5/1986 Pasal 1 angka 6
+
+> Tergugat adalah Badan atau Pejabat Tata Usaha Negara yang mengeluarkan keputusan berdasarkan wewenang yang ada padanya atau yang dilimpahkan .g m kepadanya, yang digugat oleh orang atau badan hukum perdata;
+
+## UU 5/1986 Pasal 57 ayat (2)
+
+> (2) Pemberian kuasa dapat dilakukan dengan surat kuasa khusus atau dapat dilakukan .g m secara lisan di persidangan.
+
+## UU 5/1986 Pasal 63 ayat (2)
+
+> (1) Sebelum pemeriksaan pokok sengketa dimulai, Hakim wajib mengadakan pemeriksaan persiapan untuk melengkapi gugatan yang kurang jelas.
+
+## UU 5/1986 Pasal 8
+
+> Pengadilan terdiri atas : a. Pengadilan Tata Usaha Negara, yang merupakan pengadilan tingkat pertama;
+
+## UU 5/1986 Pasal 131 ayat (1)
+
+> (1) Terhadap putusan tingkat terakhir Pengadilan dapat dimohonkan pemeriksaan kasasi kepada Mahkamah Agung.

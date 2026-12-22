@@ -55,3 +55,33 @@
 ## Pasal 90 ayat (1)
 
 > Setiap orang dan atau sekelompok orang yang memiliki alasan kuat bahwa hak asasinya telah dilanggar dapat mengajukan laporan dan pengaduan lisan atau tertulis pada Komnas HAM.
+
+## UU 39/1999 Pasal 90 ayat (1)
+
+> (1) Setiap orang dan atau sekelompok orang yang memiliki alasan kuat bahwa hak asasinya telah dilanggar dapat mengajukan laporan dan pengaduan lisan atau tertulis pada Komnas HAM.
+
+## UU 39/1999 Pasal 104 ayat (1)
+
+> (1) Untuk mengadili pelanggaran hak asasi manusia yang berat dibentuk --- Pengadilan Hak Asasi Manusia di lingkungan Pengadilan Umum.
+
+## UU 39/1999 Pasal 18 ayat (1)
+
+> (1) Setiap orang yang ditangkap, ditahan, dan dituntut karena disangka melakukan sesuatu tindak pidana berhak dianggap tidak bersalah, sampai dibuktikan kesalahannya secara sah dalam suatu sidang pengadilan dan diberikan segala jaminan hukum yang diperlukan untuk pembelaannya, sesuai dengan ketentuan perundang-undangan.
+
+## UU 39/1999 Pasal 28 ayat (1)
+
+> (1) Setiap orang berhak mencari suaka untuk memperoleh perlindungan politik dari negara lain.
+
+## UU 39/1999 Pasal 1 angka 1
+
+> Hak Asasi Manusia adalah seperangkat hak yang melekat pada hakikat dan keberadaan manusia sebagai mahkluk Tuhan Yang Maha Esa dan merupakan anugerah-Nya yang wajib dihormati, dijunjung tinggi dan dilindungi oleh negara, hukum, Pemerintah, dan setiap orang demi kehormatan serta perlindungan harkat dan martabat manusia;
+
+## UU 39/1999 Pasal 73
+
+> Hak dan kebebasan yang diatur dalam Undang-undang ini hanya dapat dibatasi oleh dan berdasarkan undang-undang, semata-mata untuk menjamin pengakuan dan penghormatan terhadap hak asasi manusia serta kebebasan dasar orang lain, kesusilaan, ketertiban umum, dan kepentingan bangsa.
+
+## UU 39/1999 Pasal 89 ayat (4)
+
+> (4) Untuk melaksanakan fungsi Komnas HAM dalam mediasi sebagaimana dimaksud dalam Pasal 76, Komnas HAM bertugas dan berwenang melakukan : a.
+
+> (4) Untuk melaksanakan fungsi Komnas HAM dalam mediasi sebagaimana dimaksud dalam Pasal 76, Komnas HAM bertugas dan berwenang melakukan : a. perdamaian kedua belah pihak; b. penyelesaian perkara melalui cara konsultasi, negosiasi, mediasi, konsiliasi, dan penilaian ahli; --- c. pemberian saran kepada para pihak untuk menyelesaikan sengketa melalui pengadilan; d. penyampaian rekomendasi atas suatu kasus pelanggaran hak asasi manusia kepada Pemerintah untuk ditindaklanjuti penyelesaiannya; dan e. penyampaian rekomendasi atas suatu kasus pelanggaran hak asasi

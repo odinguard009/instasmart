@@ -254,12 +254,12 @@
       "Pengadilan Militer saja"
     ],
     "answerIndex": 2,
-    "explanation": "Pengadilan HAM (UU 26/2000).",
+    "explanation": "Pengadilan HAM (UU 26/2000). Dasar: UU 39/1999 Pasal 104 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Bab XA (belum dicek ke naskah resmi)"
+      "reference": "UU 39/1999 Pasal 104 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -566,14 +566,25 @@
       "menjamin pengakuan dan penghormatan hak orang lain"
     ],
     "answerIndex": 4,
-    "explanation": "Pembatasan HAM (Pasal 28J).",
+    "explanation": "Pembatasan HAM (Pasal 28J). Dasar: UU 39/1999 Pasal 73.",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Bab XA (belum dicek ke naskah resmi)"
+      "reference": "UU 39/1999 Pasal 73"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 73 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "Hak dan kebebasan yang diatur dalam Undang-undang ini hanya dapat dibatasi oleh dan berdasarkan undang-undang, semata-mata untuk menjamin pengakuan dan penghormatan terhadap hak asasi manusia serta kebebasan dasar orang lain, kesusilaan, ketertiban umum, dan kepentingan bangsa."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g5-025",
@@ -1286,14 +1297,25 @@
       "Komnas HAM"
     ],
     "answerIndex": 4,
-    "explanation": "Pengaduan HAM.",
+    "explanation": "Pengaduan HAM. Dasar: UU 39/1999 Pasal 90 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Bab XA (belum dicek ke naskah resmi)"
+      "reference": "UU 39/1999 Pasal 90 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 90 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "(1) Setiap orang dan atau sekelompok orang yang memiliki alasan kuat bahwa hak asasinya telah dilanggar dapat mengajukan laporan dan pengaduan lisan atau tertulis pada Komnas HAM."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g5-055",

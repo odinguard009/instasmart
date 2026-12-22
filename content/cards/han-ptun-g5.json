@@ -38,14 +38,25 @@
       "perkara pidana semata"
     ],
     "answerIndex": 2,
-    "explanation": "Objek gugatan PTUN (perlu dicek).",
+    "explanation": "Objek gugatan PTUN (perlu dicek). Dasar: UU 5/1986 Pasal 53 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UU 5/1986 Pasal 53 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 53 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "(1) Seseorang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada Pengadilan yang berwenang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah, dengan atau tanpa disertai tuntutan gati rugi dan/atau rehabilitasi."
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-003",
@@ -86,14 +97,25 @@
       "Pengadilan Negeri semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "PTUN tingkat pertama (perlu dicek).",
+    "explanation": "PTUN tingkat pertama (perlu dicek). Dasar: UU 5/1986 Pasal 50.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UU 5/1986 Pasal 50"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 50 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "Pengadilan Tata Usaha Negara bertugas dan berwenang memeriksa, memutus, dan menyelesaikan sengketa Tata Usaha Negara di tingkat pertama."
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-005",
@@ -398,14 +420,25 @@
       "hakim yang memeriksa dalam ketentuan yang berlaku dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Tergugat PTUN (perlu dicek).",
+    "explanation": "Tergugat PTUN (perlu dicek). Dasar: UU 5/1986 Pasal 1 angka 6.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UU 5/1986 Pasal 1 angka 6"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 1 angka 6 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "Tergugat adalah Badan atau Pejabat Tata Usaha Negara yang mengeluarkan keputusan berdasarkan wewenang yang ada padanya atau yang dilimpahkan .g m kepadanya, yang digugat oleh orang atau badan hukum perdata;"
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-018",

@@ -926,14 +926,25 @@
       "PK tanpa syarat"
     ],
     "answerIndex": 3,
-    "explanation": "Kasasi perkara TUN ke MA.",
+    "explanation": "Kasasi perkara TUN ke MA. Dasar: UU 5/1986 Pasal 131 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1986 Pasal 131 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 131 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "(1) Terhadap putusan tingkat terakhir Pengadilan dapat dimohonkan pemeriksaan kasasi kepada Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-041",

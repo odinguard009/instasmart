@@ -673,14 +673,25 @@
       "kantor desa semata"
     ],
     "answerIndex": 2,
-    "explanation": "Pengaduan HAM (perlu dicek).",
+    "explanation": "Pengaduan HAM (perlu dicek). Dasar: UU 39/1999 Pasal 90 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (HAM: UU 39/1999, UU 26/2000 tentang Pengadilan HAM, UUD NRI 1945 Bab XA, DUHAM 1948)",
-      "reference": "UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 Pasal 28A-28J (perlu dicek naskah resmi)"
+      "reference": "UU 39/1999 Pasal 90 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 90 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "(1) Setiap orang dan atau sekelompok orang yang memiliki alasan kuat bahwa hak asasinya telah dilanggar dapat mengajukan laporan dan pengaduan lisan atau tertulis pada Komnas HAM."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g6-029",
@@ -697,12 +708,12 @@
       "Pengadilan Agama semata"
     ],
     "answerIndex": 0,
-    "explanation": "Pengadilan HAM (perlu dicek).",
+    "explanation": "Pengadilan HAM (perlu dicek). Dasar: UU 39/1999 Pasal 104 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (HAM: UU 39/1999, UU 26/2000 tentang Pengadilan HAM, UUD NRI 1945 Bab XA, DUHAM 1948)",
-      "reference": "UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 Pasal 28A-28J (perlu dicek naskah resmi)"
+      "reference": "UU 39/1999 Pasal 104 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

@@ -134,13 +134,24 @@
       "putusan kasasi"
     ],
     "answerIndex": 0,
-    "explanation": "Mediasi Komnas HAM.",
+    "explanation": "Mediasi Komnas HAM. Dasar: UU 39/1999 Pasal 89 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 39/1999 Pasal 89 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 89 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "(4) Untuk melaksanakan fungsi Komnas HAM dalam mediasi sebagaimana dimaksud dalam Pasal 76, Komnas HAM bertugas dan berwenang melakukan : a. perdamaian kedua belah pihak; b. penyelesaian perkara melalui cara konsultasi, negosiasi, mediasi, konsiliasi, dan penilaian ahli; --- c. pemberian saran kepada para pihak untuk menyelesaikan sengketa melalui pengadilan; d. penyampaian rekomendasi atas suatu kasus pelanggaran hak asasi manusia kepada Pemerintah untuk ditindaklanjuti penyelesaiannya; dan e. penyampaian rekomendasi atas suatu kasus pelanggaran hak asasi"
+        }
+      ]
+    }
   }
 ]

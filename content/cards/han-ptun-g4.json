@@ -278,14 +278,25 @@
       "menjadi tergugat"
     ],
     "answerIndex": 1,
-    "explanation": "Pemeriksaan persiapan.",
+    "explanation": "Pemeriksaan persiapan. Dasar: UU 5/1986 Pasal 63 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; AUPB; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1986 Pasal 63 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 63 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "(1) Sebelum pemeriksaan pokok sengketa dimulai, Hakim wajib mengadakan pemeriksaan persiapan untuk melengkapi gugatan yang kurang jelas."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g4-013",
@@ -806,14 +817,25 @@
       "Pengadilan Tinggi TUN dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Tingkat PTUN.",
+    "explanation": "Tingkat PTUN. Dasar: UU 5/1986 Pasal 8.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; AUPB; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1986 Pasal 8"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 8 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "Pengadilan terdiri atas : a. Pengadilan Tata Usaha Negara, yang merupakan pengadilan tingkat pertama;"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g4-035",

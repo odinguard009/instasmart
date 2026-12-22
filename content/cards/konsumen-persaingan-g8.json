@@ -302,14 +302,25 @@
       "kualitas dan harga barang"
     ],
     "answerIndex": 4,
-    "explanation": "Informasi menyesatkan (perlu dicek).",
+    "explanation": "Informasi menyesatkan (perlu dicek). Dasar: UU 8/1999 Pasal 17 ayat (1) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 8/1999 Pasal 17 ayat (1) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 17 ayat (1) huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "mengelabui konsumen mengenai kualitas, kuantitas, bahan kegunaan dan harga barang dan/atau tarif jasa serta ketepatan waktu penerimaan barang dan/atau jasa;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-014",

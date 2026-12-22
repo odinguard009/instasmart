@@ -142,22 +142,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Sertifikat hak milik dicatat dalam…",
+    "question": "Dokumen daftar yang memuat data yuridis dan data fisik objek pendaftaran yang sudah ada haknya disebut…",
     "options": [
       "buku tanah",
-      "buku harian keluarga",
-      "buku kas desa",
-      "buku tamu"
+      "daftar nama",
+      "peta dasar",
+      "warkah pajak"
     ],
     "answerIndex": 0,
-    "explanation": "Hak atas tanah dicatat dalam buku tanah di kantor pertanahan.",
+    "explanation": "Dasar: PP 24/1997 Pasal 1 angka 19.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "PP 24/1997 Pasal 1 angka 19"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 1 angka 19 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Buku tanah adalah dokumen dalam bentuk daftar yang memuat data yuridis dan data fisik suatu obyek pendaftaran yang sudah ada haknya."
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-007",
@@ -188,22 +199,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Pendaftaran tanah pertama kali dilakukan secara…",
+    "question": "Pendaftaran tanah untuk pertama kali menurut PP 24/1997 dilaksanakan melalui pendaftaran tanah secara…",
     "options": [
-      "sistematik atau sporadik",
-      "sembarang",
-      "hanya lewat telepon",
-      "tidak perlu dicatat"
+      "sistematik dan sporadik",
+      "perorangan dan turun-temurun",
+      "lisan dan tertulis",
+      "pusat dan provinsi"
     ],
     "answerIndex": 0,
-    "explanation": "Pendaftaran pertama dapat sistematik atau sporadik.",
+    "explanation": "Dasar: PP 24/1997 Pasal 13 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "PP 24/1997 Pasal 13 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 13 ayat (1) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Pasal 13 (1) Pendaftaran tanah untuk pertama kali dilaksanakan melalui pendaftaran tanah secara sistematik dan pendaftaran tanah secara sporadik."
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-009",
@@ -211,22 +233,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Pendaftaran tanah sistematik adalah pendaftaran yang…",
+    "question": "Pendaftaran tanah secara sistematik adalah pendaftaran untuk pertama kali yang dilakukan…",
     "options": [
-      "dilakukan serentak untuk seluruh wilayah tertentu",
-      "dilakukan hanya untuk satu bidang",
-      "dilakukan oleh notaris",
-      "dilakukan tanpa petugas"
+      "secara serentak atas objek yang belum didaftar di suatu desa/kelurahan",
+      "hanya atas permohonan satu orang pemilik",
+      "hanya atas tanah yang sudah bersertipikat",
+      "setelah ada putusan pengadilan"
     ],
     "answerIndex": 0,
-    "explanation": "Pendaftaran sistematik dilakukan serentak untuk satu wilayah.",
+    "explanation": "Dasar: PP 24/1997 Pasal 1 angka 10.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "PP 24/1997 Pasal 1 angka 10"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 1 angka 10 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Pendaftaran tanah secara sistematik adalah kegiatan pendaftaran tanah untuk pertama kali yang dilakukan secara serentak yang meliputi semua obyek pendaftaran tanah yang belum didaftar dalam wilayah atau bagian wilayah suatu desa/kelurahan."
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-010",
@@ -234,22 +267,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Pendaftaran tanah sporadik adalah pendaftaran yang…",
+    "question": "Pendaftaran tanah sporadik adalah pendaftaran pertama kali atas satu atau beberapa objek dalam suatu desa/kelurahan secara…",
     "options": [
-      "dilakukan atas permohonan pemilik untuk satu bidang atau beberapa bidang",
-      "dilakukan serentak satu desa",
-      "tidak perlu permohonan",
-      "dilakukan oleh bank"
+      "individual atau massal",
+      "serentak untuk seluruh negara",
+      "rahasia dan tertutup",
+      "otomatis tanpa permohonan"
     ],
     "answerIndex": 0,
-    "explanation": "Pendaftaran sporadik atas permohonan pemilik.",
+    "explanation": "Dasar: PP 24/1997 Pasal 1 angka 11.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "PP 24/1997 Pasal 1 angka 11"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 1 angka 11 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "sporadik adalah kegiatan pendaftaran tanah untuk pertama kali mengenai satu atau beberapa obyek pendaftaran tanah dalam wilayah atau bagian wilayah suatu desa/kelurahan secara individual atau massal."
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-011",
@@ -326,22 +370,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak tanggungan dapat dibebankan atas…",
+    "question": "Hak atas tanah yang dapat dibebani Hak Tanggungan menurut Pasal 4 ayat (1) adalah…",
     "options": [
-      "hak atas tanah yang terdaftar",
-      "kebun hasil panen",
-      "kendaraan bermotor",
-      "saham"
+      "Hak Milik, Hak Guna Usaha, dan Hak Guna Bangunan",
+      "hak sewa dan hak gadai",
+      "hak memungut hasil hutan",
+      "hak numpang dan hak sewa tanah pertanian"
     ],
     "answerIndex": 0,
-    "explanation": "Hak tanggungan dibebankan atas hak atas tanah terdaftar.",
+    "explanation": "Dasar: UU 4/1996 Pasal 4 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 4/1996 Pasal 4 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/1996 Pasal 4 ayat (1) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-1996-hak-tanggungan-teks-pasal.md",
+          "quote": "Pasal 4 (1) Hak atas tanah yang dapat dibebani Hak Tanggungan adalah : a. Hak Milik; b. Hak Guna Usaha; c. Hak Guna Bangunan."
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-015",
@@ -544,22 +599,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Surat ukur adalah dokumen yang memuat…",
+    "question": "Surat ukur adalah dokumen yang memuat data fisik suatu bidang tanah dalam bentuk…",
     "options": [
-      "data fisik bidang tanah",
-      "harga jual saham",
-      "jadwal sidang",
-      "catatan dagang"
+      "peta dan uraian",
+      "daftar utang",
+      "akta perkawinan",
+      "laporan keuangan"
     ],
     "answerIndex": 0,
-    "explanation": "Surat ukur memuat data fisik bidang tanah.",
+    "explanation": "Dasar: PP 24/1997 Pasal 1 angka 17.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "PP 24/1997 Pasal 1 angka 17"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 1 angka 17 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Surat ukur adalah dokumen yang memuat data fisik suatu bidang tanah dalam bentuk peta dan uraian."
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-024",
@@ -628,22 +694,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Pendaftaran peralihan hak karena warisan dilakukan dengan…",
+    "question": "Untuk mendaftarkan peralihan hak karena pewarisan atas tanah terdaftar, penerima warisan wajib menyerahkan…",
     "options": [
-      "surat keterangan waris dan dokumen pendukung",
-      "kwitansi",
-      "surat izin tetangga",
-      "KTP saja"
+      "sertifikat, surat kematian, dan surat tanda bukti sebagai ahli waris",
+      "akta jual beli baru",
+      "izin usaha pertambangan",
+      "surat tanda nomor kendaraan"
     ],
     "answerIndex": 0,
-    "explanation": "Peralihan karena waris memakai surat keterangan waris.",
+    "explanation": "Dasar: PP 24/1997 Pasal 42 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "PP 24/1997 Pasal 42 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 42 ayat (1) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Pasal 42 (1) Untuk pendaftaran peralihan hak karena pewarisan mengenai bidang tanah hak yang sudah didaftar dan hak milik atas satuan rumah susun sebagai yang diwajibkan menurut ketentuan sebagaimana dimaksud dalam Pasal 36, wajib diserahkan oleh yang menerima hak atas tanah atau hak milik atas satuan rumah susun yang bersangkutan sebagai warisan kepada Kantor Pertanahan, sertifikat hak yang bersangkutan, surat kematian orang yang namanya dicatat sebagai pemegang haknya dan surat tanda bukti s"
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-027",

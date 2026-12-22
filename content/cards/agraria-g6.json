@@ -523,23 +523,34 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Surat tanda bukti hak atas tanah yang sah disebut…",
+    "question": "Surat tanda bukti hak sebagaimana dimaksud Pasal 19 ayat (2) huruf c UUPA disebut…",
     "options": [
-      "kuitansi belanja",
-      "kartu pelajar",
-      "surat kuasa semata",
-      "surat undangan",
-      "sertipikat"
+      "girik",
+      "kuitansi",
+      "pethuk pajak",
+      "surat keterangan desa",
+      "sertifikat"
     ],
     "answerIndex": 4,
-    "explanation": "Sertipikat (perlu dicek).",
+    "explanation": "Dasar: PP 24/1997 Pasal 1 angka 20.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah; UUD NRI 1945 Pasal 33)",
-      "reference": "UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah (perlu dicek naskah resmi)"
+      "reference": "PP 24/1997 Pasal 1 angka 20"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 1 angka 20 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Sertifikat adalah surat tanda bukti hak sebagaimana dimaksud dalam pasal 19 ayat (2) huruf c UUPA"
+        }
+      ]
+    }
   },
   {
     "id": "agr-g6-019",
@@ -547,23 +558,34 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak atas tanah yang dijual kepada pihak lain harus dibuat dengan…",
+    "question": "Peralihan hak atas tanah karena jual beli (bukan lelang) hanya dapat didaftarkan jika dibuktikan dengan…",
     "options": [
-      "akta PPAT",
-      "pesan singkat semata",
-      "kesepakatan lisan semata",
-      "undian di kantor desa",
-      "surat di atas kertas biasa semata"
+      "akta yang dibuat oleh PPAT yang berwenang",
+      "kuitansi bermeterai saja",
+      "surat keterangan ketua RT",
+      "perjanjian lisan di depan saksi",
+      "pengumuman di surat kabar"
     ],
     "answerIndex": 0,
-    "explanation": "Akta PPAT (perlu dicek PP 37/1998).",
+    "explanation": "Dasar: PP 24/1997 Pasal 37 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah; UUD NRI 1945 Pasal 33)",
-      "reference": "UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah (perlu dicek naskah resmi)"
+      "reference": "PP 24/1997 Pasal 37 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 37 ayat (1) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Pasal 37 (1) Peralihan hak atas tanah dan hak milik atas satuan rumah susun melalui jual beli, tukar menukar, hibah, pemasukan dalam peusahaan dan perbuatan hukum pemindahan hak lainnya, kecuali pemindahan hak melalui lelang hanya dapat didaftarkan jika dibuktikan dengan akta yang dibuat oleh PPAT yang berwenang menurut ketentuan peraturan perundang-undangan yang berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "agr-g6-020",

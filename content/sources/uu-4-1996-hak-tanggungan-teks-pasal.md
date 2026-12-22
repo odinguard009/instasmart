@@ -81,3 +81,7 @@
 ## UU 4/1996 Pasal 1 angka 4
 
 > 4. Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, adalah pejabat umum yang diberi wewenang untuk membuat akta pemindahan hak atas tanah, akta pembebanan hak atas tanah, dan akta pemberian kuasa membebankan Hak Tanggungan menurut peraturan perundang-undangan yang berlaku; 5.
+
+## UU 4/1996 Pasal 4 ayat (1)
+
+> Pasal 4 (1) Hak atas tanah yang dapat dibebani Hak Tanggungan adalah : a. Hak Milik; b. Hak Guna Usaha; c. Hak Guna Bangunan.

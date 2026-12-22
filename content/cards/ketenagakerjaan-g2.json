@@ -1612,15 +1612,26 @@
       "6 bulan sejak pekerja berhenti menerima upah",
       "3 tahun sejak hubungan kerja berakhir"
     ],
-    "answerIndex": 1,
-    "explanation": "UU 2/2004 Pasal 82: tenggang 1 tahun dihitung sejak diterimanya atau diberitahukannya keputusan PHK dari pengusaha. Pasal ini merujuk UU 13/2003 yang sudah dicabut UU 27/2026, sehingga keberlakuannya masih perlu dicek.",
+    "answerIndex": 0,
+    "explanation": "Putusan MK 132/PUU-XXIII/2025 memaknai ulang Pasal 82 UU 2/2004: 1 tahun sejak tidak tercapainya kesepakatan perundingan mediasi atau konsiliasi (sebelumnya dihitung sejak keputusan PHK diterima).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI, UU 6/2023 (Cipta Kerja))",
-      "reference": "UU 2/2004 Pasal 82"
+      "reference": "Pasal 82 UU 2/2004 jo Putusan MK 132/PUU-XXIII/2025 (amar angka 2)",
+      "url": "https://www.mkri.id/index.php?page=download.Putusan&id=5228"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Pasal 82 UU 2/2004 jo Putusan MK 132/PUU-XXIII/2025 (amar angka 2)",
+      "quotes": [
+        {
+          "sourceFile": "putusan-mk-132-puu-xxiii-2025-amar.md",
+          "quote": "Gugatan oleh pekerja/buruh atas pemutusan hubungan kerja dapat diajukan hanya dalam tenggang waktu 1 (satu) tahun sejak tidak tercapainya kesepakatan perundingan mediasi atau konsiliasi"
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g2-054",

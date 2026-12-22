@@ -13,3 +13,7 @@
 ## UU 3/2006 Pasal 2
 
 > Peradilan Agama adalah salah satu pelaku kekuasaan kehakiman bagi rakyat pencari keadilan yang beragama Islam mengenai perkara tertentu sebagaimana dimaksud dalam Undang-Undang ini.
+
+## UU 3/2006 Pasal 3A
+
+Di lingkungan Peradilan Agama dapat diadakan pengkhususan pengadilan yang diatur dengan Undang-Undang.

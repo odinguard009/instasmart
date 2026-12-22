@@ -114,7 +114,7 @@
 
 > (2) Kriteria baku kerusakan lingkungan hidup meliputi kriteria baku kerusakan ekosistem dan kriteria baku kerusakan akibat perubahan iklim.
 
-## UU 32/2009 Pasal 65 ayat (4)
+## UU 32/2009 Pasal 65 ayat (3)
 
 > (3) Setiap orang berhak mengajukan usul dan/atau keberatan terhadap rencana usaha dan/atau kegiatan yang diperkirakan dapat menimbulkan dampak terhadap lingkungan hidup.
 

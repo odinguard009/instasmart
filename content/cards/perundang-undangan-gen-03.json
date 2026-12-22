@@ -350,10 +350,10 @@
       "dijadikan PP"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 22 ayat (2) dan (3) UUD 1945.",
+    "explanation": "Pasal 22 ayat (2) dan (3) UUD 1945. Dasar: UUD 1945 Pasal 22 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 22 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -577,14 +577,25 @@
       "sementara"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 24C ayat (1) UUD 1945: putusan final.",
+    "explanation": "Pasal 24C ayat (1) UUD 1945: putusan final. Dasar: UUD 1945 Pasal 24C ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 24C ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar, memutus sengk eta kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-025",

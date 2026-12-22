@@ -154,3 +154,103 @@
 ## UUD 1945 Pasal 18B ayat (1)
 
 > Negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan Undangundang.
+
+## UUD 1945 Pasal 1 ayat (1)
+
+> Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.
+
+## UUD 1945 Pasal 1 ayat (2)
+
+> Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang Undang Dasar.
+
+## UUD 1945 Pasal 2 ayat (1)
+
+> Majelis Permusyawaratan Rakyat terdiri atas anggota Dewan Perwakilan Rakyat dan anggota Dewan Perwakilan Daerah yang dipilih melalui pemilihanumum dan diatur lebih lanjut dengan undang-undang.
+
+## UUD 1945 Pasal 23E ayat (1)
+
+> Untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara diadakan satu Badan Pemeriksa Keuangan yang bebas dan mandiri.
+
+## UUD 1945 Pasal 24C ayat (1)
+
+> Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar, memutus sengk eta kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum.
+
+## UUD 1945 Pasal 7
+
+> Presiden dan Wakil Presiden memegang jabatan selama lima tahun, dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan.
+
+## UUD 1945 Pasal 9 ayat (1)
+
+> Sebelum memangku jabatannya, Presiden dan Wakil Presiden bersumpah menurut agama, atau berjanji dengan sungguh-sungguh dihadapan MajelisPermusyawaratan Rakyat atau Dewan Perwakilan Rakyat sebagai berikut: Sumpah Presiden (Wakil Presiden): “ Demi Allah, saya bersumpah akan memenuhi kewajiban Presiden Republik Indonesia (Wakil Presiden Republik Indonesia) dengan sebaik- baiknya dan seadil-adilnya, memegang teguh Undang-Undang Dasar dan menjalankansegala u nda ng-unda ng dan peraturan nya dengan selurus-lu rusnya sertaberbakti, kepada Nusa dan Bangsa”. Janji Presiden (Wakil Presiden) : “Saya berjanji dengan sungguh-sungguh akan memenuhi kewajiban Presiden Republik Indonesia (Wakil Presiden Republik Indonesia) dengan sebaik-baiknya dan seadil-adilnya, memegang teguh Undang-Undang Dasar dan menjalankan segala undang-undang dan peraturannya dengan seluruslurusnya serta berbakti kepada Nusa dan Bangsa”.
+
+## UUD 1945 Pasal 28I ayat (2)
+
+> Setiap orang berhak bebas atas perlakuan yang bersifat diskriminatif atas dasar apa pun dan berhak mendapatkan perlindungan terhadap perlakuan yang bersifat diskriminatif itu.
+
+## UUD 1945 Pasal 6A ayat (2)
+
+> Pasangan calon Presiden dan Wakil Presiden diusul kan oleh partai politik atau gabungan partai politik peserta pemilihan umum sebelum pelaksanaanpemilihan umum.
+
+## UUD 1945 Pasal 22 ayat (2)
+
+> Peraturan pemerintah itu h arus mendapat persetujuan Dewan Perwakilan Rakyat dalam persidangan yang berikut.
+
+## UUD 1945 Pasal 24C ayat (3)
+
+> Mahkamah Konstitusi mempunyai sembilan orang anggota hakim konstitusi yang ditetapkan oleh Pres iden, yang diajukan masing-masing tiga orang leh Mahkamah Agung, tiga orang oleh Dewan Perwakilan Rakyat, dan tigaorang oleh Presiden.
+
+## UUD 1945 Pasal 23A
+
+> Pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang.
+
+## UUD 1945 Pasal 20 ayat (2)
+
+> Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama.
+
+## UUD 1945 Pasal 24A ayat (1)
+
+> Mahkamah Agung berwenang mengadili pada tingkat kasasi, menguj i peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lainnya yang diberikan oleh undang-undang.
+
+## UUD 1945 Pasal 28C ayat (1)
+
+> Setiap orang berhak mengembangkan diri melaluipemenuhan kebutuhandasarnya, berhak mendapat pendidikan dan memperoleh manfaat dari ilmupengetahuan dan teknologi, seni dan budaya, demi meningkatkan kualitas hidupnya dan demi kesejahteraan umat manusia.
+
+## UUD 1945 Pasal 28B ayat (1)
+
+> Setiap orang berhak membentuk keluarga dan mel anjutkan keturunan melalui perkawinan yang sah.
+
+## UUD 1945 Pasal 28H ayat (4)
+
+> Setiap orang berhak mempunyai hak milik pribadi dan hak milik tersebut tidak boleh diambil alih secara sewenang-wenang oleh siapa pun.
+
+## UUD 1945 Pasal 6 ayat (1)
+
+> Calon Presiden dan calon Wakil Presiden harus seorang warga negara Indonesia sejak kelahirannya dan tidak pernah menerima kewarganegaraan lain kare na kehendaknya sendiri, tidak pernah mengkhianati negara, serta mampu secara rohani dan jasmani untuk melaksanakan tugas dan kewajiban sebagai Presiden dan Wakil Presiden.
+
+## UUD 1945 Pasal 33 ayat (1)
+
+> Perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan.
+
+## UUD 1945 Pasal 31 ayat (4)
+
+> Negara memprioritaskan angga ran pendidikan sekurang-kurangnya dua puluh persen dari anggaran pendapatan dan belanja negara serta dari aggaran pendapatan dan belanja daerah untuk memenuhi kebutuhan penyelengga raa n pend id ikan nasional.
+
+## UUD 1945 Pasal 18 ayat (5)
+
+> Pemerintah daerah menjalankan otonomi seluas-lu asnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat.
+
+## UUD 1945 Pasal 13 ayat (2)
+
+> Dalam hal mengangkat duta, Presiden memperhatikan pertimbangan Dewan Perwakilan Rakyat.
+
+## UUD 1945 Pasal 11 ayat (1)
+
+> Presiden dengan persetujuan Dewan Perwakilan Rakyat menyatakan perang, membuat perdamaian dan perjanjian dengan negara lain.
+
+## UUD 1945 Pasal 22 ayat (1)
+
+> Dalam hal ihwal kegentingan yang memaksa, Presiden berhak menetapkan peraturan pemerintah sebaga i pengga nti unda ng-undang.
+
+## UUD 1945 Pasal 23D
+
+> Negara memiliki suatu bank sentral yang susunan, kedudukan, kewenangan, tanggung jawab, dan independensinya diatur dengan undangundang.

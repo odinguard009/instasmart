@@ -322,14 +322,25 @@
       "Mahkamah Konstitusi terhadap UUD"
     ],
     "answerIndex": 4,
-    "explanation": "Pengujian UU (perlu dicek Pasal 24C UUD 1945).",
+    "explanation": "Pengujian UU. Dasar: UUD 1945 Pasal 24C ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 15/2019 dan UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan (perlu dicek naskah resmi)"
+      "reference": "UUD 1945 Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 24C ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar, memutus sengk eta kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum."
+        }
+      ]
+    }
   },
   {
     "id": "pu-g8-013",
@@ -571,14 +582,25 @@
       "undian semata"
     ],
     "answerIndex": 0,
-    "explanation": "Persetujuan bersama (perlu dicek Pasal 20 UUD 1945).",
+    "explanation": "Persetujuan bersama. Dasar: UUD 1945 Pasal 20 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 15/2019 dan UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan (perlu dicek naskah resmi)"
+      "reference": "UUD 1945 Pasal 20 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 20 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama."
+        }
+      ]
+    }
   },
   {
     "id": "pu-g8-022",

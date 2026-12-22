@@ -14,14 +14,25 @@
       "kebiasaan pasar"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 23A UUD 1945 (perlu dicek).",
+    "explanation": "Pasal 23A UUD 1945. Dasar: UUD 1945 Pasal 23A.",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UUD 1945 Pasal 23A"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 23A (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-002",

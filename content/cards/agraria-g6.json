@@ -403,14 +403,25 @@
       "tanah dibiarkan kosong semata"
     ],
     "answerIndex": 1,
-    "explanation": "Hak menguasai negara (perlu dicek Pasal 33 ayat (3) UUD 1945).",
+    "explanation": "Hak menguasai negara UUD 1945). Dasar: UUD 1945 Pasal 33 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah; UUD NRI 1945 Pasal 33)",
-      "reference": "UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah (perlu dicek naskah resmi)"
+      "reference": "UUD 1945 Pasal 33 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 33 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "agr-g6-015",

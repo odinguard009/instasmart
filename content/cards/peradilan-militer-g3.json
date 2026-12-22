@@ -1710,14 +1710,25 @@
       "kepala desa"
     ],
     "answerIndex": 2,
-    "explanation": "Amnesti (Pasal 14 UUD).",
+    "explanation": "Amnesti (Pasal 14 UUD). Dasar: UUD 1945 Pasal 14 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997; UU 34/2004; UU 25/2014 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 14 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 14 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-069",

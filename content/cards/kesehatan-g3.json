@@ -206,22 +206,33 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Keberatan pasien terhadap tindakan medis dapat disampaikan melalui…",
+    "question": "Keberatan atas tindakan tenaga medis yang merugikan dapat diadukan pasien kepada…",
     "options": [
-      "surat kaleng",
-      "undian",
-      "pengaduan kepada fasilitas atau lembaga berwenang",
-      "media gosip",
-      "pesan pribadi tanpa alamat atau sejenisnya"
+      "Badan Pemeriksa Keuangan",
+      "camat",
+      "majelis sebagaimana dimaksud Pasal 304",
+      "Oditur Militer",
+      "notaris"
     ],
     "answerIndex": 2,
-    "explanation": "Saluran keberatan pasien.",
+    "explanation": "Dasar: UU 17/2023 Pasal 305 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 305 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 305 ayat (1) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 305 (1) Pasien atau keluarganya yang kepentingannya dirugikan atas tindakan Tenaga Medis atau Tenaga Kesehatan dalam memberikan Pelayanan Kesehatan dapat mengadukan kepada majelis sebagaimana dimaksud dalam Pasal 304."
+        }
+      ]
+    }
   }
 ]

@@ -613,22 +613,33 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Sertifikasi tenaga kesehatan bertujuan untuk…",
+    "question": "Izin praktik bagi jenis tenaga medis/kesehatan tertentu diberikan dalam bentuk…",
     "options": [
-      "memastikan kompetensi tenaga kesehatan",
-      "menambah tarif layanan",
-      "menghapus perizinan",
-      "memberi hak monopoli"
+      "SIP",
+      "STNK",
+      "akta PPAT",
+      "HGU"
     ],
     "answerIndex": 0,
-    "explanation": "Sertifikasi memastikan kompetensi.",
+    "explanation": "Dasar: UU 17/2023 Pasal 263 ayat (1)-(2).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Kesehatan, UU Praktik Kedokteran, UU Rumah Sakit)",
-      "reference": "UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran (belum dicek ke naskah)"
+      "reference": "UU 17/2023 Pasal 263 ayat (1)-(2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 263 ayat (1)-(2) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 263 (1) Jenis Tenaga Medis dan Tenaga Kesehatan tertentu dalam menjalankan praktik keprofesiannya wajib memiliki izin. (2) Izin sebagaimana dimaksud pada ayat (1) diberikan dalam bentuk SIP."
+        }
+      ]
+    }
   },
   {
     "id": "kes-gen-023",

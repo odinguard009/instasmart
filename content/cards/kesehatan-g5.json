@@ -206,23 +206,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Kewajiban tenaga medis untuk menyimpan rahasia pasien berlaku…",
+    "question": "Menurut Pasal 274, tenaga medis dan tenaga kesehatan dalam praktik wajib menjaga…",
     "options": [
-      "selama dan setelah hubungan pelayanan berakhir",
-      "tidak berlaku",
-      "hanya saat bekerja dalam ketentuan yang berlaku",
-      "hanya saat libur",
-      "hanya saat cuti"
+      "rahasia Kesehatan Pasien",
+      "rahasia dagang pemasok",
+      "rahasia pajak rumah sakit",
+      "daftar gaji",
+      "password pasien lain"
     ],
     "answerIndex": 0,
-    "explanation": "Kerahasiaan berkelanjutan (perlu dicek).",
+    "explanation": "Dasar: UU 17/2023 Pasal 274 huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 274 huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 274 huruf c (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "b. memperoleh persetujuan dari Pasien atau keluarganya atas tindakan yang akan diberikan; c. menjaga rahasia Kesehatan Pasien;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-009",
@@ -730,23 +741,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Dokumen persetujuan tindakan medis disimpan sebagai bagian dari…",
+    "question": "Rekam medis harus segera dilengkapi setelah pasien selesai dilayani, dan setiap catatan dibubuhi nama, waktu, dan…",
     "options": [
-      "daftar belanja",
-      "kartu pelanggan",
-      "buku harian",
-      "rekam medis",
-      "catatan arisan"
+      "stempel kelurahan",
+      "sidik jari keluarga",
+      "nomor rekening",
+      "tanda tangan tenaga yang memberikan pelayanan",
+      "foto pasien lain"
     ],
     "answerIndex": 3,
-    "explanation": "Persetujuan dalam rekam medis.",
+    "explanation": "Dasar: UU 17/2023 Pasal 296 ayat (3)-(4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 296 ayat (3)-(4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 296 ayat (3)-(4) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(3) Rekam medis sebagaimana dimaksud pada ayat (1) harus segera dilengkapi setelah Pasien selesai menerima Pelayanan Kesehatan. (4) Setiap catatan rekam medis harus dibubuhi nama, waktu, dan tanda tangan Tenaga Medis atau Tenaga Kesehatan yang memberikan pelayanan atau tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-029",
@@ -802,23 +824,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Pasien yang mengalami kesalahan pelayanan berhak atas…",
+    "question": "Untuk menegakkan disiplin profesi, pengaduan diperiksa oleh…",
     "options": [
-      "penjelasan dan penyelesaian pengaduan",
-      "tiket wisata",
-      "hadiah dari RS",
-      "pemecatan dokter tanpa dasar dalam ketentuan yang berlaku",
-      "penghapusan rekam medis"
+      "majelis disiplin profesi yang dibentuk Menteri",
+      "Komisi Pemilihan Umum",
+      "Pengadilan Agama",
+      "Kantor Pertanahan",
+      "Komisi Yudisial"
     ],
     "answerIndex": 0,
-    "explanation": "Hak pengaduan pasien.",
+    "explanation": "Dasar: UU 17/2023 Pasal 304 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 304 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 304 ayat (2) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Dalam rangka penegakan disiplin profesi sebagaimana dimaksud pada ayat (1), Menteri membentuk majelis yang melaksanakan tugas di bidang disiplin profesi."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-032",
@@ -1162,23 +1195,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Penolakan pelayanan kepada pasien gawat darurat oleh fasilitas kesehatan dapat dikenai…",
+    "question": "Tenaga medis yang berpraktik di fasilitas pelayanan kesehatan, dalam keadaan gawat darurat, wajib…",
     "options": [
-      "penghargaan dalam ketentuan yang berlaku",
-      "sanksi administratif dan pidana sesuai UU",
-      "hadiah",
-      "bonus",
-      "gelar"
+      "menagih biaya lebih dahulu",
+      "memberikan pertolongan pertama kepada Pasien",
+      "meminta surat RT dahulu",
+      "menunda sampai jam kerja",
+      "menolak pasien tanpa identitas"
     ],
     "answerIndex": 1,
-    "explanation": "Penolakan gawat darurat.",
+    "explanation": "Dasar: UU 17/2023 Pasal 275 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 275 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 275 ayat (1) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 275 (1) Tenaga Medis dan Tenaga Kesehatan yang menjalankan praktik pada Fasilitas Pelayanan Kesehatan wajib memberikan pertolongan pertama kepada Pasien dalam keadaan Gawat Darurat dan/atau pada bencana."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-047",
@@ -1210,23 +1254,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Dokter yang menjalani praktik tanpa STR yang masih berlaku dinyatakan…",
+    "question": "Setiap tenaga medis dan tenaga kesehatan yang akan menjalankan praktik wajib memiliki…",
     "options": [
-      "melanggar ketentuan praktik",
-      "berhak gelar",
-      "dapat naik pangkat dalam ketentuan yang berlaku",
-      "berprestasi",
-      "berhak bonus"
+      "STR",
+      "SIM C",
+      "NPWP badan",
+      "HGB",
+      "sertifikat tanah"
     ],
     "answerIndex": 0,
-    "explanation": "Masa berlaku STR (perlu dicek).",
+    "explanation": "Dasar: UU 17/2023 Pasal 260 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 260 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 260 ayat (1) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 260 (1) Setiap Tenaga Medis dan Tenaga Kesehatan yang akan menjalankan praktik wajib memiliki STR."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-049",
@@ -1498,23 +1553,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Dokter memberi informasi tentang kemungkinan hasil tindakan agar pasien…",
+    "question": "Agar pasien dapat memutuskan, penjelasan paling sedikit mencakup risiko, alternatif, dan…",
     "options": [
-      "menolak obat",
-      "menyalahkan dokter dalam ketentuan yang berlaku",
-      "dapat mengambil keputusan dengan benar",
-      "takut berobat",
-      "pindah rumah sakit"
+      "nama pemasok obat",
+      "gaji perawat",
+      "prognosis setelah memperoleh tindakan",
+      "jumlah tempat tidur",
+      "anggaran promosi"
     ],
     "answerIndex": 2,
-    "explanation": "Informasi hasil tindakan.",
+    "explanation": "Dasar: UU 17/2023 Pasal 293 ayat (3) huruf g.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 293 ayat (3) huruf g"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 293 ayat (3) huruf g (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(3) Penjelasan sebagaimana dimaksud pada ayat (2) paling sedikit mencakup: a. diagnosis; b. indikasi; c. tindakan Pelayanan Kesehatan yang dilakukan dan tujuannya; d. risiko dan komplikasi yang mungkin terjadi; e. alternatif tindakan lain dan risikonya; f. risiko apabila tindakan tidak dilakukan; dan g. prognosis setelah memperoleh tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-061",
@@ -1594,23 +1660,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Penolakan tindakan medis oleh pasien harus tetap memperoleh…",
+    "question": "Pasien berhak mendapatkan penjelasan yang … mengenai pelayanan kesehatan yang diterimanya.",
     "options": [
-      "paksaan",
-      "ceramah panjang tanpa isi dalam ketentuan yang berlaku",
-      "hukuman",
-      "ancaman",
-      "penjelasan risiko dan alternatif"
+      "dirahasiakan dari keluarga",
+      "tertunda",
+      "seadanya",
+      "hanya lisan singkat",
+      "memadai"
     ],
     "answerIndex": 4,
-    "explanation": "Penolakan dan penjelasan.",
+    "explanation": "Dasar: UU 17/2023 Pasal 276 huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 276 huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 276 huruf b (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 276 Pasien mempunyai hak: a. mendapatkan informasi mengenai Kesehatan dirinya; b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-065",

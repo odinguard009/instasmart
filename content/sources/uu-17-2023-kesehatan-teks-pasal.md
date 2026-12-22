@@ -311,3 +311,35 @@
 ## UU 17/2023 Pasal 312 huruf b
 
 > b. menggunakan alat, metode, atau cara lain dalam memberikan pelayanan kepada masyarakat yang menimbulkan kesan yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan yang telah memiliki STR dan/atau SIP;
+
+## UU 17/2023 Pasal 293 ayat (1)-(2)
+
+> Pasal 293 (1) Setiap tindakan Pelayanan Kesehatan perseorangan yang dilakukan oleh Tenaga Medis dan Tenaga Kesehatan harus mendapat persetujuan. (2) Persetujuan sebagaimana dimaksud pada ayat (1) diberikan setelah Pasien mendapat penjelasan yang memadai.
+
+## UU 17/2023 Pasal 276 huruf a-b
+
+> Pasal 276 Pasien mempunyai hak: a. mendapatkan informasi mengenai Kesehatan dirinya; b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya;
+
+## UU 17/2023 Pasal 274 huruf c
+
+> b. memperoleh persetujuan dari Pasien atau keluarganya atas tindakan yang akan diberikan; c. menjaga rahasia Kesehatan Pasien;
+
+## UU 17/2023 Pasal 296 ayat (3)-(4)
+
+> (3) Rekam medis sebagaimana dimaksud pada ayat (1) harus segera dilengkapi setelah Pasien selesai menerima Pelayanan Kesehatan. (4) Setiap catatan rekam medis harus dibubuhi nama, waktu, dan tanda tangan Tenaga Medis atau Tenaga Kesehatan yang memberikan pelayanan atau tindakan.
+
+## UU 17/2023 Pasal 263 ayat (1)-(2)
+
+> Pasal 263 (1) Jenis Tenaga Medis dan Tenaga Kesehatan tertentu dalam menjalankan praktik keprofesiannya wajib memiliki izin. (2) Izin sebagaimana dimaksud pada ayat (1) diberikan dalam bentuk SIP.
+
+## UU 17/2023 Pasal 305 ayat (1)
+
+> Pasal 305 (1) Pasien atau keluarganya yang kepentingannya dirugikan atas tindakan Tenaga Medis atau Tenaga Kesehatan dalam memberikan Pelayanan Kesehatan dapat mengadukan kepada majelis sebagaimana dimaksud dalam Pasal 304.
+
+## UU 17/2023 Pasal 275 ayat (1)
+
+> Pasal 275 (1) Tenaga Medis dan Tenaga Kesehatan yang menjalankan praktik pada Fasilitas Pelayanan Kesehatan wajib memberikan pertolongan pertama kepada Pasien dalam keadaan Gawat Darurat dan/atau pada bencana.
+
+## UU 17/2023 Pasal 304 ayat (2)
+
+> (2) Dalam rangka penegakan disiplin profesi sebagaimana dimaksud pada ayat (1), Menteri membentuk majelis yang melaksanakan tugas di bidang disiplin profesi.

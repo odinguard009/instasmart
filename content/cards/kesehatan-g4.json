@@ -40,23 +40,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Tenaga medis yang tidak memberikan penjelasan risiko dapat dinilai melanggar…",
+    "question": "Penjelasan sebelum tindakan paling sedikit mencakup diagnosis, indikasi, tindakan dan tujuannya, serta…",
     "options": [
-      "hak tanah",
-      "hak merek",
-      "hak cipta lagu sesuai ketentuan",
-      "hak pasien atas informasi",
-      "hak paten"
+      "harga saham rumah sakit",
+      "daftar pasien lain",
+      "struktur organisasi klinik",
+      "risiko dan komplikasi yang mungkin terjadi",
+      "riwayat pajak dokter"
     ],
     "answerIndex": 3,
-    "explanation": "Hak informasi.",
+    "explanation": "Dasar: UU 17/2023 Pasal 293 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 293 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 293 ayat (3) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(3) Penjelasan sebagaimana dimaksud pada ayat (2) paling sedikit mencakup: a. diagnosis; b. indikasi; c. tindakan Pelayanan Kesehatan yang dilakukan dan tujuannya; d. risiko dan komplikasi yang mungkin terjadi; e. alternatif tindakan lain dan risikonya; f. risiko apabila tindakan tidak dilakukan; dan g. prognosis setelah memperoleh tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g4-003",
@@ -64,23 +75,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Pasien berhak mengetahui siapa tenaga medis yang menanganinya, yaitu hak atas…",
+    "question": "Menurut Pasal 276, pasien berhak mendapat informasi kesehatan dirinya dan…",
     "options": [
-      "hobi dokter",
-      "identitas tenaga medis",
-      "alamat rumah dokter",
-      "nomor rekening dokter menurut ketentuan lain",
-      "warna mobil dokter"
+      "bagian keuntungan rumah sakit",
+      "penjelasan yang memadai mengenai pelayanan yang diterimanya",
+      "akses rekam medis pasien lain",
+      "hak memilih direktur rumah sakit",
+      "pembebasan semua biaya"
     ],
     "answerIndex": 1,
-    "explanation": "Identitas tenaga medis.",
+    "explanation": "Dasar: UU 17/2023 Pasal 276 huruf a-b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 276 huruf a-b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 276 huruf a-b (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 276 Pasien mempunyai hak: a. mendapatkan informasi mengenai Kesehatan dirinya; b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g4-004",

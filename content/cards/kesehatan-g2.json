@@ -243,23 +243,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Persetujuan tindakan medis disebut…",
+    "question": "Setiap tindakan pelayanan kesehatan perseorangan oleh tenaga medis/kesehatan harus mendapat…",
     "options": [
-      "izin lisan saja",
-      "consent tanpa tanda",
-      "informed paper",
-      "surat keterangan",
-      "informed consent"
+      "izin kepala desa",
+      "akta notaris",
+      "restu organisasi profesi",
+      "surat dari polisi",
+      "persetujuan setelah penjelasan yang memadai"
     ],
     "answerIndex": 4,
-    "explanation": "Informed consent.",
+    "explanation": "Dasar: UU 17/2023 Pasal 293 ayat (1)-(2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 293 ayat (1)-(2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 293 ayat (1)-(2) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 293 (1) Setiap tindakan Pelayanan Kesehatan perseorangan yang dilakukan oleh Tenaga Medis dan Tenaga Kesehatan harus mendapat persetujuan. (2) Persetujuan sebagaimana dimaksud pada ayat (1) diberikan setelah Pasien mendapat penjelasan yang memadai."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-009",
@@ -1782,23 +1793,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Rekam medis elektronik harus memenuhi standar…",
+    "question": "Rekam medis harus disimpan dan dijaga … oleh tenaga medis, tenaga kesehatan, dan pimpinan fasilitas.",
     "options": [
-      "ukuran huruf",
-      "jumlah iklan",
-      "warna layar",
-      "kecepatan printer atau sejenisnya",
-      "keamanan dan kerahasiaan data"
+      "keuntungannya",
+      "popularitasnya",
+      "ukurannya",
+      "harganya",
+      "kerahasiaannya"
     ],
     "answerIndex": 4,
-    "explanation": "Rekam medis elektronik.",
+    "explanation": "Dasar: UU 17/2023 Pasal 296 ayat (5).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 296 ayat (5)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 296 ayat (5) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(5) Rekam medis sebagaimana dimaksud pada ayat (3) harus disimpan dan dijaga kerahasiaannya oleh Tenaga Medis, Tenaga Kesehatan, dan pimpinan Fasilitas Pelayanan Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-069",
@@ -1830,23 +1852,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Penjelasan kepada pasien harus dilakukan dengan bahasa yang…",
+    "question": "Persetujuan tindakan diberikan setelah pasien mendapat…",
     "options": [
-      "mudah dipahami",
-      "asing",
-      "hanya istilah medis",
-      "rumit untuk ahli",
-      "tidak jelas"
+      "penjelasan yang memadai",
+      "tagihan lunas",
+      "surat rujukan lama",
+      "stempel kelurahan",
+      "izin majikan"
     ],
     "answerIndex": 0,
-    "explanation": "Komunikasi pasien.",
+    "explanation": "Dasar: UU 17/2023 Pasal 293 ayat (1)-(2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 293 ayat (1)-(2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 293 ayat (1)-(2) (teks salinan hasil konversi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 293 (1) Setiap tindakan Pelayanan Kesehatan perseorangan yang dilakukan oleh Tenaga Medis dan Tenaga Kesehatan harus mendapat persetujuan. (2) Persetujuan sebagaimana dimaksud pada ayat (1) diberikan setelah Pasien mendapat penjelasan yang memadai."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-071",

@@ -110,14 +110,25 @@
       "sidang Pengadilan Agama"
     ],
     "answerIndex": 4,
-    "explanation": "Ikrar talak di sidang PA (KHI Pasal 117).",
+    "explanation": "Ikrar talak di sidang PA (KHI Pasal 117). Dasar: UU 7/1989 Pasal 70 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (KHI Inpres 1/1991, UU 1/1974, UU 7/1989)",
-      "reference": "Kompilasi Hukum Islam (Inpres 1/1991); UU 1/1974 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/1989 Pasal 70 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 70 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(3) Setelah penetapan tersebut memperoleh kekuatan hukum tetap, Pengadilan menentukan hari sidang penyaksian ikrar talak, dengan memanggil suami dan istri atau wakilnya untuk menghadiri sidang tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen3-006",

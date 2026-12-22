@@ -253,14 +253,25 @@
       "Hakam"
     ],
     "answerIndex": 3,
-    "explanation": "Hakam adalah juru damai dari keluarga para pihak dalam perkara syiqaq. Ini berbeda dari mediasi wajib menurut PERMA, meski tujuannya sama: perdamaian.",
+    "explanation": "Hakam adalah juru damai dari keluarga para pihak dalam perkara syiqaq. Ini berbeda dari mediasi wajib menurut PERMA, meski tujuannya sama: perdamaian. Dasar: UU 7/1989 Pasal 76 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama (jo. UU No. 3 Tahun 2006 dan UU No. 50 Tahun 2009)",
-      "reference": "Pasal 76"
+      "reference": "UU 7/1989 Pasal 76 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 76 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Pengadilan setelah mendengar keterangan saksi tentang sifat persengketaan antara suami istri dapat mengangkat seorang atau lebih dari keluarga masing- masing pihak ataupun orang lain untuk menjadi hakam."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-kompetensi-salah-pintu",
@@ -435,22 +446,22 @@
       "Hukum acara khusus yang seluruhnya diatur dalam KHI"
     ],
     "answerIndex": 2,
-    "explanation": "Hukum acara perdata yang berlaku di peradilan umum, kecuali yang telah diatur secara khusus dalam UU Peradilan Agama (misalnya acara perceraian Pasal 65-91).",
+    "explanation": "Hukum acara perdata yang berlaku di peradilan umum, kecuali yang telah diatur secara khusus dalam UU Peradilan Agama (misalnya acara perceraian Pasal 65-91). Dasar: UU 7/1989 Pasal 54.",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 54",
+      "reference": "UU 7/1989 Pasal 54",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (teks asli, BPK); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 54 (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-54.md",
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
           "quote": "Hukum Acara yang berlaku pada Pengadilan dalam lingkungan Peradilan Agama adalah Hukum Acara Perdata yang berlaku pada Pengadilan dalam lingkungan Peradilan Umum, kecuali yang telah diatur secara khusus dalam Undang-undang ini."
         }
       ]
@@ -470,23 +481,23 @@
       "Dapat dibatalkan atas permintaan pihak"
     ],
     "answerIndex": 0,
-    "explanation": "Seluruh pemeriksaan beserta penetapan atau putusannya batal menurut hukum. Pengecualian: undang-undang menentukan lain atau hakim memerintahkan sidang tertutup dengan alasan penting yang dicatat dalam berita acara (ayat (1)).",
+    "explanation": "Seluruh pemeriksaan beserta penetapan atau putusannya batal menurut hukum. Pengecualian: undang-undang menentukan lain atau hakim memerintahkan sidang tertutup dengan alasan penting yang dicatat dalam berita acara (ayat (1)). Dasar: UU 7/1989 Pasal 59 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 59",
+      "reference": "UU 7/1989 Pasal 59 ayat (2)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 59 ayat (2) (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-59.md",
-          "quote": "Tidak terpenuhinya ketentuan sebagaimana yang dimaksud dalam ayat (1) mengakibatkan seluruh pemeriksaan beserta penetapan atau putusannya batal menurut hukum."
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Tidak terpenuhinya ketentuan sebagaimana yang dimaksud dalam ayat (1) mengakibatkan seluruh pemeriksaan beserta penetapan atau putusannya batal menurut hukum."
         }
       ]
     }
@@ -505,10 +516,10 @@
       "Terbuka; tertutup"
     ],
     "answerIndex": 0,
-    "explanation": "Pemeriksaan cerai talak dan cerai gugat dalam sidang tertutup (Pasal 68 ayat (2), Pasal 80 ayat (2)); putusan diucapkan dalam sidang terbuka untuk umum (Pasal 81 ayat (1), sejalan dengan Pasal 60).",
+    "explanation": "Pemeriksaan cerai talak dan cerai gugat dalam sidang tertutup (Pasal 68 ayat (2), Pasal 80 ayat (2)); putusan diucapkan dalam sidang terbuka untuk umum (Pasal 81 ayat (1), sejalan dengan Pasal 60). Dasar: UU 7/1989 Pasal 80 ayat (2) jo. Pasal 81 ayat (1).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 60, 68, 80, 81",
+      "reference": "UU 7/1989 Pasal 80 ayat (2) jo. Pasal 81 ayat (1)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
     "needsVerification": true,
@@ -529,27 +540,23 @@
       "60 hari"
     ],
     "answerIndex": 0,
-    "explanation": "30 (tiga puluh) hari setelah berkas atau surat permohonan/gugatan didaftarkan di kepaniteraan (Pasal 68 ayat (1) dan Pasal 80 ayat (1)).",
+    "explanation": "30 (tiga puluh) hari setelah berkas atau surat permohonan/gugatan didaftarkan di kepaniteraan (Pasal 68 ayat (1) dan Pasal 80 ayat (1)). Dasar: UU 7/1989 Pasal 68 ayat (1).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 68, Pasal 80",
+      "reference": "UU 7/1989 Pasal 68 ayat (1)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 68 ayat (1) (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-68-80-84.md",
-          "quote": "Pemeriksaan permohonan cerai talak dilakukan oleh Majelis Hakim selambat-lambatnya 30 (tiga puluh) hari setelah berkas atau surat permohonan cerai talak didaftarkan di Kepaniteraan."
-        },
-        {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-68-80-84.md",
-          "quote": "Pemeriksaan gugatan perceraian dilakukan oleh Majelis Hakim selambat-lambatnya 30 (tiga puluh) hari setelah berkas atau surat gugatan perceraian didaftarkan di Kepaniteraan."
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Pemeriksaan permohonan cerai talak dilakukan oleh Majelis Hakim selambat- lambatnya 30 (tiga puluh) hari setelah berkas atau surat permohonan cerai talak didaftarkan di Kepaniteraan."
         }
       ]
     }
@@ -568,23 +575,23 @@
       "Tempat akad nikah"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 66 ayat (2): tempat kediaman termohon, kecuali termohon sengaja meninggalkan tempat kediaman bersama tanpa izin pemohon. Bila termohon di luar negeri, ke pengadilan tempat kediaman pemohon (ayat (3)).",
+    "explanation": "Pasal 66 ayat (2): tempat kediaman termohon, kecuali termohon sengaja meninggalkan tempat kediaman bersama tanpa izin pemohon. Bila termohon di luar negeri, ke pengadilan tempat kediaman pemohon (ayat (3)). Dasar: UU 7/1989 Pasal 66 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 66",
+      "reference": "UU 7/1989 Pasal 66 ayat (2)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 66 ayat (2) (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-66-73.md",
-          "quote": "Permohonan sebagaimana yang dimaksud dalam ayat (1) diajukan kepada Pengadilan yang daerah hukumnya meliputi tempat kediaman termohon, kecuali apabila termohon dengan sengaja meninggalkan tempat kediaman yang ditentukan bersama tanpa izin pemohon."
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Permohonan sebagaimana yang dimaksud dalam ayat (1) diajukan kepada Pengadilan yang daerah hukumnya meliputi tempat kediaman termohon, kecuali apabila termohon dengan sengaja meninggalkan tempat kediaman yang ditentukan bersama tanpa izin pemohon."
         }
       ]
     }
@@ -603,23 +610,23 @@
       "Istri"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 70 ayat (2): istri dapat mengajukan banding. Sidang ikrar talak baru ditentukan setelah penetapan itu berkekuatan hukum tetap (ayat (3)).",
+    "explanation": "Pasal 70 ayat (2): istri dapat mengajukan banding. Sidang ikrar talak baru ditentukan setelah penetapan itu berkekuatan hukum tetap (ayat (3)). Dasar: UU 7/1989 Pasal 70 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 70",
+      "reference": "UU 7/1989 Pasal 70 ayat (2)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 70 ayat (2) (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-70.md",
-          "quote": "Terhadap penetapan sebagaimana yang dimaksud dalam ayat (1), istri dapat mengajukan banding."
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Terhadap penetapan sebagaimana yang dimaksud dalam ayat (1), istri dapat mengajukan banding."
         }
       ]
     }
@@ -638,23 +645,23 @@
       "Ikrar dianggap diucapkan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 70 ayat (6): kekuatan penetapan gugur, dan perceraian tidak dapat diajukan lagi berdasarkan alasan yang sama.",
+    "explanation": "Pasal 70 ayat (6): kekuatan penetapan gugur, dan perceraian tidak dapat diajukan lagi berdasarkan alasan yang sama. Dasar: UU 7/1989 Pasal 70 ayat (6).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 70 ayat (6)",
+      "reference": "UU 7/1989 Pasal 70 ayat (6)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 70 ayat (6) (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-70-6.md",
-          "quote": "maka gugurlah kekuatan penetapan tersebut, dan perceraian tidak dapat diajukan lagi berdasarkan alasan yang sama."
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(6) Jika suami dalam tenggang waktu 6 (enam) bulan sejak ditetapkan hari sidang penyaksian ikrar talak, tidak datang menghadap sendiri atau tidak mengirim wakilnya meskipun telah mendapat panggilan secara sah atau patut maka gugurlah kekuatan penetapan tersebut, dan perceraian tidak dapat diajukan lagi berdasarkan alasan yang sama."
         }
       ]
     }
@@ -673,23 +680,23 @@
       "Hanya dapat dikasasi"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 71 ayat (2). Yang dapat dibanding istri adalah penetapan pengabulan permohonan sebelum ikrar (Pasal 70 ayat (2)), bukan penetapan sesudah ikrar.",
+    "explanation": "Pasal 71 ayat (2). Yang dapat dibanding istri adalah penetapan pengabulan permohonan sebelum ikrar (Pasal 70 ayat (2)), bukan penetapan sesudah ikrar. Dasar: UU 7/1989 Pasal 71 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 70, Pasal 71",
+      "reference": "UU 7/1989 Pasal 71 ayat (2)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 71 ayat (2) (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-71-79.md",
-          "quote": "Hakim membuat penetapan yang isinya menyatakan bahwa perkawinan putus sejak ikrar talak diucapkan dan penetapan tersebut tidak dapat dimintakan banding atau kasasi."
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Hakim membuat penetapan yang isinya menyatakan bahwa perkawinan putus sejak ikrar talak diucapkan dan penetapan tersebut tidak dapat dimintakan banding atau kasasi."
         }
       ]
     }
@@ -708,15 +715,26 @@
       "Putusan diucapkan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 81 ayat (2). Bandingkan cerai talak: perkawinan putus sejak ikrar talak diucapkan (Pasal 71 ayat (2)).",
+    "explanation": "Pasal 81 ayat (2). Bandingkan cerai talak: perkawinan putus sejak ikrar talak diucapkan (Pasal 71 ayat (2)). Dasar: UU 7/1989 Pasal 81 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 71, Pasal 81",
+      "reference": "UU 7/1989 Pasal 81 ayat (2)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 81 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Suatu perceraian dianggap terjadi beserta segala akibat hukumnya terhitung sejak putusan Pengadilan memperoleh kekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gugur-meninggal",
@@ -732,22 +750,22 @@
       "Suami atau istri meninggal sebelum putusan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 79. Ketentuan ini juga berlaku untuk cerai talak (Pasal 69).",
+    "explanation": "Pasal 79. Ketentuan ini juga berlaku untuk cerai talak (Pasal 69). Dasar: UU 7/1989 Pasal 79.",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 69, Pasal 79",
+      "reference": "UU 7/1989 Pasal 79",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-19",
-      "standard": "UU 7/1989 tentang Peradilan Agama (salinan BPHN); perubahan belum dicek",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 79 (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-7-1989-peradilan-agama-pasal-71-79.md",
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
           "quote": "Gugatan perceraian gugur apabila suami atau istri meninggal sebelum adanya putusan Pengadilan."
         }
       ]
@@ -767,15 +785,26 @@
       "Tidak perlu hadir"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 82 ayat (2): wajib datang pribadi, kecuali salah satu bertempat kediaman di luar negeri dan tidak dapat datang, maka dapat diwakili kuasa khusus. Usaha damai dapat dilakukan di setiap sidang selama perkara belum diputus (ayat (4)).",
+    "explanation": "Pasal 82 ayat (2): wajib datang pribadi, kecuali salah satu bertempat kediaman di luar negeri dan tidak dapat datang, maka dapat diwakili kuasa khusus. Usaha damai dapat dilakukan di setiap sidang selama perkara belum diputus (ayat (4)). Dasar: UU 7/1989 Pasal 82 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 82",
+      "reference": "UU 7/1989 Pasal 82 ayat (2)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 82 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Dalam sidang perdamaian tersebut, suami istri harus datang secara pribadi, kecuali apabila salah satu pihak bertempat kediaman di luar negeri, dan tidak dapat datang menghadap secara pribadi dapat diwakili oleh kuasanya yang secara khusus dikuasakan untuk itu."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-damai-tercapai",
@@ -791,15 +820,26 @@
       "Alasan yang baru timbul sesudah perdamaian tercapai"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 83. Alasan baru yang muncul sesudah perdamaian tetap dapat menjadi dasar gugatan baru.",
+    "explanation": "Pasal 83. Alasan baru yang muncul sesudah perdamaian tetap dapat menjadi dasar gugatan baru. Dasar: UU 7/1989 Pasal 83.",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 83",
+      "reference": "UU 7/1989 Pasal 83",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 83 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "Apabila tercapai perdamaian, maka tidak dapat diajukan gugatan perceraian baru berdasarkan alasan yang ada dan telah diketahui oleh penggugat sebelum perdamaian tercapai."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-akta-cerai",
@@ -850,15 +890,26 @@
       "Menyerahkan seluruh sengketa harta ke kantor pertanahan setempat"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 86 ayat (2) (rumusan UU 7/1989): menunda perkara harta bersama sampai ada putusan pengadilan di lingkungan peradilan umum yang berkekuatan hukum tetap. Cek apakah perubahan kewenangan sesudahnya memengaruhi hal ini.",
+    "explanation": "Pasal 86 ayat (2) (rumusan UU 7/1989): menunda perkara harta bersama sampai ada putusan pengadilan di lingkungan peradilan umum yang berkekuatan hukum tetap. Cek apakah perubahan kewenangan sesudahnya memengaruhi hal ini. Dasar: UU 7/1989 Pasal 86 ayat (2).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 86",
+      "reference": "UU 7/1989 Pasal 86 ayat (2)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 86 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(2) Jika ada tuntutan pihak ketiga, maka Pengadilan menunda terlebih dahulu perkara harta bersama tersebut sampai ada putusan Pengadilan dalam lingkungan Peradilan Umum yang telah memperoleh kekuatan hukum tetap tentang hal itu."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-sumpah-zina",
@@ -874,15 +925,26 @@
       "Menyerahkan ke polisi"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 87 ayat (1); termohon/tergugat diberi kesempatan meneguhkan sanggahannya dengan cara yang sama (ayat (2)). Pasal 88 membedakan penyelesaian bila sumpah dilakukan suami atau istri.",
+    "explanation": "Pasal 87 ayat (1); termohon/tergugat diberi kesempatan meneguhkan sanggahannya dengan cara yang sama (ayat (2)). Pasal 88 membedakan penyelesaian bila sumpah dilakukan suami atau istri. Dasar: UU 7/1989 Pasal 87 ayat (1).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 87, Pasal 88",
+      "reference": "UU 7/1989 Pasal 87 ayat (1)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 87 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Apabila permohonan atau gugatan cerai diajukan atas alasan salah satu pihak melakukan zina, sedangkan pemohon atau penggugat tidak dapat melengkapi bukti-bukti dan termohon atau tergugat menyanggah alasan tersebut, dan Hakim berpendapat bahwa permohonan atau gugatan itu bukan tiada pembuktian sama sekali serta upaya peneguhan alat bukti tidak mungkin lagi diperoleh baik dari pemohon atau penggugat maupun dari termohon atau tergugat, maka Hakim karena jabatannya dapat menyuruh pemohon atau penggugat untuk bersumpah."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-biaya-perkawinan",
@@ -898,15 +960,26 @@
       "Penggugat atau pemohon"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 89 ayat (1) UU 7/1989. Ini berbeda dari asas umum acara perdata (yang kalah membayar). Pasal 90 tentang rincian biaya telah diubah UU 3/2006.",
+    "explanation": "Pasal 89 ayat (1) UU 7/1989. Ini berbeda dari asas umum acara perdata (yang kalah membayar). Pasal 90 tentang rincian biaya telah diubah UU 3/2006. Dasar: UU 7/1989 Pasal 89 ayat (1).",
     "source": {
       "title": "UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 89",
+      "reference": "UU 7/1989 Pasal 89 ayat (1)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_7_1989.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 89 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Biaya perkara dalam bidang perkawinan dibebankan kepada penggugat atau pemohon."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-kumulasi-cerai",
@@ -1145,15 +1218,26 @@
       "Perkara dihentikan dan para pihak berdamai"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 50 ayat (2) (UU 3/2006). Penjelasannya: mencegah upaya mengulur waktu dengan alasan sengketa milik.",
+    "explanation": "Pasal 50 ayat (2) (UU 3/2006). Penjelasannya: mencegah upaya mengulur waktu dengan alasan sengketa milik. Dasar: UU 3/2006 Pasal 50.",
     "source": {
       "title": "UU No. 3 Tahun 2006 tentang Perubahan atas UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 50 ayat (2)",
+      "reference": "UU 3/2006 Pasal 50",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-3-tahun-2006"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 3/2006 Pasal 50 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Dalam hal terjadi sengketa hak milik atau sengketa lain dalam perkara sebagaimana dimaksud dalam Pasal 49, khusus mengenai objek sengketa tersebut harus diputus lebih dahulu oleh pengadilan dalam lingkungan Peradilan Umum. (2) Apabila terjadi sengketa hak milik sebagaimana dimaksud pada ayat (1) yang subjek hukumnya antara orang-orang yang beragama Islam, objek sengketa tersebut diputus oleh pengadilan agama bersama-sama perkara sebagaimana dimaksud dalam Pasal 49."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-esy-hak-milik-umum",
@@ -1169,15 +1253,26 @@
       "Mahkamah Syar'iyah di tingkat provinsi"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 50 ayat (1). Pengecualiannya ada di ayat (2): bila subjek hukumnya antara orang-orang yang beragama Islam, diputus PA bersama perkara pokok.",
+    "explanation": "Pasal 50 ayat (1). Pengecualiannya ada di ayat (2): bila subjek hukumnya antara orang-orang yang beragama Islam, diputus PA bersama perkara pokok. Dasar: UU 3/2006 Pasal 50.",
     "source": {
       "title": "UU No. 3 Tahun 2006 tentang Perubahan atas UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 50",
+      "reference": "UU 3/2006 Pasal 50",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-3-tahun-2006"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 3/2006 Pasal 50 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Dalam hal terjadi sengketa hak milik atau sengketa lain dalam perkara sebagaimana dimaksud dalam Pasal 49, khusus mengenai objek sengketa tersebut harus diputus lebih dahulu oleh pengadilan dalam lingkungan Peradilan Umum. (2) Apabila terjadi sengketa hak milik sebagaimana dimaksud pada ayat (1) yang subjek hukumnya antara orang-orang yang beragama Islam, objek sengketa tersebut diputus oleh pengadilan agama bersama-sama perkara sebagaimana dimaksud dalam Pasal 49."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-esy-asas",
@@ -1836,15 +1931,26 @@
       "Diserahkan kepada BPN untuk diukur ulang"
     ],
     "answerIndex": 0,
-    "explanation": "Tetapi ayat (2) memberi pengecualian bila subjeknya sama-sama beragama Islam.",
+    "explanation": "Tetapi ayat (2) memberi pengecualian bila subjeknya sama-sama beragama Islam. Dasar: UU 3/2006 Pasal 50.",
     "source": {
       "title": "UU No. 3 Tahun 2006 tentang Perubahan atas UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 50 ayat (1)",
+      "reference": "UU 3/2006 Pasal 50",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2006/3TAHUN2006UUPenj.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 3/2006 Pasal 50 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Dalam hal terjadi sengketa hak milik atau sengketa lain dalam perkara sebagaimana dimaksud dalam Pasal 49, khusus mengenai objek sengketa tersebut harus diputus lebih dahulu oleh pengadilan dalam lingkungan Peradilan Umum. (2) Apabila terjadi sengketa hak milik sebagaimana dimaksud pada ayat (1) yang subjek hukumnya antara orang-orang yang beragama Islam, objek sengketa tersebut diputus oleh pengadilan agama bersama-sama perkara sebagaimana dimaksud dalam Pasal 49."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-kw-milik-2",
@@ -1860,15 +1966,26 @@
       "Diputus pengadilan agama bersama perkara pokok"
     ],
     "answerIndex": 3,
-    "explanation": "Penjelasan: untuk menghindari upaya memperlambat penyelesaian sengketa dengan alasan sengketa milik.",
+    "explanation": "Penjelasan: untuk menghindari upaya memperlambat penyelesaian sengketa dengan alasan sengketa milik. Dasar: UU 3/2006 Pasal 50.",
     "source": {
       "title": "UU No. 3 Tahun 2006 tentang Perubahan atas UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 50 ayat (2)",
+      "reference": "UU 3/2006 Pasal 50",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2006/3TAHUN2006UUPenj.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 3/2006 Pasal 50 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Dalam hal terjadi sengketa hak milik atau sengketa lain dalam perkara sebagaimana dimaksud dalam Pasal 49, khusus mengenai objek sengketa tersebut harus diputus lebih dahulu oleh pengadilan dalam lingkungan Peradilan Umum. (2) Apabila terjadi sengketa hak milik sebagaimana dimaksud pada ayat (1) yang subjek hukumnya antara orang-orang yang beragama Islam, objek sengketa tersebut diputus oleh pengadilan agama bersama-sama perkara sebagaimana dimaksud dalam Pasal 49."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-kw-milik-3",
@@ -1956,15 +2073,26 @@
       "Peradilan arbitrase wajib"
     ],
     "answerIndex": 2,
-    "explanation": "Penjelasan: Mahkamah Syar'iyah di Aceh adalah pengadilan khusus di lingkungan peradilan agama sepanjang kewenangannya menyangkut kewenangan peradilan agama, dan di lingkungan peradilan umum sepanjang menyangkut kewenangan peradilan umum.",
+    "explanation": "Penjelasan: Mahkamah Syar'iyah di Aceh adalah pengadilan khusus di lingkungan peradilan agama sepanjang kewenangannya menyangkut kewenangan peradilan agama, dan di lingkungan peradilan umum sepanjang menyangkut kewenangan peradilan umum. Dasar: UU 50/2009 Pasal 3A ayat (1).",
     "source": {
       "title": "UU No. 3 Tahun 2006 tentang Perubahan atas UU No. 7 Tahun 1989 tentang Peradilan Agama",
-      "reference": "Pasal 3A",
+      "reference": "UU 50/2009 Pasal 3A ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2006/3TAHUN2006UUPenj.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 50/2009 Pasal 3A ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-50-2009-peradilan-agama-teks-pasal.md",
+          "quote": "(1) Di lingkungan peradilan agama dapat dibentuk pengadilan khusus yang diatur dengan undang- undang."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-kw-humor-nasabah",

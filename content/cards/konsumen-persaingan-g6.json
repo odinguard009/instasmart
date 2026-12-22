@@ -334,7 +334,7 @@
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
       "reference": "UU 8/1999 Pasal 8 ayat (1) huruf i"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -900,7 +900,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 8/1999 Pasal 4 huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "## UU 8/1999 Pasal 4 huruf a > Pasal 4 Hak konsumen adalah: hak atas kenyamanan, keamanan dan keselamatan dalam mengkonsurnsi barang dan/atau jasa;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-029",

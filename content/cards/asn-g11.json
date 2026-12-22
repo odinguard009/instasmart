@@ -62,14 +62,25 @@
       "memahami dan memenuhi kebutuhan masyarakat dengan baik"
     ],
     "answerIndex": 4,
-    "explanation": "Berorientasi pelayanan (perlu dicek).",
+    "explanation": "Berorientasi pelayanan (perlu dicek). Dasar: UU 20/2023 Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; seleksi CASN dan SKD/SKB)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang BerAKHLAK dan seleksi CASN (perlu dicek peraturan terbaru)"
+      "reference": "UU 20/2023 Pasal 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-teks-pasal.md",
+          "quote": "berorientasi pelayanan, yaitu komitmen memberikan pelayanan prima demi kepuasan masyarakat, meliputi: 1. memahami dan memenuhi kebutuhan masyarakat; 2. ramah, cekatan, solutif, dan dapat diandalkan; dan 3. melakukan perbaikan tiada henti;"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g11-004",

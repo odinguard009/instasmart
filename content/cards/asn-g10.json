@@ -254,14 +254,25 @@
       "menunda promosi"
     ],
     "answerIndex": 0,
-    "explanation": "Kode etik ASN (perlu dicek).",
+    "explanation": "Kode etik ASN (perlu dicek). Dasar: UU 20/2023 Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang nilai BerAKHLAK (perlu dicek dengan peraturan terbaru)"
+      "reference": "UU 20/2023 Pasal 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-teks-pasal.md",
+          "quote": "Kode etik dan kode perilaku bertujuan untuk menjaga martabat dan kehormatan ASN serta kepentingan bangsa dan negara."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-012",
@@ -758,14 +769,25 @@
       "janji pribadi"
     ],
     "answerIndex": 0,
-    "explanation": "Status PPPK (perlu dicek).",
+    "explanation": "Status PPPK (perlu dicek). Dasar: UU 20/2023 Pasal 1 angka 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang nilai BerAKHLAK (perlu dicek dengan peraturan terbaru)"
+      "reference": "UU 20/2023 Pasal 1 angka 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 1 angka 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-teks-pasal.md",
+          "quote": "Pegawai Pemerintah dengan Perjanjian Kerja yang selanjutnya disingkat PPPK adalah warga negara Indonesia yang memenuhi syarat tertentu, yang diangkat berdasarkan perjanjian kerja untuk jangka waktu tertentu dalam rangka melaksanakan tugas pemerintahan dan/ atau menduduki jabatan pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-033",

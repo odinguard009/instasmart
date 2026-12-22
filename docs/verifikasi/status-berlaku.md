@@ -12,6 +12,13 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 | KUHP (UU 1/2023), KUHAP (UU 20/2025) | Berlaku sejak 2 Januari 2026 | dicek pada batch sebelumnya |
 | UU 26/2000 Pasal 8, 9, 36-40 | Dicabut (diatur KUHP) | UU 1/2023 Pasal 622 |
 | UU 31/1999 Pasal 2 ayat (1), 3, 5, 11, 13 | Dicabut (diatur KUHP) | UU 1/2023 Pasal 622 |
-| UU 35/2009 Pasal 111-126 | Dicabut (diatur KUHP) | UU 1/2023 Pasal 622 |
+| UU 35/2009 Pasal 112, 113, 117, 118, 122, 123 | Dicabut (diatur KUHP) | UU 1/2026 perubahan atas UU 1/2023 Pasal 622 |
 | UU 11/2008 jo. UU 1/2024 Pasal 27 (1),(3), 28 (2), 30, 31 (1),(2), 36, 45 (1),(3), 45A (2), 46, 47, 51 (2) | Disebut dicabut; Pasal 45 ayat (3) rancu karena rumusan UU 1/2024 mengatur judi | UU 1/2026 perubahan atas UU 1/2023 Pasal 622 |
 | UU 8/1999, UU 5/1999, UU 28/2014, UU 20/2023, UU 39/1999, UU 7/2017 | Tidak ditemukan pengganti yang sudah disahkan | Pencarian web 22 Desember 2026 saja; bukan pemeriksaan naskah |
+| UU 23/2002 Pasal 81 (1), 82; UU 15/2003 Pasal 6, 7; UU 20/2003 Pasal 69; UU 21/2007 Pasal 2; UU 40/2008 Pasal 15, 17; UU 44/2008 Pasal 29; UU 24/2009 Pasal 66-71; UU 8/2010 Pasal 2 (1), 3, 4, 5; UU 6/2011 Pasal 120 (1), 126 huruf e; UU 7/2011 Pasal 36; UU 18/2012 Pasal 136; UU 9/2013 Pasal 4; UU 13/2006 Pasal 37-39, 41 | Dicabut (diatur KUHP) | UU 1/2026 Pasal 622; tidak ada kartu terverifikasi yang merujuk pasal-pasal ini |
+
+Catatan: baris UU 4/2026 di atas belum lengkap; UU itu juga mengubah ketentuan Bank Indonesia, OJK, LPS, dan perbankan syariah.
+
+## Batas pemeriksaan kutipan
+
+Audit 22 Desember 2026 membandingkan 1.695 kutipan unik dengan unduhan mentah yang masih ada: 44 tidak cocok persis. Sebagian besar karena kepala halaman PDF atau koreksi OCR; kelompok UU 30/2014 (penjelasan asas) dan beberapa kartu `skb-*` belum bisa dicek ulang karena unduhan mentahnya tidak ada. `verify:quotes` hanya membandingkan kartu dengan berkas di `content/sources/`, bukan dengan naskah resmi.

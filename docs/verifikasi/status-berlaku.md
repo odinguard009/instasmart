@@ -24,4 +24,5 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 - `verify:quotes` hanya mencocokkan kata antara kunci dan kutipan, dan kutipan ditambahkan ke berkas sumber milik repo ini. Lolos pemeriksaan ini tidak membuktikan kutipan sama dengan naskah UU.
 - Audit 22 Desember 2026 membandingkan 1.699 kutipan unik dengan unduhan naskah hukum saja (berkas kerja yang memuat ID kartu dibuang). 46 tidak cocok persis. Yang diperiksa menunjukkan sisa OCR, kepala halaman, atau penanda daftar; satu kutipan memuat ekor Penjelasan dan sudah dipangkas. Kutipan grasi dan Pengadilan Tipikor dicocokkan dengan salinan Wikisumber dan JDIH Aceh yang diambil ulang.
 - Pencocokan longgar tersebut bukan perbandingan kata demi kata, dan banyak naskah berasal dari salinan pihak ketiga, bukan Lembaran Negara.
+- Pencocokan per berkas: 1.979 entri kutipan cocok dengan unduhan yang menyebut nomor UU rujukannya; 343 tidak bisa dicek dengan cara itu karena rujukannya tanpa nomor UU; yang lain cocok dengan teks UU perubahan yang memuat ulang rumusan yang sama.
 - Verifikasi dilakukan AI, bukan pemeriksaan ahli hukum.

@@ -138,3 +138,47 @@
 
 > - 9 - (2) Kesepakatan Diversi harus mendapatkan persetujuan korban dan /atau keluarga Anak Korban serta kesediaan Anak dan keluarganya, kecuali untuk: a.
 
+
+## UU 11/2012 Pasal 13
+
+> Proses peradilan pidana Anak dilanjutkan dalam hal: a. proses Diversi tidak menghasilkan kesepakatan; atau b. kesepakatan Diversi tidak dilaksanakan.
+
+## UU 11/2012 Pasal 81 ayat (2)
+
+> (2) Pidana penjara yang dapat dijatuhkan kepa da Anak paling lama 1/2 (satu per dua) dari maksimum ancaman pidana penjara bagi orang dewasa.
+
+## UU 11/2012 Pasal 65
+
+> Pembimbing Kemasyarakatan bertugas: a. membuat laporan penelitian kemasyarakatan untu k kepentingan Diversi , me lakukan pendampingan, pembimbingan, dan pengawasan terhadap Anak selama proses Diversi dan pelaksanaan kesepakatan
+
+## UU 11/2012 Pasal 64 ayat (1)
+
+> (1) Penelitian kemasyarakatan, pendampingan, pembimbingan, dan pengawasan terhadap Anak dilakukan oleh Pembimbing Kemasyarakatan.
+
+## UU 11/2012 Pasal 85 ayat (3)
+
+> (3) LPKA wajib menyelenggarakan pendidikan, pelatihan keterampilan, pembinaan , dan pemenuhan hak lain sesuai dengan ketentuan peraturan perundang - undangan.
+
+## UU 11/2012 Pasal 1 angka 20
+
+> Lembaga Pembinaan Khusus Anak yang selanjutnya disingkat LPKA adalah lembaga atau tempat Anak menjalani masa pidananya.
+
+## UU 11/2012 Pasal 1 angka 6
+
+> Keadilan Restoratif adalah penyelesaian perkara tindak pidana dengan melibatkan pelaku, korban, keluarga pelaku/korban, dan pihak lain yang terkait untuk bersama-sama mencari penyelesaian yang adil dengan menekankan pemulihan kembali pada keadaan semula, dan bukan pembalasan.
+
+## UU 11/2012 Pasal 41 ayat (1)
+
+> (1) Penuntutan terhadap perkara Anak dilakukan oleh Penuntut Umum yang ditetapkan berdasarkan Keputusan Jaksa Agung atau pejabat lain yang ditunjuk oleh Jaksa Agung.
+
+## UU 11/2012 Pasal 55 ayat (1)
+
+> (1) Dalam sidang Anak, Hakim wajib memerintahkan orang tua/ Wali atau pendamping, Advokat atau pemberi bantuan hukum lainnya, dan Pembimbing Kemasyarakatan untuk mendampingi Anak.
+
+## UU 11/2012 Pasal 40 ayat (1)
+
+> (1) Pejabat yang melakukan penangkapan atau penahanan wajib memberitah ukan kepada Anak dan orang tua/ Wali mengenai hak memperoleh bantuan hukum.
+
+## UU 11/2012 Pasal 23 ayat (2)
+
+> (2) Dalam setiap tingkat pemeriksaan, Anak Korban atau Anak Saksi wajib didampingi oleh orang tua dan/atau orang yang dipercaya oleh Anak Korban dan/atau Anak Saksi, atau Pekerja Sosial.

@@ -186,7 +186,7 @@
     "options": [
       "menetapkan harga bahan pokok dalam ketentuan yang berlaku",
       "mengeluarkan izin usaha",
-      "mendampingi dan membela kepentingan konsumen",
+      "membantu konsumen dalam memperjuangkan haknya",
       "memutus perkara pidana",
       "menyidik korupsi"
     ],
@@ -239,14 +239,25 @@
       "harga ditetapkan kepala desa"
     ],
     "answerIndex": 3,
-    "explanation": "Definisi monopoli (perlu dicek).",
+    "explanation": "Definisi monopoli (perlu dicek). Dasar: UU 5/1999 Pasal 1 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 1 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 1 huruf a (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Monopoli adalah penguasaan atas produksi dan atau pemasaran barang dan atau atas penggunaan jasa tertentu oleh satu pelaku usaha atau satu kelompok pelaku usaha."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g7-010",
@@ -283,18 +294,29 @@
       "perizinan impor",
       "penjualan langsung ke konsumen dalam ketentuan yang berlaku",
       "penggabungan kantor",
-      "kesepakatan pelaku usaha untuk mengatur harga atau produksi",
+      "perjanjian dengan pesaing untuk mempengaruhi harga dengan mengatur produksi atau pemasaran",
       "kegiatan amal"
     ],
     "answerIndex": 3,
-    "explanation": "Kartel (perlu dicek).",
+    "explanation": "Kartel (perlu dicek). Dasar: UU 5/1999 Pasal 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 11"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 11 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Bagian Kelima Kartel Pasal 11 Pelaku usaha dilarang membuat perjanjian, dengan pelaku usaha pesaingnya, yang bermaksud untuk mempengaruhi harga dengan mengatur produksi dan atau pemasaran suatu barang dan atau jasa, yang dapat mengakibatkan terjadinya praktek monopoli dan atau persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g7-012",
@@ -311,14 +333,25 @@
       "Komisi Pemilihan Umum"
     ],
     "answerIndex": 3,
-    "explanation": "KPPU (perlu dicek).",
+    "explanation": "KPPU (perlu dicek). Dasar: UU 5/1999 Pasal 30 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 30 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 30 ayat (1) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "(1) Untuk mengawasi pelaksanaan Undang-undang ini dibentuk Komisi Pengawas Persaingan Usaha yang selanjutnya disebut Komisi."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g7-013",
@@ -335,10 +368,10 @@
       "dilakukan dua pedagang kecil dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Notifikasi merger (perlu dicek).",
+    "explanation": "Notifikasi merger (perlu dicek). Dasar: UU 5/1999 Pasal 29 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 29 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -728,10 +761,10 @@
       "aturan parkir"
     ],
     "answerIndex": 2,
-    "explanation": "Persekongkolan tender (perlu dicek).",
+    "explanation": "Persekongkolan tender (perlu dicek). Dasar: UU 5/1999 Pasal 22.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 22"
     },
     "needsVerification": true,
     "status": "draft",

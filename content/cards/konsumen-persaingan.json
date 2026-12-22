@@ -119,19 +119,30 @@
     "question": "Lembaga yang mengawasi pelaksanaan UU 5/1999 adalah…",
     "options": [
       "OJK",
-      "KPPU",
+      "Komisi Pengawas Persaingan Usaha (Komisi)",
       "YLKI",
       "BPSK"
     ],
     "answerIndex": 1,
-    "explanation": "Komisi Pengawas Persaingan Usaha (Pasal 30). Setelah UU Cipta Kerja, keberatan atas putusan KPPU diajukan ke Pengadilan Niaga; cek ketentuan terbaru.",
+    "explanation": "Komisi Pengawas Persaingan Usaha (Pasal 30). Setelah UU Cipta Kerja, keberatan atas putusan KPPU diajukan ke Pengadilan Niaga; cek ketentuan terbaru. Dasar: UU 5/1999 Pasal 30 ayat (1).",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 30"
+      "reference": "UU 5/1999 Pasal 30 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 30 ayat (1) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "(1) Untuk mengawasi pelaksanaan Undang-undang ini dibentuk Komisi Pengawas Persaingan Usaha yang selanjutnya disebut Komisi."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-persekongkolan-tender",

@@ -122,20 +122,31 @@
     "account": "pasar.adil",
     "question": "Penggabungan/pengambilalihan yang memenuhi ambang nilai aset/penjualan tertentu wajib…",
     "options": [
-      "Diberitahukan kepada KPPU (notifikasi)",
+      "Diberitahukan kepada Komisi (notifikasi)",
       "Diumumkan di Berita Negara saja",
       "Tidak ada kewajiban",
       "Mendapat izin DPR"
     ],
     "answerIndex": 0,
-    "explanation": "Indonesia memakai rezim notifikasi pasca-merger dengan batas waktu tertentu; cek ambang dan tenggatnya di PP 57/2010 dan Peraturan KPPU.",
+    "explanation": "Indonesia memakai rezim notifikasi pasca-merger dengan batas waktu tertentu; cek ambang dan tenggatnya di PP 57/2010 dan Peraturan KPPU. Dasar: UU 5/1999 Pasal 29 ayat (1).",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (sebagaimana diubah UU 6/2023)",
-      "reference": "Pasal 29"
+      "reference": "UU 5/1999 Pasal 29 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 29 ayat (1) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "(1) Penggabungan atau peleburan badan usaha, atau pengambilalihan saham sebagaimana dimaksud dalam Pasal 28 yang berakibat nilai aset dan atau nilai penjualannya melebihi jumlah tertentu, wajib diberitahukan kepada Komisi, selambat-lambatnya 30 (tiga puluh) hari sejak tanggal penggabungan, peleburan atau pengambilalihan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-sarkas-keluhan-penting",
@@ -275,15 +286,26 @@
       "Hanya perjanjian tertulis bermeterai"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1 angka 7: perbuatan satu atau lebih pelaku usaha untuk mengikatkan diri terhadap pelaku usaha lain dengan nama apa pun, baik tertulis maupun tidak tertulis. Kesepakatan lisan pun bisa menjadi perjanjian yang dilarang.",
+    "explanation": "Pasal 1 angka 7: perbuatan satu atau lebih pelaku usaha untuk mengikatkan diri terhadap pelaku usaha lain dengan nama apa pun, baik tertulis maupun tidak tertulis. Kesepakatan lisan pun bisa menjadi perjanjian yang dilarang. Dasar: UU 5/1999 Pasal 1 huruf g.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 1 angka 7",
+      "reference": "UU 5/1999 Pasal 1 huruf g",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 1 huruf g (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "untuk mengikatkan diri terhadap satu atau lebih pelaku usaha lain dengan nama apa pun, baik tertulis maupun tidak tertulis."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-pasar-bersangkutan",
@@ -369,15 +391,26 @@
       "Dalam usaha patungan atau yang didasarkan undang-undang"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 5 ayat (2): pengecualian untuk perjanjian dalam suatu usaha patungan, atau perjanjian yang didasarkan undang-undang yang berlaku.",
+    "explanation": "Pasal 5 ayat (2): pengecualian untuk perjanjian dalam suatu usaha patungan, atau perjanjian yang didasarkan undang-undang yang berlaku. Dasar: UU 5/1999 Pasal 5 ayat (2).",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 5",
+      "reference": "UU 5/1999 Pasal 5 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 5 ayat (2) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "(2) Ketentuan sebagaimana dimaksud dalam ayat (1) tidak berlaku bagi: a. suatu perjanjian yang dibuat dalam suatu usaha patungan; atau b. suatu perjanjian yang didasarkan undang-undang yang berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-diskriminasi-harga",
@@ -393,15 +426,26 @@
       "Pasal 21"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 6 melarang perjanjian yang mengakibatkan pembeli membayar harga berbeda untuk barang dan/atau jasa yang sama.",
+    "explanation": "Pasal 6 melarang perjanjian yang mengakibatkan pembeli membayar harga berbeda untuk barang dan/atau jasa yang sama. Dasar: UU 5/1999 Pasal 6.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 6",
+      "reference": "UU 5/1999 Pasal 6",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 6 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 6 Pelaku usaha dilarang membuat perjanjian yang mengakibatkan pembeli yang satu harus membayar dengan harga yang berbeda dari harga yang harus dibayar oleh pembeli lain untuk barang dan atau jasa yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-di-bawah-pasar",
@@ -417,15 +461,26 @@
       "Pasal 7 hanya berlaku untuk barang impor saja"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 7 termasuk perjanjian yang dilarang (harus ada perjanjian dengan pesaing). Pasal 20 termasuk kegiatan yang dilarang: pelaku usaha memasok dengan jual rugi atau harga sangat rendah untuk menyingkirkan pesaing, bisa dilakukan sendiri.",
+    "explanation": "Pasal 7 termasuk perjanjian yang dilarang (harus ada perjanjian dengan pesaing). Pasal 20 termasuk kegiatan yang dilarang: pelaku usaha memasok dengan jual rugi atau harga sangat rendah untuk menyingkirkan pesaing, bisa dilakukan sendiri. Dasar: UU 5/1999 Pasal 7.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 7, Pasal 20",
+      "reference": "UU 5/1999 Pasal 7",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 7 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 7 Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha pesaingnya untuk menetapkan harga di bawah harga pasar, yang dapat mengakibatkan terjadinya persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-harga-jual-kembali",
@@ -441,15 +496,26 @@
       "Pasal 26"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 8 melarang perjanjian yang memuat syarat penerima barang tidak akan menjual atau memasok kembali dengan harga lebih rendah daripada harga yang diperjanjikan, sehingga dapat mengakibatkan persaingan usaha tidak sehat.",
+    "explanation": "Pasal 8 melarang perjanjian yang memuat syarat penerima barang tidak akan menjual atau memasok kembali dengan harga lebih rendah daripada harga yang diperjanjikan, sehingga dapat mengakibatkan persaingan usaha tidak sehat. Dasar: UU 5/1999 Pasal 8.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 8",
+      "reference": "UU 5/1999 Pasal 8",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 8 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 8 Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain yang memuat persyaratan bahwa penerima barang dan atau jasa tidak akan menjual atau memasok kembali barang dan atau jasa yang diterimanya, dengan harga yang lebih rendah daripada harga yang telah diperjanjikan sehingga dapat mengakibatkan terjadinya persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-pembagian-wilayah",
@@ -460,20 +526,31 @@
     "question": "Dua pesaing sepakat: A hanya berjualan di Jawa, B hanya di Sumatra. Ini diatur dalam…",
     "options": [
       "Pasal 18 tentang monopsoni",
-      "Pasal 9 tentang pembagian wilayah",
+      "Pasal 9 (membagi wilayah pemasaran)",
       "Pasal 12 tentang trust",
       "Pasal 16 tentang pihak luar negeri"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 9 melarang perjanjian dengan pesaing untuk membagi wilayah pemasaran atau alokasi pasar yang dapat mengakibatkan praktek monopoli dan/atau persaingan tidak sehat.",
+    "explanation": "Pasal 9 melarang perjanjian dengan pesaing untuk membagi wilayah pemasaran atau alokasi pasar yang dapat mengakibatkan praktek monopoli dan/atau persaingan tidak sehat. Dasar: UU 5/1999 Pasal 9.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 9",
+      "reference": "UU 5/1999 Pasal 9",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 9 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 9 Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha pesaingnya yang bertujuan untuk membagi wilayah pemasaran atau alokasi pasar terhadap barang dan atau jasa sehingga dapat mengakibatkan terjadinya praktek monopoli dan atau persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-boikot",
@@ -513,15 +590,26 @@
       "Pasal 28"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 12 (trust). Bedakan dengan Pasal 11 (kartel: mengatur produksi/pemasaran untuk memengaruhi harga) dan Pasal 28 (penggabungan/peleburan badan usaha).",
+    "explanation": "Pasal 12 (trust). Bedakan dengan Pasal 11 (kartel: mengatur produksi/pemasaran untuk memengaruhi harga) dan Pasal 28 (penggabungan/peleburan badan usaha). Dasar: UU 5/1999 Pasal 12.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 12",
+      "reference": "UU 5/1999 Pasal 12",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 12 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 12 Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain untuk melakukan kerja sama dengan membentuk gabungan perusahaan atau perseroan yang lebih besar, dengan tetap menjaga dan mempertahankan kelangsungan hidup masing-masing perusahaan atau perseroan anggotanya, yang bertujuan untuk mengontrol produksi dan atau pemasaran atas barang dan atau jasa, sehingga dapat mengakibatkan terjadinya praktek monopoli dan atau persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-oligopsoni",
@@ -537,15 +625,26 @@
       "Pembelian atau penerimaan pasokan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 13 ayat (1): menguasai pembelian atau penerimaan pasokan agar dapat mengendalikan harga. Ayat (2): patut diduga bila 2 atau 3 pelaku usaha menguasai lebih dari 75% pangsa pasar.",
+    "explanation": "Pasal 13 ayat (1): menguasai pembelian atau penerimaan pasokan agar dapat mengendalikan harga. Ayat (2): patut diduga bila 2 atau 3 pelaku usaha menguasai lebih dari 75% pangsa pasar. Dasar: UU 5/1999 Pasal 13 ayat (1).",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 13",
+      "reference": "UU 5/1999 Pasal 13 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 13 ayat (1) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "(1) Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain yang bertujuan untuk secara bersama-sama menguasai pembelian atau penerimaan pasokan agar dapat mengendalikan harga atas barang dan atau jasa dalam pasar bersangkutan, yang dapat mengakibatkan terjadinya praktek monopoli dan atau persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-integrasi-vertikal",
@@ -581,19 +680,30 @@
     "options": [
       "Pasal 19 huruf c",
       "Pasal 6",
-      "Pasal 15 ayat (2)",
+      "Pasal 15",
       "Pasal 15 ayat (1)"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 15 ayat (2) (perjanjian tertutup, sering disebut tying). Ayat (1) mengatur syarat hanya memasok atau tidak memasok kepada pihak atau tempat tertentu.",
+    "explanation": "Pasal 15 ayat (2) (perjanjian tertutup, sering disebut tying). Ayat (1) mengatur syarat hanya memasok atau tidak memasok kepada pihak atau tempat tertentu. Dasar: UU 5/1999 Pasal 15 ayat (2).",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 15",
+      "reference": "UU 5/1999 Pasal 15 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 15 ayat (2) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 15 (1) Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain yang memuat persyaratan bahwa pihak yang menerima barang dan atau jasa hanya akan memasok atau tidak memasok kembali barang dan atau jasa tersebut kepada pihak tertentu dan atau pada tempat tertentu. (2) Pelaku usaha dilarang membuat perjanjian dengan pihak lain yang memuat persyaratan bahwa pihak yang menerima barang dan atau jasa tertentu harus bersedia membeli barang dan atau jasa lain dari pelaku usaha pemasok."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-luar-negeri",
@@ -609,15 +719,26 @@
       "Dilarang oleh Pasal 16"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 16 melarang pelaku usaha membuat perjanjian dengan pihak lain di luar negeri yang memuat ketentuan yang dapat mengakibatkan praktek monopoli dan/atau persaingan usaha tidak sehat.",
+    "explanation": "Pasal 16 melarang pelaku usaha membuat perjanjian dengan pihak lain di luar negeri yang memuat ketentuan yang dapat mengakibatkan praktek monopoli dan/atau persaingan usaha tidak sehat. Dasar: UU 5/1999 Pasal 16.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 16",
+      "reference": "UU 5/1999 Pasal 16",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 16 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 16 Pelaku usaha dilarang membuat perjanjian dengan pihak lain di luar negeri yang memuat ketentuan yang dapat mengakibatkan terjadinya praktek monopoli dan atau persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-monopsoni",
@@ -692,15 +813,26 @@
       "Pasal 8"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 21.",
+    "explanation": "Pasal 21. Dasar: UU 5/1999 Pasal 21.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 21",
+      "reference": "UU 5/1999 Pasal 21",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 21 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 21 Pelaku usaha dilarang melakukan kecurangan dalam menetapkan biaya produksi dan biaya lainnya yang menjadi bagian dari komponen harga barang dan atau jasa yang dapat mengakibatkan terjadinya persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-rahasia-pesaing",
@@ -716,15 +848,26 @@
       "Pasal 16"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 22: persekongkolan tender. Pasal 23: persekongkolan mendapatkan rahasia perusahaan pesaing. Pasal 24: persekongkolan menghambat produksi/pemasaran pesaing.",
+    "explanation": "Pasal 22: persekongkolan tender. Pasal 23: persekongkolan mendapatkan rahasia perusahaan pesaing. Pasal 24: persekongkolan menghambat produksi/pemasaran pesaing. Dasar: UU 5/1999 Pasal 23.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 22-24",
+      "reference": "UU 5/1999 Pasal 23",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 23 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 23 Pelaku usaha dilarang bersekongkol dengan pihak lain untuk mendapatkan informasi kegiatan usaha pesaingnya yang diklasifikasikan sebagai rahasia perusahaan sehingga dapat mengakibatkan terjadinya persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-posisi-dominan",
@@ -772,18 +915,29 @@
       "Pasal 23 tentang rahasia perusahaan",
       "Pasal 12 tentang trust",
       "Pasal 29 tentang notifikasi merger",
-      "Pasal 26 tentang jabatan rangkap"
+      "Pasal 26 (rangkap jabatan)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 26: dilarang merangkap direksi atau komisaris pada perusahaan lain bila perusahaan itu di pasar bersangkutan yang sama, berkaitan erat bidang usahanya, atau bersama dapat menguasai pangsa pasar, yang dapat mengakibatkan praktek monopoli dan/atau persaingan tidak sehat.",
+    "explanation": "Pasal 26: dilarang merangkap direksi atau komisaris pada perusahaan lain bila perusahaan itu di pasar bersangkutan yang sama, berkaitan erat bidang usahanya, atau bersama dapat menguasai pangsa pasar, yang dapat mengakibatkan praktek monopoli dan/atau persaingan tidak sehat. Dasar: UU 5/1999 Pasal 26.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 26",
+      "reference": "UU 5/1999 Pasal 26",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 26 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 26 Seseorang yang menduduki jabatan sebagai direksi atau komisaris dari suatu perusahaan, pada waktu yang bersamaan dilarang merangkap menjadi direksi atau komisaris pada perusahaan lain, apabila perusahaan–perusahaan tersebut: a. berada dalam pasar bersangkutan yang sama; atau b. memiliki keterkaitan yang erat dalam bidang dan atau jenis usaha; atau c. secara bersama dapat menguasai pangsa pasar barang dan atau jasa tertentu, yang dapat mengakibatkan terjadinya praktek monopoli dan atau persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-saham-mayoritas",
@@ -823,15 +977,26 @@
       "Presiden"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 30: KPPU adalah lembaga independen yang terlepas dari pengaruh dan kekuasaan Pemerintah serta pihak lain (ayat (2)), dan bertanggung jawab kepada Presiden (ayat (3)).",
+    "explanation": "Pasal 30: KPPU adalah lembaga independen yang terlepas dari pengaruh dan kekuasaan Pemerintah serta pihak lain (ayat (2)), dan bertanggung jawab kepada Presiden (ayat (3)). Dasar: UU 5/1999 Pasal 30 ayat (3).",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 30",
+      "reference": "UU 5/1999 Pasal 30 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 30 ayat (3) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "(3) Komisi bertanggung jawab kepada Presiden."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-pengecualian",
@@ -847,15 +1012,26 @@
       "Pelaku usaha yang tergolong usaha kecil"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 50 antara lain mengecualikan: perjanjian terkait HKI dan waralaba, standar teknis yang tidak mengekang persaingan, perjanjian internasional yang diratifikasi, ekspor yang tidak mengganggu pasokan dalam negeri, usaha kecil, dan koperasi yang khusus melayani anggotanya.",
+    "explanation": "Pasal 50 antara lain mengecualikan: perjanjian terkait HKI dan waralaba, standar teknis yang tidak mengekang persaingan, perjanjian internasional yang diratifikasi, ekspor yang tidak mengganggu pasokan dalam negeri, usaha kecil, dan koperasi yang khusus melayani anggotanya. Dasar: UU 5/1999 Pasal 50 huruf h.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 50",
+      "reference": "UU 5/1999 Pasal 50 huruf h",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 50 huruf h (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "pelaku usaha yang tergolong dalam usaha kecil; atau i. kegiatan usaha koperasi yang secara khusus bertujuan untuk melayani anggotanya."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-bumn-hajat",
@@ -871,15 +1047,26 @@
       "BUMN dan/atau badan yang ditunjuk Pemerintah"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 51: diselenggarakan oleh Badan Usaha Milik Negara dan/atau badan atau lembaga yang dibentuk atau ditunjuk oleh Pemerintah.",
+    "explanation": "Pasal 51: diselenggarakan oleh Badan Usaha Milik Negara dan/atau badan atau lembaga yang dibentuk atau ditunjuk oleh Pemerintah. Dasar: UU 5/1999 Pasal 51.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "Pasal 51",
+      "reference": "UU 5/1999 Pasal 51",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 51 (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pasal 51 Monopoli dan atau pemusatan kegiatan yang berkaitan dengan produksi dan atau pemasaran barang dan atau jasa yang menguasai hajat hidup orang banyak serta cabang-cabang produksi yang penting bagi negara diatur dengan undang-undang dan diselenggarakan oleh Badan Usaha Milik Negara dan atau badan atau lembaga yang dibentuk atau ditunjuk oleh Pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-humor-grup-harga",

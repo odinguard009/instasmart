@@ -5,13 +5,13 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Pelaku usaha dilarang membuat perjanjian yang memuat pengalihan tanggung jawab kepada konsumen, sesuai…",
+    "question": "Larangan klausula baku yang menyatakan pengalihan tanggung jawab pelaku usaha diatur dalam UU 8/1999 pada…",
     "options": [
       "Pasal 4 UU 8/1999",
       "Pasal 62 UU 8/1999",
       "Pasal 49 UU 8/1999",
       "Pasal 7 UU 8/1999",
-      "Pasal 18 UU 8/1999"
+      "Pasal 18"
     ],
     "answerIndex": 4,
     "explanation": "Pasal 18 ayat (1) huruf a.",
@@ -345,19 +345,30 @@
     "options": [
       "MK",
       "KPK",
-      "Presiden setelah persetujuan DPR",
+      "Presiden atas persetujuan Dewan Perwakilan Rakyat",
       "Komisi Yudisial menurut ketentuan lain",
       "MA"
     ],
     "answerIndex": 2,
-    "explanation": "Pengangkatan anggota KPPU (Pasal 31).",
+    "explanation": "Pengangkatan anggota KPPU (Pasal 31). Dasar: UU 5/1999 Pasal 31 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 Pasal 31 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 31 ayat (2) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "(2) Anggota Komisi diangkat dan diberhentikan oleh Presiden atas persetujuan Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g5-016",

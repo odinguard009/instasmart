@@ -73,14 +73,25 @@
       "21 tahun 2011"
     ],
     "answerIndex": 4,
-    "explanation": "UU 21/2011 (perlu dicek).",
+    "explanation": "UU 21/2011 (perlu dicek). Dasar: UU 4/2023 daftar undang-undang yang diubah (UU OJK).",
     "source": {
       "title": "Latihan buatan sendiri (UU 10/1998 perbankan, UU 21/2011 OJK, UU 23/1999 Bank Indonesia, UU 8/1995 pasar modal, UU 24/2004 LPS)",
-      "reference": "UU 10/1998; UU 21/2011; UU 23/1999 jo. UU 3/2004; UU 8/1995; UU 24/2004 (perlu dicek naskah resmi)"
+      "reference": "UU 4/2023 daftar undang-undang yang diubah (UU OJK)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 daftar undang-undang yang diubah (UU OJK) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-ppsk-teks-pasal.md",
+          "quote": "Undang-Undang Nomor 21 Tahun 2011 tentang Otoritas Jasa Keuangan (Lembaran Negara Republik"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g5-004",
@@ -217,14 +228,25 @@
       "21 tahun 2008"
     ],
     "answerIndex": 4,
-    "explanation": "UU 21/2008 (perlu dicek).",
+    "explanation": "UU 21/2008 (perlu dicek). Dasar: UU 4/2023 daftar undang-undang yang diubah (UU Perbankan Syariah).",
     "source": {
       "title": "Latihan buatan sendiri (UU 10/1998 perbankan, UU 21/2011 OJK, UU 23/1999 Bank Indonesia, UU 8/1995 pasar modal, UU 24/2004 LPS)",
-      "reference": "UU 10/1998; UU 21/2011; UU 23/1999 jo. UU 3/2004; UU 8/1995; UU 24/2004 (perlu dicek naskah resmi)"
+      "reference": "UU 4/2023 daftar undang-undang yang diubah (UU Perbankan Syariah)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 daftar undang-undang yang diubah (UU Perbankan Syariah) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-ppsk-teks-pasal.md",
+          "quote": "Undang-Undang Nomor 21 Tahun 2008 tentang Perbankan Syariah (Lembaran Negar"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g5-010",

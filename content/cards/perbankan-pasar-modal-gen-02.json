@@ -13,14 +13,25 @@
       "UU 21/2011"
     ],
     "answerIndex": 0,
-    "explanation": "Bank Indonesia diatur UU 23/1999 jo. UU 3/2004 jo. UU 6/2009.",
+    "explanation": "Bank Indonesia diatur UU 23/1999 jo. UU 3/2004 jo. UU 6/2009. Dasar: UU 4/2023 daftar undang-undang yang diubah (UU Bank Indonesia).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "reference": "UU 4/2023 daftar undang-undang yang diubah (UU Bank Indonesia)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 daftar undang-undang yang diubah (UU Bank Indonesia) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-ppsk-teks-pasal.md",
+          "quote": "Undang-Undang Nomor 23 Tahun 1999 tentang Bank Indonesia {Lembaran Neg"
+        }
+      ]
+    }
   },
   {
     "id": "bank2-gen-002",

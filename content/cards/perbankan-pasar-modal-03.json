@@ -82,14 +82,25 @@
       "UU 1/1987"
     ],
     "answerIndex": 0,
-    "explanation": "Pasar modal diatur dalam UU 8/1995.",
+    "explanation": "Pasar modal diatur dalam UU 8/1995. Dasar: UU 4/2023 daftar undang-undang yang diubah (UU Pasar Modal).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "reference": "UU 4/2023 daftar undang-undang yang diubah (UU Pasar Modal)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 daftar undang-undang yang diubah (UU Pasar Modal) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-ppsk-teks-pasal.md",
+          "quote": "Undang-Undang Nomor 8 Tahun 1995 tentang Pasar Modal (Lembaran Ne"
+        }
+      ]
+    }
   },
   {
     "id": "bank-gen-005",

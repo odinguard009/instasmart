@@ -163,7 +163,7 @@
       "bank semata",
       "kepala desa semata",
       "penjual saham semata dalam ketentuan yang berlaku",
-      "RUPS; perubahan tertentu harus mendapat persetujuan Menteri",
+      "RUPS",
       "camat semata"
     ],
     "answerIndex": 3,
@@ -172,9 +172,20 @@
       "title": "Latihan buatan sendiri (hukum dagang: UU 40/2007 tentang Perseroan Terbatas, UU 37/2004 tentang Kepailitan, KUHD)",
       "reference": "UU 40/2007 Pasal 19 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 19 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Perubahan anggaran dasar ditetapkan oleh RUPS."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g5-007",

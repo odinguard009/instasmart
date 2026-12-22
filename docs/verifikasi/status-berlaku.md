@@ -27,7 +27,11 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 - Pencocokan per berkas: 1.979 entri kutipan cocok dengan unduhan yang menyebut nomor UU rujukannya; 343 tidak bisa dicek dengan cara itu karena rujukannya tanpa nomor UU; yang lain cocok dengan teks UU perubahan yang memuat ulang rumusan yang sama.
 - Verifikasi dilakukan AI, bukan pemeriksaan ahli hukum.
 - Audit angka (22 Desember 2026): pengecek kata hanya membaca kata 3 huruf ke atas, sehingga angka 1-2 digit di kunci tidak diperiksa. Kunci berangka pada kartu berbukti sudah diaudit dan klausa berangka ditambahkan bila ditemukan. Sisa selisih: salah baca OCR (240 ditulis "24O", 17 ditulis "L7"), kunci berupa nomor pasal, pecahan 1/8, nomor UU, dan tanggal berlaku KUHAP baru (2 Januari 2026) yang tidak ada di kutipan.
-- Status per 22 Desember 2026 (12.109 kartu): 2.759 berbukti kutipan, 5.627 bertanda `needsVerification`, 3.723 tidak bertanda tetapi tanpa catatan bukti (termasuk soal non-hukum).
+- Status per 22 Desember 2026 (12.109 kartu): 2.942 berbukti kutipan, 5.444 bertanda `needsVerification`, 3.723 tidak bertanda tetapi tanpa catatan bukti (termasuk soal non-hukum).
 - Kartu dari berkas sumber bercatatan "tetap needsVerification": 46 diperiksa; 8 yang kutipannya cocok dengan teks resmi hasil ekstraksi diberi bukti, 38 diberi tanda. Pemeriksaan ini hanya mencakup kartu yang lolos pencocokan kandidat, jadi kartu lain dari berkas yang sama belum tentu sudah diperiksa.
 - UU 27/2026: isi kutipan dicocokkan dengan teks JDIH Kemnaker, nomor pasalnya belum (teks di laman itu tidak memuat nomor pasal).
 - UU 1/2024 Pasal II angka 1 (teks jdih.komdigi.go.id): Pasal 27 ayat (1), 27A, 28 ayat (2)-(3), 36, 45 ayat (1), (2), (4)-(7), dan 45A ayat (2)-(3) UU ITE berlaku hanya sampai KUHP Nasional diberlakukan (2 Januari 2026). Kartu terkait yang ditemukan lewat pencarian kata kunci sudah dialihkan ke KUHP; kartu dengan rumusan lain bisa terlewat.
+- Cek ketat (kata kunci yang tidak ada di soal harus muncul di kutipan): 186 kartu berbukti gagal, sebagian besar parafrase; daftar di `cek-ketat.csv`, belum ditinjau satu per satu.
+- 180 kelompok soal duplikat persis (soal dan kunci sama) ada di bank soal dan belum dibersihkan.
+- Banyak kartu yang dibuktikan pada sesi ini soalnya ditulis ulang mengikuti rumusan undang-undang, jadi bukan bukti bahwa soal aslinya benar.
+- UU 7/2017: pasal yang diubah UU 7/2023 (10A, 92, 92A, 117, 173, 179, 186, 243, 276, 568A) diambil dari daftar di hasil pencarian web, bukan dari naskah.

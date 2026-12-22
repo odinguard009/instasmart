@@ -35,3 +35,11 @@
 ## UU 5/1986 Pasal 54
 
 > (1) Gugatan sengketa Tata Usaha Negara diajukan kepada Pengadilan yang berwenang yang daerah hukumnya meliputi tempat kedudukan tergugat.
+
+## UU 5/1986 Pasal 63
+
+> (1) Sebelum pemeriksaan pokok sengketa dimulai, Hakim wajib mengadakan pemeriksaan persiapan untuk melengkapi gugatan yang kurang jelas.
+
+## UU 5/1986 Pasal 62
+
+> (1) Dalam rapat permusyawaratan, Ketua Pengadilan berwenang memutuskan dengan suatu penetapan yang dilengkapi dengan pertimbangan-pertimbangan bahwa gugatan yang diajukan itu dinyatakan tidak diterima atau tidak berdasar, dalam hal : .g m a.pokok gugatan tersebut nyata-nyata tidak termasuk dalam wewenang Pengadilan; ha b.syarat-syarat gugatan sebagaimana dimaksud dalam Pasal 56 tidak dipenuhi oleh penggugat sekalipun ia telah diberi tahu dan diperringatkan; c.gugatan tersebut tidak didasarkan pada alasan-alasan yang layak; d.apa yang dituntut dalam gugatan sebenarnya sudah terpenuhi oleh Keputusan m Tata Usaha Negara yang digugat; e.gugatan diajukan sebelum waktunya atau telah lewat waktunya.

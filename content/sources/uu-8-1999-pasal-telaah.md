@@ -11,3 +11,7 @@
 ## UU 8/1999 Pasal 4 huruf c
 
 > hak atas informasi yang benar, jelas, dan jujur mengenai kondisi dan jaminan barang dan/atau jasa;
+
+## UU 8/1999 Pasal 49
+
+> Pemerintah membentuk badan penyelesaian sengketa konsumen di Daerah Tingkat II untuk penyelesaian sengketa konsumen di luar pengadilan.

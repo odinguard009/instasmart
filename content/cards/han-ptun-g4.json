@@ -870,14 +870,25 @@
       "penghapusan jabatan tanpa aturan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Pelaksanaan putusan (perlu dicek).",
+    "explanation": "UU 51/2009 Pasal 116 ayat (4) menyebut: \"(4) Dalam hal tergugat tidak bersedia melaksanakan putusan pengadilan yang telah memperoleh kekuatan hukum tetap, terhadap pejabat yang bersangkutan dikenakan upaya paksa berupa pembayaran sejumlah uang paksa dan/atau sanksi administratif.\"",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; AUPB; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 51/2009 Pasal 116 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 51/2009 Pasal 116 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "uu-51-2009-pasal-telaah.md",
+          "quote": "(4) Dalam hal tergugat tidak bersedia melaksanakan putusan pengadilan yang telah memperoleh kekuatan hukum tetap, terhadap pejabat yang bersangkutan dikenakan upaya paksa berupa pembayaran sejumlah uang paksa dan/atau sanksi administratif."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g4-034",
@@ -1146,7 +1157,7 @@
     "explanation": "Jalur hukum warga.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; AUPB; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Pasal 76 ayat (3)"
     },
     "needsVerification": true,
     "status": "draft",

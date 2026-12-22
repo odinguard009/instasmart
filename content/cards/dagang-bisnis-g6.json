@@ -851,14 +851,25 @@
       "mengatur pemilu"
     ],
     "answerIndex": 1,
-    "explanation": "BPSK.",
+    "explanation": "UU 8/1999 Pasal 49 ayat (1) menyebut: \"Pemerintah membentuk badan penyelesaian sengketa konsumen di Daerah Tingkat II untuk penyelesaian sengketa konsumen di luar pengadilan.\"",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen (teks Wikisumber)"
+      "reference": "UU 8/1999 Pasal 49 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 49 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-pasal-telaah.md",
+          "quote": "Pemerintah membentuk badan penyelesaian sengketa konsumen di Daerah Tingkat II untuk penyelesaian sengketa konsumen di luar pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-030",

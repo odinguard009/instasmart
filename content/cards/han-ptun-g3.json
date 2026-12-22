@@ -240,11 +240,22 @@
     "explanation": "Pemeriksaan persiapan.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN dan AUPB)",
-      "reference": "UU 5/1986 (teks asli); perubahan UU 9/2004 dan UU 51/2009 belum dibandingkan pasal per pasal"
+      "reference": "UU 5/1986 Pasal 63 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 63 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-pasal-telaah.md",
+          "quote": "(1) Sebelum pemeriksaan pokok sengketa dimulai, Hakim wajib mengadakan pemeriksaan persiapan untuk melengkapi gugatan yang kurang jelas."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g3-009",
@@ -1234,11 +1245,22 @@
     "explanation": "Pelaksanaan putusan PTUN.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN dan AUPB)",
-      "reference": "UU 5/1986 dan UU 51/2009"
+      "reference": "UU 51/2009 Pasal 116 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 51/2009 Pasal 116 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-51-2009-pasal-telaah.md",
+          "quote": "(2) Apabila setelah 60 (enam puluh) hari kerja putusan pengadilan yang telah memperoleh kekuatan hukum tetap sebagaimana dimaksud pada ayat (1) diterima tergugat tidak melaksanakan kewajibannya sebagaimana dimaksud dalam Pasal 97 ayat (9) huruf a, keputusan tata usaha negara yang disengketakan itu tidak mempunyai kekuatan hukum lagi."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g3-044",

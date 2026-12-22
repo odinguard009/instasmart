@@ -1469,12 +1469,23 @@
     "explanation": "Aturan Tambahan Pasal II (Perubahan Keempat): \"…Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 terdiri atas Pembukaan dan pasal-pasal.\" Penjelasan tidak lagi menjadi bagian UUD.",
     "source": {
       "title": "UUD Negara Republik Indonesia Tahun 1945",
-      "reference": "Aturan Tambahan Pasal II",
+      "reference": "UUD 1945 Aturan Tambahan Pasal II",
       "url": "https://www.mpr.go.id/uploads/jdih/UUD_1945_DALAM_SATU_NASKAH.pdf"
     },
     "status": "draft",
     "createdAt": "2026-11-12",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Aturan Tambahan Pasal II",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "Pasal II Dengan ditetapkannya perubahan Undang-Undang Dasar ini, Undang Undang Dasar Negara Republik Indonesia Tahun 1945 terdiri atas Pembukaan dan pasal-pasal."
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-pemb-37-pasal-pasal",

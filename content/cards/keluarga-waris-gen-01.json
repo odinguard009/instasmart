@@ -380,11 +380,22 @@
     "explanation": "Golongan pertama: keturunan dan pasangan.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KUHPerdata Pasal 852a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 852a",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-pasal-telaah.md",
+          "quote": "Pasal 852a ​ Dalam hal warisan dan seorang suami atau isteri yang telah meninggal lebih dahulu, suami atau isteri yang ditinggal mati, dalam menerapkan ketentuan-ketentuan bab ini, disamakan dengan seorang anak sah"
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-014",

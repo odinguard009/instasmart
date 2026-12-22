@@ -11,3 +11,11 @@
 ## UU 20/2016 Pasal 1
 
 > 5. Hak atas Merek adalah hak eksklusif yang diberikan oleh negara kepada pemilik Merek yang terdaftar untuk jangka waktu tertentu dengan menggunakan sendiri Merek tersebut atau memberikan izin kepada pihak lain untuk menggunakannya.
+
+## UU 20/2016 Pasal 42
+
+> (1) Pemilik Merek terdaftar dapat memberikan Lisensi kepada pihak lain untuk menggunakan Merek tersebut baik sebagian maupun seluruh jenis barang dan/atau jasa.
+
+## UU 20/2016 Pasal 42
+
+> (5) Perjanjian Lisensi yang tidak dicatatkan tidak berakibat hukum pada pihak ketiga.

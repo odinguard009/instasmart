@@ -117,3 +117,19 @@
 ## UU 1/1974 Pasal 63 ayat (1)
 
 > Yang dimaksud dengan Pengadilan dalam Undang undang ini ialah Pengadilan Agama bagi mereka yang beragama Islam Pengadilan Umum bagi lainnya. Setiap Keputusan Pengadilan Agama dikukuhkan oleh pengadilan Umum. BAB XIII KETENTUAN PERALIHAN
+
+## UU 1/1974 Pasal 3 ayat (1)
+
+> Pada azasnya dalam suatu perkawinan seorang pria hanya boleh mempunyai seorang isteri. Seorang wanita hanya boleh mempunyai seorang suami. Pengadilan dapat memberi izin kepada seorang suami untuk beristeri lebih dari seorang apabila dikehendaki oleh pihak yang bersangkutan.
+
+## UU 1/1974 Pasal 3 ayat (2) dan 5
+
+> adanya persetujuan dari isteri/isteri-isteri; adanya kepastian bahwa suami mampu menjamin keperluan-keperluan hidup isteri-isteri dan anak-anak mereka; adanya jaminan bahwa suami akan berlaku adil terhadap isteri-isteri dan anak-anak mereka.
+
+## UU 1/1974 Pasal 23
+
+> Yang dapat mengajukan pembatalan perkawinan yaitu : Para keluarga dalam garis keturunan lurus keatas dari suami atau isteri; Suami atau isteri; Pejabat yang berwenang hanya selama perkawinan belum diputuskan; Pejabat yang ditunjuk tersebut ayat (2) Pasal 16 Undang-undang ini dan setiap orang yang mempunyai kepentingan hukum secara langsung terhadap perkawinan tersebut, tetapi hanya setelah perkawinan itu putus.
+
+## UU 1/1974 Pasal 29 ayat (1)
+
+> Pada waktu atau sebelum perkawinan dilangsungkan, kedua pihak atas persetujuan bersama dapat mengadakan perjanjian tertulis yang disahkan oleh Pegawai pencatat perkawinan, setelah mana isinya berlaku juga terhadap pihak ketiga sepanjang pihak ketiga tersangkut.

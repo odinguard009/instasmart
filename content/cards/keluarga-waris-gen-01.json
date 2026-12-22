@@ -251,10 +251,10 @@
       "Pengadilan Pajak"
     ],
     "answerIndex": 0,
-    "explanation": "Perceraian non-Muslim di Pengadilan Negeri.",
+    "explanation": "Perceraian non-Muslim di Pengadilan Negeri. Dasar: UU 1/1974 Pasal 63 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 63 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -711,10 +711,10 @@
       "sah tanpa aturan"
     ],
     "answerIndex": 0,
-    "explanation": "Perkawinan harus sesuai hukum agama.",
+    "explanation": "Perkawinan harus sesuai hukum agama. Dasar: UU 1/1974 Pasal 2 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 2 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -917,10 +917,10 @@
       "pihak ketiga"
     ],
     "answerIndex": 0,
-    "explanation": "Nafkah anak sesuai putusan pengadilan.",
+    "explanation": "Nafkah anak sesuai putusan pengadilan. Dasar: UU 1/1974 Pasal 41 huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 41 huruf b"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1342,14 +1342,25 @@
       "tetangga"
     ],
     "answerIndex": 0,
-    "explanation": "Nafkah kewajiban suami.",
+    "explanation": "Nafkah kewajiban suami. Dasar: UU 1/1974 Pasal 34 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 34 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 34 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Suami wajib melindungi isterinya dan memberikan segala sesuatu keperluan hidup berumah tangga sesuai dengan kemampuannya. Isteri wajib mengatur urusan rumah-tangga sebaik-baiknya. Jika suami atau isteri melalaikan kewajibannya masing-masing dapat mengajukan gugatan kepada Pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-055",
@@ -1467,14 +1478,25 @@
       "surat undangan"
     ],
     "answerIndex": 0,
-    "explanation": "Perjanjian perkawinan memisahkan harta.",
+    "explanation": "Perjanjian perkawinan memisahkan harta. Dasar: UU 1/1974 Pasal 29 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 29 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 29 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Pada waktu atau sebelum perkawinan dilangsungkan, kedua pihak atas persetujuan bersama dapat mengadakan perjanjian tertulis yang disahkan oleh Pegawai pencatat perkawinan, setelah mana isinya berlaku juga terhadap pihak ketiga sepanjang pihak ketiga tersangkut."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-059",
@@ -1742,15 +1764,26 @@
       "21 tahun untuk semua",
       "tidak ada batas"
     ],
-    "answerIndex": 0,
-    "explanation": "Setelah perubahan 2019, batas usia minimal 19 tahun bagi kedua pihak.",
+    "answerIndex": 2,
+    "explanation": "Pasal 6 ayat (2) UU 1/1974: calon mempelai yang belum berusia 21 tahun harus mendapat izin kedua orang tua. UU 16/2019 mengubah batas usia minimal menikah menjadi 19 tahun, bukan batas izin orang tua. Dasar: UU 1/1974 Pasal 6 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 6 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 6 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Untuk melangsungkan perkawinan seorang yang belum mencapai umur 21 (duapuluh satu) tahun harus mendapat izin kedua orang tua."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-071",

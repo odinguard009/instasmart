@@ -6,7 +6,7 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 |---|---|---|
 | UU 3/1982 (Wajib Daftar Perusahaan) | Dicabut | Pasal 116 UU 6/2023 (teks salinan) |
 | UU 13/2003 (Ketenagakerjaan) | Dicabut sejak 28 Oktober 2026 | Pasal 311 UU 27/2026 (salinan jdih.kemnaker.go.id) |
-| UU 4/2023 (P2SK) | Diubah sebagian oleh UU 4/2026 (17 Juni 2026) | spplaw.id (pihak ketiga, teks ekstraksi). Pasal UU Perbankan yang berubah: 1, 7, 28B, 37D. Pasar modal: 8, 8B, 100A, 101 |
+| UU 4/2023 (P2SK) | Diubah sebagian oleh UU 4/2026 (17 Juni 2026) | spplaw.id (pihak ketiga, teks ekstraksi). Pasal UU Perbankan yang berubah: 1, 7, 28B, 37D. Pasar modal: 8, 8A, 8B, 100A, 100E, 101. Juga mengubah UU BI (Pasal 7 dll.), UU OJK (Pasal 6, 8B, 10, 11, 17, 25, 35-37 dll.), UU LPS, dan UU Perbankan Syariah (Pasal 1, 20 dll.); daftar ini belum lengkap |
 | UU 24/2000 (Perjanjian Internasional) Pasal 10 | Berlaku, inkonstitusional bersyarat | MK 13/PUU-XVI/2018 (hukumonline) |
 | UU 14/1985 jo. 5/2004 | Diubah UU 3/2009; pasal 30, 40, 43, 45, 45A, 49, 50, 52, 66-68, 70, 72, 74 tidak diubah | teks UU 3/2009 (jdih.kemenkeu.go.id) |
 | KUHP (UU 1/2023), KUHAP (UU 20/2025) | Berlaku sejak 2 Januari 2026 | dicek pada batch sebelumnya |
@@ -16,8 +16,6 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 | UU 11/2008 jo. UU 1/2024 Pasal 27 (1),(3), 28 (2), 30, 31 (1),(2), 36, 45 (1),(3), 45A (2), 46, 47, 51 (2) | Disebut dicabut; Pasal 45 ayat (3) rancu karena rumusan UU 1/2024 mengatur judi | UU 1/2026 perubahan atas UU 1/2023 Pasal 622 |
 | UU 8/1999, UU 5/1999, UU 28/2014, UU 20/2023, UU 39/1999, UU 7/2017 | Tidak ditemukan pengganti yang sudah disahkan | Pencarian web 22 Desember 2026 saja; bukan pemeriksaan naskah |
 | UU 23/2002 Pasal 81 (1), 82; UU 15/2003 Pasal 6, 7; UU 20/2003 Pasal 69; UU 21/2007 Pasal 2; UU 40/2008 Pasal 15, 17; UU 44/2008 Pasal 29; UU 24/2009 Pasal 66-71; UU 8/2010 Pasal 2 (1), 3, 4, 5; UU 6/2011 Pasal 120 (1), 126 huruf e; UU 7/2011 Pasal 36; UU 18/2012 Pasal 136; UU 9/2013 Pasal 4; UU 13/2006 Pasal 37-39, 41 | Dicabut (diatur KUHP) | UU 1/2026 Pasal 622; tidak ada kartu terverifikasi yang merujuk pasal-pasal ini |
-
-Catatan: baris UU 4/2026 di atas belum lengkap; UU itu juga mengubah ketentuan Bank Indonesia, OJK, LPS, dan perbankan syariah.
 
 ## Batas pemeriksaan kutipan
 

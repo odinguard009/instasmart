@@ -193,3 +193,7 @@
 ## UU 5/1960 Pasal 9 ayat (1)
 
 > Pasal 9 Hanya warganegara Indonesia dapat mempunyai hubungan yang sepenuhnya dengan bumi, air dan ruang angkasa, dalam batas-batas ketentuan pasal 1 dan pasal 2. Tiap-tiap warganegara Indonesia, baik laki-laki maupun wanita mempunyai kesempatan yang sama untuk memperoleh sesuatu hak atas tanah serta untuk mendapat manfaat dan hasilnya, baik bagi diri sendiri maupun keluarganya.
+
+## UU 5/1960 Pasal 35
+
+> Pasal 35 Hak guna bangunan adalah hak untuk mendirikan dan mempunyai bangunan-bangunan atas tanah yang bukan miliknya sendiri, dengan jangka waktu paling lama 30 tahun. ​ Atas permintaan pemegang hak dan dengan mengingat keperluan serta keadaan bangunan-bangunannya, jangka waktu tersebut dalam ayat (1) dapat diperpanjang dengan waktu paling lama 20 tahun.

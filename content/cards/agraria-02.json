@@ -1718,19 +1718,30 @@
     "options": [
       "Badan hukum yang terdaftar di Indonesia",
       "Pemegang sertifikat hak milik",
-      "Warga negara Indonesia",
+      "warganegara Indonesia",
       "Penduduk yang tinggal lebih dari lima tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Dikenal sebagai asas nasionalitas. Sejalan dengan Pasal 21 ayat (1): hanya WNI dapat mempunyai hak milik. Dasar: UU 5/1960 Pasal 9.",
+    "explanation": "Hanya WNI yang mempunyai hubungan sepenuhnya dengan bumi, air, dan ruang angkasa. Dasar: UU 5/1960 Pasal 9 ayat (1).",
     "source": {
       "title": "UU No. 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria",
-      "reference": "UU 5/1960 Pasal 9",
+      "reference": "UU 5/1960 Pasal 9 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_5_Tahun_1960.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 9 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hanya warganegara Indonesia dapat mempunyai hubungan yang sepenuhnya dengan bumi, air dan ruang angkasa, dalam batas-batas ketentuan pasal 1 dan pasal 2."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-as-kesetaraan",

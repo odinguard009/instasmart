@@ -82,14 +82,25 @@
       "35; 25"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 35 UUPA: 30 tahun, perpanjangan paling lama 20 tahun. Peraturan pelaksana terbaru (PP 18/2021) mengatur jangka pemberian, perpanjangan, dan pembaruan secara lebih rinci; cek peraturan yang berlaku.",
+    "explanation": "Rumusan asli: paling lama 30 tahun, dapat diperpanjang paling lama 20 tahun. Dasar: UU 5/1960 Pasal 35.",
     "source": {
       "title": "UU No. 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria (UUPA)",
-      "reference": "Pasal 35"
+      "reference": "UU 5/1960 Pasal 35"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 35",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Pasal 35 Hak guna bangunan adalah hak untuk mendirikan dan mempunyai bangunan-bangunan atas tanah yang bukan miliknya sendiri, dengan jangka waktu paling lama 30 tahun. ​ Atas permintaan pemegang hak dan dengan mengingat keperluan serta keadaan bangunan-bangunannya, jangka waktu tersebut dalam ayat (1) dapat diperpanjang dengan waktu paling lama 20 tahun."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-fungsi-sosial",

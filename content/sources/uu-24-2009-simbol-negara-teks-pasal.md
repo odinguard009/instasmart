@@ -125,3 +125,7 @@
 ## UU 24/2009 Pasal 9 ayat (1)
 
 > Bendera Negara sebagaimana dimaksud dalam Pasal 4 ayat (1) wajib dikibarkan setiap hari di: 1. istana Presiden dan Wakil Presiden; 2. gedung atau kantor lembaga negara; 3. gedung atau kantor lembaga p
+
+## UU 24/2009 Penjelasan Pasal 47 ayat (2)
+
+> Yang dimaksud dengan "sayap garuda berbulu 17, ekor berbulu 8, pangkal ekor berbulu 19, dan leher berbulu 45" adalah lambang tanggal 17 Agustus 1945 yang merupakan waktu pengumandangan proklamasi kemerdekaan Republik Indonesia.

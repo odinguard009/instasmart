@@ -961,7 +961,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 27 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "Pelaku usaha dilarang memiliki saham mayoritas pada beberapa perusahaan sejenis yang melakukan kegiatan usaha dalam bidang yang sama atau mendirikan beberapa perusahaan yang memiliki kegiatan usaha yang sama pada pasar bersangkutan yang sama, apabila kepemilikan tersebut mengakibatkan: a. satu pelaku usaha atau satu kelompok pelaku usaha menguasai lebih dari 50% (lima puluh persen) pangsa pasar satu jenis barang dan/atau jasa tertentu; b. dua atau tiga pelaku usaha atau kelompok pelaku usaha menguasai lebih dari 75% (tujuh puluh lima persen) pangsa pasar satu jenis barang dan/atau jasa tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-uu5-kppu-presiden",

@@ -351,7 +351,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 18 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku usaha dilarang mencantumkan klausula baku yang letak atau bentuknya sulit terlihat atau tidak dapat dibaca secara jelas, atau yang pengungkapannya sulit dimengerti. Setiap klausula baku yang telah ditetapkan oleh pelaku usaha pada dokumen atau perjanjian yang memenuhi ketentuan sebagaimana dimaksud pada ayat 1 dan ayat 2 dinyatakan batal demi hukum. Pelaku usaha wajib menyesuaikan klausula baku yang bertentangan dengan Undang-undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-013",

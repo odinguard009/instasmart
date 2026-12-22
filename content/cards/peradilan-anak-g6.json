@@ -80,7 +80,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 7 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "diancam dengan pidana penjara di bawah 7 (tujuh) tahun; dan b. bukan merupakan pengulangan tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "pa-anak-g6-004",

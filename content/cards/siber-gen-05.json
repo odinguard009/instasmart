@@ -200,7 +200,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 10 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Subjek Data Pribadi berhak untuk mengajukan pengambilan keberatan atas tindakan keputusan yang hanya didasarkan pada pemrosesan secara otomatis, termasuk pemrofilan, yang menimbulkan akibat hukum atau berdampak signifikan pada Subjek Data Pribadi. Ketentuan lebih lanjut mengenai pengajuan keberatan atas pemrosesan secara otomatis sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen5-009",

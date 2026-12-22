@@ -350,14 +350,25 @@
       "KPK"
     ],
     "answerIndex": 0,
-    "explanation": "Tahapan PHI.",
+    "explanation": "Tahapan PHI. Dasar: UU 2/2004 Pasal 3.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
       "reference": "UU 2/2004 Pasal 3 ayat (1) (perundingan bipartit dulu)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 2/2004 Pasal 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-2-2004-pphi.md",
+          "quote": "(1) Perselisihan hubungan industrial wajib diupayakan penyelesaiannya terlebih dahulu melalui perundingan bipartit secara musyawarah untuk mencapai mufakat."
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g4-016",
@@ -494,14 +505,25 @@
       "Mahkamah Agung"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 110 UU 2/2004: putusan PHI pada PN mengenai perselisihan hak dan PHK dapat diajukan kasasi kepada Mahkamah Agung dalam 14 hari kerja.",
+    "explanation": "Pasal 110 UU 2/2004: putusan PHI pada PN mengenai perselisihan hak dan PHK dapat diajukan kasasi kepada Mahkamah Agung dalam 14 hari kerja. Dasar: UU 2/2004 Pasal 110.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
       "reference": "UU 2/2004 Pasal 110"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 2/2004 Pasal 110 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-2-2004-pphi.md",
+          "quote": "Putusan Pengadilan Hubungan Industrial pada Pengadilan Negeri mengenai perselisihan hak dan perselisihan pemutusan hubungan kerja mempunyai kekuatan hukum tetap apabila tidak diajukan permohonan kasasi kepada Mahkamah Agung dalam waktu selambat-lambatnya 14 (empat belas ) hari kerja : a. bagi pihak yang hadir, terhitung sejak putusan dibacakan dalam sidang majelis hakim; b. bagi pihak yang tidak hadir, terhitung sejak tanggal menerima pemberitahuan putusan."
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g4-022",

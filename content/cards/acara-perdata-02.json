@@ -1607,7 +1607,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/1999 Pasal 52 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-1999-arbitrase-teks-pasal.md",
+          "quote": "Terhadap pendapat yang mengikat sebagaimana dimaksud dalam Pasal 52 tidak dapat dilakukan perlawanan melalui upaya hukum apapun."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-arb-aps",

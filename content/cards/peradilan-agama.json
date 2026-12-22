@@ -88,13 +88,24 @@
       "PTUN"
     ],
     "answerIndex": 1,
-    "explanation": "MK menyatakan Penjelasan Pasal 55 ayat (2) UU Perbankan Syariah yang membuka pilihan ke peradilan umum tidak berkekuatan hukum mengikat. Hasilnya, kewenangan litigasi perbankan syariah ada pada Peradilan Agama.",
+    "explanation": "MK menyatakan Penjelasan Pasal 55 ayat (2) UU Perbankan Syariah yang membuka pilihan ke peradilan umum tidak berkekuatan hukum mengikat. Hasilnya, kewenangan litigasi perbankan syariah ada pada Peradilan Agama. Dasar: UU 21/2008 Pasal 55.",
     "source": {
       "title": "Putusan Mahkamah Konstitusi No. 93/PUU-X/2012",
       "reference": "Putusan MK No. 93/PUU-X/2012 atas Penjelasan Pasal 55 ayat (2) UU 21/2008"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 21/2008 Pasal 55 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "(1) Penyelesaian sengketa Perbankan Syariah dilakukan oleh pengadilan dalam lingkungan Peradilan Agama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-cerai-talak-vs-gugat",

@@ -109,14 +109,25 @@
       "Pengadilan Militer"
     ],
     "answerIndex": 3,
-    "explanation": "Pengadilan Militer mengadili prajurit berpangkat Kapten ke bawah. Mayor ke atas: Pengadilan Militer Tinggi pada tingkat pertama.",
+    "explanation": "Pengadilan Militer mengadili prajurit berpangkat Kapten ke bawah. Mayor ke atas: Pengadilan Militer Tinggi pada tingkat pertama. Dasar: UU 31/1997 Pasal 40.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 40 huruf a"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 40 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Pengadilan Militer memeriksa dan memutus pada tingkat pertama perkara pidana yang Terdakwanya adalah: a Prajurit yang berpangkat Kapten ke bawah; b mereka sebagaimana dimaksud dalam Pasal 9 angka 1 huruf b dan huruf c yang Terdakwanya \"termasuk tingkat kepangkatan\" Kapten ke bawah; dan c mereka yang berdasarkan Pasal 9 angka 1 huruf d harus diadili oleh Pengadilan Militer."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-tun-militer",
@@ -319,7 +330,7 @@
       "30 hari"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 78 ayat (1) UU 31/1997: dengan surat keputusannya, Ankum berwenang menahan tersangka paling lama 20 (dua puluh) hari.",
+    "explanation": "Pasal 78 ayat (1) UU 31/1997: dengan surat keputusannya, Ankum berwenang menahan tersangka paling lama 20 (dua puluh) hari. Dasar: UU 31/1997 Pasal 78.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 78 ayat (1)",
@@ -327,7 +338,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 78 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Untuk kepentingan penyidikan Atasan yang Berhak Menghukum dengan surat keputusannya, berwenang melakukan penahanan Tersangka untuk paling lama 20 (dua puluh) hari."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-perpanjang-papera",
@@ -343,7 +365,7 @@
       "Oditur Jenderal"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 78 ayat (2): diperpanjang oleh Perwira Penyerah Perkara (Papera) yang berwenang, setiap kali 30 hari dan paling lama 180 hari. Kewenangan ini juga tercantum dalam daftar wewenang Papera (Pasal 123 ayat (1) huruf d).",
+    "explanation": "Pasal 78 ayat (2): diperpanjang oleh Perwira Penyerah Perkara (Papera) yang berwenang, setiap kali 30 hari dan paling lama 180 hari. Kewenangan ini juga tercantum dalam daftar wewenang Papera (Pasal 123 ayat (1) huruf d). Dasar: UU 31/1997 Pasal 78.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 78 ayat (2) dan Pasal 123 ayat (1) huruf d",
@@ -351,7 +373,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 78 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(2) Tenggang waktu sebagaimana dimaksud pada ayat (1) apabila diperlukan guna kepentingan pemeriksaan, dapat diperpanjang oleh Perwira Penyerah Perkara yang berwenang dengan keputusannya untuk setiap kali 30 (tiga puluh) hari dan paling lama 180 (seratus delapan puluh) hari."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-batas-200-hari",
@@ -367,7 +400,7 @@
       "180 hari"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 78 ayat (4): sesudah 200 hari. Angkanya = 20 hari penahanan Ankum + paling lama 180 hari perpanjangan Papera.",
+    "explanation": "Pasal 78 ayat (4): sesudah 200 hari. Angkanya = 20 hari penahanan Ankum + paling lama 180 hari perpanjangan Papera. Dasar: UU 31/1997 Pasal 78.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 78 ayat (2) dan ayat (4)",
@@ -375,7 +408,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 78 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(4) Sesudah waktu 200 (dua ratus) hari, Tersangka harus sudah dikeluarkan dari tahanan demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-syarat-ancaman-3-bulan",
@@ -415,7 +459,7 @@
       "Wajib menunggu surat perintah Ankum"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 77 ayat (2): dilakukan tanpa surat perintah, dengan ketentuan penangkap segera menyerahkan tersangka beserta barang bukti kepada penyidik terdekat.",
+    "explanation": "Pasal 77 ayat (2): dilakukan tanpa surat perintah, dengan ketentuan penangkap segera menyerahkan tersangka beserta barang bukti kepada penyidik terdekat. Dasar: UU 31/1997 Pasal 77.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 77 ayat (2)",
@@ -423,7 +467,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 77 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(2) Dalam hal tertangkap tangan penangkapan dilakukan tanpa surat perintah, dengan ketentuan bahwa penangkap harus segera menyerahkan Tersangka beserta barang bukti yang ada kepada Penyidik yang terdekat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-tembusan-keluarga",
@@ -439,7 +494,7 @@
       "Keluarganya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 77 ayat (3): tembusan diberikan kepada keluarganya segera sesudah penangkapan. Sesudahnya penyidik wajib segera melapor kepada Ankum yang bersangkutan (ayat (4)).",
+    "explanation": "Pasal 77 ayat (3): tembusan diberikan kepada keluarganya segera sesudah penangkapan. Sesudahnya penyidik wajib segera melapor kepada Ankum yang bersangkutan (ayat (4)). Dasar: UU 31/1997 Pasal 77.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 77 ayat (3)",
@@ -447,7 +502,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 77 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(3) Tembusan surat perintah penangkapan sebagaimana dimaksud pada ayat (1) diberikan kepada keluarganya segera sesudah penangkapan dilakukan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-papera-tunjuk-korem",
@@ -511,7 +577,7 @@
       "Wajib memberi jawaban tertulis"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 125 ayat (2): Papera wajib memberikan jawaban tertulis. Pendapat hukum Oditur dapat berupa permintaan agar perkara diserahkan ke pengadilan, diselesaikan menurut Hukum Disiplin Prajurit, atau ditutup (ayat (1)).",
+    "explanation": "Pasal 125 ayat (2): Papera wajib memberikan jawaban tertulis. Pendapat hukum Oditur dapat berupa permintaan agar perkara diserahkan ke pengadilan, diselesaikan menurut Hukum Disiplin Prajurit, atau ditutup (ayat (1)). Dasar: UU 31/1997 Pasal 125.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 125 ayat (2)",
@@ -519,7 +585,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 125 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(2) Dalam hal Perwira Penyerah Perkara tidak sependapat dengan Oditur, ia wajib memberikan jawaban tertulis."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-desersi-bap",
@@ -559,7 +636,7 @@
       "6 bulan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 143: 6 (enam) bulan berturut-turut, dipanggil secara sah 3 (tiga) kali berturut-turut, dan tidak hadir tanpa suatu alasan.",
+    "explanation": "Pasal 143: 6 (enam) bulan berturut-turut, dipanggil secara sah 3 (tiga) kali berturut-turut, dan tidak hadir tanpa suatu alasan. Dasar: UU 31/1997 Pasal 143.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 143",
@@ -567,7 +644,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 143 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Perkara tindak pidana desersi sebagaimana dimaksud dalam Kitab Undang-undang Hukum Pidana Militer, yang Terdakwanya melarikan diri dan tidak diketemukan lagi dalam waktu 6 (enam) bulan berturut-turut serta sudah diupayakan pemanggilan 3 (tiga) kali berturut-turut secara sah, tetapi tidak hadir di sidang tanpa suatu alasan, dapat dilakukan pemeriksaan dan diputus tanpa hadirnya Terdakwa."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-tertutup-kesusilaan",
@@ -607,7 +695,7 @@
       "Hanya teguran bagi hakim ketua"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 141 ayat (9): tidak dipenuhinya ayat (2) (sidang terbuka), ayat (4) (pemeriksaan lisan dalam bahasa Indonesia), dan ayat (8) (jawaban bebas) mengakibatkan batalnya putusan demi hukum.",
+    "explanation": "Pasal 141 ayat (9): tidak dipenuhinya ayat (2) (sidang terbuka), ayat (4) (pemeriksaan lisan dalam bahasa Indonesia), dan ayat (8) (jawaban bebas) mengakibatkan batalnya putusan demi hukum. Dasar: UU 31/1997 Pasal 141.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 141 ayat (2) dan ayat (9)",
@@ -615,7 +703,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 141 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(9) Tidak dipenuhinya ketentuan sebagaimana dimaksud pada ayat (2), ayat (4), dan ayat (8) mengakibatkan batalnya putusan demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-koneksitas-asas",
@@ -631,7 +730,7 @@
       "Pengadilan HAM ad hoc"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 170 ayat (1): pengadilan dalam lingkungan peradilan umum. Ayat (2): bila titik berat kerugian terletak pada kepentingan militer, diadili peradilan militer.",
+    "explanation": "Pasal 170 ayat (1): pengadilan dalam lingkungan peradilan umum. Ayat (2): bila titik berat kerugian terletak pada kepentingan militer, diadili peradilan militer. Dasar: UU 20/2025 Pasal 170.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 20/2025 (KUHAP) Pasal 170 (berandahukum.com, peraturan.info)",
@@ -639,7 +738,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 170 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan umum. (21 Dalam hal tindak pidana sebagaimana dimalsud pada ayat (1) terdapat titik berat kerugian terletak pada kepentingan militer, perkara tersebut harus diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan militer. (3)"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-titik-berat-kerugian",
@@ -655,7 +765,7 @@
       "Pangkat pelaku tertinggi"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 170 ayat (2) KUHAP: bila titik berat kerugian terletak pada kepentingan militer, perkara diadili peradilan militer; asasnya peradilan umum.",
+    "explanation": "Pasal 170 ayat (2) KUHAP: bila titik berat kerugian terletak pada kepentingan militer, perkara diadili peradilan militer; asasnya peradilan umum. Dasar: UU 20/2025 Pasal 170.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 20/2025 (KUHAP) Pasal 170; UU 31/1997 Pasal 200",
@@ -663,7 +773,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 170 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan umum. (21 Dalam hal tindak pidana sebagaimana dimalsud pada ayat (1) terdapat titik berat kerugian terletak pada kepentingan militer, perkara tersebut harus diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan militer. (3)"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-beda-jagung-orjen",
@@ -738,7 +859,7 @@
       "14 hari"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 220 ayat (2): 7 (tujuh) hari sesudah putusan dijatuhkan atau sesudah putusan diberitahukan kepada terdakwa yang tidak hadir. Untuk putusan tanpa hadirnya terdakwa: 7 hari sesudah putusan diumumkan (ayat (4)).",
+    "explanation": "Pasal 220 ayat (2): 7 (tujuh) hari sesudah putusan dijatuhkan atau sesudah putusan diberitahukan kepada terdakwa yang tidak hadir. Untuk putusan tanpa hadirnya terdakwa: 7 hari sesudah putusan diumumkan (ayat (4)). Dasar: UU 31/1997 Pasal 220.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 220 ayat (2)",
@@ -746,7 +867,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 220 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(2) Permintaan banding sebagaimana dimaksud pada ayat (1) boleh diterima oleh Panitera Pengadilan tingkat pertama dalam waktu 7 (tujuh) hari sesudah putusan dijatuhkan atau sesudah putusan diberitahukan kepada Terdakwa yang tidak hadir."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-banding-pengecualian",
@@ -762,7 +894,7 @@
       "Putusan pemidanaan penjara 2 tahun"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 219 mengecualikan putusan bebas dari segala dakwaan, putusan lepas dari segala tuntutan hukum yang menyangkut kurang tepatnya penerapan hukum, dan putusan acara cepat berupa pidana perampasan kemerdekaan.",
+    "explanation": "Pasal 219 mengecualikan putusan bebas dari segala dakwaan, putusan lepas dari segala tuntutan hukum yang menyangkut kurang tepatnya penerapan hukum, dan putusan acara cepat berupa pidana perampasan kemerdekaan. Dasar: UU 31/1997 Pasal 219.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 219",
@@ -770,7 +902,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 219 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Terdakwa atau Oditur berhak untuk meminta banding terhadap putusan Pengadilan tingkat pertama kecuali terhadap putusan bebas dari segala dakwaan atau lepas dari segala tuntutan hukum yang menyangkut masalah kurang tepatnya penerapan hukum dan putusan Pengadilan dalam acara cepat yang berupa perampasan kemerdekaan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-izin-penasihat-hukum",
@@ -786,7 +929,7 @@
       "Komandan Polisi Militer"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 216 ayat (1): atas perintah atau seizin Papera atau pejabat lain yang ditunjuknya. Untuk terdakwa sipil dalam perkara koneksitas: seizin Kepala Pengadilan (ayat (2)). Bantuan hukum diutamakan dari dinas bantuan hukum di lingkungan Angkatan Bersenjata (Pasal 215 ayat (2)).",
+    "explanation": "Pasal 216 ayat (1): atas perintah atau seizin Papera atau pejabat lain yang ditunjuknya. Untuk terdakwa sipil dalam perkara koneksitas: seizin Kepala Pengadilan (ayat (2)). Bantuan hukum diutamakan dari dinas bantuan hukum di lingkungan Angkatan Bersenjata (Pasal 215 ayat (2)). Dasar: UU 31/1997 Pasal 216.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 216 ayat (1)",
@@ -794,7 +937,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 216 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Penasihat Hukum yang mendampingi Tersangka di tingkat penyidikan atau Terdakwa di tingkat pemeriksaan di sidang Pengadilan harus atas perintah atau seizin Perwira Penyerah Perkara atau pejabat lain yang ditunjuknya."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-wewenang-papera",
@@ -1033,7 +1187,7 @@
       "Mengadili sengketa waris keluarga prajurit yang meninggal dalam tugas"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 9 angka 3: gugatan ganti rugi digabung dalam perkara pidana dan kedua perkara diputus dalam satu putusan.",
+    "explanation": "Pasal 9 angka 3: gugatan ganti rugi digabung dalam perkara pidana dan kedua perkara diputus dalam satu putusan. Dasar: UU 31/1997 Pasal 9.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 9 angka 3",
@@ -1041,7 +1195,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Pengadilan dalam lingkungan peradilan militer berwenang: 1. Mengadili tindak pidana yang dilakukan oleh seseorang yang pada waktu melakukan tindak pidana adalah: a Prajurit; b yang berdasarkan undang-undang dipersamakan dengan Prajurit; c anggota suatu golongan atau jawatan atau badan atau yang dipersamakan atau dianggap sebagai Prajurit berdasarkan undang-undang; d seseorang yang tidak masuk golongan pada huruf a, huruf b, dan huruf c tetapi atas keputusan Panglima dengan persetujuan Menteri Kehakiman harus diadili oleh suatu Pengadilan dalam lingkungan peradilan militer. 2. Memeriksa, memutus, dan menyelesaikan sengketa Tata Usaha Angkatan Bersenjata. 3. Menggabungkan perkara gugatan ganti rugi dalam perkara pidana yang bersangkutan atas permintaan dari pihak yang dirugikan sebagai akiba"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-daerah-hukum",
@@ -1081,7 +1246,7 @@
       "Keduanya bersidang bersama"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 11: pengadilan yang menerima perkara itu lebih dahulu harus mengadili perkara tersebut.",
+    "explanation": "Pasal 11: pengadilan yang menerima perkara itu lebih dahulu harus mengadili perkara tersebut. Dasar: UU 31/1997 Pasal 11.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 11",
@@ -1089,7 +1254,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 11 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Apabila lebih dari 1 (satu) pengadilan berkuasa mengadili suatu perkara dengan syarat-syarat yang sama kuatnya, pengadilan yang menerima perkara itu lebih dahulu harus mengadili perkara tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-dilmilti-luar",
@@ -1105,7 +1281,7 @@
       "Izin Kepala Pengadilan Militer Utama"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 14 ayat (4). Bersidang di luar tempat kedudukan (masih dalam daerah hukum) cukup bila perlu (ayat 3).",
+    "explanation": "Pasal 14 ayat (4). Bersidang di luar tempat kedudukan (masih dalam daerah hukum) cukup bila perlu (ayat 3). Dasar: UU 31/1997 Pasal 14.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 14 ayat (4)",
@@ -1113,7 +1289,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 14 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Tempat kedudukan Pengadilan Militer Utama berada di Ibukota Negara Republik Indonesia yang daerah hukumnya meliputi seluruh wilayah Negara Republik Indonesia. (2) Nama, tempat kedudukan, dan daerah hukum pengadilan lainnya ditetapkan dengan Keputusan Panglima. (3) Apabila perlu, Pengadilan Militer dan Pengadilan Militer Tinggi dapat bersidang di luar tempat kedudukannya. (4) Apabila perlu, Pengadilan Militer dan Pengadilan Militer Tinggi dapat bersidang di luar daerah hukumnya atas izin Kepala Pengadilan Militer Utama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-majelis-3",
@@ -1129,7 +1316,7 @@
       "Hakim tunggal"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 15 ayat (1).",
+    "explanation": "Pasal 15 ayat (1). Dasar: UU 31/1997 Pasal 15.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 15 ayat (1)",
@@ -1137,7 +1324,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 15 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pengadilan Militer dan Pengadilan Militer Tinggi bersidang untuk memeriksa dan memutuskan perkara pidana pada tingkat pertama dengan 1 (satu) orang Hakim Ketua dan 2 (dua) orang Hakim Anggota yang dihadiri 1 (satu) orang Oditur Militer/Oditur Militer Tinggi dan dibantu 1 (satu) orang Panitera."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-tun-tanpa-oditur",
@@ -1177,7 +1375,7 @@
       "Kapten"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 16 ayat (1): Hakim Ketua paling rendah Mayor; Hakim Anggota dan Oditur Militer paling rendah Kapten.",
+    "explanation": "Pasal 16 ayat (1): Hakim Ketua paling rendah Mayor; Hakim Anggota dan Oditur Militer paling rendah Kapten. Dasar: UU 31/1997 Pasal 16.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 16 ayat (1)",
@@ -1185,7 +1383,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 16 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Hakim Ketua dalam persidangan Pengadilan Militer paling rendah berpangkat Mayor, sedangkan Hakim Anggota dan Oditur Militer paling rendah berpangkat Kapten. (2) Hakim Ketua dalam persidangan Pengadilan Militer Tinggi paling rendah berpangkat Kolonel, sedangkan Hakim Anggota dan Oditur Militer Tinggi paling rendah berpangkat Letnan Kolonel. (3) Hakim Ketua dalam persidangan Pengadilan Militer Utama paling rendah berpangkat Brigadir Jenderal/Laksamana Pertama/ Marsekal Pertama, sedangkan Hakim Anggota paling rendah berpangkat Kolonel. (4) Hakim Anggota dan Oditur sebagaimana dimaksud pada ayat (1) dan ayat (2), dan Hakim Anggota sebagaimana dimaksud pada ayat (3) paling rendah berpangkat setingkat lebih tinggi dari pada pangkat Terdakwa yang diadili."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-pangkat-dilmilti",
@@ -1201,7 +1410,7 @@
       "Letnan Kolonel"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 16 ayat (2): Hakim Ketua paling rendah Kolonel; Hakim Anggota dan Oditur Militer Tinggi paling rendah Letnan Kolonel.",
+    "explanation": "Pasal 16 ayat (2): Hakim Ketua paling rendah Kolonel; Hakim Anggota dan Oditur Militer Tinggi paling rendah Letnan Kolonel. Dasar: UU 31/1997 Pasal 16.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 16 ayat (2)",
@@ -1209,7 +1418,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 16 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Hakim Ketua dalam persidangan Pengadilan Militer paling rendah berpangkat Mayor, sedangkan Hakim Anggota dan Oditur Militer paling rendah berpangkat Kapten. (2) Hakim Ketua dalam persidangan Pengadilan Militer Tinggi paling rendah berpangkat Kolonel, sedangkan Hakim Anggota dan Oditur Militer Tinggi paling rendah berpangkat Letnan Kolonel. (3) Hakim Ketua dalam persidangan Pengadilan Militer Utama paling rendah berpangkat Brigadir Jenderal/Laksamana Pertama/ Marsekal Pertama, sedangkan Hakim Anggota paling rendah berpangkat Kolonel. (4) Hakim Anggota dan Oditur sebagaimana dimaksud pada ayat (1) dan ayat (2), dan Hakim Anggota sebagaimana dimaksud pada ayat (3) paling rendah berpangkat setingkat lebih tinggi dari pada pangkat Terdakwa yang diadili."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-setingkat-lebih-tinggi",
@@ -1225,7 +1445,7 @@
       "Sama dengan terdakwa"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 16 ayat (4). Ayat (5) mengatur pengecualian untuk terdakwa berpangkat Kolonel dan perwira tinggi.",
+    "explanation": "Pasal 16 ayat (4). Ayat (5) mengatur pengecualian untuk terdakwa berpangkat Kolonel dan perwira tinggi. Dasar: UU 31/1997 Pasal 16.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 16 ayat (4)",
@@ -1233,7 +1453,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 16 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Hakim Ketua dalam persidangan Pengadilan Militer paling rendah berpangkat Mayor, sedangkan Hakim Anggota dan Oditur Militer paling rendah berpangkat Kapten. (2) Hakim Ketua dalam persidangan Pengadilan Militer Tinggi paling rendah berpangkat Kolonel, sedangkan Hakim Anggota dan Oditur Militer Tinggi paling rendah berpangkat Letnan Kolonel. (3) Hakim Ketua dalam persidangan Pengadilan Militer Utama paling rendah berpangkat Brigadir Jenderal/Laksamana Pertama/ Marsekal Pertama, sedangkan Hakim Anggota paling rendah berpangkat Kolonel. (4) Hakim Anggota dan Oditur sebagaimana dimaksud pada ayat (1) dan ayat (2), dan Hakim Anggota sebagaimana dimaksud pada ayat (3) paling rendah berpangkat setingkat lebih tinggi dari pada pangkat Terdakwa yang diadili."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-syarat-hakim",
@@ -1249,7 +1480,7 @@
       "Paling rendah berpangkat Mayor dan bergelar magister hukum dari perguruan tinggi negeri"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 18 huruf d. Untuk Hakim Militer Tinggi paling rendah Letnan Kolonel (Pasal 19); Hakim Militer Utama paling rendah Kolonel (Pasal 20).",
+    "explanation": "Pasal 18 huruf d. Untuk Hakim Militer Tinggi paling rendah Letnan Kolonel (Pasal 19); Hakim Militer Utama paling rendah Kolonel (Pasal 20). Dasar: UU 31/1997 Pasal 18.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 18 huruf d",
@@ -1257,7 +1488,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 18 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Untuk dapat diangkat menjadi Hakim Militer, seorang Prajurit harus memenuhi syarat: a. bertakwa kepada Tuhan Yang Maha Esa; b. setia dan taat kepada Pancasila dan Undang-Undang Dasar 1945; c. tidak terlibat partai atau organisasi terlarang; d. paling rendah berpangkat Kapten dan berijazah Sarjana Hukum;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-syarat-hakim-utama",
@@ -1297,7 +1539,7 @@
       "Pembina olahraga satuan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 23: dilarang merangkap pelaksana putusan pengadilan, penasihat hukum, pengusaha, atau pekerjaan lain yang diatur Keputusan Panglima.",
+    "explanation": "Pasal 23: dilarang merangkap pelaksana putusan pengadilan, penasihat hukum, pengusaha, atau pekerjaan lain yang diatur Keputusan Panglima. Dasar: UU 31/1997 Pasal 23.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 23",
@@ -1305,7 +1547,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 23 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Hakim dilarang merangkap pekerjaan sebagai: a pelaksana putusan pengadilan; b penasihat hukum; c pengusaha; atau d pekerjaan lain selain tersebut pada huruf a, huruf b, dan huruf c yang diatur lebih lanjut dengan Keputusan Panglima."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-dilmilti-banding",
@@ -1321,7 +1574,7 @@
       "Pengadilan Militer Utama"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 41 ayat (2).",
+    "explanation": "Pasal 41 ayat (2). Dasar: UU 31/1997 Pasal 41.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 41 ayat (2)",
@@ -1329,7 +1582,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 41 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pengadilan Militer Tinggi memeriksa dan memutus pada tingkat banding perkara pidana yang telah diputus oleh Pengadilan Militer dalam daerah hukumnya yang dimintakan banding."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-sengketa-wenang-dilmil",
@@ -1369,7 +1633,7 @@
       "Semua putusan Pengadilan Militer"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 42.",
+    "explanation": "Pasal 42. Dasar: UU 31/1997 Pasal 42.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 42",
@@ -1377,7 +1641,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 42 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pengadilan Militer Utama memeriksa dan memutus pada tingkat banding perkara pidana dan sengketa Tata Usaha Angkatan Bersenjata yang telah diputus pada tingkat pertama oleh Pengadilan Militer Tinggi yang dimintakan banding."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-sengketa-negatif",
@@ -1393,7 +1668,7 @@
       "Berbeda pendapat tentang besarnya pidana yang patut dijatuhkan kepada terdakwa"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 43 ayat (2): baik sama-sama menyatakan berwenang maupun sama-sama menyatakan tidak berwenang.",
+    "explanation": "Pasal 43 ayat (2): baik sama-sama menyatakan berwenang maupun sama-sama menyatakan tidak berwenang. Dasar: UU 31/1997 Pasal 43.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 43 ayat (2) huruf b",
@@ -1401,7 +1676,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 43 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) terjadi: a apabila 2 (dua) pengadilan atau lebih menyatakan dirinya berwenang mengadili atas perkara yang sama; b apabila 2 (dua) pengadilan atau lebih menyatakan dirinya tidak berwenang mengadili perkara yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-papera-vs-oditur",
@@ -1417,7 +1703,7 @@
       "Oditur Jenderal"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 43 ayat (3).",
+    "explanation": "Pasal 43 ayat (3). Dasar: UU 31/1997 Pasal 43.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 43 ayat (3)",
@@ -1425,7 +1711,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 43 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(3) Pengadilan Militer Utama memutus perbedaan pendapat antara Perwira Penyerah Perkara dan Oditur tentang diajukan atau tidaknya suatu perkara kepada Pengadilan dalam lingkungan peradilan militer atau Pengadilan dalam lingkungan peradilan umum."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-pertempuran-final",
@@ -1441,7 +1738,7 @@
       "Dapat dibanding ke Pengadilan Militer Tinggi"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 45: memeriksa dan memutus pada tingkat pertama dan terakhir. Pasal 46: bersifat mobil mengikuti gerakan pasukan.",
+    "explanation": "Pasal 45: memeriksa dan memutus pada tingkat pertama dan terakhir. Pasal 46: bersifat mobil mengikuti gerakan pasukan. Dasar: UU 31/1997 Pasal 45.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 45",
@@ -1449,7 +1746,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 45 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pengadilan Militer Pertempuran memerik sa dan memutus pada tingkat pertama dan terakhir perkara pidana yang dilakukan oleh mereka sebagaimana dimaksud dalam Pasal 9 angka 1 di daerah pertempuran."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-oditurat-satu",
@@ -1465,7 +1773,7 @@
       "Bebas memilih pengadilan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 47 ayat (2).",
+    "explanation": "Pasal 47 ayat (2). Dasar: UU 31/1997 Pasal 47.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 47 ayat (2)",
@@ -1473,7 +1781,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 47 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Oditurat melaksanakan kekuasaan pemerintahan negara di bidang penuntutan dan penyidikan di lingkungan Angkatan Bersenjata sebagaimana diatur dalam Undang-undang ini. (2) Oditurat adalah satu dan tidak terpisah-pisahkan dalam melakukan penuntutan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-empat-oditurat",
@@ -1537,7 +1856,7 @@
       "Panglima secara pribadi"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 57 ayat (1): serta bertanggung jawab menurut saluran hierarki.",
+    "explanation": "Pasal 57 ayat (1): serta bertanggung jawab menurut saluran hierarki. Dasar: UU 31/1997 Pasal 57.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 57 ayat (1)",
@@ -1545,7 +1864,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 57 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Oditur dan Oditur Jenderal adalah pejabat fungsional yang dalam melakukan penuntutan bertindak untuk dan atas nama masyarakat, pemerintah, dan negara serta bertanggung jawab menurut saluran hirarki. (2) Oditur melaksanakan penuntutan dengan keyakinan berdasarkan alat bukti yang sah \"Demi keadilan berdasarkan Ketuhanan Yang Maha Esa\" (3) Dalam melakukan penuntutan Oditur senantiasa mengindahkan norma keagamaan, kemanusiaan, dan kesusilaan serta wajib menggali nilai-nilai hukum dan keadilan yang hidup dalam masyarakat dengan memperhatikan kepentingan pertahanan keamanan negara."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-odmil-kapten",
@@ -1609,7 +1939,7 @@
       "Pengangkatan Panglima"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 67 huruf c.",
+    "explanation": "Pasal 67 huruf c. Dasar: UU 31/1997 Pasal 67.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 67 huruf c",
@@ -1617,7 +1947,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 67 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Oditur Jenderal mempunyai tugas dan wewenang: a selaku pimpinan dan penanggung jawab tertinggi Oditurat, mengendalikan pelaksanaan tugas dalam bidang penuntutan di lingkungan Angkatan Bersenjata; b mengendalikan dan mengawasi penggunaan wewenang penyidikan, penyerahan perkara, dan penuntutan di lingkungan Angkatan Bersenjata; c menyampaikan pertimbangan kepada Presiden mengenai permohonan grasi dalam hal pidana mati, permohonan atau rencana pemberian amnesti, abolisi, dan rehabilitasi; dan d melaksanakan tugas khusus dari Panglima sesuai dengan ketentuan peraturan perundang- undangan yang berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-odjen-koordinasi",
@@ -1633,7 +1974,7 @@
       "DPR melalui komisi yang membidangi pertahanan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 66 huruf c.",
+    "explanation": "Pasal 66 huruf c. Dasar: UU 31/1997 Pasal 66.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 66 huruf c",
@@ -1641,7 +1982,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 66 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Oditurat Jenderal mempunyai tugas dan wewenang: a membina, mengendalikan, dan mengawasi pelaksanaan tugas dan wewenang Oditurat; b menyelenggarakan pengkajian masalah kejahatan guna kepentingan penegakan serta kebijaksanaan pemidanaan; dan c dalam rangka penyelesaian dan pelaksanaan penuntutan perkara tindak pidana tertentu yang acaranya diatur secara khusus, mengadakan koordinasi dengan Kejaksaan Agung, Polisi Militer, dan badan penegak hukum lain."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-tun-tempat",
@@ -1657,7 +2009,7 @@
       "Tempat kedudukan Tergugat"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 266 ayat (1). Ada pengecualian, misalnya bila Penggugat dan Tergugat sama-sama di luar negeri: Pengadilan Militer Tinggi di Jakarta (ayat 5).",
+    "explanation": "Pasal 266 ayat (1). Ada pengecualian, misalnya bila Penggugat dan Tergugat sama-sama di luar negeri: Pengadilan Militer Tinggi di Jakarta (ayat 5). Dasar: UU 31/1997 Pasal 266.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 266 ayat (1)",
@@ -1665,7 +2017,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 266 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) sengketa Tata Usaha Angkatan Bersenjata diajukan kepada Pengadilan Militer Tinggi yang berwenang yang daerah hukumnya meliputi tempat kedudukan Tergugat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-tun-90-hari",
@@ -1689,7 +2052,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 267 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "Gugatan dapat diajukan hanya dalam tenggang waktu 90 (sembilan puluh) hari terhitung sejak saat diterimanya atau diumumkannya keputusan Badan atau Pejabat Tata Usaha Angkatan Bersenjata/ Instansi atasan dari Badan atau Pejabat Tata Usaha Angkatan Bersenjata yang bersangkutan dalam hal ada upaya administrasi."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-tun-tidak-tunda",
@@ -1705,7 +2079,7 @@
       "Otomatis menunda pelaksanaan keputusan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 278 ayat (1). Penundaan bisa dimohonkan (ayat 2) dan dikabulkan bila sangat mendesak (ayat 4), kecuali kepentingan militer menghendaki pelaksanaan (ayat 5).",
+    "explanation": "Pasal 278 ayat (1). Penundaan bisa dimohonkan (ayat 2) dan dikabulkan bila sangat mendesak (ayat 4), kecuali kepentingan militer menghendaki pelaksanaan (ayat 5). Dasar: UU 31/1997 Pasal 278.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 278 ayat (1)",
@@ -1713,7 +2087,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 278 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Gugatan tidak menunda atau menghalangi dilaksanakannya keputusan serta tindakan Badan atau Pejabat Tata Usaha Angkatan Bersenjata yang digugat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-tun-kepentingan-militer",
@@ -1729,7 +2114,7 @@
       "Tergugat adalah pejabat setingkat menteri yang berkedudukan di Jakarta"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 278 ayat (5).",
+    "explanation": "Pasal 278 ayat (5). Dasar: UU 31/1997 Pasal 278.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 278 ayat (5)",
@@ -1737,7 +2122,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 278 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(5) Ketentuan sebagaimana dimaksud pada ayat (4) tidak berlaku apabila kepentingan militer dalam rangka menunjang kepentingan pertahanan keamanan negara mengharuskan dilaksanakannya keputusan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-b3-humor-oditur-bukan-utama",

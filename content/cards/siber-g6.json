@@ -156,14 +156,25 @@
       "pergantian karyawan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 46 UU 27/2022: pengendali wajib memberitahukan kegagalan pelindungan data pribadi.",
+    "explanation": "Pasal 46 UU 27/2022: pengendali wajib memberitahukan kegagalan pelindungan data pribadi. Dasar: UU 27/2022 Pasal 46.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
       "reference": "UU 27/2022 (teks Wikisumber)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 46 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Dalam hal terjadi kegagalan Pelindungan Data Pribadi, Pengendali Data Pribadi wajib menyampaikan pemberitahuan secara tertulis paling lambat 3 x 24 (tiga kali dua puluh empat) jam kepada: Subjek Data Pribadi; dan lembaga. Pemberitahuan tertulis sebagaimana dimaksud pada ayat (1) minimal memuat: Data Pribadi yang terungkap; kapan dan bagaimana Data Pribadi terungkap;"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-007",
@@ -180,14 +191,25 @@
       "nama panggilan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 4 ayat (2) UU 27/2022 menyebut data spesifik, antara lain data kesehatan dan data keuangan pribadi.",
+    "explanation": "Pasal 4 ayat (2) UU 27/2022 menyebut data spesifik, antara lain data kesehatan dan data keuangan pribadi. Dasar: UU 27/2022 Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
       "reference": "UU 27/2022 (teks Wikisumber)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Data Pribadi yang bersifat spesifik sebagaimana dimaksud pada ayat (1) huruf a meliputi: data dan informasi kesehatan; data biometrik; data genetika; catatan kejahatan; data anak; data keuangan pribadi; dan/atau data lainnya sesuai dengan ketentuan peraturan perundang-undangan. Data Pribadi yang bersifat umum sebagaimana dimaksud pada ayat (1) huruf b meliputi: nama lengkap; jenis kelamin; agama; status perkawinan;"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-008",
@@ -1553,6 +1575,17 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Dalam hal pemrosesan Data Pribadi berdasarkan persetujuan sebagaimana dimaksud dalam Pasal 20 ayat (2) huruf a, Pengendali Data Pribadi wajib menyampaikan Informasi mengenai: legalitas dari pemrosesan Data Pribadi; tujuan pemrosesan Data Pribadi; jenis dan relevansi Data Pribadi yang akan diproses; jangka waktu retensi dokumen yang memuat Data Pribadi;"
+        }
+      ]
+    }
   }
 ]

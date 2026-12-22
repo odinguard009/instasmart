@@ -271,7 +271,7 @@
       "pertemuan yang dihadiri jaksa dan penasihat hukum saja"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 13 UU 48/2009: semua sidang pemeriksaan terbuka untuk umum kecuali undang-undang menentukan lain; putusan hanya sah bila diucapkan dalam sidang terbuka untuk umum.",
+    "explanation": "Pasal 13 UU 48/2009: semua sidang pemeriksaan terbuka untuk umum kecuali undang-undang menentukan lain; putusan hanya sah bila diucapkan dalam sidang terbuka untuk umum. Dasar: UU 48/2009 Pasal 13.",
     "simpleExplanation": "Putusan itu seperti pengumuman lomba: harus diumumkan terang-terangan agar semua boleh dengar. Diumumkan diam-diam = tidak sah.",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
@@ -279,7 +279,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 13 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Putusan pengadilan hanya sah dan mempunyai kekuatan hukum apabila diucapkan dalam sidang terbuka untuk umum."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kk-praduga",
@@ -295,7 +306,7 @@
       "didasarkan pada dua alat bukti yang telah dikumpulkan penyidik sebelum perkara dilimpahkan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 8 ayat (1) UU 48/2009 (asas praduga tak bersalah): tidak bersalah sampai ada putusan yang menyatakan kesalahannya dan telah berkekuatan hukum tetap.",
+    "explanation": "Pasal 8 ayat (1) UU 48/2009 (asas praduga tak bersalah): tidak bersalah sampai ada putusan yang menyatakan kesalahannya dan telah berkekuatan hukum tetap. Dasar: UU 48/2009 Pasal 8.",
     "simpleExplanation": "Orang yang dituduh dianggap \"polos\" dulu. Baru dianggap bersalah kalau hakim sudah bilang salah DAN putusannya sudah final (tidak bisa diubah lagi). Dituduh polisi saja belum cukup.",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
@@ -303,7 +314,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 8 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kekuasaan-kehakiman-teks-pasal.md",
+          "quote": "(1) Setiap orang yang disangka, ditangkap, ditahan, dituntut, atau dihadapkan di depan pengadilan wajib dianggap tidak bersalah sebelum ada putusan pengadilan yang menyatakan kesalahannya dan telah memperoleh kekuatan hukum tetap. (2) Dalam mempertimbangkan berat ringannya pidana, hakim wajib memperhatikan pula sifat yang baik dan jahat dari terdakwa."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kk-tolak-perkara",
@@ -448,7 +470,7 @@
       "Kitab Undang-Undang Hukum Acara yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 3 ayat (2) UU 48/2009: segala campur tangan dalam urusan peradilan oleh pihak lain di luar kekuasaan kehakiman dilarang, kecuali dalam hal-hal sebagaimana disebut dalam UUD 1945.",
+    "explanation": "Pasal 3 ayat (2) UU 48/2009: segala campur tangan dalam urusan peradilan oleh pihak lain di luar kekuasaan kehakiman dilarang, kecuali dalam hal-hal sebagaimana disebut dalam UUD 1945. Dasar: UU 48/2009 Pasal 3.",
     "simpleExplanation": "Pagar pengadilan hanya boleh dibuka oleh \"kunci\" paling tinggi, yaitu UUD 1945. Pejabat lain tidak boleh ikut-ikutan mengatur putusan.",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
@@ -456,7 +478,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kekuasaan-kehakiman-teks-pasal.md",
+          "quote": "(1) Dalam menjalankan tugas dan fungsinya, hakim dan hakim konstitusi wajib menjaga kemandirian peradilan. (2) Segala campur tangan dalam urusan peradilan oleh pihak lain di luar kekuasaan kehakiman dilarang, kecuali dalam hal-hal sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. (3) Setiap orang yang dengan sengaja melanggar ketentuan sebagaimana dimaksud pada ayat (2) dipidana sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-kasasi-14",

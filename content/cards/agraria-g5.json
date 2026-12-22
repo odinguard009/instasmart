@@ -115,7 +115,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa.md",
+          "quote": "(1) Hanya warga negara Indonesia dapat mempunyai hak milik."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-g5-005",

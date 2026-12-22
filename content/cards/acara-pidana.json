@@ -114,7 +114,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 235 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "f. bukti elektronik; g. pengamatan Hakim;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-pov-cctv",

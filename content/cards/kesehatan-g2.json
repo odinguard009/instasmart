@@ -768,7 +768,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 293 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(1) Setiap tindakan Pelayanan Kesehatan perseorangan yang dilakukan oleh Tenaga Medis dan Tenaga Kesehatan harus mendapat persetujuan. (2) Persetujuan sebagaimana dimaksud pada ayat (1) diberikan setelah Pasien mendapat penjelasan yang memadai."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-027",

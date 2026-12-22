@@ -452,19 +452,30 @@
     "options": [
       "setiap surat edaran",
       "setiap kepmen",
-      "rancangan undang-undang dan rancangan peraturan daerah",
+      "rancangan undang-undang",
       "setiap nota dinas",
       "setiap surat perintah"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 43 ayat (3): RUU dari DPR, Presiden, atau DPD harus disertai Naskah Akademik; Pasal 56 ayat (2): Rancangan Perda Provinsi disertai penjelasan dan/atau Naskah Akademik.",
+    "explanation": "Pasal 43 ayat (3): RUU dari DPR, Presiden, atau DPD harus disertai Naskah Akademik (dikecualikan antara lain RUU APBN). Rancangan Perda cukup disertai penjelasan atau keterangan dan/atau Naskah Akademik (Pasal 56 ayat (2)). Dasar: UU 12/2011 Pasal 43.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
       "reference": "UU 12/2011 Pasal 43 ayat (3) dan Pasal 56 ayat (2) (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 43 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "(1) Rancangan Undang-Undang dapat berasal dari DPR atau Presiden. (2) Rancangan Undang-Undang yang berasal dari DPR sebagaimana dimaksud pada ayat (1) dapat berasal dari DPD. (3) Rancangan Undang-Undang yang berasal dari DPR, Presiden, atau DPD harus disertai Naskah Akademik. (4) Ketentuan sebagaimana dimaksud pada ayat (3) tidak berlaku bagi Rancangan Undang-Undang mengenai: a. Anggaran Pendapatan dan Belanja Negara; b. penetapan Peraturan Pemerintah Pengganti Undang-Undang menjadi Undang-Undang; atau c. pencabutan Undang-Undang atau pencabutan Peraturan Pemerintah Pengganti Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-020",
@@ -660,14 +671,25 @@
       "Berita Acara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 81 huruf a: pengundangan dilakukan dengan menempatkan peraturan dalam Lembaran Negara Republik Indonesia.",
+    "explanation": "Pasal 81 huruf a: pengundangan dilakukan dengan menempatkan peraturan dalam Lembaran Negara Republik Indonesia. Dasar: UU 12/2011 Pasal 81.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
       "reference": "UU 12/2011 Pasal 81 huruf a dan Pasal 82 (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 81 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Agar setiap orang mengetahuinya, Peraturan Perundan g- undangan harus diundangkan dengan menempatkannya dalam: a. Lembaran Negara Republik Indonesia; b. Tambahan Lembaran Negara Republik Indonesia; c. Berita Negara Republik Indonesia; d. Tambahan Berita Negara Republik Indonesia; e. Lembaran Daerah; f. Tambahan Lembaran Daerah; atau g. Berita Daerah."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-028",
@@ -684,14 +706,25 @@
       "dibacakan di sidang"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 87: peraturan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentukan lain.",
+    "explanation": "Pasal 87: peraturan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentukan lain. Dasar: UU 12/2011 Pasal 87.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
       "reference": "UU 12/2011 Pasal 87 (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 87 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Peraturan Perundang-undangan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentukan lain di dalam Perat uran Perundang-undangan yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-029",
@@ -804,14 +837,25 @@
       "mengganti UUD"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 12: materi muatan Peraturan Pemerintah berisi materi untuk menjalankan undang-undang sebagaimana mestinya.",
+    "explanation": "Pasal 12: materi muatan Peraturan Pemerintah berisi materi untuk menjalankan undang-undang sebagaimana mestinya. Dasar: UU 12/2011 Pasal 12.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
       "reference": "UU 12/2011 Pasal 12 (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 12 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan.md",
+          "quote": "Materi muatan Peraturan Pemerintah berisi materi untuk menjalankan Undang-Undang sebagaimana mestinya."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-036",

@@ -38,14 +38,25 @@
       "Pengadilan Militer Utama"
     ],
     "answerIndex": 1,
-    "explanation": "Pengadilan Militer memeriksa tingkat pertama perkara terdakwa berpangkat Kapten ke bawah; Pengadilan Militer Tinggi memeriksa tingkat pertama perkara terdakwa berpangkat Mayor ke atas.",
+    "explanation": "Pengadilan Militer memeriksa tingkat pertama perkara terdakwa berpangkat Kapten ke bawah; Pengadilan Militer Tinggi memeriksa tingkat pertama perkara terdakwa berpangkat Mayor ke atas. Dasar: UU 31/1997 Pasal 41.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 40 dan Pasal 41 ayat (1) huruf a"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 41 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer.md",
+          "quote": "(1) Pengadilan Militer Tinggi pada tingkat pertama: a memeriksa dan memutus perkara pidana yang Terdakwanya adalah: 1) Prajurit atau salah satu Prajuritnya berpangkat Mayor ke atas; 2) mereka sebagaimana dimaksud dalam Pasal 9 angka 1 huruf b dan huruf c yang Terdakwanya atau salah satu Terdakwanya \"termasuk tingkat kepangkatan\" Mayor ke atas; dan 3) mereka yang berdasarkan Pasal 9 angka 1 huruf d harus diadili oleh Pengadilan Militer Tinggi; b memeriksa, memutus, dan menyelesaikan sengketa Tata Usaha Angkatan Bersenjata."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-oditur",

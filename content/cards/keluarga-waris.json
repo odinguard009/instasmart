@@ -55,13 +55,24 @@
       "Pria dan wanita 21 tahun"
     ],
     "answerIndex": 1,
-    "explanation": "UU 16/2019 mengubah Pasal 7 ayat (1): perkawinan hanya diizinkan bila pria dan wanita sudah mencapai umur 19 tahun. Penyimpangan hanya lewat dispensasi pengadilan dengan alasan sangat mendesak dan bukti yang cukup.",
+    "explanation": "UU 16/2019 mengubah Pasal 7 ayat (1): perkawinan hanya diizinkan bila pria dan wanita sudah mencapai umur 19 tahun. Penyimpangan hanya lewat dispensasi pengadilan dengan alasan sangat mendesak dan bukti yang cukup. Dasar: UU 16/2019 Pasal 7.",
     "source": {
       "title": "UU No. 1 Tahun 1974 tentang Perkawinan (jo. UU No. 16 Tahun 2019)",
       "reference": "Pasal 7 ayat (1) dan (2) sebagaimana diubah UU 16/2019"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 16/2019 Pasal 7 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-16-2019-perkawinan-teks-pasal.md",
+          "quote": "Perkawinan hanya diizinkan apabila pria dan wanita sudah mencapai umur 19 (sembilan belas) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-harta-bersama",
@@ -237,13 +248,24 @@
       "Perjanjian antara orang tua dan anak"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 830 KUHPerdata: pewarisan hanya berlangsung karena kematian. Membagi harta saat orang tua masih hidup secara hukum adalah hibah, bukan waris.",
+    "explanation": "Pasal 830 KUHPerdata: pewarisan hanya berlangsung karena kematian. Membagi harta saat orang tua masih hidup secara hukum adalah hibah, bukan waris. Dasar: KUHPerdata Pasal 830.",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
       "reference": "Pasal 830"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 830 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 830 Pewarisan hanya terjadi karena kematian."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-legitime-portie",
@@ -1652,7 +1674,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1023 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuh-perdata.md",
+          "quote": "Barangsiapa memperoleh hak atas suatu warisan dan sekiranya ingin menyelidiki keadaan harta peninggalan itu, agar dapat mempertimbangkan yang terbaik bagi kepentingan mereka, apakah menerima secara murni, ataukah menerima dengan hak istimewa untuk merinci harta peninggalan itu, ataukah menolaknya, mempunyai hak untuk berpikir, dan harus memberikan pernyataan mengenai hal itu pada kepaniteraan Pengadilan Negeri yang dalam daerah hukumnya warisan itu terbuka; pernyataan itu harus didaftarkan dalam daftar yang disediakan untuk itu. Di tempat-tempat yang terpisah oleh laut dari hubungan langsung dengan tempat kedudukan Pengadilan Negeri, pernyataan itu dapat diberikan kepada Kepala Pemerintahan Daerah setempat, yang kemudian membuat catatan mengenai hal itu dan mengirimkannya kepada Pengadilan"
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-bw-1058",
@@ -3072,7 +3105,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 855 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuh-perdata.md",
+          "quote": "Bila seseorang meninggal tanpa meninggalkan keturunan dan suami atau isteri, dan bapak atau ibunya telah meninggal lebih dahulu daripada dia, maka bapaknya atau ibunya yang hidup terlama mendapat separuh dan harta peninggalannya, bila yang mati itu meninggalkan saudara laki-laki atau perempuan hanya satu orang saja; sepertiga, bila saudara laki-laki atau perempuan yang ditinggalkan dua orang; seperempat bagian, bila saudara laki-laki atau perempuan yang ditinggalkan lebih dan dua. Sisanya menjadi bagian saudara laki-laki dan perempuan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-bw3-tanpa-ortu",
@@ -3201,7 +3245,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 852 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuh-perdata.md",
+          "quote": "Dalam hal warisan dan seorang suami atau isteri yang telah meninggal lebih dahulu, suami atau isteri yang ditinggal mati, dalam menerapkan ketentuan-ketentuan bab ini, disamakan dengan seorang anak sah dan orang yang meninggal, dengan pengertian bahwa bila perkawinan suami isteri itu adalah perkawinan kedua atau selanjutnya, dan dari perkawinan yang dulu ada anak- anak atau keturunan-keturunan anak-anak itu, suami atau isteri yang baru tidak boleh mewarisi lebih dan bagian terkecil yang diterima oleh salah seorang dan anak-anak itu, atau oleh semua keturunan penggantinya bila ia meninggal lebih dahulu, dan bagaimanapun juga bagian warisan isteri atau suami itu tidak boleh melebihi seperempat dan harta peninggalan si pewaris. Bila untuk kebahagiaan suami atau isteri dan perkawinan kedua ata"
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-bw3-fideicommis",

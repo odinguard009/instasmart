@@ -421,14 +421,25 @@
       "Sebelum masa jabatan penerimanya berakhir"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 12C UU Tipikor: ketentuan gratifikasi dianggap suap (Pasal 12B) tidak berlaku bila penerima melapor ke KPK paling lambat 30 hari kerja sejak tanggal gratifikasi diterima. Pasal 12B-12C tidak termasuk pasal yang dicabut KUHP Nasional.",
+    "explanation": "Pasal 12C UU Tipikor: ketentuan gratifikasi dianggap suap (Pasal 12B) tidak berlaku bila penerima melapor ke KPK paling lambat 30 hari kerja sejak tanggal gratifikasi diterima. Pasal 12B-12C tidak termasuk pasal yang dicabut KUHP Nasional. Dasar: UU 31/1999 jo. UU 20/2001 Pasal 12C.",
     "source": {
       "title": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi",
       "reference": "UU 31/1999 jo. UU 20/2001 Pasal 12B-12C (naskah Wikisumber)"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": false
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1999 jo. UU 20/2001 Pasal 12C (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1999-tipikor-teks-pasal.md",
+          "quote": "Pasal 12 C (1) Ketentuan sebagaimana dimaksud dalam Pasal 12 B ayat (1) tidak berlaku, jika penerima melaporkan gratifikasi yang diterimanya kepada Komisi Pemberantasan Tindak Pidana Korupsi. (2) Penyampaian laporan sebagaimana dimaksud dalam ayat (1) wajib dilakukan oleh penerima gratifikasi paling lambat 30 (tiga puluh) hari kerja terhitung sejak tanggal gratifikasi tersebut diterima. (3) Komisi Pemberantasan Tindak Pidana Korupsi dalam waktu paling lamb"
+        }
+      ]
+    }
   },
   {
     "id": "twk-gratifikasi-status",

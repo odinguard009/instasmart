@@ -716,7 +716,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 3/2006 Pasal 49 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "Pengadilan agama bertugas dan berwenang memeriksa, memutus, dan menyelesaikan perkara di tingkat pertama antara orang-orang yang beragama Islam di bidang: a. perkawinan; b. waris; c. wasiat; d. hibah; e. wakaf; f. zakat; g. infaq; h. shadaqah; dan i. ekonomi syari'ah."
+        }
+      ]
+    }
   },
   {
     "id": "pa-gen-028",

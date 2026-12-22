@@ -22,8 +22,31 @@ export const MIN_QUOTE_CHARS = 25;
 /** Bagian kata kunci (≥3 huruf) yang harus muncul di kutipan. */
 export const MIN_KEY_OVERLAP = 0.6;
 
+/**
+ * Nama lembaga dan singkatan resminya dipetakan ke satu token. Dicocokkan sebagai frasa utuh, dan yang
+ * panjang lebih dulu, agar DPR, DPD, dan DPRD tidak saling lolos.
+ */
+const ALIASES: readonly [RegExp, string][] = [
+  [/\b(dewan perwakilan rakyat daerah|dprd)\b/g, 'dprd'],
+  [/\b(dewan perwakilan daerah|dpd)\b/g, 'dpd'],
+  [/\b(dewan perwakilan rakyat|dpr)\b/g, 'dpr'],
+  [/\b(majelis permusyawaratan rakyat|mpr)\b/g, 'mpr'],
+  [/\b(badan pemeriksa keuangan|bpk)\b/g, 'bpk'],
+  [/\b(komisi pemilihan umum|kpu)\b/g, 'kpu'],
+  [/\b(mahkamah agung|ma)\b/g, 'mahkamahagung'],
+  [/\b(mahkamah konstitusi|mk)\b/g, 'mahkamahkonstitusi'],
+  [/\b(komisi yudisial|ky)\b/g, 'komisiyudisial'],
+];
+
 function words(text: string): string[] {
-  return normalizeForQuote(text).toLowerCase().match(/[a-z0-9]{3,}/g) ?? [];
+  // Token alias ditambahkan, kata aslinya tetap dihitung.
+  let rest = normalizeForQuote(text).toLowerCase();
+  const out = rest.match(/[a-z0-9]{3,}/g) ?? [];
+  for (const [re, token] of ALIASES) {
+    if (rest.search(re) >= 0) out.push(token);
+    rest = rest.replace(re, ' ');
+  }
+  return out;
 }
 
 export function keyOverlap(key: string, quote: string): number {

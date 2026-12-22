@@ -42,4 +42,14 @@ describe('aturan kualitas kutipan', () => {
   it('keyOverlap: kunci yang kata-katanya ada di kutipan lolos', () => {
     expect(keyOverlap('pengadilan khusus', 'Pengadilan HAM merupakan pengadilan khusus yang berada')).toBe(1);
   });
+
+  it('singkatan lembaga negara disamakan dengan nama lengkapnya', () => {
+    expect(keyOverlap('DPR', 'Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang.')).toBe(1);
+    expect(keyOverlap('MA, DPR, dan Presiden', 'diajukan oleh Mahkamah Agung, Dewan Perwakilan Rakyat, dan Presiden')).toBe(1);
+  });
+
+  it('singkatan tidak cocok dengan lembaga lain yang namanya mirip', () => {
+    expect(keyOverlap('DPR', 'Dewan Perwakilan Daerah dapat mengajukan rancangan undang-undang.')).toBe(0);
+    expect(keyOverlap('DPRD', 'Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang.')).toBe(0);
+  });
 });

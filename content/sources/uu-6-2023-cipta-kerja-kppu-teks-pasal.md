@@ -1,6 +1,6 @@
 # UU 5/1999 jo. UU 6/2023 (teks pasal)
 
-Teks dari Wikisumber (sumber pihak ketiga).
+Teks hasil ekstraksi dari PDF UU 6/2023 (jdih.kemenkeu.go.id).
 
 ## UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2)
 

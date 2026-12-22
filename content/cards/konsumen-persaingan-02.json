@@ -72,7 +72,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2) (terjemahan/teks Wikisumber)",
+      "standard": "UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2) (teks hasil ekstraksi dari PDF jdih.kemenkeu.go.id)",
       "quotes": [
         {
           "sourceFile": "uu-6-2023-cipta-kerja-kppu-teks-pasal.md",
@@ -297,10 +297,10 @@
       "Hanya perjanjian tertulis bermeterai"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1 angka 7: perbuatan satu atau lebih pelaku usaha untuk mengikatkan diri terhadap pelaku usaha lain dengan nama apa pun, baik tertulis maupun tidak tertulis. Kesepakatan lisan pun bisa menjadi perjanjian yang dilarang. Dasar: UU 5/1999 Pasal 1 huruf g.",
+    "explanation": "Pasal 1 angka 7: perbuatan satu atau lebih pelaku usaha untuk mengikatkan diri terhadap pelaku usaha lain dengan nama apa pun, baik tertulis maupun tidak tertulis. Kesepakatan lisan pun bisa menjadi perjanjian yang dilarang. Dasar: UU 5/1999 Pasal 1 angka 7.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
-      "reference": "UU 5/1999 Pasal 1 huruf g",
+      "reference": "UU 5/1999 Pasal 1 angka 7",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
     "needsVerification": false,
@@ -309,7 +309,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "UU 5/1999 Pasal 1 huruf g (terjemahan/teks Wikisumber)",
+      "standard": "UU 5/1999 Pasal 1 angka 7 (terjemahan/teks Wikisumber)",
       "quotes": [
         {
           "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
@@ -691,30 +691,19 @@
     "options": [
       "Pasal 19 huruf c",
       "Pasal 6",
-      "Pasal 15",
+      "Pasal 15 ayat (2)",
       "Pasal 15 ayat (1)"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 15 ayat (2) (perjanjian tertutup, sering disebut tying). Ayat (1) mengatur syarat hanya memasok atau tidak memasok kepada pihak atau tempat tertentu. Dasar: UU 5/1999 Pasal 15 ayat (2).",
+    "explanation": "Pasal 15 ayat (2) (perjanjian tertutup, sering disebut tying). Ayat (1) mengatur syarat hanya memasok atau tidak memasok kepada pihak atau tempat tertentu.",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
       "reference": "UU 5/1999 Pasal 15 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-5-tahun-1999"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "UU 5/1999 Pasal 15 ayat (2) (terjemahan/teks Wikisumber)",
-      "quotes": [
-        {
-          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
-          "quote": "Pasal 15 (1) Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain yang memuat persyaratan bahwa pihak yang menerima barang dan atau jasa hanya akan memasok atau tidak memasok kembali barang dan atau jasa tersebut kepada pihak tertentu dan atau pada tempat tertentu. (2) Pelaku usaha dilarang membuat perjanjian dengan pihak lain yang memuat persyaratan bahwa pihak yang menerima barang dan atau jasa tertentu harus bersedia membeli barang dan atau jasa lain dari pelaku usaha pemasok."
-        }
-      ]
-    }
+    "createdAt": "2026-11-12"
   },
   {
     "id": "konsumen-persaingan-uu5-luar-negeri",

@@ -344,21 +344,21 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Jika diversi gagal, perkara anak dilanjutkan ke…",
+    "question": "Jika proses Diversi tidak menghasilkan kesepakatan, maka…",
     "options": [
       "tetangga",
-      "pemeriksaan pengadilan",
+      "proses peradilan pidana Anak dilanjutkan",
       "kepala desa menurut ketentuan lain",
       "pengasingan",
       "RT"
     ],
     "answerIndex": 1,
-    "explanation": "Diversi gagal. Dasar: UU 11/2012 Pasal 13.",
+    "explanation": "Pasal 13 huruf a UU 11/2012: proses peradilan pidana Anak dilanjutkan bila Diversi tidak menghasilkan kesepakatan.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
       "reference": "UU 11/2012 Pasal 13"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

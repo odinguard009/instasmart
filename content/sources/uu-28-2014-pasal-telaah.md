@@ -18,3 +18,7 @@
 ## UU 28/2014 Pasal 87
 
 > (1) membuat perjanjian dengan Lembaga Manajemen Kolektif yang berisi kewajiban untuk membayar Royalti atas Hak Cipta dan Hak Terkait yang digunakan. Tidak dianggap sebagai pelanggaran Undang-Undang ini, pemanfaatan Ciptaan dan/atau produk Hak Terkait secara komersial oleh pengguna sepanjang pengguna telah melakukan dan memenuhi kewajiban sesuai perjanjian dengan Lembaga Manajemen Kolektif.
+
+## UU 28/2014 Pasal 87 jo Putusan MK 28/PUU-XXIII/2025 (paragraf utuh)
+
+> Pengguna sebagaimana dimaksud pada ayat (1) membuat perjanjian dengan Lembaga Manajemen Kolektif yang berisi kewajiban untuk membayar Royalti atas Hak Cipta dan Hak Terkait yang digunakan. Tidak dianggap sebagai pelanggaran Undang-Undang ini, pemanfaatan Ciptaan dan/atau produk Hak Terkait secara komersial oleh pengguna sepanjang pengguna telah melakukan dan memenuhi kewajiban sesuai perjanjian dengan Lembaga Manajemen Kolektif.

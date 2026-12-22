@@ -97,3 +97,5 @@
 
 > (2) Hakim wajib tidak memihak, baik di dalam maupun di luar pengadilan, dan tetap menjaga serta menumbuhkan kepercayaan masyarakat pencari keadilan. (3) Hakim wajib menghindari hal-hal yang dapat mengakibatkan pencabutan haknya untuk mengadili perkara yang bersangkutan. (4) Hakim dilarang memberikan kesan bahwa salah satu pihak yang tengah berperkara atau kuasanya termasuk penutut dan saksi berada dalam posisi yang istimewa untuk mempengaruhi hakim yang bersangkutan.
 
+
+> Rendah hati bermakna kesadaran akan keterbatasan kemampuan diri, jauh dari kesempurnaan dan terhindar dari setiap bentuk keangkuhan. Rendah hati akan mendorong terbentuknya sikap realistis, mau membuka diri untuk terus belajar, menghargai pendapat orang lain, menumbuh kembangkan sikap tenggang rasa, serta mewujudkan kesederhanaan, penuh rasa syukur dan ikhlas di dalam mengemban tugas.

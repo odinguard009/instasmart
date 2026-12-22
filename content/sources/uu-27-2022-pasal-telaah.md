@@ -23,3 +23,11 @@
 ## UU 27/2022 Pasal 57
 
 > (1) berupa: peringatan tertulis; penghentian sementara kegiatan pemrosesan Data Pribadi; penghapusan atau pemusnahan Data Pribadi; dan/atau denda administratif. Sanksi administratif berupa denda administratif sebagaimana dimaksud pada ayat
+
+## UU 27/2022 Pasal 20 (paragraf utuh)
+
+> Dasar pemrosesan Data Pribadi sebagaimana dimaksud pada ayat (1) meliputi: persetujuan yang sah secara eksplisit dari Subjek Data Pribadi untuk 1 (satu) atau beberapa tujuan tertentu yang telah disampaikan oleh Pengendali Data Pribadi kepada Subjek Data Pribadi; pemenuhan kewajiban perjanjian dalam hal Subjek Data Pribadi merupakan salah satu pihak atau untuk memenuhi permintaan Subjek Data Pribadi pada saat akan melakukan perjanjian;
+
+## UU 27/2022 Pasal 57 ayat (2) (paragraf utuh)
+
+> Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa: peringatan tertulis; penghentian sementara kegiatan pemrosesan Data Pribadi; penghapusan atau pemusnahan Data Pribadi; dan/atau denda administratif.

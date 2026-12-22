@@ -63,3 +63,7 @@
 ## UU 20/2023 Pasal 21
 
 > (2) huruf a dapat berupa: a. gaji; atau b. upah.
+
+## UU 20/2023 Pasal 21 ayat (3) (paragraf utuh)
+
+> (3) Penghasilan sebagaimana dimaksud pada ayat (2) huruf a dapat berupa: a. gaji; atau b. upah.

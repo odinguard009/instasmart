@@ -677,9 +677,20 @@
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
       "reference": "UU 7/2017 Pasal 348 dan 349"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 349 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pasal-telaah.md",
+          "quote": "(1) Pemilik kartu tanda penduduk elektronik yang tidak terdaftar pada daftar pemilih tetap dan daftar pemilih tambahan serta. Penduduk yang telatr memiliki hat( pilih sebagaimana dimaksud dalam Pasal 348 ayat (1) hurLf c dan huruf d diberlakr:kan ketentuan sebagai berilnrt: a. memilih di TPS yang ada di nrkr:n tetangga/rukun warga sesuai dengan alamat yang tertera di karfu tanda penduduk elektronik; b. mendaftarkan diri terlebih dahulu pada KppS setempat; dan c. dilakr:kan 1 (satu) jam sebelum pemungutan suara di TPS setempat selesai."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-023",

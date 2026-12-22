@@ -141,14 +141,24 @@
       "Perselisihan hak dan perselisihan pemutusan hubungan kerja"
     ],
     "answerIndex": 2,
-    "explanation": "Arbitrase dan konsiliasi tidak untuk perselisihan hak. Mediasi dapat menangani keempat jenis perselisihan.",
+    "explanation": "UU 2/2004 Pasal 29: Penyelesaian perselisihan hubungan industrial melalui arbitrase meliputi perselisihan kepentingan dan perselisihan antar serikat pekerja/serikat buruh hanya dalam satu perusahaan.",
     "source": {
       "title": "UU No. 2 Tahun 2004 tentang Penyelesaian Perselisihan Hubungan Industrial",
-      "reference": "Pasal 1 angka 13-15"
+      "reference": "UU 2/2004 Pasal 29"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 2/2004 Pasal 29",
+      "quotes": [
+        {
+          "sourceFile": "uu-2-2004-pphi.md",
+          "quote": "Penyelesaian perselisihan hubungan industrial melalui arbitrase meliputi perselisihan kepentingan dan perselisihan antar serikat pekerja/serikat buruh hanya dalam satu perusahaan."
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-upaya-hukum-phi",

@@ -36,14 +36,24 @@
       "Bursa Efek"
     ],
     "answerIndex": 0,
-    "explanation": "LPS menjamin simpanan nasabah sesuai UU 24/2004.",
+    "explanation": "UU 10/1998 Pasal 37B: (2) Untuk menjamin simpanan masyarakat pada bank sebagaimana dimaksud dalam ayat (1) dibentuk Lembaga Penjamin Simpanan. (3) Lembaga Penjamin Simpanan sebagaimana dimaksud dalam ayat (2) berbentuk badan hukum Indonesia. (4) Ketentuan mengenai penjaminan dana masyarakat dan Lembaga Penjamin Simpanan, diatur lebih lanjut dengan Peraturan Pemerintah.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "reference": "UU 10/1998 Pasal 37B"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 10/1998 Pasal 37B",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "(2) Untuk menjamin simpanan masyarakat pada bank sebagaimana dimaksud dalam ayat (1) dibentuk Lembaga Penjamin Simpanan. (3) Lembaga Penjamin Simpanan sebagaimana dimaksud dalam ayat (2) berbentuk badan hukum Indonesia. (4) Ketentuan mengenai penjaminan dana masyarakat dan Lembaga Penjamin Simpanan, diatur lebih lanjut dengan Peraturan Pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "bank-gen-003",

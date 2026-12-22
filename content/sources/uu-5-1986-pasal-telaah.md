@@ -47,3 +47,7 @@
 ## UU 5/1986 Pasal 53
 
 > (1) Seseorang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada Pengadilan yang berwenang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah
+
+## UU 5/1986 Pasal 56
+
+> (1) Gugatan harus memuat : a.nama, kewarganegaraan, tempat tinggal, dan pekerjaan penggugat, atau kuasanya; b.nama, jabatan, dan tempat kedudukan tergugat; c.dasar gugatan dan hal yang diminta untuk diputuskan oleh Pengadilan.

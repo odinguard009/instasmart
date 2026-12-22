@@ -193,14 +193,24 @@
       "hanya putusan lama"
     ],
     "answerIndex": 1,
-    "explanation": "Syarat gugatan TUN serupa gugatan perdata: identitas, dasar, tuntutan.",
+    "explanation": "UU 5/1986 Pasal 56: (1) Gugatan harus memuat : a.nama, kewarganegaraan, tempat tinggal, dan pekerjaan penggugat, atau kuasanya; b.nama, jabatan, dan tempat kedudukan tergugat; c.dasar gugatan dan hal yang diminta untuk diputuskan oleh Pengadilan.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1986 Pasal 56"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 56",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-pasal-telaah.md",
+          "quote": "(1) Gugatan harus memuat : a.nama, kewarganegaraan, tempat tinggal, dan pekerjaan penggugat, atau kuasanya; b.nama, jabatan, dan tempat kedudukan tergugat; c.dasar gugatan dan hal yang diminta untuk diputuskan oleh Pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-090",

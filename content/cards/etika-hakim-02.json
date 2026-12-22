@@ -75,7 +75,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 50 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-pasal-tambahan.md",
+          "quote": "Pasal 50 (1) Putusan pengadilan selain harus memuat alasan dan dasar putusan, juga memuat pasal tertentu dari peraturan perundang-undangan yang bersangkutan atau sumber hukum tak tertulis yang dijadikan dasar untuk mengadili."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-nemo-judex",

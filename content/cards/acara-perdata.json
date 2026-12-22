@@ -97,7 +97,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 46 dan Pasal 47",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-1985-pasal-tambahan.md",
+          "quote": "(1) Permohonan kasasi dalam perkara perdata disampaikan secara tertulis atau lisan melalui Panitera Pengadilan Tingkat Pertama yang telah memutus perkaranya, dalam tenggang waktu 14 (empat belas) hari sesudah putusan atau penetapan Pengadilan yang dimaksudkan diberitahukan kepada pemohon."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-tenggang-pk",
@@ -120,7 +131,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 69",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-1985-pasal-tambahan.md",
+          "quote": "Tenggang waktu pengajuan permohonan peninjauan kembali yang didasarkan atas alasan sebagaimana dimaksudkan dalam Pasal 67 adalah 180 (seratus delapan puluh) hari untuk: a."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-verstek-entered-chat",

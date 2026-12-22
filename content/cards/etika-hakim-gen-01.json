@@ -743,14 +743,25 @@
       "alasan adalah bagian dari putusan"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 25 UU 48/2009: putusan wajib memuat alasan.",
+    "explanation": "Pasal 50 ayat (1) UU 48/2009: putusan pengadilan harus memuat alasan dan dasar putusan.",
     "source": {
       "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 48/2009 Pasal 50 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 48/2009 Pasal 50 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-pasal-tambahan.md",
+          "quote": "Pasal 50 (1) Putusan pengadilan selain harus memuat alasan dan dasar putusan, juga memuat pasal tertentu dari peraturan perundang-undangan yang bersangkutan atau sumber hukum tak tertulis yang dijadikan dasar untuk mengadili. (2) Tiap putusan pengadilan harus ditandatangani oleh ketua serta hakim yang memutus dan panitera yang ikut serta bersidang."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-033",

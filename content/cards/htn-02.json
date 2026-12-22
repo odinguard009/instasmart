@@ -240,9 +240,20 @@
       "title": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan (sebagaimana diubah)",
       "reference": "Pasal 15 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 15 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pasal-tambahan.md",
+          "quote": "Pasal 15 (1) Materi muatan mengenai ketentuan pidana hanya dapat dimuat dalam: a. Undang-Undang; b. Peraturan Daerah Provinsi; atau c. Peraturan Daerah Kabupaten/Kota. (2) Ketentuan pidana sebagaimana dimaksud pada ayat (1) huruf b dan huruf c berupa ancaman pidana kurungan paling lama 6 (enam) bulan atau pidana denda paling banyak Rp50.000.000,00 (lima puluh juta rupiah)."
+        }
+      ]
+    }
   },
   {
     "id": "htn-mpr-wewenang",

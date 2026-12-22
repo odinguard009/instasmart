@@ -67,9 +67,20 @@
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
       "reference": "UU 12/2011 Pasal 2 (Pancasila sumber segala sumber hukum negara)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 12/2011 Pasal 2 (Pancasila sumber segala sumber hukum negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pasal-tambahan.md",
+          "quote": "Pasal 2 Pancasila merupakan sumber segala sumber hukum negara."
+        }
+      ]
+    }
   },
   {
     "id": "twk5-hari-sumpah",

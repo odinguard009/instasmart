@@ -19,3 +19,39 @@
 ## Pasal 52
 
 > (2) Hak anak adalah hak asasi manusia dan untuk kepentingannya hak anak itu diakui dan dilindungi oleh hukum bahkan sejak dalam kandungan.
+
+## Pasal 1 angka 1
+
+> Hak Asasi Manusia adalah seperangkat hak yang melekat pada hakikat dan keberadaan manusia sebagai mahkluk Tuhan Yang Maha Esa
+
+## Pasal 1 angka 6
+
+> Pelanggaran hak asasi manusia adalah setiap perbuatan seseorang atau kelompok orang termasuk aparat negara baik disengaja maupun tidak disengaja atau kelalaian
+
+## Pasal 4
+
+> Hak untuk hidup, hak untuk tidak disiksa, hak kebebasan pribadi, pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak
+
+## Pasal 6 ayat (2)
+
+> Identitas budaya masyarakat hukum adat, termasuk hak atas tanah ulayat dilindungi
+
+## Pasal 76 ayat (1)
+
+> Untuk mencapai tujuannya, Komnas HAM melaksanakan fungsi pengkajian, penelitian, penyuluhan, pemantauan, dan mediasi tantang hak asasi manusia.
+
+## Pasal 76 ayat (3)
+
+> Komnas HAM berkedudukan di ibukota negara Republik Indonesia.
+
+## Pasal 76 ayat (4)
+
+> Perwakilan Komnas HAM dapat didirikan di daerah.
+
+## Pasal 83 ayat (1)
+
+> Anggota Komnas HAM berjumlah 35 (tiga puluh lima) orang yang dipilih oleh Dewan Perwakilan Rakyat
+
+## Pasal 90 ayat (1)
+
+> Setiap orang dan atau sekelompok orang yang memiliki alasan kuat bahwa hak asasinya telah dilanggar dapat mengajukan laporan dan pengaduan lisan atau tertulis pada Komnas HAM.

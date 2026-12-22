@@ -1,7 +1,7 @@
 # UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan (kutipan pilihan)
 
 > Diambil pada 12 November 2026 dari naskah di DataHukum (situs agregator, bukan naskah resmi): https://www.datahukum.com/peraturan/UU_27_Tahun_2026.html
-> Menurut halaman itu: disahkan dan diundangkan 28 Oktober 2026, LN Tahun 2026 Nomor 179, TLN Nomor 7222, mencabut UU 13/2003. Teks dikutip apa adanya; butir huruf ditampilkan tanpa hurufnya karena hurufnya tidak ikut di salinan. Untuk Pasal 1 hanya beberapa definisi yang dikutip (nomor angkanya tidak ikut di salinan). Ancaman pidana tidak dikutip. Semua kartu dari sumber ini needsVerification sampai dicocokkan dengan naskah resmi (JDIH/Setneg).
+> Menurut halaman itu: disahkan dan diundangkan 28 Oktober 2026, LN Tahun 2026 Nomor 179, TLN Nomor 7222, mencabut UU 13/2003. Teks dikutip apa adanya; butir huruf ditampilkan tanpa hurufnya karena hurufnya tidak ikut di salinan. Untuk Pasal 1 hanya beberapa definisi yang dikutip (nomor angkanya tidak ikut di salinan). Ancaman pidana tidak dikutip. Dicocokkan 22 Desember 2026 dengan teks JDIH Kemnaker (https://jdih.kemnaker.go.id/peraturan/baca_digital/3126): 53 dari 55 blok kutipan cocok (deretan 5 kata, ambang 90%); blok Pasal 313 (daftar pencabutan) tidak cocok dan blok "Tambahan" tidak diuji. Teks resmi di laman itu tidak memuat nomor pasal, sehingga NOMOR PASAL masih mengikuti DataHukum dan belum dicocokkan dengan naskah resmi.
 
 ## Pasal 1 (sebagian)
 

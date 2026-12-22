@@ -86,14 +86,25 @@
       "pejabat negara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 87 ayat (1) huruf a: PKWT hanya untuk pekerjaan yang sekali selesai atau yang sementara sifatnya.",
+    "explanation": "Pasal 87 ayat (1) huruf a: PKWT hanya untuk pekerjaan yang sekali selesai atau yang sementara sifatnya. Dasar: UU 27/2026 Pasal 87.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI, UU 6/2023 (Cipta Kerja))",
       "reference": "UU 27/2026 Pasal 87 ayat (1) huruf a (berlaku 28 Oktober 2026)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2026 Pasal 87 (isi cocok dengan teks JDIH Kemnaker; nomor pasal menurut DataHukum)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2026-pelindungan-ketenagakerjaan.md",
+          "quote": "pekerjaan yang sekali selesai atau yang sementara sifatnya;"
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g2-005",

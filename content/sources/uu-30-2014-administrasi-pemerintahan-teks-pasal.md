@@ -125,3 +125,57 @@
 ## UU 30/2014 Pasal 78
 
 > Keputusan dapat diajukan banding dalam waktu paling lama 10 (sepuluh) hari kerja sejak keputusan upaya keberatan diterima. Banding sebagaimana dimaksud pada ayat (1) diajukan secara tertulis kepada Atasan Pejabat yang menetapkan Keputusan. (3) Dalam . . . Dalam hal banding sebagaimana dimaksud pada ayat (1) dikabulkan, Badan dan/atau Pejabat Pemerintahan wajib menetapkan Keputusan sesuai dengan permohonan banding. Badan dan/atau Pejabat Pemerintahan menyelesaikan banding paling lama 10 (sepuluh) hari kerja.
+
+> Catatan: kutipan Penjelasan Pasal 10 ayat (1) diambil dari salinan pihak ketiga (regulasiair.com/teks/uu-30-2014/), bukan naskah resmi.
+
+## UU 30/2014 Pasal 52 ayat (2)
+
+> Pasal 52 Syarat sahnya Keputusan meliputi: ditetapkan oleh pejabat yang berwenang; dibuat sesuai prosedur; dan substansi yang sesuai dengan objek Keputusan. Sahnya Keputusan sebagaimana dimaksud pada ayat (1) didasarkan pada ketentuan peraturan perundang-undangan dan AUPB.
+
+## UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf a
+
+> Yang dimaksud dengan “asas kepastian hukum” adalah asas dalam negara hukum yang mengutamakan landasan ketentuan peraturan perundang-undangan, kepatutan, keajegan, dan keadilan dalam setiap kebijakan penyelenggaraan pemerintahan.
+
+## UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf d
+
+> Yang dimaksud dengan “asas kecermatan” adalah asas yang mengandung arti bahwa suatu Keputusan dan/atau Tindakan harus didasarkan pada informasi dan dokumen yang lengkap untuk mendukung legalitas penetapan dan/atau pelaksanaan Keputusan dan/atau Tindakan sehingga Keputusan dan/atau Tindakan yang bersangkutan dipersiapkan dengan cermat sebelum Keputusan dan/atau Tindakan tersebut ditetapkan dan/atau dilakukan.
+
+## UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf e
+
+> Yang dimaksud dengan “asas tidak menyalahgunakan kewenangan” adalah asas yang mewajibkan setiap Badan dan/atau Pejabat Pemerintahan tidak menggunakan kewenangannya untuk kepentingan pribadi atau kepentingan yang lain dan tidak sesuai dengan tujuan pemberian kewenangan tersebut, tidak melampaui, tidak menyalahgunakan, dan/atau tidak mencampuradukkan kewenangan.
+
+## UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf f
+
+> Yang dimaksud dengan “asas keterbukaan” adalah asas yang melayani masyarakat untuk mendapatkan akses dan memperoleh informasi yang benar, jujur, dan tidak diskriminatif dalam penyelenggaraan pemerintahan dengan tetap memperhatikan perlindungan atas hak asasi pribadi, golongan, dan rahasia negara.
+
+## UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf g
+
+> Yang dimaksud dengan “asas kepentingan umum” adalah asas yang mendahulukan kesejahteraan dan kemanfaatan umum dengan cara yang aspiratif, akomodatif, selektif, dan tidak diskriminatif.
+
+## UU 30/2014 Pasal 87 huruf a
+
+> Keputusan Tata Usaha Negara sebagaimana dimaksud dalam Undang-Undang Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara sebagaimana telah diubah dengan Undang-Undang Nomor 9 Tahun 2004 dan Undang-Undang Nomor 51 Tahun 2009 harus dimaknai sebagai: penetapan tertulis yang juga mencakup tindakan faktual;
+
+## UU 30/2014 Pasal 70 ayat (1)
+
+> Pasal 70 Keputusan dan/atau Tindakan tidak sah apabila: dibuat oleh Badan dan/atau Pejabat Pemerintahan yang tidak berwenang; dibuat oleh Badan dan/atau Pejabat Pemerintahan yang melampaui kewenangannya; dan/atau dibuat oleh Badan dan/atau Pejabat Pemerintahan yang bertindak sewenang-wenang.
+
+## UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf h
+
+> Yang dimaksud dengan “asas pelayanan yang baik” adalah asas yang memberikan pelayanan yang tepat waktu, prosedur dan biaya yang jelas, sesuai dengan standar pelayanan, dan ketentuan peraturan perundang-undangan.
+
+## UU 30/2014 Pasal 75 ayat (2)
+
+> Pasal 75 Warga Masyarakat yang dirugikan terhadap Keputusan dan/atau Tindakan dapat mengajukan Upaya Administratif kepada Pejabat Pemerintahan atau Atasan Pejabat yang menetapkan dan/atau melakukan Keputusan dan/atau Tindakan. Upaya Administratif sebagaimana dimaksud pada ayat (1) terdiri atas: keberatan; dan banding.
+
+## UU 30/2014 Pasal 10 ayat (1)
+
+> Pasal 10 AUPB yang dimaksud dalam Undang-Undang ini meliputi asas: kepastian hukum; kemanfaatan; ketidakberpihakan; kecermatan; tidak menyalahgunakan kewenangan; keterbukaan; kepentingan umum; dan pelayanan yang baik.
+
+## UU 30/2014 Pasal 22 ayat (2)
+
+> Pasal 22 Diskresi hanya dapat dilakukan oleh Pejabat Pemerintahan yang berwenang. Setiap penggunaan Diskresi Pejabat Pemerintahan bertujuan untuk: melancarkan penyelenggaraan pemerintahan; mengisi kekosongan hukum; memberikan kepastian hukum; dan mengatasi stagnasi pemerintahan dalam keadaan tertentu guna kemanfaatan dan kepentingan umum.
+
+## UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4)
+
+> (4) Apabila dalam batas waktu sebagaimana dimaksud pada ayat (2), Badan dan/ atau Pejabat Pemerintahan tidak menetapkan dan/ atau melakukan Keputusan dan/atau Tindakan, permohonan dianggap dikabulkan secara hukum.

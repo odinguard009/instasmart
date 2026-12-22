@@ -49,3 +49,7 @@
 ## UU 9/2004 perubahan Pasal 53 ayat (1)
 
 > (1) Orang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada pengadilan yang berwenang yang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah, dengan atau tanpa disertai tuntutan ganti
+
+## UU 5/1986 jo. UU 9/2004 Pasal 2 huruf b
+
+> Pasal 2 Tidak termasuk dalam pengertian Keputusan Tata Usaha Negara menurut Undang-Undang ini: a. Keputusan Tata Usaha Negara yang merupakan perbuatan hukum perdata; b. Keputusan Tata Usaha Negara yang merupakan pengaturan yang bersifat umum;

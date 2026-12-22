@@ -38,10 +38,10 @@
       "selalu KTUN"
     ],
     "answerIndex": 2,
-    "explanation": "Peraturan umum (regeling) bukan objek KTUN; pengujiannya melalui mekanisme lain.",
+    "explanation": "Peraturan umum (regeling) bukan objek KTUN; pengujiannya melalui mekanisme lain. Dasar: UU 5/1986 jo. UU 9/2004 Pasal 2 huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1986 jo. UU 9/2004 Pasal 2 huruf b"
     },
     "needsVerification": true,
     "status": "draft",
@@ -227,17 +227,28 @@
       "anggapan ditolak otomatis",
       "keputusan yang selalu dibatalkan",
       "keputusan MA",
-      "anggapan dikabulkan jika badan TUN tidak menjawab permohonan dalam batas waktu"
+      "permohonan dianggap dikabulkan secara hukum jika badan/pejabat tidak menetapkan keputusan dalam batas waktu"
     ],
     "answerIndex": 4,
-    "explanation": "Fiktif positif: diam badan TUN dianggap mengabulkan (UU 30/2014).",
+    "explanation": "Fiktif positif: diam badan TUN dianggap mengabulkan (UU 30/2014). Dasar: UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "(4) Apabila dalam batas waktu sebagaimana dimaksud pada ayat (2), Badan dan/ atau Pejabat Pemerintahan tidak menetapkan dan/ atau melakukan Keputusan dan/atau Tindakan, permohonan dianggap dikabulkan secara hukum."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-012",
@@ -398,10 +409,10 @@
       "UU 30/2014 tentang Administrasi Pemerintahan"
     ],
     "answerIndex": 4,
-    "explanation": "UU 30/2014 mengatur keberatan dan banding administratif.",
+    "explanation": "UU 30/2014 mengatur keberatan dan banding administratif. Dasar: UU 30/2014 Pasal 75 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Pasal 75 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -516,10 +527,10 @@
       "UU 5/1986 Pasal 1"
     ],
     "answerIndex": 1,
-    "explanation": "AUPB diatur dalam UU 30/2014 (Pasal 10 mengatur asas).",
+    "explanation": "AUPB diatur dalam UU 30/2014 (Pasal 10 mengatur asas). Dasar: UU 30/2014 Pasal 10 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Pasal 10 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -535,19 +546,30 @@
     "options": [
       "warga tidak perlu dokumen",
       "pemerintah boleh berubah-ubah",
-      "pemerintah menjamin kepastian dan konsistensi keputusan",
+      "mengutamakan landasan peraturan perundang-undangan, kepatutan, keajegan, dan keadilan dalam kebijakan pemerintahan",
       "pejabat bebas menunda",
       "keputusan tidak perlu alasan"
     ],
     "answerIndex": 2,
-    "explanation": "Asas kepastian hukum: konsistensi dan jaminan hukum.",
+    "explanation": "Asas kepastian hukum: konsistensi dan jaminan hukum. Dasar: UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “asas kepastian hukum” adalah asas dalam negara hukum yang mengutamakan landasan ketentuan peraturan perundang-undangan, kepatutan, keajegan, dan keadilan dalam setiap kebijakan penyelenggaraan pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-024",
@@ -558,20 +580,31 @@
     "question": "Asas kecermatan dalam AUPB berarti…",
     "options": [
       "keputusan berdasarkan kehendak pribadi",
-      "keputusan didasarkan informasi dan dokumen lengkap serta teliti",
+      "keputusan didasarkan pada informasi dan dokumen yang lengkap",
       "keputusan tanpa tanda tangan",
       "keputusan tanpa alasan",
       "keputusan diambil cepat tanpa data"
     ],
     "answerIndex": 1,
-    "explanation": "Asas kecermatan: informasi lengkap dan teliti.",
+    "explanation": "Asas kecermatan: informasi lengkap dan teliti. Dasar: UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf d"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf d (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “asas kecermatan” adalah asas yang mengandung arti bahwa suatu Keputusan dan/atau Tindakan harus didasarkan pada informasi dan dokumen yang lengkap untuk mendukung legalitas penetapan dan/atau pelaksanaan Keputusan dan/atau Tindakan sehingga Keputusan dan/atau Tindakan yang bersangkutan dipersiapkan dengan cermat sebelum Keputusan dan/atau Tindakan tersebut ditetapkan dan/atau dilakukan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-025",
@@ -584,18 +617,29 @@
       "pejabat boleh bertindak sesuka hati",
       "pejabat boleh memakai wewenang untuk keuntungan pribadi",
       "wewenang tidak perlu diatur",
-      "pejabat tidak menggunakan wewenang untuk tujuan lain dari yang diberikan UU",
+      "tidak menggunakan kewenangan yang tidak sesuai dengan tujuan pemberian kewenangan tersebut",
       "wewenang dapat dialihkan tanpa dasar"
     ],
     "answerIndex": 3,
-    "explanation": "Larangan detournement de pouvoir (penyalahgunaan wewenang).",
+    "explanation": "Larangan detournement de pouvoir (penyalahgunaan wewenang). Dasar: UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf e.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf e"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf e (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “asas tidak menyalahgunakan kewenangan” adalah asas yang mewajibkan setiap Badan dan/atau Pejabat Pemerintahan tidak menggunakan kewenangannya untuk kepentingan pribadi atau kepentingan yang lain dan tidak sesuai dengan tujuan pemberian kewenangan tersebut, tidak melampaui, tidak menyalahgunakan, dan/atau tidak mencampuradukkan kewenangan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-026",
@@ -606,20 +650,31 @@
     "question": "Asas keterbukaan dalam AUPB berarti…",
     "options": [
       "semua keputusan rahasia",
-      "informasi keputusan dapat diakses publik sesuai UU",
+      "masyarakat mendapatkan akses dan memperoleh informasi yang benar dalam penyelenggaraan pemerintahan",
       "keputusan hanya diketahui pejabat",
       "keputusan tidak boleh dibaca",
       "informasi hanya untuk DPR"
     ],
     "answerIndex": 1,
-    "explanation": "Asas keterbukaan: akses informasi sesuai UU.",
+    "explanation": "Asas keterbukaan: akses informasi sesuai UU. Dasar: UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf f.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf f"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf f (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “asas keterbukaan” adalah asas yang melayani masyarakat untuk mendapatkan akses dan memperoleh informasi yang benar, jujur, dan tidak diskriminatif dalam penyelenggaraan pemerintahan dengan tetap memperhatikan perlindungan atas hak asasi pribadi, golongan, dan rahasia negara."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-027",
@@ -665,7 +720,7 @@
     "question": "Wewenang atribusi diberikan oleh…",
     "options": [
       "pejabat lain melalui surat tugas",
-      "undang-undang atau UUD",
+      "Undang-Undang atau Undang-Undang Dasar",
       "pengacara",
       "pejabat atasan melalui surat",
       "pengadilan"
@@ -719,14 +774,25 @@
       "tanggung jawab tetap pada pemberi mandat"
     ],
     "answerIndex": 4,
-    "explanation": "Mandat: pelaksanaan oleh bawahan; tanggung jawab tetap pada pemberi mandat.",
+    "explanation": "Mandat: pelaksanaan oleh bawahan; tanggung jawab tetap pada pemberi mandat. Dasar: UU 30/2014 Pasal 14.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Pasal 14"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 14 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Badan dan/atau Pejabat Pemerintahan yang memperoleh Wewenang melalui Mandat tanggung jawab Kewenangan tetap pada pemberi Mandat."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-031",
@@ -740,17 +806,28 @@
       "untuk menyalahgunakan wewenang",
       "pejabat ingin untung",
       "bertentangan dengan UU",
-      "untuk mengatasi stagnasi, mengisi kekosongan hukum, atau menghadapi keadaan mendesak"
+      "untuk mengisi kekosongan hukum atau mengatasi stagnasi pemerintahan demi kemanfaatan dan kepentingan umum"
     ],
     "answerIndex": 4,
-    "explanation": "Diskresi (Pasal 22-23 UU 30/2014): untuk kepentingan umum dan sesuai batasan.",
+    "explanation": "Diskresi (Pasal 22-23 UU 30/2014): untuk kepentingan umum dan sesuai batasan. Dasar: UU 30/2014 Pasal 22 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Pasal 22 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 22 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pasal 22 Diskresi hanya dapat dilakukan oleh Pejabat Pemerintahan yang berwenang. Setiap penggunaan Diskresi Pejabat Pemerintahan bertujuan untuk: melancarkan penyelenggaraan pemerintahan; mengisi kekosongan hukum; memberikan kepastian hukum; dan mengatasi stagnasi pemerintahan dalam keadaan tertentu guna kemanfaatan dan kepentingan umum."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-032",
@@ -763,7 +840,7 @@
       "dilakukan demi kepentingan pribadi",
       "dilakukan tanpa alasan",
       "dilakukan tanpa dokumen",
-      "sesuai tujuan, tidak bertentangan dengan peraturan, dan berdasarkan alasan objektif",
+      "sesuai tujuan, tidak bertentangan dengan peraturan, dan berdasarkan alasan yang objektif",
       "dilakukan oleh warga"
     ],
     "answerIndex": 3,
@@ -811,18 +888,29 @@
       "memuat rincian lengkap",
       "diumumkan di media",
       "ditandatangani pejabat yang berwenang",
-      "dikeluarkan oleh pejabat yang tidak berwenang",
+      "dibuat oleh pejabat yang tidak berwenang",
       "dikeluarkan sesuai prosedur"
     ],
     "answerIndex": 3,
-    "explanation": "Cacat wewenang: pejabat tidak berwenang (sarana penilaian UU 30/2014).",
+    "explanation": "Cacat wewenang: pejabat tidak berwenang (sarana penilaian UU 30/2014). Dasar: UU 30/2014 Pasal 70 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Pasal 70 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 70 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pasal 70 Keputusan dan/atau Tindakan tidak sah apabila: dibuat oleh Badan dan/atau Pejabat Pemerintahan yang tidak berwenang; dibuat oleh Badan dan/atau Pejabat Pemerintahan yang melampaui kewenangannya; dan/atau dibuat oleh Badan dan/atau Pejabat Pemerintahan yang bertindak sewenang-wenang."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-035",
@@ -1399,17 +1487,28 @@
       "keputusan tanpa tujuan",
       "keputusan rahasia",
       "keputusan untuk kepentingan pengusaha tertentu",
-      "keputusan mengutamakan kesejahteraan dan kepentingan masyarakat luas"
+      "mendahulukan kesejahteraan dan kemanfaatan umum"
     ],
     "answerIndex": 4,
-    "explanation": "Asas kepentingan umum.",
+    "explanation": "Asas kepentingan umum. Dasar: UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf g.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf g"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf g (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “asas kepentingan umum” adalah asas yang mendahulukan kesejahteraan dan kemanfaatan umum dengan cara yang aspiratif, akomodatif, selektif, dan tidak diskriminatif."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-059",
@@ -1419,21 +1518,32 @@
     "account": "ktun.final",
     "question": "Asas pelayanan yang baik berarti…",
     "options": [
-      "pemerintah memberikan layanan cepat, tepat, dan transparan",
+      "memberikan pelayanan yang tepat waktu, prosedur dan biaya yang jelas, sesuai dengan standar pelayanan",
       "layanan dikenai biaya tanpa dasar",
       "warga harus menunggu tanpa batas",
       "pelayanan hanya untuk pejabat",
       "layanan tidak perlu dipantau"
     ],
     "answerIndex": 0,
-    "explanation": "Asas pelayanan publik yang baik.",
+    "explanation": "Asas pelayanan publik yang baik. Dasar: UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf h.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf h"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Penjelasan Pasal 10 ayat (1) huruf h (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “asas pelayanan yang baik” adalah asas yang memberikan pelayanan yang tepat waktu, prosedur dan biaya yang jelas, sesuai dengan standar pelayanan, dan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-060",

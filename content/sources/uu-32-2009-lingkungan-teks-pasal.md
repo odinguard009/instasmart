@@ -313,3 +313,7 @@
 ## UU 32/2009 jo. UU 6/2023 Pasal 82 ayat (2)
 
 > (2) Pemerintah Pusat berwenang atau dapat menunjuk pihak ketiga untuk melakukan pemulihan Lingkungan Hidup akibat Pencemaran Lingkungan Hidup dan/ atau Perusakan Lingkungan Hidup yang dilakukan oleh penanggung jawab usaha dan/atau kegiatan atas beban biaya penanggung
+
+## UU 32/2009 jo. UU 6/2023 Pasal 20 ayat (3)
+
+> (3) Setiap Orang diperbolehkan untuk membuang Limbah ke media Lingkungan Hidup dengan persyaratan: a. memenuhi Baku Mutu Lingkungan Hidup; dan b. mendapat persetujuan dari

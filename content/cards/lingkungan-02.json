@@ -878,7 +878,7 @@
     "account": "bumi.hijau",
     "question": "Menurut Pasal 10, RPPLH provinsi diatur dengan…",
     "options": [
-      "Perda provinsi",
+      "Peraturan daerah provinsi",
       "Peraturan menteri",
       "Peraturan pemerintah pusat",
       "Keputusan gubernur"
@@ -890,9 +890,20 @@
       "reference": "UU 32/2009 Pasal 10 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_32_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 10 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(3) RPPLH diatur dengan: a. peraturan pemerintah untuk RPPLH nasional; b. peraturan daerah provinsi untuk RPPLH provinsi; dan c. peraturan daerah kabupaten/kota untuk RPPLH kabupaten/kota."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-pa-rpplh-rpjp",
@@ -988,7 +999,7 @@
       "Dilakukan pada malam hari",
       "Mendapat izin kepala desa",
       "Membayar retribusi daerah sesuai volume limbah yang dibuang",
-      "Memenuhi baku mutu dan mendapat persetujuan pemerintah"
+      "memenuhi Baku Mutu Lingkungan Hidup dan mendapat persetujuan"
     ],
     "answerIndex": 3,
     "explanation": "Pasal 20 ayat (3) versi terbaru. Dasar: UU 32/2009 jo. UU 6/2023 Pasal 20 ayat (3).",
@@ -997,9 +1008,20 @@
       "reference": "UU 32/2009 jo. UU 6/2023 Pasal 20 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_32_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 jo. UU 6/2023 Pasal 20 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(3) Setiap Orang diperbolehkan untuk membuang Limbah ke media Lingkungan Hidup dengan persyaratan: a. memenuhi Baku Mutu Lingkungan Hidup; dan b. mendapat persetujuan dari"
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-pa-baku-mutu-jenis",
@@ -1430,7 +1452,7 @@
     "question": "B3 yang sudah kedaluwarsa menurut Pasal 59 ayat (2)…",
     "options": [
       "Boleh dijual dengan label khusus",
-      "Dikelola mengikuti aturan limbah B3",
+      "pengelolaannya mengikuti ketentuan Pengelolaan Limbah B3",
       "Boleh dibuang ke tempat sampah biasa setelah dikemas ulang",
       "Wajib dikembalikan ke negara asal"
     ],
@@ -1441,9 +1463,20 @@
       "reference": "UU 32/2009 jo. UU 6/2023 Pasal 59 ayat (2)",
       "url": "https://www.datahukum.com/peraturan/UU_32_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 jo. UU 6/2023 Pasal 59 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(2) Dalam hal B3 sebagaimana dimaksud dalam Pasal 58 ayat (1) telah kedaluwarsa, pengelolaannya mengikuti ketentuan Pengelolaan Limbah B3."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-pa-dumping",

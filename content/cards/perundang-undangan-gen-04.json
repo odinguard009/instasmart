@@ -86,13 +86,24 @@
       "RUU batal otomatis"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 20 ayat (5) UUD 1945.",
+    "explanation": "Pasal 20 ayat (5) UUD 1945. Dasar: UU 12/2011 Pasal 73 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011 Pasal 73 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 73 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "(2) Dalam hal Rancangan Undang-Undang sebagaimana dimaksud pada ayat (1) tidak ditandatangani oleh Presiden dalam waktu paling lama 30 (tiga puluh) hari terhitung sejak Rancangan Undang-Undang tersebut disetujui bersama, Rancangan Undang-Undang tersebut sah menjadi Undang-Undang dan wajib diundangkan."
+        }
+      ]
+    }
   }
 ]

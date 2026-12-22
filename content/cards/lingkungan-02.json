@@ -472,7 +472,7 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Menurut Pasal 93 UU 32/2009, setiap orang dapat menggugat keputusan TUN bila pejabat menerbitkan izin lingkungan untuk usaha wajib amdal yang…",
+    "question": "Sebelum diubah UU Cipta Kerja, menurut Pasal 93 UU 32/2009, setiap orang dapat menggugat keputusan TUN bila pejabat menerbitkan izin lingkungan untuk usaha wajib amdal yang…",
     "options": [
       "Belum membayar pajak daerah",
       "Dimiliki oleh perusahaan asing",
@@ -480,15 +480,26 @@
       "Tidak dilengkapi dokumen amdal"
     ],
     "answerIndex": 3,
-    "explanation": "Tata caranya mengikuti hukum acara peradilan TUN. Catatan: istilah \"izin lingkungan\" diganti \"persetujuan lingkungan\" oleh UU Cipta Kerja; sumber ini mencatat Pasal 93 dalam rumusan 2009, belum dicek apakah pasal ini diubah atau dihapus.",
+    "explanation": "Tata caranya mengikuti hukum acara peradilan TUN. Catatan: istilah \"izin lingkungan\" diganti \"persetujuan lingkungan\" oleh UU Cipta Kerja; sumber ini mencatat Pasal 93 dalam rumusan 2009, belum dicek apakah pasal ini diubah atau dihapus. Dasar: UU 32/2009 Pasal 93 ayat (1), sebelum dihapus UU 6/2023.",
     "source": {
       "title": "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup",
-      "reference": "Pasal 93",
+      "reference": "UU 32/2009 Pasal 93 ayat (1), sebelum dihapus UU 6/2023",
       "url": "https://www.datahukum.com/peraturan/UU_32_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 93 ayat (1), sebelum dihapus UU 6/2023 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Setiap orang dapat mengajukan gugatan terhadap keputusan tata usaha negara apabila: a. badan atau pejabat tata usaha negara menerbitkan izin lingkungan kepada usaha dan/atau kegiatan yang wajib amdal tetapi tidak dilengkapi dengan dokumen amdal"
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-ag-asas-keadilan",

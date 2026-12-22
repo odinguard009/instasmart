@@ -125,3 +125,15 @@
 ## UU 32/2009 Pasal 97
 
 > Tindak pidana dalam undang-undang ini merupakan kejahatan.
+
+## UU 32/2009 Pasal 93 ayat (1), sebelum dihapus UU 6/2023
+
+> (1) Setiap orang dapat mengajukan gugatan terhadap keputusan tata usaha negara apabila: a. badan atau pejabat tata usaha negara menerbitkan izin lingkungan kepada usaha dan/atau kegiatan yang wajib amdal tetapi tidak dilengkapi dengan dokumen amdal
+
+## UU 32/2009 Pasal 40 ayat (1), sebelum dihapus UU 6/2023
+
+> (1) Izin lingkungan merupakan persyaratan untuk memperoleh izin usaha dan/atau kegiatan.
+
+## UU 32/2009 Pasal 29 ayat (1), sebelum dihapus UU 6/2023
+
+> (1) Dokumen amdal dinilai oleh Komisi Penilai Amdal yang dibentuk oleh Menteri, gubernur, atau bupati/walikota sesuai dengan kewenangannya.

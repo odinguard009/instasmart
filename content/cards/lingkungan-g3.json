@@ -221,7 +221,7 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Izin lingkungan diberikan sebagai syarat untuk…",
+    "question": "Sebelum diubah UU Cipta Kerja, izin lingkungan diberikan sebagai syarat untuk…",
     "options": [
       "menikah",
       "naik haji",
@@ -230,14 +230,25 @@
       "membuka rekening"
     ],
     "answerIndex": 3,
-    "explanation": "Izin lingkungan syarat izin usaha (Pasal 36).",
+    "explanation": "Izin lingkungan syarat izin usaha (Pasal 36). Dasar: UU 32/2009 Pasal 40 ayat (1), sebelum dihapus UU 6/2023.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 40 ayat (1), sebelum dihapus UU 6/2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 40 ayat (1), sebelum dihapus UU 6/2023 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Izin lingkungan merupakan persyaratan untuk memperoleh izin usaha dan/atau kegiatan."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-011",
@@ -245,7 +256,7 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Dokumen Amdal dinilai oleh…",
+    "question": "Sebelum diubah UU Cipta Kerja, dokumen Amdal dinilai oleh…",
     "options": [
       "jaksa penuntut",
       "komisi penilai Amdal",
@@ -254,14 +265,25 @@
       "kepala desa saja"
     ],
     "answerIndex": 1,
-    "explanation": "Komisi penilai Amdal.",
+    "explanation": "Komisi penilai Amdal. Dasar: UU 32/2009 Pasal 29 ayat (1), sebelum dihapus UU 6/2023.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 29 ayat (1), sebelum dihapus UU 6/2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 29 ayat (1), sebelum dihapus UU 6/2023 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Dokumen amdal dinilai oleh Komisi Penilai Amdal yang dibentuk oleh Menteri, gubernur, atau bupati/walikota sesuai dengan kewenangannya."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-012",

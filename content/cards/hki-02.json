@@ -1262,7 +1262,7 @@
       "Otomatis menjadi pemilik bersama merek itu",
       "Dilarang memakai nama generik itu sama sekali",
       "Wajib meminta izin pemilik merek lama selamanya",
-      "Boleh memohon merek itu plus kata pembeda"
+      "Boleh mengajukan merek dengan nama generik itu ditambah kata lain dan unsur pembeda"
     ],
     "answerIndex": 3,
     "explanation": "Syaratnya: ada tambahan kata lain sepanjang ada unsur pembeda. Dasar: UU 20/2016 Pasal 22.",
@@ -1271,9 +1271,20 @@
       "reference": "UU 20/2016 Pasal 22",
       "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2016.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 22 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "Pasal 22 Terhadap Merek terdaftar yang kemudian menjadi nama generik, setiap Orang dapat mengajukan Permohonan Merek dengar menggunakan nama generik dimaksud dengan tambahan kata lain sepanjang ada unsur pembeda. Bagian Kedua"
+        }
+      ]
+    }
   },
   {
     "id": "hki-pm-perpanjangan",

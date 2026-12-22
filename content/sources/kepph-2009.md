@@ -68,3 +68,32 @@
 > 2. Pelanggaran terhadap Pedoman ini dapat diberikan sanksi. Dalam menentukan sanksi yang layak dijatuhkan, harus dipertimbangkan faktor-faktor yang berkaitan dengan pelanggaran, yaitu latar belakang, tingkat keseriusan, dan akibat dari pelanggaran tersebut terhadap lembaga peradilan ataupun pihak lain.  
 > 3. Hakim yang diduga telah melakukan pelanggaran terhadap peraturan ini diperiksa oleh Mahkamah Agung RI dan / atau Komisi Yudisial RI.  
 > 5. Hakim yang diusulkan untuk dikenakan sanksi pemberhentian sementara dan pemberhentian oleh Mahkamah Agung RI atau Komisi Yudisial RI diberi kesempatan untuk membela diri di Majelis Kehormatan Hakim.
+
+## Tambahan 22 Desember 2026 (PDF yang sama: definisi prinsip dan butir penerapan)
+
+> Oleh karenanya, seseorang yang melaksanakan tugas atau profesi di bidang peradilan yang memikul tanggung jawab menegakkan hukum yang adil dan benar harus selalu berlaku adil dengan tidak membeda-bedakan orang.
+
+> Adil bermakna menempatkan sesuatu pada tempatnya dan memberikan yang menjadi haknya, yang didasarkan pada suatu prinsip bahwa semua orang sama kedudukannya di depan hukum. Dengan demikian, tuntutan yang paling mendasar dari keadilan adalah memberikan perlakuan dan memberi kesempatan yang sama (equality and fairness) terhadap setiap orang.
+
+> Mandiri bermakna mampu bertindak sendiri tanpa bantuan pihak lain, bebas dari campur tangan siapapun dan bebas dari pengaruh apapun.
+
+> (1) Hakim harus menjalankan fungsi peradilan secara mandiri dan bebas dari pengaruh, tekanan, ancaman atau bujukan, baik yang bersifat langsung maupun tidak langsung dari pihak manapun.
+
+> Arif dan bijaksana bermakna mampu bertindak sesuai dengan norma-norma yang hidup dalam masyarakat baik norma-norma hukum, norma-norma keagamaan, kebiasan-kebiasan maupun kesusilaan dengan memperhatikan situasi dan kondisi pada saat itu, serta mampu memperhitungkan akibat dari tindakannya.
+
+> (2) Hakim, dalam hubungan pribadinya dengan anggota profesi hukum lain yang secara teratur beracara di pengadilan, wajib menghindari situasi yang dapat menimbulkan kecurigaan atau sikap keberpihakan.
+
+> Prinsip menjunjung tinggi harga diri, khususnya Hakim, akan mendorong dan membentuk pribadi yang kuat dan tangguh, sehingga terbentuk pribadi yang senantiasa menjaga kehormatan dan martabat sebagai aparatur Peradilan.
+
+> Hakim harus menjaga kewibawaan serta martabat lembaga Peradilan dan profesi baik di dalam maupun di luar pengadilan.
+
+> Rendah hati akan mendorong terbentuknya sikap realistis, mau membuka diri untuk terus belajar, menghargai pendapat orang lain, menumbuh kembangkan sikap tenggang rasa, serta mewujudkan kesederhanaan, penuh rasa syukur dan ikhlas di dalam mengemban tugas.
+
+> Rendah hati bermakna kesadaran akan keterbatasan kemampuan diri, jauh dari kesempurnaan dan terhindar dari setiap bentuk keangkuhan.
+
+> Profesional bermakna suatu sikap moral yang dilandasi oleh tekad untuk melaksanakan pekerjaan yang dipilihnya dengan kesungguhan, yang didukung oleh keahlian atas dasar pengetahuan, keterampilan dan wawasan luas.
+
+> 5.1.2. Hakim tidak boleh mengadili suatu perkara apabila memiliki konflik kepentingan, baik karena hubungan pribadi dan kekeluargaan, atau hubungan-hubungan lain yang beralasan (reasonable) patut diduga mengandung konflik kepentingan.
+
+> (2) Hakim wajib tidak memihak, baik di dalam maupun di luar pengadilan, dan tetap menjaga serta menumbuhkan kepercayaan masyarakat pencari keadilan. (3) Hakim wajib menghindari hal-hal yang dapat mengakibatkan pencabutan haknya untuk mengadili perkara yang bersangkutan. (4) Hakim dilarang memberikan kesan bahwa salah satu pihak yang tengah berperkara atau kuasanya termasuk penutut dan saksi berada dalam posisi yang istimewa untuk mempengaruhi hakim yang bersangkutan.
+

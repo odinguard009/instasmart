@@ -1363,15 +1363,26 @@
       "Tidak mendapatkan imbalan secara langsung"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1 angka 1 UU KUP: digunakan untuk keperluan negara bagi sebesar-besarnya kemakmuran rakyat. Kontraprestasi langsung adalah ciri retribusi, bukan pajak.",
+    "explanation": "Pajak bersifat memaksa dan tanpa imbalan secara langsung. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 1 angka 1.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 1 angka 1",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 1",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 1 (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "Pajak adalah kontribusi wajib kepada negara yang terutang oleh orang pribadi atau badan yang bersifat memaksa berdasarkan Undang-Undang, dengan tidak mendapatkan imbalan secara langsung dan digunakan untuk keperluan negara bagi sebesar-besarnya kemakmuran rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-wp",
@@ -1387,15 +1398,26 @@
       "Hanya pengusaha kena pajak"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1 angka 2: orang pribadi atau badan, meliputi pembayar pajak, pemotong pajak, dan pemungut pajak, yang punya hak dan kewajiban perpajakan.",
+    "explanation": "Wajib Pajak meliputi pembayar, pemotong, dan pemungut pajak. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 1 angka 2.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 1 angka 2",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 2",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 2 (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "2. Wajib Pajak adalah orang pribadi atau badan, meliputi pembayar pajak, pemotong pajak, dan pemungut pajak,"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-badan",
@@ -1411,15 +1433,26 @@
       "Yayasan dan organisasi massa"
     ],
     "answerIndex": 3,
-    "explanation": "Badan meliputi PT, CV, BUMN/BUMD, firma, kongsi, koperasi, dana pensiun, persekutuan, perkumpulan, yayasan, ormas, orsospol, kontrak investasi kolektif, bentuk usaha tetap, baik yang melakukan usaha maupun tidak.",
+    "explanation": "Badan mencakup antara lain yayasan dan organisasi massa. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 1 angka 3.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 1 angka 3",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 3",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 3 (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "3. Badan adalah sekumpulan orang dan/atau modal yang merupakan kesatuan baik yang melakukan usaha maupun yang tidak melakukan usaha yang meliputi perseroan terbatas, perseroan komanditer, perseroan lainnya, badan usaha milik negara atau badan usaha milik daerah dengan nama dan dalam bentuk apa pun, firma, kongsi, koperasi, dana pensiun, persekutuan, perkumpulan, yayasan, organisasi massa, organisasi sosial politik, atau organisasi lainnya, lembaga dan bentuk badan lainnya termasuk kontrak investasi kolektif dan bentuk usaha tetap."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-tahun-pajak",
@@ -1435,15 +1468,26 @@
       "Periode anggaran negara yang ditetapkan DPR"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1 UU KUP. Masa Pajak adalah jangka waktu dasar untuk menghitung, menyetor, dan melaporkan pajak dalam jangka waktu tertentu.",
+    "explanation": "Tahun Pajak 1 tahun kalender, kecuali tahun buku tidak sama dengan tahun kalender. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 1 angka 8.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 1",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 8",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 8 (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "8. Tahun Pajak adalah jangka waktu 1 (satu) tahun kalender kecuali bila Wajib Pajak menggunakan tahun buku yang tidak sama dengan tahun kalender. 9"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-skp",
@@ -1456,18 +1500,29 @@
       "STP, SSP, dan SPT Tahunan",
       "SPT Masa dan SPT Tahunan PPh",
       "NPWP dan pengukuhan PKP",
-      "SKPKB, SKPKBT, SKPN, SKPLB"
+      "Surat Ketetapan Pajak Kurang Bayar, Kurang Bayar Tambahan, Nihil, atau Lebih Bayar"
     ],
     "answerIndex": 3,
-    "explanation": "SKP Kurang Bayar, Kurang Bayar Tambahan, Nihil, dan Lebih Bayar. STP (Surat Tagihan Pajak) adalah surat tagihan, bukan surat ketetapan.",
+    "explanation": "SKP meliputi SKPKB, SKPKBT, SKPN, dan SKPLB. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 1 angka 15.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 1",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 15",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 15 (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "15. Surat ketetapan pajak adalah surat ketetapan yang meliputi Surat Ketetapan Pajak Kurang Bayar, Surat Ketetapan Pajak Kurang Bayar Tambahan, Surat Ketetapan Pajak Nihil, atau Surat Ketetapan Pajak Lebih Bayar."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-skpn",
@@ -1483,15 +1538,26 @@
       "Kelebihan bayar dikembalikan seluruhnya"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1 UU KUP. Kalau kredit pajak lebih besar dari pajak terutang, yang terbit SKPLB.",
+    "explanation": "SKPN: pokok pajak sama besar dengan kredit pajak, atau pajak tidak terutang dan tidak ada kredit. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 1 angka 18.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 1",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 18",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 1 angka 18 (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "18. Surat Ketetapan Pajak Nihil adalah surat ketetapan pajak yang menentukan jumlah pokok pajak sama besarnya dengan jumlah kredit pajak atau pajak tidak terutang dan tidak ada kredit pajak."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-npwp-nik",
@@ -1555,15 +1621,26 @@
       "Paling lama 6 bulan setelah akhir Tahun Pajak"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 3 ayat (3): SPT Masa 20 hari setelah akhir Masa Pajak; SPT Tahunan orang pribadi 3 bulan; SPT Tahunan badan 4 bulan.",
+    "explanation": "SPT Tahunan PPh orang pribadi paling lama 3 bulan setelah akhir Tahun Pajak. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf b.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 3 ayat (3)",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf b",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf b (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "(3) Batas waktu penyampaian Surat Pemberitahuan adalah: a. untuk Surat Pemberitahuan Masa, paling lama 20 (dua puluh) hari setelah akhir Masa Pajak; b. untuk Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak orang pribadi, paling lama 3 (tiga) bulan setelah akhir Tahun Pajak; atau c. untuk Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak badan, paling lama 4 (empat) bulan setelah akhir Tahun Pajak. (3a)"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-spt-badan",
@@ -1579,15 +1656,26 @@
       "Paling lama 12 bulan setelah akhir Tahun Pajak"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 3 ayat (3) UU KUP.",
+    "explanation": "SPT Tahunan PPh badan paling lama 4 bulan setelah akhir Tahun Pajak. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf c.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 3 ayat (3)",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf c",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf c (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "(3) Batas waktu penyampaian Surat Pemberitahuan adalah: a. untuk Surat Pemberitahuan Masa, paling lama 20 (dua puluh) hari setelah akhir Masa Pajak; b. untuk Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak orang pribadi, paling lama 3 (tiga) bulan setelah akhir Tahun Pajak; atau c. untuk Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak badan, paling lama 4 (empat) bulan setelah akhir Tahun Pajak. (3a)"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-spt-masa",
@@ -1603,15 +1691,26 @@
       "Bersamaan dengan SPT Tahunan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 3 ayat (3) UU KUP.",
+    "explanation": "SPT Masa paling lama 20 hari setelah akhir Masa Pajak. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf a.",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 3 ayat (3)",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf a",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (3) huruf a (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "(3) Batas waktu penyampaian Surat Pemberitahuan adalah: a. untuk Surat Pemberitahuan Masa, paling lama 20 (dua puluh) hari setelah akhir Masa Pajak; b. untuk Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak orang pribadi, paling lama 3 (tiga) bulan setelah akhir Tahun Pajak; atau c. untuk Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak badan, paling lama 4 (empat) bulan setelah akhir Tahun Pajak. (3a)"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-spt-bahasa",
@@ -1627,15 +1726,26 @@
       "Mata uang apa pun sesuai transaksi"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 3 ayat (1). Ayat (1a): WP yang mendapat izin Menteri Keuangan membukukan dalam bahasa asing dan mata uang selain Rupiah tetap menyampaikan SPT dalam bahasa Indonesia dengan mata uang yang diizinkan.",
+    "explanation": "SPT diisi benar, lengkap, jelas dalam bahasa Indonesia, huruf Latin, angka Arab, Rupiah. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (1).",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 3 ayat (1)",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 3 ayat (1) (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "Setiap Wajib Pajak wajib mengisi Surat Pemberitahuan dengan benar, lengkap, dan jelas, dalam bahasa Indonesia dengan menggunakan huruf Latin, angka Arab, satuan mata uang Rupiah,"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-self",
@@ -1651,15 +1761,26 @@
       "Hanya bila ditagih juru sita"
     ],
     "answerIndex": 2,
-    "explanation": "Inilah wujud self assessment dalam UU KUP. Jika DJP punya bukti SPT tidak benar, DJP menetapkan jumlah pajak terutang (ayat (3)).",
+    "explanation": "Pajak dibayar tanpa menunggu surat ketetapan pajak. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 12 ayat (1).",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 12",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 12 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 12 ayat (1) (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "Setiap Wajib Pajak wajib membayar pajak yang terutang sesuai dengan ketentuan peraturan perundang-undangan perpajakan, dengan tidak menggantungkan pada adanya surat ketetapan pajak."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-jatuh-tempo",
@@ -1747,15 +1868,26 @@
       "Pengadilan Pajak"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 25 ayat (1): keberatan hanya kepada Direktur Jenderal Pajak. Banding atas keputusan keberatan baru ke Pengadilan Pajak (Pasal 27).",
+    "explanation": "Keberatan hanya diajukan kepada Direktur Jenderal Pajak. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 25 ayat (1).",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 25 ayat (1)",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 25 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 25 ayat (1) (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "Wajib Pajak dapat mengajukan keberatan hanya kepada Direktur Jenderal Pajak atas suatu: a. Surat Ketetapan Pajak Kurang Bayar;"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-keberatan-3",
@@ -1771,15 +1903,26 @@
       "14 hari kerja sejak SKP diterima oleh Wajib Pajak"
     ],
     "answerIndex": 2,
-    "explanation": "Kecuali WP dapat menunjukkan jangka waktu itu tidak dapat dipenuhi karena keadaan di luar kekuasaannya.",
+    "explanation": "Keberatan diajukan paling lama 3 bulan sejak SKP dikirim atau sejak pemotongan/pemungutan. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 25 ayat (3).",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 25 ayat (3)",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 25 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 25 ayat (3) (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "Keberatan harus diajukan dalam jangka waktu 3 (tiga) bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan atau pemungutan pajak sebagaimana dimaksud pada ayat (1)"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-keberatan-12",
@@ -1795,15 +1938,26 @@
       "Keberatan dianggap ditolak"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 26 ayat (1) dan (5) UU KUP. Keputusan keberatan juga bisa menambah jumlah pajak yang harus dibayar (ayat (3)).",
+    "explanation": "Bila dalam 12 bulan DJP tidak memberi keputusan, keberatan dianggap dikabulkan. Dasar: UU 6/1983 jo. UU 28/2007 Pasal 26 ayat (5).",
     "source": {
       "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 26",
+      "reference": "UU 6/1983 jo. UU 28/2007 Pasal 26 ayat (5)",
       "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 jo. UU 28/2007 Pasal 26 ayat (5) (teks Wikisource)",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-teks-pasal-28-2007.md",
+          "quote": "(5) Apabila jangka waktu sebagaimana dimaksud pada ayat (1) telah terlampaui dan Direktur Jenderal Pajak tidak memberi suatu keputusan, keberatan yang diajukan tersebut dianggap dikabulkan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-banding",

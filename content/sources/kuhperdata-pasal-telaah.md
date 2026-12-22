@@ -18,3 +18,11 @@
 ## KUHPerdata Pasal 1912
 
 > Pasal 1912 Orang yang belum genap lima belas tahun, orang yang berada di bawah pengampuan karena dungu, gila atau mata gelap, atau orang yang atas perintah Hakim telah dimasukkan dalam tahanan selama perkara diperiksa Pengadilan tidak dapat diterima sebagai saksi. Hakim boleh mendengar anak yang belum dewasa atau orang yang berada di bawah pengampuan yang kadang-kadang dapat berpikir saat itu tanpa suatu penyumpahan, tetapi keterangan mereka hanya dapat dianggap sebagai penjelasan. Juga Hakim tidak boleh mempercayai apa yang menurut orang tak cakap itu telah didengarnya, dilihatnya, dihadirinya dan dialaminya, biarpun itu semua disertai keterangan tentang bagaimana ia mengetahuinya; Hakim hanya boleh menggunakannya untuk mengetahui dan mendapatkan petunjuk-petunjuk ke a
+
+## KUHPerdata Pasal 574
+
+> Pasal 574 Pemilik barang berhak menuntut siapa pun juga yang menguasai barang itu, supaya mengembalikannya dalam keadaan sebagaimana adanya.
+
+## KUHPerdata Pasal 1927
+
+> Pasal 1927 Suatu pengakuan lisan yang diberikan di luar sidang pengadilan tidak dapat digunakan untuk pembuktian, kecuali dalam hal pembuktian dengan saksi-saksi diizinkan.

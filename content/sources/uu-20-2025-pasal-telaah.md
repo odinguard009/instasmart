@@ -14,3 +14,15 @@
 ## UU 20/2025 Pasal 172
 
 > (2) diadili oleh pengadilan dalam lingkungan peradilan militer, tindak pidana tersebut diadili oleh majelis hakim yang terdiri atas minimal 3 (tiga) orang Hakim dengan komposisi 2 (dua) Hakim peradilan militer yang salah satu diantaranya menjadi ketua majelis dan 1 (satu) Hakim peradilan umum. l2l Dalam hal pengadilan dalam lingkungan peradilan umum yang Mengadili tindak pidana sebagaimana dimaksud dalam Pasal L7O ayat (1), majelis Hakim terdiri atas Hakim ketua dari lingkungan peradilan umum dan Hakim anggota masing-masing ditetapkan dari peradilan umum dan peradilan militer secara berimbang.
+
+## UU 20/2025 Pasal 142
+
+> Pasal 142 Tersangka atau Terdakwa berhak: a. segera menjalankan pemeriksaan; b. memilih, menghubungi, dan mendapat pendampingan Advokat dalam setiap pemeriksaan;
+
+## UU 20/2025 Pasal 95
+
+> Selain surat tugas sebagaimana dimaksud pada ayat (1), Penyidik harus memberikan surat perintah Penangkapan kepada Tersangka yang berisi:
+
+## UU 20/2025 Pasal 231
+
+> (3) Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum dengan ketentuan bahwa Terdakwa atau Advokatnya selalu mendapat giliran terakhir.

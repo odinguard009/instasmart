@@ -51,3 +51,7 @@
 ## UU 5/1986 Pasal 56
 
 > (1) Gugatan harus memuat : a.nama, kewarganegaraan, tempat tinggal, dan pekerjaan penggugat, atau kuasanya; b.nama, jabatan, dan tempat kedudukan tergugat; c.dasar gugatan dan hal yang diminta untuk diputuskan oleh Pengadilan.
+
+## UU 5/1986 Pasal 71
+
+> (1) Dalam hal penggugat atau kuasanya tidak hadir di persidangan pada hari pertama dan pada hari yang ditentukan dalam panggilan yang kedua tanpa alasan yang dapat dipertanggungjawabkan, meskipun setiap kali dipanggil dengan patut, gugatan dinyatakan gugur dan penggugat harus membayar biaya perkara.

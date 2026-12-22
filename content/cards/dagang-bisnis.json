@@ -247,7 +247,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 8 ayat (5)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-pasal-telaah.md",
+          "quote": "(5) Putusan Pengadilan atas permohonan pernyataan pailit harus diucapkan paling lambat 60 (enam puluh) hari setelah tanggal permohonan pernyataan pailit didaftarkan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pkpu-maksimal",

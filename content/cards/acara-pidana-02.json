@@ -117,23 +117,34 @@
     "topicId": "acara-pidana",
     "subTopicId": "praperadilan-upaya-paksa",
     "account": "saksi.cicak",
-    "question": "Menurut ulasan MARINews atas Pasal 164 KUHAP baru, putusan praperadilan pada asasnya…",
+    "question": "Menurut Pasal 164 KUHAP baru, putusan praperadilan…",
     "options": [
       "Selalu bisa dibanding ke PT",
-      "Tidak bisa dibanding, dengan satu pengecualian",
+      "Tidak dapat dimintakan banding, kecuali terhadap putusan Praperadilan yang menetapkan tidak sahnya penghentian Penyidikan atau Penuntutan",
       "Bisa diajukan kasasi langsung ke Mahkamah Agung",
       "Bisa dimohonkan PK sekali"
     ],
     "answerIndex": 1,
-    "explanation": "Putusan praperadilan tidak dapat dibanding, kecuali putusan yang menetapkan tidak sahnya penghentian penyidikan atau penuntutan: untuk itu dapat dimintakan putusan akhir ke pengadilan tinggi.",
+    "explanation": "Putusan praperadilan tidak dapat dibanding, kecuali putusan yang menetapkan tidak sahnya penghentian penyidikan atau penuntutan: untuk itu dapat dimintakan putusan akhir ke pengadilan tinggi. Dasar: UU 20/2025 Pasal 164.",
     "source": {
-      "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel ulasan",
-      "reference": "Pasal 164 (menurut artikel MARINews)",
-      "url": "https://marinews.mahkamahagung.go.id/artikel/perluasan-objek-praperadilan-pasca-kuhap-baru-0Kp"
+      "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
+      "reference": "UU 20/2025 (KUHAP) Pasal 164",
+      "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2025.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 164 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Pasal 164 (1) Putusan Praperadilan terhadap permohonan sebagaimana dimaksud dalam Pasal 16O sampai dengan Pasal 162 tidak dapat dimintakan banding. (21 Ketentuan sebagaimana dimaksud pada ayat (1) dikecualikan terhadap putusan Praperadilan yang menetapkan tidak sahnya penghentian Penyidikan atau Penuntutan sehingga dapat dimintakan putusan akhir ke pengadilan tinggi dalam daerah hukum yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-letak-praperadilan",
@@ -720,7 +731,7 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Terdakwa mengaku bersalah di sidang (mekanisme Pasal 205 KUHAP baru) dan perkara beralih ke acara singkat. Menurut SEMA 1/2026, pidana penjara yang dijatuhkan paling lama…",
+    "question": "Terdakwa mengaku bersalah di sidang dan perkara diperiksa dengan acara singkat. Menurut Pasal 257 ayat (5) KUHAP baru, pidana penjara yang dijatuhkan paling lama…",
     "options": [
       "3 tahun",
       "5 tahun",
@@ -728,15 +739,26 @@
       "2/3 dari ancaman maksimum"
     ],
     "answerIndex": 0,
-    "explanation": "SEMA (dikutip Hukumonline): \"Penjatuhan pidana harus memenuhi ketentuan Pasal 257 ayat (5) KUHAP paling lama 3 tahun penjara.\" Batas 2/3 ancaman maksimum adalah skema lain (Pasal 234).",
+    "explanation": "SEMA (dikutip Hukumonline): \"Penjatuhan pidana harus memenuhi ketentuan Pasal 257 ayat (5) KUHAP paling lama 3 tahun penjara.\" Batas 2/3 ancaman maksimum adalah skema lain (Pasal 234). Dasar: UU 20/2025 Pasal 257 ayat (5).",
     "source": {
-      "title": "SEMA No. 1 Tahun 2026 jo. KUHAP (UU No. 20 Tahun 2025), menurut berita Hukumonline",
-      "reference": "Pasal 205 dan 257 ayat (5) KUHAP baru (menurut berita Hukumonline tentang SEMA 1/2026)",
-      "url": "https://www.hukumonline.com/berita/a/ma-terbitkan-pedoman-pelaksanaan-plea-bargain-dan-dpa--penetapan-hakim-jadi-kunci-utama-lt696722c067a3e/"
+      "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
+      "reference": "UU 20/2025 (KUHAP) Pasal 257 ayat (5)",
+      "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2025.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 257 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "dapat dijatuhkan terhadap Terdakwa paling lama 3 (tiga) tahun. (6) Sidang perkara singkat dilakukan dengan Hakim tunggal."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-plea-234-dua-pertiga",
@@ -744,7 +766,7 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Untuk tindak pidana yang diancam penjara di atas 5 sampai 7 tahun (Pasal 234 KUHAP baru), bila majelis menerima pengakuan bersalah, pidana yang dijatuhkan…",
+    "question": "Terdakwa mengaku bersalah atas tindak pidana yang diancam paling lama 7 tahun (Pasal 234 KUHAP baru) dan perkara diperiksa dengan acara singkat. Pidana yang dijatuhkan…",
     "options": [
       "Tidak melebihi 2/3 ancaman maksimum",
       "Wajib separuh dari ancaman pidana minimum",
@@ -752,15 +774,26 @@
       "Hanya boleh berupa pidana denda kategori I"
     ],
     "answerIndex": 0,
-    "explanation": "Menurut SEMA 1/2026 (diberitakan Hukumonline): pemeriksaan beralih ke acara singkat dan pidana tidak boleh melebihi dua pertiga dari ancaman pidana maksimum. Jika pengakuan ditolak, sidang berlanjut dengan acara biasa.",
+    "explanation": "Menurut SEMA 1/2026 (diberitakan Hukumonline): pemeriksaan beralih ke acara singkat dan pidana tidak boleh melebihi dua pertiga dari ancaman pidana maksimum. Jika pengakuan ditolak, sidang berlanjut dengan acara biasa. Dasar: UU 20/2025 Pasal 234 ayat (5).",
     "source": {
-      "title": "SEMA No. 1 Tahun 2026 jo. KUHAP (UU No. 20 Tahun 2025), menurut berita Hukumonline",
-      "reference": "Pasal 234 KUHAP baru (menurut berita Hukumonline tentang SEMA 1/2026)",
-      "url": "https://www.hukumonline.com/berita/a/ma-terbitkan-pedoman-pelaksanaan-plea-bargain-dan-dpa--penetapan-hakim-jadi-kunci-utama-lt696722c067a3e/"
+      "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
+      "reference": "UU 20/2025 (KUHAP) Pasal 234 ayat (5)",
+      "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2025.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 234 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(5) Penjatuhan pidana terhadap Terdakwa sebagaimana dimaksud pada ayat (1) tidak boleh melebihi 2/3 (dua per tiga) dari maksimum pidana tindak pidana yang didakwakan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-plea-penahanan",
@@ -1382,23 +1415,34 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Menurut kolom Hukumonline, syarat kesepakatan saksi mahkota dalam Pasal 74 KUHAP baru antara lain…",
+    "question": "Menurut Pasal 74 KUHAP baru, kesepakatan perjanjian saksi mahkota…",
     "options": [
       "Ditandatangani korban dan keluarganya",
       "Disahkan lebih dulu oleh Mahkamah Agung",
       "Cukup lisan di depan penyidik tanpa pendamping",
-      "Tertulis dan melibatkan advokat"
+      "Dibuat secara tertulis dan ditandatangani oleh Penuntut Umum, calon saksi mahkota, dan Advokatnya"
     ],
     "answerIndex": 3,
-    "explanation": "Kesepakatan harus tertulis, melibatkan advokat, dan memuat jelas keterangan yang akan diberikan serta bentuk imbalan yang dijanjikan.",
+    "explanation": "Kesepakatan harus tertulis, melibatkan advokat, dan memuat jelas keterangan yang akan diberikan serta bentuk imbalan yang dijanjikan. Dasar: UU 20/2025 Pasal 74 ayat (2).",
     "source": {
-      "title": "KUHAP (UU No. 20 Tahun 2025), menurut kolom Hukumonline (Rafi Muhammad Ave, 12 Januari 2026)",
-      "reference": "Pasal 74 KUHAP baru (menurut kolom Hukumonline)",
-      "url": "https://www.hukumonline.com/berita/a/saksi-mahkota-dalam-kuhap-baru-ditinjau-dari-perspektif-ham-lt6964ab6e9e966/"
+      "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
+      "reference": "UU 20/2025 (KUHAP) Pasal 74 ayat (2)",
+      "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2025.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 74 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Kesepakatan perjanjian salsi mahkota dibuat secara tertulis yang ditandatangani oleh Penuntut Umum, calon saksi mahkota, dan Advokatnya,"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-mahkota-imbalan",
@@ -3720,18 +3764,29 @@
       "Menentukan lamanya pidana yang dijatuhkan",
       "Membatalkan putusan bila tidak puas",
       "Menjadi penuntut umum dalam perkaranya sendiri di sidang",
-      "Menyampaikan pernyataan dampak tindak pidana"
+      "Menyampaikan pernyataan atas dampak tindak pidana yang dialaminya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 144 juga memuat hak atas informasi perkembangan perkara, Restitusi, dan pendampingan.",
+    "explanation": "Pasal 144 juga memuat hak atas informasi perkembangan perkara, Restitusi, dan pendampingan. Dasar: UU 20/2025 Pasal 144 huruf x.",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
-      "reference": "Pasal 144",
+      "reference": "UU 20/2025 (KUHAP) Pasal 144 huruf x",
       "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2025.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 144 huruf x (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "x. menyampaikan pernyataan atas dampak tindak pidana yang dialaminya secara tertulis atau lisan;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-restitusi",

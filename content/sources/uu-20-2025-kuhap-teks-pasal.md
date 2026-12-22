@@ -494,3 +494,23 @@
 ## Pasal 172 ayat (2)
 
 > dalam lingkungan peradilan umum yang Mengadili tindak pidana sebagaimana dimaksud dalam Pasal L7O ayat (1), majelis Hakim terdiri atas Hakim ketua dari lingkungan peradilan umum dan Hakim anggota masing-masing ditetapkan dari peradilan umum dan peradilan militer secara berimbang.
+
+## UU 20/2025 Pasal 164
+
+> Pasal 164 (1) Putusan Praperadilan terhadap permohonan sebagaimana dimaksud dalam Pasal 16O sampai dengan Pasal 162 tidak dapat dimintakan banding. (21 Ketentuan sebagaimana dimaksud pada ayat (1) dikecualikan terhadap putusan Praperadilan yang menetapkan tidak sahnya penghentian Penyidikan atau Penuntutan sehingga dapat dimintakan putusan akhir ke pengadilan tinggi dalam daerah hukum yang bersangkutan.
+
+## UU 20/2025 Pasal 257 ayat (5)
+
+> dapat dijatuhkan terhadap Terdakwa paling lama 3 (tiga) tahun. (6) Sidang perkara singkat dilakukan dengan Hakim tunggal.
+
+## UU 20/2025 Pasal 234 ayat (5)
+
+> (5) Penjatuhan pidana terhadap Terdakwa sebagaimana dimaksud pada ayat (1) tidak boleh melebihi 2/3 (dua per tiga) dari maksimum pidana tindak pidana yang didakwakan.
+
+## UU 20/2025 Pasal 74 ayat (2)
+
+> (2) Kesepakatan perjanjian salsi mahkota dibuat secara tertulis yang ditandatangani oleh Penuntut Umum, calon saksi mahkota, dan Advokatnya,
+
+## UU 20/2025 Pasal 144 huruf x
+
+> x. menyampaikan pernyataan atas dampak tindak pidana yang dialaminya secara tertulis atau lisan;

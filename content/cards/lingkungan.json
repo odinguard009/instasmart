@@ -348,10 +348,10 @@
       "Membagi keuntungan kepada warga sekitar"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 68: memberi informasi secara benar, akurat, terbuka, dan tepat waktu; menjaga keberlanjutan fungsi lingkungan hidup; serta menaati baku mutu dan kriteria baku kerusakan lingkungan hidup.",
+    "explanation": "Pasal 68: memberi informasi secara benar, akurat, terbuka, dan tepat waktu; menjaga keberlanjutan fungsi lingkungan hidup; serta menaati baku mutu dan kriteria baku kerusakan lingkungan hidup. Dasar: UU 32/2009 Pasal 68.",
     "source": {
       "title": "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup",
-      "reference": "Pasal 68",
+      "reference": "UU 32/2009 Pasal 68",
       "url": "https://jdih.esdm.go.id/common/dokumen-external/UU%2032%20Tahun%202009%20(PPLH).pdf"
     },
     "needsVerification": true,
@@ -372,15 +372,26 @@
       "Izin tertulis kepala desa"
     ],
     "answerIndex": 1,
-    "explanation": "Ayat (2): kearifan lokal di daerah masing-masing. Batas rinciannya ada di penjelasan pasal ini dan perlu dicek di sumber resmi.",
+    "explanation": "Ayat (2): kearifan lokal di daerah masing-masing. Batas rinciannya ada di penjelasan pasal ini dan perlu dicek di sumber resmi. Dasar: UU 32/2009 jo. UU 6/2023 Pasal 69 ayat (2).",
     "source": {
       "title": "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup",
-      "reference": "Pasal 69",
+      "reference": "UU 32/2009 jo. UU 6/2023 Pasal 69 ayat (2)",
       "url": "https://jdih.esdm.go.id/common/dokumen-external/UU%2032%20Tahun%202009%20(PPLH).pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 jo. UU 6/2023 Pasal 69 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(2) Ketentuan sebagaimana dimaksud pada ayat (1) huruf h dikecualikan bagi masyarakat yang melakukan kegiatan dimaksud dengan memperhatikan sungguh-sungguh Kearifan Lokal di daerah masing-masing."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-gugat-setelah-gagal",

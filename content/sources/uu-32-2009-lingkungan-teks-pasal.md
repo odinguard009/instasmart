@@ -213,3 +213,103 @@
 ## UU 32/2009 Pasal 94
 
 > (1) Selain penyidik pejabat polisi Negara Republik Indonesia, pejabat pegawai negeri sipil tertentu di lingkungan instansi pemerintah yang lingkup tugas dan tanggung jawabnya di bidang perlindungan dan pengelolaan lingkungan hidup diberi wewenang sebagai penyidik sebagaimana dimaksud dalam Hukum Acara Pidana untuk melakukan penyidikan tindak pidana lingkungan hidup. (2) Penyidik pejabat pegawai negeri sipil berwenang: a. melakukan pemeriksaan atas kebenaran laporan atau keterangan berkenaan dengan tindak pidana di bidang perlindungan dan pengelolaan lingkungan hidup; b.
+
+## UU 32/2009 Pasal 68
+
+> Pasal 68 Setiap orang yang melakukan usaha dan/atau kegiatan berkewajiban: a. memberikan informasi yang terkait dengan perlindungan dan pengelolaan lingkungan hidup secara benar, akurat, terbuka, dan tepat waktu; b. menjaga keberlanjutan fungsi lingkungan hidup; dan c. menaati ketentuan tentang baku mutu lingkungan hidup dan/atau kriteria baku kerusakan lingkungan hidup.
+
+## UU 32/2009 Penjelasan Pasal 2 huruf g
+
+> Yang dimaksud dengan “asas keadilan” adalah bahwa perlindungan dan pengelolaan lingkungan hidup harus mencerminkan keadilan secara proporsional bagi setiap warga negara, baik lintas daerah, lintas generasi, maupun lintas gender.
+
+## UU 32/2009 Penjelasan Pasal 2 huruf f
+
+> Yang dimaksud dengan “asas kehati-hatian” adalah bahwa ketidakpastian mengenai dampak suatu usaha dan/atau kegiatan karena keterbatasan penguasaan ilmu pengetahuan dan teknologi bukan merupakan alasan untuk menunda langkah-langkah meminimalisasi atau menghindari ancaman terhadap pencemaran dan/atau kerusakan lingkungan hidup.
+
+## UU 32/2009 Pasal 7 ayat (2)
+
+> (2) Penetapan wilayah ekoregion sebagaimana dimaksud pada ayat (1) dilaksanakan dengan mempertimbangkan kesamaan: a. karakteristik bentang alam; b. daerah aliran sungai; c. iklim; d. flora dan fauna; e. sosial budaya; f. ekonomi; g. kelembagaan masyarakat; dan h. hasil inventarisasi lingkungan hidup.
+
+## UU 32/2009 Pasal 10 ayat (3)
+
+> (3) RPPLH diatur dengan: a. peraturan pemerintah untuk RPPLH nasional; b. peraturan daerah provinsi untuk RPPLH provinsi; dan c. peraturan daerah kabupaten/kota untuk RPPLH kabupaten/kota.
+
+## UU 32/2009 Pasal 14
+
+> Pasal 14 Instrumen pencegahan pencemaran dan/atau kerusakan lingkungan hidup terdiri atas: a. KLHS; b. tata ruang; c. baku mutu lingkungan hidup; d. kriteria baku kerusakan lingkungan hidup; e. amdal; f. UKL-UPL; g. perizinan; h. instrumen ekonomi lingkungan hidup; i. peraturan perundang-undangan berbasis lingkungan hidup; j. anggaran berbasis lingkungan hidup; k. analisis risiko lingkungan hidup; l. audit lingkungan hidup; dan m. instrumen lain sesuai dengan kebutuhan dan/atau perkembangan ilmu pengetahuan.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 69 ayat (2)
+
+> (2) Ketentuan sebagaimana dimaksud pada ayat (1) huruf h dikecualikan bagi masyarakat yang melakukan kegiatan dimaksud dengan memperhatikan sungguh-sungguh Kearifan Lokal di daerah masing-masing.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 88
+
+> Pasal 88 Setiap Orang yang tindakannya, usahanya, dan/ atau kegiatannya menggunakan B3, menghasilkan dan/atau mengelola Limbah B3, dan/atau yang menimbulkan Ancaman Serius terhadap Lingkungan Hidup bertanggung jawab mutlak atas kerugian yang terjadi dari usaha dan/atau kegiatannya.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 20 ayat (3)
+
+> (3) Setiap Orang diperbolehkan untuk membuang Limbah ke media Lingkungan Hidup dengan persyaratan: a. memenuhi Baku Mutu Lingkungan Hidup;
+
+## UU 32/2009 jo. UU 6/2023 Pasal 20 ayat (2)
+
+> (2) Baku Mutu Lingkungan Hidup meliputi: a. baku mutu air; b. baku mutu air Limbah; c. baku mutu air laut; d. baku mutu udara ambien; e. baku mutu emisi; f. baku mutu gangguan; dan g. baku mutu lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 24 ayat (3)
+
+> (3) Tim uji kelayakan Lingkungan Hidup sebagaimana dimaksud pada ayat (2) terdiri atas unsur Pemerintah Pusat, Pemerintah Daerah, dan ahli berscrtifikat.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 26 ayat (2)
+
+> (2) Penyusunan dokumen Amdal dilakukan dengan melibatkan masyarakat yang terkena dampak langsung terhadap rencana usaha dan/atau kegiatan.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 32 ayat (1)
+
+> (1) Pemerintah Pusat dan Pemerintah Daerah membantu penyusunan Amdal bagi usaha dan/atau kegiatan usaha mikro dan kecil yang berdampak penting terhadap Lingkungan Hidup.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 34 ayat (1)
+
+> (1) Setiap usaha dan/atau kegiatan yang tidak berdampak penting terhadap Lingkungan Hidup wajib memenuhi standar UKL-UPL.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 35 ayat (1)
+
+> (1) Usaha dan/atau kegiatan yang tidak wajib dilengkapi UKL-UPL wajib membuat surat pernyataan kesanggupan pengelolaan dan pemantauan Lingkungan Hidup yang diintegrasikan ke dalam nomor induk berusaha.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 37
+
+> c. kewajiban yang ditetapkan dalam dokumen Amdal atau UKL-UPL tidak dilaksanakan oleh penanggung jawab usaha dan/atau kegiatan.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 39 ayat (2)
+
+> (2) Pengumuman sebagaimana dimaksud pada ayat (1) dilakukan melalui sistern elektronik dan/ atau cara lain yang ditetapkan oleh Pemerintah Pusat.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 55 ayat (1)
+
+> (1) Pemegang Persetujuan Lingkungan wajib menyediakan dana penjaminan untuk pemulihan fungsi Lingkungan Hidup.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 59 ayat (2)
+
+> (2) Dalam hal B3 sebagaimana dimaksud dalam Pasal 58 ayat (1) telah kedaluwarsa, pengelolaannya mengikuti ketentuan Pengelolaan Limbah B3.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 61
+
+> Pasal 61 (1) Dumping/Pembuangan sebagaimana dimaksud dalam Pasal 60 hanya dapat dilakukan dengan persetujuan dari Pemerintah Pusat. (2) Dumping/Pembuangan sebagaimana dimaksud pada ayat (1) hanya dapat dilakukan di lokasi yang telah ditentukan.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 71 ayat (3)
+
+> (3) Dalam melaksanakan pengawasan, Pemerintah Pusat atau Pemerintah Daerah menetapkan pejabat pengawas Lingkungan Hidup yang merupakan pejabat fungsional.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 77
+
+> Pasal 77 Menteri dapat menerapkan sanksi administratif terhadap penanggung jawab usaha dan/ atau kegiatan dalam hal Menteri menganggap Pemerintah Daerah secara sengaja tidak menerapkan sanksi administratif terhadap pelanggaran yang serius di bidang Perlindungan dan Pengelolaan Lingkungan Hidup.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 82C ayat (1)
+
+> Pasal 82C (1) Sanksi administratif sebagaimana dimaksud dalam Pasal 82A dan Pasal 828 berupa: a. teguran tertulis; b. paksaan pemerintah; c. denda administratif; d. pembekuan Perizinan Berusaha; dan/ atau e. pencabutan Perizinan Berusaha
+
+## UU 32/2009 jo. UU 6/2023 Pasal 82A
+
+> dalam Pasal 20 ayat (3) huruf b, dikenai sanksi administratif.
+
+## UU 32/2009 jo. UU 6/2023 Pasal 82 ayat (2)
+
+> (2) Pemerintah Pusat berwenang atau dapat menunjuk pihak ketiga untuk melakukan pemulihan Lingkungan Hidup akibat Pencemaran Lingkungan Hidup dan/ atau Perusakan Lingkungan Hidup yang dilakukan oleh penanggung jawab usaha dan/atau kegiatan atas beban biaya penanggung

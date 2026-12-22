@@ -140,7 +140,7 @@
     "options": [
       "undian",
       "pesan telepon tanpa catatan",
-      "somasi atau surat peringatan",
+      "surat perintah atau akta sejenis itu",
       "pengumuman di koran tanpa surat",
       "lewat tetangga"
     ],
@@ -150,9 +150,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1238"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1238 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1238 Debitur dinyatakan lalai dengan surat perintah, atau dengan akta sejenis itu, atau berdasarkan kekuatan dari perikatan sendiri, yaitu bila perikatan ini mengakibatkan debitur harus dianggap lalai dengan lewatnya waktu yang ditentukan. Bagian Ketiga Perikatan Untuk Berbuat Sesuatu atau Untuk Tidak Berbuat Sesuatu"
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-007",
@@ -201,7 +212,7 @@
       "saksi menyatakan lisan",
       "barang diserahkan tanpa kesepakatan atau sejenisnya",
       "uang dibayar tanpa kesepakatan",
-      "kedua pihak sepakat atas barang dan harga"
+      "kedua pihak mencapai kesepakatan tentang barang beserta harganya"
     ],
     "answerIndex": 4,
     "explanation": "Jual beli terjadi saat sepakat. Dasar: KUHPerdata Pasal 1458.",
@@ -209,9 +220,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1458"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1458 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1458 Jual beli dianggap telah terjadi antara kedua belah pihak, segera setelah orang-orang itu mencapai kesepakatan tentang barang tersebut beserta harganya, meskipun barang itu belum diserahkan dan harganya belum dibayar."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-009",
@@ -374,13 +396,13 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Perjanjian yang dibuat karena paksaan dapat dimintakan…",
+    "question": "Perjanjian yang dibuat dengan paksaan menimbulkan…",
     "options": [
       "penambahan harga",
       "pengesahan notaris",
       "penambahan jaminan",
       "pengakuan utang",
-      "pembatalan"
+      "tuntutan untuk membatalkannya"
     ],
     "answerIndex": 4,
     "explanation": "Cacat kehendak paksaan. Dasar: KUHPerdata Pasal 1449.",
@@ -388,9 +410,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1449"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1449 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1449 Perikatan yang dibuat dengan paksaan, penyesatan atau penipuan, menimbulkan tuntutan untuk membatalkannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-016",
@@ -398,13 +431,13 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Perjanjian yang dibuat karena penipuan dapat dimintakan…",
+    "question": "Perjanjian yang dibuat dengan penipuan menimbulkan…",
     "options": [
       "pengesahan",
       "pelunasan dini",
       "penambahan bunga",
       "penguatan",
-      "pembatalan"
+      "tuntutan untuk membatalkannya"
     ],
     "answerIndex": 4,
     "explanation": "Cacat kehendak penipuan. Dasar: KUHPerdata Pasal 1449.",
@@ -412,9 +445,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1449"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1449 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1449 Perikatan yang dibuat dengan paksaan, penyesatan atau penipuan, menimbulkan tuntutan untuk membatalkannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-017",
@@ -426,7 +470,7 @@
     "options": [
       "tanda tangan tetangga",
       "merek pena",
-      "pokok perjanjian",
+      "hakikat barang yang menjadi pokok persetujuan",
       "warna kertas",
       "ukuran meja"
     ],
@@ -436,9 +480,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1322"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1322 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1322 Kekhilafan tidak mengakibatkan batalnya suatu persetujuan, kecuali jika kekhilafan itu terjadi mengenai hakikat barang yang menjadi pokok persetujuan. Kekhilafan tidak mengakibatkan kebatalan, jika kekhilafan itu hanya terjadi mengenai diri orang yang dengannya seseorang bermaksud untuk mengadakan persetujuan, kecuali jika persetujuan itu diberikan terutama karena diri orang yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-018",
@@ -451,7 +506,7 @@
       "menjadi wajib",
       "dipidana",
       "dibayar negara",
-      "dimintakan pembatalan",
+      "dituntut pembatalan perikatannya",
       "berlaku otomatis sesuai ketentuan"
     ],
     "answerIndex": 3,
@@ -532,7 +587,7 @@
     "question": "Hapusnya perikatan karena kompensasi terjadi apabila…",
     "options": [
       "satu pihak lalai",
-      "dua pihak saling berutang satu sama lain",
+      "dua orang saling berutang",
       "barang rusak",
       "perjanjian kedaluwarsa",
       "uang diberikan sebagai hadiah dan lainnya"
@@ -543,9 +598,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1425"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1425 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1425 Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut. Pasal 1426  Perjumpaan terjadi demi hukum, bahkan tanpa setahu debitur, dan kedua utang itu saling menghapuskan pada saat utang itu bersama-sama ada, bertimbal balik untuk jumlah yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-022",
@@ -745,7 +811,7 @@
     "options": [
       "penjamin menerima uang muka",
       "debitur membayar bunga pribadi",
-      "pihak ketiga menanggung pelunasan utang debitur",
+      "pihak ketiga mengikatkan diri untuk memenuhi perikatan debitur",
       "penjamin menjual barang debitur atau sejenisnya",
       "kreditur menghapus utang"
     ],
@@ -755,9 +821,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1820"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1820 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1820 Penanggungan ialah suatu persetujuan di mana pihak ketiga demi kepentingan kreditur, mengikatkan diri untuk memenuhi perikatan debitur, bila debitur itu tidak memenuhi perikatannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-029",
@@ -946,7 +1023,7 @@
     "account": "bw.receh",
     "question": "Pasal 1366 KUHPerdata mengatur tanggung jawab atas…",
     "options": [
-      "kerugian karena kelalaian atau kurang hati-hati",
+      "kerugian yang disebabkan kelalaian atau kesembronoan",
       "penyewaan rumah",
       "pemberian hibah",
       "pemilihan umum",
@@ -958,9 +1035,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1366"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1366 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1366 Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-037",
@@ -1765,7 +1853,7 @@
     "account": "bw.receh",
     "question": "Daluwarsa (verjaring) adalah…",
     "options": [
-      "lewatnya waktu yang menghapus hak atau tuntutan",
+      "sarana untuk memperoleh sesuatu atau dibebaskan dari perikatan dengan lewatnya waktu tertentu",
       "pembuatan akta",
       "pembayaran utang",
       "berlakunya perjanjian sesuai ketentuan",
@@ -1777,9 +1865,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
       "reference": "KUHPerdata Pasal 1946"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1946 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1946 Lewat waktu ialah suatu sarana hukum untuk memperoleh sesuatu atau suatu alasan untuk dibebaskan dari suatu perikatan dengan lewatnya waktu tertentu dan dengan terpenuhinya syarat-syarat yang ditentukan dalam undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-067",

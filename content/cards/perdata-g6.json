@@ -482,7 +482,7 @@
     "question": "Pengakuan dalam perkara perdata dapat dilakukan…",
     "options": [
       "hanya di kantor pajak semata dalam ketentuan yang berlaku",
-      "di muka hakim atau di luar sidang",
+      "dalam sidang Pengadilan atau di luar sidang Pengadilan",
       "hanya lewat iklan semata",
       "hanya di pasar semata",
       "hanya di muka polisi semata"
@@ -493,9 +493,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata: perikatan, perjanjian, perbuatan melawan hukum, pembuktian dan daluwarsa)",
       "reference": "KUHPerdata Pasal 1923"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1923 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1923 Pengakuan yang dikemukakan terhadap suatu pihak, ada yang diberikan dalam sidang Pengadilan dan ada yang diberikan di luar sidang Pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g6-019",
@@ -531,7 +542,7 @@
     "options": [
       "undian semata",
       "kabar burung semata dalam ketentuan yang berlaku",
-      "fakta yang sudah terbukti",
+      "peristiwa yang diketahui umum",
       "mimpi semata",
       "ramalan semata"
     ],
@@ -541,9 +552,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata: perikatan, perjanjian, perbuatan melawan hukum, pembuktian dan daluwarsa)",
       "reference": "KUHPerdata Pasal 1915"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1915 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1915 Persangkaan ialah kesimpulan yang oleh undang-undang atau oleh Hakim ditarik dari suatu peristiwa yang diketahui umum ke arah suatu peristiwa yang tidak diketahui umum. Ada dua persangkaan, yaitu persangkaan yang berdasarkan undang-undang dan persangkaan yang tidak berdasarkan undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g6-021",
@@ -556,7 +578,7 @@
       "uang dibayar semata",
       "barang diserahkan semata dalam ketentuan yang berlaku",
       "akta dicetak semata",
-      "para pihak sepakat tentang barang dan harga",
+      "para pihak mencapai kesepakatan tentang barang beserta harganya",
       "pajak dibayar semata"
     ],
     "answerIndex": 3,
@@ -565,9 +587,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata: perikatan, perjanjian, perbuatan melawan hukum, pembuktian dan daluwarsa)",
       "reference": "KUHPerdata Pasal 1458"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1458 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1458 Jual beli dianggap telah terjadi antara kedua belah pihak, segera setelah orang-orang itu mencapai kesepakatan tentang barang tersebut beserta harganya, meskipun barang itu belum diserahkan dan harganya belum dibayar."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g6-022",
@@ -639,7 +672,7 @@
       "memberikan barang kepada orang lain semata dalam ketentuan yang berlaku",
       "menjual barang semata",
       "membayar bunga tinggi semata",
-      "mengembalikan barang yang dipinjam sesuai jangka waktu",
+      "mengembalikan barang itu setelah dipakai atau setelah lewat waktu yang ditentukan",
       "membagi barang kepada tetangga semata"
     ],
     "answerIndex": 3,
@@ -648,9 +681,20 @@
       "title": "Latihan buatan sendiri (KUHPerdata: perikatan, perjanjian, perbuatan melawan hukum, pembuktian dan daluwarsa)",
       "reference": "KUHPerdata Pasal 1740"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1740 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1740 Pinjam pakai adalah suatu perjanjian dalam mana pihak yang satu menyerahkan suatu barang untuk dipakai dengan cuma-cuma kepada pihak lain, dengan syarat bahwa pihak yang menerima barang itu setelah memakainya atau setelah lewat waktu yang ditentukan, akan mengembalikan barang itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g6-025",

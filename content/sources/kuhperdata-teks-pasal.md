@@ -926,3 +926,19 @@
 ## KUHPerdata Pasal 1959
 
 > Pasal 1959 Orang yang menguasai suatu barang untuk orang lain, begitu pula ahli warisnya, sekali-kali tidak dapat memperoleh sesuatu dengan jalan lewat waktu, berapa lama pun waktu yang telah lewat. Demikian pula seorang penyewa, seorang penyimpan, seorang penikmat hasil, dan semua orang lain yang memegang suatu barang berdasarkan suatu persetujuan dengan pemiliknya, tak dapat memperoleh barang itu.
+
+## KUHPerdata Pasal 1425
+
+> Pasal 1425 Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut. Pasal 1426  Perjumpaan terjadi demi hukum, bahkan tanpa setahu debitur, dan kedua utang itu saling menghapuskan pada saat utang itu bersama-sama ada, bertimbal balik untuk jumlah yang sama.
+
+## KUHPerdata Pasal 1916
+
+> Pasal 1916 Persangkaan yang berdasarkan undang-undang ialah persangkaan yang dihubungkan dengan perbuatan tertentu atau peristiwa tertentu berdasarkan ketentuan undang-undang. Persangkaan semacam itu antara lain adalah;  perbuatan yang dinyatakan batal oleh undang-undang, karena perbuatan itu semata-mata berdasarkan dari sifat dan wujudnya, dianggap telah dilakukan untuk menghindari suatu ketentuan undang-undang; pernyataan undang-undang yang menyimpulkan adanya hak milik atau pembebasan utang dari keadaan tertentu; kekuatan yang diberikan oleh undang-undang kepada suatu putusan Hakim yang memperoleh kekuatan hukum yang pasti; kekuatan yang diberikan oleh undang-undang kepada pengakuan atau kepada sumpah salah satu pihak.
+
+## KUHPerdata Pasal 1162
+
+> Pasal 1162 Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan. Pasal 1163  Hak itu pada hakikatnya tidak dapat dibagi-bagi, dan diadakan atas semua barang tak bergerak yang terikat secara keseluruhan, atas masing-masing dari barang-barang itu, dan atas tiap bagian dari barang-barang itu. Barang-barang tersebut tetap memikul beban itu meskipun barang-barang tersebut berpindah tangan kepada siapa pun juga.
+
+## KUHPerdata Pasal 1425
+
+> Pasal 1425 Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut. Pasal 1426  Perjumpaan terjadi demi hukum, bahkan tanpa setahu debitur, dan kedua utang itu saling menghapuskan pada saat utang itu bersama-sama ada, bertimbal balik untuk jumlah yang sama.

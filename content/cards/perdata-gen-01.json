@@ -396,7 +396,7 @@
     "account": "bw.receh",
     "question": "Pinjam pakai adalah perjanjian di mana…",
     "options": [
-      "barang dipinjam tanpa bayaran dan wajib dikembalikan",
+      "barang dipakai dengan cuma-cuma lalu dikembalikan",
       "barang dijual",
       "barang disewa dengan bayaran bulanan",
       "barang diberikan"
@@ -407,9 +407,20 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 1740"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1740 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1740 Pinjam pakai adalah suatu perjanjian dalam mana pihak yang satu menyerahkan suatu barang untuk dipakai dengan cuma-cuma kepada pihak lain, dengan syarat bahwa pihak yang menerima barang itu setelah memakainya atau setelah lewat waktu yang ditentukan, akan mengembalikan barang itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-017",
@@ -453,7 +464,7 @@
     "account": "bw.receh",
     "question": "Jual beli menurut KUH Perdata terjadi ketika…",
     "options": [
-      "para pihak sepakat atas barang dan harga",
+      "para pihak mencapai kesepakatan tentang barang beserta harganya",
       "barang diserahkan tanpa harga",
       "harga dibayar tanpa kesepakatan",
       "pajak dibayar"
@@ -464,9 +475,20 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 1458"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1458 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1458 Jual beli dianggap telah terjadi antara kedua belah pihak, segera setelah orang-orang itu mencapai kesepakatan tentang barang tersebut beserta harganya, meskipun barang itu belum diserahkan dan harganya belum dibayar."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-019",
@@ -499,7 +521,7 @@
     "account": "bw.receh",
     "question": "Penitipan barang adalah perjanjian di mana…",
     "options": [
-      "barang dititipkan kepada pihak lain untuk disimpan",
+      "orang menerima barang orang lain dengan janji untuk menyimpan dan mengembalikannya",
       "barang dijual",
       "barang disewakan",
       "barang dihibahkan"
@@ -510,9 +532,20 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 1694"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1694 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1694 Penitipan barang terjadi bila orang menerima barang orang lain dengan janji untuk menyimpannya dan kemudian mengembalikannya dalam keadaan yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-021",
@@ -579,7 +612,7 @@
     "account": "bw.receh",
     "question": "Pewarisan dalam KUH Perdata terjadi karena…",
     "options": [
-      "kematian pewaris",
+      "kematian",
       "perkawinan",
       "perceraian",
       "kelahiran"
@@ -590,9 +623,20 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 830"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 830 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 830 Pewarisan hanya terjadi karena kematian."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-024",
@@ -944,7 +988,7 @@
     "account": "bw.receh",
     "question": "Kompensasi berarti…",
     "options": [
-      "penghapusan utang timbal balik",
+      "perjumpaan utang yang menghapuskan utang kedua orang",
       "pengalihan utang",
       "penambahan modal",
       "penghentian usaha"
@@ -955,9 +999,20 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 1425"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1425 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1425 Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut. Pasal 1426  Perjumpaan terjadi demi hukum, bahkan tanpa setahu debitur, dan kedua utang itu saling menghapuskan pada saat utang itu bersama-sama ada, bertimbal balik untuk jumlah yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-037",
@@ -1390,7 +1445,7 @@
     "account": "bw.receh",
     "question": "Surat kuasa khusus diperlukan untuk…",
     "options": [
-      "tindakan tertentu yang disebut dalam kuasa",
+      "satu kepentingan tertentu atau lebih",
       "semua tindakan tanpa batas",
       "kebiasaan saja",
       "hadiah"
@@ -1401,9 +1456,20 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 1795"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1795 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1795 Pemberian kuasa dapat dilakukan secara khusus, yaitu hanya mengenai satu kepentingan tertentu atau lebih, atau secara umum, yaitu meliputi segala kepentingan pemberi kuasa."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-054",
@@ -1505,7 +1571,7 @@
     "account": "bw.receh",
     "question": "Pemberian kuasa menurut KUH Perdata berakhir antara lain karena…",
     "options": [
-      "pemberi kuasa meninggal dunia atau kuasa dicabut",
+      "meninggalnya pemberi atau penerima kuasa, atau penarikan kembali kuasa",
       "penerima kuasa sakit ringan",
       "perubahan cuaca",
       "perubahan harga pasar"
@@ -1516,9 +1582,20 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 1813"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1813 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1813 Pemberian kuasa berakhir: dengan penarikan kembali kuasa penerima kuasa; dengan pemberitahuan penghentian kuasanya oleh penerima kuasa; dengan meninggalnya, pengampuan atau pailitnya, baik pemberi kuasa maupun penerima kuasa dengan kawinnya perempuan yang memberikan atau menerima kuasa."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-059",
@@ -1528,7 +1605,7 @@
     "account": "bw.receh",
     "question": "Kewajiban pembuktian dalam perkara perdata umumnya berada pada…",
     "options": [
-      "pihak yang mendalilkan sesuatu",
+      "setiap orang yang mengaku mempunyai hak atau menunjuk suatu peristiwa",
       "hakim",
       "panitera",
       "pihak yang diam"
@@ -1539,8 +1616,19 @@
       "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
       "reference": "KUHPerdata Pasal 1865"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1865 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1865 Setiap orang yang mengaku mempunyai suatu hak, atau menunjuk suatu peristiwa untuk meneguhkan haknya itu atau untuk membantah suatu hak orang lain, wajib membuktikan adanya hak itu atau kejadian yang dikemukakan itu."
+        }
+      ]
+    }
   }
 ]

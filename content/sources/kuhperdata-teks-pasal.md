@@ -658,3 +658,55 @@
 ## Pasal 831
 
 > Bila beberapa orang, yang antara seorang dengan yang lainnya ada hubungan pewarisan, memnggal karena suatu kecelakaan yang sama, atau meninggal pada hari yang sama, tanpa diketahui siapa yang meninggal lebih dahulu, maka mereka dianggap meninggal pada saat yang sama, dan terjadi peralihan warisan dan yang seorang kepada yang lainnya.
+
+## KUHPerdata Pasal 1338
+
+> Pasal 1338 Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya. Persetujuan itu tidak dapat ditarik kembali selain dengan kesepakatan kedua belah pihak, atau karena alasan-alasan yang ditentukan oleh undang-undang. Persetujuan harus dilaksanakan dengan itikad baik.
+
+## KUHPerdata Pasal 1243
+
+> Pasal 1243 Penggantian biaya, kerugian dan bunga karena tak dipenuhinya suatu perikatan mulai diwajibkan, bila debitur, walaupun telah dinyatakan Ialai, tetap Ialai untuk memenuhi perikatan itu, atau jika sesuatu yang harus diberikan atau dilakukannya hanya dapat diberikan atau dilakukannya dalam waktu yang melampaui waktu yang telah ditentukan.
+
+## KUHPerdata Pasal 1320
+
+> Pasal 1320 Supaya terjadi persetujuan yang sah, perlu dipenuhi empat syarat; kesepakatan mereka yang mengikatkan dirinya; kecakapan untuk membuat suatu perikatan; suatu pokok persoalan tertentu; suatu sebab yang tidak terlarang.
+
+## KUHPerdata Pasal 1335
+
+> Pasal 1335 Suatu persetujuan tanpa sebab, atau dibuat berdasarkan suatu sebab yang palsu atau yang terlarang, tidaklah mempunyai kekuatan.
+
+## KUHPerdata Pasal 1331
+
+> Pasal 1331 Oleh karena itu, orang-orang yang dalam pasal yang lalu dinyatakan tidak cakap untuk membuat persetujuan, boleh menuntut pembatalan perikatan yang telah mereka buat dalam hal kuasa untuk itu tidak dikecualikan oleh undang-undang. Orang-orang yang cakap untuk mengikatkan diri, sama sekali tidak dapat mengemukakan sangkalan atas dasar ketidakcakapan seorang anak-anak yang belum dewasa, orang-orang yang ditaruh di bawah pengampuan dan perempuan-perempuan yang bersuami.
+
+## KUHPerdata Pasal 1266
+
+> Pasal 1266 Syarat batal dianggap selalu dicantumkan dalam persetujuan yang timbal balik, andaikata salah satu pihak tidak memenuhi kewajibannya. Dalam hal demikian persetujuan tidak batal demi hukum, tetapi pembatalan harus dimintakan kepada Pengadilan. Permintaan ini juga harus dilakukan, meskipun syarat batal mengenai tidak dipenuhinya kewajiban dinyatakan di dalam persetujuan. Jika syarat batal tidak dinyatakan dalam persetujuan, maka Hakim dengan melihat keadaan, atas permintaan tergugat, leluasa memberikan suatu jangka waktu untuk memenuhi kewajiban, tetapi jangka waktu itu tidak boleh lebih dan satu bulan.
+
+## KUHPerdata Pasal 1458
+
+> Pasal 1458 Jual beli dianggap telah terjadi antara kedua belah pihak, segera setelah orang-orang itu mencapai kesepakatan tentang barang tersebut beserta harganya, meskipun barang itu belum diserahkan dan harganya belum dibayar.
+
+## KUHPerdata Pasal 1548
+
+> Pasal 1548 Sewa menyewa adalah suatu persetujuan, dengan mana pihak yang satu mengikatkan diri untuk memberikan kenikmatan suatu barang kepada pihak yang lain selama waktu tertentu, dengan pembayaran suatu harga yang disanggupi oleh pihak tersebut terakhir itu. Orang dapat menyewakan pelbagai jenis barang, baik yang tetap maupun yang bergerak.
+
+## KUHPerdata Pasal 1740
+
+> Pasal 1740 Pinjam pakai adalah suatu perjanjian dalam mana pihak yang satu menyerahkan suatu barang untuk dipakai dengan cuma-cuma kepada pihak lain, dengan syarat bahwa pihak yang menerima barang itu setelah memakainya atau setelah lewat waktu yang ditentukan, akan mengembalikan barang itu.
+
+## KUHPerdata Pasal 1688
+
+> Pasal 1688 Suatu penghibahan tidak dapat dicabut dan karena itu tidak dapat pula dibatalkan, kecuali dalam hal-hal berikut: jika syarat-syarat penghibahan itu tidak dipenuhi oleh penerima hibah; jika orang yang diberi hibah bersalah dengan melakukan atau ikut melakukan suatu usaha pembunuhan atau suatu kejahatan lain atas diri penghibah; jika penghibah jatuh miskin sedang yang diberi hibah menolak untuk memberi nafkah kepadanya.
+
+## KUHPerdata Pasal 1820
+
+> Pasal 1820 Penanggungan ialah suatu persetujuan di mana pihak ketiga demi kepentingan kreditur, mengikatkan diri untuk memenuhi perikatan debitur, bila debitur itu tidak memenuhi perikatannya.
+
+## KUHPerdata Pasal 1150
+
+> Pasal 1150 Gadai adalah suatu hak yang diperoleh kreditur atas suatu barang bergerak, yang diserahkan kepadanya oleh kreditur, atau oleh kuasanya, sebagai jaminan atas utangnya, dan yang memberi wewenang kepada kreditur untuk mengambil pelunasan piutangnya dan barang itu dengan mendahalui kreditur-kreditur lain; dengan pengecualian biaya penjualan sebagai pelaksanaan putusan atas tuntutan mengenai pemilikan atau penguasaan, dan biaya penyelamatan barang itu, yang dikeluarkan setelah barang itu sebagai gadai dan yang harus didahulukan.
+
+## KUHPerdata Pasal 1162
+
+> Pasal 1162 Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan.

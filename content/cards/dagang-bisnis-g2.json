@@ -1351,19 +1351,30 @@
     "options": [
       "hanya materai",
       "hanya notaris",
-      "sepakat, cakap, hal tertentu, dan sebab yang halal",
+      "kesepakatan, kecakapan, pokok persoalan tertentu, dan sebab yang tidak terlarang",
       "hanya saksi",
       "hanya tertulis"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1320 KUH Perdata.",
+    "explanation": "Pasal 1320 KUH Perdata. Dasar: KUHPerdata Pasal 1320.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1320"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1320 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1320 Supaya terjadi persetujuan yang sah, perlu dipenuhi empat syarat; kesepakatan mereka yang mengikatkan dirinya; kecakapan untuk membuat suatu perikatan; suatu pokok persoalan tertentu; suatu sebab yang tidak terlarang."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-046",
@@ -1377,17 +1388,28 @@
       "sah sepenuhnya",
       "menjadi wasiat",
       "menjadi sengketa pajak",
-      "batal demi hukum"
+      "tidak mempunyai kekuatan"
     ],
     "answerIndex": 4,
-    "explanation": "Batal demi hukum (Pasal 1335).",
+    "explanation": "Batal demi hukum (Pasal 1335). Dasar: KUHPerdata Pasal 1335.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1335"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1335 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1335 Suatu persetujuan tanpa sebab, atau dibuat berdasarkan suatu sebab yang palsu atau yang terlarang, tidaklah mempunyai kekuatan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-047",
@@ -1404,10 +1426,10 @@
       "tetap sah"
     ],
     "answerIndex": 0,
-    "explanation": "Dapat dibatalkan (ketidakcakapan).",
+    "explanation": "Dapat dibatalkan (ketidakcakapan). Dasar: KUHPerdata Pasal 1331.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1331"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1452,14 +1474,25 @@
       "hadiah"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1243 KUH Perdata.",
+    "explanation": "Pasal 1243 KUH Perdata. Dasar: KUHPerdata Pasal 1243.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1243"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1243 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1243 Penggantian biaya, kerugian dan bunga karena tak dipenuhinya suatu perikatan mulai diwajibkan, bila debitur, walaupun telah dinyatakan Ialai, tetap Ialai untuk memenuhi perikatan itu, atau jika sesuatu yang harus diberikan atau dilakukannya hanya dapat diberikan atau dilakukannya dalam waktu yang melampaui waktu yang telah ditentukan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-050",
@@ -1471,19 +1504,30 @@
     "options": [
       "RT",
       "notaris saja",
-      "gugatan ke pengadilan",
+      "permintaan pembatalan kepada Pengadilan",
       "polisi saja",
       "kepala desa"
     ],
     "answerIndex": 2,
-    "explanation": "Pembatalan melalui pengadilan.",
+    "explanation": "Pembatalan melalui pengadilan. Dasar: KUHPerdata Pasal 1266.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1266"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1266 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1266 Syarat batal dianggap selalu dicantumkan dalam persetujuan yang timbal balik, andaikata salah satu pihak tidak memenuhi kewajibannya. Dalam hal demikian persetujuan tidak batal demi hukum, tetapi pembatalan harus dimintakan kepada Pengadilan. Permintaan ini juga harus dilakukan, meskipun syarat batal mengenai tidak dipenuhinya kewajiban dinyatakan di dalam persetujuan. Jika syarat batal tidak dinyatakan dalam persetujuan, maka Hakim dengan melihat keadaan, atas permintaan tergugat, leluasa memberikan suatu jangka waktu untuk memenuhi kewajiban, tetapi jangka waktu itu tidak boleh lebih dan satu bulan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-051",
@@ -1494,20 +1538,31 @@
     "question": "Jual beli menurut KUH Perdata terjadi ketika…",
     "options": [
       "ada saksi saja",
-      "para pihak sepakat tentang barang dan harga",
+      "kedua pihak mencapai kesepakatan tentang barang beserta harganya",
       "ada notaris saja",
       "uang dibayar saja",
       "barang diserahkan saja"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1458 KUH Perdata.",
+    "explanation": "Pasal 1458 KUH Perdata. Dasar: KUHPerdata Pasal 1458.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1458"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1458 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1458 Jual beli dianggap telah terjadi antara kedua belah pihak, segera setelah orang-orang itu mencapai kesepakatan tentang barang tersebut beserta harganya, meskipun barang itu belum diserahkan dan harganya belum dibayar."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-052",
@@ -1519,19 +1574,30 @@
     "options": [
       "barang dijual",
       "barang dihibahkan",
-      "pihak satu memberi kenikmatan atas barang dengan bayaran",
+      "pihak yang satu memberikan kenikmatan suatu barang kepada pihak yang lain dengan pembayaran suatu harga",
       "barang dihapus",
       "barang diwariskan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1548 KUH Perdata.",
+    "explanation": "Pasal 1548 KUH Perdata. Dasar: KUHPerdata Pasal 1548.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1548"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1548 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1548 Sewa menyewa adalah suatu persetujuan, dengan mana pihak yang satu mengikatkan diri untuk memberikan kenikmatan suatu barang kepada pihak yang lain selama waktu tertentu, dengan pembayaran suatu harga yang disanggupi oleh pihak tersebut terakhir itu. Orang dapat menyewakan pelbagai jenis barang, baik yang tetap maupun yang bergerak."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-053",
@@ -1545,17 +1611,28 @@
       "barang dimusnahkan",
       "barang disewa dengan bayaran",
       "barang dijual",
-      "barang dipinjamkan tanpa bayaran dan harus dikembalikan"
+      "pihak yang satu menyerahkan barang untuk dipakai dengan cuma-cuma, lalu penerima mengembalikan barang itu"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 1740 KUH Perdata.",
+    "explanation": "Pasal 1740 KUH Perdata. Dasar: KUHPerdata Pasal 1740.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1740"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1740 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1740 Pinjam pakai adalah suatu perjanjian dalam mana pihak yang satu menyerahkan suatu barang untuk dipakai dengan cuma-cuma kepada pihak lain, dengan syarat bahwa pihak yang menerima barang itu setelah memakainya atau setelah lewat waktu yang ditentukan, akan mengembalikan barang itu."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-054",
@@ -1567,19 +1644,30 @@
     "options": [
       "harus dibayar",
       "hanya untuk anak",
-      "tidak dapat ditarik kembali kecuali ditentukan UU",
+      "tidak dapat dicabut, kecuali dalam hal tertentu yang disebut undang-undang",
       "dapat ditarik kapan saja",
       "hanya untuk negara"
     ],
     "answerIndex": 2,
-    "explanation": "Hibah (Pasal 1666 KUH Perdata).",
+    "explanation": "Hibah (Pasal 1666 KUH Perdata). Dasar: KUHPerdata Pasal 1688.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1688"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1688 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1688 Suatu penghibahan tidak dapat dicabut dan karena itu tidak dapat pula dibatalkan, kecuali dalam hal-hal berikut: jika syarat-syarat penghibahan itu tidak dipenuhi oleh penerima hibah; jika orang yang diberi hibah bersalah dengan melakukan atau ikut melakukan suatu usaha pembunuhan atau suatu kejahatan lain atas diri penghibah; jika penghibah jatuh miskin sedang yang diberi hibah menolak untuk memberi nafkah kepadanya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-055",
@@ -1589,21 +1677,32 @@
     "account": "pasal.dagang",
     "question": "Penanggungan (borgtocht) adalah perjanjian ketika penanggung…",
     "options": [
-      "mengikatkan diri untuk memenuhi utang debitur bila debitur tidak memenuhi",
+      "mengikatkan diri untuk memenuhi perikatan debitur bila debitur tidak memenuhi perikatannya",
       "membayar utang sendiri",
       "menghapus utang",
       "mengambil alih hak milik",
       "tidak terlibat"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1820 KUH Perdata.",
+    "explanation": "Pasal 1820 KUH Perdata. Dasar: KUHPerdata Pasal 1820.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1820"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1820 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1820 Penanggungan ialah suatu persetujuan di mana pihak ketiga demi kepentingan kreditur, mengikatkan diri untuk memenuhi perikatan debitur, bila debitur itu tidak memenuhi perikatannya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-056",
@@ -1620,14 +1719,25 @@
       "dijual oleh debitur"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1150 KUH Perdata.",
+    "explanation": "Pasal 1150 KUH Perdata. Dasar: KUHPerdata Pasal 1150.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1150"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1150 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1150 Gadai adalah suatu hak yang diperoleh kreditur atas suatu barang bergerak, yang diserahkan kepadanya oleh kreditur, atau oleh kuasanya, sebagai jaminan atas utangnya, dan yang memberi wewenang kepada kreditur untuk mengambil pelunasan piutangnya dan barang itu dengan mendahalui kreditur-kreditur lain; dengan pengecualian biaya penjualan sebagai pelaksanaan putusan atas tuntutan mengenai pemilikan atau penguasaan, dan biaya penyelamatan barang itu, yang dikeluarkan setelah barang itu sebagai gadai dan yang harus didahulukan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-057",
@@ -1637,21 +1747,32 @@
     "account": "pasal.dagang",
     "question": "Hipotek adalah hak kebendaan atas benda tidak bergerak yang…",
     "options": [
-      "tidak diserahkan kepada kreditur sebagai jaminan",
+      "dijadikan jaminan dalam pelunasan suatu perikatan",
       "dimiliki kreditur",
       "diserahkan kepada kreditur",
       "dibuang",
       "dijual ke negara"
     ],
     "answerIndex": 0,
-    "explanation": "Hipotek (sekarang HT untuk tanah).",
+    "explanation": "Hipotek (sekarang HT untuk tanah). Dasar: KUHPerdata Pasal 1162.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1162"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1162 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1162 Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-058",

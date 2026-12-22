@@ -1497,21 +1497,32 @@
     "account": "pasal.dagang",
     "question": "Wanprestasi dalam perjanjian dagang dapat menyebabkan…",
     "options": [
-      "kewajiban ganti rugi",
+      "penggantian biaya, kerugian dan bunga",
       "pembebasan pajak dan lainnya",
       "penghargaan",
       "kenaikan saham",
       "hadiah bisnis"
     ],
     "answerIndex": 0,
-    "explanation": "Wanprestasi dagang.",
+    "explanation": "Wanprestasi dagang. Dasar: KUHPerdata Pasal 1243.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1243"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1243 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1243 Penggantian biaya, kerugian dan bunga karena tak dipenuhinya suatu perikatan mulai diwajibkan, bila debitur, walaupun telah dinyatakan Ialai, tetap Ialai untuk memenuhi perikatan itu, atau jika sesuatu yang harus diberikan atau dilakukannya hanya dapat diberikan atau dilakukannya dalam waktu yang melampaui waktu yang telah ditentukan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-054",

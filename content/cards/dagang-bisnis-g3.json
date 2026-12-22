@@ -512,21 +512,32 @@
     "account": "pasal.dagang",
     "question": "Asas pacta sunt servanda berarti…",
     "options": [
-      "perjanjian mengikat para pihak seperti undang-undang",
+      "persetujuan yang sah berlaku sebagai undang-undang bagi mereka yang membuatnya",
       "perjanjian batal otomatis",
       "perjanjian bisa diubah sepihak",
       "perjanjian harus disetujui negara",
       "perjanjian tidak mengikat"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1338 ayat (1) KUH Perdata.",
+    "explanation": "Pasal 1338 ayat (1) KUH Perdata. Dasar: KUHPerdata Pasal 1338.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1338"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1338 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1338 Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya. Persetujuan itu tidak dapat ditarik kembali selain dengan kesepakatan kedua belah pihak, atau karena alasan-alasan yang ditentukan oleh undang-undang. Persetujuan harus dilaksanakan dengan itikad baik."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g3-018",
@@ -534,23 +545,34 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "dagang-umum",
     "account": "pasal.dagang",
-    "question": "Itikad baik dalam pelaksanaan perjanjian diatur dalam…",
+    "question": "Itikad baik dalam pelaksanaan perjanjian diatur dalam KUH Perdata pada ayat (3) dari…",
     "options": [
       "Pasal 1131",
       "Pasal 1365",
-      "Pasal 1338 ayat (3) KUH Perdata",
+      "Pasal 1338",
       "Pasal 1754",
       "Pasal 1320"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1338 ayat (3).",
+    "explanation": "Pasal 1338 ayat (3). Dasar: KUHPerdata Pasal 1338.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1338"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1338 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1338 Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya. Persetujuan itu tidak dapat ditarik kembali selain dengan kesepakatan kedua belah pihak, atau karena alasan-alasan yang ditentukan oleh undang-undang. Persetujuan harus dilaksanakan dengan itikad baik."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g3-019",

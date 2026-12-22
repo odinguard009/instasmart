@@ -513,18 +513,29 @@
       "satu pihak saja",
       "tanpa barang sama sekali",
       "pembayaran dengan janji lisan semata dalam ketentuan yang berlaku",
-      "kesepakatan dan harga yang disepakati",
+      "kesepakatan tentang barang beserta harganya",
       "hanya tanda pagar"
     ],
     "answerIndex": 3,
-    "explanation": "Syarat jual beli (perlu dicek KUHPerdata).",
+    "explanation": "Syarat jual beli (perlu dicek KUHPerdata). Dasar: KUHPerdata Pasal 1458.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 40/2007 tentang PT; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 1458"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1458 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1458 Jual beli dianggap telah terjadi antara kedua belah pihak, segera setelah orang-orang itu mencapai kesepakatan tentang barang tersebut beserta harganya, meskipun barang itu belum diserahkan dan harganya belum dibayar."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-017",

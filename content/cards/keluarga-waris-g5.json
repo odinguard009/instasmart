@@ -204,14 +204,25 @@
       "19 tahun"
     ],
     "answerIndex": 4,
-    "explanation": "Perubahan UU 1/1974 oleh UU 16/2019 (perlu dicek).",
+    "explanation": "Perubahan UU 1/1974 oleh UU 16/2019 (perlu dicek). Dasar: UU 16/2019 Pasal 7 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris: UU 1/1974, KUH Perdata Buku II, KHI)",
-      "reference": "UU 1/1974 tentang Perkawinan; KUH Perdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
+      "reference": "UU 16/2019 Pasal 7 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 16/2019 Pasal 7 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-16-2019-perkawinan-teks-pasal.md",
+          "quote": "Perkawinan hanya diizinkan apabila pria dan wanita sudah mencapai umur 19 (sembilan belas) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g5-009",

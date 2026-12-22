@@ -81,3 +81,7 @@
 ## UU 1/1974 Pasal 51 ayat (1)
 
 > Wali dapat ditunjuk oleh satu orang tua yang menjalankan kekuasaan orang tua, sebelum ia meninggal, dengan surat wasiat atau dengan lisan di hadapan 2 (dua) orang saksi. Wali sedapat-dapatnya diambil dari keluarga anak tersebut atau orang lain yang sudah dewasa, berpikiran sehat, adil, jujur dan berkelakuan baik. ​ Wali wajib mengurus anak yang di bawah penguasaannya dan harta bendanya sebaik-baiknya, dengan menghormati agama dan kepercayaan anak itu.
+
+## UU 1/1974 Pasal 7 ayat (1) (sebelum diubah UU 16/2019)
+
+> Perkawinan hanya diizinkan jika pihak pria sudah mencapai umur 19 (sembilan belas) tahun dan pihak wanita sudah mencapai umur 16 (enam belas) tahun.

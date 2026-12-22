@@ -93,14 +93,25 @@
       "14 tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Sebelum perubahan 2019, batas minimal perempuan 16 tahun.",
+    "explanation": "Sebelum perubahan 2019, batas minimal perempuan 16 tahun. Dasar: UU 1/1974 Pasal 7 ayat (1) (sebelum diubah UU 16/2019).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 7 ayat (1) (sebelum diubah UU 16/2019)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 7 ayat (1) (sebelum diubah UU 16/2019) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Perkawinan hanya diizinkan jika pihak pria sudah mencapai umur 19 (sembilan belas) tahun dan pihak wanita sudah mencapai umur 16 (enam belas) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-005",

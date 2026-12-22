@@ -350,10 +350,10 @@
       "yang disimpan di gudang"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 8 UU 8/1999.",
+    "explanation": "Pasal 8 UU 8/1999. Dasar: UU 8/1999 Pasal 8.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 8"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1991,14 +1991,25 @@
       "bonus pegawai"
     ],
     "answerIndex": 1,
-    "explanation": "Pidana tambahan UU 8/1999 (Pasal 63).",
+    "explanation": "Pidana tambahan UU 8/1999 (Pasal 63). Dasar: UU 8/1999 Pasal 63.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 63"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 63 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Terhadap sanksi pidana sebagaimana dimaksud dalam Pasal 62, dapat dijatuhkan hukuman tambahan, berupa: perampasan barang tertentu; pengumuman keputusan hakim; pembayaran ganti rugi; perintah penghentian kegiatan tertentu yang menyebabkan timbulnya kerugian konsumen; kewajiban penarikan barang dari peredaran; atau pencabutan izin usaha. BAB XIV KETENTUAN PERALIHAN"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-083",

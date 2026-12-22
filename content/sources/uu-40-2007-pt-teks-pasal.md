@@ -133,3 +133,27 @@
 ## UU 40/2007 Pasal 37 ayat (1) huruf b
 
 > jumlah nilai nominal seluruh saham yang dibeli kembali oleh Perseroan dan gadai saham atau jaminan fidusia atas saham yang dipegang oleh Perseroan sendiri dan/atau Perseroan lain yang sahamnya secara langsung atau tidak langsung dimiliki oleh Perseroan, tidak melebihi 10% (sepuluh persen) dari jumlah modal yang ditempatkan dalam Perseroan, kecuali diatur lain dalam peraturan perundang undangan di bidang pasar modal. 
+
+## UU 40/2007 Pasal 88
+
+> (1) RUPS untuk mengubah anggaran dasar dapat dilangsungkan jika dalam rapat paling sedikit 2/3 (dua pertiga) bagian dari jumlah seluruh saham dengan hak suara hadir atau diwakili dalam RUPS dan keputusan adalah sah jika disetujui paling sedikit 2/3 (dua pertiga) bagian dari jumlah suara yang dikeluarkan, kecuali anggaran dasar menentukan kuorum kehadiran dan/atau ketentuan tentang pengambilan keputusan RUPS yang lebih besar. (2) Dalam hal kuorum kehadiran sebagaimana dimaksud pada ayat (1) tidak tercapai, dapat diselenggarakan RUPS kedua.
+
+## UU 40/2007 Pasal 75
+
+> (1) RUPS mempunyai wewenang yang tidak diberikan kepada Direksi atau Dewan Komisaris, dalam batas yang ditentukan dalam Undang-Undang ini dan/atau anggaran dasar. (2) Dalam forum RUPS, pemegang saham berhak memperoleh keterangan yang berkaitan dengan Perseroan dari Direksi dan/atau Dewan Komisaris, sepanjang berhubungan dengan mata acara rapat dan tidak bertentangan dengan kepentingan Perseroan. (3) RUPS dalam mata acara lain-lain tidak berhak mengambil keputusan, kecuali semua pemegang saham hadir dan/atau diwakili dalam RUPS dan menyetujui penambahan mata acara rapat. (4) Keputusan atas mata acara rapat yang ditambahkan harus disetujui dengan suara bulat.
+
+## UU 40/2007 Pasal 105
+
+> (1) Anggota Direksi dapat diberhentikan sewaktu-waktu berdasarkan keputusan RUPS dengan menyebutkan alasannya. (2) Keputusan untuk memberhentikan anggota Direksi sebagaimana dimaksud pada ayat (1) diambil setelah yang bersangkutan diberi kesempatan untuk membela diri dalam RUPS. (3) Dalam hal keputusan untuk memberhentikan anggota Direksi sebagaimana dimaksud pada ayat (2) dilakukan dengan keputusan di luar RUPS sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 91, anggota Direksi yang bersangkutan diberi tahu terlebih dahulu tentang rencana pemberhentian dan diberikan kesempatan untuk membela diri sebelum diambil keputusan pemberhentian.
+
+## UU 40/2007 Pasal 108
+
+> (2) Pengawasan dan pemberian nasihat sebagaimana dimaksud pada ayat (1) dilakukan untuk kepentingan Perseroan dan sesuai dengan maksud dan tujuan Perseroan. (3) Dewan Komisaris terdiri atas 1 (satu) orang anggota atau lebih. (4) Dewan Komisaris yang terdiri atas lebih dari 1 (satu) orang anggota merupakan majelis dan setiap anggota Dewan Komisaris tidak dapat bertindak sendiri-sendiri, melainkan berdasarkan keputusan Dewan Komisaris. (5) Perseroan yang kegiatan usahanya berkaitan dengan menghimpun dan/atau mengelola dana masyarakat, Perseroan yang menerbitkan surat pengakuan utang kepada masyarakat atau Perseroan Terbuka wajib mempunyai paling sedikit 2 (dua) orang anggota Dewan Komisaris.
+
+## UU 40/2007 Pasal 120
+
+> (1) Anggaran dasar Perseroan dapat mengatur adanya 1 (satu) orang atau lebih komisaris independen dan 1 (satu) orang komisaris utusan. (2) Komisaris independen sebagaimana dimaksud pada ayat (1) diangkat berdasarkan keputusan RUPS dari pihak yang tidak terafiliasi dengan pemegang saham utama, anggota Direksi dan/atau anggota Dewan Komisaris lainnya. (3) Komisaris utusan sebagaimana dimaksud pada ayat (1) merupakan anggota Dewan Komisaris yang ditunjuk berdasarkan keputusan rapat Dewan Komisaris. (4) Tugas dan wewenang komisaris utusan ditetapkan dalam anggaran dasar Perseroan dengan ketentuan tidak bertentangan dengan tugas dan wewenang Dewan Komisaris dan tidak mengurangi tugas pengurusan yang dilakukan Direksi.
+
+## UU 40/2007 Pasal 1
+
+> Penggabungan adalah perbuatan hukum yang dilakukan oleh satu Perseroan atau lebih untuk menggabungkan diri dengan Perseroan lain yang telah ada yang mengakibatkan aktiva dan pasiva dari Perseroan yang menggabungkan diri beralih karena hukum kepada Perseroan yang menerima penggabungan dan selanjutnya status badan hukum Perseroan yang menggabungkan diri berakhir karena hukum. Peleburan adalah perbuatan hukum yang dilakukan oleh dua Perseroan atau lebih untuk meleburkan diri dengan cara mendirikan satu Perseroan baru yang karena hukum memperoleh aktiva dan pasiva dari Perseroan yang meleburkan diri dan status badan hukum Perseroan yang meleburkan diri berakhir karena hukum.

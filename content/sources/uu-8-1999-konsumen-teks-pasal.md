@@ -113,3 +113,39 @@
 > mengelabui konsumen mengenai kualitas, kuantitas, bahan kegunaan dan harga barang dan/atau tarif jasa serta ketepatan waktu penerimaan barang dan/atau jasa;
 
 > (1) Gugatan atas pelanggaran pelaku usaha dapat dilakukan oleh: a. seorang konsumen yang dirugikan atau ahli waris yang bersangkutan; b. sekelompok konsumen yang mempunyai kepentingan yang sama; --- c. lembaga perlindungan konsumen swadaya masyarakat yang memenuhi syarat, yaitu berbentuk badan hukum atau yayasan, yang dalam anggaran dasarnya menyebutkan dengan tegas bahwa tujuan didirikannya organisasi tersebut adalah untuk kepentingan perlindungan konsumen dan telah melaksanakan kegiatan sesuai dengan anggaran dasarnya; d. pemerintah dan/atau instansi terkait apabila barang dan/atau jasa yang dikonsumsi atau dimanfaatkan mengakibatkan kerugian materi yang besar dan/atau korban yang tidak sedikit. (2) Gugatan yang diajukan oleh kelompok
+
+## UU 8/1999 Pasal 49
+
+> Pemerintah membentuk badan penyelesaian sengketa konsumen di Daerah Tingkat II untuk penyelesaian sengketa konsumen di luar pengadilan. Untuk, dapat diangkat menjadi anggota badan penyelesaian sengketa konsumen, seseorang harus memenuhi syarat sebagai berikut: warga negara Republik Indonesia; berbadan sehat; berkelakuan baik; tidak pernah dihukum karena kejahatan; memiliki pengetahuan dan pengalaman di bidang perlindungan konsumen; berusia sekurang-kurangnya 30 (tiga puluh) tahun. Anggota sebagairnana dimaksud pada ayat 2 terdiri atas unsur pemerintah, unsur konsumen, dan unsur pelaku usaha. Anggota setiap unsur sebagaimana dimaksud pada ayat 3 berjumlah sedikit-dikitnya 3 (tiga) orang, dan sebanyak-banyaknya 5 (lima) orang.
+
+## UU 8/1999 Pasal 5
+
+> Kewajiban konsumen adalah: membaca atau mengikuti petunjuk informasi dan prosedur pemakaian atau pemanfaatan barang dan/atau jasa, demi keamanan dan keselamatan; beritikad baik dalam melakukan transaksi pembelian barang dan/atau jasa; membayar sesuai dengan nilai tukar yang disepakati; mengikuti upaya penyelesaian hukum sengketa perlindungan konsumen secara patut. Bagian Kedua Hak dan Kewajiban Pelaku Usaha
+
+## UU 8/1999 Pasal 29
+
+> Pemerintah bertanggung jawab atas pembinaan penyelenggaraan perlindungan konsumen yang menjamin diperolehnya hak konsumen dan pelaku usaha serta dilaksanakannya kewajiban konsumen dan pelaku usaha. Pembinaan oleh pemerintah atas penyelenggaraan perlindungan konsumen sebagaimana dimaksud pada ayat 1 dilaksanakan oleh Menteri dan/atau menteri teknis terkait. Menteri sebagaimana dimaksud pada ayat 2 melakukan koordinasi atas penyelenggaraan perlindungan konsumen. Pembinaan penyelenggaraan perlindungan konsumen sebagaimana dimaksud pada ayat 2 meliputi upaya untuk: terciptanya iklim usaha dan timbulnya hubungan yang sehat antara pelaku usaha dan konsumen; berkembangnya lembaga perlindungan konsumen swadaya masyarakat;
+
+## UU 8/1999 Pasal 33
+
+> Badan Perlindungan Konsumen Nasional mempunyai fungsi memberikan saran dan pertimbangan kepada pemerintah dalam upaya mengembangkan perlindungan konsumen di Indonesia.
+
+## UU 8/1999 Pasal 4
+
+> Hak konsumen adalah: hak atas kenyamanan, keamanan dan keselamatan dalam mengkonsurnsi barang dan/atau jasa; hak untuk memilih barang dan/atau jasa serta mendapatkan barang dan/atau jasa tersebut sesuai dengan nilai tukar dan kondisi serta jaminan yang dijanjikan; hak atas informasi yang benar, jelas, dan jujur mengenai kondisi dan jaminan barang dan/atau jasa; hak untuk didengar pendapat dan keluhannya atas barang dan / atau jasa yang digunakan; hak untuk mendapatkan advokasi, perlindungan, dan upaya penyelesaian sengketa perlindungan konsumen secara patut; hak untuk mendapat pembinaan dan pendidikan konsumen; hak untuk diperlakukan atau dilayani secara benar dan jujur serta tidak diskriminatif;
+
+## UU 8/1999 Pasal 8
+
+> elaku usaha dilarang memproduksi dan/atau memperdagangkan barang dan/atau jasa yang: tidak memenuhi atau tidak sesuai dengan standar yang dipersyaratkan dan ketentuan peraturan perundang-undangan; tidak sesuai dengan berat bersih, isi bersih atau netto, dan jumlah dalam hitungan sebagaimana yang dinyatakan dalam label atau etiket barang tersebut; tidak sesuai dengan ukuran, takaran, timbangan dan jumlah dalam hitungan menurut ukuran yang sebenarnya;
+
+## UU 8/1999 Pasal 63
+
+> Terhadap sanksi pidana sebagaimana dimaksud dalam Pasal 62, dapat dijatuhkan hukuman tambahan, berupa: perampasan barang tertentu; pengumuman keputusan hakim; pembayaran ganti rugi; perintah penghentian kegiatan tertentu yang menyebabkan timbulnya kerugian konsumen; kewajiban penarikan barang dari peredaran; atau pencabutan izin usaha. BAB XIV KETENTUAN PERALIHAN
+
+## UU 8/1999 Pasal 56
+
+> Dalam waktu paling lambat 7 (tujuh) hari kerja sejak menerima putusan badan penyelesaian sengketa konsumen sebagaimana dimaksud dalam Pasal 55 pelaku usaha wajib melaksanakan putusan tersebut. Para pihak dapat mengajukan keberatan kepada Pengadilan Negeri paling lambat 14 (empat belas) hari kerja setelah menerima pemberitahuan putusan tersebut. Pelaku usaha yang tidak mengajukan keberatan dalam jangka waktu sebagaimana dimaksud pada ayat 2 dianggap menerima putusan badan penyelesaian sengketa konsumen.
+
+## UU 8/1999 Pasal 18
+
+> Pelaku usaha dilarang mencantumkan klausula baku yang letak atau bentuknya sulit terlihat atau tidak dapat dibaca secara jelas, atau yang pengungkapannya sulit dimengerti. Setiap klausula baku yang telah ditetapkan oleh pelaku usaha pada dokumen atau perjanjian yang memenuhi ketentuan sebagaimana dimaksud pada ayat 1 dan ayat 2 dinyatakan batal demi hukum. Pelaku usaha wajib menyesuaikan klausula baku yang bertentangan dengan Undang-undang ini.

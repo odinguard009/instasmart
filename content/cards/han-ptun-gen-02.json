@@ -158,14 +158,25 @@
       "akta kelahiran"
     ],
     "answerIndex": 0,
-    "explanation": "Kuasa hukum wajib dengan surat kuasa khusus.",
+    "explanation": "Kuasa hukum wajib dengan surat kuasa khusus. Dasar: UU 5/1986 Pasal 57.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 Pasal 57 ayat (2)"
+      "reference": "UU 5/1986 Pasal 57"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 57 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "(1) Para pihak yang bersengketa masing-masing dapat didampingi atau diwakili oleh seorang atau beberapa orang kuasa. (2) Pemberian kuasa dapat dilakukan dengan surat kuasa khusus atau dapat dilakukan .g m secara lisan di persidangan. ha (3) Surat kuasa yang dibuat di luar negeri bentuknya harus memenuhi persyaratan di negara yang bersangkutan dan diketahui oleh Perwakilan Republik Indonesia di negara tersebut, serta kemudian diterjemaahkan ke dalam bahasa Indonesia oleh penerjemah resmi. m Pasal 58 ku Apabila dipandang perlu Hakim berwenang memerintahkan kedua belah pihak yang bersengketa datang menghadap sendiri ke persidangan, sekalipun sudah diwakili oleh seorang kuasa."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-089",

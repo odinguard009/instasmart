@@ -125,3 +125,35 @@
 ## UU 12/2011 Pasal 86
 
 > (1) Peraturan Perundang-undangan yang diundangkan dalam Lembaran Daerah adalah Peraturan Daerah Provinsi dan Peraturan Daerah Kabupaten/Kota. (2) Peraturan Gubernur dan Peraturan Bupati/Walikota diundangkan dalam Berita Daerah. (3) Pengundangan Peraturan Perundang-undangan dalam Lembaran Daerah dan Berita Daerah sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan oleh Sekretaris Daerah. Pasal 87 . . . - 44 - - 44 -
+
+## UU 12/2011 Pasal 52
+
+> (2) Pengajuan Peraturan Pemerintah Pengganti Undang- Undang sebagaimana dimaksud pada ayat (1) dilakukan dalam bentuk pengajuan Rancangan Undang-Undang tentang penetapan Peraturan Pemerintah Pengganti Undang-Undang menjadi Undang-Undang. (3) DPR hanya memberikan persetujuan atau tidak memberikan persetujuan terhadap Peraturan Pemerintah Pengganti Undang-Undang. (4) Dalam hal Peraturan Pemerintah Pengganti Undang- Undang mendapat persetujuan DPR dalam rapat paripurna, Peraturan Pemerintah Pengganti Undang- Undang tersebut ditetapkan menjadi Undang-Undang.
+
+## UU 12/2011 Pasal 69
+
+> (2) Dalam hal persetujuan sebagaimana dimaksud pada ayat (1) huruf b tidak dapat dicapai secara musyawarah untuk mufakat, pengambilan keputusan dilakukan berdasarkan suara terbanyak. (3) Dalam hal Rancangan Undang-Undang tidak mendapat persetujuan bersama antara DPR dan Presiden, Rancangan Undang-Undang tersebut tidak boleh diajukan lagi dalam persidangan DPR masa itu. Pasal 70 . . .
+
+## UU 12/2011 Pasal 69
+
+> (1) Pembicaraan tingkat II merupakan pengambilan keputusan dalam rapat paripurna dengan kegiatan: a. penyampaian laporan yang berisi proses, pendapat mini fraksi, pendapat mini DPD, dan hasil pembicaraan tingkat I; b. pernyataan persetujuan atau penolakan dari tiap- tiap fraksi dan anggota secara lisan yang diminta oleh pimpinan rapat paripurna; dan c. penyampaian pendapat akhir Presiden yang dilakukan oleh menteri yang ditugasi. (2) Dalam hal persetujuan sebagaimana dimaksud pada ayat (1) huruf b tidak dapat dicapai secara musyawarah untuk mufakat, pengambilan keputusan dilakukan berdasarkan suara terbanyak.
+
+## UU 12/2011 Pasal 79
+
+> (2) Dalam hal Rancangan Peraturan Daerah Provinsi sebagaimana dimaksud pada ayat (1) tidak ditandatangani oleh Gubernur dalam waktu paling lama 30 (tiga puluh) hari sejak Rancangan Peraturan Daerah Provinsi tersebut disetujui bersama, Rancangan Peraturan Daerah Provinsi tersebut sah menjadi Peraturan Daerah Provinsi dan wajib diundangkan. (3) Dalam hal sahnya Rancangan Peraturan Daerah Provinsi sebagaimana dimaksud pada ayat (2), kalimat pengesahannya berbunyi: Peraturan Daerah ini dinyatakan sah. (4) Kalimat pengesahan yang berbunyi sebagaimana dimaksud pada ayat (3) harus dibubuhkan pada halaman terakhir Peraturan Daerah Provinsi sebelum pengundangan naskah Peraturan Daerah Provinsi dalam Lembaran Daerah.
+
+## UU 12/2011 Pasal 1
+
+> Peraturan Pemerintah adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan Undang-Undang sebagaimana mestinya. 6. Peraturan Presiden adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundang- undangan yang lebih tinggi atau dalam menyelenggarakan kekuasaan pemerintahan. 7. Peraturan Daerah Provinsi adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Provinsi dengan persetujuan bersama Gubernur. 8. Peraturan Daerah Kabupaten/Kota adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota. 9.
+
+## UU 12/2011 Pasal 6
+
+> (1) Materi muatan Peraturan Perundang-undangan harus mencerminkan asas: a. pengayoman; b. kemanusiaan; c. kebangsaan; d. kekeluargaan; e. kenusantaraan; f. bhinneka tunggal ika; g. keadilan; h. kesamaan kedudukan dalam hukum dan pemerintahan; i. ketertiban dan kepastian hukum; dan/atau j. keseimbangan, keserasian, dan keselarasan. (2) Selain mencerminkan asas sebagaimana dimaksud pada ayat (1), Peraturan Perundang-undangan tertentu dapat berisi asas lain sesuai dengan bidang hukum Peraturan Perundang-undangan yang bersangkutan. BAB III JENIS, HIERARKI, DAN MATERI MUATAN PERATURAN PERUNDANG-UNDANGAN
+
+## UU 12/2011 Pasal 73
+
+> (2) Dalam hal Rancangan Undang-Undang sebagaimana dimaksud pada ayat (1) tidak ditandatangani oleh Presiden dalam waktu paling lama 30 (tiga puluh) hari terhitung sejak Rancangan Undang-Undang tersebut disetujui bersama, Rancangan Undang-Undang tersebut sah menjadi Undang-Undang dan wajib diundangkan. (3) Dalam hal sahnya Rancangan Undang-Undang sebagaimana dimaksud pada ayat (2), kalimat pengesahannya berbunyi: Undang-Undang ini dinyatakan sah berdasarkan ketentuan Pasal 20 ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. (4) Kalimat pengesahan yang berbunyi sebagaimana dimaksud pada ayat (3) harus dibubuhkan pada halaman terakhir Undang-Undang sebelum pengundangan naskah Undang-Undang ke dalam Lembaran Negara Republik Indonesia.
+
+## UU 12/2011 Pasal 8
+
+> 1) Jenis Peraturan Perundang-undangan selain sebagaimana dimaksud dalam Pasal 7 ayat (1) mencakup peraturan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi, Badan Pemeriksa Keuangan, Komisi Yudisial, Bank Indonesia, Menteri, badan, lembaga, atau komisi yang setingkat yang dibentuk dengan Undang-Undang atau Pemerintah atas perintah Undang-Undang, Dewan Perwakilan Rakyat Daerah Provinsi, Gubernur, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, Bupati/Walikota, Kepala Desa atau yang setingkat.

@@ -69,3 +69,19 @@
 ## UU 14/2002 Pasal 34
 
 > (1) Para pihak yang bersengketa masing-masing dapat didampingi atau diwakili oleh satu atau lebih kuasa hukum dengan Surat Kuasa Khusus. (2) Untuk menjadi kuasa hukum harus dipenuhi syarat-syarat sebagai berikut: a. Warga Negara Indonesia; b. mempunyai pengetahuan yang luas dan keahlian tentang peraturan perundang-undangan perpajakan; c. persyaratan lain yang ditetapkan oleh Menteri. (3) Dalam hal kuasa hukum yang mendampingi atau mewakili pemohon Banding atau penggugat adalah keluarga sedarah atau semenda sampai dengan derajat kedua, pegawai, atau pengampu, persyaratan sebagaimana dimaksud dalam ayat (2) tidak diperlukan. Bagian Kedua Banding
+
+## UU 14/2002 Pasal 36
+
+> (1) Terhadap 1 (satu) Keputusan diajukan 1 (satu) Surat Banding. (2) Banding diajukan dengan disertai alasan-alasan yang jelas, dan dicantumkan tanggal diterima surat keputusan yang dibanding. (3) Pada Surat Banding dilampirkan salinan Keputusan yang dibanding. (4) Selain dari persyaratan sebagaimana dimaksud dalam ayat (1), ayat (2), dan ayat (3) serta Pasal 35, dalam hal Banding diajukan terhadap besarnya jumlah Pajak yang terutang, Banding hanya dapat diajukan apabila jumlah yang terutang dimaksud telah dibayar sebesar 50% (lima puluh persen).
+
+## UU 14/2002 Pasal 43
+
+> (1) Gugatan tidak menunda atau menghalangi dilaksanakannya penagihan Pajak atau kewajiban perpajakan. (2) Penggugat dapat mengajukan permohonan agar tindak lanjut pelaksanaan penagihan Pajak sebagaimana dimaksud dalam ayat (1) ditunda selama pemeriksaan Sengketa Pajak sedang berjalan, sampai ada putusan Pengadilan Pajak. (3) Permohonan sebagaimana dimaksud dalam ayat (2) dapat diajukan sekaligus dalam Gugatan dan dapat diputus terlebih dahulu dari pokok sengketanya. (4) Permohonan penundaan sebagaimana dimaksud dalam ayat (2) dapat dikabulkan hanya apabila terdapat keadaan yang sangat mendesak yang mengakibatkan kepentingan penggugat sangat dirugikan jika pelaksanaan penagihan Pajak yang digugat itu dilaksanakan. Bagian Keempat Persiapan Persidangan
+
+## UU 14/2002 Pasal 57
+
+> (1) Yang tidak boleh didengar keterangannya sebagai saksi sebagaimana dimaksud dalam Pasal 55 adalah: a. Keluarga sedarah atau semenda menurut garis keturunan lurus ke atas atau ke bawah sampai derajat ketiga dari salah satu pihak yang bersengketa; b. Istri atau suami dari pemohon Banding atau penggugat meskipun sudah bercerai; c. Anak yang belum berusia 17 (tujuh belas) tahun; atau d. Orang sakit ingatan. (2) Apabila dipandang perlu, Hakim Ketua dapat meminta pihak sebagaimana dimaksud dalam ayat (1) huruf a, huruf b, dan huruf c untuk didengar keterangannya.
+
+## UU 14/2002 Pasal 59
+
+> Setiap orang yang karena pekerjaan atau jabatannya wajib merahasiakan segala sesuatu sehubungan dengan pekerjaan atau jabatannya, untuk keperluan persidangan kewajiban merahasiakan dimaksud ditiadakan.

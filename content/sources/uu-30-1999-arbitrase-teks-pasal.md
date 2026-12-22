@@ -69,3 +69,23 @@
 ## UU 30/1999 Pasal 6
 
 > (7) Kesepakatan penyelesaian sengketa atau beda pendapat secara tertulis adalah final dan mengikat para pihak untuk dilaksanakan dengan itikad baik serta wajib didaftarkan di Pengadilan Negeri dalam waktu paling lama 30 (tiga puluh) hari sejak penandatanganan. (8) Kesepakatan penyelesaian sengketa atau beda pendapat sebagaimana dimaksud dalam ayat (7) wajib selesai dilaksanakan dalam waktu paling lama 30 ( tiga puluh) hari sejak pendaftaran. (9) Apabila usaha perdamaian sebagaimana dimaksud dalam ayat (1) sampai dengan ayat (6) tidak dapat dicapai, maka para pihak berdasarkan kesepakatan secara tertulis dapat mengajukan usaha penyelesaiannya melalui lembaga arbitrase atau arbitrase ad-hoc.
+
+## UU 30/1999 Pasal 11
+
+> (1) Adanya suatu perjanjian arbitrase tertulis meniadakan hak para pihak untuk mengajukan penyelesaian sengketa atau beda pendapat yang termuat dalam perjanjiannya ke Pengadilan Negeri. (2) Pengadilan Negeri wajib menolak dan tidak akan campur tangan di dalam suatu penyelesaian sengketa yang telah ditetapkan melalui arbitase, kecuali dalam hal-hal tertentu yang ditetapkan dalam Undang-undang ini. Bagian Kedua Syarat Pengangkatan Arbiter
+
+## UU 30/1999 Pasal 10
+
+> Suatu perjanjian arbitrase tidak menjadi batal disebabkan oleh keadaan tersebut di bawah ini : a. meninggalnya salah satu pihak; b. bangkrutnya salah satu pihak; c. novasi; d. insolvensi salah satu pihak; e. pewarisan; f. berlakunya syarat-syarat hapusnya perikatan pokok; g. bilamana pelaksanaan perjanjian tersebut dialihtugaskan pada pihak ketiga dengan persetujuan pihak yang melakukan perjanjian arbitrase tersebut; atau h. berakhirnya atau batalnya perjanjian pokok.
+
+## UU 30/1999 Pasal 60
+
+> Putusan arbitrase bersifat final dan mempunyai kekuatan hukum tetap dan mengikat para pihak.
+
+## UU 30/1999 Pasal 71
+
+> Permohonan pembatalan putusan arbitrase harus diajukan secara tertulis dalam waktu paling lama 30 (tiga puluh) hari terhitung sejak hari penyerahan dan pendaftaran putusan arbitrase kepada Panitera Pengadilan Negeri.
+
+## UU 30/1999 Pasal 1
+
+> Arbiter adalah seorang atau lebih yang dipilih oleh para pihak yang bersengketa atau yang ditunjuk oleh Pengadilan Negeri atau oleh lembaga arbitrase, untuk memberikan putusan mengenai sengketa tertentu yang diserahkan penyelesaiannya melalui arbitrase. 8. Lembaga Arbitrase adalah badan yang dipilih oleh para pihak yang bersengketa untuk memberikan putusan mengenai sengketa tertentu; lembaga tersebut juga dapat memberikan pendapat yang mengikat mengenai suatu hubungan hukum tertentu dalam hal belum timbul sengketa. 9.

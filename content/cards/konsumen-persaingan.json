@@ -589,15 +589,26 @@
       "7 hari kerja"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 56 ayat (1): 7 hari kerja. Jangan tertukar dengan tenggat keberatan ke PN: 14 hari kerja (ayat (2)).",
+    "explanation": "Pasal 56 ayat (1): 7 hari kerja. Jangan tertukar dengan tenggat keberatan ke PN: 14 hari kerja (ayat (2)). Dasar: UU 8/1999 Pasal 56.",
     "source": {
       "title": "UU No. 8 Tahun 1999 tentang Perlindungan Konsumen",
-      "reference": "Pasal 56 ayat (1)-(2)",
+      "reference": "UU 8/1999 Pasal 56",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-8-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 56 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Dalam waktu paling lambat 7 (tujuh) hari kerja sejak menerima putusan badan penyelesaian sengketa konsumen sebagaimana dimaksud dalam Pasal 55 pelaku usaha wajib melaksanakan putusan tersebut. Para pihak dapat mengajukan keberatan kepada Pengadilan Negeri paling lambat 14 (empat belas) hari kerja setelah menerima pemberitahuan putusan tersebut. Pelaku usaha yang tidak mengajukan keberatan dalam jangka waktu sebagaimana dimaksud pada ayat 2 dianggap menerima putusan badan penyelesaian sengketa konsumen."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-keberatan-14-hari",
@@ -777,15 +788,26 @@
       "Dilarang dan batal demi hukum"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 18 ayat (1) huruf d melarang klausula baku yang memberi kuasa dari konsumen kepada pelaku usaha untuk segala tindakan sepihak atas barang yang dibeli secara angsuran; ayat (3): batal demi hukum.",
+    "explanation": "Pasal 18 ayat (1) huruf d melarang klausula baku yang memberi kuasa dari konsumen kepada pelaku usaha untuk segala tindakan sepihak atas barang yang dibeli secara angsuran; ayat (3): batal demi hukum. Dasar: UU 8/1999 Pasal 18.",
     "source": {
       "title": "UU No. 8 Tahun 1999 tentang Perlindungan Konsumen",
-      "reference": "Pasal 18 ayat (1) huruf d, ayat (3)",
+      "reference": "UU 8/1999 Pasal 18",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-8-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 18 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku usaha dilarang mencantumkan klausula baku yang letak atau bentuknya sulit terlihat atau tidak dapat dibaca secara jelas, atau yang pengungkapannya sulit dimengerti. Setiap klausula baku yang telah ditetapkan oleh pelaku usaha pada dokumen atau perjanjian yang memenuhi ketentuan sebagaimana dimaksud pada ayat 1 dan ayat 2 dinyatakan batal demi hukum. Pelaku usaha wajib menyesuaikan klausula baku yang bertentangan dengan Undang-undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-kewajiban-konsumen",

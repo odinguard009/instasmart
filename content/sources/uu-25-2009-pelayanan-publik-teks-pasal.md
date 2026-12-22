@@ -77,3 +77,11 @@
 ## UU 25/2009 Pasal 51
 
 > Masyarakat dapat menggugat Penyelenggara atau Pelaksana melalui peradilan tata usaha negara apabila pelayanan yang diberikan menimbulkan kerugian di bidang tata usaha negara.
+
+## UU 25/2009 Pasal 31
+
+> (1) Biaya/tarif pelayanan publik pada dasarnya merupakan tanggung jawab negara dan/atau masyarakat. (2) Biaya/tarif pelayanan publik yang merupakan tanggung jawab negara sebagaimana dimaksud pada ayat (1) dibebankan kepada negara apabila diwajibkan dalam peraturan perundang-undangan. (3) Biaya/tarif pelayanan publik selain yang diwajibkan oleh peraturan perundang-undangan sebagaimana dimaksud pada ayat (2) dibebankan kepada penerima pelayanan publik. (4) Penentuan biaya/tarif pelayanan publik sebagaimana dimaksud pada ayat (2) dan ayat (3) ditetapkan dengan persetujuan Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, dan berdasarkan peraturan perundang-undangan.
+
+## UU 25/2009 Pasal 40
+
+> (1) Masyarakat berhak mengadukan penyelenggaraan pelayanan publik kepada Penyelenggara, ombudsman, dan/atau Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota. (2) Masyarakat yang melakukan pengaduan sebagaimana dimaksud pada ayat (1) dijamin hak-haknya oleh peraturan perundang-undangan. (3) Pengaduan sebagaimana dimaksud pada ayat (1) dilakukan terhadap: a. Penyelenggara yang tidak melaksanakan kewajiban dan/atau melanggar larangan; dan b. Pelaksana yang memberi pelayanan yang tidak sesuai dengan standar pelayanan.

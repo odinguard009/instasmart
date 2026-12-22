@@ -204,14 +204,25 @@
       "memiliki tanah negara tanpa batas"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 35 UUPA.",
+    "explanation": "Pasal 35 UUPA. Dasar: UU 5/1960 Pasal 35.",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960, PP 24/1997, PP 18/2021)",
-      "reference": "UU 5/1960 (UUPA); PP 24/1997; PP 18/2021 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1960 Pasal 35"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 35 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak guna bangunan adalah hak untuk mendirikan dan mempunyai bangunan-bangunan atas tanah yang bukan miliknya sendiri, dengan jangka waktu paling lama 30 tahun. Atas permintaan pemegang hak dan dengan mengingat keperluan serta keadaan bangunan-bangunannya, jangka waktu tersebut dalam ayat (1) dapat diperpanjang dengan waktu paling lama 20 tahun. Hak guna bangunan dapat beralih dan dialihkan kepada pihak lain."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-gen-009",

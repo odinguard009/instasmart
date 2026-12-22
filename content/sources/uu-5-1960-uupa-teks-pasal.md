@@ -125,3 +125,23 @@
 ## UU 5/1960 (judul)
 
 > UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1960 TENTANG PERATURAN DASAR POKOK-POKOK AGRARIA
+
+## UU 5/1960 Pasal 35
+
+> Hak guna bangunan adalah hak untuk mendirikan dan mempunyai bangunan-bangunan atas tanah yang bukan miliknya sendiri, dengan jangka waktu paling lama 30 tahun. Atas permintaan pemegang hak dan dengan mengingat keperluan serta keadaan bangunan-bangunannya, jangka waktu tersebut dalam ayat (1) dapat diperpanjang dengan waktu paling lama 20 tahun. Hak guna bangunan dapat beralih dan dialihkan kepada pihak lain.
+
+## UU 5/1960 Pasal 21
+
+> Hanya warganegara Indonesia dapat mempunyai hak milik. Oleh Pemerintah ditetapkan badan-badan hukum yang dapat mempunyai hak milik dan syarat-syaratnya. Orang asing yang sesudah berlakunya Undang-undang ini memperoleh hak milik karena pewarisan tanpa wasiat atau percampuran harta karena perkawinan, demikian pula warganegara Indonesia yang mempunyai hak milik dan setelah berlakunya undangundang ini kehilangan kewarganegaraannya wajib melepaskan hak itu di dalam jangka waktu satu tahun sejak diperolehnya hak tersebut atau hilangnya kewarganegaraan itu.
+
+## UU 5/1960 Pasal 43
+
+> Sepanjang mengenai tanah yang dikuasai langsung oleh Negara maka hak pakai hanya dapat dialihkan kepada pihak lain dengan izin penjabat yang berwenang. Hak pakai atas tanah milik hanya dapat dialihkan kepada pihak lain, jika hal itu dimungkinkan dalam perjanjian yang bersangkutan. Bagian VII Hak sewa untuk bangunan
+
+## UU 5/1960 Pasal 10
+
+> Setiap orang dan badan hukum yang mempunyai sesuatu hak atas tanah pertanian pada azasnya diwajibkan mengerjakan atau mengusahakannya sendiri secara aktif, dengan mencegah cara-cara pemerasan. Pelaksanaan dari pada ketentuan dalam ayat (1) ini akan diatur lebih lanjut dengan peraturan perundangan. Pengecualian terhadap azas tersebut pada ayat (1) pasal ini diatur dalam peraturan perundangan.
+
+## UU 5/1960 Pasal 12
+
+> Segala usaha bersama dalam lapangan agraria didasarkan atas kepentingan bersama dalam rangka kepentingan nasional, dalam bentuk koperasi atau bentuk-bentuk gotongroyong lainnya. Negara dapat bersama-sama dengan pihak lain menyelenggarakan usaha-usaha dalam lapangan agraria.

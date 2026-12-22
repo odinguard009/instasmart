@@ -125,3 +125,19 @@
 ## UU 39/1999 Pasal 28 ayat (1)
 
 > Setiap orang berhak mencari suaka untuk memperoleh perlindungan politik dari negara lain. (2) Hak sebagaimana dimaksud dalam ayat (1) tidak berlaku bagi mereka yang melakukan kejah
+
+## UU 39/1999 Pasal 4
+
+> Pasal 4 Hak untuk hidup, hak untuk tidak disiksa, hak kebebasan pribadi, pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi dan persamaan di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apapun dan oleh siapapun.
+
+## UU 39/1999 Pasal 1 angka 7
+
+> 7. Komisi Nasional Hak Asasi Manusia yang selanjutnya disebut Komnas HAM adalah lembaga mandiri yang kedudukannya setingkat dengan lembaga negara lainnya yang berfungsi melaksanakan pengkajian, penelitian, penyuluhan, pemantauan, dan mediasi hak asasi manusia.
+
+## UU 39/1999 Pasal 18 ayat (4)
+
+> (4) Setiap orang yang diperiksa berhak mendapatkan bantuan hukum sejak saat penyidikan sampai adanya putusan pengadilan yang telah memperoIeh kekuatan hukum tetap.
+
+## UU 39/1999 Pasal 9 ayat (1)
+
+> Pasal 9 (1) Setiap orang berhak untuk hidup, mempenahankan hidup dan meningkatkan taraf kehidupannya.

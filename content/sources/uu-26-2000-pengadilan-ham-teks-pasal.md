@@ -81,3 +81,7 @@
 ## UU 26/2000 Pasal 2
 
 > Pengadilan HAM merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum. Bagian Kedua Tempat Kedudukan
+
+## UU 26/2000 Pasal 8
+
+> Kejahatan genosida sebagaimana dimaksud dalam Pasal 7 huruf a adalah setiap perbuatan yang dilakukan dengan maksud untuk menghancurkan atau memusnahkan seluruh atau sebagian kelompok bangsa, ras, kelompok etnis, kelompok agama,

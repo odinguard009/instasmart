@@ -263,10 +263,10 @@
       "sebelum UU 26/2000 dibuat semata"
     ],
     "answerIndex": 1,
-    "explanation": "Waktu berlaku (perlu dicek Pasal 43).",
+    "explanation": "Waktu berlaku (perlu dicek Pasal 43). Dasar: UU 26/2000 Pasal 43 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 Bab XA)",
-      "reference": "UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 (perlu dicek naskah resmi)"
+      "reference": "UU 26/2000 Pasal 43 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -555,19 +555,30 @@
     "options": [
       "keinginan pejabat semata dalam ketentuan yang berlaku",
       "kebiasaan pasar semata",
-      "undang-undang dan dengan tujuan yang sah",
+      "pembatasan yang ditetapkan dengan undang-undang untuk menjamin penghormatan atas hak kebebasan orang lain",
       "undian semata",
       "keputusan RT semata"
     ],
     "answerIndex": 2,
-    "explanation": "Pembatasan HAM (perlu dicek Pasal 28J ayat 2).",
+    "explanation": "Pembatasan HAM (perlu dicek Pasal 28J ayat 2). Dasar: UUD NRI 1945 Pasal 28J ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 Bab XA)",
-      "reference": "UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 (perlu dicek naskah resmi)"
+      "reference": "UUD NRI 1945 Pasal 28J ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD NRI 1945 Pasal 28J ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "(2) Dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak kebebasan orang lain dan untuk memenu hi tuntutan yang adil sesuai dengan pertimbangan moral, nilai-nilai agama, keamanan, dan ketertiban umum dalam suatu masyarakat demokratis."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g8-022",

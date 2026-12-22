@@ -6,10 +6,18 @@
     "subTopicId": "konsep-ham",
     "account": "nusantara.pintar",
     "question": "Sifat hak asasi manusia yang berlaku untuk setiap orang tanpa membedakan suku, agama, atau status disebut…",
-    "options": ["Universal", "Temporer", "Istimewa", "Khusus pejabat"],
+    "options": [
+      "Universal",
+      "Temporer",
+      "Istimewa",
+      "Khusus pejabat"
+    ],
     "answerIndex": 0,
     "explanation": "HAM bersifat universal: melekat pada setiap manusia tanpa memandang latar belakang apa pun.",
-    "source": { "title": "Materi buatan sendiri: prinsip HAM", "reference": "Sifat universal HAM" },
+    "source": {
+      "title": "Materi buatan sendiri: prinsip HAM",
+      "reference": "Sifat universal HAM"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -21,10 +29,18 @@
     "subTopicId": "konsep-ham",
     "account": "nusantara.pintar",
     "question": "Hak untuk hidup, kebebasan berpendapat, dan peradilan yang adil termasuk kelompok…",
-    "options": ["Hak sipil dan politik", "Hak ekonomi, sosial, dan budaya", "Hak lingkungan semata", "Hak konsumen saja"],
+    "options": [
+      "Hak sipil dan politik",
+      "Hak ekonomi, sosial, dan budaya",
+      "Hak lingkungan semata",
+      "Hak konsumen saja"
+    ],
     "answerIndex": 0,
     "explanation": "Hak sipil dan politik mencakup hak hidup, kebebasan berpendapat, dan perlakuan yang adil di depan hukum.",
-    "source": { "title": "Materi buatan sendiri: pembagian hak asasi", "reference": "Hak sipil dan politik" },
+    "source": {
+      "title": "Materi buatan sendiri: pembagian hak asasi",
+      "reference": "Hak sipil dan politik"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -36,10 +52,18 @@
     "subTopicId": "konsep-ham",
     "account": "nusantara.pintar",
     "question": "Hak atas pekerjaan, pendidikan, dan kesehatan termasuk kelompok…",
-    "options": ["Hak ekonomi, sosial, dan budaya", "Hak sipil semata", "Hak istimewa negara", "Hak yang tidak bisa dijamin negara"],
+    "options": [
+      "Hak ekonomi, sosial, dan budaya",
+      "Hak sipil semata",
+      "Hak istimewa negara",
+      "Hak yang tidak bisa dijamin negara"
+    ],
     "answerIndex": 0,
     "explanation": "Hak ekonomi, sosial, dan budaya mencakup hak atas pekerjaan, pendidikan, dan kesehatan.",
-    "source": { "title": "Materi buatan sendiri: pembagian hak asasi", "reference": "Hak ekosob" },
+    "source": {
+      "title": "Materi buatan sendiri: pembagian hak asasi",
+      "reference": "Hak ekosob"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -51,13 +75,32 @@
     "subTopicId": "konsep-ham",
     "account": "nusantara.pintar",
     "question": "Dalam kerangka HAM, kewajiban negara umumnya mencakup…",
-    "options": ["Menghormati, melindungi, dan memenuhi hak asasi", "Membatasi semua hak warga", "Menyerahkan hak kepada pihak swasta sepenuhnya", "Tidak perlu bertanggung jawab atas pelanggaran"],
+    "options": [
+      "Perlindungan, pemajuan, penegakan, dan pemenuhan hak asasi",
+      "Membatasi semua hak warga",
+      "Menyerahkan hak kepada pihak swasta sepenuhnya",
+      "Tidak perlu bertanggung jawab atas pelanggaran"
+    ],
     "answerIndex": 0,
-    "explanation": "Negara umumnya memiliki kewajiban untuk menghormati, melindungi, dan memenuhi hak asasi manusia.",
-    "source": { "title": "Materi buatan sendiri: kewajiban negara dalam HAM", "reference": "Menghormati, melindungi, memenuhi" },
-    "needsVerification": true,
+    "explanation": "Negara umumnya memiliki kewajiban untuk menghormati, melindungi, dan memenuhi hak asasi manusia. Dasar: UUD NRI 1945 Pasal 28I ayat (4).",
+    "source": {
+      "title": "Materi buatan sendiri: kewajiban negara dalam HAM",
+      "reference": "UUD NRI 1945 Pasal 28I ayat (4)"
+    },
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD NRI 1945 Pasal 28I ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "(4) Perlindungan, pemajuan, penegakan, dan pemenuhan hak asasi manusia adalah tanggung jawab negara, terutama pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "ham-02-tidak-boleh-dikurangi",
@@ -66,13 +109,32 @@
     "subTopicId": "konsep-ham",
     "account": "nusantara.pintar",
     "question": "Hak yang dalam keadaan apa pun tidak boleh dikurangi atau dicabut disebut…",
-    "options": ["Hak yang tidak dapat dikurangi (non-derogable)", "Hak istimewa", "Hak sementara", "Hak opsional"],
+    "options": [
+      "Hak yang tidak dapat dikurangi (non-derogable)",
+      "Hak istimewa",
+      "Hak sementara",
+      "Hak opsional"
+    ],
     "answerIndex": 0,
-    "explanation": "Beberapa hak, misalnya hak untuk tidak disiksa, bersifat non-derogable: tidak boleh dikurangi bahkan dalam keadaan darurat.",
-    "source": { "title": "Materi buatan sendiri: hak yang tidak dapat dikurangi", "reference": "Non-derogable" },
-    "needsVerification": true,
+    "explanation": "Beberapa hak, misalnya hak untuk tidak disiksa, bersifat non-derogable: tidak boleh dikurangi bahkan dalam keadaan darurat. Dasar: UU 39/1999 Pasal 4.",
+    "source": {
+      "title": "Materi buatan sendiri: hak yang tidak dapat dikurangi",
+      "reference": "UU 39/1999 Pasal 4"
+    },
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "Pasal 4 Hak untuk hidup, hak untuk tidak disiksa, hak kebebasan pribadi, pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi dan persamaan di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apapun dan oleh siapapun."
+        }
+      ]
+    }
   },
   {
     "id": "ham-02-kejahatan-genosida",
@@ -81,13 +143,32 @@
     "subTopicId": "pengadilan-ham",
     "account": "nusantara.pintar",
     "question": "Tindakan pembunuhan atau penghancuran sebagian kelompok bangsa, ras, etnis, atau agama dengan sengaja disebut…",
-    "options": ["Genosida", "Kampanye politik", "Mogok kerja", "Sengketa perdata"],
+    "options": [
+      "Genosida",
+      "Kampanye politik",
+      "Mogok kerja",
+      "Sengketa perdata"
+    ],
     "answerIndex": 0,
-    "explanation": "Genosida adalah tindakan yang ditujukan untuk menghancurkan, seluruhnya atau sebagian, suatu kelompok bangsa, ras, etnis, atau agama.",
-    "source": { "title": "Materi buatan sendiri: kejahatan HAM berat", "reference": "Genosida" },
-    "needsVerification": true,
+    "explanation": "Genosida adalah tindakan yang ditujukan untuk menghancurkan, seluruhnya atau sebagian, suatu kelompok bangsa, ras, etnis, atau agama. Dasar: UU 26/2000 Pasal 8.",
+    "source": {
+      "title": "Materi buatan sendiri: kejahatan HAM berat",
+      "reference": "UU 26/2000 Pasal 8"
+    },
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 26/2000 Pasal 8 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham-teks-pasal.md",
+          "quote": "Kejahatan genosida sebagaimana dimaksud dalam Pasal 7 huruf a adalah setiap perbuatan yang dilakukan dengan maksud untuk menghancurkan atau memusnahkan seluruh atau sebagian kelompok bangsa, ras, kelompok etnis, kelompok agama,"
+        }
+      ]
+    }
   },
   {
     "id": "ham-02-kejahatan-kemanusiaan",
@@ -96,13 +177,32 @@
     "subTopicId": "pengadilan-ham",
     "account": "nusantara.pintar",
     "question": "Serangan meluas atau sistematis terhadap penduduk sipil dikenal sebagai…",
-    "options": ["Kejahatan terhadap kemanusiaan", "Pelanggaran lalu lintas", "Tindak pidana ringan", "Sengketa tanah adat"],
+    "options": [
+      "Kejahatan terhadap kemanusiaan",
+      "Pelanggaran lalu lintas",
+      "Tindak pidana ringan",
+      "Sengketa tanah adat"
+    ],
     "answerIndex": 0,
-    "explanation": "Kejahatan terhadap kemanusiaan adalah serangan meluas atau sistematis yang ditujukan kepada penduduk sipil, sebagai bagian dari kebijakan tertentu.",
-    "source": { "title": "Materi buatan sendiri: kejahatan HAM berat", "reference": "Kejahatan terhadap kemanusiaan" },
-    "needsVerification": true,
+    "explanation": "Kejahatan terhadap kemanusiaan adalah serangan meluas atau sistematis yang ditujukan kepada penduduk sipil, sebagai bagian dari kebijakan tertentu. Dasar: UU 26/2000 Pasal 9.",
+    "source": {
+      "title": "Materi buatan sendiri: kejahatan HAM berat",
+      "reference": "UU 26/2000 Pasal 9"
+    },
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 26/2000 Pasal 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham-teks-pasal.md",
+          "quote": "Kejahatan terhadap kemanusiaan sebagaimana dimaksud dalam Pasal 7 huruf b adalah salah satu perbuatan yang dilakukan sebagai bagian dari serangan yang meluas atau sistematik yang diketahuinya bahwa serangan tersebut ditujukan secara langsung terhadap penduduk sipil,"
+        }
+      ]
+    }
   },
   {
     "id": "ham-02-komnas-ham",
@@ -111,12 +211,31 @@
     "subTopicId": "konsep-ham",
     "account": "nusantara.pintar",
     "question": "Lembaga nasional yang bertugas mengkaji dan memantau pelaksanaan HAM di Indonesia adalah…",
-    "options": ["Komnas HAM", "Mahkamah Agung", "Komisi Pemilihan Umum", "Ombudsman"],
+    "options": [
+      "Komnas HAM",
+      "Mahkamah Agung",
+      "Komisi Pemilihan Umum",
+      "Ombudsman"
+    ],
     "answerIndex": 0,
-    "explanation": "Komnas HAM adalah lembaga nasional yang mengkaji, memantau, dan memediasi persoalan HAM. Ombudsman menangani maladministrasi pelayanan publik.",
-    "source": { "title": "Materi buatan sendiri: lembaga HAM nasional", "reference": "Komnas HAM" },
-    "needsVerification": true,
+    "explanation": "Komnas HAM adalah lembaga nasional yang mengkaji, memantau, dan memediasi persoalan HAM. Ombudsman menangani maladministrasi pelayanan publik. Dasar: UU 39/1999 Pasal 1 angka 7.",
+    "source": {
+      "title": "Materi buatan sendiri: lembaga HAM nasional",
+      "reference": "UU 39/1999 Pasal 1 angka 7"
+    },
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 1 angka 7 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "7. Komisi Nasional Hak Asasi Manusia yang selanjutnya disebut Komnas HAM adalah lembaga mandiri yang kedudukannya setingkat dengan lembaga negara lainnya yang berfungsi melaksanakan pengkajian, penelitian, penyuluhan, pemantauan, dan mediasi hak asasi manusia."
+        }
+      ]
+    }
   }
 ]

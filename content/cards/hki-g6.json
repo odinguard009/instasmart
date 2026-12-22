@@ -480,18 +480,29 @@
       "RT setempat atau sejenisnya",
       "notaris",
       "kantor pos",
-      "LMK yang berwenang",
+      "Lembaga Manajemen Kolektif",
       "kepala desa"
     ],
     "answerIndex": 3,
-    "explanation": "Royalti (perlu dicek).",
+    "explanation": "Royalti (perlu dicek). Dasar: UU 28/2014 Pasal 87 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 87 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 87 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Pengguna Hak Cipta dan Hak Terkait yang memanfaatkan Hak sebagaimana dimaksud pada ayat (1) membayar Royalti kepada Pencipta, Pemegang Hak Cipta, atau pemilik Hak Terkait, melalui Lembaga Manajemen Kolektif."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-017",
@@ -1322,19 +1333,30 @@
     "options": [
       "harga barang",
       "nomor rekening",
-      "sumber dan nama pencipta",
+      "sumbernya, secara lengkap",
       "tanggal lahir pembaca menurut ketentuan lain",
       "alamat RT"
     ],
     "answerIndex": 2,
-    "explanation": "Kewajiban sumber.",
+    "explanation": "Kewajiban sumber. Dasar: UU 28/2014 Pasal 44 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014 Pasal 44"
+      "reference": "UU 28/2014 Pasal 44 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 44 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "tidak dianggap sebagai pelanggaran Hak Cipta jika sumbernya disebutkan atau dicantumkan secara lengkap untuk keperluan:"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-048",

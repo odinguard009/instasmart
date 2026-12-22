@@ -221,3 +221,11 @@
 ## UU 28/2014 Pasal 1 (Pembajakan)
 
 > Pembajakan adalah Penggandaan Ciptaan dan/atau produk Hak Terkait secara tidak sah dan pendistribusian barang hasil penggandaan dimaksud secara luas untuk memperoleh keuntungan ekonomi. Penggunaan Secara Komersial adalah pemanfaatan Ciptaan dan/atau produk Hak
+
+## UU 28/2014 Pasal 69 ayat (4)
+
+> Kecuali terbukti sebaliknya, surat pencatatan Ciptaan sebagaimana dimaksud pada ayat (1) merupakan bukti awal kepemilikan suatu Ciptaan atau produk Hak Terkait.
+
+## UU 28/2014 Pasal 9 ayat (3)
+
+> Setiap Orang yang tanpa izin Pencipta atau Pemegang Hak Cipta dilarang melakukan Penggandaan dan/atau Penggunaan Secara Komersial Ciptaan.

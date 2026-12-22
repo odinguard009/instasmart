@@ -189,3 +189,27 @@
 ## UU 32/2009 Pasal 15
 
 > (1) Pemerintah dan pemerintah daerah wajib membuat KLHS untuk memastikan bahwa prinsip pembangunan berkelanjutan telah menjadi dasar dan terintegrasi dalam pembangunan suatu wilayah dan/atau kebijakan, rencana, dan/atau program. (2) Pemerintah dan pemerintah daerah wajib melaksanakan KLHS sebagaimana dimaksud pada ayat (1) ke dalam penyusunan atau evaluasi: a. rencana . . . - 16 - a. rencana tata ruang wilayah (RTRW) beserta rencana rincinya, rencana pembangunan jangka panjang (RPJP), dan rencana pembangunan jangka menengah (RPJM) nasional, provinsi, dan kabupaten/kota; dan b. kebijakan, rencana, dan/atau program yang berpotensi menimbulkan dampak dan/atau risiko lingkungan hidup. (3) KLHS dilaksanakan dengan mekanisme: a.
+
+## UU 32/2009 Pasal 10 ayat (5)
+
+> (5) RPPLH . . . - 13 - (5) RPPLH menjadi dasar penyusunan dan dimuat dalam rencana pembangunan jangka panjang dan rencana pembangunan jangka menengah.
+
+## UU 32/2009 Pasal 95
+
+> (1) Dalam rangka penegakan hukum terhadap pelaku tindak pidana lingkungan hidup, dapat dilakukan penegakan hukum terpadu antara penyidik pegawai negeri sipil, kepolisian, dan kejaksaan di bawah koordinasi Menteri. (2) Ketentuan lebih lanjut mengenai pelaksanaan penegakan hukum terpadu diatur dengan peraturan perundang- undangan. Bagian Kedua Pembuktian
+
+## UU 32/2009 Pasal 91 dan 92
+
+> (1) Dalam rangka pelaksanaan tanggung jawab perlindungan dan pengelolaan lingkungan hidup, organisasi lingkungan hidup berhak mengajukan gugatan untuk kepentingan pelestarian fungsi lingkungan hidup. (2) Hak mengajukan gugatan terbatas pada tuntutan untuk melakukan tindakan tertentu tanpa adanya tuntutan ganti rugi, kecuali biaya atau pengeluaran riil. (3) Organisasi lingkungan hidup dapat mengajukan gugatan apabila memenuhi persyaratan: a. berbentuk . . . - 57 - a. berbentuk badan hukum; b.
+
+## UU 32/2009 Pasal 104
+
+> Setiap orang yang melakukan dumping limbah dan/atau bahan ke media lingkungan hidup tanpa izin sebagaimana dimaksud dalam Pasal 60, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
+
+## UU 32/2009 Pasal 57 ayat (4)
+
+> (4) Pelestarian fungsi atmosfer sebagaimana dimaksud pada ayat (1) huruf c meliputi: a. upaya mitigasi dan adaptasi perubahan iklim; b. upaya perlindungan lapisan ozon; dan c. upaya perlindungan terhadap hujan asam.
+
+## UU 32/2009 Pasal 94
+
+> (1) Selain penyidik pejabat polisi Negara Republik Indonesia, pejabat pegawai negeri sipil tertentu di lingkungan instansi pemerintah yang lingkup tugas dan tanggung jawabnya di bidang perlindungan dan pengelolaan lingkungan hidup diberi wewenang sebagai penyidik sebagaimana dimaksud dalam Hukum Acara Pidana untuk melakukan penyidikan tindak pidana lingkungan hidup. (2) Penyidik pejabat pegawai negeri sipil berwenang: a. melakukan pemeriksaan atas kebenaran laporan atau keterangan berkenaan dengan tindak pidana di bidang perlindungan dan pengelolaan lingkungan hidup; b.

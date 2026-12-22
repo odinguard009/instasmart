@@ -77,3 +77,7 @@
 ## UU 26/2000 (judul)
 
 > UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 26 TAHUN 2000 TENTANG PENGADILAN HAK ASASI MANUSIA
+
+## UU 26/2000 Pasal 2
+
+> Pengadilan HAM merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum. Bagian Kedua Tempat Kedudukan

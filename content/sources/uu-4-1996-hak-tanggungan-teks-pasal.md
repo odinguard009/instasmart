@@ -77,3 +77,7 @@
 ## UU 4/1996 Pasal 27
 
 > Ketentuan Undang-undang ini berlaku juga terhadap pembebanan hak jaminan atas Rumah Susun dan Hak Milik atas Satuan Rumah Susun.
+
+## UU 4/1996 Pasal 1 angka 4
+
+> 4. Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, adalah pejabat umum yang diberi wewenang untuk membuat akta pemindahan hak atas tanah, akta pembebanan hak atas tanah, dan akta pemberian kuasa membebankan Hak Tanggungan menurut peraturan perundang-undangan yang berlaku; 5.

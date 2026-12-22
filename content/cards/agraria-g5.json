@@ -510,14 +510,25 @@
       "pengurus RT"
     ],
     "answerIndex": 1,
-    "explanation": "PPAT (perlu dicek).",
+    "explanation": "PPAT (perlu dicek). Dasar: UU 4/1996 Pasal 1 angka 4.",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960, PP 24/1997 pendaftaran tanah, UU 4/1996 hak tanggungan)",
-      "reference": "UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah; UU 4/1996 tentang Hak Tanggungan (perlu dicek naskah resmi)"
+      "reference": "UU 4/1996 Pasal 1 angka 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/1996 Pasal 1 angka 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-1996-hak-tanggungan-teks-pasal.md",
+          "quote": "4. Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, adalah pejabat umum yang diberi wewenang untuk membuat akta pemindahan hak atas tanah, akta pembebanan hak atas tanah, dan akta pemberian kuasa membebankan Hak Tanggungan menurut peraturan perundang-undangan yang berlaku; 5."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-g5-019",

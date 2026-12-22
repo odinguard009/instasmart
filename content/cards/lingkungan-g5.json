@@ -798,14 +798,25 @@
       "kepentingan pribadi"
     ],
     "answerIndex": 0,
-    "explanation": "Legal standing LSM (perlu dicek).",
+    "explanation": "Legal standing LSM (perlu dicek). Dasar: UU 32/2009 Pasal 92 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH; UU 18/2008 tentang Pengelolaan Sampah; UU 41/1999 tentang Kehutanan)",
-      "reference": "UU 32/2009; UU 18/2008; UU 41/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 92 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 92 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Dalam rangka pelaksanaan tanggung jawab perlindungan dan pengelolaan lingkungan hidup, organisasi lingkungan hidup berhak mengajukan gugatan untuk kepentingan pelestarian fungsi lingkungan hidup. (2) Hak mengajukan gugatan terbatas pada tuntutan untuk melakukan tindakan tertentu tanpa adanya tuntutan ganti rugi, kecuali biaya atau pengeluaran riil. (3) Organisasi lingkungan hidup dapat mengajukan gugatan apabila memenuhi persyaratan: a. berbentuk . . . - 57 - a. berbentuk badan hukum; b."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g5-031",

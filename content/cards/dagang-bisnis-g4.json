@@ -560,14 +560,25 @@
       "Pengadilan Pajak"
     ],
     "answerIndex": 1,
-    "explanation": "Pengadilan Niaga.",
+    "explanation": "Pengadilan Niaga. Dasar: UU 40/2007 Pasal 104 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 104 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 104 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "(1) Direksi tidak berwenang mengajukan permohonan pailit atas Perseroan sendiri kepada pengadilan niaga sebelum memperoleh persetujuan RUPS, dengan tidak mengurangi ketentuan sebagaimana diatur dalam Undang-Undang tentang Kepailitan dan Penundaan Kewajiban Pembayaran Utang."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-022",

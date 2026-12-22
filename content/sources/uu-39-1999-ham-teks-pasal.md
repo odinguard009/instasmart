@@ -97,3 +97,19 @@
 ## UU 39/1999 Pasal 76
 
 > (1) Untuk mencapai tujuannya, Komnas HAM melaksanakan fungsi pengkajian, penelitian, penyuluhan. pemantauan, dan mediasi tentang hak asasi manusia. (2) Komnas HAM beranggotakan tokoh masyarakat yang profesional, berdedikasi dan berintegritas tinggi, menghayati cita-cita negara hukum dan negara kesejahteraan yang berintikan keadilan, menghormati hak asasi manusia dan kewajiban dasar manusia. (3) Komnas HAM berkedudukan di ibukota negara Republik Indonesia. (4) Perwakilan Komnas HAM dapat didirikan di daerah.
+
+## UU 39/1999 Pasal 3
+
+> (1) Setiap orang dilahirkan bebas dengan harkat dan martabat manusia yang sama dan sederajat serta dikaruniai akal dan hati nurani untuk hidup bermasyarakat, berbangsa, dan bernegara dalam semangat persaudaraan. (2) Setiap orang berhak atas pegakuan, jaminan, perlindungan dan perlakuan hukum yang adil serta mendapat kepastian hukum dan perlakuan yang sama di depan hukum. (3) Setiap orang berhak atas perlindungan hak asasi manusia dan kebebasan dasar manusia, tanpa diskriminasi.
+
+## UU 39/1999 Pasal 4
+
+> Hak untuk hidup, hak untuk tidak disiksa, hak kebebasan pribadi, pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi dan persamaan di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apapun dan oleh siapapun.
+
+## UU 39/1999 Pasal 89
+
+> (1) Untuk melaksanakan fungsi Komnas HAM dalam pengkajian dan penelitian sebagaimana dimaksud dalam Pasal 76, Komnas HAM bertugas dan berwenang melakukan : a. pengkajian dan penelitian berbagai instrumen internasional hak asasi manusia dengan tujuan memberikan saran-saran mengenai kemungkinan aksesi dan atau ratifikasi; b. pengkajian dan penelitian berbagai peraturan perundang-undangan untuk memberikan rekomendasi mengenai pembentukan, perubahan, dan pencabutan peraturan perundang-undangan yang berkaitan dengan hak asasi manusia; c. penerbitan hasil pengkajian dan penelitian; d. studi kepustakaan, studi lapangan dan studi banding di negara lain mengenai hak asasi manusia; e.
+
+## UU 39/1999 Pasal 33
+
+> (1) Setiap orang berhak untuk bebas dari penyiksaan, penghukuman atau perlakuan yang kejam, tidak manusiawi, merendahkan derajat dan martabat kemanusiaannya. (2) Setiap orang berhak untuk bebas dari penghilangan paksa dan penghilangan nyawa.

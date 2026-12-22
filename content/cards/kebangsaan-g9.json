@@ -488,14 +488,25 @@
       "lagu kebangsaan"
     ],
     "answerIndex": 0,
-    "explanation": "Semboyan pada lambang (perlu dicek).",
+    "explanation": "Semboyan pada lambang (perlu dicek). Dasar: UU 24/2009 Pasal 46.",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, simbol negara UU 24/2009, sejarah konstitusi Indonesia 1945-2002)",
-      "reference": "UUD NRI 1945; UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara serta Lagu Kebangsaan; catatan sejarah konstitusi (perlu dicek buku sejarah)"
+      "reference": "UU 24/2009 Pasal 46"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2009 Pasal 46 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2009-simbol-negara-teks-pasal.md",
+          "quote": "Lambang Negara Kesatuan Republik Indonesia berbentuk Garuda Pancasila yang kepalanya menoleh lurus ke sebelah kanan, perisai berupa jantung yang digantung dengan rantai pada leher Garuda, dan semboyan Bhinneka Tunggal Ika ditulis di atas pita yang dicengkeram oleh Garuda."
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g9-019",

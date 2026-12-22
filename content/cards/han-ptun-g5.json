@@ -276,14 +276,25 @@
       "atribusi, delegasi, atau mandat"
     ],
     "answerIndex": 4,
-    "explanation": "Sumber wewenang (perlu dicek UU 30/2014).",
+    "explanation": "Sumber wewenang (perlu dicek UU 30/2014). Dasar: UU 30/2014 Pasal 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UU 30/2014 Pasal 11"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 11 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Kewenangan diperoleh melalui Atribusi, Delegasi, dan/atau Mandat. Paragraf 2 Atribusi"
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-012",
@@ -372,14 +383,25 @@
       "rapat RT semata"
     ],
     "answerIndex": 2,
-    "explanation": "Upaya administratif (perlu dicek).",
+    "explanation": "Upaya administratif (perlu dicek). Dasar: UU 30/2014 Pasal 75.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UU 30/2014 Pasal 75"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 75 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Warga Masyarakat yang dirugikan terhadap Keputusan dan/atau Tindakan dapat mengajukan Upaya Administratif kepada Pejabat Pemerintahan atau Atasan Pejabat yang menetapkan dan/atau melakukan Keputusan dan/atau Tindakan. Upaya Administratif sebagaimana dimaksud pada ayat (1) terdiri atas: keberatan; dan banding. Upaya Administratif sebagaimana dimaksud pada ayat (2) tidak menunda pelaksanaan Keputusan dan/atau Tindakan, kecuali: ditentukan lain dalam undang-undang; dan menimbulkan kerugian yang lebih besar."
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-016",

@@ -838,10 +838,10 @@
       "bunga bank"
     ],
     "answerIndex": 0,
-    "explanation": "Royalti penyiaran.",
+    "explanation": "Royalti penyiaran. Dasar: UU 28/2014 Pasal 87.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 87"
     },
     "needsVerification": true,
     "status": "draft",
@@ -862,14 +862,25 @@
       "merek barang"
     ],
     "answerIndex": 0,
-    "explanation": "Fotografi sebagai ciptaan.",
+    "explanation": "Fotografi sebagai ciptaan. Dasar: UU 28/2014 Pasal 40.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 40"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 40 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Ciptaan yang dilindungi meliputi Ciptaan dalam bidang ilmu pengetahuan, seni, dan sastra, terdiri atas: buku, pamflet, perwajahan karya tulis yang diterbitkan, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu dan/atau musik dengan atau tanpa teks; drama, drama musikal, tari, koreografi, pewayangan, dan pantomim; karya seni rupa dalam segala bentuk seperti lukisan, gambar, ukiran, kaligrafi, seni pahat, patung, atau kolase; karya seni terapan; karya arsitektur; peta; karya seni batik atau seni motif lain; karya fotografi; Potret; karya sinematografi;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-030",

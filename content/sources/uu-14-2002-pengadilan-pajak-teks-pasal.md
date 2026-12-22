@@ -89,3 +89,7 @@
 ## UU 14/2002 Pasal 5 ayat (1)
 
 > (1) Pembinaan teknis peradilan bagi Pengadilan Pajak dilakukan oleh Mahkamah Agung. (2) Pembinaan organisasi, administrasi, dan keuangan bagi Pengadilan Pajak dilakukan oleh Departemen Keuangan. (3) Pembinaan sebagaimana dimaksud dalam ayat (1) dan ayat (2) tidak boleh mengurangi kebebasan Hakim dalam memeriksa dan memutus Sengketa Pajak. BAB II SUSUNAN PENGADILAN PAJAK Bagian Pertama Umum
+
+## UU 14/2002 Pasal 93 ayat (1)
+
+> Pasal 93 (1) Mahkamah Agung memeriksa dan memutus permohonan peninjauan kembali dengan ketentuan: a. dalam jangka waktu 6 (enam) bulan sejak permohonan peninjauan kembali diterima oleh Mahkamah Agung telah mengambil putusan, dalam hal Pengadilan Pajak mengambil putusan melalui pemeriksaan acara biasa; b. dalam jangka waktu 1 (satu) bulan sejak permohonan peninjauan kembali diterima oleh Mahkamah Agung telah mengambil putusan, dalam hal Pengadilan Pajak mengambil putusan melalui pemeriksaan acara cepat. (2) Putusan atas permohonan peninjauan kembali sebagaimana dimaksud dalam ayat (1) harus diucapkan dalam sidang terbuka untuk umum. BAB V KETENTUAN PERALIHAN Pasal 94 Pada saat Undang-undang ini mulai berlaku: 1.

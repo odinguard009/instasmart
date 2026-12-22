@@ -101,3 +101,27 @@
 ## UU 30/2014 Pasal 42
 
 > Bagian Ketiga Konflik Kepentingan Pasal 42 {{PUU-pasal| Pejabat Pemerintahan yang berpotensi memiliki Konflik Kepentingan dilarang menetapkan dan/atau melakukan Keputusan dan/atau Tindakan. Dalam hal Pejabat Pemerintahan memiliki Konflik Kepentingan sebagaimana dimaksud pada ayat (1) maka Keputusan dan/atau Tindakan ditetapkan dan/atau dilakukan oleh Atasan Pejabat atau pejabat lain sesuai dengan ketentuan peraturan perundang-undangan. Atasan Pejabat sebagaimana dimaksud pada ayat (2) terdiri atas: Presiden bagi menteri/pimpinan lembaga dan kepala daerah; menteri/pimpinan lembaga bagi pejabat di lingkungannya; kepala daerah bagi pejabat daerah; dan atasan langsung dari Pejabat Pemerintahan.
+
+## UU 30/2014 Pasal 11
+
+> Kewenangan diperoleh melalui Atribusi, Delegasi, dan/atau Mandat. Paragraf 2 Atribusi
+
+## UU 30/2014 Pasal 12
+
+> Badan dan/atau Pejabat Pemerintahan memperoleh Wewenang melalui Atribusi apabila: diatur dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan/atau undang-undang; merupakan Wewenang baru atau sebelumnya tidak ada; dan Atribusi diberikan kepada Badan dan/atau Pejabat Pemerintahan. Badan dan/atau Pejabat Pemerintahan yang memperoleh Wewenang melalui Atribusi, tanggung jawab Kewenangan berada pada Badan dan/atau Pejabat Pemerintahan yang bersangkutan.
+
+## UU 30/2014 Pasal 13
+
+> Pendelegasian Kewenangan ditetapkan berdasarkan ketentuan peraturan perundang-undangan. Badan dan/atau Pejabat Pemerintahan memperoleh Wewenang melalui Delegasi apabila: diberikan oleh Badan/Pejabat Pemerintahan kepada Badan dan/atau Pejabat Pemerintahan lainnya; ditetapkan dalam Peraturan Peraturan Presiden, Pemerintah, dan/atau Peraturan Daerah; dan merupakan Wewenang pelimpahan atau sebelumnya telah ada. Kewenangan yang didelegasikan kepada Badan dan/atau Pejabat Pemerintahan tidak dapat didelegasikan lebih lanjut, kecuali ditentukan lain dalam peraturan perundang-undangan.
+
+## UU 30/2014 Pasal 14
+
+> Badan dan/atau Pejabat Pemerintahan memperoleh Mandat apabila: ditugaskan oleh Badan dan/atau Pejabat Pemerintahan di atasnya; dan merupakan pelaksanaan tugas rutin. Pejabat yang melaksanakan tugas rutin sebagaimana dimaksud pada ayat (1) huruf b terdiri atas: pelaksana harian yang melaksanakan tugas rutin dari pejabat definitif yang berhalangan sementara; dan pelaksana tugas yang melaksanakan tugas rutin dari pejabat definitif yang berhalangan tetap. Badan dan/atau memberikan Pejabat Pejabat Mandat kepada Pemerintahan bawahannya, kecuali Pemerintahan lain dapat Badan dan/atau yang menjadi ditentukan lain dalam ketentuan peraturan perundang-undangan.
+
+## UU 30/2014 Pasal 26
+
+> Pejabat yang menggunakan Diskresi sebagaimana dimaksud dalam Pasal 25 ayat (1} dan ayat (2) wajib menguraikan maksud, tujuan, substansi, serta dampak administrasi dan keuangan. (2) Pejabat... Pejabat yang menggunakan Diskresi sebagaimana dimaksud pada ayat (1) wajib menyampaikan permohonan persetujuan secara tertulis kepada Atasan Pejabat. Dalam waktu 5 (lima) hari kerja setelah berkas permohonan diterima, Atasan Pejabat menetapkan persetujuan, petunjuk perbaikan, atau penolakan.
+
+## UU 30/2014 Pasal 78
+
+> Keputusan dapat diajukan banding dalam waktu paling lama 10 (sepuluh) hari kerja sejak keputusan upaya keberatan diterima. Banding sebagaimana dimaksud pada ayat (1) diajukan secara tertulis kepada Atasan Pejabat yang menetapkan Keputusan. (3) Dalam . . . Dalam hal banding sebagaimana dimaksud pada ayat (1) dikabulkan, Badan dan/atau Pejabat Pemerintahan wajib menetapkan Keputusan sesuai dengan permohonan banding. Badan dan/atau Pejabat Pemerintahan menyelesaikan banding paling lama 10 (sepuluh) hari kerja.

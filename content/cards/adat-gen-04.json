@@ -49,14 +49,25 @@
       "hukum pajak"
     ],
     "answerIndex": 1,
-    "explanation": "UU 32/2009 mengakui kearifan lokal.",
+    "explanation": "UU 32/2009 mengakui kearifan lokal. Dasar: UU 32/2009 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 Pasal 18B, UU 1/2023 KUHP, UU 32/2009 PPLH)",
-      "reference": "UUD 1945 Pasal 18B ayat (2); UU 1/2023 Pasal 2; UU 32/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "Perlindungan dan pengelolaan lingkungan hidup dilaksanakan berdasarkan asas: a. tanggung jawab negara; b. kelestarian dan keberlanjutan; c. keserasian dan keseimbangan; d. keterpaduan; e. manfaat; f. kehati-hatian; g. keadilan; h. ekoregion; i. keanekaragaman hayati; j. pencemar membayar; k. partisipatif; l. kearifan lokal; m. tata kelola pemerintahan yang baik; dan n. otonomi daerah. Bagian Kedua Tujuan"
+        }
+      ]
+    }
   },
   {
     "id": "adat-gen3-057",

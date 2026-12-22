@@ -161,3 +161,11 @@
 ## UU 40/2007 Pasal 142
 
 > (2) Dalam hal terjadi pembubaran Perseroan sebagaimana dimaksud pada ayat (1), a. wajib diikuti dengan likuidasi yang dilakukan oleh likuidator atau kurator; dan b. Perseroan tidak dapat melakukan perbuatan hukum, kecuali diperlukan untuk membereskan semua urusan Perseroan dalam rangka likuidasi. (3) Dalam hal pembubaran terjadi berdasarkan keputusan RUPS, jangka waktu berdirinya yang ditetapkan dalam anggaran dasar telah berakhir atau dengan dicabutnya kepailitan berdasarkan keputusan pengadilan niaga dan RUPS tidak menunjuk likuidator, Direksi bertindak selaku likuidator.
+
+## UU 40/2007 Pasal 104 ayat (1)
+
+> (1) Direksi tidak berwenang mengajukan permohonan pailit atas Perseroan sendiri kepada pengadilan niaga sebelum memperoleh persetujuan RUPS, dengan tidak mengurangi ketentuan sebagaimana diatur dalam Undang-Undang tentang Kepailitan dan Penundaan Kewajiban Pembayaran Utang.
+
+## UU 40/2007 Pasal 3 ayat (1)
+
+> Pemegang saham Perseroan tidak bertanggung jawab secara pribadi atas perikatan yang dibuat atas nama Perseroan dan tidak bertanggung jawab atas kerugian Perseroan melebihi saham yang dimiliki. Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku apabila: persyaratan Perseroan sebagai badan hukum belum atau tidak terpenuhi; pemegang saham yang bersangkutan baik langsung maupun tidak langsung dengan itikad buruk memanfaatkan Perseroan untuk kepentingan pribadi; pemegang saham yang bersangkutan terlibat dalam perbuatan melawan hukum yang dilakukan oleh Perseroan;

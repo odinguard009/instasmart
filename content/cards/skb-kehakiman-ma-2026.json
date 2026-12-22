@@ -1043,15 +1043,26 @@
       "keberatan kepada Direktur Jenderal Pajak"
     ],
     "answerIndex": 2,
-    "explanation": "UU 14/2002: Pengadilan Pajak adalah badan peradilan khusus di lingkungan peradilan TUN; terhadap putusannya hanya dapat diajukan peninjauan kembali ke MA. Pembinaan teknis peradilan oleh MA, organisasi dan keuangan oleh Menteri Keuangan.",
+    "explanation": "UU 14/2002: Pengadilan Pajak adalah badan peradilan khusus di lingkungan peradilan TUN; terhadap putusannya hanya dapat diajukan peninjauan kembali ke MA. Pembinaan teknis peradilan oleh MA, organisasi dan keuangan oleh Menteri Keuangan. Dasar: UU 14/2002 Pasal 89 ayat (1).",
     "simpleExplanation": "Pengadilan Pajak itu unik: putusannya langsung boleh diuji lewat PK di MA. Tidak ada banding, tidak ada kasasi.",
     "source": {
       "title": "UU No. 14 Tahun 2002 tentang Pengadilan Pajak",
-      "reference": "Ketentuan upaya hukum"
+      "reference": "UU 14/2002 Pasal 89 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2002 Pasal 89 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-teks-pasal.md",
+          "quote": "(1) Permohonan peninjauan kembali sebagaimana dimaksud dalam Pasal 77 ayat (3) hanya dapat diajukan 1 (satu) kali kepada Mahkamah Agung melalui Pengadilan Pajak. (2) Permohonan peninjauan kembali tidak menangguhkan atau menghentikan pelaksanaan putusan Pengadilan Pajak. (3) Permohonan peninjauan kembali dapat dicabut sebelum diputus, dan dalam hal sudah dicabut permohonan peninjauan kembali tersebut tidak dapat diajukan lagi."
+        }
+      ]
+    }
   },
   {
     "id": "skb-syariah-aceh",

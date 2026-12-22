@@ -173,3 +173,11 @@
 ## UU 28/2014 Pasal 40
 
 > Ciptaan yang dilindungi meliputi Ciptaan dalam bidang ilmu pengetahuan, seni, dan sastra, terdiri atas: buku, pamflet, perwajahan karya tulis yang diterbitkan, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu dan/atau musik dengan atau tanpa teks; drama, drama musikal, tari, koreografi, pewayangan, dan pantomim; karya seni rupa dalam segala bentuk seperti lukisan, gambar, ukiran, kaligrafi, seni pahat, patung, atau kolase; karya seni terapan; karya arsitektur; peta; karya seni batik atau seni motif lain; karya fotografi; Potret; karya sinematografi;
+
+## UU 28/2014 Pasal 87
+
+> Untuk mendapatkan hak ekonomi setiap Pencipta, Pemegang Hak Cipta, pemilik Hak Terkait menjadi anggota Lembaga Manajemen Kolektif agar dapat menarik imbalan yang wajar dari pengguna yang memanfaatkan Hak Cipta dan Hak Terkait dalam bentuk layanan publik yang bersifat komersial. Pengguna Hak Cipta dan Hak Terkait yang memanfaatkan Hak sebagaimana dimaksud pada ayat (1) membayar Royalti kepada Pencipta, Pemegang Hak Cipta, atau pemilik Hak Terkait, melalui Lembaga Manajemen Kolektif.
+
+## UU 28/2014 Pasal 36
+
+> Kecuali diperjanjikan lain, Pencipta dan Pemegang Hak Cipta atas Ciptaan yang dibuat dalam hubungan kerja atau berdasarkan pesanan yaitu pihak yang membuat Ciptaan.

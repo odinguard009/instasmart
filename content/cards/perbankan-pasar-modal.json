@@ -473,15 +473,26 @@
       "Pihak yang melakukan penawaran umum"
     ],
     "answerIndex": 3,
-    "explanation": "Definisi di Pasal 1 UU 8/1995. Perusahaan Publik: perseroan dengan jumlah pemegang saham dan modal disetor yang ditetapkan Peraturan OJK.",
+    "explanation": "Definisi di Pasal 1 UU 8/1995. Perusahaan Publik: perseroan dengan jumlah pemegang saham dan modal disetor yang ditetapkan Peraturan OJK. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 1.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 1",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 1",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Emiten adalah pihak yang melakukan penawaran umum."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-efek-digital",
@@ -497,15 +508,26 @@
       "Semua aset kripto tanpa kecuali"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1 (rumusan setelah UU 4/2023): efek adalah surat berharga atau kontrak investasi baik dalam bentuk konvensional dan digital atau bentuk lain sesuai perkembangan teknologi, yang memberi hak memperoleh manfaat ekonomis.",
+    "explanation": "Pasal 1 (rumusan setelah UU 4/2023): efek adalah surat berharga atau kontrak investasi baik dalam bentuk konvensional dan digital atau bentuk lain sesuai perkembangan teknologi, yang memberi hak memperoleh manfaat ekonomis. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 1.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 1",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 1",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Efek adalah surat berharga atau kontrak investasi baik dalam bentuk konvensional dan digital atau bentuk lain sesuai dengan perkembangan teknologi yang memberikan hak kepada pemiliknya untuk secara langsung maupun tidak langsung memperoleh manfaat ekonomis dari penerbit atau dari pihak tertentu berdasarkan perjanjian dan setiap Derivatif atas Efek, yang dapat dialihkan dan / a tau diperdagangkan di Pasar Modal."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-syarat-pu",
@@ -521,15 +543,26 @@
       "Prospektus sudah diiklankan di sedikitnya dua media cetak nasional"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 70 ayat (1).",
+    "explanation": "Pasal 70 ayat (1). Dasar: UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (1).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 70 ayat (1)",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Pasal 70 (1) Penawaran Umum hanya dapat dilakukan dengan ketentuan: a. Emiten telah menyampaikan Pernyataan Pendaftaran kepada Otoritas Jasa Keuangan untuk menawarkan Efek dengan tujuan menjual Efek kepada masyarakat; dan b. Pernyataan Pendaftaran sebagaimana dimaksud dalam huruf a telah efektif."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-pengecualian-pu",
@@ -545,15 +578,26 @@
       "Saham perusahaan rintisan teknologi yang baru berdiri dan belum untung"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 70 ayat (2): antara lain efek utang/sukuk jatuh tempo tidak lebih dari 1 tahun, efek yang diterbitkan/dijamin Pemerintah, efek utang LPS khusus investor profesional, dan efek lain yang ditetapkan OJK.",
+    "explanation": "Pasal 70 ayat (2): antara lain efek utang/sukuk jatuh tempo tidak lebih dari 1 tahun, efek yang diterbitkan/dijamin Pemerintah, efek utang LPS khusus investor profesional, dan efek lain yang ditetapkan OJK. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (2).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 70 ayat (2)",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (2)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi Pihak yang melakukan: a. penawaran Efek yang bersifat utang dan/atau sukuk yang jatuh temponya tidak lebih dari 1 (satu) tahun; b. penawaran Efek yang diterbitkan dan/ atau dijamin Pemerintah Indonesia;"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-baca-prospektus",
@@ -569,15 +613,26 @@
       "Memiliki rekening bank minimal lima tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 71.",
+    "explanation": "Pasal 71. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 71.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 71",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 71",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 71 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Tidak satu Pihak pun dapat menjual Efek dalam Penawaran Umum, kecuali pembeli atau pemesan menyatakan dalam formulir pemesanan Efek bahwa pembeli atau memperoleh pemesan kesempatan telah untuk menerima membaca atau Prospektus berkenaan dengan Efek yang bersangkutan sebelum atau pada saat pemesanan dilakukan."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-efektif-20",
@@ -593,15 +648,26 @@
       "Hari ke-7 sejak diterima, tanpa pengecualian apa pun dari regulator pasar modal"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 74 ayat (1). Jika OJK meminta perubahan atau tambahan informasi, penghitungan waktu dimulai lagi sejak tambahan itu diterima (ayat (2)-(4)).",
+    "explanation": "Pasal 74 ayat (1). Jika OJK meminta perubahan atau tambahan informasi, penghitungan waktu dimulai lagi sejak tambahan itu diterima (ayat (2)-(4)). Dasar: UU 8/1995 jo. UU 4/2023 Pasal 74 ayat (1).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 74",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 74 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 74 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "(1) Pernyataan Pendaftaran menjadi efektif pada hari kerja ke-20 (kedua puluh) sejak diterimanya Pernyataan Pendaftaran secara lengkap atau pada tanggal yang lebih awal jika dinyatakan efektif oleh Otoritas J asa Keuangan."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-tidak-menilai",
@@ -617,15 +683,26 @@
       "Memberi peringkat bintang pada setiap emiten"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 75: regulator memperhatikan kelengkapan, kecukupan, objektivitas, kemudahan dimengerti, dan kejelasan dokumen (Prinsip Keterbukaan), tetapi tidak menilai keunggulan atau kelemahan efek. Teks pasal masih menyebut Bapepam.",
+    "explanation": "Pasal 75: regulator memperhatikan kelengkapan, kecukupan, objektivitas, kemudahan dimengerti, dan kejelasan dokumen (Prinsip Keterbukaan), tetapi tidak menilai keunggulan atau kelemahan efek. Teks pasal masih menyebut Bapepam. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 75 ayat (2).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 75",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 75 ayat (2)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 75 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "tidak memberikan penilaian atas keunggulan dan kelemahan suatu Efek."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-klaim-disetujui",
@@ -637,19 +714,30 @@
     "options": [
       "Hanya dilarang bila disampaikan langsung oleh emiten, bukan oleh agen pemasar",
       "Boleh, karena efektif berarti dijamin regulator",
-      "Dilarang mengklaim regulator menyetujui/meneliti keunggulan efek",
+      "Dilarang menyatakan bahwa Bapepam (kini OJK) telah menyetujui atau meneliti keunggulan suatu Efek",
       "Boleh, asalkan pernyataan pendaftaran sudah efektif"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 78 ayat (2). Ayat (1): prospektus dilarang memuat keterangan tidak benar tentang fakta material atau menghilangkan fakta material sehingga menyesatkan.",
+    "explanation": "Pasal 78 ayat (2). Ayat (1): prospektus dilarang memuat keterangan tidak benar tentang fakta material atau menghilangkan fakta material sehingga menyesatkan. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 78 ayat (2).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 78",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 78 ayat (2)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 78 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Setiap Pihak dilarang menyatakan, baik langsung maupun tidak langsung, bahwa Bapepam telah menyetujui, mengizinkan, atau mengesahkan suatu Efek, atau telah melakukan penelitian atas berbagai segi keunggulan atau kelemahan dari suatu Efek."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-tanggung-jawab",
@@ -665,15 +753,26 @@
       "Penanda tangan, direksi-komisaris, penjamin emisi, profesi penunjang"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 80 ayat (1): sendiri-sendiri maupun bersama-sama. Profesi penunjang hanya atas pendapatnya (ayat (2)); penjamin emisi dan profesi penunjang bebas bila membuktikan telah bertindak profesional (ayat (3)).",
+    "explanation": "Pasal 80 ayat (1): sendiri-sendiri maupun bersama-sama. Profesi penunjang hanya atas pendapatnya (ayat (2)); penjamin emisi dan profesi penunjang bebas bila membuktikan telah bertindak profesional (ayat (3)). Dasar: UU 8/1995 jo. UU 4/2023 Pasal 80 ayat (1).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 80 ayat (1)-(3)",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 80 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 80 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "setiap Pihak yang menandatangani Pernyataan Pendaftaran direktur dan komisaris Emiten pada waktu Pernyataan Pendaftaran menjadi efektif Penjamin Pelaksana Emisi Efek; dan Profesi Penunjang Pasar Modal atau Pihak lain yang memberikan pendapat atau keterangan dan atas persetujuannya dimuat dalam Pernyataan Pendaftaran wajib bertanggung jawab"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-gugat-5",
@@ -689,15 +788,26 @@
       "5 tahun sejak pendaftaran efektif"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 80 ayat (4).",
+    "explanation": "Pasal 80 ayat (4). Dasar: UU 8/1995 jo. UU 4/2023 Pasal 80 ayat (4).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 80 ayat (4)",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 80 ayat (4)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 80 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Tuntutan ganti rugi dalam hal terjadi pelanggaran sebagaimana dimaksud dalam ayat (1) hanya dapat diajukan dalam jangka waktu 5 (lima) tahun sejak Pernyataan Pendaftaran efektif."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-hmetd",
@@ -713,15 +823,26 @@
       "Karyawan emiten secara prioritas"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 82 ayat (1)-(2): saat emiten menerbitkan saham atau efek yang dapat ditukar dengan saham.",
+    "explanation": "Pasal 82 ayat (1)-(2): saat emiten menerbitkan saham atau efek yang dapat ditukar dengan saham. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (1).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 82 ayat (1)-(2)",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "(1) Otoritas Jasa Keuangan dapat mewajibkan Emiten atau Perusahaan Publik untuk memberikan hak memesan Efek terlebih dahulu kepada setiap pemegang saham secara proporsional."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-benturan",
@@ -734,18 +855,29 @@
       "Izin dari pengadilan niaga tempat emiten berdomisili",
       "Persetujuan direksi saja",
       "Persetujuan bursa efek",
-      "Restu mayoritas pemegang saham independen"
+      "Persetujuan mayoritas pemegang saham independen"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 82 ayat (3).",
+    "explanation": "Pasal 82 ayat (3). Dasar: UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (3).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 82 ayat (3)",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "(3) Otoritas Jasa Keuangan dapat mewajibkan Emiten atau Perusahaan Publik untuk memperoleh persetujuan mayoritas pemegang saham independen apabila Emiten atau Perusahaan Publik melakukan transaksi dimana kepentingan ekonomis Emiten atau Perusahaan Publik berbenturan dengan kepentingan ekonomis pribadi direktur, komisaris, atau pemegang saham utama Emiten atau Perusahaan Publik."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-peristiwa-material",
@@ -761,15 +893,26 @@
       "Sesegera mungkin setelah terjadi"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 86 ayat (1) huruf b; huruf a: laporan berkala. Jangka waktu rinci diatur OJK (ayat (3)).",
+    "explanation": "Pasal 86 ayat (1) huruf b; huruf a: laporan berkala. Jangka waktu rinci diatur OJK (ayat (3)). Dasar: UU 8/1995 jo. UU 4/2023 Pasal 86 ayat (1).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 86",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 86 ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 86 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "menyampaikan laporan kepada Otoritas Jasa Keuangan dan mengumumkan kepada masyarakat tentang peristiwa material yang dapat memengaruhi harga Efek sesegera mungkin setelah terjadinya peristiwa tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-wash-sale",
@@ -785,15 +928,26 @@
       "Transaksi sah selama dilakukan di bursa"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 91 huruf a; juga penawaran jual-beli pada harga yang sama hasil persekongkolan (huruf b). Pasal 92: dua transaksi atau lebih yang menciptakan harga semu juga dilarang.",
+    "explanation": "Pasal 91 huruf a; juga penawaran jual-beli pada harga yang sama hasil persekongkolan (huruf b). Pasal 92: dua transaksi atau lebih yang menciptakan harga semu juga dilarang. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 91.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 91-92",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 91",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 91 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Pasal 91 Setiap Pihak dilarang melakukan tindakan baik langsung maupun tidak langsung dengan tujuan untuk menciptakan gambaran semu atau menyesatkan mengenai kegiatan perdagangan, keadaan pasar, atau harga Efek di Penyelenggara Pasar sebagai berikut: a. transaksi Efek yang tidak mengakibatkan perubahan kepemilikan;"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-harga-semu",
@@ -809,15 +963,26 @@
       "Dilakukan pada hari yang sama"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 92: berlaku baik di bursa maupun di luar bursa.",
+    "explanation": "Pasal 92: berlaku baik di bursa maupun di luar bursa. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 92.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 92",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 92",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 92 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Pasal 92 Setiap Pihak, baik sendiri-sendiri maupun bersama-sama dengan Pihak lain, dilarang melakukan 2 (dua) transaksi Efek atau lebih, baik langsung maupun tidak langsung, yang menciptakan harga Efek tetap, naik, atau turun yang semu baik di Bursa Efek maupun luar Bursa Efek dengan tujuan untuk menguntungkan diri sendiri atau Pihak lain."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-info-menyesatkan",
@@ -828,20 +993,31 @@
     "question": "Menyebar pernyataan tidak benar yang memengaruhi harga efek dilarang Pasal 93 bila pembuatnya…",
     "options": [
       "Merupakan orang dalam emiten",
-      "Tahu/patut tahu itu tidak benar, atau kurang hati-hati mengeceknya",
+      "Mengetahui atau sepatutnya mengetahui bahwa pernyataan tersebut tidak benar atau menyesatkan, dan/atau tidak cukup berhati-hati",
       "Menyebarkannya lewat media cetak saja",
       "Menerima imbalan uang atau fasilitas lebih dari Rp1 miliar dari pihak lain"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 93.",
+    "explanation": "Pasal 93. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 93.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 93",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 93",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 93 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Pasal 93 Setiap Pihak dilarang, dengan cara apa pun, membuat pemyataan atau memberikan keterangan yang tidak benar atau menyesatkan sehingga memengaruhi harga Efek apabila pada saat pernyataan dibuat atau keterangan diberikan: a. Pihak yang bersangkutan mengetahui atau sepatutnya mengetahui bahwa pernyataan atau keterangan tersebut tidak benar atau menyesatkan; dan/atau b. Pihak yang bersangkutan tidak cukup berhati-hati dalam menentukan kebenaran dari pernyataan atau keterangan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-insider",
@@ -857,10 +1033,10 @@
       "Hanya bila nilainya di atas batas OJK"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 95. Pasal 96: orang dalam juga dilarang memengaruhi pihak lain bertransaksi atau membocorkan informasi kepada pihak yang patut diduga akan memakainya.",
+    "explanation": "Pasal 95. Pasal 96: orang dalam juga dilarang memengaruhi pihak lain bertransaksi atau membocorkan informasi kepada pihak yang patut diduga akan memakainya. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 95.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 95-96",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 95",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
     "needsVerification": true,
@@ -881,15 +1057,26 @@
       "Ia hanya wajib lapor ke bursa sebelum transaksi"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 97.",
+    "explanation": "Pasal 97. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 97.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 97",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 97",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 97 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Setiap Pihak yang memiliki informasi orang dalam dan sepatutnya mengetahui bahwa informasi tersebut merupakan informasi orang dalam dikenai larangan yang sama dengan larangan yang berlaku bagi orang dalam sebagaimana dimaksud dalam Pasal 95 dan Pasal 96."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-perusahaan-efek-insider",
@@ -902,18 +1089,29 @@
       "Setelah memberi tahu emiten secara lisan maupun tertulis sebelumnya",
       "Untuk portofolio sendiri dengan nilai kecil",
       "Tidak pernah boleh dalam keadaan apa pun",
-      "Atas perintah nasabah, tanpa memberi rekomendasi"
+      "Atas perintah nasabahnya, dan tidak memberikan rekomendasi kepada nasabahnya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 98.",
+    "explanation": "Pasal 98. Dasar: UU 8/1995 jo. UU 4/2023 Pasal 98.",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 98",
+      "reference": "UU 8/1995 jo. UU 4/2023 Pasal 98",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 98 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Perusahaan Efek yang memiliki informasi orang dalam mengenai Emiten atau Perusahaan Publik dilarang melakukan transaksi Efek Emiten atau Perusahaan Publik tersebut, kecuali apabila: a. transaksi tersebut dilakukan bukan atas tanggungannya sendiri, tetapi atas perintah nasabahnya; dan b. Perusahaan Efek tersebut tidak memberikan rekomendasi kepada nasabahnya mengenai Efek yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-penipuan",

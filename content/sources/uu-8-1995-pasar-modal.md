@@ -198,3 +198,55 @@
 ## UU 8/1995 jo. UU 4/2026 Pasal 100A ayat (2)
 
 > Dalam menetapkan untuk tidak melanjutkan ke tahap penyelidikan sebagaimana dimaksud pada ayat (1), Otoritas Jasa Keuangan melakukan penilaian dengan mempertimbangkan: a. nilai transaksi dari tindak pidana atau dampak tindak pidana; b. ada atau tidak adanya penyelesaian atas kerugian yang timbul akibat tindak pidana; c. akibat tindak pidana terhadap kegiatan penawaran dan/atau perdagangan Efek secara keseluruhan; dan d. dampak kerugian terhadap sistem Pasar Modal atau kepentingan pemodal atau investor dan/atau masyarakat.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 1
+
+> Efek adalah surat berharga atau kontrak investasi baik dalam bentuk konvensional dan digital atau bentuk lain sesuai dengan perkembangan teknologi yang memberikan hak kepada pemiliknya untuk secara langsung maupun tidak langsung memperoleh manfaat ekonomis dari penerbit atau dari pihak tertentu berdasarkan perjanjian dan setiap Derivatif atas Efek, yang dapat dialihkan dan / a tau diperdagangkan di Pasar Modal.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (1)
+
+> Pasal 70 (1) Penawaran Umum hanya dapat dilakukan dengan ketentuan: a. Emiten telah menyampaikan Pernyataan Pendaftaran kepada Otoritas Jasa Keuangan untuk menawarkan Efek dengan tujuan menjual Efek kepada masyarakat; dan b. Pernyataan Pendaftaran sebagaimana dimaksud dalam huruf a telah efektif.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 70 ayat (2)
+
+> (2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi Pihak yang melakukan: a. penawaran Efek yang bersifat utang dan/atau sukuk yang jatuh temponya tidak lebih dari 1 (satu) tahun; b. penawaran Efek yang diterbitkan dan/ atau dijamin Pemerintah Indonesia;
+
+## UU 8/1995 jo. UU 4/2023 Pasal 71
+
+> Tidak satu Pihak pun dapat menjual Efek dalam Penawaran Umum, kecuali pembeli atau pemesan menyatakan dalam formulir pemesanan Efek bahwa pembeli atau memperoleh pemesan kesempatan telah untuk menerima membaca atau Prospektus berkenaan dengan Efek yang bersangkutan sebelum atau pada saat pemesanan dilakukan.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 74 ayat (1)
+
+> (1) Pernyataan Pendaftaran menjadi efektif pada hari kerja ke-20 (kedua puluh) sejak diterimanya Pernyataan Pendaftaran secara lengkap atau pada tanggal yang lebih awal jika dinyatakan efektif oleh Otoritas J asa Keuangan.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 80 ayat (1)
+
+> setiap Pihak yang menandatangani Pernyataan Pendaftaran direktur dan komisaris Emiten pada waktu Pernyataan Pendaftaran menjadi efektif Penjamin Pelaksana Emisi Efek; dan Profesi Penunjang Pasar Modal atau Pihak lain yang memberikan pendapat atau keterangan dan atas persetujuannya dimuat dalam Pernyataan Pendaftaran wajib bertanggung jawab
+
+## UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (1)
+
+> (1) Otoritas Jasa Keuangan dapat mewajibkan Emiten atau Perusahaan Publik untuk memberikan hak memesan Efek terlebih dahulu kepada setiap pemegang saham secara proporsional.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 82 ayat (3)
+
+> (3) Otoritas Jasa Keuangan dapat mewajibkan Emiten atau Perusahaan Publik untuk memperoleh persetujuan mayoritas pemegang saham independen apabila Emiten atau Perusahaan Publik melakukan transaksi dimana kepentingan ekonomis Emiten atau Perusahaan Publik berbenturan dengan kepentingan ekonomis pribadi direktur, komisaris, atau pemegang saham utama Emiten atau Perusahaan Publik.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 91
+
+> Pasal 91 Setiap Pihak dilarang melakukan tindakan baik langsung maupun tidak langsung dengan tujuan untuk menciptakan gambaran semu atau menyesatkan mengenai kegiatan perdagangan, keadaan pasar, atau harga Efek di Penyelenggara Pasar sebagai berikut: a. transaksi Efek yang tidak mengakibatkan perubahan kepemilikan;
+
+## UU 8/1995 jo. UU 4/2023 Pasal 92
+
+> Pasal 92 Setiap Pihak, baik sendiri-sendiri maupun bersama-sama dengan Pihak lain, dilarang melakukan 2 (dua) transaksi Efek atau lebih, baik langsung maupun tidak langsung, yang menciptakan harga Efek tetap, naik, atau turun yang semu baik di Bursa Efek maupun luar Bursa Efek dengan tujuan untuk menguntungkan diri sendiri atau Pihak lain.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 93
+
+> Pasal 93 Setiap Pihak dilarang, dengan cara apa pun, membuat pemyataan atau memberikan keterangan yang tidak benar atau menyesatkan sehingga memengaruhi harga Efek apabila pada saat pernyataan dibuat atau keterangan diberikan: a. Pihak yang bersangkutan mengetahui atau sepatutnya mengetahui bahwa pernyataan atau keterangan tersebut tidak benar atau menyesatkan; dan/atau b. Pihak yang bersangkutan tidak cukup berhati-hati dalam menentukan kebenaran dari pernyataan atau keterangan tersebut.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 95
+
+> Orang dalam dari Emiten atau Perusahaan Publik yang mempunyai informasi orang dalam dilarang melakukan pembelian atau penjualan atas Efek: a. Emiten atau Perusahaan Publik dimaksud; atau b. perusahaan lain yang melakukan transaksi dengan Emiten atau Perusahaan Publik yang bersangkutan.
+
+## UU 8/1995 jo. UU 4/2023 Pasal 98
+
+> Perusahaan Efek yang memiliki informasi orang dalam mengenai Emiten atau Perusahaan Publik dilarang melakukan transaksi Efek Emiten atau Perusahaan Publik tersebut, kecuali apabila: a. transaksi tersebut dilakukan bukan atas tanggungannya sendiri, tetapi atas perintah nasabahnya; dan b. Perusahaan Efek tersebut tidak memberikan rekomendasi kepada nasabahnya mengenai Efek yang bersangkutan.

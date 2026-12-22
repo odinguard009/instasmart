@@ -221,3 +221,7 @@
 ## UU 1/2023 Pasal 81
 
 > (l) Pidana denda wajib dibayar dalam jangka waktu tertentu yang dimuat dalam putusan pengadilan. (21 Putusan pengadilan sebagaimana dimaksud pada ayat (1) dapat menentukan pembayaran pidana denda dengan cara mengangsur. (3) Jika pidana denda sebagaimana dimaksud pada ayat (1) tidak dibayar dalam jangka waktu yang telah ditentukan, kekayaan atau pendapatan terpidana dapat disita dan dilelang oleh jaksa untuk melunasi pidana denda yang tidak dibayar.
+
+## UU 1/2026 Pasal I (Pasal 136 ayat (1) huruf e KUHP, salinan Ortax)
+
+> e. setelah melampaui waktu 20 (dua puluh) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 20 (dua puluh) tahun, pidana penjara seumur hidup, atau pidana mati.

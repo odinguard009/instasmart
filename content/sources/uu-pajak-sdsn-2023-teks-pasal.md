@@ -256,3 +256,7 @@
 ## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (3)
 
 > (3) Keberatan harus diajukan dalam jangka waktu 3 (tiga) bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan atau pemungutan pajak sebagaimana dimaksud pada ayat (1) kecuali apabila Wajib Pajak dapat menunjukkan bahwa jangka waktu tersebut tidak dapat dipenuhi karena kead
+
+## UU PPh Pasal 17 ayat (1) huruf a, lapisan tertinggi
+
+> di atas Rp5.000.000.000,00 (lima miliar rupiah) 35% (tiga puluh lima persen)

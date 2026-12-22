@@ -514,3 +514,15 @@
 ## UU 20/2025 Pasal 144 huruf x
 
 > x. menyampaikan pernyataan atas dampak tindak pidana yang dialaminya secara tertulis atau lisan;
+
+## UU 20/2025 (KUHAP) Pasal 102 ayat (1)
+
+> Penyidik dapat melakukan Penahanan untuk kepentingan pemeriksaan pada tahap Penyidikan sebagaimana dimaksud dalam Pasal 99 ayal (1) dan ayat (21 untuk jangka waktu paling I ama 20 (dua puluh) Hari.
+
+## UU 20/2025 (KUHAP) Pasal 104 ayat (1)
+
+> pengadilan negeri yang Mengadili perkara dengan penetapannya dapat melakukan Penahanan untuk kepentingan pemeriksaan di sidang pengadilan sebagaimana dimaksud dalam Pasal 99 ayat (6) untuk jangka waktu paling lama 30 (tiga puluh) Hari.
+
+## UU 20/2025 (KUHAP) Pasal 163 ayat (1) huruf c
+
+> c. pemeriksaan sebagaimana dimaksud dalam huruf b dilakukan secara cepat dan dalam jangka waktu paling lama 7 (tqiuh) Hari terhitung sejak permohonan dibacakan, Hakim harus sudah menjatuhkan putusannya;

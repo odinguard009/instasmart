@@ -1339,7 +1339,7 @@
     "options": [
       "Pasti bukan Badan Publik karena bukan lembaga negara",
       "Hanya Badan Publik jika berbadan hukum perseroan",
-      "Dapat termasuk Badan Publik (dana dari sumbangan masyarakat)",
+      "Dapat termasuk Badan Publik",
       "Badan Publik hanya bila dananya dari luar negeri"
     ],
     "answerIndex": 2,
@@ -1349,20 +1349,9 @@
       "reference": "UU 14/2008 Pasal 1 angka 3",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-2008"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "UU 14/2008 Pasal 1 angka 3 (kutipan di content/sources; bukan Lembaran Negara)",
-      "quotes": [
-        {
-          "sourceFile": "uu-14-2008-keterbukaan-informasi-publik.md",
-          "quote": "3. Badan Publik adalah lembaga eksekutif, legislatif, yudikatif, dan badan lain yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara, yang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, atau organisasi nonpemerintah sepanjang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, sumbangan masyarakat, dan/atau luar negeri. 4. Komisi Informasi adalah lembaga mandiri yang berfungsi menjalankan Undang-Undang ini dan peraturan pelaksanaannya, menetapkan petunjuk teknis standar layanan informasi publik dan menyelesaikan sengketa informasi publik melalui mediasi dan/atau ajudikasi nonlitigasi. 5. "
-        }
-      ]
-    }
+    "createdAt": "2026-11-12"
   },
   {
     "id": "han-ptun-kip-alasan",
@@ -1442,7 +1431,7 @@
       "quotes": [
         {
           "sourceFile": "uu-14-2008-keterbukaan-informasi-publik.md",
-          "quote": "paling singkat 6 (enam) bulan sekali. (4) Kewajiban menyebarluaskan Informasi Publik sebagaimana dimaksud pada ayat (1), disampaikan dengan cara yang mudah dijangkau oleh masyarakat dan dalam bahasa yang mudah dipahami. (5) Cara-cara sebagaimana dimaksud pada ayat (4) ditentukan lebih lanjut oleh Pejabat Pengelola Informasi dan Dokumentasi di Badan Publik terkait. (6) Ketentuan lebih lanjut mengenai kewajiban Badan Publik memberikan dan menyampaikan Informasi Publik secara berkala sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur dengan Petunjuk Teknis Komisi Informasi."
+          "quote": "(3)  Kewajiban memberikan dan menyampaikan Informasi Publik sebagaimana dimaksud pada ayat (2) dilakukan paling singkat 6 (enam) bulan sekali."
         }
       ]
     }

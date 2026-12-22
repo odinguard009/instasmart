@@ -1813,11 +1813,22 @@
     "simpleExplanation": "Kalau polisi membiarkan kasusmu \"mengambang\" tanpa alasan, kamu boleh minta hakim praperadilan menegur.",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
-      "reference": "Pasal 158"
+      "reference": "UU 20/2025 (KUHAP) Pasal 158 huruf e jo. Pasal 159 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 20/2025 (KUHAP) Pasal 158 huruf e jo. Pasal 159 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "kuhap-2025-upaya-paksa-praperadilan.md",
+          "quote": "penundaan terhadap penanganan perkara tanpa alasan yang sah; dan  \n> penangguhan pembantaran Penahanan.  \n\n## Pasal 159\n\n> (1)  \n> Wewenang pengadilan negeri sebagaimana dimaksud dalam Pasal 158 dilaksanakan oleh Praperadilan."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kdrt-lingkup",

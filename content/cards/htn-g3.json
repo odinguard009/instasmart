@@ -14,12 +14,12 @@
       "BPK"
     ],
     "answerIndex": 1,
-    "explanation": "Fungsi legislasi DPR.",
+    "explanation": "DPR memegang kekuasaan membentuk undang-undang (Pasal 20 ayat (1)) dan anggotanya dipilih melalui pemilu (Pasal 19 ayat (1)).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 satu naskah (JDIH Kemenkeu), Pasal 20 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -33,17 +33,17 @@
     "options": [
       "buruh",
       "warga desa",
-      "partai politik sesuai ketentuan",
+      "partai politik",
       "daerah provinsi",
       "pengusaha"
     ],
     "answerIndex": 3,
-    "explanation": "Fungsi DPD sebagai wakil daerah.",
+    "explanation": "Anggota DPD dipilih dari setiap provinsi (Pasal 22C ayat (1)).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 satu naskah (JDIH Kemenkeu), Pasal 22C ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -62,12 +62,12 @@
       "enam orang"
     ],
     "answerIndex": 2,
-    "explanation": "Komposisi DPD (perlu dicek sesuai UU Pemilu).",
+    "explanation": "Jumlah kursi anggota DPD setiap provinsi ditetapkan 4 (UU 7/2017 Pasal 196).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 (naskah KPU), Pasal 196"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -302,12 +302,12 @@
       "III"
     ],
     "answerIndex": 2,
-    "explanation": "Bab VI pemerintahan daerah.",
+    "explanation": "Pemerintahan daerah diatur dalam Bab VI UUD 1945 (Pasal 18, 18A, 18B).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 satu naskah (JDIH Kemenkeu), Bab VI"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -536,18 +536,18 @@
     "question": "Peraturan daerah dibentuk oleh…",
     "options": [
       "kepala dusun",
-      "camat saja",
+      "camat",
       "kepala daerah bersama DPRD",
       "RT dan RW",
-      "kepala desa saja atau sejenisnya"
+      "kepala desa saja"
     ],
     "answerIndex": 2,
-    "explanation": "Perda.",
+    "explanation": "Perda dibentuk DPRD dengan persetujuan bersama kepala daerah (UU 12/2011 Pasal 1).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011, Pasal 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -557,21 +557,21 @@
     "topicId": "htn",
     "subTopicId": "perundang-undangan",
     "account": "konstitusi.kece",
-    "question": "Peraturan menteri berada di bawah…",
+    "question": "Menurut UU 12/2011, peraturan menteri mempunyai kekuatan hukum mengikat sepanjang…",
     "options": [
-      "peraturan pemerintah",
-      "undang-undang",
-      "ketetapan MPR",
-      "peraturan desa dan lainnya",
-      "UUD 1945"
+      "disetujui DPRD provinsi",
+      "diperintahkan peraturan yang lebih tinggi atau dibentuk berdasarkan kewenangan",
+      "ditetapkan dengan Ketetapan MPR",
+      "diuji lebih dahulu oleh Mahkamah Konstitusi",
+      "disahkan oleh kepala desa setempat"
     ],
-    "answerIndex": 0,
-    "explanation": "Hierarki peraturan.",
+    "answerIndex": 1,
+    "explanation": "UU 12/2011 Pasal 8 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011, Pasal 8 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -581,21 +581,21 @@
     "topicId": "htn",
     "subTopicId": "perundang-undangan",
     "account": "konstitusi.kece",
-    "question": "Ketetapan MPR setelah amandemen…",
+    "question": "Dalam hierarki peraturan menurut UU 12/2011, Ketetapan MPR berada…",
     "options": [
-      "sama dengan UUD",
-      "lebih tinggi dari UUD sesuai ketentuan",
-      "bukan termasuk jenis peraturan perundang-undangan tertentu sesuai UU terbaru (perlu dicek)",
-      "sama dengan perbup",
-      "sama dengan perda"
+      "sejajar dengan UUD",
+      "di atas UUD 1945",
+      "di bawah UUD 1945 dan di atas undang-undang",
+      "di bawah peraturan pemerintah",
+      "sejajar dengan peraturan daerah"
     ],
     "answerIndex": 2,
-    "explanation": "Status Tap MPR (perlu dicek).",
+    "explanation": "Urutan Pasal 7 ayat (1): UUD 1945, Ketetapan MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011, Pasal 7 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -614,12 +614,12 @@
       "peraturan baru selalu menang"
     ],
     "answerIndex": 3,
-    "explanation": "Asas lex specialis.",
+    "explanation": "Lex specialis derogat legi generali: aturan khusus mengesampingkan aturan umum.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "Arti istilah asas hukum umum"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -633,17 +633,17 @@
     "options": [
       "peraturan daerah menang",
       "peraturan yang baru mengesampingkan peraturan yang lama",
-      "peraturan yang lama tetap berlaku atau sejenisnya",
+      "peraturan yang lama tetap berlaku",
       "peraturan adat menang",
       "peraturan lama lebih kuat"
     ],
     "answerIndex": 1,
-    "explanation": "Asas lex posterior.",
+    "explanation": "Lex posterior derogat legi priori: aturan yang baru mengesampingkan aturan yang lama.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "Arti istilah asas hukum umum"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -658,16 +658,16 @@
       "peraturan desa menang",
       "peraturan adat menang",
       "semua peraturan setara",
-      "peraturan rendah mengesampingkan yang tinggi dan lainnya",
+      "peraturan rendah mengesampingkan yang tinggi",
       "peraturan yang lebih tinggi mengesampingkan yang lebih rendah"
     ],
     "answerIndex": 4,
-    "explanation": "Asas lex superior.",
+    "explanation": "Lex superior: aturan lebih tinggi mengesampingkan yang lebih rendah; UU 12/2011 Pasal 7 ayat (2) menentukan kekuatan hukum sesuai hierarki.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011, Pasal 7 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -679,19 +679,19 @@
     "account": "konstitusi.kece",
     "question": "Pengujian undang-undang terhadap UUD dilakukan oleh…",
     "options": [
-      "Presiden sendiri sesuai ketentuan",
+      "Presiden sendiri",
       "Komisi Yudisial",
       "DPR sendiri",
       "Mahkamah Konstitusi",
       "Mahkamah Agung"
     ],
     "answerIndex": 3,
-    "explanation": "Judicial review UU.",
+    "explanation": "Pasal 24C ayat (1): MK menguji undang-undang terhadap UUD.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 satu naskah (JDIH Kemenkeu), Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -710,12 +710,12 @@
       "IV"
     ],
     "answerIndex": 1,
-    "explanation": "Bab XA tentang HAM.",
+    "explanation": "HAM diatur dalam Bab XA (Pasal 28A-28J).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 satu naskah (JDIH Kemenkeu), Bab XA"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1161,17 +1161,17 @@
     "options": [
       "24 ayat (3)",
       "24A",
-      "24C ayat (1) (perlu dicek)",
-      "24C ayat (3) menurut ketentuan lain",
+      "24C ayat (1)",
+      "24C ayat (3)",
       "24B"
     ],
     "answerIndex": 2,
-    "explanation": "MK membubarkan partai (UU terkait, perlu dicek).",
+    "explanation": "Pasal 24C ayat (1): MK memutus pembubaran partai politik.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 satu naskah (JDIH Kemenkeu), Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

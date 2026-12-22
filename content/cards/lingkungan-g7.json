@@ -278,14 +278,25 @@
       "hak tuan tanah"
     ],
     "answerIndex": 3,
-    "explanation": "Hak atas lingkungan (perlu dicek).",
+    "explanation": "Hak atas lingkungan (perlu dicek). Dasar: UU 32/2009 Pasal 65 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 PPLH, pengendalian pencemaran, pengelolaan limbah, konservasi)",
-      "reference": "UU 32/2009 tentang PPLH; PP pengelolaan limbah B3 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Pasal 65 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 65 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Setiap orang berhak atas lingkungan hidup yang baik dan sehat sebagai bagian dari hak asasi manusia."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g7-013",
@@ -518,14 +529,25 @@
       "pemberian subsidi dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Paksaan pemerintah (perlu dicek).",
+    "explanation": "Paksaan pemerintah (perlu dicek). Dasar: UU 32/2009 Pasal 80 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 PPLH, pengendalian pencemaran, pengelolaan limbah, konservasi)",
-      "reference": "UU 32/2009 tentang PPLH; PP pengelolaan limbah B3 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Pasal 80 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 80 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Paksaan pemerintah sebagaimana dimaksud dalam Pasal 76 ayat (2) huruf b berupa: a. penghentian sementara kegiatan produksi;"
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g7-023",

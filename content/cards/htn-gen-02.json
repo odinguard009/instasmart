@@ -748,7 +748,7 @@
       "title": "Latihan buatan sendiri (rujukan UUD 1945 naskah pedoman umum)",
       "reference": "UU 17/2014 (teks Wikisource), Pasal 79 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -772,7 +772,7 @@
       "title": "Latihan buatan sendiri (rujukan UUD 1945 naskah pedoman umum)",
       "reference": "UU 17/2014 (teks Wikisource), Pasal 79 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -796,9 +796,20 @@
       "title": "Latihan buatan sendiri (rujukan UUD 1945 naskah pedoman umum)",
       "reference": "UU 17/2014 (teks Wikisource), Pasal 224 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 17/2014 (teks Wikisource), Pasal 224 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2014-pasal-telaah.md",
+          "quote": "Anggota DPR tidak dapat dituntut di depan pengadilan karena sikap, tindakan, kegiatan di dalam rapat DPR ataupun di luar rapat DPR yang semata-mata karena hak dan kewenangan konstitusional DPR dan/atau anggota DPR. 3. Anggota DPR tidak dapat diganti antarwaktu karena pernyataan, pertanyaan, dan/atau pendapat yang dikemukakannya baik di dalam rapat DPR maupun di luar rapat DPR yang berkaitan dengan fungsi serta wewenang dan tugas DPR. 4. Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku dalam hal anggota yang bersangkutan mengumumkan materi yang telah disepakati dalam rapat tertutup untuk dirahasiakan atau hal lain yang dinyatakan sebagai rahasia negara menurut ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "htn-gen-080",

@@ -1,6 +1,6 @@
 # HIR (pasal untuk telaah kartu)
 
-> Disalin 22 Desember 2026 dari naskah BUKAN resmi (salinan resmi JDIH Mahkamah Agung menolak diunduh, HTTP 403): Pasal 130-156 dari muhammadarifudin.blogspot.com/2012/06/hir-het-herziene-indonesisch-reglement.html; Pasal 174-176, 180, 196, 227 dari datahukum.com/peraturan/STB_44_Tahun_1941.html (nomor pasal diberikan berdasarkan isi); Pasal 178 ayat (1) dan (3) dari inkrah.com/law/id-hir-rbg/pasal-178.
+> Disalin 22 Desember 2026 dari naskah BUKAN resmi (salinan resmi JDIH Mahkamah Agung menolak diunduh, HTTP 403): Pasal 120, 124, 129, 130-156, 165 dari muhammadarifudin.blogspot.com/2012/06/hir-het-herziene-indonesisch-reglement.html; Pasal 174-176, 180, 196, 227 dari datahukum.com/peraturan/STB_44_Tahun_1941.html (nomor pasal diberikan berdasarkan isi); Pasal 178 ayat (1) dan (3) dari inkrah.com/law/id-hir-rbg/pasal-178.
 
 ## HIR Pasal 130
 
@@ -53,4 +53,20 @@
 ## HIR Pasal 178
 
 > Pasal 178 (1) Hakim karena jabatannya pada waktu bermusyawarah wajib mencukupkan segala alasan hukum yang tidak dikemukakan oleh kedua belah pihak. (3) Hakim dilarang menjatuhkan keputusan atas perkara yang tidak dituntut, atau mengabulkan lebih daripada yang dituntut.
+
+## HIR Pasal 120
+
+> Pasal 120 Jika penggugat tidak cakap menulis, maka tuntutan boleh diajukan secara lisan kepada ketua PN; ketua akan mencatat tuntutan itu atau menyuruh mencatatnya.
+
+## HIR Pasal 124
+
+> Pasal 124 Jika penggugat tidak datang menghadap pengadilan negeri pada hari yang ditentukan itu, meskipun ia dipanggil secara sah, pula tidak menyuruh orang lain menghadap sebagai wakil wakilnya, maka tuntutannya dianggap gugur dan ia dihukum membayar biaya perkara ; tetapi ia berhak mengajukan gugatannya sekali lagi, sesudah membayar biaya perkara tersebut.
+
+## HIR Pasal 129
+
+> Pasal 129 (1) Tergugat yang dihukum dengan keputusan tanpa kehadiran dan tidak menerima keputusan itu boleh mengajukan perlawanan (VERZET). (2) Jika keputusan hakim itu diberitahukan kepada orang yang kalah itu sendiri, maka perlawanan itu hanya boleh diterima dalam 14 hari sesudah pemberitahuan itu. Jika keputusan hakim itu diberitahukan bukan kepada orang yang kalah itu sendiri, maka perlawanan itu boleh diterima sampai pada hari kedelapan sesudah teguran tersebut pada pasal 196, atau dalam hal ia tidak menghadap sesudah dipanggil dengan patut, sampai pada hari kedelapan sesudah dijalankan surat perintah ketua tersebut pada Pasal 197. (Rv. 83). (3) Tuntutan perlawanan itu diajukan dan diperiksa dengan cara biasa bagi perkara perdata. (4) Jika tuntutan perlawanan itu telah diajukan kepada pengadilan negeri, maka keputusan hakim itu tidak boleh dilaksanakan untuk sementara waktu, kecuali jika diperintahkan menjalankannya walaupun ada perlawanan. (5) Jika kepada tergugat dijatuhkan keputusan tanpa kehadiran untuk kedua kalinya, maka kalau ia mengajukan pula perlawanan terhadap keputusan tanpa kehadiran, perlawanannya tidak akan diterima.
+
+## HIR Pasal 165
+
+> Pasal 165 Akta otentik, yaitu suatu surat yang dibuat oleh atau di hadapan pegawai umum yang berwenang untuk membuatnya, mewujudkan bukti yang cukup bagi kedua belah pihak dan ahli waris masing-masing serta sekalian orang yang mendapat hak darinya tentang segala hal yang disebut di dalam surat itu dan tentang hal yang tercantum dalam surat itu sebagai pemberitahuan; tetapi yang tersebut terahir ini hanya sekedar yang diberitahukan itu langsung menyangkut pokok akta itu. (KUHPerd 1868, 1870).
 

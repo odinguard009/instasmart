@@ -143,3 +143,11 @@
 ## UU 31/1997 Pasal 1 angka 4
 
 > 4. Hakim Militer, Hakim Militer Tinggi, Hakim Militer Utama, yang selanjutnya disebut Hakim adalah pejabat yang masing -masing melaksanakan kekuasaan kehakiman pada pengadilan.
+
+## UU 31/1997 Pasal 67 huruf a
+
+> selaku pimpinan dan penanggung jawab tertinggi Oditurat, mengendalikan pelaksanaan tugas dalam bidang penuntutan di lingkungan Angkatan Bersenjata;
+
+## UU 31/1997 Pasal 71 ayat (1) huruf e
+
+> melakukan penangkapan, penggeledahan, penyitaan, dan pemeriksaan surat-surat;

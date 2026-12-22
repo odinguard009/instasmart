@@ -78,3 +78,7 @@
 ## UUD 1945 Pasal 1
 
 > (2) Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang Undang Dasar.
+
+## UUD 1945 Pasal 22E
+
+> (1) Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali.

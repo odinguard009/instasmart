@@ -257,11 +257,22 @@
     "simpleExplanation": "Pemilu itu langsung, umum, bebas, rahasia.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI 1945 naskah dalam satu naskah (Wikisumber); pasal disebut pada penjelasan kartu"
+      "reference": "UUD 1945 Pasal 22E ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 22E ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "(1) Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali."
+        }
+      ]
+    }
   },
   {
     "id": "twk6-bela-negara-ancaman",

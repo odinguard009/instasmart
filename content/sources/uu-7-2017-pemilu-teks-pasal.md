@@ -187,3 +187,19 @@
 ## UU 7/2017 Pasal 167
 
 > (4) Tatrapan Penyelenggaraan Pemilu meliputi: : a. perenc€rnaan program dan anggaran serta penJrusunan perahrran pelaksanaan Penyelenggaraan pemilu; b. pemutaktriran data Pemilih dan penJrusunan daftar, Pemilih; d. penetapan Peserta Pemilu; e. penetapan jumlah kursi dan penetapan daerah pemilihan; f. pencalonan Presiden dan wat<il presiden serta anggota DPR, DPD, DPRD provinsi, dan DpRD kabupaten/kota; g. masa Kampanye Pemilu; h. Masa Tenang; i. pemungutan dan penghitungan suara; I j. penetapan hasil Pemilu; dan k. pengucapan sumpah/ianji presiden dan wakil presidea serta anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota. (5)Pemungutan... (s) (6) (71 (8) REpu J5[ t,'oo=] =r,o .L17.
+
+## UU 7/2017 Pasal 256
+
+> (1) KPU menetapkan daftar calon tetap anggota DPR. (21 KPU Provinsi menetapkan daftar calon tetap anggota DPRD provinsi. (3) KPU lhbupaten/Kota menetapkan daftar calon tetap anggota DPRD kabupaten/kota. (4) Daftar calon tetap sebagaimana dimaksud pada ayat (1), ayat (21, dan ayat (3) disusun berdasarkan nomor urut darr dilengkapi pas foto diri terbaru. Pasd 257 (1) Daftar calon tetap anggota DPR, DPRD provinsi, dan DPRD kabupaten/kota sebagaimana dimaksud dalam Pasal 255 diumumkan oleh KPU, KPU Provinsi, dan KPU I(abupaten/Kota. (21 KPU, KPU Provinsi, dan KPU Kabupaten/Kota mengumumkan persentase keterwakilan perempuan dalam daftar calon tetap partai politik masing-masing pada media massa cetak harian nasional dan media massa elektronik nasional.
+
+## UU 7/2017 Pasal 167
+
+> (1) Pemilu dilaksanakan setiap S (lima) tahun sekali. (21 Hari, tanggal, dan waktu pemungutan suara pemilu ditetapkan dengan kepuhrsan KpU. (3) Pemungutan suara dilaksanakan secara serentak pada hari libur atau hari yang diliburkan secara nasional. (4) Tatrapan Penyelenggaraan Pemilu meliputi: : a. perenc€rnaan program dan anggaran serta penJrusunan perahrran pelaksanaan Penyelenggaraan pemilu; b. pemutaktriran data Pemilih dan penJrusunan daftar, Pemilih; d. penetapan Peserta Pemilu; e. penetapan jumlah kursi dan penetapan daerah pemilihan; f. pencalonan Presiden dan wat<il presiden serta anggota DPR, DPD, DPRD provinsi, dan DpRD kabupaten/kota; g. masa Kampanye Pemilu; h. Masa Tenang; i. pemungutan dan penghitungan suara; I j.
+
+## UU 7/2017 Pasal 167
+
+> (3) Pemungutan suara dilaksanakan secara serentak pada hari libur atau hari yang diliburkan secara nasional. (4) Tatrapan Penyelenggaraan Pemilu meliputi: : a. perenc€rnaan program dan anggaran serta penJrusunan perahrran pelaksanaan Penyelenggaraan pemilu; b. pemutaktriran data Pemilih dan penJrusunan daftar, Pemilih; d. penetapan Peserta Pemilu; e. penetapan jumlah kursi dan penetapan daerah pemilihan; f. pencalonan Presiden dan wat<il presiden serta anggota DPR, DPD, DPRD provinsi, dan DpRD kabupaten/kota; g. masa Kampanye Pemilu; h. Masa Tenang; i. pemungutan dan penghitungan suara; I j. penetapan hasil Pemilu; dan k. pengucapan sumpah/ianji presiden dan wakil presidea serta anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota.
+
+## UU 7/2017 Pasal 281
+
+> IGmpanye Pemilu yang mengikutsertakan presiden, wakilPresiden, menteri, gubernur, wakil gubernur, bupati, wakilbupati, walikota, dan wakil walit<ota hanrs memenuhi ketenhran: a. Id"k menggunakan fasilitas dalam jabatannya, kecualiIiasilitas pengamanan bagi pejabat negara sebagaimana diatur dalam ketentuan peraturan perundang-u.d"t gr1r;, b. menjalani cuti di luar tanggungan negara. Cuti dan jadwal cuti sebagaimana dimaksud pada ayat (1) huruf b dilaksanakan dengan memperhatikan- keberlangsungan hrgas penyelenggaraan rregara dan penyelenggaraan pemerintahan daerah- Ketentuan lebih lanjut mengenai keikutsertaan pejabat legara sebagaimana dimaksud pada ayat (l) dan ayat (2) diahrr dengan Peraturan KPU.

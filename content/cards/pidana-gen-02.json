@@ -38,14 +38,25 @@
       "asas personalitas"
     ],
     "answerIndex": 3,
-    "explanation": "Asas wilayah: hukum berlaku di wilayah tempat tindak pidana.",
+    "explanation": "Asas wilayah: hukum berlaku di wilayah tempat tindak pidana. Dasar: UU 1/2023 Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum asas dan konsep hukum pidana)",
-      "reference": "KUHP lama dan baru (UU 1/2023), belum dicek ke naskah"
+      "reference": "UU 1/2023 Pasal 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Ketentuan p na dalam Undang-Undang berlaku bagi Setiap Orang yang melakukan: a. Tindak Pidana di wilayah Negara Kesatuan Republik Indonesia; b. Tindak Pidana di Kapal Indonesia atau di Pesawat Udara Indonesia; atau c. Tindak Pidana di bidang teknologi informasi atau Tindak Pidana lainnya yang akibatnya dialami atau terjadi di wilayah Negara Kesatuan Republik Indonesia atau di Kapal Indonesia dan di Pesawat Udara Indonesia. Paragraf 2 Asas Pelindungan dan Asas Nasional Pasif"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-047",

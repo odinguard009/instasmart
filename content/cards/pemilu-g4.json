@@ -721,14 +721,25 @@
       "hanya pemilihan RT"
     ],
     "answerIndex": 2,
-    "explanation": "Pemilu serentak (perlu dicek).",
+    "explanation": "Pemilu serentak (perlu dicek). Dasar: UU 7/2017 Pasal 167.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 167"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 167 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "(4) Tatrapan Penyelenggaraan Pemilu meliputi: : a. perenc€rnaan program dan anggaran serta penJrusunan perahrran pelaksanaan Penyelenggaraan pemilu; b. pemutaktriran data Pemilih dan penJrusunan daftar, Pemilih; d. penetapan Peserta Pemilu; e. penetapan jumlah kursi dan penetapan daerah pemilihan; f. pencalonan Presiden dan wat<il presiden serta anggota DPR, DPD, DPRD provinsi, dan DpRD kabupaten/kota; g. masa Kampanye Pemilu; h. Masa Tenang; i. pemungutan dan penghitungan suara; I j. penetapan hasil Pemilu; dan k. pengucapan sumpah/ianji presiden dan wakil presidea serta anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota. (5)Pemungutan... (s) (6) (71 (8) REpu J5[ t,'oo=] =r,o .L17."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-032",

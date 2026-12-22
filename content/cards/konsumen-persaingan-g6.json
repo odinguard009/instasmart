@@ -534,14 +534,25 @@
       "lima tahun"
     ],
     "answerIndex": 4,
-    "explanation": "Pidana konsumen (perlu dicek).",
+    "explanation": "Pidana konsumen (perlu dicek). Dasar: UU 8/1999 Pasal 62.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 62"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 62 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku Usaha yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 8, Pasal 9, Pasal 10, Pasal 13 ayat 2, Pasal 15, Pasal 1 ayat 1 huruf a, huruf b, huruf c, huruf c, ayat 2, dan Pasal 18 dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak Rp 2.000.000.000,00 (dua miliar rupiah). Pelaku usaha yang, melanggar ketentuan sebagaimana dimaksud dalam Pasal 11, Pasal 12, Pasal 13 ayat 1, Pasal 14, Pasal 16, dan Pasal 17 ayat 1 huruf d dan huruf f dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak Rp 500.000.000.00 (lima ratus juta rupiah). Terhadap pelanggaran yang mengakibatkan luka berat, sakit berat, cacat tetap atau kematian diberlakukan ketentuan pidana yang berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-020",

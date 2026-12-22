@@ -33,3 +33,11 @@
 ## UU 5/1986 Pasal 57
 
 > (1) Para pihak yang bersengketa masing-masing dapat didampingi atau diwakili oleh seorang atau beberapa orang kuasa. (2) Pemberian kuasa dapat dilakukan dengan surat kuasa khusus atau dapat dilakukan .g m secara lisan di persidangan. ha (3) Surat kuasa yang dibuat di luar negeri bentuknya harus memenuhi persyaratan di negara yang bersangkutan dan diketahui oleh Perwakilan Republik Indonesia di negara tersebut, serta kemudian diterjemaahkan ke dalam bahasa Indonesia oleh penerjemah resmi. m Pasal 58 ku Apabila dipandang perlu Hakim berwenang memerintahkan kedua belah pihak yang bersengketa datang menghadap sendiri ke persidangan, sekalipun sudah diwakili oleh seorang kuasa.
+
+## UU 5/1986 Pasal 127
+
+> (1) Pengadilan Tinggi Tata Usaha Negara memeriksa dan memutus perkara banding dengan sekurang-kurangnya tiga orang Hakim. (2) Apabila Pengadilan Tinggi Tata Usaha Negara berpendapat bahwa pemeriksaan Pengadilan Tata Usaha Negara kurang lengkap, maka Pengadilan Tinggi .g m tersebut dapat mengadakan sidang sendiri untuk mengadakan pemeriksaan tambahan atau memerintahkan Pengadilan Tata Usaha Negara yang (3) ha bersangkutan melaksanakan pemeriksaan tambahan itu.
+
+## UU 5/1986 Pasal 131
+
+> (1) Terhadap putusan tingkat terakhir Pengadilan dapat dimohonkan pemeriksaan kasasi kepada Mahkamah Agung. (2) Acara pemeriksaan kasasi sebagaimana dimaksud dalam ayat (1) dilakukan menurut ketentuan sebagaimana dimaksud dalam Pasal 55 ayat (1) Undang-undang Nomor 14 Tahun 1985 tentang Mahkamah Agung. .g m Bagian Kesepuluh ha Pemeriksaan Peninjauan Kembali Pasal 132 m (1) Terhadap putusan Pengadilan yang telah memperoleh kekuatan hukum tetap dapat diajukan permohonan peninjauan kembali kepada Mahkamah Agung. (2) Acara pemeriksaan peninjauan kembah sebagaimana dimaksud dalam ayat (1) ku dilakukan menurut ketentuan sebagaimana dimaksud dalam Pasal 77 ayat (1) Undang-undang Nomor 14 Tahun 1985 tentang Mahkamah Agung.

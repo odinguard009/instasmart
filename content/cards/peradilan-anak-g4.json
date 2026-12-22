@@ -1661,14 +1661,25 @@
       "penjara seumur hidup"
     ],
     "answerIndex": 2,
-    "explanation": "Diversi untuk pidana ringan.",
+    "explanation": "Diversi untuk pidana ringan. Dasar: UU 11/2012 Pasal 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 9"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(1) Penyidik, Penuntut Umum, dan Hakim dalam melakukan Diversi harus mempertimbangkan: a. kategori tindak pidana; b. umur Anak; c. hasil penelitian kemasyarakatan dari Bapas; dan d. dukungan lingkungan keluarga dan masyarakat. (2) Kesepakatan . . . - 9 - (2) Kesepakatan Diversi harus mendapatkan persetujuan korban dan /atau keluarga Anak Korban serta kesediaan Anak dan keluarganya, kecuali untuk: a. tindak pidana yang berupa pelanggaran; b. tindak pidana ringan; c. tindak pidana tanpa korban; atau d. nilai kerugian korban tidak lebih dari nilai upah minimum provinsi setempat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-061",

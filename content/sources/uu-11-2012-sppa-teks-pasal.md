@@ -190,3 +190,11 @@
 ## UU 11/2012 Pasal 1
 
 > Dalam Undang-Undang ini yang dimaksud dengan: 1. Sistem Peradilan Pidana Anak adalah keseluruhan proses penyelesaian perkara Anak yang berhadapan dengan hukum, mulai tahap penyelidikan sampai dengan tahap pembimbingan setelah menjalani pidana. 2. Anak . . . - 3 - 2. Anak yang Berhadapan dengan Hukum adalah anak yang berkonflik dengan hukum, anak yang menjadi korban tindak pidana, dan anak yang menjadi saksi tindak pidana. 3. Anak yang Berkonflik dengan Hukum yang selanjutnya disebut Anak adalah anak yang telah berumur 12 (dua belas) tahun, tetapi belum berumur 18 (delapan belas) tahun yang diduga melakukan tindak pidana. 4.
+
+## UU 11/2012 Pasal 9
+
+> (1) Penyidik, Penuntut Umum, dan Hakim dalam melakukan Diversi harus mempertimbangkan: a. kategori tindak pidana; b. umur Anak; c. hasil penelitian kemasyarakatan dari Bapas; dan d. dukungan lingkungan keluarga dan masyarakat. (2) Kesepakatan . . . - 9 - (2) Kesepakatan Diversi harus mendapatkan persetujuan korban dan /atau keluarga Anak Korban serta kesediaan Anak dan keluarganya, kecuali untuk: a. tindak pidana yang berupa pelanggaran; b. tindak pidana ringan; c. tindak pidana tanpa korban; atau d. nilai kerugian korban tidak lebih dari nilai upah minimum provinsi setempat.
+
+## UU 11/2012 Pasal 3
+
+> Setiap Anak dalam proses peradilan pidana berhak: a. diperlakukan secara manusiawi dengan memperhatikan kebutuhan sesuai dengan umurnya; b. dipisahkan . . . - 6 - b. dipisahkan dari orang dewasa; c. memperoleh bantuan hukum dan bantuan lain secara efektif; d. melakukan kegiatan rekreasional; e. bebas dari penyiksaan, penghukuman atau perlakuan lain yang kejam, tidak manusiawi, serta merendahkan derajat dan martabatnya; f. tidak dijatuhi pidana mati atau pidana seumur hidup; g. tidak ditangkap, ditahan, atau dipenjara , kecuali sebagai upaya terakhir dan dalam waktu yang paling singkat; h. memperoleh keadilan di muka pengadilan Anak yang objektif, tidak memihak, dan dalam sidang yang tertutup untuk umum; i. tidak dipublikasikan identitasnya; j.

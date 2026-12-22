@@ -649,14 +649,25 @@
       "Mahkamah Agung dan Komisi Yudisial"
     ],
     "answerIndex": 4,
-    "explanation": "KEPPH disusun bersama MA dan KY (perlu dicek).",
+    "explanation": "KEPPH disusun bersama MA dan KY (perlu dicek). Dasar: UU 18/2011 Pasal 13.",
     "source": {
       "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "reference": "UU 18/2011 Pasal 13"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 18/2011 Pasal 13 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-18-2011-komisi-yudisial-teks-pasal.md",
+          "quote": "Komisi Yudisial mempunyai wewenang: a. mengusulkan pengangkatan hakim agung dan hakim ad hoc di Mahkamah Agung kepada DPR untuk mendapatkan persetujuan; b. menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim; c. menetapkan Kode Etik dan/atau Pedoman Perilaku Hakim bersama-sama dengan Mahkamah Agung; dan d. menjaga dan menegakkan pelaksanaan Kode Etik dan/atau Pedoman Perilaku Hakim. 7. Ketentuan Pasal 18 diubah sehingga berbunyi sebagai berikut: Pasal 18 (1) Dalam jangka waktu paling lama 20 (dua puluh) hari terhitung sejak berakhirnya pengumuman seleksi administrasi sebagaimana dimaksud dalam Pasal 17 ayat (2), Komisi Yudisial melakukan seleksi uji kelayakan calon hakim agung."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-028",

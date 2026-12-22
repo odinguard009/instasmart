@@ -217,14 +217,25 @@
       "memberi saran dan pengaduan"
     ],
     "answerIndex": 4,
-    "explanation": "Peran serta masyarakat (perlu dicek).",
+    "explanation": "Peran serta masyarakat (perlu dicek). Dasar: UU 32/2009 Pasal 70.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 PPLH, pengendalian pencemaran, pengelolaan limbah, konservasi)",
-      "reference": "UU 32/2009 tentang PPLH; PP pengelolaan limbah B3 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Pasal 70"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 70 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Masyarakat memiliki hak dan kesempatan yang sama dan seluas-luasnya untuk berperan aktif dalam perlindungan dan pengelolaan lingkungan hidup. (2) Peran masyarakat dapat berupa: a. pengawasan sosial; b. pemberian saran, pendapat, usul, keberatan, pengaduan; dan/atau c. penyampaian informasi dan/atau laporan. (3) Peran masyarakat dilakukan untuk: a. meningkatkan kepedulian dalam perlindungan dan pengelolaan lingkungan hidup; b. meningkatkan kemandirian, keberdayaan masyarakat, dan kemitraan; c. menumbuhkembangkan kemampuan dan kepeloporan masyarakat; d. menumbuhkembangkan ketanggapsegeraan masyarakat untuk melakukan pengawasan sosial; dan e. mengembangkan dan menjaga budaya dan kearifan lokal dalam rangka pelestarian fungsi lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g7-010",

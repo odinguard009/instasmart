@@ -101,3 +101,7 @@
 ## UU 24/2009 Pasal 7
 
 > 1. Pengibaran dan/atau pemasangan Bendera Negara sebagaimana dimaksud dalam Pasal 6 dilakukan pada waktu antara matahari terbit hingga matahari terbenam. 2. Dalam keadaan tertentu pengibaran dan/atau pemasangan Bendera Negara dapat dilakukan pada malam hari. 3. Bendera Negara wajib dikibarkan pada setiap peringatan Hari Kemerdekaan Bangsa Indonesia tanggal 17 Agustus oleh warga negara yang menguasai hak penggunaan rumah, gedung atau kantor, satuan pendidikan, transportasi umum, dan transportasi pribadi di seluruh wilayah Negara Kesatuan Republik Indonesia dan di kantor perwakilan Republik Indonesia di luar negeri. 4.
+
+## UU 24/2009 Pasal 48
+
+> 1. Di tengah-tengah perisai sebagaimana dimaksud dalam Pasal 46 terdapat sebuah garis hitam tebal yang melukiskan katulistiwa. 2. Pada perisai sebagaimana dimaksud dalam Pasal 46 terdapat lima buah ruang yang mewujudkan dasar Pancasila sebagai berikut: 1. dasar Ketuhanan Yang Maha Esa dilambangkan dengan cahaya di bagian tengah perisai berbentuk bintang yang bersudut lima; 2. dasar Kemanusiaan yang Adil dan Beradab dilambangkan dengan tali rantai bermata bulatan dan persegi di bagian kiri bawah perisai; 3. dasar Persatuan Indonesia dilambangkan dengan pohon beringin di bagian kiri atas perisai; 4. dasar Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan dilambangkan dengan kepala banteng di bagian kanan atas perisai;

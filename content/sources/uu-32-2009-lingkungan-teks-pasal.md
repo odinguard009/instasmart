@@ -185,3 +185,7 @@
 ## UU 32/2009 Pasal 14
 
 > Instrumen pencegahan pencemaran dan/atau kerusakan lingkungan hidup terdiri atas: a. KLHS; b. tata ruang; c. baku mutu lingkungan hidup; d. kriteria baku kerusakan lingkungan hidup; e. amdal; f. UKL-UPL; g. perizinan; h. instrumen ekonomi lingkungan hidup; i. peraturan perundang-undangan berbasis lingkungan hidup; j. anggaran berbasis lingkungan hidup; k. analisis risiko lingkungan hidup; l. audit lingkungan hidup; dan m. instrumen lain sesuai dengan kebutuhan dan/atau perkembangan ilmu pengetahuan. Paragraf 1 Kajian Lingkungan Hidup Strategis
+
+## UU 32/2009 Pasal 15
+
+> (1) Pemerintah dan pemerintah daerah wajib membuat KLHS untuk memastikan bahwa prinsip pembangunan berkelanjutan telah menjadi dasar dan terintegrasi dalam pembangunan suatu wilayah dan/atau kebijakan, rencana, dan/atau program. (2) Pemerintah dan pemerintah daerah wajib melaksanakan KLHS sebagaimana dimaksud pada ayat (1) ke dalam penyusunan atau evaluasi: a. rencana . . . - 16 - a. rencana tata ruang wilayah (RTRW) beserta rencana rincinya, rencana pembangunan jangka panjang (RPJP), dan rencana pembangunan jangka menengah (RPJM) nasional, provinsi, dan kabupaten/kota; dan b. kebijakan, rencana, dan/atau program yang berpotensi menimbulkan dampak dan/atau risiko lingkungan hidup. (3) KLHS dilaksanakan dengan mekanisme: a.

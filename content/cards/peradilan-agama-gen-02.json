@@ -1018,14 +1018,25 @@
       "MK"
     ],
     "answerIndex": 2,
-    "explanation": "Kasasi PA ke MA.",
+    "explanation": "Kasasi PA ke MA. Dasar: UU 7/1989 Pasal 63.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "reference": "UU 7/1989 Pasal 63"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 63 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "Atas penetapan dan putusan Pengadilan Tinggi Agama dapat dimintakan kasasi kepada Mahkamah Agung oleh pihak yang berperkara."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-042",

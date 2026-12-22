@@ -185,3 +185,19 @@
 ## UU 1/2023 Pasal 624
 
 > Diundangkan di Jakarta pada tanggal 2 Januari
+
+## UU 1/2023 Pasal 100 (diubah UU 1/2026)
+
+> (1) Hakim menjatuhkan pidana mati dengan masa percobaan selama 10 (sepuluh) tahun dengan memperhatikan: a. rasa penyesalan terdakwa dan ada harapan untuk memperbaiki diri; atau b. peran terdakwa dalam Tindak Pidana. (21 Pidana mati dengan masa percobaan sebagaimana dimaksud pada ayat (l) harus dicantumkan dalam putusan pengadilan. (3) Tenggang waktu masa percobaan 10 (sepuluh) tahun dimulai 1 (satu) Hari setelah putusan pengadilan memperoleh kekuatan hukum tetap. (4) Jika terpidana selama masa percobaan sebagaimana dimaksud pada ayat (1) menunjukkan sikap dan perbuatan yang terpuji, pidana mati dapat diubah menjadi pidana penjara seumur hidup dengan Keputusan Presiden setelah mendapatkan pertimbangan Mahkamah Agung.
+
+## UU 1/2023 Pasal 132 (diubah UU 1/2026)
+
+> (1) Kewenangan penuntutan dinyatakan gugur jika: a. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama; b. tersangka atau terdakwa meninggal dunia; c. kedaluwarsa; d. maksimum pidana denda dibayar dengan sukarela bagi Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II; e. maksimum pidana denda kategori IV dibayar dengan sukarela bagi Tindak Pidana yang diancam dengan pidana penjara paling lama I (satu) tahun atau pidana denda paling banyak kategori III; f. ditariknya pengaduan bagi Tindak Pidana aduan; g. telah ada penyelesaian di luar proses peradilan sebagaimana diatur dalam Undang-Undang; atau h. diberikannya amnesti atau abolisi.
+
+## UU 1/2023 Pasal 100 (diubah UU 1/2026)
+
+> (4) Pelaksanaan . . . www.peraturan.go.id I'NI'trtITEEtA (41 Pelaksanaan pidana mati terhadap perempuan hamil, perempuan yang sedang menyusui bayinya, atau orang yang sakit jiwa ditunda sampai perempuan tersebut melahirkan, perempuan tersebut tidak lagi menyusui bayinya, atau orang yang sakit jiwa tersebut sembuh. Pasal l0O (1) Hakim menjatuhkan pidana mati dengan masa percobaan selama 10 (sepuluh) tahun dengan memperhatikan: a. rasa penyesalan terdakwa dan ada harapan untuk memperbaiki diri; atau b. peran terdakwa dalam Tindak Pidana. (21 Pidana mati dengan masa percobaan sebagaimana dimaksud pada ayat (l) harus dicantumkan dalam putusan pengadilan.
+
+## UU 1/2023 Pasal 35
+
+> Ketiadaan sifat melawan hukum dari Tindak Pidana sebagaimana dimaksud dalam Pasal 12 ayal (2) merupakan alasan pembenar. Bagian Kedua Pertanggungl awaban Pidana Paragraf 1 Umum

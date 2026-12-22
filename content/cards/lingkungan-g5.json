@@ -431,14 +431,25 @@
       "rencana tata ruang wilayah"
     ],
     "answerIndex": 4,
-    "explanation": "KLHS (perlu dicek).",
+    "explanation": "KLHS (perlu dicek). Dasar: UU 32/2009 Pasal 15.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH; UU 18/2008 tentang Pengelolaan Sampah; UU 41/1999 tentang Kehutanan)",
-      "reference": "UU 32/2009; UU 18/2008; UU 41/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 15"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 15 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Pemerintah dan pemerintah daerah wajib membuat KLHS untuk memastikan bahwa prinsip pembangunan berkelanjutan telah menjadi dasar dan terintegrasi dalam pembangunan suatu wilayah dan/atau kebijakan, rencana, dan/atau program. (2) Pemerintah dan pemerintah daerah wajib melaksanakan KLHS sebagaimana dimaksud pada ayat (1) ke dalam penyusunan atau evaluasi: a. rencana . . . - 16 - a. rencana tata ruang wilayah (RTRW) beserta rencana rincinya, rencana pembangunan jangka panjang (RPJP), dan rencana pembangunan jangka menengah (RPJM) nasional, provinsi, dan kabupaten/kota; dan b. kebijakan, rencana, dan/atau program yang berpotensi menimbulkan dampak dan/atau risiko lingkungan hidup. (3) KLHS dilaksanakan dengan mekanisme: a."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g5-018",

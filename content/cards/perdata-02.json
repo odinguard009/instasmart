@@ -101,12 +101,12 @@
       "17 tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 330 KUHPerdata: belum dewasa adalah yang belum 21 tahun dan belum kawin. Undang-undang lain memakai batas berbeda (mis. 18 tahun di UU Perkawinan untuk kekuasaan orang tua dan UU Jabatan Notaris untuk penghadap); perhatikan konteks soal.",
+    "explanation": "Pasal 330 KUHPerdata: belum dewasa adalah yang belum 21 tahun dan belum kawin. Undang-undang lain memakai batas berbeda (mis. 18 tahun di UU Perkawinan untuk kekuasaan orang tua dan UU Jabatan Notaris untuk penghadap); perhatikan konteks soal. Dasar: Pasal 330: “Yang belum dewasa adalah mereka yang belum mencapai umur genap dua puluh satu tahun dan tidak kawin sebelumnya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 330"
+      "reference": "KUHPerdata Pasal 330"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11"
   },
@@ -385,15 +385,26 @@
       "Janji yang baru mengikat bila disertai uang muka atau tanda jadi"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1313. Perjanjian bebas bentuk kecuali undang-undang menentukan lain; syarat sahnya ada di Pasal 1320.",
+    "explanation": "Pasal 1313. Perjanjian bebas bentuk kecuali undang-undang menentukan lain; syarat sahnya ada di Pasal 1320. Dasar: Pasal 1313: “Suatu persetujuan adalah suatu perbuatan dimana satu orang atau lebih mengikatkan diri terhadap satu orang lain atau lebih.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1313",
+      "reference": "KUHPerdata Pasal 1313",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1313 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Suatu persetujuan adalah suatu perbuatan dimana satu orang atau lebih mengikatkan diri terhadap satu orang lain atau lebih."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1317",
@@ -409,13 +420,13 @@
       "Pasal 1317 (janji untuk pihak ketiga)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1317 adalah pengecualian atas asas Pasal 1315/1340. Syaratnya tidak boleh ditarik kembali bila pihak ketiga sudah menyatakan akan mempergunakannya.",
+    "explanation": "Pasal 1317 adalah pengecualian atas asas Pasal 1315/1340. Syaratnya tidak boleh ditarik kembali bila pihak ketiga sudah menyatakan akan mempergunakannya. Dasar: Pasal 1317: “Dapat pula diadakan perjanjian untuk kepentingan orang ketiga, bila suatu perjanjian yang dibuat untuk diri sendiri, atau suatu pemberian kepada orang lain, mengandung syarat semacam itu. Siapa pun yang telah menentukan suatu syarat, tidak boleh menariknya kembali, jika pihak ketiga telah …”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1317",
+      "reference": "KUHPerdata Pasal 1317",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -433,15 +444,26 @@
       "Barang tidak bergerak yang terdaftar"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1332. Barang yang baru akan ada di masa depan pun boleh (Pasal 1334), dan jumlahnya tidak perlu pasti asal kemudian dapat ditentukan (Pasal 1333).",
+    "explanation": "Pasal 1332. Barang yang baru akan ada di masa depan pun boleh (Pasal 1334), dan jumlahnya tidak perlu pasti asal kemudian dapat ditentukan (Pasal 1333). Dasar: Pasal 1332: “Hanya barang yang dapat diperdagangkan saja yang dapat menjadi pokok persetujuan.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1332-1334",
+      "reference": "KUHPerdata Pasal 1332",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1332 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Hanya barang yang dapat diperdagangkan saja yang dapat menjadi pokok persetujuan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1333",
@@ -457,13 +479,13 @@
       "Batal, karena berasnya belum ada saat kontrak ditandatangani"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1333: pokok perjanjian sekurang-kurangnya ditentukan jenisnya; jumlah tidak perlu pasti asal kemudian dapat ditentukan. Barang yang baru akan ada juga boleh (Pasal 1334).",
+    "explanation": "Pasal 1333: pokok perjanjian sekurang-kurangnya ditentukan jenisnya; jumlah tidak perlu pasti asal kemudian dapat ditentukan. Barang yang baru akan ada juga boleh (Pasal 1334). Dasar: Pasal 1333: “Suatu persetujuan harus mempunyai pokok berupa suatu barang yang sekurang-kurangnya ditentukan jenisnya. Jumlah barang itu tidak perlu pasti, asal saja jumlah itu kemudian dapat ditentukan atau dihitung.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1333",
+      "reference": "KUHPerdata Pasal 1333",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -481,13 +503,13 @@
       "Tidak berkekuatan karena sebabnya terlarang"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1335: persetujuan tanpa sebab, atau dengan sebab palsu/terlarang, tidak mempunyai kekuatan. Pasal 1337: sebab terlarang bila dilarang UU atau bertentangan dengan kesusilaan atau ketertiban umum.",
+    "explanation": "Pasal 1335: persetujuan tanpa sebab, atau dengan sebab palsu/terlarang, tidak mempunyai kekuatan. Pasal 1337: sebab terlarang bila dilarang UU atau bertentangan dengan kesusilaan atau ketertiban umum. Dasar: Pasal 1335: “Suatu persetujuan tanpa sebab, atau dibuat berdasarkan suatu sebab yang palsu atau yang terlarang, tidaklah mempunyai kekuatan.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1335 dan 1337",
+      "reference": "KUHPerdata Pasal 1335 dan 1337",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -505,15 +527,26 @@
       "Kebiasaan hanya berlaku bila disahkan pengadilan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1339: persetujuan tidak hanya mengikat apa yang tegas ditentukan, tetapi juga segala sesuatu yang menurut sifatnya dituntut berdasarkan keadilan, kebiasaan, atau undang-undang.",
+    "explanation": "Pasal 1339: persetujuan tidak hanya mengikat apa yang tegas ditentukan, tetapi juga segala sesuatu yang menurut sifatnya dituntut berdasarkan keadilan, kebiasaan, atau undang-undang. Dasar: Pasal 1339: “Persetujuan tidak hanya mengikat apa yang dengan tegas ditentukan di dalamnya, melainkan juga segala sesuatu yang menurut sifatnya persetujuan dituntut berdasarkan keadilan, kebiasaan, atau undang-undang.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1339",
+      "reference": "KUHPerdata Pasal 1339",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1339 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Persetujuan tidak hanya mengikat apa yang dengan tegas ditentukan di dalamnya, melainkan juga segala sesuatu yang menurut sifatnya persetujuan dituntut berdasarkan keadilan, kebiasaan, atau undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1342",
@@ -529,13 +562,13 @@
       "Kata-kata kontrak selalu kalah oleh maksud pihak"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1342. Bila ada keragu-raguan, Pasal 1349: ditafsirkan atas kerugian orang yang minta diperjanjikan dan atas keuntungan orang yang mengikatkan diri.",
+    "explanation": "Pasal 1342. Bila ada keragu-raguan, Pasal 1349: ditafsirkan atas kerugian orang yang minta diperjanjikan dan atas keuntungan orang yang mengikatkan diri. Dasar: Pasal 1342: “Jika kata-kata suatu persetujuan jelas, tidak diperkenankan menyimpang daripadanya dengan jalan penafsiran.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1342 dan 1349",
+      "reference": "KUHPerdata Pasal 1342",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -553,13 +586,13 @@
       "Merugikan pihak yang meminta klausul diperjanjikan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1349: atas kerugian orang yang meminta diadakan perjanjian dan atas keuntungan orang yang mengikatkan diri. Prinsip serupa dikenal sebagai contra proferentem.",
+    "explanation": "Pasal 1349: atas kerugian orang yang meminta diadakan perjanjian dan atas keuntungan orang yang mengikatkan diri. Prinsip serupa dikenal sebagai contra proferentem. Dasar: Pasal 1349: “Jika ada keragu-raguan, suatu persetujuan harus ditafsirkan atas kerugian orang diminta diadakan perjanjian dan atas keuntungan orang yang mengikatkan dirinya dalam perjanjian itu.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1349",
+      "reference": "KUHPerdata Pasal 1349",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -577,15 +610,26 @@
       "Perbuatan melawan hukum (Pasal 1365)"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1354: orang yang sukarela tanpa ditugaskan mewakili urusan orang lain mengikatkan diri meneruskan urusan itu sampai yang bersangkutan dapat mengurusnya sendiri. Ia wajib bertindak sebagai kepala rumah tangga yang bijaksana (Pasal 1356).",
+    "explanation": "Pasal 1354: orang yang sukarela tanpa ditugaskan mewakili urusan orang lain mengikatkan diri meneruskan urusan itu sampai yang bersangkutan dapat mengurusnya sendiri. Ia wajib bertindak sebagai kepala rumah tangga yang bijaksana (Pasal 1356). Dasar: Pasal 1354: “Jika seseorang dengan sukarela tanpa ditugaskan, mewakili urusan orang lain, dengan atau tanpa setahu orang itu, maka ia secara diam-diam mengikatkan dirinya untuk meneruskan serta menyelesaikan urusan itu, hingga orang yang ia …”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1354 dan 1356",
+      "reference": "KUHPerdata Pasal 1354",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1354 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Jika seseorang dengan sukarela tanpa ditugaskan, mewakili urusan orang lain, dengan atau tanpa setahu orang itu, maka ia secara diam-diam mengikatkan dirinya untuk meneruskan serta menyelesaikan urusan itu, hingga orang yang ia wakili kepentingannya dapat mengerjakan sendiri urusan itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1359",
@@ -601,15 +645,26 @@
       "Boleh memilikinya karena C sendiri yang lalai mengetik"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1359: pembayaran tanpa kewajiban dapat dituntut kembali. Pasal 1360: siapa pun yang secara sadar atau tidak menerima sesuatu yang tak harus dibayar kepadanya wajib mengembalikannya.",
+    "explanation": "Pasal 1359: pembayaran tanpa kewajiban dapat dituntut kembali. Pasal 1360: siapa pun yang secara sadar atau tidak menerima sesuatu yang tak harus dibayar kepadanya wajib mengembalikannya. Dasar: Pasal 1360: “Barangsiapa secara sadar atau tidak, menerima suatu yang tak harus dibayar kepadanya, wajib mengembalikannya kepada orang yang memberikannya.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1359-1360",
+      "reference": "KUHPerdata Pasal 1359 dan 1360",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1359 dan 1360 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Barangsiapa secara sadar atau tidak, menerima suatu yang tak harus dibayar kepadanya, wajib mengembalikannya kepada orang yang memberikannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1366",
@@ -625,15 +680,26 @@
       "Hanya perbuatan yang diperjanjikan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1366. Dalam PMH (Pasal 1365) unsur kesalahan meliputi kesengajaan maupun kelalaian.",
+    "explanation": "Pasal 1366. Dalam PMH (Pasal 1365) unsur kesalahan meliputi kesengajaan maupun kelalaian. Dasar: Pasal 1366: “Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1366",
+      "reference": "KUHPerdata Pasal 1366",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1366 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1238",
@@ -649,13 +715,13 @@
       "Tetap wajib dikirim lewat surat juru sita pengadilan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1238: debitur dinyatakan lalai dengan surat perintah atau akta sejenis, atau berdasarkan kekuatan perikatan sendiri bila perikatan menentukan debitur dianggap lalai dengan lewatnya waktu.",
+    "explanation": "Pasal 1238: debitur dinyatakan lalai dengan surat perintah atau akta sejenis, atau berdasarkan kekuatan perikatan sendiri bila perikatan menentukan debitur dianggap lalai dengan lewatnya waktu. Dasar: Pasal 1238: “Debitur dinyatakan lalai dengan surat perintah, atau dengan akta sejenis itu, atau berdasarkan kekuatan dari perikatan sendiri, yaitu bila perikatan ini mengakibatkan debitur harus dianggap lalai dengan lewatnya waktu yang ditentukan.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1238",
+      "reference": "KUHPerdata Pasal 1238",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -673,13 +739,13 @@
       "Pemenuhan, atau pembatalan disertai ganti rugi"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1267. Pembatalan karena wanprestasi harus dimintakan ke pengadilan, tidak batal demi hukum (Pasal 1266).",
+    "explanation": "Pasal 1267. Pembatalan karena wanprestasi harus dimintakan ke pengadilan, tidak batal demi hukum (Pasal 1266). Dasar: Pasal 1267: “memaksa pihak yang lain untuk memenuhi persetujuan, jika hal itu masih dapat dilakukan, atau menuntut pembatalan persetujuan, dengan penggantian biaya, kerugian dan bunga.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1266-1267",
+      "reference": "KUHPerdata Pasal 1267",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -697,13 +763,13 @@
       "Kompensasi (perjumpaan utang)"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1381: pembayaran, konsinyasi, novasi, kompensasi, percampuran utang, pembebasan utang, musnahnya barang, kebatalan/pembatalan, syarat batal, dan lewat waktu. Kematian debitur tidak disebut; kewajibannya pada umumnya beralih kepada ahli waris.",
+    "explanation": "Pasal 1381: pembayaran, konsinyasi, novasi, kompensasi, percampuran utang, pembebasan utang, musnahnya barang, kebatalan/pembatalan, syarat batal, dan lewat waktu. Kematian debitur tidak disebut; kewajibannya pada umumnya beralih kepada ahli waris. Dasar: Pasal 1381: “karena percampuran utang;”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1381",
+      "reference": "KUHPerdata Pasal 1381",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -721,15 +787,26 @@
       "Sah, perikatan dapat dipenuhi pihak ketiga"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1382: perikatan dapat dipenuhi siapa pun yang berkepentingan, bahkan pihak ketiga yang tidak berkepentingan asal bertindak atas nama dan untuk melunasi utang debitur.",
+    "explanation": "Pasal 1382: perikatan dapat dipenuhi siapa pun yang berkepentingan, bahkan pihak ketiga yang tidak berkepentingan asal bertindak atas nama dan untuk melunasi utang debitur. Dasar: Pasal 1382: “Suatu perikatan bahkan dapat dipenuhi oleh pihak ketiga yang tidak berkepentingan, asal pihak ketiga itu bertindak atas nama dan untuk melunasi utang debitur, atau asal ia tidak mengambil alih hak-hak kreditur sebagai pengganti jika ía bertindak atas namanya sendiri.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1382",
+      "reference": "KUHPerdata Pasal 1382",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1382 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Suatu perikatan bahkan dapat dipenuhi oleh pihak ketiga yang tidak berkepentingan, asal pihak ketiga itu bertindak atas nama dan untuk melunasi utang debitur, atau asal ia tidak mengambil alih hak-hak kreditur sebagai pengganti jika ía bertindak atas namanya sendiri."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1404",
@@ -745,13 +822,13 @@
       "Menawarkan pembayaran tunai lalu menitipkannya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1404 (konsinyasi): penawaran pembayaran tunai yang diikuti penitipan, bila dilakukan menurut UU, membebaskan debitur dan berlaku sebagai pembayaran; barang yang dititipkan atas tanggungan kreditur.",
+    "explanation": "Pasal 1404 (konsinyasi): penawaran pembayaran tunai yang diikuti penitipan, bila dilakukan menurut UU, membebaskan debitur dan berlaku sebagai pembayaran; barang yang dititipkan atas tanggungan kreditur. Dasar: Pasal 1404: “Jika kreditur menolak pembayaran, maka debitur dapat melakukan penawaran pembayaran tunai atas apa yang harus dibayarnya, dan jika kreditur juga menolaknya,, maka debitur dapat menitipkan uang atau barangnya kepada Pengadilan.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1404",
+      "reference": "KUHPerdata Pasal 1404",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -769,15 +846,26 @@
       "Pembaruan utang (novasi)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1413 angka 2: debitur baru ditunjuk menggantikan debitur lama yang dibebaskan kreditur. Novasi tidak dapat hanya dikira-kira; kehendaknya harus terbukti dari akta (Pasal 1415). Istilah 'subjektif pasif' berasal dari doktrin, bukan dari teks pasal.",
+    "explanation": "Pasal 1413 angka 2: debitur baru ditunjuk menggantikan debitur lama yang dibebaskan kreditur. Novasi tidak dapat hanya dikira-kira; kehendaknya harus terbukti dari akta (Pasal 1415). Istilah 'subjektif pasif' berasal dari doktrin, bukan dari teks pasal. Dasar: Pasal 1413: “Ada tiga macam jalan untuk pembaruan utang: bila seorang debitur membuat suatu perikatan utang baru untuk kepentingan kreditur yang menggantikan utang lama, yang dihapuskan karenanya;”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1413 dan 1415",
+      "reference": "KUHPerdata Pasal 1413",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1413 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Ada tiga macam jalan untuk pembaruan utang: bila seorang debitur membuat suatu perikatan utang baru untuk kepentingan kreditur yang menggantikan utang lama, yang dihapuskan karenanya;"
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1425",
@@ -793,13 +881,13 @@
       "Pembebasan utang"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1425.",
+    "explanation": "Pasal 1425. Dasar: Pasal 1425: “Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1425",
+      "reference": "KUHPerdata Pasal 1425",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -817,15 +905,26 @@
       "Pengakuan debitur sendiri sudah cukup sebagai bukti"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1438.",
+    "explanation": "Pasal 1438. Dasar: Pasal 1438: “Pembebasan suatu utang tidak dapat hanya diduga-duga, melainkan harus dibuktikan.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1438",
+      "reference": "KUHPerdata Pasal 1438",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1438 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pembebasan suatu utang tidak dapat hanya diduga-duga, melainkan harus dibuktikan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1459",
@@ -841,13 +940,13 @@
       "Sudah berpindah saat harga lunas"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1458: jual beli terjadi saat sepakat tentang barang dan harga. Tetapi Pasal 1459: hak milik tidak pindah selama barang belum diserahkan (levering) menurut Pasal 612, 613, 616. Untuk kendaraan dan tanah ada aturan pendaftaran tersendiri.",
+    "explanation": "Pasal 1458: jual beli terjadi saat sepakat tentang barang dan harga. Tetapi Pasal 1459: hak milik tidak pindah selama barang belum diserahkan (levering) menurut Pasal 612, 613, 616. Untuk kendaraan dan tanah ada aturan pendaftaran tersendiri. Dasar: Pasal 1459: “Hak milik atas barang yang dijual tidak pindah kepada pembeli selama barang itu belum diserahkan menurut Pasal 612, 613 dan 616.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1459",
+      "reference": "KUHPerdata Pasal 1459",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -865,15 +964,26 @@
       "Membayar pajak dan biaya akta"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1474. Penanggungan menjamin penguasaan yang aman dan tenteram serta tiadanya cacat tersembunyi (Pasal 1491).",
+    "explanation": "Pasal 1474. Penanggungan menjamin penguasaan yang aman dan tenteram serta tiadanya cacat tersembunyi (Pasal 1491). Dasar: Pasal 1474: “Penjual mempunyai dua kewajiban utama, yaitu menyerahkan barangnya dan menanggungnya.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1474 dan 1491",
+      "reference": "KUHPerdata Pasal 1474",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1474 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Penjual mempunyai dua kewajiban utama, yaitu menyerahkan barangnya dan menanggungnya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1506",
@@ -889,15 +999,26 @@
       "Bebas karena tidak mengetahui cacatnya"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1504 dan 1506: penjual menanggung cacat tersembunyi meskipun ia sendiri tidak mengetahuinya, kecuali ia telah meminta diperjanjikan tidak wajib menanggung apa pun.",
+    "explanation": "Pasal 1504 dan 1506: penjual menanggung cacat tersembunyi meskipun ia sendiri tidak mengetahuinya, kecuali ia telah meminta diperjanjikan tidak wajib menanggung apa pun. Dasar: Pasal 1506: “Ia harus menjamin barang terhadap cacat yang tersembunyi, meskipun ia sendiri tidak mengetahui adanya cacat itu, kecuali jika dalam hal demikian ia telah meminta diperjanjikan bahwa ia tidak wajib menanggung sesuatu apa pun.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1504 dan 1506",
+      "reference": "KUHPerdata Pasal 1506",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1506 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Ia harus menjamin barang terhadap cacat yang tersembunyi, meskipun ia sendiri tidak mengetahui adanya cacat itu, kecuali jika dalam hal demikian ia telah meminta diperjanjikan bahwa ia tidak wajib menanggung sesuatu apa pun."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1576",
@@ -913,15 +1034,26 @@
       "Putus bila pembeli baru tidak menyetujui sewa itu"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1576: koop breekt geen huur, jual beli tidak memutuskan sewa, kecuali telah diperjanjikan saat menyewakan.",
+    "explanation": "Pasal 1576: koop breekt geen huur, jual beli tidak memutuskan sewa, kecuali telah diperjanjikan saat menyewakan. Dasar: Pasal 1576: “Dengan dijualnya barang yang disewa, sewa yang dibuat sebelumnya tidak diputuskan kecuali bila telah diperjanjikan pada waktu menyewakan barang.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1576",
+      "reference": "KUHPerdata Pasal 1576",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1576 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Dengan dijualnya barang yang disewa, sewa yang dibuat sebelumnya tidak diputuskan kecuali bila telah diperjanjikan pada waktu menyewakan barang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1765",
@@ -937,15 +1069,26 @@
       "Boleh diperjanjikan secara lisan berapa pun besarnya"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1765 membolehkan syarat bunga; Pasal 1767: bunga perjanjian harus dinyatakan secara tertulis. Batasan bunga di sektor jasa keuangan diatur peraturan lain yang tidak diperiksa di sini.",
+    "explanation": "Pasal 1765 membolehkan syarat bunga; Pasal 1767: bunga perjanjian harus dinyatakan secara tertulis. Batasan bunga di sektor jasa keuangan diatur peraturan lain yang tidak diperiksa di sini. Dasar: Pasal 1767: “Bunga yang ditetapkan dalam perjanjian boleh melampaui bunga menurut undang-undang dalam segala hal yang tidak dilarang undang-undang. Besarnya bunga yang ditetapkan dalam perjanjian harus dinyatakan secara tertulis.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1765 dan 1767",
+      "reference": "KUHPerdata Pasal 1767 dan 1765",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1767 dan 1765 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Bunga yang ditetapkan dalam perjanjian boleh melampaui bunga menurut undang-undang dalam segala hal yang tidak dilarang undang-undang. Besarnya bunga yang ditetapkan dalam perjanjian harus dinyatakan secara tertulis."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1792",
@@ -985,13 +1128,13 @@
       "Subrogasi oleh pihak ketiga"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1820. Tiada penanggungan bila tiada perikatan pokok yang sah (Pasal 1821).",
+    "explanation": "Pasal 1820. Tiada penanggungan bila tiada perikatan pokok yang sah (Pasal 1821). Dasar: Pasal 1820: “Penanggungan ialah suatu persetujuan di mana pihak ketiga demi kepentingan kreditur, mengikatkan diri untuk memenuhi perikatan debitur, bila debitur itu tidak memenuhi perikatannya.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1820-1821",
+      "reference": "KUHPerdata Pasal 1820",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -1009,15 +1152,26 @@
       "Kreditur menggugat debitur secara pidana"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1831 (hak istimewa penanggung). Hak ini hilang antara lain bila penanggung melepaskannya atau mengikatkan diri secara tanggung-menanggung dengan debitur (Pasal 1832).",
+    "explanation": "Pasal 1831 (hak istimewa penanggung). Hak ini hilang antara lain bila penanggung melepaskannya atau mengikatkan diri secara tanggung-menanggung dengan debitur (Pasal 1832). Dasar: Pasal 1831: “Penanggung tidak wajib membayar kepada kreditur kecuali debitur lalai membayar utangnya, dalam hal itu pun barang kepunyaan debitur harus disita dan dijual terlebih dahulu untuk melunasi utangnya.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1831-1832",
+      "reference": "KUHPerdata Pasal 1831",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1831 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Penanggung tidak wajib membayar kepada kreditur kecuali debitur lalai membayar utangnya, dalam hal itu pun barang kepunyaan debitur harus disita dan dijual terlebih dahulu untuk melunasi utangnya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1858",
@@ -1033,15 +1187,26 @@
       "Dapat dibatalkan karena ada kekeliruan mengenai hukum"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1851 dan 1858: perdamaian tertulis mengakhiri atau mencegah perkara, mempunyai kekuatan seperti putusan hakim tingkat akhir, dan tidak dapat dibantah dengan alasan kekeliruan hukum atau salah satu pihak dirugikan.",
+    "explanation": "Pasal 1851 dan 1858: perdamaian tertulis mengakhiri atau mencegah perkara, mempunyai kekuatan seperti putusan hakim tingkat akhir, dan tidak dapat dibantah dengan alasan kekeliruan hukum atau salah satu pihak dirugikan. Dasar: Pasal 1858: “Di antara pihak-pihak yang bersangkutan, suatu perdamaian mempunyai kekuatan seperti suatu keputusan Hakim pada tingkat akhir.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1851 dan 1858",
+      "reference": "KUHPerdata Pasal 1858",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1858 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Di antara pihak-pihak yang bersangkutan, suatu perdamaian mempunyai kekuatan seperti suatu keputusan Hakim pada tingkat akhir."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1154",
@@ -1057,15 +1222,26 @@
       "Batal"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1154. Larangan serupa ada pada Hak Tanggungan (Pasal 12 UU 4/1996).",
+    "explanation": "Pasal 1154. Larangan serupa ada pada Hak Tanggungan (Pasal 12 UU 4/1996). Dasar: Pasal 1154: “Segala persyaratan perjanjian yang bertentangan dengan ketentuan ini adalah batal.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1154",
+      "reference": "KUHPerdata Pasal 1154",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1154 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Segala persyaratan perjanjian yang bertentangan dengan ketentuan ini adalah batal."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1152",
@@ -1081,15 +1257,26 @@
       "Barang lepas dari kekuasaan pemegang gadai"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1152: gadai lahir dengan menyerahkan barang ke kekuasaan kreditur (inbezitstelling), dan hapus bila lepas dari kekuasaannya. Bila hilang atau dicuri, pemegang gadai dapat menuntutnya kembali (Pasal 1977 alinea kedua).",
+    "explanation": "Pasal 1152: gadai lahir dengan menyerahkan barang ke kekuasaan kreditur (inbezitstelling), dan hapus bila lepas dari kekuasaannya. Bila hilang atau dicuri, pemegang gadai dapat menuntutnya kembali (Pasal 1977 alinea kedua). Dasar: Pasal 1152: “Hak gadai atas barang bergerak yang berwujud dan atas piutang bawa timbul dengan cara menyerahkan gadai itu kepada kekuasaan kreditur atau orang yang memberikan gadai atau yang dikembalikan atas kehendak kreditur. Hak gadai hapus bila gadai itu lepas …”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1152",
+      "reference": "KUHPerdata Pasal 1152",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1152 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Hak gadai atas barang bergerak yang berwujud dan atas piutang bawa timbul dengan cara menyerahkan gadai itu kepada kekuasaan kreditur atau orang yang memberikan gadai atau yang dikembalikan atas kehendak kreditur. Hak gadai hapus bila gadai itu lepas dari kekuasaan pemegang gadai."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1865",
@@ -1105,15 +1292,26 @@
       "Tergugat, yang dituduh berutang kepadanya"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1865: siapa yang mengaku punya hak atau menunjuk peristiwa untuk meneguhkan haknya atau membantah hak orang lain wajib membuktikannya. Bila tergugat membantah dengan dalil sendiri, ia juga wajib membuktikan dalilnya.",
+    "explanation": "Pasal 1865: siapa yang mengaku punya hak atau menunjuk peristiwa untuk meneguhkan haknya atau membantah hak orang lain wajib membuktikannya. Bila tergugat membantah dengan dalil sendiri, ia juga wajib membuktikan dalilnya. Dasar: Pasal 1865: “Setiap orang yang mengaku mempunyai suatu hak, atau menunjuk suatu peristiwa untuk meneguhkan haknya itu atau untuk membantah suatu hak orang lain, wajib membuktikan adanya hak itu atau kejadian yang dikemukakan itu.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1865",
+      "reference": "KUHPerdata Pasal 1865",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1865 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Setiap orang yang mengaku mempunyai suatu hak, atau menunjuk suatu peristiwa untuk meneguhkan haknya itu atau untuk membantah suatu hak orang lain, wajib membuktikan adanya hak itu atau kejadian yang dikemukakan itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-1888",
@@ -1129,15 +1327,26 @@
       "Akta aslinya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1888: salinan dan kutipan hanya dapat dipercaya sepanjang sesuai dengan aslinya, yang senantiasa dapat diperintahkan untuk ditunjukkan.",
+    "explanation": "Pasal 1888: salinan dan kutipan hanya dapat dipercaya sepanjang sesuai dengan aslinya, yang senantiasa dapat diperintahkan untuk ditunjukkan. Dasar: Pasal 1888: “Kekuatan pembuktian dengan suatu tulisan terletak pada akta aslinya.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1888",
+      "reference": "KUHPerdata Pasal 1888",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1888 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Kekuatan pembuktian dengan suatu tulisan terletak pada akta aslinya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw-humor-salah-transfer",
@@ -1263,15 +1472,26 @@
       "Pelaku sudah meminta maaf secara tertulis"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1367 alinea terakhir. Dalam terjemahan ini, kalimat pembebasan menyebut orang tua, guru sekolah, dan kepala tukang; majikan tidak disebut di kalimat itu.",
+    "explanation": "Pasal 1367 alinea terakhir. Dalam terjemahan ini, kalimat pembebasan menyebut orang tua, guru sekolah, dan kepala tukang; majikan tidak disebut di kalimat itu. Dasar: Pasal 1367: “Tanggung jawab yang disebutkan di atas berakhir, jika orangtua, guru sekolah atau kepala tukang itu membuktikan bahwa mereka masing-masing tidak dapat mencegah perbuatan itu atas mana meneka seharusnya bertanggung jawab.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1367",
+      "reference": "KUHPerdata Pasal 1367",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1367 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Tanggung jawab yang disebutkan di atas berakhir, jika orangtua, guru sekolah atau kepala tukang itu membuktikan bahwa mereka masing-masing tidak dapat mencegah perbuatan itu atas mana meneka seharusnya bertanggung jawab."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1367-majikan",
@@ -1287,15 +1507,26 @@
       "Hanya di dalam lingkungan kantor majikan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1367: majikan dan orang yang mengangkat orang lain untuk mewakili urusannya bertanggung jawab atas kerugian oleh pelayan atau bawahan \"dalam melakukan pekerjaan yang ditugaskan kepada orang-orang itu\".",
+    "explanation": "Pasal 1367: majikan dan orang yang mengangkat orang lain untuk mewakili urusannya bertanggung jawab atas kerugian oleh pelayan atau bawahan \"dalam melakukan pekerjaan yang ditugaskan kepada orang-orang itu\". Dasar: Pasal 1367: “Majikan dan orang yang mengangkat orang lain untuk mewakili urusan-urusan mereka, bertanggung jawab atas kerugian yang disebabkan oleh pelayan atau bawahan mereka dalam melakukan pekerjaan yang ditugaskan kepada orang-orang itu.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1367",
+      "reference": "KUHPerdata Pasal 1367",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1367 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Majikan dan orang yang mengangkat orang lain untuk mewakili urusan-urusan mereka, bertanggung jawab atas kerugian yang disebabkan oleh pelayan atau bawahan mereka dalam melakukan pekerjaan yang ditugaskan kepada orang-orang itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1369",
@@ -1311,15 +1542,26 @@
       "Kelalaian pemeliharaan atau cacat pembangunan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1369: karena kelalaian dalam pemeliharaan atau kekurangan dalam pembangunan ataupun penataannya.",
+    "explanation": "Pasal 1369: karena kelalaian dalam pemeliharaan atau kekurangan dalam pembangunan ataupun penataannya. Dasar: Pasal 1369: “Pemilik sebuah gedung bertanggung jawab atas kerugian yang disebabkan oleh ambruknya gedung itu seluruhnya atau sebagian, jika itu terjadi karena kelalaian dalam pemeliharaan atau karena kekurangan dalam pembangunan ataupun dalam penataannya.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1369",
+      "reference": "KUHPerdata Pasal 1369",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1369 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pemilik sebuah gedung bertanggung jawab atas kerugian yang disebabkan oleh ambruknya gedung itu seluruhnya atau sebagian, jika itu terjadi karena kelalaian dalam pemeliharaan atau karena kekurangan dalam pembangunan ataupun dalam penataannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1370",
@@ -1335,15 +1577,26 @@
       "Seluruh ahli waris korban menurut undang-undang"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1370: suami atau istri yang ditinggalkan, anak atau orang tua korban yang lazimnya mendapat nafkah dari pekerjaan korban. Ganti rugi dinilai menurut kedudukan dan kekayaan kedua pihak serta keadaan.",
+    "explanation": "Pasal 1370: suami atau istri yang ditinggalkan, anak atau orang tua korban yang lazimnya mendapat nafkah dari pekerjaan korban. Ganti rugi dinilai menurut kedudukan dan kekayaan kedua pihak serta keadaan. Dasar: Pasal 1370: “Dalam hal pembunuhan dengan sengaja atau kematian seseorang karena kurang hati-hatinya orang lain, suami atau istri yang ditinggalkan, anak atau orangtua korban yang lazimnya mendapat nafkah dan pekerjaan korban, berhak menuntut ganti rugi yang harus dinilai menurut …”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1370",
+      "reference": "KUHPerdata Pasal 1370",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1370 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Dalam hal pembunuhan dengan sengaja atau kematian seseorang karena kurang hati-hatinya orang lain, suami atau istri yang ditinggalkan, anak atau orangtua korban yang lazimnya mendapat nafkah dan pekerjaan korban, berhak menuntut ganti rugi yang harus dinilai menurut kedudukan dan kekayaan kedua belah pihak, serta menurut keadaan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1372",
@@ -1359,15 +1612,26 @@
       "Denda yang disetor ke kas negara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1372. Hakim memperhatikan kasar atau tidaknya penghinaan, serta pangkat, kedudukan, kemampuan kedua pihak, dan keadaan.",
+    "explanation": "Pasal 1372. Hakim memperhatikan kasar atau tidaknya penghinaan, serta pangkat, kedudukan, kemampuan kedua pihak, dan keadaan. Dasar: Pasal 1372: “Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1372",
+      "reference": "KUHPerdata Pasal 1372",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1372 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1376",
@@ -1383,15 +1647,26 @@
       "Dalam bahasa daerah yang tidak dipahami korban"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1376: tuntutan perdata penghinaan tidak dapat dikabulkan tanpa maksud menghina, dan maksud itu tidak dianggap ada bila untuk kepentingan umum atau pembelaan diri secara terpaksa.",
+    "explanation": "Pasal 1376: tuntutan perdata penghinaan tidak dapat dikabulkan tanpa maksud menghina, dan maksud itu tidak dianggap ada bila untuk kepentingan umum atau pembelaan diri secara terpaksa. Dasar: Pasal 1376: “Maksud untuk menghina tidak dianggap ada, jika perbuatan termaksud nyata-nyata dilakukan untuk kepentingan umum atau untuk pembelaan diri secara terpaksa.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1376",
+      "reference": "KUHPerdata Pasal 1376",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1376 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Maksud untuk menghina tidak dianggap ada, jika perbuatan termaksud nyata-nyata dilakukan untuk kepentingan umum atau untuk pembelaan diri secara terpaksa."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1380",
@@ -1407,15 +1682,26 @@
       "5 tahun sejak gugatan pertama didaftarkan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1380: satu tahun, terhitung dari hari perbuatan dilakukan oleh tergugat dan diketahui oleh penggugat.",
+    "explanation": "Pasal 1380: satu tahun, terhitung dari hari perbuatan dilakukan oleh tergugat dan diketahui oleh penggugat. Dasar: Pasal 1380: “Tuntutan dalam perkara penghinaan gugur dengan lewatnya waktu satu tahun, terhitung mulai dari hari perbuatan termaksud dilakukan oleh tergugat dan diketahui oleh penggugat.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1380",
+      "reference": "KUHPerdata Pasal 1380",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1380 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Tuntutan dalam perkara penghinaan gugur dengan lewatnya waktu satu tahun, terhitung mulai dari hari perbuatan termaksud dilakukan oleh tergugat dan diketahui oleh penggugat."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1867",
@@ -1431,15 +1717,26 @@
       "Akta notaris saja, tidak boleh yang lain"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1867. Akta otentik dibuat oleh atau di hadapan pejabat umum (Pasal 1868); tulisan di bawah tangan dibuat tanpa perantaraan pejabat umum (Pasal 1874).",
+    "explanation": "Pasal 1867. Akta otentik dibuat oleh atau di hadapan pejabat umum (Pasal 1868); tulisan di bawah tangan dibuat tanpa perantaraan pejabat umum (Pasal 1874). Dasar: Pasal 1867: “Pembuktian dengan tulisan dilakukan dengan tulisan otentik atau dengan tulisan di bawah tangan.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1867, 1868, 1874",
+      "reference": "KUHPerdata Pasal 1867",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1867 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pembuktian dengan tulisan dilakukan dengan tulisan otentik atau dengan tulisan di bawah tangan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1875",
@@ -1455,15 +1752,26 @@
       "Harus disahkan notaris dulu agar bernilai bukti"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1875: bukti lengkap seperti akta otentik bagi orang yang menandatanganinya, ahli warisnya, dan orang yang mendapat hak dari mereka.",
+    "explanation": "Pasal 1875: bukti lengkap seperti akta otentik bagi orang yang menandatanganinya, ahli warisnya, dan orang yang mendapat hak dari mereka. Dasar: Pasal 1875: “Suatu tulisan di bawah tangan yang diakui kebenarannya oleh orang yang dihadapkan kepadanya atau secara hukum dianggap telah dibenarkan olehnya, menimbulkan bukti lengkap seperti suatu akta otentik bagi orang-orang yang menandatanganinya, ahli warisnya serta orang-orang yang mendapat hak dari …”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1875",
+      "reference": "KUHPerdata Pasal 1875",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1875 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Suatu tulisan di bawah tangan yang diakui kebenarannya oleh orang yang dihadapkan kepadanya atau secara hukum dianggap telah dibenarkan olehnya, menimbulkan bukti lengkap seperti suatu akta otentik bagi orang-orang yang menandatanganinya, ahli warisnya serta orang-orang yang mendapat hak dari mereka;"
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1874-jempol",
@@ -1479,13 +1787,13 @@
       "Dibubuhkan oleh orang yang tidak bisa menulis"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1874: dengan pernyataan bertanggal dari notaris atau pejabat lain yang ditunjuk undang-undang bahwa pembubuh dikenalnya, akta telah dijelaskan, dan cap jempol dibubuhkan di hadapannya.",
+    "explanation": "Pasal 1874: dengan pernyataan bertanggal dari notaris atau pejabat lain yang ditunjuk undang-undang bahwa pembubuh dikenalnya, akta telah dijelaskan, dan cap jempol dibubuhkan di hadapannya. Dasar: Pasal 1874: “Dengan undang-undang dapat diadakan aturan-aturan lebih lanjut tentang pernyataan dan pembukuan termaksud.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1874",
+      "reference": "KUHPerdata Pasal 1874",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -1503,15 +1811,26 @@
       "Para pihak menyetujuinya"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1902: bila ada bukti permulaan tertulis, yaitu akta tertulis dari pihak yang digugat (atau wakilnya) yang membenarkan peristiwa hukum yang didalilkan. Kecuali jika pembuktian hanya boleh dengan tulisan.",
+    "explanation": "Pasal 1902: bila ada bukti permulaan tertulis, yaitu akta tertulis dari pihak yang digugat (atau wakilnya) yang membenarkan peristiwa hukum yang didalilkan. Kecuali jika pembuktian hanya boleh dengan tulisan. Dasar: Pasal 1902: “Dalam hal undang-undang memerintahkan pembuktian dengan tulisan, diperkenankan pembuktian dengan saksi, bila ada suatu bukti permulaan tertulis, kecuali jika tiap pembuktian tidak diperkenankan selain dengan tulisan.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1902",
+      "reference": "KUHPerdata Pasal 1902",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1902 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Dalam hal undang-undang memerintahkan pembuktian dengan tulisan, diperkenankan pembuktian dengan saksi, bila ada suatu bukti permulaan tertulis, kecuali jika tiap pembuktian tidak diperkenankan selain dengan tulisan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1925",
@@ -1527,15 +1846,26 @@
       "Bukti permulaan yang perlu dikuatkan saksi"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1925: bukti yang sempurna terhadap orang yang memberikannya, sendiri atau melalui kuasa khusus.",
+    "explanation": "Pasal 1925: bukti yang sempurna terhadap orang yang memberikannya, sendiri atau melalui kuasa khusus. Dasar: Pasal 1925: “Pengakuan yang diberikan di hadapan Hakim, merupakan suatu bukti yang sempurna terhadap orang yang telah memberikannya, baik sendiri maupun dengan perantaraan seseorang yang diberi kuasa khusus untuk itu.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1925",
+      "reference": "KUHPerdata Pasal 1925",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1925 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pengakuan yang diberikan di hadapan Hakim, merupakan suatu bukti yang sempurna terhadap orang yang telah memberikannya, baik sendiri maupun dengan perantaraan seseorang yang diberi kuasa khusus untuk itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1916",
@@ -1551,15 +1881,26 @@
       "Keyakinan hakim karena sikap tergugat di sidang"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1916 angka 3: kekuatan yang diberikan undang-undang kepada putusan hakim yang berkekuatan hukum pasti. Contoh lain: perbuatan yang dinyatakan batal, hak milik/pembebasan utang dari keadaan tertentu, kekuatan pengakuan atau sumpah.",
+    "explanation": "Pasal 1916 angka 3: kekuatan yang diberikan undang-undang kepada putusan hakim yang berkekuatan hukum pasti. Contoh lain: perbuatan yang dinyatakan batal, hak milik/pembebasan utang dari keadaan tertentu, kekuatan pengakuan atau sumpah. Dasar: Pasal 1916: “kekuatan yang diberikan oleh undang-undang kepada suatu putusan Hakim yang memperoleh kekuatan hukum yang pasti;”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1916",
+      "reference": "KUHPerdata Pasal 1916",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1916 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "kekuatan yang diberikan oleh undang-undang kepada suatu putusan Hakim yang memperoleh kekuatan hukum yang pasti;"
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1946",
@@ -1575,15 +1916,26 @@
       "Memperoleh hak atau bebas dari perikatan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1946: sarana hukum untuk memperoleh sesuatu (acquisitieve verjaring) atau alasan untuk dibebaskan dari suatu perikatan (extinctieve verjaring), dengan lewat waktu dan syarat undang-undang.",
+    "explanation": "Pasal 1946: sarana hukum untuk memperoleh sesuatu (acquisitieve verjaring) atau alasan untuk dibebaskan dari suatu perikatan (extinctieve verjaring), dengan lewat waktu dan syarat undang-undang. Dasar: Pasal 1946: “Lewat waktu ialah suatu sarana hukum untuk memperoleh sesuatu atau suatu alasan untuk dibebaskan dari suatu perikatan dengan lewatnya waktu tertentu dan dengan terpenuhinya syarat-syarat yang ditentukan dalam undang-undang.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1946",
+      "reference": "KUHPerdata Pasal 1946",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1946 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Lewat waktu ialah suatu sarana hukum untuk memperoleh sesuatu atau suatu alasan untuk dibebaskan dari suatu perikatan dengan lewatnya waktu tertentu dan dengan terpenuhinya syarat-syarat yang ditentukan dalam undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1971",
@@ -1599,15 +1951,26 @@
       "2 tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1971: tuntutan tukang kayu, tukang batu, tukang lain, dan pengusaha toko lewat waktu lima tahun. Daluwarsa umum tiga puluh tahun (Pasal 1967).",
+    "explanation": "Pasal 1971: tuntutan tukang kayu, tukang batu, tukang lain, dan pengusaha toko lewat waktu lima tahun. Daluwarsa umum tiga puluh tahun (Pasal 1967). Dasar: Pasal 1971: “semua itu lewat waktu dengan lewatnya waktu lima tahun.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1971, 1967",
+      "reference": "KUHPerdata Pasal 1971",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1971 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "semua itu lewat waktu dengan lewatnya waktu lima tahun."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-1978",
@@ -1623,15 +1986,26 @@
       "Pemilik asal mengirim surat teguran sekali"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1978: lewat waktu dicegah bila pemanfaatan barang dirampas lebih dari satu tahun dari tangan orang yang menguasainya, oleh pemilik semula atau pihak ketiga.",
+    "explanation": "Pasal 1978: lewat waktu dicegah bila pemanfaatan barang dirampas lebih dari satu tahun dari tangan orang yang menguasainya, oleh pemilik semula atau pihak ketiga. Dasar: Pasal 1978: “Lewat waktu dicegah bila pemanfaatan barang itu dirampas selama lebih dari satu tahun dari tangan orang yang menguasainya, baik oleh pemiliknya semula maupun oleh pihak ketiga.”",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1978",
+      "reference": "KUHPerdata Pasal 1978",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1978 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Lewat waktu dicegah bila pemanfaatan barang itu dirampas selama lebih dari satu tahun dari tangan orang yang menguasainya, baik oleh pemiliknya semula maupun oleh pihak ketiga."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw2-humor-1368",
@@ -1714,13 +2088,13 @@
       "Tinggal serumah dengan korban saat kejadian"
     ],
     "answerIndex": 2,
-    "explanation": "Ganti ruginya dinilai menurut kedudukan dan kekayaan kedua belah pihak serta menurut keadaan.",
+    "explanation": "Ganti ruginya dinilai menurut kedudukan dan kekayaan kedua belah pihak serta menurut keadaan. Dasar: Pasal 1370: “Dalam hal pembunuhan dengan sengaja atau kematian seseorang karena kurang hati-hatinya orang lain, suami atau istri yang ditinggalkan, anak atau orangtua korban yang lazimnya mendapat nafkah dan pekerjaan korban, berhak menuntut ganti rugi yang harus dinilai menurut kedudukan dan kekayaan kedua …”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1370",
+      "reference": "KUHPerdata Pasal 1370",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -1738,15 +2112,26 @@
       "Uang duka yang besarnya ditetapkan undang-undang"
     ],
     "answerIndex": 1,
-    "explanation": "Penggantian kerugian ini juga dinilai menurut kedudukan dan kemampuan kedua belah pihak serta menurut keadaan.",
+    "explanation": "Penggantian kerugian ini juga dinilai menurut kedudukan dan kemampuan kedua belah pihak serta menurut keadaan. Dasar: Pasal 1371: “Menyebabkan luka atau cacat anggota badan seseorang dengan sengaja atau karena kurang hati-hati, memberi hak kepada korban selain untuk menuntut penggantian biaya pengobatan, Juga penggantian kerugian ini dinilai menurut kedudukan dan kemampuan kedua belah pihak dan menurut keadaan.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1371",
+      "reference": "KUHPerdata Pasal 1371",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1371 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Menyebabkan luka atau cacat anggota badan seseorang dengan sengaja atau karena kurang hati-hati, memberi hak kepada korban selain untuk menuntut penggantian biaya pengobatan, Juga penggantian kerugian ini dinilai menurut kedudukan dan kemampuan kedua belah pihak dan menurut keadaan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-hina-tujuan",
@@ -1762,15 +2147,26 @@
       "Ganti rugi dan pemulihan nama baik"
     ],
     "answerIndex": 3,
-    "explanation": "Hakim memperhatikan kasar atau tidaknya penghinaan, pangkat, kedudukan, kemampuan kedua belah pihak, dan keadaan.",
+    "explanation": "Hakim memperhatikan kasar atau tidaknya penghinaan, pangkat, kedudukan, kemampuan kedua belah pihak, dan keadaan. Dasar: Pasal 1372: “Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1372",
+      "reference": "KUHPerdata Pasal 1372",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1372 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-hina-tempel",
@@ -1786,13 +2182,13 @@
       "Si terhukum"
     ],
     "answerIndex": 3,
-    "explanation": "Jumlah lembar dan tempatnya diperintahkan hakim.",
+    "explanation": "Jumlah lembar dan tempatnya diperintahkan hakim. Dasar: Pasal 1373: “Jika ia menuntut supaya dinyatakan bahwa perbuatan itu adalah fitnah, maka berlakulah ketentuan-ketentuan dalam”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1373",
+      "reference": "KUHPerdata Pasal 1373",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -1810,15 +2206,26 @@
       "Pernyataan menyesal dan minta maaf di muka umum di depan hakim"
     ],
     "answerIndex": 3,
-    "explanation": "Pernyataan itu tidak menghapus kewajiban membayar ganti rugi. Isinya: menyesali perbuatan, minta maaf, dan menganggap orang yang dihina sebagai orang terhormat.",
+    "explanation": "Pernyataan itu tidak menghapus kewajiban membayar ganti rugi. Isinya: menyesali perbuatan, minta maaf, dan menganggap orang yang dihina sebagai orang terhormat. Dasar: Pasal 1374: “Tanpa mengurangi kewajibannya untuk memberikan ganti rugi, tergugat dapat mencegah pengabulan tuntutan yang disebutkan dalam pasal yang lalu dengan menawarkan dan sungguhsungguh melakukan di muka umum di hadapan Hakim suatu pernyataan yang berbunyi bahwa Ia menyesali perbuatan yang telah ía …”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1373, 1374",
+      "reference": "KUHPerdata Pasal 1374 dan 1373",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1374 dan 1373 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Tanpa mengurangi kewajibannya untuk memberikan ganti rugi, tergugat dapat mencegah pengabulan tuntutan yang disebutkan dalam pasal yang lalu dengan menawarkan dan sungguhsungguh melakukan di muka umum di hadapan Hakim suatu pernyataan yang berbunyi bahwa Ia menyesali perbuatan yang telah ía lakukan, bahwa Ia meminta maaf karenanya, dan menganggap orang yang dihina itu sebagai orang yang terhormat."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-hina-almarhum",
@@ -1858,15 +2265,26 @@
       "Bercanda di antara teman yang sudah akrab"
     ],
     "answerIndex": 2,
-    "explanation": "Tanpa maksud menghina, tuntutan perdata tentang penghinaan tidak dapat dikabulkan.",
+    "explanation": "Tanpa maksud menghina, tuntutan perdata tentang penghinaan tidak dapat dikabulkan. Dasar: Pasal 1376: “Maksud untuk menghina tidak dianggap ada, jika perbuatan termaksud nyata-nyata dilakukan untuk kepentingan umum atau untuk pembelaan diri secara terpaksa.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1376",
+      "reference": "KUHPerdata Pasal 1376",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1376 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Maksud untuk menghina tidak dianggap ada, jika perbuatan termaksud nyata-nyata dilakukan untuk kepentingan umum atau untuk pembelaan diri secara terpaksa."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-hina-terbukti",
@@ -1882,13 +2300,13 @@
       "Tidak dapat menghadirkan dua orang saksi yang mendengar penghinaan itu"
     ],
     "answerIndex": 2,
-    "explanation": "Pengecualiannya: orang yang terus-menerus menghina semata-mata untuk menghina, meski kebenaran tuduhan sudah terbukti, tetap wajib mengganti kerugian.",
+    "explanation": "Pengecualiannya: orang yang terus-menerus menghina semata-mata untuk menghina, meski kebenaran tuduhan sudah terbukti, tetap wajib mengganti kerugian. Dasar: Pasal 1377: “Begitu pula tuntutan perdata itu tidak dapat dikabulkan, jika orang yang dihina itu dengan suatu putusan Hakim yang telah memperoleh kekuatan hukum yang pasti, telah dipersalahkan melakukan perbuatan yang dituduhkan kepadanya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1377",
+      "reference": "KUHPerdata Pasal 1377",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -1906,13 +2324,13 @@
       "Tidak membalas penghinaan itu di media sosial"
     ],
     "answerIndex": 1,
-    "explanation": "Pembebasan dapat tegas atau diam-diam, berupa perbuatan yang bertentangan dengan maksud menuntut ganti rugi atau pemulihan kehormatan.",
+    "explanation": "Pembebasan dapat tegas atau diam-diam, berupa perbuatan yang bertentangan dengan maksud menuntut ganti rugi atau pemulihan kehormatan. Dasar: Pasal 1378: “Segala tuntutan yang diatur dalam ketentuan keenam pasal yang lalu, gugur dengan pembebasan orang dinyatakan secara tegas atau diam-diam, jika setelah penghinaan terjadi dan diketahui oleh orang yang dihina, ia melakukan perbuatan-perbuatan yang menyatakan adanya perdamaian atau pengampuan, yang …”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1378",
+      "reference": "KUHPerdata Pasal 1378",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -1930,15 +2348,26 @@
       "Beralih ke negara"
     ],
     "answerIndex": 2,
-    "explanation": "Hak itu tetap ada meskipun salah satu pihak meninggal.",
+    "explanation": "Hak itu tetap ada meskipun salah satu pihak meninggal. Dasar: Pasal 1379: “Hak untuk menuntut ganti rugi sebagaimana disebutkan dalam pasal 1372, tidak hilang dengan meninggalnya orang yang menghina ataupun orang yang dihina.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1379",
+      "reference": "KUHPerdata Pasal 1379 dan 1372",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1379 dan 1372 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Hak untuk menuntut ganti rugi sebagaimana disebutkan dalam pasal 1372, tidak hilang dengan meninggalnya orang yang menghina ataupun orang yang dihina."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-hina-setahun",
@@ -1954,15 +2383,26 @@
       "5 tahun sejak penghinaan diketahui penggugat"
     ],
     "answerIndex": 0,
-    "explanation": "Hitungannya dimulai dari hari perbuatan dilakukan tergugat dan diketahui oleh penggugat.",
+    "explanation": "Hitungannya dimulai dari hari perbuatan dilakukan tergugat dan diketahui oleh penggugat. Dasar: Pasal 1380: “Tuntutan dalam perkara penghinaan gugur dengan lewatnya waktu satu tahun, terhitung mulai dari hari perbuatan termaksud dilakukan oleh tergugat dan diketahui oleh penggugat.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1380",
+      "reference": "KUHPerdata Pasal 1380",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1380 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Tuntutan dalam perkara penghinaan gugur dengan lewatnya waktu satu tahun, terhitung mulai dari hari perbuatan termaksud dilakukan oleh tergugat dan diketahui oleh penggugat."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-tiga-prestasi",
@@ -1978,15 +2418,26 @@
       "Menjual, menyewakan, atau meminjamkan sesuatu"
     ],
     "answerIndex": 0,
-    "explanation": "Ketiganya disebut bentuk prestasi. Perikatan untuk memberikan sesuatu termasuk kewajiban merawat barang sampai diserahkan (Pasal 1235).",
+    "explanation": "Ketiganya disebut bentuk prestasi. Perikatan untuk memberikan sesuatu termasuk kewajiban merawat barang sampai diserahkan (Pasal 1235). Dasar: Pasal 1234: “Perikatan ditujukan untuk memberikan sesuatu, untuk berbuat sesuatu, atau untuk tidak berbuat sesuatu.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1234, 1235",
+      "reference": "KUHPerdata Pasal 1234",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1234 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Perikatan ditujukan untuk memberikan sesuatu, untuk berbuat sesuatu, atau untuk tidak berbuat sesuatu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-risiko-barang",
@@ -2002,15 +2453,26 @@
       "Debitur lalai menyerahkannya"
     ],
     "answerIndex": 3,
-    "explanation": "Jika debitur lalai menyerahkan, barang itu menjadi tanggungan debitur sejak perikatan dilakukan.",
+    "explanation": "Jika debitur lalai menyerahkan, barang itu menjadi tanggungan debitur sejak perikatan dilakukan. Dasar: Pasal 1237: “Jika debitur lalai untuk menyerahkan barang yang bersangkutan, maka barang itu semenjak perikatan dilakukan, menjadi tanggungannya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1237",
+      "reference": "KUHPerdata Pasal 1237",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1237 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Jika debitur lalai untuk menyerahkan barang yang bersangkutan, maka barang itu semenjak perikatan dilakukan, menjadi tanggungannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-laksana-sendiri",
@@ -2026,15 +2488,26 @@
       "Menunjuk polisi untuk memaksa debitur"
     ],
     "answerIndex": 1,
-    "explanation": "Pada dasarnya perikatan berbuat atau tidak berbuat sesuatu diselesaikan dengan penggantian biaya, kerugian, dan bunga (Pasal 1239).",
+    "explanation": "Pada dasarnya perikatan berbuat atau tidak berbuat sesuatu diselesaikan dengan penggantian biaya, kerugian, dan bunga (Pasal 1239). Dasar: Pasal 1241: “Bila perikatan itu tidak dilaksanakan, kreditur juga boleh dikuasakan untuk melaksanakan sendiri perikatan itu atas biaya debitur.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1239, 1241",
+      "reference": "KUHPerdata Pasal 1241",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1241 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Bila perikatan itu tidak dilaksanakan, kreditur juga boleh dikuasakan untuk melaksanakan sendiri perikatan itu atas biaya debitur."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-tidak-berbuat",
@@ -2074,15 +2547,26 @@
       "Kerugian yang diderita saja, tanpa keuntungan yang hilang"
     ],
     "answerIndex": 2,
-    "explanation": "Pengecualian dan pembatasannya diatur dalam pasal-pasal berikutnya, misalnya Pasal 1247 dan 1248.",
+    "explanation": "Pengecualian dan pembatasannya diatur dalam pasal-pasal berikutnya, misalnya Pasal 1247 dan 1248. Dasar: Pasal 1246: “Biaya, ganti rugi dan bunga, yang boleh dituntut kreditur, terdiri atas kerugian yang telah dideritanya dan keuntungan yang sedianya dapat diperolehnya, tanpa mengurangi pengecualian dan perubahan yang disebut di bawah ini.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1246",
+      "reference": "KUHPerdata Pasal 1246",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1246 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Biaya, ganti rugi dan bunga, yang boleh dituntut kreditur, terdiri atas kerugian yang telah dideritanya dan keuntungan yang sedianya dapat diperolehnya, tanpa mengurangi pengecualian dan perubahan yang disebut di bawah ini."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-dapat-diduga",
@@ -2098,13 +2582,13 @@
       "Kerugian itu bernilai sangat besar"
     ],
     "answerIndex": 2,
-    "explanation": "Bahkan bila ada tipu daya, ganti rugi hanya mencakup akibat langsung dari tidak dilaksanakannya perikatan (Pasal 1248).",
+    "explanation": "Bahkan bila ada tipu daya, ganti rugi hanya mencakup akibat langsung dari tidak dilaksanakannya perikatan (Pasal 1248). Dasar: Pasal 1247: “Debitur hanya diwajibkan mengganti biaya, kerugian dan bunga, yang diharap atau sedianya dapat diduga pada waktu perikatan diadakan, kecuali jika tidak dipenuhinya perikatan itu disebabkan oleh tipu daya yang dilakukannya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1247, 1248",
+      "reference": "KUHPerdata Pasal 1247",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2122,15 +2606,26 @@
       "Hanya akibat langsungnya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1248 membatasi ganti rugi pada akibat langsung, meskipun tipu daya membuat batas \"dapat diduga\" dalam Pasal 1247 tidak berlaku.",
+    "explanation": "Pasal 1248 membatasi ganti rugi pada akibat langsung, meskipun tipu daya membuat batas \"dapat diduga\" dalam Pasal 1247 tidak berlaku. Dasar: Pasal 1248: “Bahkan jika tidak dipenuhinya perikatan itu disebabkan oleh tipu daya debitur, maka penggantian biaya, kerugian dan bunga, yang menyebabkan kreditur menderita kerugian dan kehilangan keuntungan, hanya mencakup hal-hal yang menjadi akibat langsung dari tidak dilaksanakannya perikatan itu.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1247, 1248",
+      "reference": "KUHPerdata Pasal 1248",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1248 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Bahkan jika tidak dipenuhinya perikatan itu disebabkan oleh tipu daya debitur, maka penggantian biaya, kerugian dan bunga, yang menyebabkan kreditur menderita kerugian dan kehilangan keuntungan, hanya mencakup hal-hal yang menjadi akibat langsung dari tidak dilaksanakannya perikatan itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-jumlah-tetap",
@@ -2146,15 +2641,26 @@
       "Diberikan sesuai taksiran ahli independen"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1249 mengikat besar ganti rugi pada jumlah yang diperjanjikan.",
+    "explanation": "Pasal 1249 mengikat besar ganti rugi pada jumlah yang diperjanjikan. Dasar: Pasal 1249: “Jika dalam suatu perikatan ditentukan bahwa pihak yang lalai memenuhinya harus membayar suatu jumlah uang tertentu sebagai ganti kerugian, maka kepada pihak lain-lain tak boleh diberikan suatu jumlah yang lebih ataupun yang kurang dari jumlah itu.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1249",
+      "reference": "KUHPerdata Pasal 1249",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1249 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Jika dalam suatu perikatan ditentukan bahwa pihak yang lalai memenuhinya harus membayar suatu jumlah uang tertentu sebagai ganti kerugian, maka kepada pihak lain-lain tak boleh diberikan suatu jumlah yang lebih ataupun yang kurang dari jumlah itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-bunga-moratoir",
@@ -2170,15 +2676,26 @@
       "Ditentukan hakim menurut kepatutan"
     ],
     "answerIndex": 2,
-    "explanation": "Bunga itu wajib dibayar tanpa kreditur perlu membuktikan kerugian, dan baru wajib sejak diminta di muka pengadilan, kecuali undang-undang menetapkan berlaku demi hukum. Peraturan undang-undang khusus tetap berlaku.",
+    "explanation": "Bunga itu wajib dibayar tanpa kreditur perlu membuktikan kerugian, dan baru wajib sejak diminta di muka pengadilan, kecuali undang-undang menetapkan berlaku demi hukum. Peraturan undang-undang khusus tetap berlaku. Dasar: Pasal 1250: “Dalam perikatan yang hanya berhubungan dengan pembayaran sejumlah uang, penggantian biaya, kerugian dan bunga yang timbul karena keterlambatan pelaksanaannya, hanya terdiri atas bunga yang ditentukan oleh undang-undang tanpa mengurangi berlakunya peraturan …”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1250",
+      "reference": "KUHPerdata Pasal 1250",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1250 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Dalam perikatan yang hanya berhubungan dengan pembayaran sejumlah uang, penggantian biaya, kerugian dan bunga yang timbul karena keterlambatan pelaksanaannya, hanya terdiri atas bunga yang ditentukan oleh undang-undang tanpa mengurangi berlakunya peraturan undangundang khusus."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-syarat-terlarang",
@@ -2194,15 +2711,26 @@
       "Batal, dan persetujuannya tak berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Bukan hanya syaratnya yang batal; persetujuan yang digantungkan padanya juga tidak berlaku.",
+    "explanation": "Bukan hanya syaratnya yang batal; persetujuan yang digantungkan padanya juga tidak berlaku. Dasar: Pasal 1254: “Semua syarat yang bertujuan melakukan sesuatu yang tak mungkin terlaksana, sesuatu yang bertentangan dengan kesusilaan yang baik, atau sesuatu yang dilarang oleh undang-undang adalah batal dan mengakibatkan persetujuan yang digantungkan padanya tak berlaku.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1254",
+      "reference": "KUHPerdata Pasal 1254",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1254 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Semua syarat yang bertujuan melakukan sesuatu yang tak mungkin terlaksana, sesuatu yang bertentangan dengan kesusilaan yang baik, atau sesuatu yang dilarang oleh undang-undang adalah batal dan mengakibatkan persetujuan yang digantungkan padanya tak berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-syarat-tunda",
@@ -2218,15 +2746,26 @@
       "Dapat dilaksanakan kapan saja atas pilihan kreditur"
     ],
     "answerIndex": 1,
-    "explanation": "Syarat tunda menangguhkan lahirnya perikatan. Bandingkan syarat batal (Pasal 1265) yang tidak menunda pemenuhan perikatan.",
+    "explanation": "Syarat tunda menangguhkan lahirnya perikatan. Bandingkan syarat batal (Pasal 1265) yang tidak menunda pemenuhan perikatan. Dasar: Pasal 1263: “Dalam hal pertama, perikatan tidak dapat dilaksanakan sebelum peristiwanya terjadi;”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1253, 1263",
+      "reference": "KUHPerdata Pasal 1263",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1263 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Dalam hal pertama, perikatan tidak dapat dilaksanakan sebelum peristiwanya terjadi;"
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-syarat-batal",
@@ -2242,15 +2781,26 @@
       "Debitur wajib membayar denda kepada kreditur"
     ],
     "answerIndex": 1,
-    "explanation": "Syarat batal tidak menunda pemenuhan perikatan; ia mewajibkan kreditur mengembalikan apa yang telah diterimanya bila peristiwa itu terjadi.",
+    "explanation": "Syarat batal tidak menunda pemenuhan perikatan; ia mewajibkan kreditur mengembalikan apa yang telah diterimanya bila peristiwa itu terjadi. Dasar: Pasal 1265: “Suatu syarat batal adalah syarat yang bila dipenuhi akan menghapuskan perikatan dan membawa segala sesuatu kembali pada keadaan semula, seolah-olah tidak pernah ada suatu perikatan.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1265",
+      "reference": "KUHPerdata Pasal 1265",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1265 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Suatu syarat batal adalah syarat yang bila dipenuhi akan menghapuskan perikatan dan membawa segala sesuatu kembali pada keadaan semula, seolah-olah tidak pernah ada suatu perikatan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-tenggang-sebulan",
@@ -2266,15 +2816,26 @@
       "3 bulan"
     ],
     "answerIndex": 0,
-    "explanation": "Pembatalan persetujuan timbal balik karena wanprestasi harus dimintakan kepada pengadilan, tidak batal demi hukum.",
+    "explanation": "Pembatalan persetujuan timbal balik karena wanprestasi harus dimintakan kepada pengadilan, tidak batal demi hukum. Dasar: Pasal 1266: “Jika syarat batal tidak dinyatakan dalam persetujuan, maka Hakim dengan melihat keadaan, atas permintaan tergugat, leluasa memberikan suatu jangka waktu untuk memenuhi kewajiban, tetapi jangka waktu itu tidak boleh lebih dan satu bulan.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1266",
+      "reference": "KUHPerdata Pasal 1266",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1266 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Jika syarat batal tidak dinyatakan dalam persetujuan, maka Hakim dengan melihat keadaan, atas permintaan tergugat, leluasa memberikan suatu jangka waktu untuk memenuhi kewajiban, tetapi jangka waktu itu tidak boleh lebih dan satu bulan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-pilihan-kreditur",
@@ -2290,13 +2851,13 @@
       "Memaksa pemenuhan atau minta pembatalan plus ganti rugi"
     ],
     "answerIndex": 3,
-    "explanation": "Pemenuhan dapat dipaksakan jika masih dapat dilakukan.",
+    "explanation": "Pemenuhan dapat dipaksakan jika masih dapat dilakukan. Dasar: Pasal 1267: “memaksa pihak yang lain untuk memenuhi persetujuan, jika hal itu masih dapat dilakukan, atau menuntut pembatalan persetujuan, dengan penggantian biaya, kerugian dan bunga.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1267",
+      "reference": "KUHPerdata Pasal 1267",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2314,13 +2875,13 @@
       "Lahirnya perikatan"
     ],
     "answerIndex": 0,
-    "explanation": "Bedanya dengan syarat tunda: perikatannya sudah ada, hanya pelaksanaannya menunggu waktu.",
+    "explanation": "Bedanya dengan syarat tunda: perikatannya sudah ada, hanya pelaksanaannya menunggu waktu. Dasar: Pasal 1268: “Waktu yang ditetapkan tidaklah menunda perikatan, melainkan hanya pelaksanaannya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1268",
+      "reference": "KUHPerdata Pasal 1268",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2338,15 +2899,26 @@
       "Tidak dapat diminta kembali"
     ],
     "answerIndex": 3,
-    "explanation": "Yang harus dibayar pada waktu tertentu tidak dapat ditagih sebelum waktunya; tetapi yang telah dibayar lebih awal tidak dapat diminta kembali.",
+    "explanation": "Yang harus dibayar pada waktu tertentu tidak dapat ditagih sebelum waktunya; tetapi yang telah dibayar lebih awal tidak dapat diminta kembali. Dasar: Pasal 1269: “Apa yang harus dibayar pada waktu yang ditentukan itu, tidak dapat ditagih sebelum waktu itu tiba; tetapi apa yang telah dibayar sebelum waktu itu, tak dapat diminta kembali.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1269",
+      "reference": "KUHPerdata Pasal 1269",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1269 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Apa yang harus dibayar pada waktu yang ditentukan itu, tidak dapat ditagih sebelum waktu itu tiba; tetapi apa yang telah dibayar sebelum waktu itu, tak dapat diminta kembali."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-waktu-untuk-debitur",
@@ -2362,15 +2934,26 @@
       "Pihak ketiga"
     ],
     "answerIndex": 1,
-    "explanation": "Kecuali dari sifat perikatan atau keadaan ternyata waktu itu untuk kepentingan kreditur.",
+    "explanation": "Kecuali dari sifat perikatan atau keadaan ternyata waktu itu untuk kepentingan kreditur. Dasar: Pasal 1270: “Waktu yang ditetapkan selalu ditentukan untuk kepentingan debitur, kecuali jika dari sifat perikatan sendiri atau keadaan ternyata bahwa waktu itu ditentukan untuk kepentingan kreditur.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1270",
+      "reference": "KUHPerdata Pasal 1270",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1270 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Waktu yang ditetapkan selalu ditentukan untuk kepentingan debitur, kecuali jika dari sifat perikatan sendiri atau keadaan ternyata bahwa waktu itu ditentukan untuk kepentingan kreditur."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-pailit-waktu",
@@ -2386,15 +2969,26 @@
       "Ia dinyatakan pailit"
     ],
     "answerIndex": 3,
-    "explanation": "Alasan lain: jaminan yang diberikannya kepada kreditur merosot karena kesalahannya sendiri.",
+    "explanation": "Alasan lain: jaminan yang diberikannya kepada kreditur merosot karena kesalahannya sendiri. Dasar: Pasal 1271: “Debitur tidak dapat lagi menarik manfaat dan suatu ketetapan waktu, jika ia telah dinyatakan pailit, atau jika jaminan yang diberikannya kepada kreditur telah merosot karena kesalahannya sendiri.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1271",
+      "reference": "KUHPerdata Pasal 1271",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1271 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Debitur tidak dapat lagi menarik manfaat dan suatu ketetapan waktu, jika ia telah dinyatakan pailit, atau jika jaminan yang diberikannya kepada kreditur telah merosot karena kesalahannya sendiri."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-hak-memilih",
@@ -2410,15 +3004,26 @@
       "Pihak yang lebih dulu menyatakannya"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1272: debitur bebas dengan menyerahkan salah satu barang, tetapi tidak dapat memaksa kreditur menerima sebagian dari masing-masing barang.",
+    "explanation": "Pasal 1272: debitur bebas dengan menyerahkan salah satu barang, tetapi tidak dapat memaksa kreditur menerima sebagian dari masing-masing barang. Dasar: Pasal 1273: “Hak memilih ada pada debitur, jika hal ini tidak secara tegas diberikan kepada kreditur.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1272, 1273",
+      "reference": "KUHPerdata Pasal 1273",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1273 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Hak memilih ada pada debitur, jika hal ini tidak secara tegas diberikan kepada kreditur."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-humor-tukang-hilang",
@@ -2544,13 +3149,13 @@
       "Boleh kapan saja asal dibuat dengan akta notaris"
     ],
     "answerIndex": 0,
-    "explanation": "Pelepasan dapat tegas atau diam-diam (Pasal 1948), misalnya dari perbuatan yang menunjukkan ia tidak hendak memakai hak itu.",
+    "explanation": "Pelepasan dapat tegas atau diam-diam (Pasal 1948), misalnya dari perbuatan yang menunjukkan ia tidak hendak memakai hak itu. Dasar: Pasal 1947: “Seseorang tidak boleh melepaskan lewat waktu sebelum tiba waktunya tetapi boleh melepaskan suatu lewat waktu yang telah diperolehnya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1947, 1948",
+      "reference": "KUHPerdata Pasal 1947",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2568,15 +3173,26 @@
       "Tidak boleh mempergunakan lewat waktu"
     ],
     "answerIndex": 3,
-    "explanation": "Lewat waktu harus diajukan oleh pihak yang berkepentingan. Menurut Pasal 1951, ia dapat diajukan pada setiap tingkat pemeriksaan, bahkan banding.",
+    "explanation": "Lewat waktu harus diajukan oleh pihak yang berkepentingan. Menurut Pasal 1951, ia dapat diajukan pada setiap tingkat pemeriksaan, bahkan banding. Dasar: Pasal 1950: “Hakim, karena jabatannya, tidak boleh mempergunakan lewat waktu.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1950, 1951",
+      "reference": "KUHPerdata Pasal 1950",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1950 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Hakim, karena jabatannya, tidak boleh mempergunakan lewat waktu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-tingkat-banding",
@@ -2592,15 +3208,26 @@
       "Hanya sebelum hakim memeriksa pokok perkaranya"
     ],
     "answerIndex": 2,
-    "explanation": "Bandingkan Pasal 1950: hakim tidak boleh memakainya karena jabatan, jadi pihaklah yang harus mengajukannya.",
+    "explanation": "Bandingkan Pasal 1950: hakim tidak boleh memakainya karena jabatan, jadi pihaklah yang harus mengajukannya. Dasar: Pasal 1951: “Pada setiap tingkat pemeriksaan perkara, dapat diajukan adanya lewat waktu, bahkan pada tingkat banding pun.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1950, 1951",
+      "reference": "KUHPerdata Pasal 1951",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1951 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pada setiap tingkat pemeriksaan perkara, dapat diajukan adanya lewat waktu, bahkan pada tingkat banding pun."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-lepas-curang",
@@ -2616,15 +3243,26 @@
       "Dapat melawan pelepasan itu"
     ],
     "answerIndex": 3,
-    "explanation": "Orang lain yang berkepentingan juga dapat melawannya.",
+    "explanation": "Orang lain yang berkepentingan juga dapat melawannya. Dasar: Pasal 1952: “Kreditur atau orang lain yang berkepentingan dapat melawan pelepasan lewat waktu yang dilakukan oleh debitur yang secara curang bermaksud mengurangi hak kreditur atau orang yang lain tersebut.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1952",
+      "reference": "KUHPerdata Pasal 1952",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1952 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Kreditur atau orang lain yang berkepentingan dapat melawan pelepasan lewat waktu yang dilakukan oleh debitur yang secara curang bermaksud mengurangi hak kreditur atau orang yang lain tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-luar-dagang",
@@ -2640,15 +3278,26 @@
       "Barang yang dibeli secara tunai"
     ],
     "answerIndex": 2,
-    "explanation": "Contoh konsepnya: barang yang oleh hukum dikeluarkan dari lalu lintas perdagangan.",
+    "explanation": "Contoh konsepnya: barang yang oleh hukum dikeluarkan dari lalu lintas perdagangan. Dasar: Pasal 1953: “Seseorang tidak dapat menggunakan lewat waktu untuk memperoleh hak milik atas barangbarang yang tidak beredar dalam perdagangan.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1953",
+      "reference": "KUHPerdata Pasal 1953",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1953 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Seseorang tidak dapat menggunakan lewat waktu untuk memperoleh hak milik atas barangbarang yang tidak beredar dalam perdagangan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-syarat-besit",
@@ -2664,15 +3313,26 @@
       "Terus-menerus, terbuka, dan tegas"
     ],
     "answerIndex": 3,
-    "explanation": "Menurut Pasal 1956, paksaan, perbuatan sewenang-wenang, atau sekadar membiarkan tidak menimbulkan besit yang dapat membuahkan lewat waktu.",
+    "explanation": "Menurut Pasal 1956, paksaan, perbuatan sewenang-wenang, atau sekadar membiarkan tidak menimbulkan besit yang dapat membuahkan lewat waktu. Dasar: Pasal 1955: “Untuk memperoleh hak milik atas sesuatu dengan upaya lewat waktu, seseorang harus bertindak sebagai pemilik sesuai itu dengan menguasainya secara terus-menerus dan tidak terputus-putus, secara terbuka di hadapan umum dan secara tegas.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1955, 1956",
+      "reference": "KUHPerdata Pasal 1955",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1955 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Untuk memperoleh hak milik atas sesuatu dengan upaya lewat waktu, seseorang harus bertindak sebagai pemilik sesuai itu dengan menguasainya secara terus-menerus dan tidak terputus-putus, secara terbuka di hadapan umum dan secara tegas."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-tambah-waktu",
@@ -2688,13 +3348,13 @@
       "Menghitung sejak barang dibuat"
     ],
     "answerIndex": 1,
-    "explanation": "Cara peralihannya tidak dipersoalkan: alas hak umum atau khusus, cuma-cuma atau atas beban.",
+    "explanation": "Cara peralihannya tidak dipersoalkan: alas hak umum atau khusus, cuma-cuma atau atas beban. Dasar: Pasal 1958: “Untuk memenuhi waktu yang diperlukan untuk lewat waktu, dapatlah seseorang menambah waktu selama ia berkuasa dengan waktu selama berkuasanya orang yang lebih dahulu berkuasa dari siapa ia telah memperoleh barangnya, tak peduli bagaimana ia menggantikan orang itu, baik dengan alas hak umum maupun …”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1958",
+      "reference": "KUHPerdata Pasal 1958",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2736,15 +3396,26 @@
       "Selalu dianggap ada; penuduh itikad buruk wajib membuktikan"
     ],
     "answerIndex": 3,
-    "explanation": "Beban pembuktian ada pada pihak yang menuduh itikad buruk.",
+    "explanation": "Beban pembuktian ada pada pihak yang menuduh itikad buruk. Dasar: Pasal 1965: “Itikad baik harus selalu dianggap ada, dan barangsiapa mengajukan tuntutan atas dasar itikad buruk, wajib membuktikannya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1965",
+      "reference": "KUHPerdata Pasal 1965",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1965 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Itikad baik harus selalu dianggap ada, dan barangsiapa mengajukan tuntutan atas dasar itikad buruk, wajib membuktikannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-satu-tahun",
@@ -2760,15 +3431,26 @@
       "30 tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1968 juga memuat tuntutan pengajar untuk pelajaran tiap bulan atau waktu lebih pendek. Lewat waktu pendek ini tetap berjalan meskipun jasa terus diberikan (Pasal 1972).",
+    "explanation": "Pasal 1968 juga memuat tuntutan pengajar untuk pelajaran tiap bulan atau waktu lebih pendek. Lewat waktu pendek ini tetap berjalan meskipun jasa terus diberikan (Pasal 1972). Dasar: Pasal 1968: “semua tuntutan ini lewat waktu dengan lewatnya waktu satu tahun.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1968, 1972",
+      "reference": "KUHPerdata Pasal 1968",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1968 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "semua tuntutan ini lewat waktu dengan lewatnya waktu satu tahun."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-advokat",
@@ -2784,15 +3466,26 @@
       "1 tahun sejak surat kuasa ditandatangani kedua belah pihak"
     ],
     "answerIndex": 2,
-    "explanation": "Untuk perkara yang tidak selesai, persekot dan jasa yang tertunggak lebih dari 10 tahun tidak dapat dituntut. Tuntutan notaris juga 2 tahun sejak akta dibuat.",
+    "explanation": "Untuk perkara yang tidak selesai, persekot dan jasa yang tertunggak lebih dari 10 tahun tidak dapat dituntut. Tuntutan notaris juga 2 tahun sejak akta dibuat. Dasar: Pasal 1970: “Tuntutan para advokat untuk pembayaran jasa mereka dan tuntutan para pengacara untuk pembayaran persekot dan upah mereka, hapus karena lewat waktu dengan lewatnya waktu dengan lewatnya waktu dua tahun, terhitung sejak hari diputusnya perkara, hari tercapainya perdamaian antara pihak-pihak yang …”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1970",
+      "reference": "KUHPerdata Pasal 1970",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1970 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Tuntutan para advokat untuk pembayaran jasa mereka dan tuntutan para pengacara untuk pembayaran persekot dan upah mereka, hapus karena lewat waktu dengan lewatnya waktu dengan lewatnya waktu dua tahun, terhitung sejak hari diputusnya perkara, hari tercapainya perdamaian antara pihak-pihak yang berperkara, atau hari dicabutnya kuasa pengacara itu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-sumpah-bayar",
@@ -2808,15 +3501,26 @@
       "Membuktikan pembayaran dengan kuitansi bermeterai"
     ],
     "answerIndex": 2,
-    "explanation": "Janda, ahli waris, atau wali ahli waris yang belum dewasa dapat diperintahkan bersumpah bahwa mereka tidak tahu adanya utang itu.",
+    "explanation": "Janda, ahli waris, atau wali ahli waris yang belum dewasa dapat diperintahkan bersumpah bahwa mereka tidak tahu adanya utang itu. Dasar: Pasal 1973: “Namun demikian, orang yang kepadanya diajukan lewat waktu yang disebut dalam Pasal 1968, 1969, 1970 dan 1971, dapat menuntut supaya mereka yang menggunakan lewat waktu itu bersumpah bahwa utang mereka benar-benar telah dibayar.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1973",
+      "reference": "KUHPerdata Pasal 1973 dan 1968",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1973 dan 1968 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Namun demikian, orang yang kepadanya diajukan lewat waktu yang disebut dalam Pasal 1968, 1969, 1970 dan 1971, dapat menuntut supaya mereka yang menggunakan lewat waktu itu bersumpah bahwa utang mereka benar-benar telah dibayar."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-lima-tahun",
@@ -2832,13 +3536,13 @@
       "2 tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Pada umumnya berlaku bagi segala yang harus dibayar tiap tahun atau tiap waktu tertentu yang lebih pendek.",
+    "explanation": "Pada umumnya berlaku bagi segala yang harus dibayar tiap tahun atau tiap waktu tertentu yang lebih pendek. Dasar: Pasal 1975: “bunga atas tunjangan tahunan untuk pemeliharaan;”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1975",
+      "reference": "KUHPerdata Pasal 1975",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2856,15 +3560,26 @@
       "Tetap berlaku; tuntutan ganti rugi ke wali/pengampu tetap ada"
     ],
     "answerIndex": 3,
-    "explanation": "Bandingkan Pasal 1987: pada asasnya lewat waktu tidak berlaku terhadap mereka, kecuali ditentukan undang-undang. Pasal 1976 adalah salah satu pengecualian itu.",
+    "explanation": "Bandingkan Pasal 1987: pada asasnya lewat waktu tidak berlaku terhadap mereka, kecuali ditentukan undang-undang. Pasal 1976 adalah salah satu pengecualian itu. Dasar: Pasal 1976: “Lewat waktu yang diatur dalam Pasal 1968 dan seterusnya dalam bab ini, berlaku bagi anakanak yang belum dewasa dan orang-orang yang berada di bawah pengampuan; hal ini tidak mengurangi tuntutan mereka akan ganti rugi terhadap para ahli waris atau para pengampu mereka.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1976, 1987",
+      "reference": "KUHPerdata Pasal 1976 dan 1968",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1976 dan 1968 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Lewat waktu yang diatur dalam Pasal 1968 dan seterusnya dalam bab ini, berlaku bagi anakanak yang belum dewasa dan orang-orang yang berada di bawah pengampuan; hal ini tidak mengurangi tuntutan mereka akan ganti rugi terhadap para ahli waris atau para pengampu mereka."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-cegah-gugatan",
@@ -2880,13 +3595,13 @@
       "Peringatan, gugatan, atau tuntutan yang diberitahukan resmi"
     ],
     "answerIndex": 3,
-    "explanation": "Pemberitahuan harus dalam bentuk yang ditentukan, ditandatangani pejabat berwenang atas nama pihak yang berhak, dan disampaikan kepada orang yang hendak dicegah.",
+    "explanation": "Pemberitahuan harus dalam bentuk yang ditentukan, ditandatangani pejabat berwenang atas nama pihak yang berhak, dan disampaikan kepada orang yang hendak dicegah. Dasar: Pasal 1979: “Lewat waktu itu dicegah pula oleh suatu peringatan, suatu gugatan, dan tiap perbuatanperbuatan berupa tuntutan hukum, masing-masing dengan pemberitahuan dalam bentuk yang telah ditentukan, ditandatangani oleh pejabat yang berwenang dalam hal itu atas nama pihak yang berhak, dan disampaikan kepada …”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1979",
+      "reference": "KUHPerdata Pasal 1979",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2904,15 +3619,26 @@
       "Mencegah bila diterima"
     ],
     "answerIndex": 1,
-    "explanation": "Namun lewat waktu tidak dicegah bila gugatan dicabut atau dinyatakan batal (Pasal 1981).",
+    "explanation": "Namun lewat waktu tidak dicegah bila gugatan dicabut atau dinyatakan batal (Pasal 1981). Dasar: Pasal 1980: “Gugatan di muka Hakim yang tidak berkuasa, juga mencegah lewat waktu.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1980, 1981",
+      "reference": "KUHPerdata Pasal 1980",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1980 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Gugatan di muka Hakim yang tidak berkuasa, juga mencegah lewat waktu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-gugatan-dicabut",
@@ -2928,15 +3654,26 @@
       "Diajukan melalui kuasa hukum"
     ],
     "answerIndex": 2,
-    "explanation": "Gugatan di hakim yang tidak berwenang justru tetap mencegah lewat waktu (Pasal 1980).",
+    "explanation": "Gugatan di hakim yang tidak berwenang justru tetap mencegah lewat waktu (Pasal 1980). Dasar: Pasal 1981: “Namun lewat waktu tidak dicegah, bila peringatan atau gugatan dicabut atau dinyatakan batal, entah karena penggugat menggugurkan tuntutannya, entah karena tuntutan itu dinyatakan gugur akibat lewat waktunya.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1980, 1981",
+      "reference": "KUHPerdata Pasal 1981",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1981 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Namun lewat waktu tidak dicegah, bila peringatan atau gugatan dicabut atau dinyatakan batal, entah karena penggugat menggugurkan tuntutannya, entah karena tuntutan itu dinyatakan gugur akibat lewat waktunya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-pengakuan",
@@ -2952,15 +3689,26 @@
       "Pindahnya debitur ke luar negeri"
     ],
     "answerIndex": 1,
-    "explanation": "Misalnya debitur mengakui utang. Pasal 1972 juga menyebut pengakuan utang tertulis untuk lewat waktu pendek.",
+    "explanation": "Misalnya debitur mengakui utang. Pasal 1972 juga menyebut pengakuan utang tertulis untuk lewat waktu pendek. Dasar: Pasal 1982: “Pengakuan akan hak seseorang yang terhadapnya lewat waktu berjalan, yang diberikan dengan kata-kata atau dengan perbuatan oleh orang yang menguasainya atau debitur, juga mencegah lewat waktu.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1972, 1982",
+      "reference": "KUHPerdata Pasal 1982",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1982 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pengakuan akan hak seseorang yang terhadapnya lewat waktu berjalan, yang diberikan dengan kata-kata atau dengan perbuatan oleh orang yang menguasainya atau debitur, juga mencegah lewat waktu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-penanggung",
@@ -2976,15 +3724,26 @@
       "Tidak berpengaruh terhadap penanggung utang"
     ],
     "answerIndex": 2,
-    "explanation": "Dalam perikatan tanggung-menanggung, pencegahan oleh salah satu kreditur berlaku bagi semua kreditur (Pasal 1985).",
+    "explanation": "Dalam perikatan tanggung-menanggung, pencegahan oleh salah satu kreditur berlaku bagi semua kreditur (Pasal 1985). Dasar: Pasal 1984: “Pemberitahuan yang dilakukan kepada debitur utama atau pengakuan yang diberikan oleh debitur utama mencegah lewat waktu terhadap penanggung utang.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1984, 1985",
+      "reference": "KUHPerdata Pasal 1984",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1984 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pemberitahuan yang dilakukan kepada debitur utama atau pengakuan yang diberikan oleh debitur utama mencegah lewat waktu terhadap penanggung utang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-suami-istri",
@@ -3000,15 +3759,26 @@
       "Berlaku 30 tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1986: lewat waktu berlaku terhadap siapa saja, kecuali yang dikecualikan undang-undang, salah satunya Pasal 1988.",
+    "explanation": "Pasal 1986: lewat waktu berlaku terhadap siapa saja, kecuali yang dikecualikan undang-undang, salah satunya Pasal 1988. Dasar: Pasal 1988: “Lewat waktu tidak dapat terjadi di antara suami istri.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1986, 1988",
+      "reference": "KUHPerdata Pasal 1988",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1988 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Lewat waktu tidak dapat terjadi di antara suami istri."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-syarat-tanggal",
@@ -3024,15 +3794,26 @@
       "Selama hari itu belum tiba"
     ],
     "answerIndex": 3,
-    "explanation": "Hal sama untuk piutang bersyarat, selama syaratnya belum dipenuhi.",
+    "explanation": "Hal sama untuk piutang bersyarat, selama syaratnya belum dipenuhi. Dasar: Pasal 1990: “terhadap suatu piutang yang baru dapat ditagih pada hari yang telah ditentukan, selama hari itu belum tiba.”",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1990",
+      "reference": "KUHPerdata Pasal 1990",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1990 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "terhadap suatu piutang yang baru dapat ditagih pada hari yang telah ditentukan, selama hari itu belum tiba."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw5-humor-tagih-teman",

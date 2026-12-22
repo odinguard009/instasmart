@@ -517,14 +517,25 @@
       "hanya pejabat negara"
     ],
     "answerIndex": 0,
-    "explanation": "Penggugat PTUN (perlu dicek).",
+    "explanation": "Dasar: UU 5/1986 Pasal 53 ayat (1) jo UU 9/2004: (1) Orang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada pengadilan yang berwenang yang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UU 5/1986 Pasal 53 ayat (1) jo UU 9/2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 Pasal 53 ayat (1) jo UU 9/2004",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "(1) Orang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada pengadilan yang berwenang yang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah"
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-017",

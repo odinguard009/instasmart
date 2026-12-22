@@ -27,3 +27,7 @@
 ## UU 1/2023 Pasal 75
 
 > Terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara paling lama 5 (lima) tahun dapat dijatuhi pidana pengawasan dengan tetap memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54 dan Pasal 70.
+
+## UU 1/2023 Pasal 132
+
+> (1) Kewenangan penuntutan dinyatakan gugur jika: a. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama; b. tersangka atau terdakwa meninggal dunia;

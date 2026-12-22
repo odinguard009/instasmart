@@ -15,3 +15,7 @@
 ## UU 30/2014 Pasal 76
 
 > Dalam hal Warga Masyarakat tidak menerima atas penyelesaian banding oleh Atasan Pejabat, Warga Masyarakat dapat mengajukan gugatan ke Pengadilan.
+
+## UU 30/2014 Pasal 87
+
+> Pasal 87 Dengan berlakunya Undang-Undang ini, Keputusan Tata Usaha Negara sebagaimana dimaksud dalam Undang-Undang Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara sebagaimana telah diubah dengan Undang-Undang Nomor 9 Tahun 2004 dan Undang-Undang Nomor 51 Tahun 2009 harus dimaknai sebagai: penetapan tertulis yang juga mencakup tindakan faktual

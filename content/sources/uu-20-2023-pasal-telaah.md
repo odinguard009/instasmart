@@ -39,3 +39,7 @@
 ## UU 20/2023 Pasal 76
 
 > PasaI 76 Pada saat Undang-Undang m1 muiai berlaku, Undang-Undang Nomor 5 Tahun 2014 tentang Aparatur Sipil Negara (Lembaran Negara Repubiik Indonesia Tahun 2014 Nomor 6, Tambahan Lembaran Negara Repubiik Indonesia Nomor 5494), dicabut dan dinyatakan tidak berlaku.
+
+## UU 20/2023 Pasal 1
+
+> Pejabat Pembina Kepegawaian adalah pejabat yang mempunyai kewenangan menetapkan pengangkatan, pemindahan, dan pemberhentian

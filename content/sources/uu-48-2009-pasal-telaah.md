@@ -22,3 +22,7 @@
 ## UU 48/2009 Pasal 13
 
 > (2) Putusan pengadilan hanya sah dan mempunyai kekuatan hukum apabila diucapkan dalam sidang terbuka untuk umum.
+
+## UU 48/2009 Pasal 2
+
+> (1) Peradilan dilakukan "DEMI KEADILAN BERDASARKAN KETUHANAN YANG MAHA ESA".

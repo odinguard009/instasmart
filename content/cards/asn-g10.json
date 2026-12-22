@@ -371,9 +371,20 @@
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
       "reference": "UU 20/2023 Pasal 1 (definisi Pejabat Pembina Kepegawaian)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 1 (definisi Pejabat Pembina Kepegawaian)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-pasal-telaah.md",
+          "quote": "Pejabat Pembina Kepegawaian adalah pejabat yang mempunyai kewenangan menetapkan pengangkatan, pemindahan, dan pemberhentian"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-013",

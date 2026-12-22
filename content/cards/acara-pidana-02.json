@@ -2479,12 +2479,23 @@
     "explanation": "Pasal 97 ayat (1)-(2). Dasar: UU 20/2025 (KUHAP) Pasal 97: “(1) Penangkapan tidak dapat dilakukan terhadap Tersangka yang disangka melakukan tindak pidana yang ancaman pidananya hanya pidana denda paling banyak kategori II.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
-      "reference": "UU 20/2025 (KUHAP) Pasal 97 (teks jdih.kemnaker.go.id)",
+      "reference": "UU 20/2025 (KUHAP) Pasal 97",
       "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2025.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 97",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-pasal-telaah.md",
+          "quote": "(1) Penangkapan tidak dapat dilakukan terhadap Tersangka yang disangka melakukan tindak pidana yang ancaman pidananya hanya pidana denda paling banyak kategori II. (2) Dalam hal Tersangka sebagaimana dimaksud pada ayat (1) tidak memenuhi panggilan Penyidik secara sah 2 (dua) kali berturut-turut tanpa alasan yang sah"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tangkap-tembusan",

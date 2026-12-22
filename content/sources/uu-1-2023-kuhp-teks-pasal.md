@@ -341,3 +341,11 @@
 ## UU 1/2023 (KUHP) Pasal 607 ayat (2)
 
 > Hasil Tindak Pidana sebagaimana dimaksud pada ayat (1) adalah Harta Kekayaan yang diperoleh dari Tindak Pidana: a. korupsi;
+
+## UU 1/2023 (KUHP) Penjelasan Pasal 2 ayat (2)
+
+> yang dimaksud dengan "berlaku dalam tempat hukum itu hidup" adalah berlaku bagi Setiap Orang yang melakukan Tindak Pidana adat di daerah tersebut.
+
+## UU 1/2023 (KUHP) Penjelasan Pasal 2 ayat (1)
+
+> Yang dimaksud dengan "hukum yang hidup dalam masyarakaf adalah hukum adat yang menentukan bahwa seseorang yang melalrukan perbuatan tertentu patut dipidana.

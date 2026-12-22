@@ -171,23 +171,34 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Percobaan melakukan kejahatan dapat dipidana apabila…",
+    "question": "Menurut KUHP Nasional, percobaan tindak pidana terjadi apabila…",
     "options": [
       "hanya berniat tanpa tindakan dalam ketentuan yang berlaku",
-      "pelaku telah memulai perbuatan pelaksanaan yang tidak selesai karena sebab di luar kehendaknya",
+      "ada permulaan pelaksanaan yang tidak selesai bukan karena semata-mata kehendaknya sendiri",
       "hanya membeli alat",
       "hanya membayangkan kejahatan",
       "hanya membicarakan kejahatan"
     ],
     "answerIndex": 1,
-    "explanation": "Percobaan (perlu dicek Pasal 53 KUHP).",
+    "explanation": "Percobaan terjadi bila ada permulaan pelaksanaan tetapi tidak selesai bukan semata karena kehendaknya sendiri. Dasar: UU 1/2023 (KUHP) Pasal 17 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 (KUHP) Pasal 17 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 (KUHP) Pasal 17 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Percobaan melakukan Tindak Pidana terjadi jika niat pelaku telah nyata dari adanya permulaan pelaksanaan dari Tindak Pidana yang ditqju, tetapi pelaksanaannya tidak selesai, tidak mencapai hasil, atau tidak menimbulkan akibat yang dilarang, bukan karena semata-mata atas kehendaknya sendiri."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-008",
@@ -223,19 +234,30 @@
     "options": [
       "tidak sengaja dalam ketentuan yang berlaku",
       "lalai",
-      "pembelaan terpaksa",
+      "pembelaan terpaksa terhadap serangan seketika yang melawan hukum",
       "gila",
       "di bawah umur"
     ],
     "answerIndex": 2,
-    "explanation": "Alasan pembenar (perlu dicek).",
+    "explanation": "Pembelaan terpaksa menghapus pidana (alasan pembenar). Dasar: UU 1/2023 (KUHP) Pasal 34.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 (KUHP) Pasal 34"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 (KUHP) Pasal 34 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancarnan serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-010",
@@ -503,23 +525,34 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Tujuan pemidanaan menurut doktrin modern antara lain…",
+    "question": "Tujuan pemidanaan menurut KUHP Nasional antara lain…",
     "options": [
       "membalas dendam semata",
       "menakut-nakuti semua warga dalam ketentuan yang berlaku",
       "menghapus hak pelaku",
       "mengambil harta pelaku",
-      "perbaikan pelaku dan pencegahan kejahatan"
+      "mencegah tindak pidana dan membina terpidana agar menjadi orang yang baik dan berguna"
     ],
     "answerIndex": 4,
-    "explanation": "Teori tujuan pemidanaan (perlu dicek).",
+    "explanation": "Tujuan pemidanaan antara lain mencegah tindak pidana dan membina terpidana. Dasar: UU 1/2023 (KUHP) Pasal 51.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 (KUHP) Pasal 51"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 (KUHP) Pasal 51 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pemidanaan bertujuan: a. mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat; b. memasyaralatkan terpidana dengan mengadalan pembinaan dan pembimbingan agar menjadi orang yang baik dan berguna;"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-020",
@@ -771,16 +804,27 @@
       "ada perintah atasan",
       "ada laporan dari siapa saja dalam ketentuan yang berlaku",
       "ada vonis perdata",
-      "ada pengaduan dari korban atau pihak yang berhak"
+      "dituntut atas dasar pengaduan"
     ],
     "answerIndex": 4,
-    "explanation": "Delik aduan (perlu dicek).",
+    "explanation": "Tindak pidana aduan hanya dapat dituntut atas dasar pengaduan. Dasar: UU 1/2023 (KUHP) Pasal 24 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 (KUHP) Pasal 24 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 (KUHP) Pasal 24 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan."
+        }
+      ]
+    }
   }
 ]

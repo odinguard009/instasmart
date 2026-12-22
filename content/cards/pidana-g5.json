@@ -9,19 +9,30 @@
     "options": [
       "perbuatan apa pun dapat dipidana karena merugikan dalam ketentuan yang berlaku",
       "pidana berlaku surut tanpa batas",
-      "suatu perbuatan dapat dipidana hanya jika telah diatur dalam peraturan perundang-undangan sebelumnya",
+      "suatu perbuatan dapat dipidana hanya atas kekuatan peraturan dalam perundang-undangan yang telah ada sebelum perbuatan",
       "hakim dapat memidana menurut kehendaknya",
       "kebiasaan masyarakat dapat langsung dipidana"
     ],
     "answerIndex": 2,
-    "explanation": "Asas legalitas (perlu dicek Pasal 1 KUHP).",
+    "explanation": "Tidak ada pidana tanpa peraturan yang sudah ada sebelum perbuatan. Dasar: UU 1/2023 (KUHP) Pasal 1 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 Pasal 1"
+      "reference": "UU 1/2023 (KUHP) Pasal 1 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 (KUHP) Pasal 1 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g5-002",

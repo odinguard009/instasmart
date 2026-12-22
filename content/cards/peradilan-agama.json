@@ -1527,7 +1527,7 @@
     "account": "serambi.syariah",
     "question": "Bedanya akad salam dan istishna' menurut Penjelasan Pasal 19 UU 21/2008?",
     "options": [
-      "Salam bayar di muka; istishna' pesan dibuatkan",
+      "Salam: pemesanan dengan pembayaran harga terlebih dahulu; istishna': pemesanan pembuatan barang tertentu",
       "Salam: sewa; istishna': jual beli tunai",
       "Tidak ada beda, keduanya hanya beda istilah Arab",
       "Salam: pinjaman; istishna': titipan"
@@ -1539,9 +1539,20 @@
       "reference": "UU 21/2008 Penjelasan Pasal 19 (naskah 2008)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-21-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 21/2008 Penjelasan Pasal 19 (naskah 2008) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad salam \" adalah Akad Pembiayaan suatu barang dengan cara pemesanan dan pembayaran harga yang dilakukan terlebih dahulu dengan syarat tertentu yang disepakati. Yang dimaksud dengan \"Akad istishna' \" adalah Akad Pembiayaan barang dalam bentuk pemesanan pembuatan barang tertentu dengan kriteria dan persyaratan tertentu yang disepakati antara pemesan atau pembeli (mustashni')"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-esy-qardh",
@@ -1819,7 +1830,7 @@
     "account": "serambi.syariah",
     "question": "Manakah yang disebut dalam Penjelasan Pasal 49 huruf i sebagai contoh ekonomi syariah?",
     "options": [
-      "Pegadaian syariah",
+      "Pegadaian syari'ah",
       "Koperasi simpan pinjam konvensional",
       "Kredit pemilikan rumah konvensional",
       "Asuransi jiwa konvensional"
@@ -1831,9 +1842,20 @@
       "reference": "UU 7/1989 jo. UU 3/2006 Penjelasan Pasal 49 huruf i",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2006/3TAHUN2006UUPenj.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 jo. UU 3/2006 Penjelasan Pasal 49 huruf i (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "h. pembiayaan syari'ah; i. pegadaian syari'ah; j. dana pensiun lembaga keuangan syari'ah; dan k. bisnis syari'ah."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-kw-angkat-anak",
@@ -2183,7 +2205,7 @@
     "question": "Sengketa milik diajukan oleh pihak yang BUKAN subjek perkara di pengadilan agama. Menurut Penjelasan Pasal 50 ayat (2), perkara di pengadilan agama…",
     "options": [
       "Tetap berjalan tanpa menghiraukan gugatan itu sama sekali",
-      "Ditunda, bila ada bukti gugatan sudah didaftarkan di PN",
+      "Ditunda, bila telah ada bukti bahwa telah didaftarkan gugatan di pengadilan negeri",
       "Otomatis gugur demi hukum",
       "Dilimpahkan ke pengadilan negeri"
     ],
@@ -2194,9 +2216,20 @@
       "reference": "UU 7/1989 jo. UU 3/2006 Penjelasan Pasal 50 ayat (2)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2006/3TAHUN2006UUPenj.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 jo. UU 3/2006 Penjelasan Pasal 50 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "Penangguhan dimaksud hanya dilakukan jika pihak yang berkeberatan telah mengajukan bukti ke pengadilan agama bahwa telah didaftarkan gugatan di pengadilan negeri terhadap objek sengketa yang sama dengan sengketa di pengadilan agama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-kw-isbat-hilal",

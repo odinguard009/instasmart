@@ -522,7 +522,7 @@
       "reference": "Pasal 18 ayat (5)",
       "url": "https://www.komnasham.go.id/files/1475231474-uu-nomor-39-tahun-1999-tentang-$H9FVDS.pdf"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-11-11"
   },
@@ -1982,12 +1982,12 @@
     "question": "Menurut Pasal 7 ayat (2) UU 39/1999, ketentuan hukum internasional tentang HAM yang telah diterima Indonesia…",
     "options": [
       "Perlu persetujuan MK",
-      "Menjadi tanggung jawab Pemerintah",
+      "Menjadi hukum nasional",
       "Berlaku bagi WNA saja",
       "Hanya menjadi pedoman moral"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 7 ayat (2) UU 39/1999: ketentuan hukum internasional tentang HAM yang telah diterima Indonesia terutama menjadi tanggung jawab Pemerintah.",
+    "explanation": "Pasal 7 ayat (2) UU 39/1999: ketentuan hukum internasional tentang HAM yang telah diterima Indonesia menjadi hukum nasional.",
     "source": {
       "title": "UU No. 39 Tahun 1999 tentang Hak Asasi Manusia",
       "reference": "Pasal 7",
@@ -1995,7 +1995,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 39/1999 Pasal 7 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham.md",
+          "quote": "Ketentuan hukum internasional yang telah diterima negara Republik Indonesia yang menyangkut hak asasi manusia menjadi hukum nasional."
+        }
+      ]
+    }
   },
   {
     "id": "ham-u39b-tanggung-jawab",

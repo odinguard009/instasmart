@@ -133,3 +133,7 @@
 ## UU 24/2009 Konsiderans Menimbang huruf a
 
 > bahwa bendera, bahasa, dan lambang negara, serta lagu kebangsaan Indonesia merupakan sarana pemersatu, identitas, dan wujud eksistensi bangsa
+
+## UU 24/2009 Pasal 5 ayat (1) (teks sama pada peraturan.info, salinan BPK dan Wikisumber; dibaca 22 Desember 2026 dari hasil pencarian)
+
+> Bendera Negara yang dikibarkan pada Proklamasi Kemerdekaan Bangsa Indonesia tanggal 17 Agustus 1945 di Jalan Pegangsaan Timur Nomor 56 Jakarta disebut Bendera Pusaka Sang Saka Merah Putih.

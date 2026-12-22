@@ -14,14 +14,25 @@
       "UU 27/2022"
     ],
     "answerIndex": 1,
-    "explanation": "UU ITE.",
+    "explanation": "UU ITE. Dasar: UU 11/2008 jo. UU 1/2024 Pasal I.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal I"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal I (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "Pasal I Beberapa ketentuan dalam Undang-Undang Nomor 11 Tahun 20O8 tentang Informasi dan Transaksi Elektronik (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 58, Tambahan kmbaran Negara Republik Indonesia Nomor 4843) sebagaimana telah diubah dengan Undang- Undang Nomor 19 Tahun 2016 tentang Perubahan atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (Lembarein"
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen3-002",
@@ -656,14 +667,25 @@
       "27 ayat (2)"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 27 ayat (2) UU ITE terkait perjudian.",
+    "explanation": "Pasal 27 ayat (2) UU ITE terkait perjudian. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 27 ayat (2) jo. Pasal 45 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 27 ayat (2) jo. Pasal 45 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 27 ayat (2) jo. Pasal 45 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "muatan perjudian sebagaimana dimaksud dalam Pasal 27 ayat (2) dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun"
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen3-026",
@@ -673,21 +695,32 @@
     "account": "data.pribadi",
     "question": "Pemutusan akses informasi elektronik yang melanggar hukum dilakukan oleh…",
     "options": [
-      "pemerintah melalui kementerian yang berwenang",
+      "Pemerintah",
       "pengacara",
       "hakim saja",
       "polisi saja",
       "jaksa saja"
     ],
     "answerIndex": 0,
-    "explanation": "Pemutusan akses oleh pemerintah.",
+    "explanation": "Pemutusan akses oleh pemerintah. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(2b) Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang melakukan pemutusan Akses dan/atau memerintahkan kepada Penyeleprggara Sistem Elektronik untuk melakukan pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar hukum."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen3-027",

@@ -204,14 +204,25 @@
       "5 tahun"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 74: penyesuaian paling lama 2 tahun sejak diundangkan.",
+    "explanation": "Pasal 74: penyesuaian paling lama 2 tahun sejak diundangkan. Dasar: UU 27/2022 Pasal 74.",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 74"
+      "reference": "UU 27/2022 Pasal 74"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 74 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pasal 74 Pada saat Undang-Undang ini mulai berlaku, Pengendali Data Pribadi, Prosesor Data Pribadi, dan pihak lain yang terkait dengan pemrosesan Data Pribadi, wajib menyesuaikan dengan ketentuan pemrosesan Data Pribadi berdasarkan Undang-Undang ini paling lama 2 (dua) tahun sejak Undang-Undang ini diundangkan."
+        }
+      ]
+    }
   },
   {
     "id": "siber-hak-subjek",
@@ -545,15 +556,26 @@
       "Keberatan atas keputusan otomatis"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 10 ayat (1): keberatan atas keputusan yang hanya didasarkan pemrosesan otomatis, termasuk pemrofilan, yang menimbulkan akibat hukum atau berdampak signifikan. Tata caranya diserahkan ke PP.",
+    "explanation": "Pasal 10 ayat (1): keberatan atas keputusan yang hanya didasarkan pemrosesan otomatis, termasuk pemrofilan, yang menimbulkan akibat hukum atau berdampak signifikan. Tata caranya diserahkan ke PP. Dasar: UU 27/2022 Pasal 10 ayat (1).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 10",
+      "reference": "UU 27/2022 Pasal 10 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 10 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pasal 10 Subjek Data Pribadi berhak untuk mengajukan pengambilan keberatan atas tindakan keputusan yang hanya didasarkan pada pemrosesan secara otomatis, termasuk pemrofilan, yang menimbulkan akibat hukum atau berdampak signifikan pada Subjek Data Pribadi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-portabilitas",
@@ -569,15 +591,26 @@
       "Pasal 8 (penghapusan)"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 13 ayat (1)-(2), sering disebut hak portabilitas data. Pengiriman ke pengendali lain berlaku sepanjang sistemnya dapat saling berkomunikasi secara aman.",
+    "explanation": "Pasal 13 ayat (1)-(2), sering disebut hak portabilitas data. Pengiriman ke pengendali lain berlaku sepanjang sistemnya dapat saling berkomunikasi secara aman. Dasar: UU 27/2022 Pasal 13.",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 13",
+      "reference": "UU 27/2022 Pasal 13",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 13 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pasal 13 Subjek Data Pribadi berhak mendapatkan dan/atau menggunakan Data Pribadi tentang dirinya dari Pengendali Data Pribadi dalam bentuk yang sesuai dengan struktur dan/atau format yang lazim digunakan atau dapat dibaca oleh sistem elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "siber-pengecualian-hak",
@@ -652,15 +685,26 @@
       "Melibatkan lebih dari 100 orang subjek"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 34: bila berpotensi risiko tinggi, antara lain keputusan otomatis berdampak signifikan, data spesifik, skala besar, penskoran/pemantauan sistematis, pencocokan/penggabungan data, teknologi baru, dan pemrosesan yang membatasi hak subjek.",
+    "explanation": "Pasal 34: bila berpotensi risiko tinggi, antara lain keputusan otomatis berdampak signifikan, data spesifik, skala besar, penskoran/pemantauan sistematis, pencocokan/penggabungan data, teknologi baru, dan pemrosesan yang membatasi hak subjek. Dasar: UU 27/2022 Pasal 34 ayat (1).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 34",
+      "reference": "UU 27/2022 Pasal 34 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 34 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pasal 34 Pengendali Data Pribadi wajib melakukan penilaian dampak Pelindungan Data Pribadi dalam hal pemrosesan Data Pribadi memiliki potensi risiko tinggi terhadap Subjek Data Pribadi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-dpo-wajib",
@@ -816,15 +860,26 @@
       "Nilai sengketa di atas Rp1 miliar"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 64 ayat (4). Penyelesaian sengketa lewat arbitrase, pengadilan, atau lembaga alternatif lain (ayat (1)); alat bukti termasuk informasi/dokumen elektronik (ayat (3)).",
+    "explanation": "Pasal 64 ayat (4). Penyelesaian sengketa lewat arbitrase, pengadilan, atau lembaga alternatif lain (ayat (1)); alat bukti termasuk informasi/dokumen elektronik (ayat (3)). Dasar: UU 27/2022 Pasal 64 ayat (4).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 64",
+      "reference": "UU 27/2022 Pasal 64 ayat (4)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 64 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Dalam hal diperlukan untuk melindungi Data Pribadi, proses persidangan dilakukan secara tertutup."
+        }
+      ]
+    }
   },
   {
     "id": "siber-tolak-akses-perubahan",
@@ -840,15 +895,26 @@
       "Subjek data belum membayar biaya administrasi"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 33: bila membahayakan keamanan/kesehatan fisik atau mental subjek data atau orang lain; berdampak pada pengungkapan data orang lain; atau bertentangan dengan kepentingan pertahanan dan keamanan nasional.",
+    "explanation": "Pasal 33: bila membahayakan keamanan/kesehatan fisik atau mental subjek data atau orang lain; berdampak pada pengungkapan data orang lain; atau bertentangan dengan kepentingan pertahanan dan keamanan nasional. Dasar: UU 27/2022 Pasal 33.",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 33",
+      "reference": "UU 27/2022 Pasal 33",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 33 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pasal 33 Pengendali Data Pribadi wajib menolak memberikan akses perubahan terhadap Data Pribadi kepada Subjek Data Pribadi dalam hal: membahayakan keamanan, kesehatan, fisik, atau kesehatan mental Subjek Data Pribadi dan/atau orang lain; berdampak pada pengungkapan Data Pribadi milik orang lain; dan/atau bertentangan dengan kepentingan pertahanan dan keamanan nasional."
+        }
+      ]
+    }
   },
   {
     "id": "siber-akhiri-vs-musnahkan",
@@ -1084,15 +1150,26 @@
       "Tidak berlaku untuk semua akta notaris dan PPAT"
     ],
     "answerIndex": 1,
-    "explanation": "Rumusan asli (2008) mengecualikan surat yang menurut UU harus tertulis dan akta notaril/akta PPAT. Rumusan UU 1/2024: \"tidak berlaku dalam hal diatur lain dalam Undang-Undang\". Cocokkan dengan naskah resmi.",
+    "explanation": "Rumusan asli (2008) mengecualikan surat yang menurut UU harus tertulis dan akta notaril/akta PPAT. Rumusan UU 1/2024: \"tidak berlaku dalam hal diatur lain dalam Undang-Undang\". Cocokkan dengan naskah resmi. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 5 ayat (4).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 5 ayat (4)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 5 ayat (4)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 5 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(4) Ketentuan mengenai Informasi Elektronik dan/atau Dokumen Elektronik sebagaimana dimaksud pada ayat (l) tidak berlaku dalam hal diatur lain dalam Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-pasal-5-3",
@@ -1213,15 +1290,26 @@
       "Berbentuk koperasi, yayasan, atau perkumpulan nirlaba"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 13 ayat (3) rumusan UU 1/2024. Ayat (4) memberi pengecualian bila layanan yang memakai Sertifikat Elektronik belum tersedia di Indonesia. Rumusan 2008 masih membedakan PSrE Indonesia dan asing.",
+    "explanation": "Pasal 13 ayat (3) rumusan UU 1/2024. Ayat (4) memberi pengecualian bila layanan yang memakai Sertifikat Elektronik belum tersedia di Indonesia. Rumusan 2008 masih membedakan PSrE Indonesia dan asing. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 13 ayat (3).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 13 ayat (3)-(4)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 13 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 13 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(3) Penyelenggara Sertifikasi Elektronik yang beroperasi di Indonesia harus berbadan hukum Indonesia dan berdomisili di Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-mutual-recognition",
@@ -1237,15 +1325,26 @@
       "Keputusan Presiden RI"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 13 ayat (5) rumusan UU 1/2024.",
+    "explanation": "Pasal 13 ayat (5) rumusan UU 1/2024. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 13 ayat (5).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 13 ayat (5)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 13 ayat (5)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 13 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(5) Pengakuan timbal balik (mutual recognition) untuk mengenali Sertifikat Elektronik antarnegara didasarkan pada perjanjian kerja sEuna."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-layanan-psre",
@@ -1320,15 +1419,26 @@
       "Kuota waktu layar harian bagi anak"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 16A ayat (4): informasi batas minimum usia anak, mekanisme verifikasi pengguna anak, dan mekanisme pelaporan penyalahgunaan yang melanggar hak anak.",
+    "explanation": "Pasal 16A ayat (4): informasi batas minimum usia anak, mekanisme verifikasi pengguna anak, dan mekanisme pelaporan penyalahgunaan yang melanggar hak anak. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 16A ayat (4).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 16A ayat (4)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 16A ayat (4)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 16A ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(4) Dalam memberikan pelindungan sebagaimana dimaksud pada ayat (1), Penyelenggara Sistem Elektronik wajib menyediakan : a. informasi mengenai batasan minimum usia anak yang dapat menggunakan produk atau layanannya; b. mekanisme verifikasi pengguna anak;"
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-anak-16b",
@@ -1344,15 +1454,26 @@
       "Pidana kurungan dan denda"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 16B: sanksi administratif berupa teguran tertulis, denda administratif, penghentian sementara, dan/atau pemutusan Akses.",
+    "explanation": "Pasal 16B: sanksi administratif berupa teguran tertulis, denda administratif, penghentian sementara, dan/atau pemutusan Akses. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 16B ayat (1).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 16B",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 16B ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 16B ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "Pasal 168 (1) Pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 16A dikenai sanksi administratif."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-risiko-tinggi",
@@ -1368,15 +1489,26 @@
       "Tanda tangan elektronik yang diamankan Sertifikat Elektronik"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 17 ayat (2a), ditambahkan UU 1/2024. Ayat (2): para pihak wajib beriktikad baik selama transaksi berlangsung.",
+    "explanation": "Pasal 17 ayat (2a), ditambahkan UU 1/2024. Ayat (2): para pihak wajib beriktikad baik selama transaksi berlangsung. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 17 ayat (2a).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 17 ayat (2a)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 17 ayat (2a)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 17 ayat (2a) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(2a) Transaksi Elektronik yang memiliki risiko tinggi bagi para pihak menggunakan Tanda Tangan Elektronik yang diamankan dengan Sertilikat Elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-pilihan-hukum",
@@ -1427,10 +1559,10 @@
       "Penggunanya dari Indonesia dan setuju dari wilayah RI"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 18A ayat (1) (UU 1/2024): pengguna berasal dari Indonesia dan memberi persetujuan dari/di yurisdiksi Indonesia; tempat pelaksanaan kontrak di Indonesia; dan/atau PSE punya tempat usaha atau berkegiatan usaha di Indonesia.",
+    "explanation": "Pasal 18A ayat (1) (UU 1/2024): pengguna berasal dari Indonesia dan memberi persetujuan dari/di yurisdiksi Indonesia; tempat pelaksanaan kontrak di Indonesia; dan/atau PSE punya tempat usaha atau berkegiatan usaha di Indonesia. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (1).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 18A ayat (1)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
     "needsVerification": true,
@@ -1451,15 +1583,26 @@
       "Daerah tempat pengguna berdomisili"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 18A ayat (2): bahasa yang sederhana, jelas, dan mudah dipahami, serta menjunjung prinsip iktikad baik dan transparansi.",
+    "explanation": "Pasal 18A ayat (2): bahasa yang sederhana, jelas, dan mudah dipahami, serta menjunjung prinsip iktikad baik dan transparansi. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (2).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 18A ayat (2)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (2)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(21 Kontrak Elektronik sebagaimana dimaksud pada ayat (1) menggunakan bahasa yang sederhana, jelas, dan mudah dipahami, serta menjunjung prinsip iktikad baik dan transparansi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-saat-terjadi",
@@ -1604,15 +1747,26 @@
       "Menutup jaringan internet nasional sepenuhnya tanpa batas"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 40 ayat (2a)-(2b) (UU 19/2016, dirumuskan ulang UU 1/2024). Ayat (2c)-(2d) menambah perintah moderasi konten.",
+    "explanation": "Pasal 40 ayat (2a)-(2b) (UU 19/2016, dirumuskan ulang UU 1/2024). Ayat (2c)-(2d) menambah perintah moderasi konten. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 40 ayat (2a)-(2d)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(2b) Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang melakukan pemutusan Akses dan/atau memerintahkan kepada Penyeleprggara Sistem Elektronik untuk melakukan pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar hukum."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-moderasi-2d",
@@ -1628,15 +1782,26 @@
       "Kritik warga terhadap kebijakan publik pemerintah"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 40 ayat (2d), ditambahkan UU 1/2024.",
+    "explanation": "Pasal 40 ayat (2d), ditambahkan UU 1/2024. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2d).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 40 ayat (2d)",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2d)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2d) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "(2d) Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang memerintahkan kepada Penyelenggara Sistem Elektronik untuk melakukan moderasi konten terhadap Informasi Elektronik dan/ atau Dokumen Elektronik yang memiliki muatan berbahaya bagi keselamatan nyawa atau kesehatan individu atau masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-ekosistem-40a",
@@ -1652,15 +1817,26 @@
       "Tertutup"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 40A ayat (1). PSE wajib melaksanakan perintah penyesuaian dari Pemerintah; pelanggarnya dikenai sanksi administratif (ayat (3)-(5)).",
+    "explanation": "Pasal 40A ayat (1). PSE wajib melaksanakan perintah penyesuaian dari Pemerintah; pelanggarnya dikenai sanksi administratif (ayat (3)-(5)). Dasar: UU 11/2008 jo. UU 1/2024 Pasal 40A ayat (1).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 40A",
+      "reference": "UU 11/2008 jo. UU 1/2024 Pasal 40A ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 40A ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "Pasal 4OA (U Pemerintah bertanggung jawab dalam mendorong terciptanya ekosistem digital yang adil, akuntabel, aman, dan inovatif."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-ppns-ite",

@@ -6,10 +6,18 @@
     "subTopicId": "ite",
     "account": "nusantara.pintar",
     "question": "Pesan palsu yang meniru bank atau instansi untuk mencuri kata sandi disebut…",
-    "options": ["Phishing", "Backup", "Enkripsi", "Patching"],
+    "options": [
+      "Phishing",
+      "Backup",
+      "Enkripsi",
+      "Patching"
+    ],
     "answerIndex": 0,
     "explanation": "Phishing adalah upaya menipu korban, biasanya lewat email atau pesan, agar memberikan data pribadi atau kata sandi.",
-    "source": { "title": "Materi buatan sendiri: istilah keamanan digital", "reference": "Phishing" },
+    "source": {
+      "title": "Materi buatan sendiri: istilah keamanan digital",
+      "reference": "Phishing"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -21,10 +29,18 @@
     "subTopicId": "ite",
     "account": "nusantara.pintar",
     "question": "Verifikasi dua langkah (two-factor authentication) menambah keamanan karena…",
-    "options": ["Akun tetap perlu kode kedua selain kata sandi", "Kata sandi tidak lagi diperlukan", "Akun tidak bisa diretas sama sekali", "Data disimpan di kertas"],
+    "options": [
+      "Akun tetap perlu kode kedua selain kata sandi",
+      "Kata sandi tidak lagi diperlukan",
+      "Akun tidak bisa diretas sama sekali",
+      "Data disimpan di kertas"
+    ],
     "answerIndex": 0,
     "explanation": "Dengan dua faktor, penyerang yang hanya tahu kata sandi belum cukup untuk masuk, karena masih dibutuhkan faktor kedua.",
-    "source": { "title": "Materi buatan sendiri: keamanan akun", "reference": "Two-factor authentication" },
+    "source": {
+      "title": "Materi buatan sendiri: keamanan akun",
+      "reference": "Two-factor authentication"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -36,10 +52,18 @@
     "subTopicId": "ite",
     "account": "nusantara.pintar",
     "question": "Kata sandi yang lebih aman umumnya…",
-    "options": ["Panjang, campuran huruf, angka, dan simbol, serta tidak dipakai di banyak akun", "Tanggal lahir yang sama di semua akun", "Nama hewan peliharaan saja", "Kata yang sama dengan nama pengguna"],
+    "options": [
+      "Panjang, campuran huruf, angka, dan simbol, serta tidak dipakai di banyak akun",
+      "Tanggal lahir yang sama di semua akun",
+      "Nama hewan peliharaan saja",
+      "Kata yang sama dengan nama pengguna"
+    ],
     "answerIndex": 0,
     "explanation": "Kata sandi yang panjang dan unik untuk tiap akun jauh lebih sulit ditebak. Tanggal lahir dan nama hewan peliharaan mudah ditebak.",
-    "source": { "title": "Materi buatan sendiri: praktik kata sandi", "reference": "Kata sandi kuat" },
+    "source": {
+      "title": "Materi buatan sendiri: praktik kata sandi",
+      "reference": "Kata sandi kuat"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -51,10 +75,18 @@
     "subTopicId": "ite",
     "account": "nusantara.pintar",
     "question": "Perangkat lunak yang dipasang diam-diam untuk merusak atau memata-matai perangkat disebut…",
-    "options": ["Malware", "Firmware resmi", "Driver printer", "Aplikasi cadangan"],
+    "options": [
+      "Malware",
+      "Firmware resmi",
+      "Driver printer",
+      "Aplikasi cadangan"
+    ],
     "answerIndex": 0,
     "explanation": "Malware adalah istilah umum untuk perangkat lunak berbahaya, termasuk virus, spyware, dan ransomware.",
-    "source": { "title": "Materi buatan sendiri: istilah keamanan digital", "reference": "Malware" },
+    "source": {
+      "title": "Materi buatan sendiri: istilah keamanan digital",
+      "reference": "Malware"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -66,10 +98,18 @@
     "subTopicId": "ite",
     "account": "nusantara.pintar",
     "question": "Mengapa pembaruan (update) perangkat lunak penting untuk keamanan?",
-    "options": ["Karena pembaruan sering menutup celah keamanan yang sudah diketahui", "Karena pembaruan selalu menambah iklan", "Karena pembaruan menghapus semua data", "Karena pembaruan tidak perlu dipasang"],
+    "options": [
+      "Karena pembaruan sering menutup celah keamanan yang sudah diketahui",
+      "Karena pembaruan selalu menambah iklan",
+      "Karena pembaruan menghapus semua data",
+      "Karena pembaruan tidak perlu dipasang"
+    ],
     "answerIndex": 0,
     "explanation": "Pembaruan sering berisi perbaikan untuk celah keamanan yang sudah ditemukan, sehingga memasangnya mengurangi risiko serangan.",
-    "source": { "title": "Materi buatan sendiri: praktik pembaruan perangkat", "reference": "Pembaruan keamanan" },
+    "source": {
+      "title": "Materi buatan sendiri: praktik pembaruan perangkat",
+      "reference": "Pembaruan keamanan"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -81,10 +121,18 @@
     "subTopicId": "ite",
     "account": "nusantara.pintar",
     "question": "Cadangan data (backup) yang disimpan di tempat terpisah berguna untuk…",
-    "options": ["Memulihkan data jika perangkat rusak, hilang, atau terkena ransomware", "Mempercepat koneksi internet", "Menggantikan kata sandi", "Menambah ukuran layar"],
+    "options": [
+      "Memulihkan data jika perangkat rusak, hilang, atau terkena ransomware",
+      "Mempercepat koneksi internet",
+      "Menggantikan kata sandi",
+      "Menambah ukuran layar"
+    ],
     "answerIndex": 0,
     "explanation": "Cadangan di tempat terpisah membantu pemulihan saat data hilang, rusak, atau dikunci oleh ransomware.",
-    "source": { "title": "Materi buatan sendiri: cadangan data", "reference": "Backup" },
+    "source": {
+      "title": "Materi buatan sendiri: cadangan data",
+      "reference": "Backup"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -96,10 +144,18 @@
     "subTopicId": "pdp",
     "account": "nusantara.pintar",
     "question": "Enkripsi data berfungsi untuk…",
-    "options": ["Mengubah data menjadi bentuk yang hanya bisa dibaca dengan kunci tertentu", "Menghapus data secara otomatis", "Mempercepat pengetikan", "Menampilkan iklan"],
+    "options": [
+      "Mengubah data menjadi bentuk yang hanya bisa dibaca dengan kunci tertentu",
+      "Menghapus data secara otomatis",
+      "Mempercepat pengetikan",
+      "Menampilkan iklan"
+    ],
     "answerIndex": 0,
     "explanation": "Enkripsi mengacak data sehingga hanya pihak yang memegang kunci yang bisa membacanya kembali.",
-    "source": { "title": "Materi buatan sendiri: dasar enkripsi", "reference": "Enkripsi" },
+    "source": {
+      "title": "Materi buatan sendiri: dasar enkripsi",
+      "reference": "Enkripsi"
+    },
     "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-19"
@@ -111,13 +167,32 @@
     "subTopicId": "pdp",
     "account": "nusantara.pintar",
     "question": "Prinsip minimisasi data dalam pelindungan data pribadi berarti…",
-    "options": ["Hanya mengumpulkan data yang benar-benar diperlukan untuk tujuan tertentu", "Mengumpulkan sebanyak mungkin data untuk jaga-jaga", "Menjual data kepada pihak ketiga", "Menyimpan data tanpa batas waktu tanpa alasan"],
+    "options": [
+      "Memproses data secara terbatas dan spesifik, sah secara hukum, dan transparan",
+      "Mengumpulkan sebanyak mungkin data untuk jaga-jaga",
+      "Menjual data kepada pihak ketiga",
+      "Menyimpan data tanpa batas waktu tanpa alasan"
+    ],
     "answerIndex": 0,
-    "explanation": "Minimisasi data berarti data pribadi yang dikumpulkan dibatasi pada yang relevan dan perlu untuk tujuan yang sah.",
-    "source": { "title": "Materi buatan sendiri: prinsip pelindungan data pribadi", "reference": "Minimisasi data" },
-    "needsVerification": true,
+    "explanation": "Minimisasi data berarti data pribadi yang dikumpulkan dibatasi pada yang relevan dan perlu untuk tujuan yang sah. Dasar: UU 27/2022 Pasal 27.",
+    "source": {
+      "title": "Materi buatan sendiri: prinsip pelindungan data pribadi",
+      "reference": "UU 27/2022 Pasal 27"
+    },
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 27 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pasal 27 Pengendali Data Pribadi wajib melakukan pemrosesan Data Pribadi secara terbatas dan spesifik, sah secara hukum, dan transparan."
+        }
+      ]
+    }
   },
   {
     "id": "siber-02-data-pribadi-umum",
@@ -126,12 +201,31 @@
     "subTopicId": "pdp",
     "account": "nusantara.pintar",
     "question": "Contoh data pribadi yang bersifat spesifik (sensitif) adalah…",
-    "options": ["Data kesehatan", "Nama panggilan di media sosial", "Nama kota tempat tinggal umum", "Warna favorit"],
+    "options": [
+      "Data kesehatan",
+      "Nama panggilan di media sosial",
+      "Nama kota tempat tinggal umum",
+      "Warna favorit"
+    ],
     "answerIndex": 0,
-    "explanation": "Data kesehatan termasuk data pribadi spesifik karena dampaknya besar jika bocor. Daftar lengkap kategorinya perlu dicek ke undang-undang yang berlaku.",
-    "source": { "title": "Materi buatan sendiri: kategori data pribadi", "reference": "Data spesifik" },
-    "needsVerification": true,
+    "explanation": "Data kesehatan termasuk data pribadi spesifik karena dampaknya besar jika bocor. Daftar lengkap kategorinya perlu dicek ke undang-undang yang berlaku. Dasar: UU 27/2022 Pasal 4 ayat (2).",
+    "source": {
+      "title": "Materi buatan sendiri: kategori data pribadi",
+      "reference": "UU 27/2022 Pasal 4 ayat (2)"
+    },
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 4 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pasal 4 Data Pribadi terdiri atas: Data Pribadi yang bersifat spesifik; dan Data Pribadi yang bersifat umum. Data Pribadi yang bersifat spesifik sebagaimana dimaksud pada ayat (1) huruf a meliputi: data dan informasi kesehatan; data biometrik; data genetika; catatan kejahatan; data anak; data keuangan pribadi;"
+        }
+      ]
+    }
   }
 ]

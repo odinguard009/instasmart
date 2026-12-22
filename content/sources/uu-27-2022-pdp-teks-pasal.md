@@ -93,3 +93,35 @@
 ## UU 27/2022 Pasal 57 ayat (3)
 
 > paling tinggi 2 (dua) persen dari pendapatan tahunan atau penerimaan tahunan terhadap variabel pelanggaran. Penjatuhan sanksi administratif sebagaimana dimaksud pada ayat (2) diberikan oleh lembaga. Ketentuan lebih lanjut mengenai tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah.
+
+## UU 27/2022 Pasal 27
+
+> Pasal 27 Pengendali Data Pribadi wajib melakukan pemrosesan Data Pribadi secara terbatas dan spesifik, sah secara hukum, dan transparan.
+
+## UU 27/2022 Pasal 4 ayat (2)
+
+> Pasal 4 Data Pribadi terdiri atas: Data Pribadi yang bersifat spesifik; dan Data Pribadi yang bersifat umum. Data Pribadi yang bersifat spesifik sebagaimana dimaksud pada ayat (1) huruf a meliputi: data dan informasi kesehatan; data biometrik; data genetika; catatan kejahatan; data anak; data keuangan pribadi;
+
+## UU 27/2022 Pasal 74
+
+> Pasal 74 Pada saat Undang-Undang ini mulai berlaku, Pengendali Data Pribadi, Prosesor Data Pribadi, dan pihak lain yang terkait dengan pemrosesan Data Pribadi, wajib menyesuaikan dengan ketentuan pemrosesan Data Pribadi berdasarkan Undang-Undang ini paling lama 2 (dua) tahun sejak Undang-Undang ini diundangkan.
+
+## UU 27/2022 Pasal 10 ayat (1)
+
+> Pasal 10 Subjek Data Pribadi berhak untuk mengajukan pengambilan keberatan atas tindakan keputusan yang hanya didasarkan pada pemrosesan secara otomatis, termasuk pemrofilan, yang menimbulkan akibat hukum atau berdampak signifikan pada Subjek Data Pribadi.
+
+## UU 27/2022 Pasal 13
+
+> Pasal 13 Subjek Data Pribadi berhak mendapatkan dan/atau menggunakan Data Pribadi tentang dirinya dari Pengendali Data Pribadi dalam bentuk yang sesuai dengan struktur dan/atau format yang lazim digunakan atau dapat dibaca oleh sistem elektronik.
+
+## UU 27/2022 Pasal 34 ayat (1)
+
+> Pasal 34 Pengendali Data Pribadi wajib melakukan penilaian dampak Pelindungan Data Pribadi dalam hal pemrosesan Data Pribadi memiliki potensi risiko tinggi terhadap Subjek Data Pribadi.
+
+## UU 27/2022 Pasal 64 ayat (4)
+
+> Dalam hal diperlukan untuk melindungi Data Pribadi, proses persidangan dilakukan secara tertutup.
+
+## UU 27/2022 Pasal 33
+
+> Pasal 33 Pengendali Data Pribadi wajib menolak memberikan akses perubahan terhadap Data Pribadi kepada Subjek Data Pribadi dalam hal: membahayakan keamanan, kesehatan, fisik, atau kesehatan mental Subjek Data Pribadi dan/atau orang lain; berdampak pada pengungkapan Data Pribadi milik orang lain; dan/atau bertentangan dengan kepentingan pertahanan dan keamanan nasional.

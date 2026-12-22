@@ -1087,23 +1087,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Pembagian wilayah pemasaran antar pesaing termasuk…",
+    "question": "Pasal 9 melarang perjanjian dengan pesaing yang bertujuan…",
     "options": [
-      "bentuk persaingan sehat sesuai ketentuan",
-      "kebijakan biasa",
-      "praktik yang dilarang dalam UU 5/1999",
-      "bentuk kerja sama sah",
-      "strategi bebas"
+      "menetapkan standar mutu produk",
+      "membentuk usaha patungan riset",
+      "membagi wilayah pemasaran atau alokasi pasar",
+      "mengurus izin bersama",
+      "melatih tenaga kerja bersama"
     ],
     "answerIndex": 2,
-    "explanation": "Pembagian wilayah (perlu dicek pasal).",
+    "explanation": "Dasar: UU 5/1999 Pasal 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 Pasal 9"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 9 (salinan DDTC, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha pesaingnya yang bertujuan untuk membagi wilayah pemasaran atau alokasi pasar terhadap barang dan/atau jasa sehingga dapat mengakibatkan terjadinya praktek monopoli dan/atau persaingan tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-035",
@@ -1334,23 +1345,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Penguasaan pasar melalui praktik predator berarti…",
+    "question": "Pemasokan dengan jual rugi dilarang Pasal 20 bila dilakukan dengan maksud…",
     "options": [
-      "memberi bonus wajar",
-      "memperluas pasar biasa",
-      "menjual rugi untuk menyingkirkan pesaing",
-      "menurunkan harga secara sah",
-      "menjual murah untuk konsumen sesuai ketentuan"
+      "menghabiskan stok musiman",
+      "memenuhi pesanan pemerintah",
+      "menyingkirkan atau mematikan usaha pesaing",
+      "memberi bonus karyawan",
+      "membayar utang pajak"
     ],
     "answerIndex": 2,
-    "explanation": "Predatory pricing (perlu dicek).",
+    "explanation": "Dasar: UU 5/1999 Pasal 20.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 Pasal 20"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 20 (salinan DDTC, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "Pelaku usaha dilarang melakukan pemasokan barang dan/atau jasa dengan cara melakukan jual rugi atau menetapkan harga yang sangat rendah dengan maksud untuk menyingkirkan atau mematikan usaha pesaingnya di pasar bersangkutan sehingga dapat mengakibatkan terjadinya praktek monopoli dan/atau persaingan usaha tidak sehat"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-043",
@@ -1465,23 +1487,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Pemasok yang dilarang menetapkan harga jual kembali kepada pengecer disebut…",
+    "question": "Pemasok yang melarang penerima barang menjual kembali di bawah harga yang diperjanjikan melanggar larangan perjanjian yang dapat mengakibatkan…",
     "options": [
-      "harga ekspor",
-      "harga eceran pasar menurut ketentuan lain",
-      "harga pokok",
-      "resale price maintenance (RPM)",
-      "diskon kas"
+      "kenaikan upah buruh",
+      "perubahan anggaran dasar",
+      "kepailitan pemasok",
+      "persaingan usaha tidak sehat",
+      "sengketa hak cipta"
     ],
     "answerIndex": 3,
-    "explanation": "RPM (perlu dicek).",
+    "explanation": "Dasar: UU 5/1999 Pasal 8.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 Pasal 8"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 8 (salinan DDTC, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain yang memuat persyaratan bahwa penerima barang dan/atau jasa tidak akan menjual atau memasok kembali barang dan/atau jasa yang diterimanya, dengan harga yang lebih rendah dari pada harga yang telah diperjanjikan sehingga dapat mengakibatkan terjadinya persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-048",

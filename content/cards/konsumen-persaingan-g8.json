@@ -466,23 +466,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Posisi dominan adalah kondisi ketika pelaku usaha…",
+    "question": "Menurut Pasal 1 angka 4, posisi dominan adalah keadaan pelaku usaha yang…",
     "options": [
-      "bekerja tanpa modal",
-      "tidak menjual barang apa pun",
-      "tidak punya pesaing sama sekali dalam ketentuan yang berlaku",
-      "hanya melayani satu pelanggan",
-      "memiliki pangsa pasar sangat besar sehingga dapat memengaruhi pasar"
+      "selalu merugi",
+      "baru masuk pasar",
+      "hanya melayani pesanan",
+      "tidak memiliki izin usaha",
+      "tidak mempunyai pesaing yang berarti di pasar bersangkutan"
     ],
     "answerIndex": 4,
-    "explanation": "Posisi dominan (perlu dicek).",
+    "explanation": "Dasar: UU 5/1999 Pasal 1 angka 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 1 angka 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 1 angka 4 (salinan DDTC, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "4. Posisi dominan adalah keadaan di mana pelaku usaha tidak mempunyai pesaing yang berarti di pasar bersangkutan dalam kaitan dengan pangsa pasar yang dikuasai, atau pelaku usaha mempunyai posisi tertinggi diantara pesaingnya di pasar bersangkutan dalam kaitan dengan kemampuan keuangan, kemampuan akses pada pasokan atau penjualan, serta kemampuan untuk menyesuaikan pasokan atau permintaan barang atau jasa tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-018",
@@ -619,23 +630,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Penguasaan pasar oleh satu pelaku usaha yang menyebabkan kerugian konsumen dapat disebut…",
+    "question": "Pemusatan kekuatan ekonomi yang mengakibatkan dikuasainya produksi/pemasaran sehingga menimbulkan persaingan tidak sehat dan dapat merugikan kepentingan umum disebut…",
     "options": [
-      "inovasi produk",
-      "praktik monopoli",
-      "pelayanan publik",
-      "promosi besar",
-      "layanan prima"
+      "usaha patungan",
+      "praktek monopoli",
+      "waralaba",
+      "keagenan",
+      "persaingan sempurna"
     ],
     "answerIndex": 1,
-    "explanation": "Monopoli (perlu dicek).",
+    "explanation": "Dasar: UU 5/1999 Pasal 1 angka 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 1 angka 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 1 angka 2 (salinan DDTC, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "2. Praktek monopoli adalah pemusatan kekuatan ekonomi oleh satu atau lebih pelaku usaha yang mengakibatkan dikuasainya produksi dan/atau pemasaran atas barang dan/atau jasa tertentu sehingga menimbulkan persaingan usaha tidak sehat dan dapat merugikan kepentingan umum."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-023",
@@ -715,23 +737,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Pembatasan produksi secara bersama oleh pesaing untuk menaikkan harga disebut…",
+    "question": "Perjanjian dengan pesaing yang dilarang Pasal 11 bermaksud…",
     "options": [
-      "inovasi bersama",
-      "kerja sama riset",
-      "pemasaran bersama",
-      "kartel produksi",
-      "program CSR"
+      "meningkatkan mutu dengan pelatihan bersama",
+      "memenuhi standar keselamatan",
+      "mengurangi limbah produksi",
+      "mempengaruhi harga dengan mengatur produksi atau pemasaran",
+      "memperbaiki jaringan distribusi darurat"
     ],
     "answerIndex": 3,
-    "explanation": "Kartel produksi (perlu dicek).",
+    "explanation": "Dasar: UU 5/1999 Pasal 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 11"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 11 (salinan DDTC, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "Pelaku usaha dilarang membuat perjanjian, dengan pelaku usaha pesaingnya, yang bermaksud untuk mempengaruhi harga dengan mengatur produksi dan/atau pemasaran suatu barang dan/atau jasa, yang dapat mengakibatkan terjadinya praktek monopoli dan/atau persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-027",
@@ -763,23 +796,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Penyalahgunaan informasi rahasia pesaing dapat dikategorikan sebagai…",
+    "question": "Pasal 23 melarang persekongkolan untuk mendapatkan…",
     "options": [
-      "layanan publik",
-      "persaingan sehat dalam ketentuan yang berlaku",
-      "persaingan usaha tidak sehat",
-      "kerja sama",
-      "inovasi"
+      "laporan tahunan yang sudah diumumkan",
+      "daftar harga di etalase",
+      "informasi kegiatan usaha pesaing yang diklasifikasikan sebagai rahasia perusahaan",
+      "iklan pesaing di media massa",
+      "alamat kantor pesaing"
     ],
     "answerIndex": 2,
-    "explanation": "Informasi pesaing (perlu dicek).",
+    "explanation": "Dasar: UU 5/1999 Pasal 23.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 23"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 23 (salinan DDTC, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "Pelaku usaha dilarang bersekongkol dengan pihak lain untuk mendapatkan informasi kegiatan usaha pesaingnya yang diklasifikasikan sebagai rahasia perusahaan sehingga dapat mengakibatkan terjadinya persaingan usaha tidak sehat."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-029",

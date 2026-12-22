@@ -151,3 +151,11 @@
 ## UU 31/1997 Pasal 71 ayat (1) huruf e
 
 > melakukan penangkapan, penggeledahan, penyitaan, dan pemeriksaan surat-surat;
+
+## UU 31/1997 Pasal 67 huruf a
+
+> Pasal 67 Oditur Jenderal mempunyai tugas dan wewenang: a. selaku pimpinan dan penanggung jawab tertinggi Oditurat, mengendalikan pelaksanaan tugas dalam bidang penuntutan di lingkungan Angkatan Bersenjata;
+
+## UU 31/1997 Pasal 71 ayat (1) huruf e
+
+> Pasal 71 (1) Penyidik dalam melakukan penyidikan terhadap suatu peristiwa yang diduga merupakan tindak pidana yang dilakukan oleh seseorang atau diduga sebagai Tersangka, mempunyai wewenang: a. menerima laporan atau pengaduan dari seseorang tentang terjadinya suatu peristiwa yang diduga merupakan tindak pidana; b. melakukan tindakan pertama pada saat dan di tempat kejadian; c. mencari keterangan dan barang bukti; d. menyuruh... PRESIDEN REPUBLIK INDONESIA - 33 - d. menyuruh berhenti seseorang yang diduga sebagai Tersangka dan memeriksa tanda pengenalnya; e. melakukan penangkapan, penggeledahan, penyitaan, dan pemeriksaan surat-surat;

@@ -967,9 +967,20 @@
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
       "reference": "UU 31/1997 Pasal 71 ayat (1) huruf e"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 71 ayat (1) huruf e (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 71 (1) Penyidik dalam melakukan penyidikan terhadap suatu peristiwa yang diduga merupakan tindak pidana yang dilakukan oleh seseorang atau diduga sebagai Tersangka, mempunyai wewenang: a. menerima laporan atau pengaduan dari seseorang tentang terjadinya suatu peristiwa yang diduga merupakan tindak pidana; b. melakukan tindakan pertama pada saat dan di tempat kejadian; c. mencari keterangan dan barang bukti; d. menyuruh... PRESIDEN REPUBLIK INDONESIA - 33 - d. menyuruh berhenti seseorang yang diduga sebagai Tersangka dan memeriksa tanda pengenalnya; e. melakukan penangkapan, penggeledahan, penyitaan, dan pemeriksaan surat-surat;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-036",

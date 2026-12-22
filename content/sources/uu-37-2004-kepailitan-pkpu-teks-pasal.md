@@ -137,3 +137,27 @@
 ## UU 37/2004 Pasal 185 ayat (1) dan (2)
 
 > (1) Semua benda harus dijual di muka umum sesuai dengan tata cara yang ditentukan dalam peraturan perundang-undangan. (2) Dalam hal penjualan di muka umum sebagaimana dimaksud pada ayat (1) tidak tercapai maka penjualan di bawah tangan dapat dilakukan dengan izin Hakim Pengawas.
+
+## UU 37/2004 Pasal 11 ayat (3)
+
+> Permohonan kasasi sebagaimana dimaksud pada ayat (2), selain dapat diajukan oleh Debitor dan Kreditor yang merupakan pihak pada persidangan tingkat pertama, juga dapat diajukan oleh Kreditor lain yang bukan merupakan pihak pada persidangan tingkat pertama yang tidak puas terhadap putusan atas permohonan pernyataan pailit.
+
+## UU 37/2004 Pasal 22 huruf a
+
+> Ketentuan sebagaimana dimaksud dalam Pasal 21 tidak berlaku terhadap : a. benda, termasuk hewan yang benar-benar dibutuhkan oleh Debitor sehubungan dengan pekerjaannya, perlengkapannya, alat-alat medis yang dipergunakan untuk kesehatan, tempat tidur dan perlengkapannya yang dipergunakan oleh Debitor dan keluarganya, dan bahan makanan untuk 30 (tiga puluh) hari bagi Debitor dan keluarganya, yang terdapat di tempat itu;
+
+## UU 37/2004 Pasal 59 ayat (2)
+
+> Setelah lewat jangka waktu sebagaimana dimaksud pada ayat (1), Kurator harus menuntut diserahkannya benda yang menjadi agunan untuk selanjutnya dijual sesuai dengan cara sebagaimana dimaksud dalam Pasal 185, tanpa mengurangi hak Kreditor pemegang hak tersebut atas hasil penjualan agunan tersebut.
+
+## UU 37/2004 Pasal 69 ayat (2) huruf a
+
+> Dalam melaksanakan tugasnya, Kurator: a. tidak diharuskan memperoleh persetujuan dari atau menyampaikan pemberitahuan terlebih dahulu kepada Debitor atau salah satu organ Debitor, meskipun dalam keadaan di luar kepailitan persetujuan atau pemberitahuan demikian dipersyaratkan;
+
+## UU 37/2004 Pasal 222 ayat (1)
+
+> Penundaan Kewajiban Pembayaran Utang diajukan oleh Debitor yang mempunyai lebih dari 1 (satu) Kreditor atau oleh Kreditor.
+
+## UU 37/2004 Pasal 229 ayat (1) huruf a
+
+> persetujuan lebih dari 1/2 (satu perdua) jumlah kreditor konkuren yang haknya diakui atau sementara diakui yang hadir dan mewakili paling sedikit 2/3 (dua pertiga) bagian dari seluruh tagihan yang diakui atau yang sementara diakui dari kreditor konkuren atau kuasanya yang hadir dalam sidang tersebut;

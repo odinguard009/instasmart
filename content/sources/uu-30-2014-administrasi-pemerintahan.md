@@ -169,3 +169,7 @@
 > (2) Banding sebagaimana dimaksud pada ayat (1) diajukan secara tertulis kepada Atasan Pejabat yang menetapkan Keputusan.
 >
 > (5) Dalam hal Badan dan/atau Pejabat Pemerintahan tidak menyelesaikan banding dalam jangka waktu sebagaimana dimaksud pada ayat (4), keberatan dianggap dikabulkan.
+
+## UU 30/2014 Pasal 70 ayat (1)
+
+> Pasal 70 Keputusan dan/atau Tindakan tidak sah apabila: dibuat oleh Badan dan/atau Pejabat Pemerintahan yang tidak berwenang; dibuat oleh Badan dan/atau Pejabat Pemerintahan yang melampaui kewenangannya; dan/atau dibuat oleh Badan dan/atau Pejabat Pemerintahan yang bertindak sewenang-wenang.

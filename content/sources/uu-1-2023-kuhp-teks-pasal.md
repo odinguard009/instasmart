@@ -253,3 +253,15 @@
 ## KUHP Nasional Pasal 440
 
 > Pasal 440 Tindak Pidana sebagairnana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana.
+
+## KUHP Pasal 99 ayat (4) (diubah UU 1/2026)
+
+> (4) Pelaksanaan pidana mati terhadap perempuan hamil, perempuan yang sedang menyusui bayinya, atau orang yang sakit jiwa ditunda sampai perempuan tersebut melahirkan, perempuan tersebut tidak lagi menyusui bayinya, atau orang yang sakit jiwa tersebut sembuh.
+
+## KUHP Pasal 100 ayat (1) (diubah UU 1/2026)
+
+> Pasal 100 (1) Hakim menjatuhkan pidana mati dengan masa percobaan sebagaimana dimaksud dalam Pasal 99 selama 10 (sepuluh) tahun.
+
+## KUHP Pasal 132 ayat (2) (diubah UU 1/2026)
+
+> (2) Kewenangan penuntutan terhadap Korporasi tidak gugur jika terjadi: a. kepailitan; b. perubahan nama; c. penggabungan; d. peleburan; e. pengambilalihan; f. pemisahan; atau g. pembubaran.

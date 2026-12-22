@@ -444,14 +444,25 @@
       "seumur hidup dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Pidana mati bersyarat. Dasar: UU 1/2023 Pasal 100 (diubah UU 1/2026).",
+    "explanation": "Dasar: KUHP Pasal 100 ayat (1) (diubah UU 1/2026).",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 100 (diubah UU 1/2026)"
+      "reference": "KUHP Pasal 100 ayat (1) (diubah UU 1/2026)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Pasal 100 ayat (1) (diubah UU 1/2026) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 100 (1) Hakim menjatuhkan pidana mati dengan masa percobaan sebagaimana dimaksud dalam Pasal 99 selama 10 (sepuluh) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-019",

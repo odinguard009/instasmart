@@ -357,14 +357,25 @@
       "Kejaksaan Agung"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 9 ayat (1): pengujian UU terhadap UUD 1945 dilakukan oleh Mahkamah Konstitusi.",
+    "explanation": "Dasar: UU 12/2011 Pasal 9 ayat (1) jo. UU 13/2022.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 tentang pembentukan peraturan perundang-undangan; UUD NRI 1945)",
-      "reference": "UU 12/2011 Pasal 9 ayat (1) (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022) (pasal pernah diubah UU 13/2022 atau UU 15/2019; kunci dicocokkan)"
+      "reference": "UU 12/2011 Pasal 9 ayat (1) jo. UU 13/2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 9 ayat (1) jo. UU 13/2022 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Pasal 9 (1) Dalam hal suatu Undang-Undang diduga bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pengujiannya dilakukan oleh Mahkamah Konstitusi. (2) Dalam hal suatu Peraturan Perundang-undangan di bawah Undang-Undang diduga bertentangan dengan Undang-Undang, pengujiannya dilakukan oleh Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g6-015",

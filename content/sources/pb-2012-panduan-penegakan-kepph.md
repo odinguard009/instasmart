@@ -2,7 +2,7 @@
 
 > Diambil pada 12 November 2026 dari PDF hasil pindaian di situs Pengadilan Negeri Muara Enim:
 > https://pn-muaraenim.go.id/images/upload/KE2-.pdf
-> Ditetapkan di Jakarta, 27 September 2012. Teks diekstrak dengan OCR (pdftotext) dari dokumen pindaian. Salah baca OCR yang jelas sudah dibetulkan (mis. "sanksl" menjadi "sanksi", "Penlaku" menjadi "Perilaku", "tmqkat" menjadi "tingkat"); selain itu ejaan dibiarkan. Karena berasal dari OCR situs pengadilan tingkat pertama, bukan salinan resmi Berita Negara, semua kartu yang memakai sumber ini diberi tanda perlu verifikasi.
+> Ditetapkan di Jakarta, 27 September 2012. Teks diekstrak dengan OCR (pdftotext) dari dokumen pindaian. Salah baca OCR yang jelas sudah dibetulkan (mis. "sanksl" menjadi "sanksi", "Penlaku" menjadi "Perilaku", "tmqkat" menjadi "tingkat"); selain itu ejaan dibiarkan. Karena berasal dari OCR situs pengadilan tingkat pertama, bukan salinan resmi Berita Negara, kartu pada awalnya diberi tanda perlu verifikasi; 22 Desember 2026 kutipan dicocokkan ulang dengan PDF yang sama (beda hanya artefak OCR).
 > Pasal 18 (pemetaan butir kewajiban/larangan ke tingkat pelanggaran) tidak dikutip per huruf karena beberapa rujukan pasal di hasil OCR tampak terbaca keliru; hanya ayat (4) yang dikutip.
 
 ## Pasal 1 (sebagian)

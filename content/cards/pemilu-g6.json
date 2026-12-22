@@ -200,7 +200,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 7/2017 Pasal 1 (definisi Panwaslu Kecamatan) (salinan PDF MK mkri.id, teks dengan penjelasan, hasil OCR; belum dicek terhadap JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-anotasi-mk.md",
+          "quote": "Panitia Pengawas Pemilu Kecamatan yang selanjutnya disebut Panwaslu Kecamatan adalah panitia yang dibentuk oleh Bawaslu Kabupaten/Kota untuk mengawasi Penyelenggaraan Pemilu di wilayah kecamatan atau nama lain."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g6-009",

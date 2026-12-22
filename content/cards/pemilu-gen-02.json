@@ -165,7 +165,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 7/2017 Pasal 1 (definisi Bawaslu Provinsi) (salinan PDF MK mkri.id, teks dengan penjelasan, hasil OCR; belum dicek terhadap JDIH resmi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-anotasi-mk.md",
+          "quote": "Badan Pengawas Pemilu Provinsi yang selanjutnya disebut Bawaslu Provinsi adalah badan yang mengawasi Penyelenggaraan Pemilu di wilayah provinsi."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-060",
@@ -687,7 +698,7 @@
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
       "reference": "UUD NRI 1945 Pasal 3 ayat (2)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

@@ -290,3 +290,11 @@
 ## UU 11/2012 Pasal 7
 
 > Pasal 7 (1) Pada tingkat penyidikan, penuntutan, dan pemeriksaan perkara Anak di pengadilan negeri wajib diupayakan Diversi. (2) Diversi sebagaimana dimaksud pada ayat (1) dilaksanakan dalam hal
+
+## UU 11/2012 Pasal 43 ayat (2)
+
+> (2) Syarat untuk dapat ditetapkan sebagai Hakim sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpen galaman sebagai hakim dalam lingkungan peradilan umum; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradilan Anak.
+
+## UU 11/2012 Pasal 71 ayat (1)
+
+> b. pidana dengan syarat: 1) pembinaan di luar lembaga; 2) pelayanan masyarakat; atau 3) pengawasan.

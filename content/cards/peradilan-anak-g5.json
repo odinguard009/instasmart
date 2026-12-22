@@ -495,14 +495,25 @@
       "anggota partai dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Hakim Anak disyaratkan antara lain telah mengikuti pelatihan teknis tentang peradilan anak. Dasar: UU 11/2012 Pasal 43 ayat (2).",
+    "explanation": "Hakim Anak antara lain wajib telah mengikuti pelatihan teknis tentang peradilan Anak. Dasar: UU 11/2012 Pasal 43 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (peradilan pidana anak: UU 11/2012 tentang SPPA; UU 35/2014 tentang Perlindungan Anak)",
       "reference": "UU 11/2012 Pasal 43 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 43 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(2) Syarat untuk dapat ditetapkan sebagai Hakim sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpen galaman sebagai hakim dalam lingkungan peradilan umum; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradilan Anak."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g5-017",

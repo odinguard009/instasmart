@@ -850,22 +850,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Saksi mahkota adalah saksi yang…",
+    "question": "Menurut KUHAP baru, saksi mahkota adalah saksi yang…",
     "options": [
-      "juga merupakan terdakwa dalam perkara lain yang berkaitan",
+      "juga tersangka, yang membantu mengungkapkan keterlibatan tersangka lain dalam perkara yang sama",
       "tidak pernah melihat kejadian",
       "anak di bawah umur",
       "pegawai negeri sipil"
     ],
     "answerIndex": 0,
-    "explanation": "Saksi mahkota adalah terdakwa yang diperiksa sebagai saksi untuk terdakwa lain.",
+    "explanation": "Saksi mahkota adalah tersangka yang membantu mengungkap keterlibatan tersangka lain dalam perkara yang sama. Dasar: UU 20/2025 Pasal 22 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 22 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 22 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Untuk kepentingan Penyidikan, Penyidik dapat menetapkan Tersangka sebagai saksi mahkota untuk membantu mengungkapkan keterlibatan Tersangka lain yang patut dipidana dalam perkara yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-031",
@@ -1149,22 +1160,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Barang bukti yang tidak diperlukan lagi dalam perkara dapat…",
+    "question": "Menurut KUHAP baru, setelah perkara diputus, benda sitaan yang tidak diperlukan lagi sebagai bukti…",
     "options": [
-      "dikembalikan atau dimusnahkan sesuai putusan",
+      "dikembalikan kepada yang berhak, atau dirampas atau dimusnahkan sesuai putusan",
       "dijual oleh penyidik",
       "dipakai pribadi",
       "dibagi tanpa dasar"
     ],
     "answerIndex": 0,
-    "explanation": "Barang bukti diputus sesuai putusan pengadilan.",
+    "explanation": "Setelah diputus, benda sitaan dikembalikan kepada yang berhak, kecuali diputus dirampas untuk negara atau dimusnahkan. Dasar: UU 20/2025 Pasal 135.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 135"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 135 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Apabila perkara sudah diputus maka benda yang disita sebagaimana dimaksud dalam Pasal 134 dikembalikan kepada orang yang berhak, kecuali jika menurut putusan Hakim benda tersebut dirampas untuk negara atau dimusnahkan atau jika benda tersebut masih diperlukan sebagai bukti dalam perkara lain."
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-043",

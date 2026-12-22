@@ -94,3 +94,15 @@
 > Prinsip mengenali Pengguna Jasa sekurang-kurangnya memuat: identifikasi Pengguna Jasa, verifikasi Pengguna Jasa, dan pemantauan Transaksi Pengguna Jasa.
 
 > Catatan: sebagian kutipan di bawah diambil dari transkripsi Wikisumber (id.wikisource.org), bukan naskah resmi.
+
+## UU 8/2010 Pasal 3
+
+> Pasal 3 Setiap Orang yang menempatkan, mentransfer, mengalihkan, membelanjakan, membayarkan, menghibahkan, menitipkan, membawa ke luar negeri, mengubah bentuk, menukarkan dengan mata uang atau surat berharga atau perbuatan lain atas Harta Kekayaan yang diketahuinya atau patut diduganya merupakan hasil tindak pidana sebagaimana dimaksud dalam Pasal 2 ayat (1) dengan tujuan menyembunyikan atau menyamarkan asal usul Harta Kekayaan
+
+## UU 8/2010 Pasal 2 ayat (1)
+
+> Hasil tindak pidana adalah Harta Kekayaan yang diperoleh dari tindak pidana: korupsi;
+
+## UU 8/2010 Pasal 40
+
+> Pasal 40 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 39, PPATK mempunyai fungsi sebagai berikut: a. pencegahan dan pemberantasan tindak pidana Pencucian Uang; b. pengelolaan data dan informasi yang diperoleh PPATK; c. pengawasan terhadap kepatuhan Pihak Pelapor; dan d. analisis atau pemeriksaan laporan dan informasi Transaksi Keuangan yang berindikasi tindak pidana Pencucian Uang dan/atau tindak pidana lain sebagaimana dimaksud dalam Pasal 2 ayat (1).

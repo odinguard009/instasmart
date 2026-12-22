@@ -64,7 +64,7 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Hak tersangka untuk mendapatkan bantuan hukum dijamin sejak…",
+    "question": "Menurut KUHAP baru, advokat dapat menghubungi dan mengunjungi tersangka untuk membela perkaranya sejak…",
     "options": [
       "saat ditangkap atau ditahan",
       "hanya jika dijatuhi pidana semata",
@@ -73,14 +73,25 @@
       "hanya jika membayar biaya semata"
     ],
     "answerIndex": 0,
-    "explanation": "Bantuan hukum (perlu dicek Pasal 54 KUHAP).",
+    "explanation": "Advokat berhak memberi bantuan hukum dan menghubungi tersangka sejak saat ditangkap atau ditahan. Dasar: UU 20/2025 Pasal 150.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981; KUHAP baru UU 1/2023 tentang KUHP dan KUHAP sesuai ketentuan; praperadilan; keadilan restoratif)",
-      "reference": "UU 8/1981 tentang KUHAP; ketentuan peralihan dan KUHAP baru (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 150"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 150 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "memberikan Jasa Hukum dan/ atau Bantuan Hukum atas permintaan Tersangka, Terdakwa, Saksi, atau Korban; menghubungi, dan mengunjungi Tersangka, Terdakwa, Saksi, atau Korban sejak saat ditangkap atau ditahan pada semua tahap pemeriksaan dan setiap waktu untuk kepentingan pembelaan perkaranya;"
+        }
+      ]
+    }
   },
   {
     "id": "apidana-g6-004",
@@ -359,23 +370,34 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Keterangan terdakwa sebagai alat bukti harus…",
+    "question": "Menurut KUHAP baru, keterangan terdakwa sebagai alat bukti harus…",
     "options": [
       "tidak perlu didukung alat bukti semata dalam ketentuan yang berlaku",
-      "diberikan di sidang dan didukung alat bukti lain",
+      "dinyatakan di sidang dan disertai alat bukti sah lainnya",
       "diberikan oleh pelapor semata",
       "diucapkan di luar sidang semata",
       "diberikan tanpa pengacara semata"
     ],
     "answerIndex": 1,
-    "explanation": "Keterangan terdakwa (perlu dicek).",
+    "explanation": "Keterangan terdakwa dinyatakan di sidang dan harus disertai alat bukti sah lainnya. Dasar: UU 20/2025 Pasal 240.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981; KUHAP baru UU 1/2023 tentang KUHP dan KUHAP sesuai ketentuan; praperadilan; keadilan restoratif)",
-      "reference": "UU 8/1981 tentang KUHAP; ketentuan peralihan dan KUHAP baru (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 240"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 240 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Pasal 240 (1) Keterangan Terdakwa sebagaimana dimaksud dalam Pasal 235 ayat (l) huruf d merupakan segala hal yang dinyatakan oleh Terdakwa dalam pemeriksaan di sidang pengadilan mengenai perbuatan yang dilakukan atau diketahui sendiri atau dialami sendiri. Keterangan Terdakwa saja tidak cukup untuk membuktikan bahwa Terdakwa bersalah melalukan perbuatan yang didakwakan kepadanya, melainkan harus disertai dengan alat bukti yang sah lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "apidana-g6-014",

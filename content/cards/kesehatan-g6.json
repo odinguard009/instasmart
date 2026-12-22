@@ -158,14 +158,25 @@
       "bank"
     ],
     "answerIndex": 1,
-    "explanation": "SIP (perlu dicek).",
+    "explanation": "SIP diterbitkan Pemerintah Daerah kabupaten/kota tempat praktik; dalam kondisi tertentu Menteri dapat menerbitkannya. Dasar: UU 17/2023 Pasal 263 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 17/2023 Pasal 263 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 263 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(3) SIP sebagaimana dimaksud pada ayat (2) diterbitkan oleh Pemerintah Daerah kabupaten/kota tempat Tenaga Medis atau Tenaga Kesehatan menjalankan praktiknya."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-008",
@@ -446,14 +457,25 @@
       "persetujuan kepala daerah"
     ],
     "answerIndex": 0,
-    "explanation": "Gawat darurat (perlu dicek).",
+    "explanation": "Pada gawat darurat, fasilitas pelayanan kesehatan dilarang menolak pasien dan/atau meminta uang muka. Dasar: UU 17/2023 Pasal 174 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 17/2023 Pasal 174 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 174 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Dalam kondisi Gawat Darurat sebagaimana dimaksud pada ayat (1), Fasilitas Pelayanan Kesehatan milik Pemerintah Pusat, Pemerintah Daerah, dan/atau masyarakat dilarang menolak Pasien dan/atau meminta uang muka serta dilarang mendahulukan segala urusan administratif sehingga menyebabkan tertundanya Pelayanan Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-021",

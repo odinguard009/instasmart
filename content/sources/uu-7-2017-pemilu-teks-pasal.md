@@ -287,3 +287,7 @@
 ## UU 7/2017 Pasal 419
 
 > Penentuan perolehan jumlah kursi anggota DpR, DPRD provinsi, dan DPRD kabupaten/kota Partai Politik peserta pemilu didasarkan atas hasil penghihrngan selunrh suara sah dari setiap Partai Politik Peserta Pemilu yang memenuhi ketenhran pasat 414 di daerah pemilihan yang bersangkutan.
+
+## UU 7/2017 Pasal 476 ayat (1)
+
+> setelah berkoordinasi dengan Kepolisian Negara Republik Indonesia, dan Kejaksaan Agung Republik Indonesia dalam Gakkumdu.

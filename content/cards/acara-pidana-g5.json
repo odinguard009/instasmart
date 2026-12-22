@@ -429,23 +429,34 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Keterangan terdakwa sebagai alat bukti adalah…",
+    "question": "Menurut KUHAP baru, keterangan terdakwa sebagai alat bukti adalah…",
     "options": [
       "cerita tetangga",
       "kabar burung",
       "pendapat jaksa",
-      "apa yang dinyatakan terdakwa di sidang tentang perbuatan yang ia lakukan",
+      "segala hal yang dinyatakan terdakwa di sidang pengadilan tentang perbuatan yang dilakukan, diketahui, atau dialaminya",
       "ucapan orang lain dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 184 KUHAP (perlu dicek).",
+    "explanation": "Keterangan terdakwa adalah yang ia nyatakan di sidang tentang perbuatan yang ia lakukan, ketahui, atau alami sendiri. Dasar: UU 20/2025 Pasal 240 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981: penyelidikan, penyidikan, penuntutan, pemeriksaan sidang, putusan, upaya hukum)",
-      "reference": "KUHAP (UU 8/1981) Pasal 1, 17, 21, 77, 184, 193, 197 (perlu dicek naskah resmi yang berlaku)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 240 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 240 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Keterangan Terdakwa sebagaimana dimaksud dalam Pasal 235 ayat (l) huruf d merupakan segala hal yang dinyatakan oleh Terdakwa dalam pemeriksaan di sidang pengadilan mengenai perbuatan yang dilakukan atau diketahui sendiri atau dialami sendiri."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g5-016",

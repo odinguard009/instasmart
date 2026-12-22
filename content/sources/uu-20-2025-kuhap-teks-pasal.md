@@ -526,3 +526,19 @@
 ## UU 20/2025 (KUHAP) Pasal 163 ayat (1) huruf c
 
 > c. pemeriksaan sebagaimana dimaksud dalam huruf b dilakukan secara cepat dan dalam jangka waktu paling lama 7 (tqiuh) Hari terhitung sejak permohonan dibacakan, Hakim harus sudah menjatuhkan putusannya;
+
+## UU 20/2025 Pasal 240 ayat (4)
+
+> Keterangan Terdakwa saja tidak cukup untuk membuktikan bahwa Terdakwa bersalah melalukan perbuatan yang didakwakan kepadanya, melainkan harus disertai dengan alat bukti yang sah lainnya.
+
+## UU 20/2025 Pasal 240
+
+> Pasal 240 (1) Keterangan Terdakwa sebagaimana dimaksud dalam Pasal 235 ayat (l) huruf d merupakan segala hal yang dinyatakan oleh Terdakwa dalam pemeriksaan di sidang pengadilan mengenai perbuatan yang dilakukan atau diketahui sendiri atau dialami sendiri. Keterangan Terdakwa saja tidak cukup untuk membuktikan bahwa Terdakwa bersalah melalukan perbuatan yang didakwakan kepadanya, melainkan harus disertai dengan alat bukti yang sah lainnya.
+
+## UU 20/2025 Pasal 150
+
+> memberikan Jasa Hukum dan/ atau Bantuan Hukum atas permintaan Tersangka, Terdakwa, Saksi, atau Korban; menghubungi, dan mengunjungi Tersangka, Terdakwa, Saksi, atau Korban sejak saat ditangkap atau ditahan pada semua tahap pemeriksaan dan setiap waktu untuk kepentingan pembelaan perkaranya;
+
+## UU 20/2025 Pasal 135
+
+> Apabila perkara sudah diputus maka benda yang disita sebagaimana dimaksud dalam Pasal 134 dikembalikan kepada orang yang berhak, kecuali jika menurut putusan Hakim benda tersebut dirampas untuk negara atau dimusnahkan atau jika benda tersebut masih diperlukan sebagai bukti dalam perkara lain.

@@ -1704,15 +1704,26 @@
       "20 hari dengan perpanjangan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 96 UU 20/2025 (menurut kutipan di content/sources; teks UU belum dicocokkan langsung).",
+    "explanation": "Penangkapan paling lama 1x24 jam, kecuali ditentukan lain oleh undang-undang. Dasar: UU 20/2025 Pasal 96.",
     "simpleExplanation": "Ditangkap itu paling lama satu hari satu malam (24 jam). Habis itu harus jelas statusnya: dilepas atau ditahan sesuai aturan.",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
-      "reference": "Pasal 96"
+      "reference": "UU 20/2025 (KUHAP) Pasal 96"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 96 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Penangkapan dilakukan paling lama 1x24 (satu kali dua puluh empat) jam, kecuali ditentukan lain oleh Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhap-tahan",
@@ -2396,15 +2407,26 @@
       "cukup bila diberikan di bawah sumpah di depan hakim"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 240 ayat (4) UU 20/2025 menurut tabel Hukumonline (content/sources/kuhap-2025.md bagian C): keterangan terdakwa saja tidak cukup untuk membuktikan bahwa terdakwa bersalah, harus disertai alat bukti sah lainnya. Teks UU belum dicocokkan langsung.",
+    "explanation": "Keterangan terdakwa harus disertai alat bukti sah lainnya. Dasar: UU 20/2025 Pasal 240 ayat (4).",
     "simpleExplanation": "Pengakuan terdakwa saja belum cukup untuk menghukum. Harus ada bukti lain yang menguatkan, supaya tidak ada orang dihukum hanya karena mengaku (misalnya karena ditekan).",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
-      "reference": "Pasal 240 ayat (4)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 240 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 240 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Keterangan Terdakwa saja tidak cukup untuk membuktikan bahwa Terdakwa bersalah melalukan perbuatan yang didakwakan kepadanya, melainkan harus disertai dengan alat bukti yang sah lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "skb-alat-bukti-baru",

@@ -1104,9 +1104,9 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Pajak kendaraan bermotor termasuk pajak…",
+    "question": "Pajak kendaraan bermotor (PKB) dipungut oleh…",
     "options": [
-      "daerah provinsi",
+      "pemerintah provinsi",
       "internasional",
       "desa",
       "pusat",
@@ -1118,9 +1118,20 @@
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU 1/2022 Pasal 4 ayat (1) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 4 ayat (1) huruf a (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "(1) Pajak yang dipungut oleh pemerintah provinsi terdiri atas: a. PKB; b. BBNKB: c. PAB: d. PBBKB:; e. PAP: f. Pajak Rokok; dan g. Opsen Pajak MBLB."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-040",
@@ -1137,14 +1148,25 @@
       "MA"
     ],
     "answerIndex": 3,
-    "explanation": "Pajak hotel kini PBJT atas jasa perhotelan, dipungut pemerintah kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf c.",
+    "explanation": "Pajak hotel kini PBJT atas jasa perhotelan (Pasal 50 huruf c), dipungut pemerintah kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf c (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota terdiri atas: a. PBB-P2; b. BPHTB: c. PBJT; d. Pajak Reklame: e. PAT; f. Pajak MBLB; g. Pajak Sarang Burung Walet; h. Opsen PKB; dan i. Opsen BBNKB."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-041",
@@ -2004,18 +2026,29 @@
       "PPN",
       "cukai",
       "PPh",
-      "pajak daerah",
+      "pajak kabupaten/kota",
       "bea masuk"
     ],
     "answerIndex": 3,
-    "explanation": "Jasa parkir adalah objek PBJT, yaitu pajak daerah kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf d.",
+    "explanation": "Jasa parkir adalah objek PBJT (Pasal 50 huruf d); PBJT dipungut kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf d"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf d (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota terdiri atas: a. PBB-P2; b. BPHTB: c. PBJT; d. Pajak Reklame: e. PAT; f. Pajak MBLB; g. Pajak Sarang Burung Walet; h. Opsen PKB; dan i. Opsen BBNKB."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-075",

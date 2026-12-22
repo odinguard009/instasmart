@@ -1,6 +1,6 @@
 # UU 35/2014 (pasal untuk telaah kartu)
 
-> Kutipan dari cuplikan hasil pencarian berkas peraturan.go.id/files/uu35-2014bt.pdf (bukan unduhan penuh).
+> Teks dari peraturan.info/uu/2014/35/isi (salinan hasil OCR pihak ketiga, bukan naskah resmi); bunyinya sama dengan cuplikan berkas peraturan.go.id.
 > Disalin 22 Desember 2026.
 
 ## UU 35/2014 Pasal 76C

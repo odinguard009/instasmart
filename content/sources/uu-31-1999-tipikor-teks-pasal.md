@@ -91,3 +91,7 @@
 ## UU 31/1999 jo. UU 20/2001 Pasal 18 ayat (1) huruf a
 
 > a. perampasan barang bergerak yang berwujud atau yang tidak berwujud atau barang tidak bergerak yang digunakan untuk atau yang diperoleh dari tindak pidana korupsi, termasuk perusahaan milik terpidana di mana tindak pidana korupsi
+
+## UU 20/2001 Penjelasan Pasal 12B ayat (1)
+
+> Yang dimaksud dengan "gratifikasi" dalam ayat ini adalah pemberian dalam arti luas, yakni meliputi pemberian uang, barang, rabat ( discount ), komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas

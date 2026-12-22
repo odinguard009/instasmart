@@ -477,20 +477,31 @@
     "account": "hierarki.uu",
     "question": "Penyusunan program legislasi nasional dilakukan oleh…",
     "options": [
-      "DPR dan pemerintah",
+      "DPR, DPD, dan Pemerintah",
       "MA saja",
       "KPU",
       "Ombudsman"
     ],
     "answerIndex": 0,
-    "explanation": "Prolegnas disusun DPR dan pemerintah. Catatan: Pasal 20 UU 12/2011 diubah UU 15/2019 (DPR, DPD, dan Pemerintah).",
+    "explanation": "Prolegnas disusun DPR, DPD, dan Pemerintah. Dasar: UU 12/2011 Pasal 20 ayat (1) sebagaimana diubah UU 15/2019.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
       "reference": "UU 12/2011 Pasal 20 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "cocok dengan teks peraturan",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "(1) Penyusunan Prolegnas dilaksanakan oleh DPR, DPD, dan Pemerintah. (2) Pr"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-021",

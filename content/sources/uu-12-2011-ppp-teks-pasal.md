@@ -181,3 +181,7 @@
 ## UU 12/2011 Pasal 8 ayat (2)
 
 > (2) Peraturan Perundang-undangan sebagaimana dimaksud pada ayat (1) diakui keberadaannya dan mempunyai kekuatan hukum mengikat sepanjang diperintahkan oleh Peraturan Perundang-undangan yang lebih tinggi atau dibentuk berdasarkan kewenangan. Pasal 9 . . . - 8 - - 8 -
+
+## UU 15/2019 perubahan Pasal 20 ayat (1)
+
+> (1) Penyusunan Prolegnas dilaksanakan oleh DPR, DPD, dan Pemerintah. (2) Pr

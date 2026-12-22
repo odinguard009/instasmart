@@ -24,3 +24,7 @@
 ## UU 4/2023 daftar undang-undang yang diubah (UU Perbankan Syariah)
 
 > Undang-Undang Nomor 21 Tahun 2008 tentang Perbankan Syariah (Lembaran Negar
+
+## UU 4/2023 perubahan Pasal 7 UU Bank Indonesia
+
+> Tujuan Bank Indonesia adalah mencapai stabilitas nilai rupiah, memelihara stabilitas Sistem Pembayaran, dan turut menjaga Stabilitas Sistem Keuangan dalam rangka mendukung pertumbuhan ekonom

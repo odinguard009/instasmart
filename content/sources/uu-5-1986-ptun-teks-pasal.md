@@ -45,3 +45,7 @@
 ## UU 5/1986 Pasal 53 ayat (1)
 
 > (1) Seseorang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada Pengadilan yang berwenang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah, dengan atau tanpa disertai tuntutan gati rugi dan/atau rehabilitasi. (2) Alasan-alasan yang dapat digunakan dalam gugatan sebagaimana dimaksud dalam ayat (1) adalah : a. Keputusan Tata Usaha Negara yang digugat itu bertentangan dengan peraturan perundang-undangan yang berlaku; b.
+
+## UU 9/2004 perubahan Pasal 53 ayat (1)
+
+> (1) Orang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada pengadilan yang berwenang yang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah, dengan atau tanpa disertai tuntutan ganti

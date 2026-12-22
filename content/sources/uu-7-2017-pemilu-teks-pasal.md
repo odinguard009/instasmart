@@ -83,3 +83,31 @@
 ## Pasal 9
 
 > KPU, KPU Provinsi, dan KpU Kabupaten/Kota bersifat hierarkis, termasuk KPU Provinsi dan KpU Kabupa.ten/Kota pada satuan pemerintahan daerah yahg bersifat khusus atau istimewa yang diatur dengan undang-undang.
+
+## UU 7/2017 Pasal 3
+
+> Dalam menyelenggarakan pemilu, penyelenggara pemilu hanrsmelaksanakan Pemilu berdasarkan pada -asas sebagaimana dimaksud ddam Pasal 2 d,an penyelenggaraannya harusmemenuhi prinsip: a. mandiri; b. jujur; c. adil; d.berkepastian... ob. h. i. j. k. PRES IOEN REPUBLIK INOONESIA -8- d. berkepastian hukum; e. tertib; f. terbuka; proporsional; profesional; akuntabel; efektif; dan efisien.
+
+## UU 7/2017 Pasal 6
+
+> KPU terdiri atas: a. KPU; b. KPU Provinsi; c. KPU lGbupaten/Kota; d. PPK; e. PPS; f. PPLN; C. KPPfI; dan h. KPPSLN.
+
+## UU 7/2017 Pasal 10 ayat (1)
+
+> KPU sebanyak 7 (tujuh) orang;
+
+## UU 7/2017 Pasal 10 ayat (9)
+
+> Masa jabatan keanggotaan KpU, KpU provinsi, KpU Kabupaten/Kota adalah selama S (lima) tahun dansesudahnya dapat dipilih kembali hanya untuk satu kali masa jabatan pada tingkatan yang sama.
+
+## UU 7/2017 Pasal 92 ayat (6)
+
+> Pengawas TPS berjumlah 1 (sahr) orang setiap TPS.
+
+## UU 7/2017 Pasal 155 ayat (4)
+
+> DKPP sebagaimana dimaksud pada ayat (1) berjumlah7 (tu.iuh) orang yang terdiri atas: a. 1 (satu) orang ex offtciodari unsur KpU;
+
+## UU 7/2017 Pasal 155 ayat (4)
+
+> Anggota DKPP yang berasal dari tokoh masyaral<at sebagaimana dimaksud pada ayat (4) huruf c diusulkan oleh Presiden sebanyak 2 (dua) orang dan diusulkan oleh DpR sebanyak 3 (tiga) orEmg.

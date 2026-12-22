@@ -1160,17 +1160,17 @@
     "account": "kotak.suara",
     "question": "Orang yang dengan sengaja menyebabkan orang lain kehilangan hak pilihnya dipidana dengan…",
     "options": [
-      "pidana penjara paling lama tiga tahun dan denda",
-      "pidana kurungan paling lama satu tahun dan denda",
-      "pidana penjara paling lama enam tahun dan denda",
-      "pembebasan",
-      "pidana penjara paling lama dua tahun dan denda"
+      "pidana penjara paling lama tiga tahun dan/atau denda paling banyak kategori III",
+      "pidana kurungan paling lama satu tahun dan denda paling banyak Rp12 juta",
+      "pidana penjara paling lama enam tahun dan/atau denda paling banyak kategori V",
+      "pidana kerja sosial tanpa denda",
+      "pidana penjara paling lama 2 tahun dan/atau pidana denda paling banyak kategori III"
     ],
     "answerIndex": 4,
-    "explanation": "Menghilangkan hak pilih orang lain dengan sengaja diancam penjara paling lama dua tahun dan denda paling banyak Rp24 juta. Dasar: UU 7/2017 Pasal 510.",
+    "explanation": "Ancaman denda Rp24 juta di naskah asli telah diganti kategori III oleh UU 1/2026. Dasar: UU 7/2017 Pasal 510 jo. UU 1/2026 Lampiran I angka 124.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 Pasal 510"
+      "reference": "UU 7/2017 Pasal 510 jo. UU 1/2026"
     },
     "needsVerification": false,
     "status": "draft",
@@ -1178,11 +1178,11 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "UU 7/2017 Pasal 510",
+      "standard": "UU 7/2017 Pasal 510 jo. UU 1/2026 Lampiran I angka 124 (OCR)",
       "quotes": [
         {
-          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
-          "quote": "Setiap orang yang dengan sengaja menyebabkan orang lain kehilangan hak pilihnya dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp24.OOO.OOO,O0 (dua puluh empa.t juta rupiah)."
+          "sourceFile": "uu-1-2026-penyesuaian-pidana-lampiran.md",
+          "quote": "510 dipidana dengan pidana penjara paling lama 2 (dua) tahun dan/atau pidana denda paling banyak kategori III."
         }
       ]
     }

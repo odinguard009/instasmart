@@ -137,9 +137,10 @@ describe('konten asli (content/cards/*.json)', () => {
     expect(longestIsKey.length / questions.length).toBeLessThan(0.33);
   });
 
-  it('kartu hukum acara pidana semuanya diberi needsVerification kecuali yang bersumber UU Kekuasaan Kehakiman', () => {
+  it('kartu hukum acara pidana diberi needsVerification kecuali bersumber UU Kekuasaan Kehakiman atau pasal KUHAP baru yang sudah dicocokkan ke teks', () => {
     for (const card of library.cards.filter((c) => c.topicId === 'acara-pidana')) {
-      if (!card.source.title.includes('UU No. 48 Tahun 2009')) expect(card.needsVerification, card.id).toBe(true);
+      const checked = card.source.title.includes('UU No. 48 Tahun 2009') || (card.source.reference ?? '').startsWith('UU 20/2025 (KUHAP) Pasal ');
+      if (!checked) expect(card.needsVerification, card.id).toBe(true);
     }
   });
 });

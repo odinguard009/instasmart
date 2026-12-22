@@ -51,20 +51,21 @@
     "topicId": "acara-pidana",
     "subTopicId": "praperadilan-upaya-paksa",
     "account": "ruang.anak",
-    "question": "Penangkapan dapat dilakukan jika terdapat…",
+    "question": "Menurut KUHAP baru, penangkapan dilakukan terhadap orang yang diduga melakukan tindak pidana berdasarkan…",
     "options": [
-      "bukti permulaan yang cukup",
-      "tuduhan tanpa alasan",
-      "laporan media",
-      "perintah atasan tanpa bukti"
+      "minimal 2 alat bukti",
+      "dugaan warga setempat",
+      "perintah kepala desa",
+      "satu pengaduan lisan",
+      "keinginan korban"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 17 KUHAP: penangkapan didasarkan bukti permulaan yang cukup.",
+    "explanation": "Pasal 94.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 94 (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -82,12 +83,12 @@
       "pindah rumah"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 21 KUHAP memberi alasan penahanan.",
+    "explanation": "Pasal 100 ayat (5).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 100 ayat (5) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -105,12 +106,12 @@
       "sengketa pajak"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 77 KUHAP: praperadilan menilai sah tidaknya upaya paksa dan penghentian penyidikan.",
+    "explanation": "Pasal 158.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 158 (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -197,12 +198,12 @@
       "dibolehkan bagi siapa saja"
     ],
     "answerIndex": 0,
-    "explanation": "Penggeledahan perlu izin ketua pengadilan negeri sesuai KUHAP.",
+    "explanation": "Pasal 113.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 113 (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -220,12 +221,12 @@
       "tanpa izin apapun"
     ],
     "answerIndex": 0,
-    "explanation": "Penyitaan perlu izin ketua pengadilan negeri sesuai KUHAP.",
+    "explanation": "Pasal 119 (keadaan mendesak: Pasal 120).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 119 (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -358,12 +359,12 @@
       "pembebasan otomatis"
     ],
     "answerIndex": 0,
-    "explanation": "Tersangka berhak mengetahui tuduhan dan haknya.",
+    "explanation": "Pasal 142 huruf c dan d.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf c (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -381,12 +382,12 @@
       "media"
     ],
     "answerIndex": 0,
-    "explanation": "Surat perintah penangkapan diberikan kepada tersangka dan keluarga.",
+    "explanation": "Surat perintah diberikan kepada tersangka, tembusannya kepada keluarga (Pasal 95 ayat (2)-(3)).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 95 ayat (2)-(3) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -404,12 +405,12 @@
       "hakim tidak hadir"
     ],
     "answerIndex": 0,
-    "explanation": "Penghentian penyidikan karena tidak cukup bukti atau bukan tindak pidana.",
+    "explanation": "Pasal 24 ayat (2) huruf a dan b.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 24 ayat (2) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

@@ -70,14 +70,25 @@
       "bersifat pribadi"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 5 UUPA: hukum adat berlaku sepanjang tidak bertentangan dengan kepentingan nasional dan negara.",
+    "explanation": "Pasal 5 UUPA: hukum adat berlaku sepanjang tidak bertentangan dengan kepentingan nasional dan negara. Dasar: UU 5/1960 Pasal 5.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUD 1945 Pasal 18B dan 28I, UUPA, pengetahuan hukum adat)",
-      "reference": "UUD 1945 Pasal 18B dan 28I; UU 5/1960 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 5"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 5 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hukum agraria yang berlaku atas bumi, air dan ruang angkasa ialah hukum adat, sepanjang tidak bertentangan dengan kepentingan nasional dan Negara, yang berdasarkan atas persatuan bangsa, dengan sosialisme Indonesia serta dengan peraturan-peraturan yang tercantum dalam Undang-undang ini dan dengan peraturan perundangan lainnya,segala sesuatu dengan mengindahkan unsur-unsur yang bersandar pada hukum agama."
+        }
+      ]
+    }
   },
   {
     "id": "adat2-gen-004",

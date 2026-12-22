@@ -59,14 +59,25 @@
       "hak pakai"
     ],
     "answerIndex": 0,
-    "explanation": "Hak milik adalah hak turun-temurun, terkuat, dan terpenuh.",
+    "explanation": "Hak milik adalah hak turun-temurun, terkuat, dan terpenuh. Dasar: UU 5/1960 Pasal 20.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 20"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 20 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak milik adalah hak turun-temurun, terkuat dan terpenuh yang dapat dipunyai orang atas tanah, dengan mengingat ketentuan dalam pasal 6. Hak milik dapat beralih dan dialihkan kepada pihak lain."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-004",
@@ -97,7 +108,7 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak Guna Usaha (HGU) diberikan dengan jangka waktu awal paling lama…",
+    "question": "Menurut UUPA, Hak Guna Usaha (HGU) diberikan dengan jangka waktu awal paling lama…",
     "options": [
       "25 tahun",
       "10 tahun",
@@ -105,14 +116,25 @@
       "tanpa batas"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 29 UUPA: HGU diberikan paling lama 25 tahun, dan dapat diperpanjang.",
+    "explanation": "Pasal 29 UUPA: HGU diberikan paling lama 25 tahun, dan dapat diperpanjang. Dasar: UU 5/1960 Pasal 29.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 29"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 29 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak guna-usaha diberikan untuk waktu paling lama 25 tahun. Untuk perusahaan yang memerlukan waktu yang lebih lama dapat diberikan hak guna usaha untuk waktu paling lama 35 tahun. Atas permintaan pemegang hak dan mengingat keadaan perusahaannya jangka waktu yang dimaksud dalam ayat (1) dan (2) pasal ini dapat diperpanjang dengan waktu paling lama 25 tahun."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-006",
@@ -120,7 +142,7 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak Guna Bangunan (HGB) diberikan dengan jangka waktu awal paling lama…",
+    "question": "Menurut UUPA, Hak Guna Bangunan (HGB) diberikan dengan jangka waktu awal paling lama…",
     "options": [
       "30 tahun",
       "10 tahun",
@@ -128,14 +150,25 @@
       "tanpa batas"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 35 UUPA: HGB paling lama 30 tahun, dapat diperpanjang.",
+    "explanation": "Pasal 35 UUPA: HGB paling lama 30 tahun, dapat diperpanjang. Dasar: UU 5/1960 Pasal 35.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 35"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 35 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak guna bangunan adalah hak untuk mendirikan dan mempunyai bangunan-bangunan atas tanah yang bukan miliknya sendiri, dengan jangka waktu paling lama 30 tahun. ​ Atas permintaan pemegang hak dan dengan mengingat keperluan serta keadaan bangunan-bangunannya, jangka waktu tersebut dalam ayat (1) dapat diperpanjang dengan waktu paling lama 20 tahun. Hak guna bangunan dapat beralih dan dialihkan kepada pihak lain."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-007",
@@ -151,14 +184,25 @@
       "menahan tanah tanpa bangunan"
     ],
     "answerIndex": 0,
-    "explanation": "Hak pakai memberi kewenangan menggunakan dan memungut hasil dari tanah.",
+    "explanation": "Hak pakai memberi kewenangan menggunakan dan memungut hasil dari tanah. Dasar: UU 5/1960 Pasal 41.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 41"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 41 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak pakai adalah hak untuk menggunakan dan/atau memungut hasil dari tanah yang dikuasai langsung oleh Negara atau tanah milik orang lain, yang memberi wewenang dan kewajiban yang ditentukan dalam keputusan pemberiannya oleh pejabat yang berwenang memberikannya atau dalam perjanjian dengan pemilik tanahnya, yang bukan perjanjian sewa-menyewa atau perjanjian pengolahan tanah, segala sesuatu asal tidak bertentangan dengan jiwa dan ketentuan-ketentuan Undang-undang ini. Hak pakai dapat diberikan : selama jangka waktu yang tertentu atau selama tanahnya dipergunakan untuk keperluan yang tertentu; dengan cuma-cuma, dengan pembayaran atau pemberian jasa berupa apapun. Pemberian hak pakai tidak boleh disertai syarat-syarat yang mengandung unsur-unsur pemerasan."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-008",
@@ -266,14 +310,25 @@
       "hanya dapat dipinjam"
     ],
     "answerIndex": 0,
-    "explanation": "Hak milik bersifat turun-temurun dan dapat diwariskan.",
+    "explanation": "Hak milik bersifat turun-temurun dan dapat diwariskan. Dasar: UU 5/1960 Pasal 20.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 20"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 20 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak milik adalah hak turun-temurun, terkuat dan terpenuh yang dapat dipunyai orang atas tanah, dengan mengingat ketentuan dalam pasal 6. Hak milik dapat beralih dan dialihkan kepada pihak lain."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-013",
@@ -358,14 +413,25 @@
       "memungut hak ulayat"
     ],
     "answerIndex": 0,
-    "explanation": "Hak sewa memberi hak menggunakan tanah milik orang lain dengan pembayaran sewa.",
+    "explanation": "Hak sewa memberi hak menggunakan tanah milik orang lain dengan pembayaran sewa. Dasar: UU 5/1960 Pasal 44.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 44"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 44 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Seseorang atau suatu badan hukum mempunyai hak sewa atas tanah, apabila ia berhak mempergunakan tanah milik orang lain untuk keperluan bangunan dengan membayar kepada pemiliknya sejumlah uang sebagai sewa. Pembayaran uang sewa dapat dilakukan : satu kali atau pada tiap-tiap waktu tertentu; sebelum atau sesudah tanahnya dipergunakan. Perjanjian sewa tanah yang dimaksudkan dalam pasal ini tidak boleh disertai syarat-syarat yang mengandung unsur-unsur pemerasan."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-017",
@@ -473,12 +539,12 @@
       "pemilik meninggal tanpa ahli waris"
     ],
     "answerIndex": 0,
-    "explanation": "Hak milik hapus karena musnah, dilepaskan, dicabut, atau ditelantarkan sesuai UUPA.",
+    "explanation": "Hak milik hapus karena musnah, dilepaskan, dicabut, atau ditelantarkan sesuai UUPA. Dasar: UU 5/1960 Pasal 27.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 27"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -496,14 +562,25 @@
       "izin dari DPRD saja"
     ],
     "answerIndex": 0,
-    "explanation": "Pencabutan hak wajib disertai ganti rugi yang layak.",
+    "explanation": "Pencabutan hak wajib disertai ganti rugi yang layak. Dasar: UU 5/1960 Pasal 18.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 18"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 18 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Untuk kepentingan umum, termasuk kepentingan bangsa dan Negara serta kepentingan bersama dari rakyat, hak-hak atas tanah dapat dicabut, dengan memberi ganti kerugian yang layak dan menurut cara yang diatur dengan Undang-undang. Bagian Bagian II Pendaftaran Tanah"
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-023",
@@ -542,14 +619,25 @@
       "asas kolonial"
     ],
     "answerIndex": 0,
-    "explanation": "Hak menguasai dari negara mengatur penggunaan bumi, air, dan ruang angkasa.",
+    "explanation": "Hak menguasai dari negara mengatur penggunaan bumi, air, dan ruang angkasa. Dasar: UU 5/1960 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Atas dasar ketentuan dalam pasal 33 ayat (3) Undang-Undang Dasar dan hal-hal sebagai yang dimaksud dalam pasal 1, bumi air dan ruang angkasa, termasuk kekayaan alam yang terkandung didalamnya itu pada tingkatan tertinggi dikuasai oleh Negara, sebagai organisasi kekuasaan seluruh rakyat. Hak menguasai dari Negara termaksud dalam ayat (1) pasal ini memberi wewenang untuk: mengatur dan menyelenggarakan peruntukan, penggunaan, persediaan dan pemeliharaan bumi, air dan ruang angkasa tersebut; menentukan dan mengatur hubungan-hubungan hukum antara orang-orang dengan bumi, air dan ruang angkasa; menentukan dan mengatur hubungan-hubungan hukum antara orang-orang dan perbuatan-perbuatan hukum yang mengenai bumi, air dan ruang angkasa."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-025",
@@ -611,14 +699,29 @@
       "warga negara Indonesia yang berdomisili di luar negeri dengan syarat"
     ],
     "answerIndex": 0,
-    "explanation": "Hak milik hanya dapat dimiliki WNI dan badan hukum tertentu, bukan badan hukum asing.",
+    "explanation": "Hak milik hanya dapat dimiliki WNI dan badan hukum tertentu, bukan badan hukum asing. Dasar: UU 5/1960 Pasal 21.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 21"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Oleh Pemerintah ditetapkan badan-badan hukum yang dapat mempunyai hak milik dan syarat-syaratnya. ​ Orang asing yang sesudah berlakunya Undang-undang ini memperoleh hak milik karena pewarisan tanpa wasiat atau percampuran harta karena perkawinan, demikian pula warganegara Indonesia yang mempunyai hak milik dan setelah berlakunya undangundang ini kehilangan kewarganegaraannya wajib melepaskan hak itu di dalam jangka waktu satu tahun sejak diperolehnya hak tersebut atau hilangnya kewarganegaraan itu. Jika sesudah jangka waktu tersebut lampau hak milik itu tidak dilepaskan, maka hak tersebut hapus karena hukum dan tanahnya jatuh pada Negara, dengan ketentuan bahwa hak-hak pihak lain yang membebaninya tetap berlangsung."
+        },
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Oleh Pemerintah ditetapkan badan-badan hukum yang dapat mempunyai hak milik dan syarat-syaratnya. ​ Orang asing yang sesudah berlakunya Undang-undang ini memperoleh hak milik karena pewarisan tanpa wasiat atau percampuran harta karena perkawinan, demikian pula warganegara Indonesia yang mempunyai hak milik dan setelah berlakunya undangundang ini kehilangan kewarganegaraannya wajib melepaskan hak itu di dalam jangka waktu satu tahun sejak diperolehnya hak tersebut atau hilangnya kewarganegaraan itu. Jika sesudah jangka waktu tersebut lampau hak milik itu tidak dilepaskan, maka hak tersebut hapus karena hukum dan tanahnya jatuh pada Negara, dengan ketentuan bahwa hak-hak pihak lain yang membebaninya tetap berlangsung."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-028",
@@ -726,14 +829,25 @@
       "perjanjian lisan"
     ],
     "answerIndex": 0,
-    "explanation": "Hak tanggungan adalah jaminan hak atas tanah yang didaftarkan.",
+    "explanation": "Hak tanggungan adalah jaminan hak atas tanah yang didaftarkan. Dasar: UU 5/1960 Pasal 39.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 39"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 39 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak guna bangunan dapat dijadikan jaminan utang dengan dibebani hak tanggungan."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-033",

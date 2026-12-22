@@ -252,7 +252,7 @@
     "topicId": "pidana-khusus",
     "subTopicId": "tppu",
     "account": "anti.rasuah",
-    "question": "Pencucian uang (TPPU) adalah…",
+    "question": "Menurut Pasal 607 KUHP, pencucian uang (TPPU) adalah…",
     "options": [
       "perbuatan menyamarkan asal-usul harta hasil tindak pidana",
       "membeli rumah dari hasil kerja halal dalam ketentuan yang berlaku",
@@ -261,10 +261,10 @@
       "menabung di bank"
     ],
     "answerIndex": 0,
-    "explanation": "Pencucian uang menyangkut harta hasil tindak pidana dengan tujuan menyembunyikan atau menyamarkan asal usulnya. Dasar: UU 8/2010 Pasal 3.",
+    "explanation": "Pasal 3 UU 8/2010 diganti Pasal 607 KUHP: pencucian uang atas harta hasil tindak pidana dengan tujuan menyembunyikan atau menyamarkan asal usulnya. Dasar: UU 1/2023 (KUHP) Pasal 607 ayat (1) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1999 jo. UU 20/2001 tipikor; UU 8/2010 TPPU; UU 35/2009 narkotika; UU 30/2002 KPK)",
-      "reference": "UU 8/2010 Pasal 3"
+      "reference": "UU 1/2023 (KUHP) Pasal 607 ayat (1) huruf a"
     },
     "needsVerification": false,
     "status": "draft",
@@ -272,11 +272,11 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "UU 8/2010 Pasal 3 (teks hasil ekstraksi)",
+      "standard": "UU 1/2023 (KUHP) Pasal 607 ayat (1) huruf a (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-8-2010-tppu.md",
-          "quote": "Pasal 3 Setiap Orang yang menempatkan, mentransfer, mengalihkan, membelanjakan, membayarkan, menghibahkan, menitipkan, membawa ke luar negeri, mengubah bentuk, menukarkan dengan mata uang atau surat berharga atau perbuatan lain atas Harta Kekayaan yang diketahuinya atau patut diduganya merupakan hasil tindak pidana sebagaimana dimaksud dalam Pasal 2 ayat (1) dengan tujuan menyembunyikan atau menyamarkan asal usul Harta Kekayaan"
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 607 (1) Setiap Orang yang: a. menempatkan, mentransfer, mengalihkan, membelanjakan, membayarkan, menghibahkan, menitipkan, membawa ke luar negeri, mengubah bentuk, menukarkan dengan mata uang atau Surat berharga atau perbuatan lain atas Harta Kekayaan yang diketahuinya atau patut diduganya merupakan hasil Tindak Pidana dengan tujuan menyembunyikan atau menyamarkan asal usul Harta Kekayaan, dipidana"
         }
       ]
     }

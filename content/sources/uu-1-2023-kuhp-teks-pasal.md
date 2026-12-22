@@ -333,3 +333,11 @@
 ## UU 1/2023 Pasal 32
 
 > Pasal 32 Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.
+
+## UU 1/2023 (KUHP) Pasal 607 ayat (1) huruf a
+
+> Pasal 607 (1) Setiap Orang yang: a. menempatkan, mentransfer, mengalihkan, membelanjakan, membayarkan, menghibahkan, menitipkan, membawa ke luar negeri, mengubah bentuk, menukarkan dengan mata uang atau Surat berharga atau perbuatan lain atas Harta Kekayaan yang diketahuinya atau patut diduganya merupakan hasil Tindak Pidana dengan tujuan menyembunyikan atau menyamarkan asal usul Harta Kekayaan, dipidana
+
+## UU 1/2023 (KUHP) Pasal 607 ayat (2)
+
+> Hasil Tindak Pidana sebagaimana dimaksud pada ayat (1) adalah Harta Kekayaan yang diperoleh dari Tindak Pidana: a. korupsi;

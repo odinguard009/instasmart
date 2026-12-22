@@ -1889,7 +1889,18 @@
       "reference": "Perubahan Pertama, Pasal 7"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Perubahan Pertama, Pasal 7",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "## UUD 1945 Pasal 7 > Presiden dan Wakil Presiden memegang jabatan selama lima tahun, dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan."
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-sk-p2",
@@ -1955,7 +1966,8 @@
       "reference": "Perubahan Keempat, Pasal 16"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": true
   },
   {
     "id": "kebangsaan-sk-nkri-tetap",

@@ -111,3 +111,55 @@
 ## UU 7/2017 Pasal 155 ayat (4)
 
 > Anggota DKPP yang berasal dari tokoh masyaral<at sebagaimana dimaksud pada ayat (4) huruf c diusulkan oleh Presiden sebanyak 2 (dua) orang dan diusulkan oleh DpR sebanyak 3 (tiga) orEmg.
+
+## UU 7/2017 Pasal 198 ayat (1)
+
+> (1) Warga Negara Indonesia yang pada hari pemungutan suara sudah genap berumur L7 (ttrjuh belas) tahun atau lebih, sudah kawin, atau sudah pernah kawin mempunyai hak memilih.
+
+## UU 7/2017 Pasal 469 ayat (1)
+
+> penyelesaian sengketa proses Pemilu merupakan putusan yang bersilat linal dan mengikat, kecuali putusan terhadap sengketa proses Pemilu yang berkaitan dengan: a. verilikasi Partai Politik Peserta Pemilu; (1) t2t (3) l4l (1) b.penetapan... PRESIDEN REPU BLIK INDONESIA -279- b. penetapan daftar calon tefen anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota; dan c. penetapan Pasangan Calon.
+
+## UU 7/2017 Pasal 471 ayat (6)-(7)
+
+> Pengadilan tata usaha negara memeriksa dan memutus gu.gatan sebagaimana dimaksud pada ayat (1) paling lama 21 (dua puluh satu) hari ke{a sejak gugatan dinyatakan lengkap. Putusan pengadilan tata usaha negara sebagaimana dimaksud pada ayat (6) bersifat frnal dan mengikat serta tidak dapat dilakukan upaya hukum lain.
+
+## UU 7/2017 Pasal 472 ayat (1)-(2)
+
+> Pasal472 Dalam memeriksa, mengadili, dan memutus sengketa proses Pemilu sebagaimana dimaksud dalam Pasal 47O dan Pasal 471 dibentuk majelis khusus yang terdiri atas hakim khusus yang merupakan hakim karier di lingkungan pengadilan tata usaha negara. Hakim khusus sebagaimana dimaksud pada ayat (1) ditetapkan berdasarkan keputusan Kehra Mahkamah Agung Republik Indonesia.
+
+## UU 7/2017 Pasal 475 ayat (2)
+
+> hanya terhadap hasil penghitungan suara yang memengaruhi penentuan terpilihnya Pasangan Calon atau penentuan untuk dipilih kembali pada Pemilu Presiden dan Wakil Presiden.
+
+## UU 7/2017 Pasal 482
+
+> Pasal 482 Pengadilan negeri memeriksa, mengadili, dan memutus perkara tindak pidana Pemilu paling lama 7 (tqiuh) hari setelah pelimpahan berkas perkara dan dapat dilakukan dengan tanpa kehadiran terdakrra.
+
+## UU 7/2017 Pasal 482
+
+> Putusan pengadilan tinggi sebagaimana dimaksud pada ayat (4) merupakan putusan terakhir dan mengikat serta tidak dapat dilakukan upaya hukum lain.
+
+## UU 7/2017 Pasal 486 ayat (1)-(2)
+
+> (1) Untuk menyamakan pemahaman dan pola penanganan tindak pidana Pemilu, Bawaslu, Kepolisian Negara Republik Indonesia, dan Kejaksaan Agung Republik Indonesia membentuk Galkumdu.
+
+## UU 7/2017 Pasal 486 ayat (1)-(2)
+
+> Gakkumdu sslag4imana dimaksud pada ayat (1) melekat pada Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota.
+
+## UU 7/2017 Pasal 10 ayat (7)
+
+> Komposisi keanggotaan KPU, keanggotaan KpU provinsi, dankeanggotaan KPU Kabupaten/Kota memperhaiikan keterwakilan perempuan paling sedikit 3O% (tiga puluh persen).
+
+## UU 7/2017 Pasal 21 ayat (1) huruf b
+
+> berusia paling rendah 40 (empatpuluh) tahun untuk -calon anggota
+
+## UU 7/2017 Pasal 22
+
+> Presiden membentuk keanggotaan tim seleksi yang berjumlah paling banyak l l (sebelas) orang anggota
+
+## UU 7/2017 Pasal 22
+
+> terdiri atas: a. 3 (riga) orang unsur pemerintah; b. 4 (empat) orang unsur akademisi; dan c. 4 (empat) orErng unsur masyarakat.

@@ -89,3 +89,15 @@
 ## UU 20/2023 Pasal 9 ayat (2)
 
 > (2) Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik.
+
+## UU 20/2023 Pasal 4
+
+> loyal, yaitu berdedikasi dan mengutamakan kepentingan bangsa dan negara, meliputi: 1. memegang teguh ideologi Pancasila, Undang­ Undang Dasar Negara Republik Indonesia Tahun 1945, setia kepada Negara Kesatuan Republik Indonesia, dan pemerintahan yang sah;
+
+## UU 20/2023 Pasal 34 ayat (2) dan penjelasannya
+
+> (2) Jabatan l\1anajerial dan Jabatan Nonmanajerial tertentu dapat diisi dari PPPK.
+
+## UU 20/2023 Pasal 34 ayat (2) dan penjelasannya
+
+> Pengisian Jabatan Manajerial dari PPPK hanya diperuntukkan bagi jabatan pimpinan tinggi tertentu dengan prioritas untuk Instansi Pusat tertentu.

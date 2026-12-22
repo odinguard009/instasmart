@@ -105,14 +105,25 @@
       "koperasi"
     ],
     "answerIndex": 0,
-    "explanation": "Bank umum memberi layanan lalu lintas pembayaran; BPR tidak.",
+    "explanation": "Bank umum memberi layanan lalu lintas pembayaran; BPR tidak. Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 3 UU Perbankan).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 3 UU Perbankan)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 3 UU Perbankan) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "Bank Umum adalah Bank yang melaksanakan kegiatan usaha secara konvensional dan/atau berdasarkan Prinsip Syariah yang dalam kegiatannya memberikan jasa dalam lalu lintas pembayaran."
+        }
+      ]
+    }
   },
   {
     "id": "bank-gen-006",
@@ -358,14 +369,25 @@
       "bank boleh membuka rahasia nasabah"
     ],
     "answerIndex": 0,
-    "explanation": "Prinsip kehati-hatian wajib dijalankan bank (UU 10/1998).",
+    "explanation": "Prinsip kehati-hatian wajib dijalankan bank (UU 10/1998). Dasar: UU 4/2023 Pasal 14 (Pasal 20A UU Perbankan).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "reference": "UU 4/2023 Pasal 14 (Pasal 20A UU Perbankan)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 Pasal 14 (Pasal 20A UU Perbankan) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "(1) Bank wajib menerapkan prinsip kehati-hatian termasuk manajemen risiko dalam melakukan kegiatan usaha. (2) Bank wajib menyusun prosedur internal mengenai pelaksanaan prinsip kehati-hatian sebagaimana dimaksud pada ayat (1)."
+        }
+      ]
+    }
   },
   {
     "id": "bank-gen-017",

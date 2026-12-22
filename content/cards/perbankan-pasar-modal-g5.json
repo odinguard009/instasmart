@@ -14,14 +14,25 @@
       "sumbangan"
     ],
     "answerIndex": 2,
-    "explanation": "Definisi bank (perlu dicek).",
+    "explanation": "Definisi bank (perlu dicek). Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 2 UU Perbankan).",
     "source": {
       "title": "Latihan buatan sendiri (UU 10/1998 perbankan, UU 21/2011 OJK, UU 23/1999 Bank Indonesia, UU 8/1995 pasar modal, UU 24/2004 LPS)",
-      "reference": "UU 10/1998; UU 21/2011; UU 23/1999 jo. UU 3/2004; UU 8/1995; UU 24/2004 (perlu dicek naskah resmi)"
+      "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 2 UU Perbankan)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 2 UU Perbankan) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "Bank adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kepada masyarakat dalam bentuk kredit atau pembiayaan dan/atau bentuk lainnya dalam rangka meningkatkan taraf hidup rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g5-002",

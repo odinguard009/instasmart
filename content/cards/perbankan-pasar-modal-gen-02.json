@@ -680,14 +680,25 @@
       "Suku bunga acuan"
     ],
     "answerIndex": 0,
-    "explanation": "BMPK membatasi kredit kepada satu debitur.",
+    "explanation": "BMPK membatasi kredit kepada satu debitur. Dasar: UU 10/1998 Pasal 11 UU Perbankan.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "reference": "UU 10/1998 Pasal 11 UU Perbankan"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 10/1998 Pasal 11 UU Perbankan (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "(1) Bank Indonesia menetapkan ketentuan mengenai batas maksimum pemberian kredit atau pembiayaan berdasarkan Prinsip Syariah, pemberian jaminan, penempatan investasi surat berharga atau hal lain yang serupa, yang dapat dilakukan oleh bank kepada peminjam atau sekelompok peminjam yang terkait, termasuk kepada perusahaan-perusahaan dalam kelompok yang sama dengan bank yang bersangkutan. (2) Batas maksimum sebagaimana dimaksud dalam ayat (1) tidak boleh melebihi 30% (tiga puluh perseratus) dari modal bank yang sesuai dengan ketentuan yang ditetapkan oleh Bank Indonesia (3) Bank Indonesia menetapkan ketentuan mengenai batas maksimum pemberian kredit atau pembiayaan berdasarkan Prinsip Syariah, pemberian jaminan, penempatan investasi surat berharga, atau "
+        }
+      ]
+    }
   },
   {
     "id": "bank2-gen-031",

@@ -485,7 +485,7 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phi",
     "account": "buruh.paham",
-    "question": "Putusan PHI di tingkat pertama dapat diajukan kasasi ke…",
+    "question": "Putusan PHI tingkat pertama mengenai perselisihan hak atau pemutusan hubungan kerja dapat diajukan kasasi ke…",
     "options": [
       "KPK",
       "BPK",
@@ -494,12 +494,12 @@
       "Mahkamah Agung"
     ],
     "answerIndex": 4,
-    "explanation": "Kasasi PHI.",
+    "explanation": "Pasal 110 UU 2/2004: putusan PHI pada PN mengenai perselisihan hak dan PHK dapat diajukan kasasi kepada Mahkamah Agung dalam 14 hari kerja.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 2/2004 Pasal 110 (salinan jdih.kemenkeu di /tmp/law4/uu2_2004.txt)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -869,21 +869,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Usia minimum untuk bekerja di Indonesia menurut UU 13/2003 adalah…",
+    "question": "Menurut Pasal 69 ayat (1) UU 13/2003, anak boleh dikecualikan dari larangan kerja untuk pekerjaan ringan jika berusia…",
     "options": [
       "12 tahun dan lainnya",
       "17 tahun",
       "10 tahun",
-      "15 tahun (perlu dicek sesuai UU terbaru)",
+      "13 sampai 15 tahun",
       "13 tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Usia minimal bekerja (perlu dicek).",
+    "explanation": "Pasal 69 ayat (1) UU 13/2003: anak berumur 13 sampai 15 tahun dapat dikecualikan untuk pekerjaan ringan.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 13/2003 Pasal 68 dan Pasal 69 ayat (1) (teks OCR di /tmp/law4/uu13_2003.txt)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

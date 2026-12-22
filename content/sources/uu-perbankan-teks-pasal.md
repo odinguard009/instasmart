@@ -113,3 +113,15 @@
 ## UU 4/2026 Pasal I angka 54 (Pasal 1 angka 22 UU Perbankan)
 
 > Agunan adalah jaminan tambahan yang diserahkan Nasabah Debitur kepada Bank dalam rangka pemberian fasilitas Kredit atau Pembiayaan Berdasarkan Prinsip Syariah.
+
+## UU 4/2026 Pasal I angka 54 (Pasal 1 angka 6 UU Perbankan)
+
+> Giro adalah Simpanan yang penarikannya dapat dilakukan setiap saat dengan menggunakan cek, bilyet giro, sarana perintah pembayaran lainnya, atau dengan pemindahbukuan.
+
+## UU 4/2026 Pasal I angka 54 (Pasal 1 angka 9 UU Perbankan)
+
+> Tabungan adalah Simpanan yang penarikannya hanya dapat dilakukan menurut syarat tertentu yang disepakati, tetapi tidak dapat ditarik dengan cek, bilyet giro, dan/ a tau alat lainnya yang dipersamakan dengan itu.
+
+## UU 4/2026 Pasal I angka 45 (Pasal 7 ayat (1) UU Bank Indonesia)
+
+> Bank Indonesia bertujuan mencapai stabilitas nilai rupiah, memelihara stabilitas Sistem Pembayaran, dan turut menjaga stabilitas Sistem Keuangan dalam rangka mendukung pertumbuhan ekonomi yang berkelanjutan.

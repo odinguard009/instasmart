@@ -3394,12 +3394,23 @@
     "explanation": "Pasal 1646 angka 4: salah seorang peserta meninggal, di bawah pengampuan, atau bangkrut.",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
-      "reference": "Pasal 1646",
+      "reference": "KUHPerdata Pasal 1646",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1646",
+      "quotes": [
+        {
+          "sourceFile": "kuh-perdata.md",
+          "quote": "Perseroan bubar: 1. karena waktu yang ditetapkan dalam perjanjian telah habis; 2. karena musnahnya barang yang dipergunakan untuk tujuan perseroan atau karena tercapainya tujuan itu; 3. karena kehendak beberapa peserta atau salah seorang peserta 4. karena salah seorang dari peserta meninggal dunia, di tempat di bawah pengampuan atau bangkrut atau dinyatakan sebagai orang yang tidak mampu."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so2-bubar-dini",

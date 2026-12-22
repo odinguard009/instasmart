@@ -84,11 +84,22 @@
     "explanation": "Sila ketiga: Persatuan Indonesia. Urutannya: (1) Ketuhanan Yang Maha Esa, (2) Kemanusiaan yang adil dan beradab, (3) Persatuan Indonesia, (4) Kerakyatan..., (5) Keadilan sosial...",
     "source": {
       "title": "Pancasila (naskah pedoman umum)",
-      "reference": "Urutan sila Pancasila"
+      "reference": "Pembukaan UUD 1945 alinea keempat"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Pembukaan UUD 1945 alinea keempat",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pembukaan.md",
+          "quote": "berdasarkan kepada Ketuhanan Yang Maha Esa, Kemanusiaan Yang Adil dan Beradab, Persatuan Indonesia dan Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam Permusyawaratan/Perwakilan, serta dengan mewujudkan suatu Keadilan sosial bagi seluruh rakyat Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "twk-bhinneka-motto",

@@ -77,3 +77,15 @@
 ## UU 10/1998 Pasal 8 UU Perbankan
 
 > (1) Dalam memberikan kredit atau pembiayaan berdasarkan Prinsip Syariah, Bank Umum wajib mempunyai keyakinan berdasarkan analisis yang mendalam atas iktikad dan kemampuan serta kesanggupan Nasabah Debitur untuk melunasi utangnya atau mengembalikan pembiayaan dimaksud sesuai dengan yang diperjanjikan.
+
+## UU 4/2026 Pasal I angka 54 (Pasal 1 angka 2 UU Perbankan)
+
+> Dikutip dari spplaw.id (pihak ketiga, teks hasil ekstraksi), diambil 22 Desember 2026: https://spplaw.id/korpus/pasal/UU-04-2026/pasal_~i_angka_54
+
+> Bank adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kepada masyarakat dalam bentuk kredit atau pembiayaan dan dapat melakukan kegiatan usaha layanan jasa keuangan lainnya dalam rangka meningkatkan taraf hidup rakyat.
+
+## UU 4/2026 Pasal I angka 58 (Pasal 1 angka 7 UU Perbankan Syariah)
+
+> https://spplaw.id/korpus/pasal/UU-04-2026/pasal_~i_angka_58
+
+> Bank Syariah adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan investasi dan menyalurkan kepada masyarakat dalam bentuk pembiayaan dan dapat melakukan kegiatan usaha layanan jasa keuangan lainnya berdasarkan Prinsip Syariah.

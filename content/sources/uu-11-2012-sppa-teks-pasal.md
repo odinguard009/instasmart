@@ -214,3 +214,79 @@
 ## UU 11/2012 Pasal 52 ayat (6)
 
 > (6) Dalam hal Diversi tidak berhasil dilaksanakan, perkara dilanjutkan ke tahap persidangan.
+
+## UU 11/2012 Pasal 21
+
+> Pasal 21 (1) Dalam hal Anak belum berumur 12 (dua belas) tahun melakukan atau diduga melakukan tindak pidana, Penyidik, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional mengambil keputusan untuk: a. menyerahkannya kembali kepada orang tua/Wali; atau b. mengikutsertakannya dalam program pendidikan, pembinaan, dan pembimbingan di instansi pemerintah atau LPKS di instansi yang menangani bidang kesejahteraan sosial , baik di tingkat pusat maupun daerah , paling lama 6 (enam) bulan. (2) Keputusan sebagaimana dimaksud pada ayat (1) diserahkan ke pengadilan untuk ditetapkan dalam waktu
+
+## UU 11/2012 Pasal 43
+
+> Pasal 43 (1) Pemeriksaan di sidang pengadilan terhadap perkara Anak dilakukan oleh Hakim yang ditetapkan berdasarkan Keputusan Ketua Mah kamah Agung atau pejabat lain yang ditunjuk oleh Ketua Mahkamah Agung atas usul ketua pengadilan negeri yang bersangkutan melalui ketua pengadilan tinggi. (2) Syarat untuk dapat ditetapkan sebagai Hakim sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpen galaman sebagai hakim dalam lingkungan peradilan umum; b. mempunyai minat, perhatian, dedikasi,
+
+## UU 11/2012 Pasal 41
+
+> (2) Syarat untuk dapat ditetapkan sebagai Penuntut Umum sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpengalaman sebagai penuntut umum; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradilan Anak. (3) Dalam hal belum terdapat Penuntut Umum yang memenuhi persyaratan sebagaimana dimaksud pada ayat (2), tugas penuntutan dilaksanakan oleh penuntut umum yang melakukan tugas penuntutan bagi tindak pidana yang dilakukan oleh orang dewasa.
+
+## UU 11/2012 Pasal 90
+
+> Pasal 90 (1) Selain hak yang telah diatur dalam ketentu an peraturan perundang -undangan sebagaimana dimaksud dalam Pasal 89, Anak Korban dan Anak Saksi berhak atas: a. upaya rehabilitasi medis dan rehabilitasi sosial, baik di dalam lembaga maupun di luar lembaga; b. jaminan keselamatan, baik fisik, mental, maupun sosial; dan c. kemudahan dalam mendapatkan informasi mengenai perkembangan perkara. (2) Ketentuan le bih lanjut mengenai pelaksanaan hak Anak Korban dan Anak Saksi sebagaimana
+
+## UU 11/2012 Pasal 69
+
+> (2) Anak yang belum berusia 14 (empat belas) tahun hanya dapat dikenai tindakan.
+
+## UU 11/2012 Pasal 1
+
+> 6. Keadilan Restoratif adalah penyelesaian perkara tindak pidana dengan melibatkan pelaku, korban, keluarga pelaku/korban, dan pihak lain yang terkait untuk bersama-sama mencari penyelesaian yang adil dengan menekankan pemulihan kembali pada keadaan semula, dan bukan pembalasan. 7. Diversi adalah pengalihan penyelesaian perkara Anak dari proses peradilan pidana ke proses di luar peradilan pidana. 8. Penyidik adalah penyidik Anak. 9. Penuntut
+
+## UU 11/2012 Pasal 44
+
+> Pasal 44 (1) Hakim memeriksa dan memutus perkara Anak dalam tingkat pertama dengan hakim tunggal. (2) Ketua pengadilan negeri dapat menetapkan pemeriksaan perkara Anak dengan hakim majelis dalam hal tindak pidana yang diancam dengan pidana penjara 7 (tujuh) tahun atau lebih atau sulit pembuktiannya. (3) Dalam setiap persidangan Hakim dibantu oleh seorang panitera atau panitera pengganti. Paragraf
+
+## UU 11/2012 Pasal 2
+
+> Pasal 2 Sistem Peradilan Pidana Anak dilaksanakan berdasarkan asas: a. pelindungan; b. keadilan; c. nondiskriminasi; d. kepentingan terbaik bagi Anak; e. penghargaan terhadap pendapat Anak; f. kelangsungan hidup dan tumbuh kembang Anak; g. pembinaan dan pembimbingan Anak; h. proporsional; i. perampasan kemerdekaan dan pemidanaan sebagai upaya terakhir; dan j. penghindaran pembalasan.
+
+## UU 11/2012 Pasal 71
+
+> (2) Pidana tambahan terdiri atas: a. perampasan keuntungan yang diperoleh dari tindak pidana; atau b. pemenuhan kewajiban adat. (3) Apabila dalam hukum materiil diancam pidana kumulatif berupa penjara dan denda, pidana denda diganti dengan pelatihan kerja. (4) Pidana yang dijatuhkan kepada Anak
+
+## UU 11/2012 Pasal 9
+
+> Pasal 9 (1) Penyidik, Penuntut Umum, dan Hakim dalam melakukan Diversi harus mempertimbangkan: a. kategori tindak pidana; b. umur Anak; c. hasil penelitian kemasyarakatan dari Bapas; dan d. dukungan lingkungan keluarga dan masyarakat. (2) Kesepakatan . . . - 9 - (2) Kesepakatan Diversi harus
+
+## UU 11/2012 Pasal 65
+
+> Pasal 65 Pembimbing Kemasyarakatan bertugas: a. membuat laporan penelitian kemasyarakatan untu k kepentingan Diversi , me lakukan pendampingan, pembimbingan, dan pengawasan terhadap Anak selama proses Diversi dan pelaksanaan kesepakatan, termasuk melaporkan nya kepada pengadilan apabila Diversi tidak dilaksanakan; b. membuat laporan penelitian kemasyar akatan untuk kepentingan penyidikan, penuntutan, dan persidangan dalam perkara Anak , baik di dalam maupun di luar sidang, termasuk di dalam
+
+## UU 11/2012 Pasal 81
+
+> (2) Pidana penjara yang dapat dijatuhkan kepa da Anak paling lama 1/2 (satu per dua) dari maksimum ancaman pidana penjara bagi orang dewasa. (3) Pembinaan di LPKA dilaksanakan sampai Anak berumur 18 (delapan belas) tahun. (4) Anak yan g telah menjalani 1/2 (satu per dua) dari lamanya pembinaan di
+
+## UU 11/2012 Pasal 3
+
+> Pasal 3 Setiap Anak dalam proses peradilan pidana berhak: a. diperlakukan secara manusiawi dengan memperhatikan kebutuhan sesuai dengan umurnya; b. dipisahkan . . . - 6 - b. dipisahkan dari orang dewasa; c. memperoleh bantuan hukum dan bantuan lain secara efektif; d. melakukan kegiatan rekreasional; e. bebas dari penyiksaan, penghukuman atau perlakuan lain yang kejam, tidak manusiawi, serta merendahkan derajat dan martabatnya; f. tidak dijatuhi pidana mati atau pidana seumur hidup; g. tidak ditangkap, ditahan, atau dipenjara , kecuali sebagai upaya terakhir dan dalam waktu yang paling singkat; h. memperoleh keadilan di muka pengadilan Anak yang objektif, tidak memihak, dan dalam sidang yang tertutup untuk umum; i. tidak dipublikasikan identitasnya; j. memperoleh
+
+## UU 11/2012 Pasal 64
+
+> Pasal 64 (1) Penelitian kemasyarakatan, pendampingan, pembimbingan, dan pengawasan terhadap Anak dilakukan oleh Pembimbing Kemasyarakatan. (2) Syarat untuk dapat diangkat sebagai Pembimbing Kemasyarakatan sebagai berikut: a. berijazah paling rendah diploma tiga (D-3) bidang ilmu sosial atau yang
+
+## UU 11/2012 Pasal 13
+
+> Pasal 13 Proses peradilan pidana Anak dilanjutkan dalam hal: a. proses Diversi tidak menghasilkan kesepakatan; atau b. kesepakatan Diversi tidak dilaksanakan. Pasal 14 . . . - 11 -
+
+## UU 11/2012 Pasal 79
+
+> (3) Minimum khusus pidana penjara tidak berlaku terhadap Anak. (4) Ketentuan mengenai pidana penjara dalam KUHP berlaku
+
+## UU 11/2012 Pasal 4
+
+> Pasal 4 (1) Anak yang sedang menjalani masa pidana berhak: a. mendapat pengurangan masa pidana; b. memperoleh asimilasi; c. memperoleh cuti mengunjungi keluarga; d. memperoleh pembebasan bersyarat; e. memperoleh cuti menjelang bebas; f. memperoleh cuti bersyarat; dan g. memperoleh hak lain sesuai den gan ketentuan peraturan perundang-undangan. (2) Hak . . . - 7 - (2) Hak sebagaimana dimaksud pada ayat (1) diberikan kepada Anak yang memenuhi persyaratan sebagaimana diatur dalam ketentuan
+
+## UU 11/2012 Pasal 85
+
+> Pasal 85 (1) Anak yang dijatuhi pidana penjara ditempatkan di LPKA. (2) Anak sebagaimana dimaksud pada ayat (1) berhak memperoleh pembinaan, pembimbingan, pengawasan, pendampingan, pendidikan dan pelatihan, serta hak lain sesuai dengan ketentuan peraturan peru ndang- undangan. (3) LPKA wajib menyelenggarakan pendidikan, pelatihan keterampilan, pembinaan , dan pemenuhan hak lain sesuai dengan ketentuan peraturan perundang - undangan. (4) Pembimbing Kemasyarakatan melakukan penelitian
+
+## UU 11/2012 Pasal 7
+
+> Pasal 7 (1) Pada tingkat penyidikan, penuntutan, dan pemeriksaan perkara Anak di pengadilan negeri wajib diupayakan Diversi. (2) Diversi sebagaimana dimaksud pada ayat (1) dilaksanakan dalam hal

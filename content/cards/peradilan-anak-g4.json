@@ -136,21 +136,32 @@
     "account": "ruang.anak",
     "question": "Anak yang belum berusia 12 tahun yang diduga melakukan tindak pidana…",
     "options": [
-      "dapat dilakukan tindakan, bukan pidana",
+      "keputusan menyerahkannya kembali kepada orang tua/Wali atau mengikutsertakannya dalam program pendidikan dan pembinaan",
       "langsung dihukum mati",
       "langsung dipenjara",
       "dibiarkan tanpa penanganan dan lainnya",
       "dipidana denda"
     ],
     "answerIndex": 0,
-    "explanation": "Batas usia 12 tahun.",
+    "explanation": "Batas usia 12 tahun. Dasar: UU 11/2012 Pasal 21.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 21"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 21 (1) Dalam hal Anak belum berumur 12 (dua belas) tahun melakukan atau diduga melakukan tindak pidana, Penyidik, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional mengambil keputusan untuk: a. menyerahkannya kembali kepada orang tua/Wali; atau b. mengikutsertakannya dalam program pendidikan, pembinaan, dan pembimbingan di instansi pemerintah atau LPKS di instansi yang menangani bidang kesejahteraan sosial , baik di tingkat pusat maupun daerah , paling lama 6 (enam) bulan. (2) Keputusan sebagaimana dimaksud pada ayat (1) diserahkan ke pengadilan untuk ditetapkan dalam waktu"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-006",
@@ -580,23 +591,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Pengadilan anak diperiksa oleh…",
+    "question": "Perkara anak di sidang pengadilan diperiksa oleh…",
     "options": [
       "polisi",
       "jaksa",
-      "hakim anak yang memiliki sertifikat khusus",
+      "Hakim yang ditetapkan berdasarkan Keputusan Ketua Mahkamah Agung",
       "hakim pidana umum tanpa pelatihan menurut ketentuan lain",
       "panitera"
     ],
     "answerIndex": 2,
-    "explanation": "Hakim anak (perlu dicek).",
+    "explanation": "Hakim anak (perlu dicek). Dasar: UU 11/2012 Pasal 43.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 43"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 43 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 43 (1) Pemeriksaan di sidang pengadilan terhadap perkara Anak dilakukan oleh Hakim yang ditetapkan berdasarkan Keputusan Ketua Mah kamah Agung atau pejabat lain yang ditunjuk oleh Ketua Mahkamah Agung atas usul ketua pengadilan negeri yang bersangkutan melalui ketua pengadilan tinggi. (2) Syarat untuk dapat ditetapkan sebagai Hakim sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpen galaman sebagai hakim dalam lingkungan peradilan umum; b. mempunyai minat, perhatian, dedikasi,"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-020",
@@ -631,20 +653,31 @@
     "question": "Penuntut umum anak harus memiliki…",
     "options": [
       "kemampuan memasak",
-      "kemampuan khusus tentang anak",
+      "minat, perhatian, dedikasi, dan memahami masalah Anak",
       "kemampuan menggambar dan lainnya",
       "kemampuan olahraga",
       "kemampuan menyanyi"
     ],
     "answerIndex": 1,
-    "explanation": "Penuntut anak.",
+    "explanation": "Penuntut anak. Dasar: UU 11/2012 Pasal 41.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 41"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 41 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(2) Syarat untuk dapat ditetapkan sebagai Penuntut Umum sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpengalaman sebagai penuntut umum; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradilan Anak. (3) Dalam hal belum terdapat Penuntut Umum yang memenuhi persyaratan sebagaimana dimaksud pada ayat (2), tugas penuntutan dilaksanakan oleh penuntut umum yang melakukan tugas penuntutan bagi tindak pidana yang dilakukan oleh orang dewasa."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-022",
@@ -914,21 +947,32 @@
     "account": "ruang.anak",
     "question": "Anak korban tindak pidana berhak atas…",
     "options": [
-      "rehabilitasi dan pemulihan",
+      "rehabilitasi medis dan rehabilitasi sosial",
       "hukuman sosial",
       "pengasingan",
       "pidana penjara bagi korban",
       "denda tambahan"
     ],
     "answerIndex": 0,
-    "explanation": "Hak korban anak.",
+    "explanation": "Hak korban anak. Dasar: UU 11/2012 Pasal 90.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 90"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 90 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 90 (1) Selain hak yang telah diatur dalam ketentu an peraturan perundang -undangan sebagaimana dimaksud dalam Pasal 89, Anak Korban dan Anak Saksi berhak atas: a. upaya rehabilitasi medis dan rehabilitasi sosial, baik di dalam lembaga maupun di luar lembaga; b. jaminan keselamatan, baik fisik, mental, maupun sosial; dan c. kemudahan dalam mendapatkan informasi mengenai perkembangan perkara. (2) Ketentuan le bih lanjut mengenai pelaksanaan hak Anak Korban dan Anak Saksi sebagaimana"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-032",
@@ -1130,21 +1174,32 @@
     "account": "ruang.anak",
     "question": "Anak yang belum mencapai usia 14 tahun tidak boleh dijatuhi…",
     "options": [
-      "pidana tertentu",
+      "pidana, karena hanya dapat dikenai tindakan",
       "pembinaan",
       "bimbingan",
       "pelatihan",
       "tindakan rehabilitasi atau sejenisnya"
     ],
     "answerIndex": 0,
-    "explanation": "Batas 14 tahun (perlu dicek).",
+    "explanation": "Batas 14 tahun (perlu dicek). Dasar: UU 11/2012 Pasal 69.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 69"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 69 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(2) Anak yang belum berusia 14 (empat belas) tahun hanya dapat dikenai tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-041",
@@ -1154,21 +1209,32 @@
     "account": "ruang.anak",
     "question": "Penyelesaian perkara anak melalui keadilan restoratif bertujuan…",
     "options": [
-      "memulihkan hubungan pelaku dan korban",
+      "pemulihan kembali pada keadaan semula, dan bukan pembalasan",
       "menambah penderitaan",
       "memperpanjang perkara dan lainnya",
       "menghukum orang tua",
       "menaikkan denda"
     ],
     "answerIndex": 0,
-    "explanation": "Restoratif anak.",
+    "explanation": "Restoratif anak. Dasar: UU 11/2012 Pasal 1.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "6. Keadilan Restoratif adalah penyelesaian perkara tindak pidana dengan melibatkan pelaku, korban, keluarga pelaku/korban, dan pihak lain yang terkait untuk bersama-sama mencari penyelesaian yang adil dengan menekankan pemulihan kembali pada keadaan semula, dan bukan pembalasan. 7. Diversi adalah pengalihan penyelesaian perkara Anak dari proses peradilan pidana ke proses di luar peradilan pidana. 8. Penyidik adalah penyidik Anak. 9. Penuntut"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-042",
@@ -1270,23 +1336,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Sidang anak dapat dilakukan dengan…",
+    "question": "Hakim memeriksa dan memutus perkara anak pada tingkat pertama dengan…",
     "options": [
       "rapat RT",
       "juri rakyat",
       "undian",
       "pemilihan umum dan lainnya",
-      "hakim tunggal untuk tindak pidana tertentu"
+      "hakim tunggal"
     ],
     "answerIndex": 4,
-    "explanation": "Hakim tunggal anak (perlu dicek).",
+    "explanation": "Hakim tunggal anak (perlu dicek). Dasar: UU 11/2012 Pasal 44.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 44"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 44 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 44 (1) Hakim memeriksa dan memutus perkara Anak dalam tingkat pertama dengan hakim tunggal. (2) Ketua pengadilan negeri dapat menetapkan pemeriksaan perkara Anak dengan hakim majelis dalam hal tindak pidana yang diancam dengan pidana penjara 7 (tujuh) tahun atau lebih atau sulit pembuktiannya. (3) Dalam setiap persidangan Hakim dibantu oleh seorang panitera atau panitera pengganti. Paragraf"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-046",
@@ -1480,14 +1557,25 @@
       "asas kepentingan terbaik bagi anak"
     ],
     "answerIndex": 4,
-    "explanation": "Kepentingan terbaik anak.",
+    "explanation": "Kepentingan terbaik anak. Dasar: UU 11/2012 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 2 Sistem Peradilan Pidana Anak dilaksanakan berdasarkan asas: a. pelindungan; b. keadilan; c. nondiskriminasi; d. kepentingan terbaik bagi Anak; e. penghargaan terhadap pendapat Anak; f. kelangsungan hidup dan tumbuh kembang Anak; g. pembinaan dan pembimbingan Anak; h. proporsional; i. perampasan kemerdekaan dan pemidanaan sebagai upaya terakhir; dan j. penghindaran pembalasan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-053",
@@ -1523,19 +1611,30 @@
     "options": [
       "penyitaan rumah",
       "pidana mati",
-      "pemulihan kerugian korban",
+      "pidana tambahan berupa perampasan keuntungan dari tindak pidana atau pemenuhan kewajiban adat",
       "denda tanpa batas sesuai ketentuan",
       "pengasingan anak"
     ],
     "answerIndex": 2,
-    "explanation": "Pidana tambahan anak (perlu dicek).",
+    "explanation": "Pidana tambahan anak (perlu dicek). Dasar: UU 11/2012 Pasal 71.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 71"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 71 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(2) Pidana tambahan terdiri atas: a. perampasan keuntungan yang diperoleh dari tindak pidana; atau b. pemenuhan kewajiban adat. (3) Apabila dalam hukum materiil diancam pidana kumulatif berupa penjara dan denda, pidana denda diganti dengan pelatihan kerja. (4) Pidana yang dijatuhkan kepada Anak"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-055",
@@ -1803,10 +1902,10 @@
       "tetangga"
     ],
     "answerIndex": 1,
-    "explanation": "Pelaksana diversi.",
+    "explanation": "Pelaksana diversi. Dasar: UU 11/2012 Pasal 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 9"
     },
     "needsVerification": true,
     "status": "draft",

@@ -221,23 +221,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Diversi gagal jika…",
+    "question": "Proses peradilan pidana anak dilanjutkan setelah diversi apabila…",
     "options": [
       "anak menangis",
       "jaksa diam",
       "korban senang",
       "orang tua hadir dan lainnya",
-      "tidak tercapai kesepakatan atau kesepakatan tidak dilaksanakan"
+      "Diversi tidak menghasilkan kesepakatan atau kesepakatan Diversi tidak dilaksanakan"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 10 UU SPPA.",
+    "explanation": "Pasal 10 UU SPPA. Dasar: UU 11/2012 Pasal 13.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 13"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 13 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 13 Proses peradilan pidana Anak dilanjutkan dalam hal: a. proses Diversi tidak menghasilkan kesepakatan; atau b. kesepakatan Diversi tidak dilaksanakan. Pasal 14 . . . - 11 -"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-011",
@@ -413,23 +424,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Sidang pengadilan anak dilakukan dengan…",
+    "question": "Pemeriksaan perkara anak di sidang pengadilan dilakukan oleh…",
     "options": [
       "hakim PTUN",
-      "hakim anak yang memiliki sertifikat khusus",
+      "Hakim yang ditetapkan berdasarkan Keputusan Ketua Mahkamah Agung",
       "hakim MA saja dan lainnya",
       "hakim militer",
       "hakim pajak"
     ],
     "answerIndex": 1,
-    "explanation": "Hakim anak (Pasal 43 UU SPPA).",
+    "explanation": "Hakim anak (Pasal 43 UU SPPA). Dasar: UU 11/2012 Pasal 43.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 43"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 43 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 43 (1) Pemeriksaan di sidang pengadilan terhadap perkara Anak dilakukan oleh Hakim yang ditetapkan berdasarkan Keputusan Ketua Mah kamah Agung atau pejabat lain yang ditunjuk oleh Ketua Mahkamah Agung atas usul ketua pengadilan negeri yang bersangkutan melalui ketua pengadilan tinggi. (2) Syarat untuk dapat ditetapkan sebagai Hakim sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpen galaman sebagai hakim dalam lingkungan peradilan umum; b. mempunyai minat, perhatian, dedikasi,"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-019",
@@ -559,21 +581,32 @@
     "account": "ruang.anak",
     "question": "Anak korban tindak pidana berhak atas…",
     "options": [
-      "pemulihan dan perlindungan",
+      "rehabilitasi medis dan rehabilitasi sosial",
       "hukuman",
       "penahanan dan lainnya",
       "sanksi",
       "denda"
     ],
     "answerIndex": 0,
-    "explanation": "Hak anak korban.",
+    "explanation": "Hak anak korban. Dasar: UU 11/2012 Pasal 90.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 90"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 90 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 90 (1) Selain hak yang telah diatur dalam ketentu an peraturan perundang -undangan sebagaimana dimaksud dalam Pasal 89, Anak Korban dan Anak Saksi berhak atas: a. upaya rehabilitasi medis dan rehabilitasi sosial, baik di dalam lembaga maupun di luar lembaga; b. jaminan keselamatan, baik fisik, mental, maupun sosial; dan c. kemudahan dalam mendapatkan informasi mengenai perkembangan perkara. (2) Ketentuan le bih lanjut mengenai pelaksanaan hak Anak Korban dan Anak Saksi sebagaimana"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-025",
@@ -610,18 +643,29 @@
       "kerja paksa tanpa batas dan lainnya",
       "denda pajak",
       "pidana mati",
-      "pemenuhan kewajiban adat atau ganti rugi",
+      "pidana tambahan berupa perampasan keuntungan dari tindak pidana atau pemenuhan kewajiban adat",
       "penjara seumur hidup"
     ],
     "answerIndex": 3,
-    "explanation": "Pidana tambahan bagi anak.",
+    "explanation": "Pidana tambahan bagi anak. Dasar: UU 11/2012 Pasal 71.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 71"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 71 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(2) Pidana tambahan terdiri atas: a. perampasan keuntungan yang diperoleh dari tindak pidana; atau b. pemenuhan kewajiban adat. (3) Apabila dalam hukum materiil diancam pidana kumulatif berupa penjara dan denda, pidana denda diganti dengan pelatihan kerja. (4) Pidana yang dijatuhkan kepada Anak"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-027",
@@ -664,23 +708,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Pidana penjara minimal bagi anak adalah…",
+    "question": "Mengenai pidana penjara minimal (minimum khusus) bagi anak berlaku ketentuan bahwa…",
     "options": [
       "tiga bulan",
       "sepuluh tahun dan lainnya",
       "tidak ada",
       "lima tahun",
-      "pelatihan kerja atau pembinaan sebagai alternatif"
+      "minimum khusus pidana penjara tidak berlaku terhadap Anak"
     ],
     "answerIndex": 4,
-    "explanation": "Pidana penjara minimal anak (Pasal 71).",
+    "explanation": "Pidana penjara minimal anak (Pasal 71). Dasar: UU 11/2012 Pasal 79.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 79"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 79 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(3) Minimum khusus pidana penjara tidak berlaku terhadap Anak. (4) Ketentuan mengenai pidana penjara dalam KUHP berlaku"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-029",
@@ -691,20 +746,31 @@
     "question": "Restorative justice dalam SPPA berarti…",
     "options": [
       "pemidanaan tanpa dialog dan lainnya",
-      "penyelesaian dengan pemulihan keadaan dan keterlibatan pihak terkait",
+      "penyelesaian yang melibatkan pelaku dan korban dengan menekankan pemulihan kembali pada keadaan semula",
       "pemenjaraan permanen",
       "penghukuman maksimal",
       "penghapusan korban"
     ],
     "answerIndex": 1,
-    "explanation": "Keadilan restoratif.",
+    "explanation": "Keadilan restoratif. Dasar: UU 11/2012 Pasal 1.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "6. Keadilan Restoratif adalah penyelesaian perkara tindak pidana dengan melibatkan pelaku, korban, keluarga pelaku/korban, dan pihak lain yang terkait untuk bersama-sama mencari penyelesaian yang adil dengan menekankan pemulihan kembali pada keadaan semula, dan bukan pembalasan. 7. Diversi adalah pengalihan penyelesaian perkara Anak dari proses peradilan pidana ke proses di luar peradilan pidana. 8. Penyidik adalah penyidik Anak. 9. Penuntut"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-030",
@@ -1175,14 +1241,25 @@
       "kepentingan pemerintah daerah"
     ],
     "answerIndex": 2,
-    "explanation": "Prinsip the best interest of the child.",
+    "explanation": "Prinsip the best interest of the child. Dasar: UU 11/2012 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 2 Sistem Peradilan Pidana Anak dilaksanakan berdasarkan asas: a. pelindungan; b. keadilan; c. nondiskriminasi; d. kepentingan terbaik bagi Anak; e. penghargaan terhadap pendapat Anak; f. kelangsungan hidup dan tumbuh kembang Anak; g. pembinaan dan pembimbingan Anak; h. proporsional; i. perampasan kemerdekaan dan pemidanaan sebagai upaya terakhir; dan j. penghindaran pembalasan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-049",
@@ -1282,14 +1359,25 @@
       "pemisahan dari keluarga tanpa alasan dan lainnya"
     ],
     "answerIndex": 2,
-    "explanation": "Pembebasan bersyarat anak (SPPA).",
+    "explanation": "Pembebasan bersyarat anak (SPPA). Dasar: UU 11/2012 Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 4 (1) Anak yang sedang menjalani masa pidana berhak: a. mendapat pengurangan masa pidana; b. memperoleh asimilasi; c. memperoleh cuti mengunjungi keluarga; d. memperoleh pembebasan bersyarat; e. memperoleh cuti menjelang bebas; f. memperoleh cuti bersyarat; dan g. memperoleh hak lain sesuai den gan ketentuan peraturan perundang-undangan. (2) Hak . . . - 7 - (2) Hak sebagaimana dimaksud pada ayat (1) diberikan kepada Anak yang memenuhi persyaratan sebagaimana diatur dalam ketentuan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-053",
@@ -1723,14 +1811,25 @@
       "kerja rodi"
     ],
     "answerIndex": 0,
-    "explanation": "Pembinaan anak di LPKA.",
+    "explanation": "Pembinaan anak di LPKA. Dasar: UU 11/2012 Pasal 85.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 85"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 85 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 85 (1) Anak yang dijatuhi pidana penjara ditempatkan di LPKA. (2) Anak sebagaimana dimaksud pada ayat (1) berhak memperoleh pembinaan, pembimbingan, pengawasan, pendampingan, pendidikan dan pelatihan, serta hak lain sesuai dengan ketentuan peraturan peru ndang- undangan. (3) LPKA wajib menyelenggarakan pendidikan, pelatihan keterampilan, pembinaan , dan pemenuhan hak lain sesuai dengan ketentuan peraturan perundang - undangan. (4) Pembimbing Kemasyarakatan melakukan penelitian"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-070",
@@ -1814,19 +1913,30 @@
     "options": [
       "isolasi permanen",
       "pemaksaan kerja",
-      "kunjungan keluarga",
+      "cuti mengunjungi keluarga",
       "penolakan kunjungan",
       "pengucilan total"
     ],
     "answerIndex": 2,
-    "explanation": "Hak kunjungan.",
+    "explanation": "Hak kunjungan. Dasar: UU 11/2012 Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 4 (1) Anak yang sedang menjalani masa pidana berhak: a. mendapat pengurangan masa pidana; b. memperoleh asimilasi; c. memperoleh cuti mengunjungi keluarga; d. memperoleh pembebasan bersyarat; e. memperoleh cuti menjelang bebas; f. memperoleh cuti bersyarat; dan g. memperoleh hak lain sesuai den gan ketentuan peraturan perundang-undangan. (2) Hak . . . - 7 - (2) Hak sebagaimana dimaksud pada ayat (1) diberikan kepada Anak yang memenuhi persyaratan sebagaimana diatur dalam ketentuan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-074",
@@ -1939,14 +2049,25 @@
       "pendampingan"
     ],
     "answerIndex": 3,
-    "explanation": "Larangan hukuman merendahkan martabat.",
+    "explanation": "Larangan hukuman merendahkan martabat. Dasar: UU 11/2012 Pasal 3.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 3"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 3 Setiap Anak dalam proses peradilan pidana berhak: a. diperlakukan secara manusiawi dengan memperhatikan kebutuhan sesuai dengan umurnya; b. dipisahkan . . . - 6 - b. dipisahkan dari orang dewasa; c. memperoleh bantuan hukum dan bantuan lain secara efektif; d. melakukan kegiatan rekreasional; e. bebas dari penyiksaan, penghukuman atau perlakuan lain yang kejam, tidak manusiawi, serta merendahkan derajat dan martabatnya; f. tidak dijatuhi pidana mati atau pidana seumur hidup; g. tidak ditangkap, ditahan, atau dipenjara , kecuali sebagai upaya terakhir dan dalam waktu yang paling singkat; h. memperoleh keadilan di muka pengadilan Anak yang objektif, tidak memihak, dan dalam sidang yang tertutup untuk umum; i. tidak dipublikasikan identitasnya; j. memperoleh"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-079",

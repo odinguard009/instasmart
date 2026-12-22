@@ -5,19 +5,19 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "perseroan",
     "account": "pasal.dagang",
-    "question": "Perseroan terbatas wajib memiliki sekurang-kurangnya…",
+    "question": "Selain Perseroan yang memenuhi kriteria usaha mikro dan kecil (atau pengecualian lain), PT didirikan oleh sekurang-kurangnya…",
     "options": [
       "satu pemegang saham",
       "sepuluh pemegang saham",
       "lima pemegang saham",
-      "dua pemegang saham (sesuai UU 40/2007 dan perubahannya)",
+      "2 (dua) orang atau lebih",
       "tiga pemegang saham"
     ],
     "answerIndex": 3,
-    "explanation": "Jumlah pemegang saham PT.",
+    "explanation": "Jumlah pemegang saham PT. Dasar: UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (1) dan Pasal 153A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (1) dan Pasal 153A ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -38,10 +38,10 @@
       "telepon tanpa identitas"
     ],
     "answerIndex": 3,
-    "explanation": "Kuasa dalam RUPS.",
+    "explanation": "Kuasa dalam RUPS. Dasar: UU 40/2007 Pasal 85 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 85 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -62,10 +62,10 @@
       "menentukan pajak"
     ],
     "answerIndex": 1,
-    "explanation": "Kuorum RUPS.",
+    "explanation": "Kuorum RUPS. Dasar: UU 40/2007 Pasal 86 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 86 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -86,14 +86,25 @@
       "tidak memiliki hubungan dengan direksi atau pemegang saham tertentu"
     ],
     "answerIndex": 4,
-    "explanation": "Komisaris independen.",
+    "explanation": "Komisaris independen. Dasar: UU 40/2007 Pasal 120 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 120 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 120 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Komisaris independen sebagaimana dimaksud pada ayat (1) diangkat berdasarkan keputusan RUPS dari pihak yang tidak terafiliasi dengan pemegang saham utama, anggota Direksi dan/atau anggota Dewan Komisaris lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g3-005",
@@ -204,14 +215,25 @@
       "kantor pindah"
     ],
     "answerIndex": 2,
-    "explanation": "Pembubaran PT.",
+    "explanation": "Pembubaran PT. Dasar: UU 40/2007 Pasal 142 ayat (1) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 142 ayat (1) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 142 ayat (1) huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Pembubaran Perseroan terjadi: a. berdasarkan keputusan RUPS; b. karena jangka waktu berdirinya yang ditetapkan dalam anggaran dasar telah berakhir;"
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g3-009",

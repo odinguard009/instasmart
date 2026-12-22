@@ -29,23 +29,34 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "perseroan",
     "account": "pasal.dagang",
-    "question": "Modal dasar PT minimal dalam UU 40/2007 adalah…",
+    "question": "Besaran modal dasar PT setelah perubahan UU 40/2007 oleh UU Cipta Kerja…",
     "options": [
       "lima ratus juta rupiah sesuai ketentuan",
       "satu miliar",
       "sepuluh juta",
       "seratus rupiah",
-      "bukan lagi ditentukan minimal"
+      "ditentukan berdasarkan keputusan pendiri Perseroan"
     ],
     "answerIndex": 4,
-    "explanation": "Modal dasar PT (perlu dicek, sudah diubah).",
+    "explanation": "Modal dasar PT (perlu dicek, sudah diubah). Dasar: UU 40/2007 jo. UU 6/2023 Pasal 32 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 32 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 32 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Besaran modal dasar Perseroan sebagaimana dimaksud pada ayat (1) ditentukan berdasarkan keputusan pendiri Perseroan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-003",
@@ -156,14 +167,25 @@
       "menghitung pajak"
     ],
     "answerIndex": 0,
-    "explanation": "Tugas komisaris.",
+    "explanation": "Tugas komisaris. Dasar: UU 40/2007 Pasal 108 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 108 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 108 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Dewan Komisaris melakukan pengawasan atas kebijakan pengurusan, jalannya pengurusan pada umumnya, baik mengenai Perseroan maupun usaha Perseroan, dan memberi nasihat kepada Direksi."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-007",
@@ -180,10 +202,10 @@
       "tanggung jawab hanya sebatas saham yang dimiliki"
     ],
     "answerIndex": 4,
-    "explanation": "Tanggung jawab terbatas.",
+    "explanation": "Tanggung jawab terbatas. Dasar: UU 40/2007 Pasal 3 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 3 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -243,7 +265,7 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "perseroan",
     "account": "pasal.dagang",
-    "question": "Pendirian PT dilakukan dengan akta notaris dan disahkan oleh…",
+    "question": "Pendirian PT dilakukan dengan akta notaris, dan status badan hukum diperoleh setelah didaftarkan kepada…",
     "options": [
       "Menteri yang menangani hukum",
       "RT",
@@ -252,10 +274,10 @@
       "polisi"
     ],
     "answerIndex": 0,
-    "explanation": "Pengesahan PT (perlu dicek).",
+    "explanation": "Pengesahan PT (perlu dicek). Dasar: UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -346,10 +368,10 @@
       "satu perseroan dibagi dua"
     ],
     "answerIndex": 1,
-    "explanation": "Merger.",
+    "explanation": "Merger. Dasar: UU 40/2007 jo. UU 6/2023 Pasal 1 angka 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 9"
     },
     "needsVerification": true,
     "status": "draft",
@@ -475,10 +497,10 @@
       "dimiliki keluarga saja"
     ],
     "answerIndex": 1,
-    "explanation": "PT terbuka.",
+    "explanation": "PT terbuka. Dasar: UU 40/2007 jo. UU 6/2023 Pasal 1 angka 7.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 7"
     },
     "needsVerification": true,
     "status": "draft",
@@ -523,10 +545,10 @@
       "Cipta Kerja"
     ],
     "answerIndex": 4,
-    "explanation": "PT perorangan (perlu dicek).",
+    "explanation": "PT perorangan (perlu dicek). Dasar: UU 40/2007 jo. UU 6/2023 Pasal 153A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 153A ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1549,10 +1571,10 @@
       "memecat kepala desa menurut ketentuan lain"
     ],
     "answerIndex": 2,
-    "explanation": "Hak pemegang saham.",
+    "explanation": "Hak pemegang saham. Dasar: UU 40/2007 Pasal 85 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 85 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1573,14 +1595,25 @@
       "jumlah saham yang dimiliki"
     ],
     "answerIndex": 4,
-    "explanation": "Hak suara.",
+    "explanation": "Hak suara. Dasar: UU 40/2007 Pasal 85 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 85 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 85 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "(1) Pemegang saham, baik sendiri maupun diwakili berdasarkan surat kuasa berhak menghadiri RUPS dan menggunakan hak suaranya sesuai dengan jumlah saham yang dimilikinya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-061",
@@ -1597,10 +1630,10 @@
       "UU Desa"
     ],
     "answerIndex": 0,
-    "explanation": "Pembukuan PT.",
+    "explanation": "Pembukuan PT. Dasar: UU 40/2007 Pasal 100 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 100 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1691,10 +1724,10 @@
       "saham dibagi tanpa dasar"
     ],
     "answerIndex": 0,
-    "explanation": "Pemisahan.",
+    "explanation": "Pemisahan. Dasar: UU 40/2007 jo. UU 6/2023 Pasal 1 angka 12.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 12"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1715,10 +1748,10 @@
       "penutupan perseroan"
     ],
     "answerIndex": 0,
-    "explanation": "Akuisisi.",
+    "explanation": "Akuisisi. Dasar: UU 40/2007 jo. UU 6/2023 Pasal 1 angka 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 11"
     },
     "needsVerification": true,
     "status": "draft",

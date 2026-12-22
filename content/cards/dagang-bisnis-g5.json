@@ -108,14 +108,25 @@
       "mengawasi kebijakan dan pengurusan perseroan"
     ],
     "answerIndex": 4,
-    "explanation": "Tugas komisaris (perlu dicek).",
+    "explanation": "Tugas komisaris (perlu dicek). Dasar: UU 40/2007 Pasal 108 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (hukum dagang: UU 40/2007 tentang Perseroan Terbatas, UU 37/2004 tentang Kepailitan, KUHD)",
-      "reference": "UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 40/2007 Pasal 108 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 108 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Dewan Komisaris melakukan pengawasan atas kebijakan pengurusan, jalannya pengurusan pada umumnya, baik mengenai Perseroan maupun usaha Perseroan, dan memberi nasihat kepada Direksi."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g5-005",
@@ -147,19 +158,19 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "perseroan",
     "account": "pasal.dagang",
-    "question": "Perubahan anggaran dasar PT harus disetujui oleh…",
+    "question": "Perubahan anggaran dasar PT ditetapkan oleh…",
     "options": [
       "bank semata",
       "kepala desa semata",
       "penjual saham semata dalam ketentuan yang berlaku",
-      "RUPS dan disahkan pejabat yang berwenang",
+      "RUPS; perubahan tertentu harus mendapat persetujuan Menteri",
       "camat semata"
     ],
     "answerIndex": 3,
-    "explanation": "Perubahan anggaran dasar (perlu dicek).",
+    "explanation": "Perubahan anggaran dasar (perlu dicek). Dasar: UU 40/2007 Pasal 19 ayat (1) dan Pasal 21 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (hukum dagang: UU 40/2007 tentang Perseroan Terbatas, UU 37/2004 tentang Kepailitan, KUHD)",
-      "reference": "UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 40/2007 Pasal 19 ayat (1) dan Pasal 21 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -171,23 +182,34 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "perseroan",
     "account": "pasal.dagang",
-    "question": "Pendirian PT dilakukan dengan akta notaris dan…",
+    "question": "Pendirian PT dilakukan dengan akta notaris, dan status badan hukum diperoleh setelah…",
     "options": [
       "kwitansi pembelian",
       "undangan rapat",
       "nomor rekening",
       "surat keterangan RT dalam ketentuan yang berlaku",
-      "pengesahan menteri yang berwenang"
+      "didaftarkan kepada Menteri dan mendapatkan bukti pendaftaran"
     ],
     "answerIndex": 4,
-    "explanation": "Pendirian PT. Catatan: Pasal 7 UU 40/2007 diubah UU 6/2023; dasar status badan hukum perlu dicek.",
+    "explanation": "Pendirian PT. Catatan: Pasal 7 UU 40/2007 diubah UU 6/2023; dasar status badan hukum perlu dicek. Dasar: UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (hukum dagang: UU 40/2007 tentang Perseroan Terbatas, UU 37/2004 tentang Kepailitan, KUHD)",
-      "reference": "UU 40/2007 Pasal 7 ayat (1) dan (4)"
+      "reference": "UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Perseroan memperoleh status badan hukum setelah didaftarkan kepada Menteri dan mendapatkan bukti pendaftaran."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g5-008",

@@ -177,3 +177,47 @@
 ## UU 40/2007 Pasal 7 ayat (1) dan (4)
 
 > Perseroan didirikan oleh 2 (dua) orang atau lebih dengan akta notaris yang dibuat dalam bahasa Indonesia. Setiap pendiri Perseroan wajib mengambil bagian saham pada saat Perseroan didirikan. Ketentuan sebagaimana dimaksud pada ayat (2) tidak berlaku dalam rangka Peleburan. Perseroan memperoleh status badan hukum pada tanggal diterbitkannya Keputusan Menteri mengenai pengesahan badan hukum Perseroan.
+
+## UU 40/2007 Pasal 85 ayat (1)
+
+> (1) Pemegang saham, baik sendiri maupun diwakili berdasarkan surat kuasa berhak menghadiri RUPS dan menggunakan hak suaranya sesuai dengan jumlah saham yang dimilikinya.
+
+## UU 40/2007 Pasal 86 ayat (1)
+
+> RUPS dapat dilangsungkan jika dalam RUPS lebih dari 1/2 (satu perdua) bagian dari jumlah seluruh saham dengan hak suara hadir atau diwakili, kecuali Undang-Undang dan/atau anggaran dasar menentukan jumlah kuorum yang lebih besar.
+
+## UU 40/2007 Pasal 100 ayat (1)
+
+> Direksi Wajib: a. membuat daftar pemegang saham, daftar khusus, risalah RUPS, dan risalah rapat Direksi; b. membuat laporan tahunan sebagaimana dimaksud dalam Pasal 66 dan dokumen keuangan Perseroan
+
+## UU 40/2007 Pasal 19 ayat (1) dan Pasal 21 ayat (1)
+
+> Perubahan anggaran dasar tertentu harus mendapat persetujuan Menteri.
+
+## UU 40/2007 Pasal 97 ayat (2)
+
+> Pasal 97 (1) Direksi bertanggung jawab atas pengurusan Perseroan sebagaimana dimaksud dalam Pasal 92 ayat (1). (2) Pengurusan sebagaimana dimaksud pada ayat (1), wajib dilaksanakan setiap anggota Direksi dengan itikad baik dan penuh tanggung jawab.
+
+## UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (1) dan Pasal 153A ayat (1)
+
+> Perseroan yang memenuhi kriteria usaha mikro dan kecil dapat didirikan oleh 1 (satu) orang.
+
+## UU 40/2007 jo. UU 6/2023 Pasal 32 ayat (2)
+
+> Besaran modal dasar Perseroan sebagaimana dimaksud pada ayat (1) ditentukan berdasarkan keputusan pendiri Perseroan.
+
+## UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4)
+
+> Perseroan memperoleh status badan hukum setelah didaftarkan kepada Menteri dan mendapatkan bukti pendaftaran.
+
+## UU 40/2007 jo. UU 6/2023 Pasal 1 angka 7
+
+> Perseroan Terbuka adalah Perseroan Publik atau Perseroan yang melakukan penawaran umum saham, sesuai dengan ketentuan peraturan perundang-undangan di bidang pasar modal.
+
+## UU 40/2007 jo. UU 6/2023 Pasal 1 angka 12
+
+> Pemisahan adalah perbuatan hukum yang dilakukan oleh Perseroan untuk memisahkan usaha yang mengakibatkan seluruh aktiva dan pasiva Perseroan beralih karena hukum kepada 2 (dua) Perseroan atau lebih atau sebagian aktiva dan pasiva Perseroan beralih karena hukum kepada 1 (satu) Perseroan atau lebih.
+
+## UU 40/2007 jo. UU 6/2023 Pasal 1 angka 11
+
+> Pengambilalihan adalah perbuatan hukum yang dilakukan oleh badan hukum atau orang perseorangan untuk mengambil alih saham Perseroan yang mengakibatkan beralihnya pengendalian atas Perseroan tersebut.

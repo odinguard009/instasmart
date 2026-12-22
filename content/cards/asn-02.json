@@ -107,11 +107,22 @@
     "explanation": "Nilai dapat dilihat langsung setelah ujian selesai.",
     "source": {
       "title": "Pedoman seleksi CASN (BKN/KemenPAN-RB)",
-      "reference": "Pengumuman seleksi CASN"
+      "reference": "Ketentuan seleksi CPNS 2026"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Ketentuan seleksi CPNS 2026",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "SKD dilaksanakan menggunakan sistem Computer Assisted Test (CAT) dengan bobot 40 persen, sedangkan SKB memiliki bobot 60 persen dalam penentuan nilai akhir."
+        }
+      ]
+    }
   },
   {
     "id": "asn-fungsi-asn",

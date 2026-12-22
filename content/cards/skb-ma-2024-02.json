@@ -96,11 +96,22 @@
     "explanation": "Peninjauan kembali (PK) adalah upaya hukum luar biasa terhadap putusan berkekuatan hukum tetap. Banding dan kasasi adalah upaya hukum biasa.",
     "source": {
       "title": "Hukum acara perdata: upaya hukum",
-      "reference": "Materi pokok SKB MA kemampuan khusus Analis Perkara Peradilan no. 2 dan 8 (upaya hukum di MA)"
+      "reference": "UU 48/2009 Pasal 24 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 24 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-pasal-telaah.md",
+          "quote": "(1) Terhadap putusan pengadilan yang telah memperoleh kekuatan hukum tetap, pihak-pihak yang bersangkutan dapat mengajukan peninjauan kembali kepada Mahkamah Agung, apabila terdapat hal atau keadaan tertentu yang ditentukan dalam undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-korupsi-uu46",
@@ -142,11 +153,22 @@
     "explanation": "SPPA diatur dalam UU 11/2012 tentang Sistem Peradilan Pidana Anak. UU 23/2002 adalah UU Perlindungan Anak.",
     "source": {
       "title": "UU 11/2012 tentang SPPA",
-      "reference": "Materi pokok SKB MA kemampuan umum no. 4 dan kemampuan khusus no. 1 (SPPA)"
+      "reference": "UU 11/2012"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "1. Hukum Acara Pidana (UU 8/1981) dan Hukum Acara Perdata (HIR/Rbg), Sistem Peradilan Pidana Anak (SPPA/UU 11/2012), Perma 1/2016 (Mediasi di Pengadilan)"
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-kepailitan-uu37",

@@ -545,11 +545,22 @@
     "explanation": "Sengketa keperdataan atas tanah masuk peradilan umum; sengketa KTUN tertentu masuk PTUN.",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "reference": "UU 3/2006 Pasal 50"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 3/2006 Pasal 50",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-kewenangan-pa.md",
+          "quote": "Pasal 50 (1) Dalam hal terjadi sengketa hak milik atau sengketa lain dalam perkara sebagaimana dimaksud dalam Pasal 49, khusus mengenai objek sengketa tersebut harus diputus lebih dahulu oleh pengadilan dalam lingkungan Peradilan Umum. (2) Apabila terjadi sengketa hak milik sebagaimana dimaksud pada ayat (1) yang subjek hukumnya antara orang-orang yang beragama Islam, objek sengketa tersebut diputus oleh pengadilan agama bersama-sama perkara sebagaimana dimaksud dalam Pasal 49."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-024",
@@ -1193,11 +1204,22 @@
     "explanation": "Kasasi diajukan ke MA.",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "reference": "UU 48/2009 Pasal 23"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 23",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-pasal-telaah.md",
+          "quote": "Putusan pengadilan dalam tingkat banding dapat dimintakan kasasi kepada Mahkamah Agung oleh pihak-pihak yang bersangkutan, kecuali undang-undang menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-052",

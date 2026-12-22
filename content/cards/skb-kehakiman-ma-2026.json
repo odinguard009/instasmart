@@ -1474,11 +1474,22 @@
     "simpleExplanation": "Gugatan sederhana = \"perkara kecil, cara cepat\": nilainya maksimal 500 juta rupiah dan hakimnya cuma satu orang.",
     "source": {
       "title": "Perma No. 4 Tahun 2019 jo. Perma 2/2015",
-      "reference": "Pasal 1 angka 1 dan angka 3 (Perma 4/2019)"
+      "reference": "Perma 4/2019"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Perma 4/2019",
+      "quotes": [
+        {
+          "sourceFile": "perma-4-2019-gugatan-sederhana.md",
+          "quote": "1. Penyelesaian Gugatan Sederhana adalah tata cara pemeriksaan di persidangan terhadap gugatan perdata dengan nilai gugatan materiil paling banyak Rp500.000.000,00 (lima ratus juta rupiah) yang diselesaikan dengan tata cara dan pembuktiannya sederhana."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ecourt",

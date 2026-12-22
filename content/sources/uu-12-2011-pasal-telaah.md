@@ -10,3 +10,11 @@
 ## UU 12/2011 Pasal 87
 
 > Peraturan Perundang-undangan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan
+
+## UU 12/2011 Pasal 9
+
+> (2) Dalam hal suatu Peraturan Perundang-undangan di bawah Undang-Undang diduga bertentangan dengan Undang-Undang, pengujiannya dilakukan oleh Mahkamah Agung.
+
+## UU 12/2011 Pasal 9
+
+> (1) Dalam hal suatu Undang-Undang diduga bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pengujiannya dilakukan oleh Mahkamah Konstitusi.

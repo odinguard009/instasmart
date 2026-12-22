@@ -192,12 +192,23 @@
     "simpleExplanation": "Calon hakim agama punya satu ujian tambahan di jatah 10% itu: membaca kitab kuning. Calon hakim umum dan TUN cukup wawancara.",
     "source": {
       "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
-      "reference": "Bagian VI angka 4 huruf a",
+      "reference": "Ketentuan seleksi CPNS 2026",
       "url": "https://www.mahkamahagung.go.id/media/15383"
     },
     "status": "draft",
     "createdAt": "2026-12-07",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Ketentuan seleksi CPNS 2026",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "-Khusus untuk Analis Perkara Peradilan/Calon Hakim Agama bobot 10% terdiri atas wawancara dan membaca kitab kuning."
+        }
+      ]
+    }
   },
   {
     "id": "asn26-tiga-kali",
@@ -217,12 +228,23 @@
     "simpleExplanation": "Kalau butuh 10 orang, hanya 30 peserta teratas yang boleh ikut SKB. Lolos nilai minimal saja tidak cukup, harus peringkat atas.",
     "source": {
       "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
-      "reference": "Bagian VII.B angka 2",
+      "reference": "Ketentuan seleksi CPNS 2026",
       "url": "https://www.mahkamahagung.go.id/media/15383"
     },
     "status": "draft",
     "createdAt": "2026-12-07",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Ketentuan seleksi CPNS 2026",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "2. Pelamar yang dinyatakan lulus Seleksi Kompetensi Dasar (SKD) berjumlah paling banyak 3 (tiga) kali jumlah kebutuhan jabatan berdasarkan ketentuan."
+        }
+      ]
+    }
   },
   {
     "id": "asn26-syarat-hakim",

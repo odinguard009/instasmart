@@ -6,3 +6,19 @@
 ## UU 48/2009 Pasal 54
 
 > (2) Pelaksanaan putusan pengadilan dalam perkara perdata dilakukan oleh panitera dan juru sita dipimpin oleh ketua pengadilan.
+
+## UU 48/2009 Pasal 23
+
+> Putusan pengadilan dalam tingkat banding dapat dimintakan kasasi kepada Mahkamah Agung oleh pihak-pihak yang bersangkutan, kecuali undang-undang menentukan lain.
+
+## UU 48/2009 Pasal 26
+
+> (1) Putusan pengadilan tingkat pertama dapat dimintakan banding kepada pengadilan tinggi oleh pihak-pihak yang bersangkutan, kecuali undang-undang menentukan lain.
+
+## UU 48/2009 Pasal 24
+
+> (1) Terhadap putusan pengadilan yang telah memperoleh kekuatan hukum tetap, pihak-pihak yang bersangkutan dapat mengajukan peninjauan kembali kepada Mahkamah Agung, apabila terdapat hal atau keadaan tertentu yang ditentukan dalam undang-undang.
+
+## UU 48/2009 Pasal 13
+
+> (2) Putusan pengadilan hanya sah dan mempunyai kekuatan hukum apabila diucapkan dalam sidang terbuka untuk umum.

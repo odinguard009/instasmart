@@ -38,14 +38,25 @@
       "Mahkamah Konstitusi"
     ],
     "answerIndex": 1,
-    "explanation": "OJK mengawasi bank.",
+    "explanation": "UU Perbankan (teks dalam repo): Pengawasan secara langsung terhadap Bank oleh Otoritas Jasa Keuangan dilakukan melalui pemeriksaan, baik secara berkala maupun sewaktu-waktu apabila diperlukan.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998, UU 8/1995, UU 21/2011)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU Perbankan (teks dalam repo)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU Perbankan (teks dalam repo)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "Pengawasan secara langsung terhadap Bank oleh Otoritas Jasa Keuangan dilakukan melalui pemeriksaan, baik secara berkala maupun sewaktu-waktu apabila diperlukan."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-gen-061",

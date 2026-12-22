@@ -298,3 +298,7 @@
 ## UU 11/2012 Pasal 71 ayat (1)
 
 > b. pidana dengan syarat: 1) pembinaan di luar lembaga; 2) pelayanan masyarakat; atau 3) pengawasan.
+
+## UU 11/2012 Pasal 29 ayat (1)
+
+> Penyidik wajib mengupayakan Diversi da lam waktu paling lama 7 (tujuh) hari setelah penyidikan dimulai.

@@ -179,3 +179,15 @@
 ## UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4)
 
 > (4) Apabila dalam batas waktu sebagaimana dimaksud pada ayat (2), Badan dan/ atau Pejabat Pemerintahan tidak menetapkan dan/ atau melakukan Keputusan dan/atau Tindakan, permohonan dianggap dikabulkan secara hukum.
+
+## UU 30/2014 jo. UU 6/2023 Pasal 1 angka 9
+
+> 9. Diskresi adalah Keputusan dan/atau Tindakan yang ditetapkan dan/atau dilakukan oleh Pejabat Pemerintahan untuk mengatasi persoalan konkret yang dihadapi dalam penyelenggaraan pemerintahan dalam hal peraturan perundang- undangan yang memberikan pilihan, tidak mengatur, tidak lengkap atau tidakjelas, dan/atau adanya stagnasi pemerintahan.
+
+## UU 30/2014 jo. UU 6/2023 Pasal 1 angka 22
+
+> 22. Atribusi adalah pemberian Kewenangan kepada Sadan dan/atau Pejabat Pemerintahan oleh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 atau Undang-Undang.
+
+## UU 30/2014 jo. UU 6/2023 Pasal 1 angka 23
+
+> 23. Delegasi adalah pelimpahan Kewenangan dari Sadan dan/ atau Pejabat Pemerintahan yang lebih tinggi kepada Badan dan/atau Pejabat Pemerintahan yang lebih rendah dengan tanggung jawab dan tanggung gugat beralih sepenuhnya kepada penerima delegasi.

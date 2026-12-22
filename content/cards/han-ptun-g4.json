@@ -655,7 +655,7 @@
       "Mahkamah Konstitusi",
       "Pengadilan Pajak",
       "Pengadilan Militer",
-      "PTUN"
+      "Peradilan Tata Usaha Negara"
     ],
     "answerIndex": 4,
     "explanation": "Tindakan faktual (perlu dicek). Dasar: UU 30/2014 Pasal 87 huruf a.",
@@ -663,9 +663,20 @@
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; AUPB; UU 30/2014 tentang Administrasi Pemerintahan)",
       "reference": "UU 30/2014 Pasal 87 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 87 huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Keputusan Tata Usaha Negara sebagaimana dimaksud dalam Undang-Undang Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara sebagaimana telah diubah dengan Undang-Undang Nomor 9 Tahun 2004 dan Undang-Undang Nomor 51 Tahun 2009 harus dimaknai sebagai: penetapan tertulis yang juga mencakup tindakan faktual;"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g4-027",
@@ -682,14 +693,25 @@
       "hobi pejabat"
     ],
     "answerIndex": 0,
-    "explanation": "Diskresi (perlu dicek).",
+    "explanation": "Diskresi (perlu dicek). Dasar: UU 30/2014 jo. UU 6/2023 Pasal 1 angka 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; AUPB; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 9"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "9. Diskresi adalah Keputusan dan/atau Tindakan yang ditetapkan dan/atau dilakukan oleh Pejabat Pemerintahan untuk mengatasi persoalan konkret yang dihadapi dalam penyelenggaraan pemerintahan dalam hal peraturan perundang- undangan yang memberikan pilihan, tidak mengatur, tidak lengkap atau tidakjelas, dan/atau adanya stagnasi pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g4-028",

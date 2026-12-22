@@ -355,14 +355,25 @@
       "hilang sama sekali"
     ],
     "answerIndex": 1,
-    "explanation": "Delegasi (perlu dicek).",
+    "explanation": "Delegasi (perlu dicek). Dasar: UU 30/2014 jo. UU 6/2023 Pasal 1 angka 23.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 23"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 23 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "23. Delegasi adalah pelimpahan Kewenangan dari Sadan dan/ atau Pejabat Pemerintahan yang lebih tinggi kepada Badan dan/atau Pejabat Pemerintahan yang lebih rendah dengan tanggung jawab dan tanggung gugat beralih sepenuhnya kepada penerima delegasi."
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-013",

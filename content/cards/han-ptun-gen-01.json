@@ -33,7 +33,7 @@
     "options": [
       "merupakan putusan hakim",
       "sama dengan KTUN konkret",
-      "bukan KTUN, sehingga tidak diuji melalui gugatan TUN biasa",
+      "tidak termasuk dalam pengertian Keputusan Tata Usaha Negara",
       "selalu dapat digugat di PTUN",
       "selalu KTUN"
     ],
@@ -43,9 +43,20 @@
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
       "reference": "UU 5/1986 jo. UU 9/2004 Pasal 2 huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1986 jo. UU 9/2004 Pasal 2 huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1986-ptun-teks-pasal.md",
+          "quote": "Pasal 2 Tidak termasuk dalam pengertian Keputusan Tata Usaha Negara menurut Undang-Undang ini: a. Keputusan Tata Usaha Negara yang merupakan perbuatan hukum perdata; b. Keputusan Tata Usaha Negara yang merupakan pengaturan yang bersifat umum;"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-003",
@@ -726,14 +737,25 @@
       "pengadilan"
     ],
     "answerIndex": 1,
-    "explanation": "Atribusi: wewenang langsung dari UU/UUD.",
+    "explanation": "Atribusi: wewenang langsung dari UU/UUD. Dasar: UU 30/2014 jo. UU 6/2023 Pasal 1 angka 22.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 22"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 22 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "22. Atribusi adalah pemberian Kewenangan kepada Sadan dan/atau Pejabat Pemerintahan oleh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 atau Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-029",
@@ -840,18 +862,29 @@
       "dilakukan demi kepentingan pribadi",
       "dilakukan tanpa alasan",
       "dilakukan tanpa dokumen",
-      "sesuai tujuan, tidak bertentangan dengan peraturan, dan berdasarkan alasan yang objektif",
+      "sesuai tujuan Diskresi, sesuai dengan AUPB, dan berdasarkan alasan-alasan yang objektif",
       "dilakukan oleh warga"
     ],
     "answerIndex": 3,
-    "explanation": "Syarat diskresi dalam UU 30/2014. Catatan: Pasal 24 UU 30/2014 diubah UU 6/2023; syarat \"tidak bertentangan dengan peraturan\" perlu dicek.",
+    "explanation": "Syarat diskresi dalam UU 30/2014. Catatan: Pasal 24 UU 30/2014 diubah UU 6/2023; syarat \"tidak bertentangan dengan peraturan\" perlu dicek. Dasar: UU 30/2014 jo. UU 6/2023 Pasal 24.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009, UU 30/2014)",
-      "reference": "UU 30/2014 Pasal 24"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 24"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 24 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pasal 24 Pejabat Pemerintahan yang menggunakan Diskresi harus memenuhi syarat: a. sesuai dengan tujuan Diskresi sebagaimana dimaksud dalam Pasal 22 ayat (2); b. sesuai dengan AUPB; c. berdasarkan alasan-alasan yang objektif; d. tidak menimbulkan Konflik Kepentingan; dan e. dilakukan dengan iktikad baik."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-gen-033",

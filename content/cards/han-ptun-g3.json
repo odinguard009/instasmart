@@ -393,7 +393,7 @@
     "options": [
       "jadwal makan pegawai",
       "warna kantor",
-      "keabsahan keputusan pejabat tata usaha negara",
+      "sahnya Keputusan pejabat",
       "jumlah kursi",
       "jenis kendaraan dinas dan lainnya"
     ],
@@ -403,9 +403,20 @@
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN dan AUPB)",
       "reference": "UU 30/2014 Pasal 52 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 52 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pasal 52 Syarat sahnya Keputusan meliputi: ditetapkan oleh pejabat yang berwenang; dibuat sesuai prosedur; dan substansi yang sesuai dengan objek Keputusan. Sahnya Keputusan sebagaimana dimaksud pada ayat (1) didasarkan pada ketentuan peraturan perundang-undangan dan AUPB."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g3-018",
@@ -1016,14 +1027,25 @@
       "dibuat oleh tetangga"
     ],
     "answerIndex": 1,
-    "explanation": "Diskresi (perlu dicek UU 30/2014).",
+    "explanation": "Diskresi (perlu dicek UU 30/2014). Dasar: UU 30/2014 jo. UU 6/2023 Pasal 1 angka 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN dan AUPB)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 9"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 1 angka 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "9. Diskresi adalah Keputusan dan/atau Tindakan yang ditetapkan dan/atau dilakukan oleh Pejabat Pemerintahan untuk mengatasi persoalan konkret yang dihadapi dalam penyelenggaraan pemerintahan dalam hal peraturan perundang- undangan yang memberikan pilihan, tidak mengatur, tidak lengkap atau tidakjelas, dan/atau adanya stagnasi pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g3-041",

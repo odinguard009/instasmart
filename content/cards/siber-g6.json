@@ -364,7 +364,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 27/2022 Pasal 58 ayat (2)-(3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp.md",
+          "quote": "## Pasal 58 > (1) Pemerintah berperan dalam mewujudkan penyelenggaraan Pelindungan Data Pribadi sesuai dengan ketentuan Undang-Undang ini. > (2) Penyelenggaraan Pelindungan Data Pribadi sebagaimana dimaksud pada ayat (1) dilaksanakan oleh lembaga. > (3) Lembaga sebagaimana dimaksud pada ayat (2) ditetapkan oleh Presiden."
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-014",
@@ -829,7 +840,7 @@
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
       "reference": "UU 27/2022 Pasal 1 angka 2"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1366,7 +1377,7 @@
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
       "reference": "UU 27/2022 Pasal 60 huruf i"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

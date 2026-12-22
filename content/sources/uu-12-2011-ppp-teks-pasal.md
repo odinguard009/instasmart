@@ -245,3 +245,9 @@
 ## Lampiran II angka 61 UU 12/2011
 
 > 61. Batang tubuh Peraturan Perundang-undangan memuat semua materi muatan Peraturan Perundang-undangan yang dirumuskan dalam pasal atau beberapa pasal.
+
+## UU 12/2011 Pasal 7 (teks lengkap ayat (1) dan (2))
+
+> Pasal 7 (1) Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota. (2) Kekuatan hukum Peraturan Perundang-undangan sesuai dengan hierarki sebagaimana dimaksud pada ayat (1).
+
+Dibaca pada 22 Desember 2026 dari salinan PDF naskah UU 12/2011; penanda pergantian halaman dibuang. Pasal 7 tidak termasuk pasal yang diubah UU 15/2019 atau UU 13/2022.

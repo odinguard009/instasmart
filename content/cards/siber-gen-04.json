@@ -150,7 +150,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 11/2008 Pasal 21",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-terkonsolidasi.md",
+          "quote": "## Pasal 21 (rumusan asli UU 11/2008) > (1) Pengirim atau Penerima dapat melakukan Transaksi Elektronik sendiri, melalui pihak yang dikuasakan olehnya, atau melalui Agen Elektronik. > (2) Pihak yang bertanggung jawab atas segala akibat hukum dalam pelaksanaan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) diatur sebagai berikut: > - jika dilakukan sendiri, segala akibat hukum dalam pelaksanaan Transaksi Elektronik menjadi tanggung jawab para pihak yang bertransaksi; > - jika dilakukan melalui pemberian kuasa, segala akibat hukum dalam pelaksanaan Transaksi Elektronik menjadi tanggung jawab pemberi kuasa; atau > - jika dilakukan melalui Agen Elektronik, segala akibat hukum dalam pelaksanaan Transaksi Elektronik menjadi tanggung jawab penyelenggara Agen Elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-006",
@@ -1036,7 +1047,7 @@
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
       "reference": "UU 27/2022 Pasal 20 ayat (2) huruf b"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1062,7 +1073,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 27/2022 Pasal 57",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp.md",
+          "quote": "> (2) Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa: > a. peringatan tertulis; > b. penghentian sementara kegiatan pemrosesan Data Pribadi; > c. penghapusan atau pemusnahan Data Pribadi; dan/atau > d. denda administratif."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-039",
@@ -1261,7 +1283,7 @@
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
       "reference": "UU 27/2022 Pasal 57 dan 67"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1473,7 +1495,7 @@
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
       "reference": "UU 27/2022 Pasal 1 angka 2"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

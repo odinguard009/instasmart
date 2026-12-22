@@ -291,3 +291,23 @@
 ## UU 7/2017 Pasal 476 ayat (1)
 
 > setelah berkoordinasi dengan Kepolisian Negara Republik Indonesia, dan Kejaksaan Agung Republik Indonesia dalam Gakkumdu.
+
+## UU 7/2017 Pasal 92 ayat (2) huruf a
+
+> Bawaslu sebanyak 5 (lima) orang; b. Bawaslu Provinsi sebanyak 5 (lima) atau 7 (tujuh) orang;
+
+## UU 7/2017 Pasal 468 ayat (1)
+
+> Pasal 468 Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota berwenang menyelesaikan sengketa proses Pemilu.
+
+## UU 7/2017 Pasal 468 ayat (2)
+
+> Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota memeriksa dan memutus sengketa proses Pemilu paling lama 12 (dua belas) hari sejak diterimanya perrnohonan.
+
+## UU 7/2017 Pasal 461 ayat (1)
+
+> Pasal 461 Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota menerima, memeriksa, mengkaji, dan memutus pelanggaran administratif Pemilu.
+
+## UU 7/2017 Pasal 462
+
+> Pasal 462 KPU, KPU Provinsi, dan KPU Kabupaten/Kota wajib menindaklanjuti putusan Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota paling lama 3 (tiga) hari keda sejak tanggal putusan dibacakan.

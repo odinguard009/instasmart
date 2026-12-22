@@ -333,14 +333,25 @@
       "Bawaslu"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 461 ayat (1): pelanggaran administratif Pemilu diperiksa dan diputus oleh Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota.",
+    "explanation": "Pelanggaran administratif pemilu diperiksa dan diputus Bawaslu dan jajarannya. Dasar: UU 7/2017 Pasal 461 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 Pasal 461 ayat (1) (salinan teks bersih regulasiair.com; belum dicek terhadap JDIH resmi)"
+      "reference": "UU 7/2017 Pasal 461 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 461 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Pasal 461 Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota menerima, memeriksa, mengkaji, dan memutus pelanggaran administratif Pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-014",

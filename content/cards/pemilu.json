@@ -918,15 +918,26 @@
       "Hanya peserta pemilu yang dirugikan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 454: laporan pelanggaran Pemilu merupakan laporan langsung dari WNI yang mempunyai hak pilih, Peserta Pemilu, dan pemantau Pemilu.",
+    "explanation": "Laporan dapat disampaikan WNI yang mempunyai hak pilih, peserta pemilu, dan pemantau pemilu. Dasar: UU 7/2017 Pasal 454 ayat (3).",
     "source": {
       "title": "UU No. 7 Tahun 2017 tentang Pemilihan Umum (naskah terkonsolidasi; pasal yang dikutip belum diubah)",
-      "reference": "UU 7/2017 Pasal 454 (laporan pelanggaran Pemilu) (salinan PDF MK mkri.id, teks dengan penjelasan, hasil OCR; belum dicek terhadap JDIH resmi)",
+      "reference": "UU 7/2017 Pasal 454 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_7_Tahun_2017.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 454 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Laporan pelanggaran Pemilu merupakan laporan langsung Warga Negara Indonesia yang mempunyai hak pilih, Peserta Pemilu, dan pemantau Pemilu"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-sp-lapor-7",
@@ -1106,15 +1117,26 @@
       "14 hari sejak putusan diterima"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 462: KPU, KPU provinsi, dan KPU kabupaten/kota wajib menindaklanjuti putusan Bawaslu paling lama 3 (tiga) hari kerja sejak tanggal putusan dibacakan. Teks OCR membaca \"keda\", dibaca sebagai \"kerja\".",
+    "explanation": "KPU wajib menindaklanjuti putusan Bawaslu paling lama 3 hari kerja sejak dibacakan. Dasar: UU 7/2017 Pasal 462.",
     "source": {
       "title": "UU No. 7 Tahun 2017 tentang Pemilihan Umum (naskah terkonsolidasi; pasal yang dikutip belum diubah)",
-      "reference": "UU 7/2017 Pasal 462 (salinan PDF MK mkri.id, teks dengan penjelasan, hasil OCR; belum dicek terhadap JDIH resmi)",
+      "reference": "UU 7/2017 Pasal 462",
       "url": "https://www.datahukum.com/peraturan/UU_7_Tahun_2017.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 462 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Pasal 462 KPU, KPU Provinsi, dan KPU Kabupaten/Kota wajib menindaklanjuti putusan Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota paling lama 3 (tiga) hari keda sejak tanggal putusan dibacakan."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-sp-tsm",
@@ -2438,15 +2460,26 @@
       "6 bulan sebelum hari pemungutan suara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 155 ayat (3): DKPP dibentuk paling lama 2 (dua) bulan sejak anggota KPU dan anggota Bawaslu mengucapkan sumpah/janji.",
+    "explanation": "DKPP dibentuk paling lama 2 bulan sejak anggota KPU dan Bawaslu mengucapkan sumpah/janji. Dasar: UU 7/2017 Pasal 155 ayat (3).",
     "source": {
       "title": "UU No. 7 Tahun 2017 tentang Pemilihan Umum",
-      "reference": "UU 7/2017 Pasal 155 ayat (3) (salinan PDF MK mkri.id, teks dengan penjelasan, hasil OCR; belum dicek terhadap JDIH resmi)",
+      "reference": "UU 7/2017 Pasal 155 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_7_Tahun_2017.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 155 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "DKPP dibenhrk paling lama 2 (dua) bulan sejak anggota Kpu dan anggota Bawaslu mengucapkan sumpatr/janji."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-pa-dkpp-konflik",

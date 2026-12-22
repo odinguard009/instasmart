@@ -157,3 +157,9 @@ Teks dari salinan PDF docs.paralegal.id/INPRES/1991/INPRES-1-1991.pdf (sumber pi
 ## KHI (Inpres 1/1991) Pasal 156 huruf d
 
 > d. semua biaya hadhanah dan nafkah anak menjadi tanggung jawab ayah menurut kemampuannya,sekurang-kurangnya sampai anak tersebu t dewasa dapat mengurus diri sendiri (21 tahun)
+
+## KHI (Inpres 1/1991) Pasal 148 ayat (1)
+
+> Seorang isteri yang mengajukan gugatan perceraian dengan jalan khuluk, menyampaikan permohonannya kepada Pengadilan Agama yang mewilayahi tempat tinggalnya disertai alasan atau alasan-alasannya.
+
+Teks Pasal 148 dibaca dari salinan PDF di archive.org (khibab-123), sumber pihak ketiga.

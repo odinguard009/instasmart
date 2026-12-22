@@ -38,14 +38,25 @@
       "peraturan tidak perlu dijalankan"
     ],
     "answerIndex": 1,
-    "explanation": "Asas dapat dilaksanakan.",
+    "explanation": "Asas dapat dilaksanakan. Dasar: UU 12/2011 Pasal 5.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011 Pasal 5"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 5 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Huruf d Yang dimaksud dengan “asas dapat dilaksanakan” adal ah bahwa setiap Pembentukan Peraturan Perundang-undang an harus memperhitungkan efektivitas Peraturan Perunda ng- undangan tersebut di dalam masyarakat, baik secara filosofis, sosiologis, maupun yuridis."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-071",

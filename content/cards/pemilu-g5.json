@@ -418,14 +418,25 @@
       "Mahkamah Agung"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 474 ayat (1): perselisihan penetapan perolehan suara hasil Pemilu DPR, DPD, dan DPRD secara nasional diajukan ke Mahkamah Konstitusi.",
+    "explanation": "Pasal 474 ayat (1): perselisihan penetapan perolehan suara hasil Pemilu DPR, DPD, dan DPRD secara nasional diajukan ke Mahkamah Konstitusi. Dasar: UU 7/2017 Pasal 474.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 Pasal 474 ayat (1) (salinan teks bersih regulasiair.com; belum dicek terhadap JDIH resmi)"
+      "reference": "UU 7/2017 Pasal 474"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 474 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "t2l (3) (4) (1) (21 (3) FRESIDEN REPUELIK INDONESIA _283_ Peserta Pemilu anggota DPR, DPD, dan DPRD meng4jukan permohonan kepada Mahkamah Konstitusi sebagaimana dimaksud pada ayat (1) paling lama 3 x 24 (tiga kali dua puluh empat) jam sejak diumumkan penetapan perolehan suara hasil Pemilu anggota DPR, DPD, dan DPRD secara nasional oleh KPU."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-018",

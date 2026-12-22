@@ -167,14 +167,25 @@
       "gugatan perwakilan kelompok, LPKSM, atau pemerintah"
     ],
     "answerIndex": 4,
-    "explanation": "Hak gugat konsumen (perlu dicek).",
+    "explanation": "Hak gugat konsumen (perlu dicek). Dasar: UU 8/1999 Pasal 46.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 8/1999 Pasal 46"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 46 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen.md",
+          "quote": "(2) Gugatan yang diajukan oleh kelompok konsumen, lembaga perlindungan konsumen swadaya masyarakat atau pemerintah sebagaimana dimaksud pada ayat (1) huruf b, huruf c, atau huruf d diajukan kepada peradilan umum."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g7-007",

@@ -241,14 +241,25 @@
       "berdampak penting terhadap lingkungan"
     ],
     "answerIndex": 4,
-    "explanation": "Syarat Amdal.",
+    "explanation": "Syarat Amdal. Dasar: UU 32/2009 Pasal 22.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH; UU 18/2008 tentang Pengelolaan Sampah; UU 41/1999 tentang Kehutanan)",
-      "reference": "UU 32/2009; UU 18/2008; UU 41/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 22"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 22 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Setiap usaha dan/atau kegiatan yang berdampak penting terhadap lingkungan hidup wajib memiliki amdal. (2) Dampak penting ditentukan berdasarkan kriteria: a. besarnya jumlah penduduk yang akan terkena dampak rencana usaha dan/atau kegiatan; b. luas wilayah penyebaran dampak; c. intensitas dan lamanya dampak berlangsung; d. banyaknya komponen lingkungan hidup lain yang akan terkena dampak; e. sifat kumulatif dampak; f. berbalik atau tidak berbaliknya dampak; dan/atau g. kriteria lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g5-011",
@@ -833,14 +844,25 @@
       "warga yang tinggal di dekatnya"
     ],
     "answerIndex": 0,
-    "explanation": "Pemulihan lingkungan. Dasar: UU 32/2009 Pasal 54 ayat (1).",
+    "explanation": "Pemulihan lingkungan. Dasar: UU 32/2009 Pasal 54 ayat (1). Dasar: UU 32/2009 Pasal 54.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH; UU 18/2008 tentang Pengelolaan Sampah; UU 41/1999 tentang Kehutanan)",
-      "reference": "UU 32/2009 Pasal 54 ayat (1)"
+      "reference": "UU 32/2009 Pasal 54"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 54 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Setiap orang yang melakukan pencemaran dan/atau perusakan lingkungan hidup wajib melakukan pemulihan fungsi lingkungan hidup. (2) Pemulihan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1) dilakukan dengan tahapan: a. penghentian sumber pencemaran dan pembersihan unsur pencemar; b. remediasi; c. rehabilitasi; d. restorasi; dan/atau e. cara lain yang sesuai dengan perkembangan ilmu pengetahuan dan teknologi. (3) Ketentuan lebih lanjut mengenai tata cara pemulihan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah. Pasal 55 . . . - 35 -"
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g5-032",

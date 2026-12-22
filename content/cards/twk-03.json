@@ -239,10 +239,11 @@
     "explanation": "Baku: analisis, kuitansi, sertifikat.",
     "source": {
       "title": "Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V) dan KBBI",
-      "reference": "KBBI"
+      "reference": "KBBI daring kbbi.web.id (salinan tidak resmi, basis KBBI Edisi III); entri kata yang bersangkutan"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "twk-baku-4",
@@ -261,10 +262,11 @@
     "explanation": "Baku: apotek, praktik, jadwal.",
     "source": {
       "title": "Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V) dan KBBI",
-      "reference": "KBBI"
+      "reference": "KBBI daring kbbi.web.id (salinan tidak resmi, basis KBBI Edisi III); entri kata yang bersangkutan"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-v",
@@ -283,9 +285,9 @@
     "explanation": "EYD Edisi V menggantikan PUEBI.",
     "source": {
       "title": "Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V) dan KBBI",
-      "reference": "EYD Edisi V"
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11"
   },
@@ -306,10 +308,11 @@
     "explanation": "\"Ke\" sebagai kata depan ditulis terpisah: ke mana, ke luar kota. Kecuali kata yang sudah padu seperti \"kepada\" dan \"keluar\" (verba).",
     "source": {
       "title": "Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V) dan KBBI",
-      "reference": "EYD"
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "twk-sidang-bpupki",
@@ -2441,11 +2444,12 @@
     "explanation": "Bab II B.1.b: kata yang mendapat bentuk terikat ditulis serangkai, misalnya antargolongan, pascasarjana, subbagian.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.1.b",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-non-kapital",
@@ -2464,11 +2468,12 @@
     "explanation": "Bab II B.1.c: kata yang diawali huruf kapital dan mendapat bentuk terikat dirangkaikan dengan tanda hubung: non-Indonesia, pro-Barat, pasca-Orba. Tanpa huruf kapital tetap serangkai: nonkolaborasi.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.1.c",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-maha-esa",
@@ -2487,11 +2492,12 @@
     "explanation": "Bab II B.1.e: bentuk terikat maha- yang mengacu pada nama atau sifat Tuhan ditulis terpisah dengan huruf awal kapital sebagai pengkhususan, misalnya Yang Maha Esa, Yang Maha Pengasih.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.1.e",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-ulang-gabungan",
@@ -2510,11 +2516,12 @@
     "explanation": "Bab II B.2.b: bentuk ulang gabungan kata ditulis dengan mengulang unsur pertama: rak-rak buku, kapal-kapal barang.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.2.b",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-gabungan-terpisah",
@@ -2533,11 +2540,12 @@
     "explanation": "Bab II B.3.a: unsur gabungan kata, termasuk istilah khusus, ditulis terpisah: rumah sakit, ibu kota, wali kota, duta besar, orang tua.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.3.a",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-konfiks-gabungan",
@@ -2556,11 +2564,12 @@
     "explanation": "Bab II B.3.c: gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai: pertanggungjawaban, menyebarluaskan.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.3.c",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-awalan-saja",
@@ -2579,11 +2588,12 @@
     "explanation": "Bab II B.3.d: gabungan kata yang hanya mendapat awalan ATAU akhiran ditulis terpisah: bertepuk tangan, garis bawahi. Bila mendapat keduanya, serangkai: pertanggungjawaban (B.3.c).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.3.c-d",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-serangkai-lazim",
@@ -2602,11 +2612,12 @@
     "explanation": "Bab II B.3.e menyebut gabungan kata yang ditulis serangkai, antara lain olahraga, kacamata, beasiswa, kosakata, sukarela, belasungkawa.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.3.e",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-keluar",
@@ -2625,11 +2636,12 @@
     "explanation": "Bab II D: kata depan \"ke\" ditulis terpisah (ke luar kota). \"Keluar\" dalam \"ia keluar dari rumah\" adalah kata kerja, bukan kata depan + kata, sehingga serangkai. Kedua contoh ada di EYD V.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II D",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-partikel-lah",
@@ -2648,11 +2660,12 @@
     "explanation": "Bab II E.1: partikel -lah, -kah, dan -tah ditulis serangkai dengan kata yang mendahuluinya.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II E.1",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-apa-pun",
@@ -2671,11 +2684,12 @@
     "explanation": "Bab II E.2: partikel pun ditulis terpisah dari kata yang mendahuluinya (apa pun). Anak kalimat yang mendahului induk kalimat dipisah dengan koma (Bab III B.3).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II E.2; Bab III B.3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-meskipun",
@@ -2694,11 +2708,12 @@
     "explanation": "Bab II E.3: pun yang merupakan bagian kata penghubung ditulis serangkai, antara lain adapun, ataupun, bagaimanapun, maupun, meskipun, walaupun. \"Apa pun\" dan \"siapa pun\" bukan kata penghubung, jadi terpisah (E.2).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II E.2-3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-sekalipun",
@@ -2717,11 +2732,12 @@
     "explanation": "Bab II E.3: \"sekalipun\" sebagai kata penghubung (= walaupun) ditulis serangkai. \"Sekali pun\" berarti 'satu kali pun' memakai partikel pun yang ditulis terpisah (E.2).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II E.2-3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-per",
@@ -2740,11 +2756,12 @@
     "explanation": "Bab II E.4: partikel per yang berarti 'demi', 'tiap', 'mulai', atau 'melalui' ditulis terpisah: satu per satu, Rp50.000,00 per meter, per 1 Januari.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II E.4",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-angka-awal",
@@ -2763,11 +2780,12 @@
     "explanation": "Bab II G.4: bilangan berupa angka pada awal kalimat yang terdiri atas lebih dari satu kata didahului kata seperti sebanyak, sejumlah, sebesar, atau susunan kalimatnya diubah (Panitia mengundang 2.500 orang peserta).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II G.4",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-satu-kata",
@@ -2786,11 +2804,12 @@
     "explanation": "Bab II G.2: bilangan yang dapat dinyatakan dengan satu kata ditulis dengan huruf, kecuali bila dipakai berurutan dalam perincian (52 orang setuju, 15 orang tidak setuju, dan 5 orang abstain).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II G.2",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-pecahan",
@@ -2809,11 +2828,12 @@
     "explanation": "Bab II G.8.b: bilangan pecahan ditulis dengan per- yang dilekatkan pada bilangan penyebut yang mengikutinya: tiga perempat, seperenam belas, satu persen.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II G.8.b",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-koma-anak",
@@ -2832,11 +2852,12 @@
     "explanation": "Bab III B.3-4: koma memisahkan anak kalimat yang mendahului induk kalimat; bila induk kalimat di depan, koma tidak dipakai (Saya akan datang kalau diundang).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III B.3-4",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-koma-tetapi",
@@ -2855,11 +2876,12 @@
     "explanation": "Bab III B.2: koma dipakai sebelum kata penghubung seperti tetapi, melainkan, dan sedangkan dalam kalimat majemuk pertentangan.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III B.2",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-koma-oleh-karena",
@@ -2878,11 +2900,12 @@
     "explanation": "Bab III B.5: koma dipakai di belakang ungkapan penghubung antarkalimat, seperti oleh karena itu, jadi, dengan demikian, dan meskipun demikian.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III B.5",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-koma-petikan",
@@ -2901,11 +2924,12 @@
     "explanation": "Bab III B.8: koma tidak dipakai untuk memisahkan petikan langsung yang diakhiri tanda tanya atau tanda seru dari bagian kalimat berikutnya.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III B.8",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-kapital-satuan",
@@ -2924,11 +2948,12 @@
     "explanation": "Bab I F.3: nama orang yang dipakai sebagai nama jenis atau satuan ukuran tidak berhuruf kapital (watt, diesel, mujair). Bab I F.4: nama orang pada nama teori, hukum, dan rumus berhuruf kapital (teori Darwin, hukum Archimedes).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab I F.3-4",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-kapital-turunan",
@@ -2947,11 +2972,12 @@
     "explanation": "Bab I F.12: huruf kapital tidak dipakai pada nama bangsa, suku, bahasa, dan aksara yang berupa bentuk dasar kata turunan: pengindonesiaan, keinggris-inggrisan, kesunda-sundaan.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab I F.12",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-humor-apapun",
@@ -2989,11 +3015,12 @@
     "teaches": "Partikel pun ditulis terpisah (apa pun, siapa pun); pun bagian kata penghubung ditulis serangkai (meskipun, walaupun, adapun, bagaimanapun) (EYD V Bab II E.2-3).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II E.2-3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-humor-dimana",
@@ -3012,11 +3039,12 @@
     "teaches": "Kata depan di ditulis terpisah dari kata yang mengikutinya (Di mana dia sekarang?), dan partikel pun ditulis terpisah (EYD V Bab II D dan E.2).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II D dan E.2",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd-humor-tanggung-jawab",
@@ -3035,11 +3063,12 @@
     "teaches": "Gabungan kata yang hanya mendapat awalan ditulis terpisah (bertanggung jawab); yang mendapat awalan dan akhiran sekaligus ditulis serangkai (pertanggungjawaban) (EYD V Bab II B.3.c-d).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II B.3.c-d",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-dr-dokter",
@@ -3058,11 +3087,12 @@
     "explanation": "Bab II F.1: singkatan gelar diikuti titik; contohnya dr. (dokter) dan Dr. (doktor).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.1",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-ktp",
@@ -3081,11 +3111,12 @@
     "explanation": "Bab II F.3: singkatan yang terdiri atas huruf awal setiap kata ditulis dengan huruf kapital tanpa tanda titik: KTP, NKRI, NIP, SIM.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-dkk-an",
@@ -3104,11 +3135,12 @@
     "explanation": "Bab II F.4.a-b: singkatan lebih dari dua huruf diikuti satu titik (dkk., dll., yth.); singkatan dua huruf diberi titik pada setiap huruf (a.n., s.d., u.p.).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.4",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-rp",
@@ -3127,11 +3159,12 @@
     "explanation": "Bab II F.5: singkatan satuan ukuran, takaran, timbangan, lambang kimia, dan mata uang tidak diikuti tanda titik (km, kg, Rp). Contoh angka di EYD V ditulis Rp5.000,00 (Bab II G.3).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.5, G.3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-bappenas",
@@ -3150,11 +3183,12 @@
     "explanation": "Bab II F.6: akronim nama diri dari gabungan huruf dan suku kata ditulis dengan huruf awal kapital: Bappenas, Bulog, Kalteng, Wita.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.6",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-pemilu",
@@ -3173,11 +3207,12 @@
     "explanation": "Bab II F.7: akronim bukan nama diri ditulis dengan huruf nonkapital: iptek, pemilu, puskesmas, rapim, tilang.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.7",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-inisial",
@@ -3196,11 +3231,12 @@
     "explanation": "Bab II F.2: inisial nama orang ditulis tanpa tanda titik. Bandingkan singkatan nama orang yang diikuti titik pada setiap unsur: A.H. Nasution (F.1).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.1-2",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-alamat",
@@ -3219,11 +3255,12 @@
     "explanation": "Bab II F.4.c: singkatan dalam alamat ditulis dua huruf atau lebih dan diakhiri titik: Jl., Gg., Km., No.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.4.c",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-miring-judul",
@@ -3242,11 +3279,12 @@
     "explanation": "Bab I G.1: judul buku, film, album, acara televisi, siniar, lakon, dan nama media massa yang dikutip. Catatan G.3: nama diri (orang, lembaga, organisasi, merek) dalam bahasa asing atau daerah tidak ditulis miring. Bab dan subbab ditegaskan dengan huruf tebal (H.2).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab I G-H",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-miring-asing",
@@ -3265,11 +3303,12 @@
     "explanation": "Bab I G.3: kata atau ungkapan dalam bahasa daerah dan bahasa asing ditulis dengan huruf miring. Contoh ini diambil dari EYD V.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab I G.3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-tebal",
@@ -3288,11 +3327,12 @@
     "explanation": "Bab I H.1-2: huruf tebal menegaskan bagian tulisan yang sudah ditulis miring dan bagian karangan seperti bab atau subbab.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab I H",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-hubung-ke2",
@@ -3311,11 +3351,12 @@
     "explanation": "Bab III E.5: tanda hubung merangkaikan unsur berbeda, yaitu huruf kapital dengan nonkapital dan huruf dengan angka: se-Indonesia, ke-2, 2000-an, S-1, KTP-mu.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III E.5",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-p3k",
@@ -3334,11 +3375,12 @@
     "explanation": "Bab III E.6: tanda hubung tidak digunakan di antara huruf dan angka bila angka itu melambangkan jumlah huruf (P3K = pertolongan pertama pada kecelakaan; juga BP2MI, P4TK).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III E.6",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-asing",
@@ -3357,11 +3399,12 @@
     "explanation": "Bab III E.7: tanda hubung merangkai unsur bahasa Indonesia dengan unsur bahasa daerah, asing, atau slang: mem-back up, di-bokisin.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III E.7",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-titik-dua",
@@ -3380,11 +3423,12 @@
     "explanation": "Bab III D.2: titik dua tidak dipakai bila perincian merupakan bagian dari kalimat lengkap. Titik dua dipakai pada akhir pernyataan LENGKAP yang langsung diikuti perincian (D.1).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III D.1-2",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-pisah",
@@ -3403,11 +3447,12 @@
     "explanation": "Bab III F.3: tanda pisah dipakai di antara dua bilangan, tanggal, atau tempat yang berarti 'sampai dengan' atau 'sampai ke': 2019—2022, Senin—Jumat, Jakarta—Bandung.",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III F.3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-titik-koma",
@@ -3426,11 +3471,12 @@
     "explanation": "Bab III C.3: titik koma memisahkan bagian perincian dalam kalimat yang sudah memakai koma, misalnya \"a. pemilihan ketua, sekretaris, dan bendahara; b. ...\".",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab III C.3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-humor-gelar",
@@ -3468,11 +3514,12 @@
     "teaches": "Singkatan gelar diikuti tanda titik; dr. berarti dokter, Dr. berarti doktor (EYD V Bab II F.1).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.1",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-eyd2-humor-rupiah",
@@ -3491,11 +3538,12 @@
     "teaches": "Singkatan mata uang tidak diikuti tanda titik; EYD V mencontohkan Rp5.000,00 (Bab II F.5 dan G.3).",
     "source": {
       "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "Bab II F.5, G.3",
+      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
       "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
     },
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "needsVerification": false
   },
   {
     "id": "twk-bn2-tiga-ancaman",

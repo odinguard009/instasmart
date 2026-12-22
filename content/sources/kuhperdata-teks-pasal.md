@@ -710,3 +710,219 @@
 ## KUHPerdata Pasal 1162
 
 > Pasal 1162 Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan.
+
+## KUHPerdata Pasal 1313
+
+> Pasal 1313 Suatu persetujuan adalah suatu perbuatan dimana satu orang atau lebih mengikatkan diri terhadap satu orang lain atau lebih.
+
+## KUHPerdata Pasal 1330
+
+> Pasal 1330 Yang tak cakap untuk membuat persetujuan adalah; anak yang belum dewasa; orang yang ditaruh di bawah pengampuan; perempuan yang telah kawin dalam hal-hal yang ditentukan undang-undang dan pada umumnya semua orang yang oleh undang-undang dilarang untuk membuat persetujuan tertentu.
+
+## KUHPerdata Pasal 1365
+
+> Pasal 1365 Tiap perbuatan yang melanggar hukum dan membawa kerugian kepada orang lain, mewajibkan orang yang menimbulkan kerugian itu karena kesalahannya untuk menggantikan kerugian tersebut.
+
+## KUHPerdata Pasal 1367
+
+> Pasal 1367 Seseorang tidak hanya bertanggung jawab, atas kerugian yang disebabkan perbuatannya sendiri, melainkan juga atas kerugian yang disebabkan perbuatan-perbuatan orang-orang yang menjadi tanggungannya atau disebabkan barang-barang yang berada di bawah pengawasannya. Orangtua dan wali bertanggung jawab atas kerugian yang disebabkan oleh anak-anak yang belum dewasa, yang tinggal pada mereka dan terhadap siapa mereka melakukan kekuasaan orangtua atau wali. Majikan dan orang yang mengangkat orang lain untuk mewakili urusan-urusan mereka, bertanggung jawab atas kerugian yang disebabkan oleh pelayan atau bawahan mereka dalam melakukan pekerjaan yang ditugaskan kepada orang-orang itu.
+
+## KUHPerdata Pasal 1946
+
+> Pasal 1946 Lewat waktu ialah suatu sarana hukum untuk memperoleh sesuatu atau suatu alasan untuk dibebaskan dari suatu perikatan dengan lewatnya waktu tertentu dan dengan terpenuhinya syarat-syarat yang ditentukan dalam undang-undang.
+
+## KUHPerdata Pasal 1967
+
+> Pasal 1967 Semua tuntutan hukum, baik yang bersifat kebendaan maupun yang bersifat perorangan, hapus karena lewat waktu dengan lewatnya waktu tiga puluh tahun, sedangkan orang yang menunjuk adanya lewat waktu itu, tidak usah menunjukkan suatu alas hak, dan terhadapnya tak dapat diajukan suatu tangkisan yang didasarkan pada itikad buruk.
+
+## KUHPerdata Pasal 1867
+
+> Pasal 1867 Pembuktian dengan tulisan dilakukan dengan tulisan otentik atau dengan tulisan di bawah tangan.
+
+## KUHPerdata Pasal 1870
+
+> Pasal 1870 Bagi para pihak yang berkepentingan beserta para ahli warisnya ataupun bagi orang-orang yang mendapatkan hak dari mereka, suatu akta otentik memberikan suatu bukti yang sempurna tentang apa yang termuat di dalamnya.
+
+## KUHPerdata Pasal 1923
+
+> Pasal 1923 Pengakuan yang dikemukakan terhadap suatu pihak, ada yang diberikan dalam sidang Pengadilan dan ada yang diberikan di luar sidang Pengadilan.
+
+## KUHPerdata Pasal 1915
+
+> Pasal 1915 Persangkaan ialah kesimpulan yang oleh undang-undang atau oleh Hakim ditarik dari suatu peristiwa yang diketahui umum ke arah suatu peristiwa yang tidak diketahui umum. Ada dua persangkaan, yaitu persangkaan yang berdasarkan undang-undang dan persangkaan yang tidak berdasarkan undang-undang.
+
+## KUHPerdata Pasal 1865
+
+> Pasal 1865 Setiap orang yang mengaku mempunyai suatu hak, atau menunjuk suatu peristiwa untuk meneguhkan haknya itu atau untuk membantah suatu hak orang lain, wajib membuktikan adanya hak itu atau kejadian yang dikemukakan itu.
+
+## KUHPerdata Pasal 1682
+
+> Pasal 1682 Tiada suatu penghibahan pun kecuali termaksud dalam Pasal 1687 dapat dilakukan tanpa akta notaris, yang minut (naskah aslinya) harus disimpan pada notaris dan bila tidak dilakukan demikian maka penghibahan itu tidak sah.
+
+## KUHPerdata Pasal 1267
+
+> Pasal 1267 Pihak yang terhadapnya perikatan tidak dipenuhi, dapat memilih; memaksa pihak yang lain untuk memenuhi persetujuan, jika hal itu masih dapat dilakukan, atau menuntut pembatalan persetujuan, dengan penggantian biaya, kerugian dan bunga.
+
+## KUHPerdata Pasal 1238
+
+> Pasal 1238 Debitur dinyatakan lalai dengan surat perintah, atau dengan akta sejenis itu, atau berdasarkan kekuatan dari perikatan sendiri, yaitu bila perikatan ini mengakibatkan debitur harus dianggap lalai dengan lewatnya waktu yang ditentukan. Bagian Ketiga Perikatan Untuk Berbuat Sesuatu atau Untuk Tidak Berbuat Sesuatu
+
+## KUHPerdata Pasal 1337
+
+> Pasal 1337 Suatu sebab adalah terlarang, jika sebab itu dilarang oleh undang-undang atau bila sebab itu bertentangan dengan kesusilaan atau dengan ketertiban umum.
+
+## KUHPerdata Pasal 1449
+
+> Pasal 1449 Perikatan yang dibuat dengan paksaan, penyesatan atau penipuan, menimbulkan tuntutan untuk membatalkannya.
+
+## KUHPerdata Pasal 1322
+
+> Pasal 1322 Kekhilafan tidak mengakibatkan batalnya suatu persetujuan, kecuali jika kekhilafan itu terjadi mengenai hakikat barang yang menjadi pokok persetujuan. Kekhilafan tidak mengakibatkan kebatalan, jika kekhilafan itu hanya terjadi mengenai diri orang yang dengannya seseorang bermaksud untuk mengadakan persetujuan, kecuali jika persetujuan itu diberikan terutama karena diri orang yang bersangkutan.
+
+## KUHPerdata Pasal 1814
+
+> Pasal 1814 Pemberi kuasa dapat menarik kembali kuasanya bila hal itu dikehendakinya dan dapat memaksa pemegang kuasa untuk mengembalikan kuasa itu bila ada alasan untuk itu.
+
+## KUHPerdata Pasal 1425
+
+> Pasal 1425 Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut. Pasal 1426  Perjumpaan terjadi demi hukum, bahkan tanpa setahu debitur, dan kedua utang itu saling menghapuskan pada saat utang itu bersama-sama ada, bertimbal balik untuk jumlah yang sama.
+
+## KUHPerdata Pasal 1413
+
+> Pasal 1413 Ada tiga macam jalan untuk pembaruan utang: bila seorang debitur membuat suatu perikatan utang baru untuk kepentingan kreditur yang menggantikan utang lama, yang dihapuskan karenanya; bila seorang debitur baru ditunjuk untuk menggantikan debitur lama, yang oleh kreditur dibebaskan dan perikatannya; bila sebagai akibat suatu persetujuan baru seorang kreditur baru ditunjuk untuk menggantikan kreditur lama, yang terhadapnya debitur dibebaskan dan perikatannya.
+
+## KUHPerdata Pasal 1317
+
+> Pasal 1317 Dapat pula diadakan perjanjian untuk kepentingan orang ketiga, bila suatu perjanjian yang dibuat untuk diri sendiri, atau suatu pemberian kepada orang lain, mengandung syarat semacam itu. Siapa pun yang telah menentukan suatu syarat, tidak boleh menariknya kembali, jika pihak ketiga telah menyatakan akan mempergunakan syarat itu.
+
+## KUHPerdata Pasal 1541
+
+> Pasal 1541 Tukar menukar ialah suatu persetujuan dengan mana kedua belah pihak mengikatkan diri untuk saling memberikan suatu barang secara timbal balik sebagai ganti suatu barang lain.
+
+## KUHPerdata Pasal 1666
+
+> Pasal 1666 Penghibahan adalah suatu persetujuan dengan mana seorang penghibah menyerahkan suatu barang secara cuma-cuma, tanpa dapat menariknya kembali, untuk kepentingan seseorang yang menerima penyerahan barang itu. Undang-undang hanya mengakui penghibahanpenghibahan antara orang-orang yang masih hidup.
+
+## KUHPerdata Pasal 1366
+
+> Pasal 1366 Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya.
+
+## KUHPerdata Pasal 1368
+
+> Pasal 1368 Pemilik binatang, atau siapa yang memakainya, selama binatang itu dipakainya, bertanggung jawab atas kerugian yang disebabkan oleh binatang tersebut, baik binatang itu ada di bawah pengawasannya maupun binatang tersebut tersesat atau terlepas dan pengawasannya.
+
+## KUHPerdata Pasal 1369
+
+> Pasal 1369 Pemilik sebuah gedung bertanggung jawab atas kerugian yang disebabkan oleh ambruknya gedung itu seluruhnya atau sebagian, jika itu terjadi karena kelalaian dalam pemeliharaan atau karena kekurangan dalam pembangunan ataupun dalam penataannya.
+
+## KUHPerdata Pasal 1370
+
+> Pasal 1370 Dalam hal pembunuhan dengan sengaja atau kematian seseorang karena kurang hati-hatinya orang lain, suami atau istri yang ditinggalkan, anak atau orangtua korban yang lazimnya mendapat nafkah dan pekerjaan korban, berhak menuntut ganti rugi yang harus dinilai menurut kedudukan dan kekayaan kedua belah pihak, serta menurut keadaan.
+
+## KUHPerdata Pasal 1866
+
+> Pasal 1866 Alat pembuktian meliputi: bukti tertulis; bukti saksi; persangkaan; pengakuan; sumpah. Semuanya tunduk pada aturan-aturan yang tercantum dalam bab-bab berikut.
+
+## KUHPerdata Pasal 1868
+
+> Pasal 1868 Suatu akta otentik ialah suatu akta yang dibuat dalam bentuk yang ditentukan undang-undang oleh atau dihadapan pejabat umum yang berwenang untuk itu di tempat akta itu dibuat.
+
+## KUHPerdata Pasal 1874
+
+> Pasal 1874 Yang dianggap sebagai tulisan di bawah tangan adalah akta yang ditandatangani di bawah tangan, surat, daftar, surat urusan rumah tangga dan tulisan-tulisan yang lain yang dibuat tanpa perantaraan seorang pejabat umum. Dengan penandatanganan sebuah tulisan di bawah tangan disamakan pembubuhan suatu cap jempol dengan suatu pernyataan yang bertanggal dari seorang Notaris atau seorang pejabat lain yang ditunjuk undang-undang yang menyatakan bahwa pembubuh cap jempol itu dikenal olehnya atau telah diperkenalkan kepadanya, bahwa si akta telah dijelaskan kepada orang itu, dan bahwa setelah itu cap jempol tersebut dibubuhkan pada tulisan tersebut di hadapan pejabat yang bersangkutan. Pegawai ini harus membuktikan tulisan tersebut.
+
+## KUHPerdata Pasal 1925
+
+> Pasal 1925 Pengakuan yang diberikan di hadapan Hakim, merupakan suatu bukti yang sempurna terhadap orang yang telah memberikannya, baik sendiri maupun dengan perantaraan seseorang yang diberi kuasa khusus untuk itu.
+
+## KUHPerdata Pasal 1929
+
+> Pasal 1929 Ada dua macam sumpah dihadapan Hakim: sumpah yang diperintahkan oleh pihak yang satu kepada pihak yang lain untuk pemutusan suatu perkara; sumpah itu disebut sumpah pemutus; sumpah yang diperintahkan oleh Hakim karena jabatan kepada salah satu pihak.
+
+## KUHPerdata Pasal 1907
+
+> Pasal 1907 Tiap kesaksian harus disertai keterangan tentang bagaimana saksi mengetahui kesaksiannya. Pendapat maupun dugaan khusus, yang diperoleh dengan memakai pikiran, bukanlah suatu kesaksian.
+
+## KUHPerdata Pasal 1963
+
+> Pasal 1963 Seseorang yang dengan itikad baik memperoleh suatu barang tak bergerak, suatu bunga, atau suatu piutang lain yang tidak harus dibayar atas tunjuk dengan suatu besit selama dua puluh tahun, memperoleh hak milik atasnya dengan jalan lewat waktu. Seseorang yang dengan itikad baik menguasai sesuatu selama tiga puluh tahun memperoleh hak milik tanpa dapat dipaksa untuk menunjukkan alas haknya.
+
+## KUHPerdata Pasal 1940
+
+> Pasal 1940 Hakim, karena jabatannya, dapat memerintahkan salah satu pihak yang berperkara untuk mengangkat sumpah, supaya dengan sumpah itu dapat diputuskan perkara itu atau dapat ditentukan jumlah uang yang dikabulkan.
+
+## KUHPerdata Pasal 1975
+
+> Pasal 1975 Bunga atas bunga abadi atau bunga cagak hidup; bunga atas tunjangan tahunan untuk pemeliharaan; harga sewa rumah dan tanah; bunga atas utang pinjaman, dan pada umumnya segala sesuatu yang harus dibayar tiap tahun atau tiap waktu tertentu yang lebih pendek; semua itu lewat waktu setelah lewatnya waktu lima tahun.
+
+## KUHPerdata Pasal 1889
+
+> Pasal 1889 Bila tanda alas hak yang asli yang sudah tidak ada lagi, maka salinannya memberikan bukti, dengan ketentuan-ketentuan sebagai berikut:  salinan pertama (gross) memberikan bukti yang sama dengan akta asli; demikian pula halnya salinan yang dibuat atas perintah Hakim di hadapan kedua belah pihak atau setelah kedua pihak ini dipanggil secara sah sebagaimana juga yang salinan dibuat di hadapan kedua belah pihak dengan persetujuan mereka;
+
+## KUHPerdata Pasal 1916
+
+> Pasal 1916 Persangkaan yang berdasarkan undang-undang ialah persangkaan yang dihubungkan dengan perbuatan tertentu atau peristiwa tertentu berdasarkan ketentuan undang-undang. Persangkaan semacam itu antara lain adalah;  perbuatan yang dinyatakan batal oleh undang-undang, karena perbuatan itu semata-mata berdasarkan dari sifat dan wujudnya, dianggap telah dilakukan untuk menghindari suatu ketentuan undang-undang; pernyataan undang-undang yang menyimpulkan adanya hak milik atau pembebasan utang dari keadaan tertentu; kekuatan yang diberikan oleh undang-undang kepada suatu putusan Hakim yang memperoleh kekuatan hukum yang pasti; kekuatan yang diberikan oleh undang-undang kepada pengakuan atau kepada sumpah salah satu pihak.
+
+## KUHPerdata Pasal 1694
+
+> Pasal 1694 Penitipan barang terjadi bila orang menerima barang orang lain dengan janji untuk menyimpannya dan kemudian mengembalikannya dalam keadaan yang sama.
+
+## KUHPerdata Pasal 1162
+
+> Pasal 1162 Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan. Pasal 1163  Hak itu pada hakikatnya tidak dapat dibagi-bagi, dan diadakan atas semua barang tak bergerak yang terikat secara keseluruhan, atas masing-masing dari barang-barang itu, dan atas tiap bagian dari barang-barang itu. Barang-barang tersebut tetap memikul beban itu meskipun barang-barang tersebut berpindah tangan kepada siapa pun juga.
+
+## KUHPerdata Pasal 830
+
+> Pasal 830 Pewarisan hanya terjadi karena kematian.
+
+## KUHPerdata Pasal 832
+
+> Pasal 832 Menurut undang-undang, yang berhak menjadi ahli waris ialah keluarga sedarah, baik yang sah menurut undang-undang maupun yang di luar perkawinan, dan suami atau isteri yang hidup terlama, menurut peraturan-peraturan berikut ini. Bila keluarga sedarah dan suami atau isteri yang hidup terlama tidak ada, maka semua harta peninggalan menjadi milik negara, yang wajib melunasi utang-utang orang yang meninggal tersebut, sejauh harga harta peninggalan mencukupi untuk itu.
+
+## KUHPerdata Pasal 931
+
+> Pasal 931 Surat wasiat hanya boleh dibuat, dengan akta olografis atau ditulis tangan sendiri, dengan akta umum atau dengan akta rahasia atau akta tertutup.
+
+## KUHPerdata Pasal 913
+
+> Pasal 913 Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dan harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat. Pasal 914  Bila pewaris hanya meninggalkan satu orang anak sah dalam garis ke bawah, maka legitieme portie itu terdiri dari seperdua dari harta peninggalan yang sedianya akan diterima anak itu pada pewarisan karena kematian. Bila yang meninggal meninggalkan dua orang anak, maka legitieme portie untuk tiap-tiap anak adalah dua pertiga bagian dari apa yang sedianya akan diterima tiap anak pada pewarisan karena kematian.
+
+## KUHPerdata Pasal 1792
+
+> Pasal 1792 Pemberian kuasa ialah suatu persetujuan yang berisikan pemberian kekuasaan kepada orang lain yang menerimanya untuk melaksanakan sesuatu atas nama orang yang memberikan kuasa.
+
+## KUHPerdata Pasal 1400
+
+> Pasal 1400 Subrogasi atau perpindahan hak kreditur kepada seorang pihak ketiga yang membayar kepada kreditur, dapat terjadi karena persetujuan atau karena undang-undang.
+
+## KUHPerdata Pasal 1425
+
+> Pasal 1425 Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut. Pasal 1426  Perjumpaan terjadi demi hukum, bahkan tanpa setahu debitur, dan kedua utang itu saling menghapuskan pada saat utang itu bersama-sama ada, bertimbal balik untuk jumlah yang sama.
+
+## KUHPerdata Pasal 1754
+
+> Pasal 1754 Pinjam pakai habis adalah suatu perjanjian, yang menentukan pihak pertama menyerahkan sejumlah barang yang dapat habis terpakai kepada pihak kedua dengan syarat bahwa pihak kedua itu akan mengembalikan barang sejenis kepada pihak pertama dalam jumlah dan keadaan yang sama.
+
+## KUHPerdata Pasal 1333
+
+> Pasal 1333 Suatu persetujuan harus mempunyai pokok berupa suatu barang yang sekurang-kurangnya ditentukan jenisnya. Jumlah barang itu tidak perlu pasti, asal saja jumlah itu kemudian dapat ditentukan atau dihitung.
+
+## KUHPerdata Pasal 1795
+
+> Pasal 1795 Pemberian kuasa dapat dilakukan secara khusus, yaitu hanya mengenai satu kepentingan tertentu atau lebih, atau secara umum, yaitu meliputi segala kepentingan pemberi kuasa.
+
+## KUHPerdata Pasal 1813
+
+> Pasal 1813 Pemberian kuasa berakhir: dengan penarikan kembali kuasa penerima kuasa; dengan pemberitahuan penghentian kuasanya oleh penerima kuasa; dengan meninggalnya, pengampuan atau pailitnya, baik pemberi kuasa maupun penerima kuasa dengan kawinnya perempuan yang memberikan atau menerima kuasa.
+
+## KUHPerdata Pasal 1875
+
+> Pasal 1875 Suatu tulisan di bawah tangan yang diakui kebenarannya oleh orang yang dihadapkan kepadanya atau secara hukum dianggap telah dibenarkan olehnya, menimbulkan bukti lengkap seperti suatu akta otentik bagi orang-orang yang menandatanganinya, ahli warisnya serta orang-orang yang mendapat hak dari mereka; ketentuan Pasal 1871 berlaku terhadap tulisan itu. Pasal 1876  Barangsiapa dihadapi dengan suatu tulisan di bawah tangan oleh orang yang mengajukan tuntutan terhadapnya, wajib mengakui atau memungkiri tanda tangannya secara tegas, tetapi bagi para ahli warisnya atau orang yang mendapat hak darinya, cukuplah mereka menerangkan bahwa mereka tidak mengakui tulisan atau tanda tangan itu sebagai tulisan atau tanda tangan orang yang mereka wakili.
+
+## KUHPerdata Pasal 1242
+
+> Pasal 1242 Jika perikatan itu bertujuan untuk tidak berbuat sesuatu, maka pihak mana pun yang berbuat bertentangan dengan perikatan itu, karena pelanggaran itu saja, diwajibkan untuk mengganti biaya, kerugian dan bunga.
+
+## KUHPerdata Pasal 1959
+
+> Pasal 1959 Orang yang menguasai suatu barang untuk orang lain, begitu pula ahli warisnya, sekali-kali tidak dapat memperoleh sesuatu dengan jalan lewat waktu, berapa lama pun waktu yang telah lewat. Demikian pula seorang penyewa, seorang penyimpan, seorang penikmat hasil, dan semua orang lain yang memegang suatu barang berdasarkan suatu persetujuan dengan pemiliknya, tak dapat memperoleh barang itu.

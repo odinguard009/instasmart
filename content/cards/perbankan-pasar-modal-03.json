@@ -142,22 +142,33 @@
     "topicId": "perbankan-pasar-modal",
     "subTopicId": "perbankan",
     "account": "saldo.aman",
-    "question": "Bank Perkreditan Rakyat (BPR) menjalankan kegiatan…",
+    "question": "BPR (kini Bank Perekonomian Rakyat) menjalankan kegiatan usaha…",
     "options": [
-      "penghimpunan dana dan penyaluran kredit tanpa lalu lintas pembayaran",
+      "konvensional atau syariah tanpa memberikan jasa lalu lintas giral secara langsung",
       "hanya perdagangan valuta asing",
       "penjaminan simpanan",
       "emisi saham"
     ],
     "answerIndex": 0,
-    "explanation": "BPR tidak memberi jasa lalu lintas pembayaran. Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 4 UU Perbankan).",
+    "explanation": "BPR tidak memberikan jasa dalam lalu lintas giral secara langsung. Dasar: UU Perbankan (diubah UU 4/2023) Pasal 1 angka 4.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
       "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 4 UU Perbankan)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU Perbankan Pasal 1 angka 4 (definisi BPR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "Bank Perekonomian Rakyat yang selanjutnya disingkat BPR adalah Bank yang melaksanakan kegiatan usaha secara konvensional a tau berdasarkan Prinsip Syariah yang dalam kegiatannya tidak memberikan jasa dalam lalu lintas giral secara langsung."
+        }
+      ]
+    }
   },
   {
     "id": "bank-gen-007",

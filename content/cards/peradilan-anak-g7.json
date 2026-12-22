@@ -663,21 +663,32 @@
     "account": "ruang.anak",
     "question": "Pelaksanaan diversi harus memperhatikan…",
     "options": [
-      "kesepakatan para pihak dan kepentingan korban",
+      "kepentingan korban serta kesejahteraan dan tanggung jawab Anak",
       "kepentingan pejabat semata dalam ketentuan yang berlaku",
       "tekanan media semata",
       "keinginan jaksa semata",
       "harga barang semata"
     ],
     "answerIndex": 0,
-    "explanation": "Proses diversi wajib memperhatikan antara lain kepentingan korban. Dasar: UU 11/2012 Pasal 8 ayat (3): “kepentingan korban;”",
+    "explanation": "Proses diversi wajib memperhatikan antara lain kepentingan korban serta kesejahteraan dan tanggung jawab Anak. Dasar: UU 11/2012 Pasal 8 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
       "reference": "UU 11/2012 (SPPA) Pasal 8 ayat (3)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 11/2012 Pasal 8 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-diversi.md",
+          "quote": "Proses Diversi wajib memperhatikan: > kepentingan korban; > kesejahteraan dan tanggung jawab Anak; > penghindaran stigma negatif;"
+        }
+      ]
+    }
   },
   {
     "id": "pa-anak-g7-022",

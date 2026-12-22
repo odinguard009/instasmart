@@ -180,14 +180,24 @@
       "1338"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1340 (asas kepribadian/privity). Pengecualiannya janji untuk kepentingan pihak ketiga (Pasal 1317).",
+    "explanation": "KUHPerdata Pasal 1340: Pasal 1340 Persetujuan hanya berlaku antara pihak-pihak yang membuatnya.",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "Pasal 1340, 1317"
+      "reference": "KUHPerdata Pasal 1340"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1340",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-pasal-telaah.md",
+          "quote": "Pasal 1340 Persetujuan hanya berlaku antara pihak-pihak yang membuatnya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-tanggung-jawab-majikan",

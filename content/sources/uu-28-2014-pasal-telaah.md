@@ -22,3 +22,7 @@
 ## UU 28/2014 Pasal 87 jo Putusan MK 28/PUU-XXIII/2025 (paragraf utuh)
 
 > Pengguna sebagaimana dimaksud pada ayat (1) membuat perjanjian dengan Lembaga Manajemen Kolektif yang berisi kewajiban untuk membayar Royalti atas Hak Cipta dan Hak Terkait yang digunakan. Tidak dianggap sebagai pelanggaran Undang-Undang ini, pemanfaatan Ciptaan dan/atau produk Hak Terkait secara komersial oleh pengguna sepanjang pengguna telah melakukan dan memenuhi kewajiban sesuai perjanjian dengan Lembaga Manajemen Kolektif.
+
+## UU 28/2014 Pasal 113
+
+> Setiap Orang yang dengan tanpa hak dan/atau tanpa izin Pencipta atau pemegang Hak Cipta melakukan pelanggaran hak ekonomi Pencipta sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf c, huruf d, huruf f, dan/atau huruf h untuk Penggunaan Secara Komersial dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan/atau pidana denda paling banyak Rp500.000.000,00

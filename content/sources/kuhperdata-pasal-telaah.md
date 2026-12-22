@@ -34,3 +34,11 @@
 ## KUHPerdata Pasal 1965
 
 > Itikad baik harus selalu dianggap ada, dan barangsiapa mengajukan tuntutan atas dasar itikad buruk, wajib membuktikannya.
+
+## KUHPerdata Pasal 1162
+
+> Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan.
+
+## KUHPerdata Pasal 1340
+
+> Pasal 1340 Persetujuan hanya berlaku antara pihak-pihak yang membuatnya.

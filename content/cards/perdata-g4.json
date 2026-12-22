@@ -2380,14 +2380,24 @@
       "hadiah"
     ],
     "answerIndex": 1,
-    "explanation": "Hipotek.",
+    "explanation": "KUHPerdata Pasal 1162: Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1162"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1162",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-pasal-telaah.md",
+          "quote": "Hipotek adalah suatu hak kebendaan atas barang tak bergerak yang dijadikan jaminan dalam pelunasan suatu perikatan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-085",

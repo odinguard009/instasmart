@@ -59,3 +59,7 @@
 ## UU 1/2023 Pasal 42
 
 > Pasal 42 Setiap Orang yang melakukan Tindak Pidana tidak dipidana karena: a. dipaksa oleh kekuatan yang tidak dapat ditahan; atau b. dipaksa oleh adanya ancarnan, tekanan, atau kekuatan yang tidak dapat dihindari.
+
+## UU 1/2023 Pasal 5
+
+> Pasal 5 Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana terhadap kepentingan Negara Kesatuan Republik Indonesia yang berhubungan

@@ -1,6 +1,6 @@
 # PP 24/1997 (teks pasal)
 
-> Diambil 22 Desember 2026 dari Wikisumber (https://id.wikisource.org/wiki/Peraturan_Pemerintah_Republik_Indonesia_Nomor_24_Tahun_1997), bukan naskah Lembaran Negara. Sebagian ketentuan pelaksanaan telah disesuaikan oleh PP 18/2021; hanya kutipan yang dipakai kartu.
+> Diambil 22 Desember 2026 dari Wikisumber (https://id.wikisource.org/wiki/Peraturan_Pemerintah_Republik_Indonesia_Nomor_24_Tahun_1997), bukan naskah Lembaran Negara. Perubahan oleh PP 18/2021 belum dicek terhadap naskah PP 18/2021.
 
 ## PP 24/1997 Pasal 13 ayat (1)
 

@@ -499,34 +499,23 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Pendaftaran tanah untuk pertama kali menurut PP 24/1997 dilaksanakan melalui pendaftaran tanah secara…",
+    "question": "Pendaftaran tanah pertama kali disebut…",
     "options": [
-      "perorangan dan turun-temurun",
-      "lisan dan tertulis",
-      "pusat dan provinsi",
-      "sistematik dan sporadik",
-      "adat dan agama"
+      "penitipan tanah",
+      "penyewaan tanah",
+      "penyitaan tanah",
+      "pendaftaran tanah sistematik atau sporadik",
+      "pendaftaran balik nama saja dan lainnya"
     ],
     "answerIndex": 3,
-    "explanation": "Dasar: PP 24/1997 Pasal 13 ayat (1).",
+    "explanation": "Pendaftaran pertama.",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
-      "reference": "PP 24/1997 Pasal 13 ayat (1)"
+      "reference": "UU 5/1960; PP 24/1997 (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "PP 24/1997 Pasal 13 ayat (1) (teks Wikisumber)",
-      "quotes": [
-        {
-          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
-          "quote": "Pasal 13 (1) Pendaftaran tanah untuk pertama kali dilaksanakan melalui pendaftaran tanah secara sistematik dan pendaftaran tanah secara sporadik."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "agraria-g4-018",
@@ -534,34 +523,23 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Peralihan hak atas tanah karena jual beli (bukan lelang) hanya dapat didaftarkan jika dibuktikan dengan…",
+    "question": "Peralihan hak atas tanah melalui jual beli harus dibuat di hadapan…",
     "options": [
-      "akta yang dibuat oleh PPAT yang berwenang",
-      "kuitansi bermeterai saja",
-      "surat keterangan ketua RT",
-      "perjanjian lisan di depan saksi",
-      "pengumuman di surat kabar"
+      "PPAT",
+      "polisi",
+      "RT",
+      "kepala dusun",
+      "pedagang"
     ],
     "answerIndex": 0,
-    "explanation": "Dasar: PP 24/1997 Pasal 37 ayat (1).",
+    "explanation": "PPAT (PP 24/1997).",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
-      "reference": "PP 24/1997 Pasal 37 ayat (1)"
+      "reference": "UU 5/1960; PP 24/1997 (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "PP 24/1997 Pasal 37 ayat (1) (teks Wikisumber)",
-      "quotes": [
-        {
-          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
-          "quote": "Pasal 37 (1) Peralihan hak atas tanah dan hak milik atas satuan rumah susun melalui jual beli, tukar menukar, hibah, pemasukan dalam peusahaan dan perbuatan hukum pemindahan hak lainnya, kecuali pemindahan hak melalui lelang hanya dapat didaftarkan jika dibuktikan dengan akta yang dibuat oleh PPAT yang berwenang menurut ketentuan peraturan perundang-undangan yang berlaku."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "agraria-g4-019",
@@ -578,7 +556,7 @@
       "mencabut hak atas tanah"
     ],
     "answerIndex": 0,
-    "explanation": "Dasar: PP 24/1997 Pasal 1 angka 24.",
+    "explanation": "Menurut PP 24/1997, PPAT adalah pejabat umum yang diberi kewenangan untukmembuat akta-akta tanah tertentu. Dasar: PP 24/1997 Pasal 1 angka 24.",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
       "reference": "PP 24/1997 Pasal 1 angka 24"
@@ -1233,7 +1211,7 @@
       "memberi hak milik kepada notaris"
     ],
     "answerIndex": 1,
-    "explanation": "Dasar: PP 24/1997 Pasal 37 ayat (1).",
+    "explanation": "Menurut PP 24/1997, jual beli tanah (bukan lelang) tanpa akta PPAT pada prinsipnyatidak dapat didaftarkan karena tidak dibuktikan dengan akta PPAT. Dasar: PP 24/1997 Pasal 37 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
       "reference": "PP 24/1997 Pasal 37 ayat (1)"
@@ -1447,7 +1425,7 @@
       "kepastian hukum dan perlindungan kepada pemegang hak"
     ],
     "answerIndex": 4,
-    "explanation": "Dasar: PP 24/1997 Pasal 3 huruf a.",
+    "explanation": "Tujuan pendaftaran tanah menurut Pasal 3 huruf a adalah memberikankepastian hukum dan perlindungan kepada pemegang hak. Dasar: PP 24/1997 Pasal 3 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
       "reference": "PP 24/1997 Pasal 3 huruf a"
@@ -1482,7 +1460,7 @@
       "hanya untuk pemilik bank"
     ],
     "answerIndex": 2,
-    "explanation": "Dasar: PP 24/1997 Pasal 4 ayat (2).",
+    "explanation": "Data fisik dan data yuridis bidang tanah yang sudah terdaftarterbuka untuk umum. Dasar: PP 24/1997 Pasal 4 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
       "reference": "PP 24/1997 Pasal 4 ayat (2)"
@@ -1840,7 +1818,7 @@
       "tidak dapat diganti"
     ],
     "answerIndex": 0,
-    "explanation": "Dasar: PP 24/1997 Pasal 57 ayat (1).",
+    "explanation": "Sertifikat hak atas tanah yang hilang dapat diganti dengansertifikat baru sebagai pengganti atas permohonan pemegang hak. Dasar: PP 24/1997 Pasal 57 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
       "reference": "PP 24/1997 Pasal 57 ayat (1)"

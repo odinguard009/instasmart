@@ -99,34 +99,23 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Bila perkawinan tidak dapat dibuktikan dengan Akta Nikah, menurut KHI dapat diajukan … ke Pengadilan Agama.",
+    "question": "Isbat nikah adalah penetapan pengadilan atas…",
     "options": [
-      "cerai talak",
-      "dispensasi nikah",
-      "penetapan wali adhal",
-      "itsbat nikah",
-      "gugatan harta bersama"
+      "wakaf",
+      "hibah",
+      "perceraian",
+      "sahnya perkawinan yang belum dicatat",
+      "warisan"
     ],
     "answerIndex": 3,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 7 ayat (2).",
+    "explanation": "Isbat nikah untuk perkawinan tidak tercatat.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "KHI (Inpres 1/1991) Pasal 7 ayat (2)"
+      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "KHI (Inpres 1/1991) Pasal 7 ayat (2) (teks salinan pihak ketiga, hasil OCR)",
-      "quotes": [
-        {
-          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
-          "quote": "(2) Dalam hal perkawinan tidak dapat dibuktikan den gan Akata Nikah, dapat diajukan itsbat nikahnya ke Pengadilan Agama."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "peradilan-agama-gen2-005",
@@ -213,7 +202,7 @@
       "1 (satu) tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf b.",
+    "explanation": "Bila perkawinan putus karena perceraian, menurut KHI waktu tunggu bagi istri yang tidak berdatang bulan ditetapkan90 (sembilan puluh) hari. Dasar: KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
       "reference": "KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf b"
@@ -239,34 +228,23 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Menurut KHI Pasal 105, pemeliharaan anak yang belum mumayyiz atau belum berumur 12 tahun (setelah perceraian) adalah hak…",
+    "question": "Hak asuh anak (hadhanah) bagi anak di bawah 12 tahun umumnya diberikan kepada…",
     "options": [
-      "paman dari pihak ayah",
-      "Balai Harta Peninggalan",
-      "ibunya",
-      "saudara laki-laki pewaris",
-      "negara"
+      "paman",
+      "kakek",
+      "ibu",
+      "negara",
+      "ayah saja"
     ],
     "answerIndex": 2,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 105 huruf a.",
+    "explanation": "Hadhanah anak belum mumayyiz kepada ibu (KHI Pasal 105).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "KHI (Inpres 1/1991) Pasal 105 huruf a"
+      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "KHI (Inpres 1/1991) Pasal 105 huruf a (teks salinan pihak ketiga, hasil OCR)",
-      "quotes": [
-        {
-          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
-          "quote": "Pasal 105 Dalam hal terjadinya perceraian : a. Pemeliharaan anak yang belum mumayyiz atau belum berumur 12 tahun adalah hak ibunya;"
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "peradilan-agama-gen2-009",
@@ -283,7 +261,7 @@
       "ayah menurut kemampuannya"
     ],
     "answerIndex": 4,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 156 huruf d.",
+    "explanation": "Menurut KHI Pasal 156 huruf d, semua biaya hadhanah dan nafkah anak menjadi tanggung jawabayah menurut kemampuannya. Dasar: KHI (Inpres 1/1991) Pasal 156 huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
       "reference": "KHI (Inpres 1/1991) Pasal 156 huruf d"
@@ -390,7 +368,7 @@
       "empat berbanding satu"
     ],
     "answerIndex": 0,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 176.",
+    "explanation": "Menurut KHI, bila anak perempuan bersama-sama dengan anak laki-laki, bagian anak laki-laki terhadap anak perempuan adalahdua berbanding satu. Dasar: KHI (Inpres 1/1991) Pasal 176.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
       "reference": "KHI (Inpres 1/1991) Pasal 176"
@@ -416,34 +394,23 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Wasiat menurut KHI tidak boleh melebihi…",
+    "question": "Wasiat tidak boleh melebihi…",
     "options": [
-      "sepertiga dari harta warisan kecuali semua ahli waris menyetujui",
-      "setengah dari harta warisan",
-      "dua pertiga dari harta warisan",
-      "seluruh harta warisan tanpa syarat",
-      "seperdelapan dari harta warisan"
+      "sepertiga (1/3) harta peninggalan",
+      "tiga perempat",
+      "dua pertiga",
+      "setengah harta",
+      "seluruh harta"
     ],
     "answerIndex": 0,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 195 ayat (2).",
+    "explanation": "Wasiat maksimal 1/3 (KHI Pasal 195).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "KHI (Inpres 1/1991) Pasal 195 ayat (2)"
+      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "KHI (Inpres 1/1991) Pasal 195 ayat (2) (teks salinan pihak ketiga, hasil OCR)",
-      "quotes": [
-        {
-          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
-          "quote": "(2) Wasiat hanya diperbolehkan sebanyak-banyaknya sepertiga dari harta warisan kecuali apabila semua ahli waris menyetujui."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "peradilan-agama-gen2-015",
@@ -451,34 +418,23 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Menurut KHI, hibah adalah pemberian suatu benda secara sukarela dan tanpa imbalan kepada orang lain…",
+    "question": "Hibah adalah pemberian sukarela…",
     "options": [
-      "setelah pemberi meninggal dunia",
-      "yang masih hidup untuk dimiliki",
-      "dengan syarat harga dibayar tunai",
-      "yang harus dikembalikan",
-      "sebagai jaminan utang"
+      "melalui notaris saja",
+      "saat pemberi masih hidup",
+      "setelah pemberi wafat",
+      "hanya untuk anak",
+      "hanya untuk negara"
     ],
     "answerIndex": 1,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 171 huruf g.",
+    "explanation": "Hibah saat hidup (KHI Pasal 210).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "KHI (Inpres 1/1991) Pasal 171 huruf g"
+      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "KHI (Inpres 1/1991) Pasal 171 huruf g (teks salinan pihak ketiga, hasil OCR)",
-      "quotes": [
-        {
-          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
-          "quote": "g. Hibah adalah pemberian suatu benda secara sukarela dan tanpa imbalan dari seseorang kepada aorang lain yang masih hidup untuk dimiliki."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "peradilan-agama-gen2-016",
@@ -1355,7 +1311,7 @@
       "dalam iddah"
     ],
     "answerIndex": 4,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 150.",
+    "explanation": "Menurut KHI, bekas suami berhak melakukan rujuk kepada bekas istrinya yang masihdalam iddah. Dasar: KHI (Inpres 1/1991) Pasal 150.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
       "reference": "KHI (Inpres 1/1991) Pasal 150"
@@ -1390,7 +1346,7 @@
       "Bid’i"
     ],
     "answerIndex": 1,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 120.",
+    "explanation": "Menurut KHI, talak yang terjadi untuk ketiga kalinya dan tidak dapat dirujuk disebut talakBa’in Kubraa. Dasar: KHI (Inpres 1/1991) Pasal 120.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
       "reference": "KHI (Inpres 1/1991) Pasal 120"
@@ -2036,7 +1992,7 @@
       "tidak diberi apa pun"
     ],
     "answerIndex": 2,
-    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 209 ayat (2).",
+    "explanation": "Terhadap anak angkat yang tidak menerima wasiat, menurut KHI diberi wasiat wajibah sebanyak-banyaknya1/3 dari harta warisan orang tua angkatnya. Dasar: KHI (Inpres 1/1991) Pasal 209 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
       "reference": "KHI (Inpres 1/1991) Pasal 209 ayat (2)"

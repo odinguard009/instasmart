@@ -506,33 +506,22 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Peralihan hak atas tanah karena jual beli (bukan lelang) hanya dapat didaftarkan jika dibuktikan dengan…",
+    "question": "Peralihan hak atas tanah karena jual beli harus dibuktikan dengan…",
     "options": [
-      "akta yang dibuat oleh PPAT yang berwenang",
-      "kuitansi bermeterai saja",
-      "surat keterangan ketua RT",
-      "perjanjian lisan di depan saksi"
+      "akta PPAT",
+      "kwitansi saja",
+      "surat pernyataan sepihak",
+      "catatan di buku tamu"
     ],
     "answerIndex": 0,
-    "explanation": "Dasar: PP 24/1997 Pasal 37 ayat (1).",
+    "explanation": "Peralihan hak melalui jual beli dibuktikan dengan akta yang dibuat PPAT.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "PP 24/1997 Pasal 37 ayat (1)"
+      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "PP 24/1997 Pasal 37 ayat (1) (teks Wikisumber)",
-      "quotes": [
-        {
-          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
-          "quote": "Pasal 37 (1) Peralihan hak atas tanah dan hak milik atas satuan rumah susun melalui jual beli, tukar menukar, hibah, pemasukan dalam peusahaan dan perbuatan hukum pemindahan hak lainnya, kecuali pemindahan hak melalui lelang hanya dapat didaftarkan jika dibuktikan dengan akta yang dibuat oleh PPAT yang berwenang menurut ketentuan peraturan perundang-undangan yang berlaku."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "agr-gen-019",

@@ -597,23 +597,34 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Perda kabupaten/kota dapat dibatalkan oleh pemerintah pusat jika…",
+    "question": "Putusan MK 137/PUU-XIII/2015 menyatakan inkonstitusional pembatalan Perda kabupaten/kota oleh…",
     "options": [
-      "dibuat secara lisan",
-      "bertentangan dengan peraturan yang lebih tinggi",
-      "ditandatangani bupati",
-      "tidak disukai warga",
-      "dicetak di luar daerah dalam ketentuan yang berlaku"
+      "Mahkamah Agung",
+      "gubernur dan mendagri",
+      "DPRD kabupaten/kota",
+      "Pengadilan Negeri",
+      "bupati atau wali kota"
     ],
     "answerIndex": 1,
-    "explanation": "Pembatalan perda (perlu dicek).",
+    "explanation": "Gubernur dan Mendagri tidak lagi berwenang membatalkan Perda kabupaten/kota. Dasar: Putusan MK 137/PUU-XIII/2015.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 tentang pembentukan peraturan perundang-undangan; UUD NRI 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019; UUD NRI 1945 Pasal 24A dan 24C (perlu dicek naskah resmi)"
+      "reference": "Putusan MK 137/PUU-XIII/2015"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Putusan MK 137/PUU-XIII/2015",
+      "quotes": [
+        {
+          "sourceFile": "putusan-mk-pembatalan-perda-berita.md",
+          "quote": "Mahkamah menyatakan aturan mekanisme pembatalan peraturan daerah (perda) kabupaten/kota oleh gubernur dan mendagri inkonstitusional."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g6-025",
@@ -704,23 +715,34 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Ketentuan tentang lembaran daerah berlaku untuk…",
+    "question": "Menurut Pasal 86 ayat (1) UU 12/2011, yang diundangkan dalam Lembaran Daerah adalah…",
     "options": [
-      "peraturan daerah dan keputusan kepala daerah tertentu",
-      "perjanjian internasional dalam ketentuan yang berlaku",
-      "Tap MPR",
-      "undang-undang nasional",
-      "putusan MK"
+      "Peraturan Daerah Provinsi dan Peraturan Daerah Kabupaten/Kota",
+      "Peraturan Gubernur dan Peraturan Bupati/Walikota",
+      "Peraturan Presiden dan Peraturan Menteri",
+      "Peraturan Desa dan keputusan kepala desa",
+      "Undang-Undang dan Peraturan Pemerintah"
     ],
     "answerIndex": 0,
-    "explanation": "Lembaran daerah (perlu dicek).",
+    "explanation": "Perkada diundangkan dalam Berita Daerah (ayat 2). Dasar: UU 12/2011 Pasal 86 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 tentang pembentukan peraturan perundang-undangan; UUD NRI 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019; UUD NRI 1945 Pasal 24A dan 24C (perlu dicek naskah resmi)"
+      "reference": "UU 12/2011 Pasal 86 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 86 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Pasal 86 (1) Peraturan Perundang-undangan yang diundangkan dalam Lembaran Daerah adalah Peraturan Daerah Provinsi dan Peraturan Daerah Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g6-030",

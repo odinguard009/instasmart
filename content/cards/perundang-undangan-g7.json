@@ -490,23 +490,34 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Peraturan Daerah dapat dibatalkan oleh pemerintah pusat jika…",
+    "question": "Setelah Putusan MK 137/PUU-XIII/2015 dan 56/PUU-XIV/2016, pembatalan Perda provinsi maupun kabupaten/kota ditempuh melalui…",
     "options": [
-      "tidak disukai pejabat pusat dalam ketentuan yang berlaku",
-      "dibuat tanpa stempel",
-      "ditulis dalam bahasa daerah",
-      "tidak sama dengan adat",
-      "bertentangan dengan kepentingan umum atau peraturan lebih tinggi"
+      "keputusan Menteri Dalam Negeri",
+      "keputusan gubernur",
+      "pengujian di Mahkamah Konstitusi",
+      "keputusan presiden",
+      "judicial review ke MA"
     ],
     "answerIndex": 4,
-    "explanation": "Pembatalan perda (perlu dicek).",
+    "explanation": "Executive review atas Perda dihapus oleh MK. Dasar: Putusan MK 56/PUU-XIV/2016.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 pembentukan peraturan; UUD NRI 1945; UU MK dan UU MA)",
-      "reference": "UU 12/2011 jo. UU 15/2019; UUD NRI 1945 Pasal 24A dan 24C; UU 24/2003 jo. UU 8/2011 (MK) (perlu dicek naskah resmi)"
+      "reference": "Putusan MK 56/PUU-XIV/2016"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Putusan MK 56/PUU-XIV/2016",
+      "quotes": [
+        {
+          "sourceFile": "putusan-mk-pembatalan-perda-berita.md",
+          "quote": "pembatalan Perda Kabupaten/Kota dan Perda Provinsi hanya bisa ditempuh melalui judicial review ke MA."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g7-019",

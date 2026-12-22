@@ -233,3 +233,7 @@
 ## UU 12/2011 Pasal 8 ayat (1)
 
 > (1) Jenis Peraturan Perundang-undangan selain sebagaimana dimaksud dalam Pasal 7 ayat (1) mencakup peraturan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi,
+
+## UU 12/2011 Pasal 86 ayat (1)
+
+> Pasal 86 (1) Peraturan Perundang-undangan yang diundangkan dalam Lembaran Daerah adalah Peraturan Daerah Provinsi dan Peraturan Daerah Kabupaten/Kota.

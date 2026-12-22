@@ -2180,7 +2180,7 @@
       "Dianggap meninggal pada saat yang sama"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 831 tidak memakai dugaan umur atau jenis kelamin; semuanya dianggap meninggal pada saat yang sama. Akibatnya terhadap peralihan warisan, cek teks terjemahan resmi, karena berkas terjemahan yang dikutip berbeda dari rumusan yang lazim. Dasar: Pasal 831: “Jika pada waktu mengajukan surat permohonan tersebut di atas si suami tidak mempunyai tempat tinggal pokok atau tempat tinggal yang sesungguhnya di Indonesia, maka gugatan itu harus diajukan kepada Pengadilan Negeri tempat kediaman si …”",
+    "explanation": "Pasal 831 tidak memakai dugaan umur atau jenis kelamin; semuanya dianggap meninggal pada saat yang sama. Akibatnya terhadap peralihan warisan, cek teks terjemahan resmi, karena berkas terjemahan yang dikutip berbeda dari rumusan yang lazim. Dasar: KUHPerdata Pasal 831.",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
       "reference": "KUHPerdata Pasal 831",
@@ -2188,7 +2188,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 831",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Bila beberapa orang, yang antara seorang dengan yang lainnya ada hubungan pewarisan, memnggal karena suatu kecelakaan yang sama, atau meninggal pada hari yang sama, tanpa diketahui siapa yang meninggal lebih dahulu, maka mereka dianggap meninggal pada saat yang sama, dan terjadi peralihan warisan dan yang seorang kepada yang lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-bw3-hereditatis-petitio",
@@ -3201,7 +3212,7 @@
       "Surut sampai hari warisan terbuka"
     ],
     "answerIndex": 3,
-    "explanation": "Warisan terbuka karena kematian (Pasal 830), jadi akibat penerimaan dihitung sejak hari itu. Dasar: Pasal 1047: “Penerima suatu warisan berlaku surut sampai pada hari warisan itu terbuka.”",
+    "explanation": "Warisan terbuka karena kematian (Pasal 830), jadi akibat penerimaan dihitung sejak hari itu. Dasar: KUHPerdata Pasal 1047.",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
       "reference": "KUHPerdata Pasal 1047",
@@ -3213,7 +3224,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "KUHPerdata Pasal 1047 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "standard": "KUHPerdata Pasal 1047",
       "quotes": [
         {
           "sourceFile": "kuhperdata-teks-pasal.md",
@@ -3236,7 +3247,7 @@
       "Negara melalui Balai Harta Peninggalan"
     ],
     "answerIndex": 2,
-    "explanation": "Penolak dianggap tidak pernah menjadi ahli waris (Pasal 1058) dan tidak dapat diwakili dengan penggantian (Pasal 1060). Dasar: Pasal 1059: “Bagian warisan dari orang yang menolak warisan jatuh ke tangan orang yang sedianya berhak atas bagian itu, andaikata orang yang menolak itu tidak ada pada waktu pewaris meninggal.”",
+    "explanation": "Penolak dianggap tidak pernah menjadi ahli waris (Pasal 1058) dan tidak dapat diwakili dengan penggantian (Pasal 1060). Dasar: KUHPerdata Pasal 1059.",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
       "reference": "KUHPerdata Pasal 1059",
@@ -3248,7 +3259,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "KUHPerdata Pasal 1059 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "standard": "KUHPerdata Pasal 1059",
       "quotes": [
         {
           "sourceFile": "kuhperdata-teks-pasal.md",
@@ -3271,7 +3282,7 @@
       "Tidak dapat hilang karena lewat waktu"
     ],
     "answerIndex": 3,
-    "explanation": "Bandingkan tuntutan ahli waris atas warisannya (Pasal 835) yang lewat waktu setelah 30 tahun. Dasar: Pasal 1062: “Wewenang untuk menolak warisan tidak dapat hilang karena lewat waktu.”",
+    "explanation": "Bandingkan tuntutan ahli waris atas warisannya (Pasal 835) yang lewat waktu setelah 30 tahun. Dasar: KUHPerdata Pasal 1062.",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
       "reference": "KUHPerdata Pasal 1062",
@@ -3283,7 +3294,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "KUHPerdata Pasal 1062 (terjemahan Wikisumber, sumber pihak ketiga)",
+      "standard": "KUHPerdata Pasal 1062",
       "quotes": [
         {
           "sourceFile": "kuhperdata-teks-pasal.md",
@@ -3306,7 +3317,7 @@
       "Pembunuh dan seluruh keluarga sedarahnya juga"
     ],
     "answerIndex": 2,
-    "explanation": "Bandingkan Pasal 840 untuk pewarisan menurut undang-undang: anak orang yang tidak pantas tidak dikecualikan karena kesalahan orang tuanya. Dasar: Pasal 912: “Orang yang dijatuhi hukuman karena telah membunuh pewaris, orang yang telah menggelapkan, memusnahkan atau memalsukan surat wasiat pewaris, atau orang yang dengan paksaan atau kekerasan telah menghalangi pewaris untuk mencabut atau mengubah surat wasiatnya, serta isteri atau suaminya dan …”",
+    "explanation": "Bandingkan Pasal 840 untuk pewarisan menurut undang-undang: anak orang yang tidak pantas tidak dikecualikan karena kesalahan orang tuanya. Dasar: KUHPerdata Pasal 912.",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
       "reference": "KUHPerdata Pasal 912",

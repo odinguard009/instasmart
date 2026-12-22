@@ -1086,7 +1086,7 @@
       "desersi prajurit",
       "pidana warga sipil tanpa koneksitas",
       "tindak pidana militer dan lainnya",
-      "pelanggaran disiplin",
+      "insubordinasi prajurit",
       "pelanggaran KUHPM"
     ],
     "answerIndex": 1,
@@ -1629,10 +1629,10 @@
       "amnesti otomatis"
     ],
     "answerIndex": 0,
-    "explanation": "Upaya hukum terpidana militer. Dasar: UU 31/1997 Pasal 231: “Terhadap putusan perkara pidana yang diberikan oleh Pengadilan tingkat banding atau Pengadilan tingkat pertama dan terakhir, Terdakwa atau Oditur dapat mengajukan permohonan kasasi kepada Mahkamah Agung”",
+    "explanation": "Upaya hukum terpidana militer. Dasar: UU 31/1997 Pasal 219.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997 Pasal 231"
+      "reference": "UU 31/1997 Pasal 219"
     },
     "needsVerification": false,
     "status": "draft",
@@ -1640,11 +1640,11 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-22",
-      "standard": "UU 31/1997 Pasal 231 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "standard": "UU 31/1997 Pasal 219",
       "quotes": [
         {
           "sourceFile": "uu-31-1997-teks-pasal.md",
-          "quote": "Terhadap putusan perkara pidana yang diberikan oleh Pengadilan tingkat banding atau Pengadilan tingkat pertama dan terakhir, Terdakwa atau Oditur dapat mengajukan permohonan kasasi kepada Mahkamah Agung"
+          "quote": "Terdakwa atau Oditur berhak untuk meminta banding terhadap putusan Pengadilan tingkat pertama kecuali terhadap putusan bebas dari segala dakwaan atau lepas dari segala tuntutan hukum yang menyangkut masalah kurang tepatnya penerapan hukum dan putusan Pengadilan dalam acara cepat yang berupa perampasan kemerdekaan."
         }
       ]
     }

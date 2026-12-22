@@ -99,3 +99,19 @@
 ## Penjelasan Pasal 10
 
 > Syarat sebagaimana dimaksud pada huruf a lebih kuat daripada syarat sebagaimana dimaksud pada huruf b.
+
+## UU 31/1997 Pasal 41 ayat (2)
+
+> Pengadilan Militer Tinggi memeriksa dan memutus pada tingkat banding perkara pidana yang telah diputus oleh Pengadilan Militer dalam daerah hukumnya yang dimintakan banding.
+
+## UU 31/1997 Pasal 219
+
+> Terdakwa atau Oditur berhak untuk meminta banding terhadap putusan Pengadilan tingkat pertama kecuali terhadap putusan bebas dari segala dakwaan atau lepas dari segala tuntutan hukum yang menyangkut masalah kurang tepatnya penerapan hukum dan putusan Pengadilan dalam acara cepat yang berupa perampasan kemerdekaan.
+
+## UU 31/1997 Pasal 192
+
+> Putusan Pengadilan hanya sah dan mempunyai kekuatan hukum apabila diucapkan di sidang terbuka untuk umum.
+
+## Pasal 231
+
+> Terhadap putusan perkara pidana yang diberikan oleh Pengadilan tingkat banding atau Pengadilan tingkat pertama dan terakhir, Terdakwa atau Oditur dapat mengajukan permohonan kasasi kepada Mahkamah Agung, kecuali terhadap putusan bebas dari segala dakwaan.

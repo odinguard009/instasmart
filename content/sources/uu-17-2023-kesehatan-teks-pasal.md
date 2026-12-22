@@ -103,3 +103,15 @@
 ## Pasal 60
 
 > dengan persetujuan perempuan hamil yang bersangkutan dan dengan persetujuan suami, kecuali korban perkosaan.
+
+## UU 17/2023 Pasal 302 ayat (1)
+
+> Dalam hal Tenaga Medis dan Tenaga Kesehatan yang mengetahui atau patut menduga adanya tindak pidana pada Pasien yang diberi Pelayanan Kesehatan, Tenaga Medis dan Tenaga Kesehatan berhak melaporkannya kepada aparat penegak hukum.
+
+## UU 17/2023 Pasal 290 ayat (2)
+
+> Pelimpahan kewenangan sebagaimana dimaksud pada ayat (1) terdiri atas pelimpahan secara mandat dan pelimpahan secara delegatif.
+
+## UU 17/2023 Pasal 312 huruf a
+
+> Setiap orang dilarang: a. tanpa hak menggunakan identitas berupa gelar atau bentuk lain yang menimbulkan kesan bagi masyarakat yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan yang telah memiliki STR dan/atau SIP;

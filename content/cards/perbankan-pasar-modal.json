@@ -230,14 +230,25 @@
       "Prospektus"
     ],
     "answerIndex": 3,
-    "explanation": "Prospektus mewujudkan prinsip keterbukaan (full disclosure). Informasi yang menyesatkan dalam prospektus dapat menimbulkan tanggung jawab perdata dan pidana.",
+    "explanation": "Prospektus mewujudkan prinsip keterbukaan (full disclosure). Informasi yang menyesatkan dalam prospektus dapat menimbulkan tanggung jawab perdata dan pidana. Dasar: UU 4/2023 UU 4/2023 (Pasal 1 angka 25 UU Pasar Modal).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal (sebagaimana diubah UU 4/2023 tentang P2SK)",
-      "reference": "Ketentuan prospektus dan keterbukaan"
+      "reference": "UU 4/2023 UU 4/2023 (Pasal 1 angka 25 UU Pasar Modal)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 UU 4/2023 (Pasal 1 angka 25 UU Pasar Modal) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-p2sk-teks-pasal.md",
+          "quote": "Prospektus adalah dokumen tertulis yang memuat informasi Emiten dan informasi lain sehubungan dengan Penawaran Umum dengan tujuan agar Pihak lain membeli Efek."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-lps-dua-m",

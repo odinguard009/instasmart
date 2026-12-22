@@ -49,10 +49,10 @@
       "hak berdagang"
     ],
     "answerIndex": 3,
-    "explanation": "Kerahasiaan medis.",
+    "explanation": "Kerahasiaan medis. Dasar: UU 17/2023 Pasal 4 ayat (1) huruf i.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 4 ayat (1) huruf i"
     },
     "needsVerification": true,
     "status": "draft",
@@ -191,10 +191,10 @@
       "iklan produk dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Pembukaan rekam medis (perlu dicek).",
+    "explanation": "Pembukaan rekam medis (perlu dicek). Dasar: UU 17/2023 Pasal 4 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 4 ayat (4)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -274,14 +274,25 @@
       "menjual obat"
     ],
     "answerIndex": 0,
-    "explanation": "Kewajiban merujuk.",
+    "explanation": "Kewajiban merujuk. Dasar: UU 17/2023 Pasal 274 huruf e.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 274 huruf e"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 274 huruf e (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "merujuk Pasien ke Tenaga Medis atau Tenaga Kesehatan lain yang mempunyai kompetensi dan kewenangan yang sesuai. Pasal 275 (1) Tenaga Medis dan Tenaga Kesehatan yang menja"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-011",
@@ -298,14 +309,25 @@
       "menentukan pilihan pelayanan"
     ],
     "answerIndex": 4,
-    "explanation": "Hak menentukan pilihan.",
+    "explanation": "Hak menentukan pilihan. Dasar: UU 17/2023 Pasal 4 ayat (1) huruf f.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 4 ayat (1) huruf f"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 4 ayat (1) huruf f (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "f. menentukan sendiri Pelayanan Kesehatan yang diperlukan bagl dirinya secara mandiri dan bertanggung jawab; g. mendapatkan lingkungan yang"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-012",
@@ -370,10 +392,10 @@
       "kemampuan membayar lebih dulu"
     ],
     "answerIndex": 4,
-    "explanation": "Pertolongan darurat.",
+    "explanation": "Pertolongan darurat. Dasar: UU 17/2023 Pasal 174 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 174 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -387,17 +409,17 @@
     "account": "rekam.medis",
     "question": "Tanggung jawab rumah sakit atas kualitas pelayanan diatur dalam…",
     "options": [
-      "UU 44/2009",
+      "UU 17/2023",
       "UU 20/2003",
       "UU 5/1960",
       "UU 1/1974",
       "UU 36/1999"
     ],
     "answerIndex": 0,
-    "explanation": "Tanggung jawab RS.",
+    "explanation": "UU 17/2023 mencabut UU 18/2014 (Kesehatan Jiwa) dan UU 44/2009 (Rumah Sakit). Dasar: UU 17/2023 Pasal 454.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 454"
     },
     "needsVerification": true,
     "status": "draft",
@@ -586,10 +608,10 @@
       "kewajiban membayar denda"
     ],
     "answerIndex": 3,
-    "explanation": "Hak memilih fasilitas.",
+    "explanation": "Hak memilih fasilitas. Dasar: UU 17/2023 Pasal 4 ayat (1) huruf f.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 4 ayat (1) huruf f"
     },
     "needsVerification": true,
     "status": "draft",
@@ -634,14 +656,25 @@
       "keluarga tidak hadir"
     ],
     "answerIndex": 1,
-    "explanation": "Tindakan darurat.",
+    "explanation": "Tindakan darurat. Dasar: UU 17/2023 Pasal 293 ayat (9).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 293 ayat (9)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 293 ayat (9) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(9) Dalam hal keadaan Pasien sebagaimana dimaksud pada ayat (6) tidak cakap dan memerlukan tindakan Gawat Darurat, tetapi tidak ada pihak yang dapat dimintai persetqjuan, tidak diperlukan persetujuan tindakan. (10) Tindakan sebagaimana dimaksud pada"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-026",
@@ -658,10 +691,10 @@
       "petugas RT dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Persetujuan anak.",
+    "explanation": "Persetujuan anak. Dasar: UU 17/2023 Pasal 293 ayat (7).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 293 ayat (7)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1090,10 +1123,10 @@
       "agar pasien tidak minum"
     ],
     "answerIndex": 0,
-    "explanation": "Informasi efek samping.",
+    "explanation": "Informasi efek samping. Dasar: UU 17/2023 Pasal 276 huruf a-b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 276 huruf a-b"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1666,14 +1699,25 @@
       "keinginan atasan"
     ],
     "answerIndex": 3,
-    "explanation": "Batas kewenangan.",
+    "explanation": "Batas kewenangan. Dasar: UU 17/2023 Pasal 285 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 285 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 285 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Pasal 285 (1) Tenaga Medis dan Tenaga Kesehatan dalam menjalankan praktik harus dilakukan sesuai dengan kewenangan yang didasarkan pada kompetensi yang dimilikinya. (2) Tenaga EUl( INOONESI.A -L22- (2) Tenaga Medis dan T"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-069",

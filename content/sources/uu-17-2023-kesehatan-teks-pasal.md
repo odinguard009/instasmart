@@ -183,3 +183,99 @@
 ## UU 17/2023 Pasal 274 huruf a
 
 > a. memberikan Pelayanan Kesehatan sesuai dengan standar profesi, standar pelayanan profesi, standar prosedur operasional, dan etika profesi serta kebutuhan Kesehatan Pasien;
+
+## UU 17/2023 Undang-Undang (judul)
+
+> UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 17 TAHUN 2023 TENTANG KESEHATAN DENGAN RAHMATTUHAN
+
+## UU 17/2023 Pasal 276 huruf a-b
+
+> a. mendapatkan informasi mengenai Kesehatan dirinya; b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya; c. mendapat
+
+## UU 17/2023 Pasal 4 ayat (1) huruf h
+
+> h. menerima atau menolak sebagian atau seluruh tindakan pertolongan yang akan diberikan kepadanya setelah menerima dan memahami informasi mengenai tindakan tersebut secara lengkap; i. memperoleh kerahasiaan data dan info
+
+## UU 17/2023 Pasal 4 ayat (4)
+
+> (4) Kerahasiaan data dan informasi Kesehatan pribadi sebagaimana dimaksud pada ayat (1) huruf i tidak berlaku dalam hal: a. pemenuhan permintaan aparat penegak hukum dalam rangka penegakan hukum; b. penanggulangan KLB, Wabah, atau bencana; c. kepentingan pendidikan dan penelitian secara terbatas; d. upaya pelindungan terhadap bahaya ancarnan keselamatan orang lain secara individual atau masyarakat; e. kepentingan pem
+
+## UU 17/2023 Pasal 260
+
+> Pasal 260 (1) Setiap Tenaga Medis dan Tenaga Kesehatan yang akan menjalankan praktik wajib memiliki STR. (21 STR sebagaimana dimaksud pada ayat (1) diterbitkan oleh Konsil atas nama Menteri setelah memenuhi persyaratan. (3) Persyaratan sebagaimana dimaksud pad
+
+## UU 17/2023 Pasal 263 ayat (3)
+
+> (3) SIP sebagaimana dimaksud pada ayat (21 diterbitkan oleh Pemerintah Daerah kabupaten / kota tempat Tenaga Medis atau Tenaga Kesehatan menjalankan praktiknya. (41 Dalam kondisi tertentu, Menteri dap
+
+## UU 17/2023 Pasal 199 ayat (1)
+
+> Pasal 199 (1) Tenaga Kesehatan sebagaimana dimaksud dalam Pasal 197 huruf b dikelompokkan ke dalam: a. tenaga psikologi klinis; b. tenaga keperawatan; c. tenaga kebidanan
+
+## UU 17/2023 Pasal 4 ayat (1)
+
+> c. mendapatkan Pelayanan Kesehatan yang aman, bermutu, dan terjangkau agar dapat mewujudkan der4jat Kesehatan yang setinggi-tingginya; d. mendapatkan perawatan Kesehatan
+
+## UU 17/2023 Pasal 2
+
+> Pasal 2 Undang-Undang ini diselenggarakan berdasarkan asas: a. perikemanusiaan; b. keseimbangan; c. manfaat; d. ilmiah; e. pemerataan; f. etika f. etika dan profesionalitas; g. pelindungan dan keselamatan; h. penghormatan terhadap hak dan kewajiban; i. keadilan; j. nondiskriminatif; k. pertimbangan moral dan nilai-nilai agama; l. partisipatif; m. kepentingan umum; n. keterpaduan; o. kesadaran hukum; p. kedaulatan negara; q. kelestarian lingkungan hidup; r. kearifan budaya; dan s. ketertiban dan kepastian hukum. Pas
+
+## UU 17/2023 Pasal 293 ayat (7)
+
+> (71 Dalam hal Pasien yang bersangkutan sebagaimana dimaksud pada ayat (6) tidak cakap memberikan persetujuan, persetqiuan tindakan dapat diberikan oleh yang mewakili. (8) Persetqjuan tertuli
+
+## UU 17/2023 Pasal 273 ayat (1) huruf a
+
+> a. mendapatkan pelindungan hukum sepanjang melaksanakan tugas sesuai dengan standar profesi, standar pelayanan profesi, standar prosedur operasional, dan etika profesi, serta kebutuhan Kesehatan Pasien; b. mendapatkan informasi yang lengkap dan benar dari Pasi
+
+## UU 17/2023 Pasal 274 huruf b
+
+> b. memperoleh persetujuan dari Pasien atau keluarganya atas tindakan yang akan diberikan; c. menjaga rahasia K
+
+## UU 17/2023 Pasal 4 ayat (1) huruf i
+
+> i. memperoleh kerahasiaan data dan informasi Kesehatan pribadinya; j. memperoleh informasi
+
+## UU 17/2023 Pasal 174 ayat (2)
+
+> Fasilitas Pelayanan Kesehatan milik Pemerintah Pusat, Pemerintah Daerah, dan/ atau masyarakat dilarang menolak Pasien dan/atau meminta uang muka serta dilarang mendahulukan segala urusan administratif sehingga menyebabkan tertundanya Pelayanan Kesehatan. Pasal 175 (1) Setiap pimp
+
+## UU 17/2023 Pasal 4 ayat (1) huruf f
+
+> f. menentukan sendiri Pelayanan Kesehatan yang diperlukan bagl dirinya secara mandiri dan bertanggung jawab; g. mendapatkan lingkungan yang
+
+## UU 17/2023 Pasal 277
+
+> Pasal 277 Pasien mempunyai kewajiban : a. memberikan informasi yang lengkap dan jujur tentang masalah kesehatannya; b. mematuhi nasihat dan petunjuk Tenaga Medis dan Tenaga Kesehatan; c. mematuhi ketentuan yang berlaku pada Fasilitas Pelayanan Kesehatan; dan d
+
+## UU 17/2023 Pasal 454
+
+> g. Undang-Undang Nomor 18 Tahun 2OL4 tentang Kesehatan Jiwa (Lembaran Negara Republik Indo
+
+## UU 17/2023 Pasal 454
+
+> Pasal 454 Pada saat Undang-Undang ini mulai berlaku: a. Undang-Undang Nomor 4L9
+
+## UU 17/2023 Pasal 276 huruf f
+
+> f. meminta pendapat Tenaga Medis atau Tenaga Kesehatan lain; dan g. mendapa
+
+## UU 17/2023 Pasal 293 ayat (6)
+
+> (6) Persetujuan tindakan sebagaimana dimaksud pada ayat (4) dan ayat (5) diberikan oleh Pasien yang bersangkutan. (71 Dalam hal Pasien yang bersangkut
+
+## UU 17/2023 Pasal 274 huruf e
+
+> merujuk Pasien ke Tenaga Medis atau Tenaga Kesehatan lain yang mempunyai kompetensi dan kewenangan yang sesuai. Pasal 275 (1) Tenaga Medis dan Tenaga Kesehatan yang menja
+
+## UU 17/2023 Pasal 454
+
+> e. Undang-Undang Nomor 44 Tahun 2O09 tentang Rumah Sakit (Lembaran Negara Republ
+
+## UU 17/2023 Pasal 293 ayat (9)
+
+> (9) Dalam hal keadaan Pasien sebagaimana dimaksud pada ayat (6) tidak cakap dan memerlukan tindakan Gawat Darurat, tetapi tidak ada pihak yang dapat dimintai persetqjuan, tidak diperlukan persetujuan tindakan. (10) Tindakan sebagaimana dimaksud pada
+
+## UU 17/2023 Pasal 285 ayat (1)
+
+> Pasal 285 (1) Tenaga Medis dan Tenaga Kesehatan dalam menjalankan praktik harus dilakukan sesuai dengan kewenangan yang didasarkan pada kompetensi yang dimilikinya. (2) Tenaga EUl( INOONESI.A -L22- (2) Tenaga Medis dan T

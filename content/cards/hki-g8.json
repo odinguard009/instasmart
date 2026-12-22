@@ -239,14 +239,25 @@
       "indikasi geografis"
     ],
     "answerIndex": 3,
-    "explanation": "Paten (perlu dicek).",
+    "explanation": "Paten (perlu dicek). Dasar: UU 13/2016 Pasal 1 angka 1.",
     "source": {
       "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "reference": "UU 13/2016 Pasal 1 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 13/2016 Pasal 1 angka 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-teks-pasal.md",
+          "quote": "1. Paten adalah hak eksklusif yang diberikan oleh negara kepada inventor atas hasil invensinya di bidang teknologi untuk jangka waktu tertentu melaksanakan sendiri invensi tersebut atau memberikan persetujuan kepada pihak lain untuk melaksanakannya. 2."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-010",
@@ -311,14 +322,25 @@
       "harga produk"
     ],
     "answerIndex": 2,
-    "explanation": "Larangan pendaftaran merek (perlu dicek).",
+    "explanation": "Larangan pendaftaran merek (perlu dicek). Dasar: UU 20/2016 Pasal 20 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "reference": "UU 20/2016 Pasal 20 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 20 huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "Merek tidak dapat didaftar jika: a. bertentangan dengan ideologi negara, peraturan - perundang-undangan, moralitas, agama, kesusilaan, atau ketertiban umum: b. sama dengan, berkaitan dengan, atau hanya menyebut barang dan/atau jasa yang dimohonkan pendaftarannya: c. memuat."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-013",
@@ -335,14 +357,25 @@
       "kendaraan semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Merek jasa (perlu dicek).",
+    "explanation": "Merek jasa (perlu dicek). Dasar: UU 20/2016 Pasal 1 angka 3.",
     "source": {
       "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "reference": "UU 20/2016 Pasal 1 angka 3"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 1 angka 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "Merek Jasa adalah Merek yang digunakan pada jasa yang diperdagangkan oleh seseorang atau beberapa orang secara bersama-sama atau badan hukum untuk membedakan dengan jasa sejenis lainnya. 4."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-014",

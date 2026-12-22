@@ -252,14 +252,25 @@
       "hanya uang tunai"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 21 UU 37/2004.",
+    "explanation": "Pasal 21 UU 37/2004. Dasar: UU 37/2004 Pasal 21.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 21"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Kepailitan meliputi seluruh kekayaan Debitor pada saat putusan pernyataan pailit diucapkan serta segala sesuatu yang diperoleh selama kepailitan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g3-011",

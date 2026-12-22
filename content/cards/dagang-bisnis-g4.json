@@ -656,14 +656,25 @@
       "mengawasi pengurusan dan pemberesan harta pailit"
     ],
     "answerIndex": 4,
-    "explanation": "Hakim pengawas.",
+    "explanation": "Hakim pengawas. Dasar: UU 37/2004 Pasal 65.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 65"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 65 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Hakim Pengawas mengawasi pengurusan dan pemberesan harta pailit."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-026",
@@ -800,14 +811,25 @@
       "hanya tabungan saja"
     ],
     "answerIndex": 0,
-    "explanation": "Harta pailit.",
+    "explanation": "Harta pailit. Dasar: UU 37/2004 Pasal 21.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 21"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Kepailitan meliputi seluruh kekayaan Debitor pada saat putusan pernyataan pailit diucapkan serta segala sesuatu yang diperoleh selama kepailitan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-032",
@@ -824,14 +846,25 @@
       "banding ke Mahkamah Konstitusi"
     ],
     "answerIndex": 0,
-    "explanation": "Kasasi pailit (perlu dicek).",
+    "explanation": "Kasasi pailit (perlu dicek). Dasar: UU 37/2004 Pasal 11 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 11 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 11 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Upaya hukum yang dapat diajukan terhadap putusan atas permohonan pernyataan pailit adalah kasasi ke Mahkamah Agung. (2) Permohonan kasasi sebagaimana dimaksud pada ayat (1) diajukan paling lambat 8 (delapan) hari setelah tanggal putusan yang dimohonkan kasasi diucapkan, dengan mendaftarkan kepada Panitera Pengadilan yang telah memutus permohonan pernyataan pailit."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-033",

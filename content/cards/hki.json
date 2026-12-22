@@ -102,14 +102,25 @@
       "20 tahun sejak penerimaan, tidak dapat diperpanjang"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 22 UU 13/2016. Paten sederhana 10 tahun sejak tanggal penerimaan, juga tidak dapat diperpanjang (Pasal 23).",
+    "explanation": "Pasal 22 UU 13/2016. Paten sederhana 10 tahun sejak tanggal penerimaan, juga tidak dapat diperpanjang (Pasal 23). Dasar: UU 13/2016 Pasal 22 ayat (1).",
     "source": {
       "title": "UU No. 13 Tahun 2016 tentang Paten sebagaimana terakhir diubah UU No. 65 Tahun 2024",
-      "reference": "Pasal 22-23"
+      "reference": "UU 13/2016 Pasal 22 ayat (1)"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 13/2016 Pasal 22 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-teks-pasal.md",
+          "quote": "(1) Paten diberikan untuk jangka waktu 20 (dua puluh) tahun terhitung sejak Tanggal Penerimaan. (2) Jangka waktu sebagaimana dimaksud pada ayat (1) tidak dapat diperpanjang. (3) Tanggal mulai dan berakhirnya jangka waktu Paten dicatat dan diumumkan melalui media elektronik dan/atau media non-elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "hki-jangka-merek",

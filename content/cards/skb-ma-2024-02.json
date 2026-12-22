@@ -151,14 +151,25 @@
       "UU 2/2004"
     ],
     "answerIndex": 0,
-    "explanation": "Kepailitan dan PKPU diatur dalam UU 37/2004. Pengadilan Niaga yang memeriksa perkara kepailitan juga diatur dalam UU tersebut.",
+    "explanation": "Kepailitan dan PKPU diatur dalam UU 37/2004. Pengadilan Niaga yang memeriksa perkara kepailitan juga diatur dalam UU tersebut. Dasar: UU 37/2004 (judul).",
     "source": {
       "title": "UU 37/2004 tentang Kepailitan dan PKPU",
-      "reference": "Materi pokok SKB MA kemampuan khusus no. 3 (UU Kepailitan dan PKPU)"
+      "reference": "UU 37/2004 (judul)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 (judul) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 37 TAHUN 2004 TENTANG KEPAILITAN DAN PENUNDAAN KEWAJIBAN PEMBAYARAN UTANG"
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-asas-lex-specialis",

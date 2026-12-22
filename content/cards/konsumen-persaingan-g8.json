@@ -433,14 +433,25 @@
       "kegiatan amal"
     ],
     "answerIndex": 0,
-    "explanation": "Pembagian wilayah (perlu dicek).",
+    "explanation": "Pembagian wilayah (perlu dicek). Dasar: UU 5/1999 Pasal 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 5/1999 Pasal 9"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha pesaingnya yang bertujuan untuk membagi wilayah pemasaran atau alokasi pasar terhadap barang dan atau jasa sehingga dapat mengakibatkan terjadinya praktek monopoli dan atau persaingan usaha tidak sehat. Bagian Keempat Pemboikotan"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-019",

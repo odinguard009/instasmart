@@ -110,14 +110,25 @@
       "broker data"
     ],
     "answerIndex": 1,
-    "explanation": "Permintaan akses.",
+    "explanation": "Permintaan akses. Dasar: UU 27/2022 Pasal 32 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024, UU 27/2022)",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 32 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 32 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pengendali Data Pribadi wajib memberikan akses kepada Subjek Data Pribadi terhadap Data Pribadi yang diproses beserta rekam jejak pemrosesan Data Pribadi sesuai dengan jangka waktu penyimpanan Data Pribadi. Akses sebagaimana dimaksud pada ayat (1) diberikan paling lambat 3 x 24 (tiga kali dua puluh empat) jam terhitung sejak Pengendali Data Pribadi menerima permintaan akses."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen5-006",

@@ -590,14 +590,25 @@
       "menghapus pesaing"
     ],
     "answerIndex": 2,
-    "explanation": "Tujuan UU 5/1999 Pasal 3.",
+    "explanation": "Tujuan UU 5/1999 Pasal 3. Dasar: UU 5/1999 Pasal 3.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 Pasal 3"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Tujuan pembentukan undang-undang ini adalah untuk: a. menjaga kepentingan umum dan meningkatkan efisiensi ekonomi nasional sebagai salah satu upaya untuk meningkatkan kesejahteraan rakyat; b. mewujudkan iklim usaha yang kondusif melalui pengaturan persaingan usaha yang sehat sehingga menjamin adanya kepastian kesempatan berusaha yang sama bagi pelaku usaha besar, pelaku usaha menengah, dan pelaku usaha kecil; c."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g5-026",

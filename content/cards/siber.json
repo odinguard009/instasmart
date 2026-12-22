@@ -475,15 +475,26 @@
       "7 hari kerja"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 32 ayat (2): 3 x 24 jam sejak permintaan diterima, beserta rekam jejak pemrosesannya. Angka 3 x 24 jam juga dipakai untuk perbaikan data (Pasal 30), penghentian setelah persetujuan ditarik (Pasal 40), penundaan/pembatasan (Pasal 41), dan notifikasi kegagalan pelindungan (Pasal 46).",
+    "explanation": "Pasal 32 ayat (2): 3 x 24 jam sejak permintaan diterima, beserta rekam jejak pemrosesannya. Angka 3 x 24 jam juga dipakai untuk perbaikan data (Pasal 30), penghentian setelah persetujuan ditarik (Pasal 40), penundaan/pembatasan (Pasal 41), dan notifikasi kegagalan pelindungan (Pasal 46). Dasar: UU 27/2022 Pasal 32 ayat (2).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 32",
+      "reference": "UU 27/2022 Pasal 32 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 32 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Akses sebagaimana dimaksud pada ayat (1) diberikan paling lambat 3 x 24 (tiga kali dua puluh empat) jam terhitung sejak Pengendali Data Pribadi menerima permintaan akses."
+        }
+      ]
+    }
   },
   {
     "id": "siber-tarik-persetujuan",
@@ -499,15 +510,26 @@
       "Setelah ada putusan pengadilan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 9 (hak menarik persetujuan) jo. Pasal 40: penghentian paling lambat 3 x 24 jam sejak permintaan penarikan diterima.",
+    "explanation": "Pasal 9 (hak menarik persetujuan) jo. Pasal 40: penghentian paling lambat 3 x 24 jam sejak permintaan penarikan diterima. Dasar: UU 27/2022 Pasal 40 ayat (2).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 9, Pasal 40",
+      "reference": "UU 27/2022 Pasal 40 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 40 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Penghentian pemrosesan Data Pribadi sebagaimana dimaksud pada ayat (1) dilakukan paling lambat 3 x 24 (tiga kali dua puluh empat) jam terhitung sejak Pengendali Data Pribadi menerima permintaan penarikan kembali persetujuan pemrosesan Data Pribadi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-keputusan-otomatis",
@@ -595,15 +617,26 @@
       "Komisi Perlindungan Anak"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 25: pemrosesan data anak diselenggarakan secara khusus dan wajib mendapat persetujuan orang tua dan/atau wali. Untuk penyandang disabilitas: persetujuan yang bersangkutan dan/atau walinya, lewat cara komunikasi tertentu (Pasal 26).",
+    "explanation": "Pasal 25: pemrosesan data anak diselenggarakan secara khusus dan wajib mendapat persetujuan orang tua dan/atau wali. Untuk penyandang disabilitas: persetujuan yang bersangkutan dan/atau walinya, lewat cara komunikasi tertentu (Pasal 26). Dasar: UU 27/2022 Pasal 25 ayat (2).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 25, 26",
+      "reference": "UU 27/2022 Pasal 25 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 25 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pemrosesan Data Pribadi anak sebagaimana dimaksud pada ayat (1) wajib mendapat persetujuan dari orang tua anak dan/atau wali anak sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "siber-dpia",
@@ -643,15 +676,26 @@
       "Hanya bila memproses data di luar negeri"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 53 ayat (1): pemrosesan untuk pelayanan publik; kegiatan inti yang memerlukan pemantauan teratur dan sistematis skala besar; atau kegiatan inti berupa pemrosesan skala besar atas data spesifik/data terkait tindak pidana. DPO boleh dari dalam atau luar organisasi (ayat (3)).",
+    "explanation": "Pasal 53 ayat (1): pemrosesan untuk pelayanan publik; kegiatan inti yang memerlukan pemantauan teratur dan sistematis skala besar; atau kegiatan inti berupa pemrosesan skala besar atas data spesifik/data terkait tindak pidana. DPO boleh dari dalam atau luar organisasi (ayat (3)). Dasar: UU 27/2022 Pasal 53 ayat (1).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 53",
+      "reference": "UU 27/2022 Pasal 53 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 53 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Pengendali Data Pribadi dan Prosesor Data Pribadi wajib menunjuk pejabat atau petugas yang melaksanakan fungsi Pelindungan Data Pribadi dalam hal: pemrosesan Data Pribadi untuk kepentingan pelayanan publik; kegiatan inti Pengendali Data Pribadi memiliki sifat, ruang lingkup, dan/atau tujuan yang memerlukan pemantauan secara teratur dan sistematis atas Data Pribadi dengan skala besar;"
+        }
+      ]
+    }
   },
   {
     "id": "siber-transfer-urutan",
@@ -667,15 +711,26 @@
       "Cukup didaftarkan ke lembaga PDP"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 56: berjenjang. (2) negara penerima setara atau lebih tinggi; (3) bila tidak, pelindungan yang memadai dan mengikat; (4) bila keduanya tidak terpenuhi, wajib persetujuan subjek data.",
+    "explanation": "Pasal 56: berjenjang. (2) negara penerima setara atau lebih tinggi; (3) bila tidak, pelindungan yang memadai dan mengikat; (4) bila keduanya tidak terpenuhi, wajib persetujuan subjek data. Dasar: UU 27/2022 Pasal 56 ayat (4).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 56",
+      "reference": "UU 27/2022 Pasal 56 ayat (4)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 56 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Dalam hal ketentuan sebagaimana dimaksud pada ayat (2) dan ayat (3) tidak terpenuhi, Pengendali Data Pribadi wajib mendapatkan persetujuan Subjek Data Pribadi. Ketentuan lebih lanjut mengenai transfer Data Pribadi diatur dalam Peraturan Pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "siber-denda-2-persen",
@@ -691,15 +746,26 @@
       "2% pendapatan tahunan (variabel pelanggaran)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 57 ayat (3): paling tinggi 2% dari pendapatan tahunan atau penerimaan tahunan terhadap variabel pelanggaran. Angka 4% omzet global adalah GDPR Uni Eropa, bukan UU PDP. Sanksi dijatuhkan oleh lembaga (ayat (4)).",
+    "explanation": "Pasal 57 ayat (3): paling tinggi 2% dari pendapatan tahunan atau penerimaan tahunan terhadap variabel pelanggaran. Angka 4% omzet global adalah GDPR Uni Eropa, bukan UU PDP. Sanksi dijatuhkan oleh lembaga (ayat (4)). Dasar: UU 27/2022 Pasal 57 ayat (3).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 57 ayat (3)-(4)",
+      "reference": "UU 27/2022 Pasal 57 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 57 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "paling tinggi 2 (dua) persen dari pendapatan tahunan atau penerimaan tahunan terhadap variabel pelanggaran. Penjatuhan sanksi administratif sebagaimana dimaksud pada ayat (2) diberikan oleh lembaga. Ketentuan lebih lanjut mengenai tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "siber-lembaga-pdp",
@@ -715,15 +781,26 @@
       "Menteri Komunikasi dan Digital"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 58 ayat (3)-(4): ditetapkan oleh Presiden dan bertanggung jawab kepada Presiden; diatur lebih lanjut dengan Perpres (ayat (5)). Status pembentukannya belum dicocokkan di sini.",
+    "explanation": "Pasal 58 ayat (3)-(4): ditetapkan oleh Presiden dan bertanggung jawab kepada Presiden; diatur lebih lanjut dengan Perpres (ayat (5)). Status pembentukannya belum dicocokkan di sini. Dasar: UU 27/2022 Pasal 58 ayat (3).",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 58",
+      "reference": "UU 27/2022 Pasal 58 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-27-tahun-2022"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 58 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Lembaga sebagaimana dimaksud pada ayat (2) ditetapkan oleh Presiden. Lembaga sebagaimana dimaksud pada ayat (2) bertanggung jawab kepada Presiden. Ketentuan lebih lanjut mengenai lembaga sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Presiden."
+        }
+      ]
+    }
   },
   {
     "id": "siber-sidang-tertutup",

@@ -225,14 +225,25 @@
       "180 hari"
     ],
     "answerIndex": 0,
-    "explanation": "PKPU sementara paling lama 45 hari; bila disetujui menjadi PKPU tetap, seluruhnya tidak boleh melebihi 270 hari setelah putusan PKPU sementara (Pasal 228 ayat (6)).",
+    "explanation": "PKPU sementara paling lama 45 hari; bila disetujui menjadi PKPU tetap, seluruhnya tidak boleh melebihi 270 hari setelah putusan PKPU sementara (Pasal 228 ayat (6)). Dasar: UU 37/2004 Pasal 228 ayat (6).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 225 dan Pasal 228 ayat (6)"
+      "reference": "UU 37/2004 Pasal 228 ayat (6)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 228 ayat (6) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(6) Apabila penundaan kewajiban pembayaran utang tetap sebagaimana dimaksud pada ayat (4) disetujui, penundaan tersebut berikut perpanjangannya tidak boleh melebihi 270 (dua ratus tujuh puluh) hari setelah putusan penundaan kewajiban pembayaran utang sementara diucapkan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-actio-pauliana",
@@ -1215,15 +1226,26 @@
       "Pemerintah daerah tempat debitor"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 2 ayat (2). Pihak khusus untuk bank, perusahaan efek, asuransi, dan sejenisnya (ayat (3)-(5)) telah bergeser lewat undang-undang sektor keuangan; kartu ini tidak membahasnya.",
+    "explanation": "Pasal 2 ayat (2). Pihak khusus untuk bank, perusahaan efek, asuransi, dan sejenisnya (ayat (3)-(5)) telah bergeser lewat undang-undang sektor keuangan; kartu ini tidak membahasnya. Dasar: UU 37/2004 Pasal 2 ayat (2).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 2 ayat (2)",
+      "reference": "UU 37/2004 Pasal 2 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 2 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(2) Permohonan sebagaimana dimaksud pada ayat (1) dapat juga diajukan oleh kejaksaan untuk kepentingan umum. (3) Dalam hal Debitor adalah bank, permohonan pernyataan pailit hanya dapat diajukan oleh Bank Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-kasasi-kreditor-lain",
@@ -1263,15 +1285,26 @@
       "Panitera Pengadilan Niaga"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 15 ayat (2). Kurator menurut Pasal 1 angka 5 adalah Balai Harta Peninggalan atau orang perseorangan yang diangkat pengadilan.",
+    "explanation": "Pasal 15 ayat (2). Kurator menurut Pasal 1 angka 5 adalah Balai Harta Peninggalan atau orang perseorangan yang diangkat pengadilan. Dasar: UU 37/2004 Pasal 15 ayat (2).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 15 ayat (2), Pasal 1 angka 5",
+      "reference": "UU 37/2004 Pasal 15 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 15 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(2) Dalam hal Debitor, Kreditor, atau pihak yang berwenang mengajukan permohonan pernyataan pailit sebagaimana dimaksud dalam Pasal 2 ayat (2), ayat (3), ayat (4), atau ayat (5) tidak mengajukan usul pengangkatan Kurator kepada Pengadilan maka Balai Harta Peninggalan diangkat selaku Kurator."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-kurator-independen",
@@ -1287,15 +1320,26 @@
       "5 perkara"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 15 ayat (3).",
+    "explanation": "Pasal 15 ayat (3). Dasar: UU 37/2004 Pasal 15 ayat (3).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 15 ayat (3)",
+      "reference": "UU 37/2004 Pasal 15 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 15 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(3), ayat (4), atau ayat (5) tidak mengajukan usul pengangkatan Kurator kepada Pengadilan maka Balai Harta Peninggalan diangkat selaku Kurator. (3) Kurator yang diangkat sebagaimana dimaksud pada ayat (1) harus independen, tidak mempunyai benturan kepentingan dengan Debitor atau Kreditor, dan tidak sedang menangani perkara kepailitan dan penundaan kewajiban pembayaran utang lebih dari 3 (tiga) perkara."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-kurator-sejak",
@@ -1311,15 +1355,26 @@
       "Sejak putusan pailit diucapkan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 16 ayat (1): sejak tanggal putusan pailit diucapkan meskipun diajukan kasasi atau peninjauan kembali. Bila putusan pailit dibatalkan, perbuatan kurator sebelumnya tetap sah dan mengikat debitor (ayat (2)).",
+    "explanation": "Pasal 16 ayat (1): sejak tanggal putusan pailit diucapkan meskipun diajukan kasasi atau peninjauan kembali. Bila putusan pailit dibatalkan, perbuatan kurator sebelumnya tetap sah dan mengikat debitor (ayat (2)). Dasar: UU 37/2004 Pasal 16 ayat (1).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 16",
+      "reference": "UU 37/2004 Pasal 16 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 16 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Kurator berwenang melaksanakan tugas pengurusan dan/atau pemberesan atas harta pailit sejak tanggal putusan pailit diucapkan meskipun terhadap putusan tersebut diajukan kasasi atau peninjauan kembali."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-harta-pailit",
@@ -1335,15 +1390,26 @@
       "Hanya kekayaan yang dijaminkan kepada kreditor"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 21. Pengecualiannya ada di Pasal 22.",
+    "explanation": "Pasal 21. Pengecualiannya ada di Pasal 22. Dasar: UU 37/2004 Pasal 21.",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 21-22",
+      "reference": "UU 37/2004 Pasal 21",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Kepailitan meliputi seluruh kekayaan Debitor pada saat putusan pernyataan pailit diucapkan serta segala sesuatu yang diperoleh selama kepailitan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-pengecualian",
@@ -1383,15 +1449,26 @@
       "Saat palu hakim diketuk"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 24 ayat (1)-(2). Transfer dana yang sudah dilaksanakan sebelum putusan diucapkan pada tanggal itu wajib diteruskan (ayat (3)).",
+    "explanation": "Pasal 24 ayat (1)-(2). Transfer dana yang sudah dilaksanakan sebelum putusan diucapkan pada tanggal itu wajib diteruskan (ayat (3)). Dasar: UU 37/2004 Pasal 24 ayat (2).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 24",
+      "reference": "UU 37/2004 Pasal 24 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 24 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(2) Tanggal putusan sebagaimana dimaksud pada ayat (1) dihitung sejak pukul 00.00 waktu setempat. (3) Dalam hal sebelum putusan pernyataan pailit diucapkan telah dilaksanakan transfer dana melalui bank atau lembaga selain bank pada tanggal putusan sebagaimana dimaksud pada ayat (1), transfer tersebut wajib diteruskan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-tuntutan-kurator",
@@ -1407,15 +1484,26 @@
       "Panitia kreditor"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 26 ayat (1). Bila tetap diajukan terhadap debitor pailit, penghukumannya tidak berakibat hukum terhadap harta pailit (ayat (2)).",
+    "explanation": "Pasal 26 ayat (1). Bila tetap diajukan terhadap debitor pailit, penghukumannya tidak berakibat hukum terhadap harta pailit (ayat (2)). Dasar: UU 37/2004 Pasal 26 ayat (1).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 26",
+      "reference": "UU 37/2004 Pasal 26 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 26 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Tuntutan mengenai hak atau kewajiban yang menyangkut harta pailit harus diajukan oleh atau terhadap Kurator. (2) Dalam hal tuntutan sebagaimana dimaksud pada ayat (1) diajukan atau diteruskan oleh atau terhadap Debitor Pailit maka apabila tuntutan tersebut mengakibatkan suatu penghukuman terhadap Debitor Pailit, penghukuman tersebut tidak mempunyai akibat hukum terhadap harta pailit."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-42-setahun",
@@ -1431,15 +1519,26 @@
       "2 tahun sebelum putusan pailit"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 42, misalnya perjanjian yang kewajiban debitornya jauh melebihi lawannya, pembayaran utang yang belum jatuh tempo, atau transaksi dengan keluarga sampai derajat ketiga. Ini memperingan pembuktian actio pauliana (Pasal 41).",
+    "explanation": "Pasal 42, misalnya perjanjian yang kewajiban debitornya jauh melebihi lawannya, pembayaran utang yang belum jatuh tempo, atau transaksi dengan keluarga sampai derajat ketiga. Ini memperingan pembuktian actio pauliana (Pasal 41). Dasar: UU 37/2004 Pasal 42.",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 41-42",
+      "reference": "UU 37/2004 Pasal 42",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 42 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Apabila perbuatan hukum yang merugikan Kreditor dilakukan dalam jangka waktu 1 (satu) tahun sebelum putusan pernyataan pailit diucapkan, sedangkan perbuatan tersebut tidak wajib dilakukan Debitor, kecuali dapat dibuktikan sebaliknya, Debitor dan pihak dengan siapa perbuatan tersebut dilakukan dianggap mengetahui atau sepatutnya mengetahui bahwa perbuatan tersebut akan mengakibatkan kerugian bagi Kreditor sebagaimana"
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-41-kecuali",
@@ -1455,15 +1554,26 @@
       "Yang dilakukan dengan akta notaris"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 41 ayat (3). Pembatalan menurut ayat (2) mensyaratkan debitor dan lawannya mengetahui atau sepatutnya mengetahui perbuatan itu merugikan kreditor.",
+    "explanation": "Pasal 41 ayat (3). Pembatalan menurut ayat (2) mensyaratkan debitor dan lawannya mengetahui atau sepatutnya mengetahui perbuatan itu merugikan kreditor. Dasar: UU 37/2004 Pasal 41 ayat (3).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 41",
+      "reference": "UU 37/2004 Pasal 41 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 41 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(3) Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1) adalah perbuatan hukum Debitor yang wajib dilakukannya berdasarkan perjanjian dan/atau karena undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-separatis",
@@ -1479,15 +1589,26 @@
       "Hanya melalui kurator dan seizin rapat kreditor"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 55 ayat (1), dengan memperhatikan Pasal 56-58 (antara lain penangguhan 90 hari).",
+    "explanation": "Pasal 55 ayat (1), dengan memperhatikan Pasal 56-58 (antara lain penangguhan 90 hari). Dasar: UU 37/2004 Pasal 55 ayat (1).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 55-56",
+      "reference": "UU 37/2004 Pasal 55 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 55 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Dengan tetap memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 56, Pasal 57, dan Pasal 58, setiap Kreditor pemegang gadai, jaminan fidusia, hak tanggungan, hipotek, atau hak agunan atas kebendaan lainnya, dapat mengeksekusi haknya seolah-olah tidak terjadi kepailitan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-stay-90",
@@ -1503,15 +1624,26 @@
       "90 hari sejak putusan pailit"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 56 ayat (1). Penangguhan tidak berlaku untuk tagihan yang dijamin uang tunai dan hak memperjumpakan utang (ayat (2)). Dua bulan setelah insolvensi adalah batas separatis melaksanakan haknya (Pasal 59 ayat (1)).",
+    "explanation": "Pasal 56 ayat (1). Penangguhan tidak berlaku untuk tagihan yang dijamin uang tunai dan hak memperjumpakan utang (ayat (2)). Dua bulan setelah insolvensi adalah batas separatis melaksanakan haknya (Pasal 59 ayat (1)). Dasar: UU 37/2004 Pasal 56 ayat (1).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 56, 59",
+      "reference": "UU 37/2004 Pasal 56 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 56 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Hak eksekusi Kreditor sebagaimana dimaksud dalam Pasal 55 ayat (1) dan hak pihak ketiga untuk menuntut hartanya yang berada dalam penguasaan Debitor Pailit atau Kurator, ditangguhkan untuk jangka waktu paling lama 90 (sembilan puluh) hari sejak tanggal putusan pernyataan pailit diucapkan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-59-dua-bulan",
@@ -1575,15 +1707,26 @@
       "Menawarkan perdamaian ke semua kreditor"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 144.",
+    "explanation": "Pasal 144. Dasar: UU 37/2004 Pasal 144.",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 144",
+      "reference": "UU 37/2004 Pasal 144",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 144 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Debitor Pailit berhak untuk menawarkan suatu perdamaian kepada semua Kreditor."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-pkpu-siapa",
@@ -1623,15 +1766,26 @@
       "45 hari; 45 hari"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 225 ayat (2)-(3). Sidang berikutnya paling lama hari ke-45 sejak putusan PKPU sementara (ayat (4)); bila debitor tidak hadir, PKPU sementara berakhir dan debitor dinyatakan pailit (ayat (5)).",
+    "explanation": "Pasal 225 ayat (2)-(3). Sidang berikutnya paling lama hari ke-45 sejak putusan PKPU sementara (ayat (4)); bila debitor tidak hadir, PKPU sementara berakhir dan debitor dinyatakan pailit (ayat (5)). Dasar: UU 37/2004 Pasal 225 ayat (3).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 225",
+      "reference": "UU 37/2004 Pasal 225 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 225 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(3) Dalam hal permohonan diajukan oleh Kreditor, Pengadilan dalam waktu paling lambat 20 (dua puluh) hari sejak tanggal didaftarkannya surat permohonan, harus mengabulkan permohonan penundaan kewajiban pembayaran utang sementara dan harus menunjuk Hakim Pengawas dari hakim pengadilan serta mengangkat 1 (satu) atau lebih pengurus yang bersama dengan Debitor mengurus harta Debitor."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-pkpu-duluan",
@@ -1647,15 +1801,26 @@
       "Pailit harus diputus terlebih dahulu"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 229 ayat (3). PKPU yang diajukan setelah ada permohonan pailit wajib diajukan pada sidang pertama pemeriksaan permohonan pailit agar diputus lebih dulu (ayat (4)).",
+    "explanation": "Pasal 229 ayat (3). PKPU yang diajukan setelah ada permohonan pailit wajib diajukan pada sidang pertama pemeriksaan permohonan pailit agar diputus lebih dulu (ayat (4)). Dasar: UU 37/2004 Pasal 229 ayat (3).",
     "source": {
       "title": "UU No. 37 Tahun 2004 tentang Kepailitan dan PKPU",
-      "reference": "Pasal 229 ayat (3)-(4)",
+      "reference": "UU 37/2004 Pasal 229 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 229 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(3) Apabila permohonan pernyataan pailit dan permohonan penundaan kewajiban pembayaran utang diperiksa pada saat yang bersamaan, permohonan penundaan kewajiban pembayaran utang harus diputuskan terlebih dahulu."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-pkpu-tetap-suara",

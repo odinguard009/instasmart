@@ -403,14 +403,25 @@
       "seluruh kekayaan debitur pada saat pailit"
     ],
     "answerIndex": 4,
-    "explanation": "Harta pailit (perlu dicek Pasal 21 UU Kepailitan).",
+    "explanation": "Harta pailit (perlu dicek Pasal 21 UU Kepailitan). Dasar: UU 37/2004 Pasal 21.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 40/2007 tentang PT; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi)"
+      "reference": "UU 37/2004 Pasal 21"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Kepailitan meliputi seluruh kekayaan Debitor pada saat putusan pernyataan pailit diucapkan serta segala sesuatu yang diperoleh selama kepailitan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-015",
@@ -427,14 +438,25 @@
       "kepolisian semata"
     ],
     "answerIndex": 0,
-    "explanation": "Putusan pailit (perlu dicek).",
+    "explanation": "Putusan pailit (perlu dicek). Dasar: UU 37/2004 Pasal 1 angka 7.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 40/2007 tentang PT; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi)"
+      "reference": "UU 37/2004 Pasal 1 angka 7"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 1 angka 7 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "Pengadilan adalah Pengadilan Niaga dalam lingkungan peradilan umum. 8. Hakim Pengawas adalah hakim yang ditunjuk oleh Pengadilan dalam putusan pailit atau putusan penundaan kewajiban pembayaran utang. 9. Hari adalah hari kalender dan apabila hari terakhir dari suatu tenggang waktu jatuh pada hari Minggu atau hari libur, berlaku hari berikutnya. 10."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-016",

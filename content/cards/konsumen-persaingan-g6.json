@@ -752,14 +752,25 @@
       "persaingan antarpelaku usaha yang dilakukan dengan cara tidak jujur atau melawan hukum"
     ],
     "answerIndex": 4,
-    "explanation": "Persaingan tidak sehat.",
+    "explanation": "Persaingan tidak sehat. Dasar: UU 5/1999 Pasal 1 huruf f.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 Pasal 1 huruf f"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 1 huruf f (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Persaingan usaha tidak sehat adalah persaingan antarpelaku usaha dalam menjalankan kegiatan produksi dan atau pemasaran barang dan atau jasa yang dilakukan dengan cara tidak jujur atau melawan hukum atau menghambat persaingan usaha. g."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-030",
@@ -776,14 +787,25 @@
       "kerja sama antara dua warung"
     ],
     "answerIndex": 1,
-    "explanation": "Monopoli.",
+    "explanation": "Monopoli. Dasar: UU 5/1999 Pasal 1 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 Pasal 1 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 1 huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha-teks-pasal.md",
+          "quote": "Monopoli adalah penguasaan atas produksi dan atau pemasaran barang dan atau atas penggunaan jasa tertentu oleh satu pelaku usaha atau satu kelompok pelaku usaha. b."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-031",

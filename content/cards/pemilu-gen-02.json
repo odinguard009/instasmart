@@ -675,23 +675,34 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Sengketa hasil pemilu diajukan ke MK paling lama…",
+    "question": "Keberatan atas hasil Pemilu Presiden dan Wakil Presiden diajukan ke MK paling lama…",
     "options": [
       "30 hari",
       "3 tahun",
       "1 bulan",
-      "3 hari kerja setelah penetapan hasil",
+      "3 (tiga) hari setelah penetapan hasil Pemilu Presiden dan Wakil Presiden",
       "tidak ada batas"
     ],
     "answerIndex": 3,
-    "explanation": "Batas pengajuan sengketa hasil ke MK (UU 7/2017 dan UU MK).",
+    "explanation": "Batasnya 3 hari setelah penetapan hasil oleh KPU. Dasar: UU 7/2017 Pasal 475 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 475 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 475 ayat (1) (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Dalam hal terjadi perselisihan penetapan perolehan suara hasil Pemilu Presiden dan Wakil Presiden, Pasangan Calon dapat mengajukan keberatan kepada Mahkamah Konstitusi dalam waktu paling lama 3 (tiga) hari setelah penetapan hasil Pemilu Presiden dan Wakil Presiden oleh KPU."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-081",

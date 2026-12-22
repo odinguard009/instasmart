@@ -863,34 +863,23 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Peraturan yang ditetapkan Mahkamah Agung, menurut Pasal 8 UU 12/2011, termasuk…",
+    "question": "Peraturan Mahkamah Agung termasuk dalam kategori…",
     "options": [
-      "peraturan yang bukan bagian dari perundang-undangan",
-      "jenis peraturan yang mencakup peraturan ditetapkan Mahkamah Agung di luar Pasal 7 ayat (1)",
-      "keputusan yang hanya mengikat hakim agung",
-      "Undang-Undang pengganti",
-      "perjanjian internasional"
+      "iklan",
+      "peraturan perundang-undangan yang diakui sesuai UU",
+      "pengumuman pasar sesuai ketentuan",
+      "surat kaleng",
+      "undangan"
     ],
     "answerIndex": 1,
-    "explanation": "Peraturan MA diakui sebagai jenis peraturan selain yang disebut Pasal 7 ayat (1). Dasar: UU 12/2011 Pasal 8 ayat (1).",
+    "explanation": "Perma (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan)",
-      "reference": "UU 12/2011 Pasal 8 ayat (1)"
+      "reference": "UU 12/2011 jo. UU 13/2022 (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "UU 12/2011 Pasal 8 ayat (1) (teks ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
-          "quote": "(1) Jenis Peraturan Perundang-undangan selain sebagaimana dimaksud dalam Pasal 7 ayat (1) mencakup peraturan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi,"
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "perundang-undangan-g5-035",

@@ -297,3 +297,27 @@
 ## UU 1/2023 Pasal 85 ayat (1)
 
 > Pasal 85 (1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara kurang dari 5 (lima) tahun dan hakim menjatuhkan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.
+
+## UU 1/2023 Pasal 476
+
+> Pasal 476 Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, dipidana karena pencurian,
+
+## UU 1/2023 Pasal 458
+
+> Pasal 458 (1) Setiap Orang yang merampas nyawa orang lain, dipidana karena pembunuhan,
+
+## UU 1/2023 Pasal 466
+
+> Pasal 466 (1) Setiap Orang yang melakukan penganiayaan,
+
+## UU 1/2023 Pasal 492
+
+> Pasal 492 Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau kedudukan palsu, menggunakan tipu muslihat atau rangkaian kata bohong, menggerakkan orang supaya menyerahkan suatu Barang,
+
+## UU 1/2023 Pasal 486
+
+> Pasal 486 Setiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana, dipidana karena penggelapan,
+
+## UU 1/2023 Pasal 477
+
+> Pasal 477 (1) Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang melakukan: a. pencurian benda suci keagamaan atau kepercayaan; b. pencurian benda purbakala;

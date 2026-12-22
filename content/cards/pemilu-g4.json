@@ -518,23 +518,34 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Pengajuan keberatan atas hasil pemilu ke MK harus dilakukan dalam jangka waktu…",
+    "question": "Permohonan perselisihan hasil Pemilu anggota DPR, DPD, dan DPRD diajukan ke MK paling lama…",
     "options": [
       "satu tahun",
       "seminggu penuh sesuai ketentuan",
       "satu bulan",
       "tidak terbatas",
-      "tiga kali dua puluh empat jam"
+      "3 x 24 (tiga kali dua puluh empat) jam sejak diumumkan"
     ],
     "answerIndex": 4,
-    "explanation": "Batas waktu permohonan (perlu dicek).",
+    "explanation": "Batasnya 3×24 jam sejak pengumuman nasional. Dasar: UU 7/2017 Pasal 474 ayat (2)-(3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 474 ayat (2)-(3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 474 ayat (2)-(3) (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Peserta Pemilu anggota DPR, DPD, dan DPRD meng4jukan permohonan kepada Mahkamah Konstitusi sebagaimana dimaksud pada ayat (1) paling lama 3 x 24 (tiga kali dua puluh empat) jam sejak diumumkan penetapan perolehan suara hasil Pemilu anggota DPR, DPD, dan DPRD secara nasional oleh KPU."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-023",
@@ -730,7 +741,7 @@
       "10 (sepuluh) tahun sekali"
     ],
     "answerIndex": 3,
-    "explanation": "Pemilu diselenggarakan lima tahun sekali. Dasar: UU 7/2017 Pasal 167 ayat (1).",
+    "explanation": "Pemilu diselenggarakan lima tahun sekali. Dasar: UU 7/2017 Pasal 167 ayat (1). Putusan MK 135/PUU-XXII/2024 tentang pemisahan pemilu nasional dan daerah tidak diperiksa di sini.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
       "reference": "UU 7/2017 Pasal 167 ayat (1)"

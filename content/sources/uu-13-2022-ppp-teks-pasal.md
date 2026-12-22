@@ -21,3 +21,7 @@
 ## UU 12/2011 jo. UU 13/2022 Pasal 96 ayat (7)
 
 > (7) Hasil kegiatan konsultasi publik sebagaimana dimaksud pada ayat (6) menjadi bahan pertimbangan dalam perencanaan, pen5rusunan, dan pembahasan Rancangan Peraturan Perundang-undangan.
+
+## Penjelasan Pasal 5 huruf g UU 12/2011 jo. UU 13/2022
+
+> Yang dimaksud dengan "asas keterbukaan" adalah bahwa Pembentukan Peraturan Perundang-undangan mulai dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan, termasuk Pemanthuan dan Peninjauan memberikan akses kepada publik yang mempunyai kepentingan dan terdampak langsung untuk mendapatkan informasi dan/atau memberikan masukan

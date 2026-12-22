@@ -979,10 +979,10 @@
       "satu tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Dalam hal tertentu boleh dijatuhkan sampai dua puluh tahun. KUHP lama sudah dicabut sejak 2 Januari 2026. Dasar: KUHP lama Pasal 12 ayat (3)-(4).",
+    "explanation": "Dalam hal tertentu boleh dijatuhkan sampai dua puluh tahun. KUHP lama sudah dicabut sejak 2 Januari 2026. Dasar: KUHP lama Pasal 12 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP lama Pasal 12 ayat (3)-(4)"
+      "reference": "KUHP lama Pasal 12 ayat (3)"
     },
     "needsVerification": false,
     "status": "draft",
@@ -1816,34 +1816,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Pasal 45 KUHP lama mengatur penuntutan orang belum dewasa karena perbuatan yang dilakukan sebelum umur…",
+    "question": "Seseorang yang belum dewasa menurut KUHP lama dianggap belum dewasa jika umurnya di bawah…",
     "options": [
-      "dua belas tahun",
-      "delapan belas tahun",
-      "dua puluh satu tahun",
-      "enam belas tahun",
-      "sepuluh tahun"
+      "12 tahun",
+      "25 tahun",
+      "21 tahun",
+      "16 tahun",
+      "30 tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Batas usia dalam Pasal 45 adalah enam belas tahun. KUHP lama sudah dicabut sejak 2 Januari 2026. Dasar: KUHP lama Pasal 45.",
+    "explanation": "Batas umur KUHP lama Pasal 45 (hati-hati).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP lama Pasal 45"
+      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "KUHP lama Pasal 45 (terjemahan PKBH UAD)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-lama-wvs-teks-pasal.md",
-          "quote": "Pasal 45 Dalam hal penuntutan pidana terhadap orang yang belum dewasa karena melakukan suatu perbuatan sebelum umur enam belas tahun"
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-067",

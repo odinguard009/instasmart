@@ -109,3 +109,19 @@
 ## UU 24/2009 Pasal 46
 
 > Lambang Negara Kesatuan Republik Indonesia berbentuk Garuda Pancasila yang kepalanya menoleh lurus ke sebelah kanan, perisai berupa jantung yang digantung dengan rantai pada leher Garuda, dan semboyan Bhinneka Tunggal Ika ditulis di atas pita yang dicengkeram oleh Garuda.
+
+## UU 24/2009 Pasal 48 ayat (2)
+
+> 2. Pada perisai sebagaimana dimaksud dalam Pasal 46 terdapat lima buah ruang yang mewujudkan dasar Pancasila sebagai berikut: 1. dasar Ketuhanan Yang Maha Esa dilambangkan dengan cahaya di bagian tengah perisai berbentuk bintang yang bersudut lima; | | | | | --- | --- | | | 2. dasar Kemanusiaan yang Adil dan Beradab di
+
+## UU 24/2009 Pasal 48 ayat (2)
+
+> 3. dasar Persatuan Indonesia dilambangkan dengan pohon beringin di bagian kiri atas perisai; 4. dasar Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan dilambangkan dengan kepala banteng di bagian kanan atas perisai; dan 5. dasar Keadilan Sosial bagi Seluruh Rakyat Indonesia dilambangkan dengan kapas dan padi di bagian kanan bawah perisai. | **Pasal 49** | | | | -
+
+## UU 24/2009 Pasal 47 ayat (2)
+
+> Garuda sebagaimana dimaksud pada ayat (1) memiliki sayap yang masing-masing berbulu 17, ekor berbulu 8, pangkal ekor berbulu 19, d
+
+## UU 24/2009 Pasal 9 ayat (1)
+
+> Bendera Negara sebagaimana dimaksud dalam Pasal 4 ayat (1) wajib dikibarkan setiap hari di: 1. istana Presiden dan Wakil Presiden; 2. gedung atau kantor lembaga negara; 3. gedung atau kantor lembaga p

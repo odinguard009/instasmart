@@ -254,3 +254,19 @@
 ## UUD 1945 Pasal 23D
 
 > Negara memiliki suatu bank sentral yang susunan, kedudukan, kewenangan, tanggung jawab, dan independensinya diatur dengan undangundang.
+
+## UUD 1945 Pasal 27 ayat (3)
+
+> (3) Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. **) Pasal 28 Kemerdekaa n berserikat dan berkump
+
+## UUD 1945 Pasal 1 ayat (1)
+
+> (1) Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik. (2) Kedaula
+
+## UUD 1945 Pasal 18 ayat (1)
+
+> (1) Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi dan daerah provinsi itu dibagi atas kabupaten dan kota , yang tiap-tiap provinsi, kabupaten, dan kota itu mempunyai pemerintahan daerah, yang diatur dengan undang-undang. **) (2) Pemerin
+
+## UUD 1945 Pasal 32 ayat (2)
+
+> (2) Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. ****) BAB XIV PEREKONOMIAN NASIONAL DAN KESE

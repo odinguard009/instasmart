@@ -254,10 +254,10 @@
       "Supersemar"
     ],
     "answerIndex": 1,
-    "explanation": "Pembukaan UUD 1945.",
+    "explanation": "Pembukaan UUD 1945. Dasar: UUD 1945 Pembukaan alinea keempat.",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
-      "reference": "UUD 1945; UU 24/2009; UU 17/2014 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pembukaan alinea keempat"
     },
     "needsVerification": true,
     "status": "draft",
@@ -278,10 +278,10 @@
       "fasisme"
     ],
     "answerIndex": 1,
-    "explanation": "Pancasila sebagai ideologi negara.",
+    "explanation": "Pancasila sebagai ideologi negara. Dasar: UUD 1945 Pembukaan alinea keempat.",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
-      "reference": "UUD 1945; UU 24/2009; UU 17/2014 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pembukaan alinea keempat"
     },
     "needsVerification": true,
     "status": "draft",
@@ -778,10 +778,10 @@
       "28 Oktober 1928"
     ],
     "answerIndex": 2,
-    "explanation": "Sayap 17, ekor 8, bulu leher 45 (tanggal kemerdekaan).",
+    "explanation": "Sayap 17, ekor 8, bulu leher 45 (tanggal kemerdekaan). Dasar: UU 24/2009 Pasal 47 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
-      "reference": "UUD 1945; UU 24/2009; UU 17/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 24/2009 Pasal 47 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -802,14 +802,25 @@
       "lima sila Pancasila"
     ],
     "answerIndex": 4,
-    "explanation": "Perisai memuat lima sila.",
+    "explanation": "Perisai memuat lima sila. Dasar: UU 24/2009 Pasal 48 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
-      "reference": "UUD 1945; UU 24/2009; UU 17/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 24/2009 Pasal 48 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2009 Pasal 48 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2009-simbol-negara-teks-pasal.md",
+          "quote": "2. Pada perisai sebagaimana dimaksud dalam Pasal 46 terdapat lima buah ruang yang mewujudkan dasar Pancasila sebagai berikut: 1. dasar Ketuhanan Yang Maha Esa dilambangkan dengan cahaya di bagian tengah perisai berbentuk bintang yang bersudut lima; | | | | | --- | --- | | | 2. dasar Kemanusiaan yang Adil dan Beradab di"
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g6-034",

@@ -133,3 +133,11 @@
 ## UU 1/2023 Pasal 54
 
 > pengaruh Tindak Pidana terhadap Korban atau keluarga Korban; j. pemaafan . . . www.peraturan.go.id \ ( REPUBUK INDONESIA j. pemaafan dari Korban dan/atau keluarga Korban; dan/ atau k. nilai hukum dan keadilan yang hidup dalam masyarakat.
+
+## UU 1/2023 Pasal 3
+
+> (1) Dalam hal terdapat perubahan peraturan perundang- undangan sesudah perbuatan terjadi, diberlakukan peraturan perundang-undangan yang baru, kecuali ketentuan peraturan perundang-undangan yang lama menguntungkan bagi pelaku dan pembantu Tindak Pidana. l2l Dalam hal perbuatan yang te{adi tidak lagi merupakan Tindak Pidana menurut peraturan perundang- undangan yang baru, proses hukum terhadap tersangka atau terdakwa harus dihentikan demi hukum. (3) Dalam hal ketentuan sebagaimana dimaksud pada ayat (21 diterapkan bagi tersangka atau terdakwa yang berada dalam tahanan, tersangka atau terdakwa dibebaskan oleh Pejabat yang berwenang sesuai dengan tingkat pemeriksaan.
+
+## UU 1/2023 Pasal 15
+
+> (1) Persiapan melakukan Tindak Pidana terjadi jika pelaku berusaha untuk mendapatkan atau menyiapkan sarana berupa alat, mengumpulkan informasi atau men5rusun perencanaan tindakan, atau melakukan tindakan serupa yang dimaksudkan untuk menciptakan kondisi untuk dilakukannya suatu perbuatan yang secara langsung ditujukan bagi penyelesaian Tindak Pidana. (21 Persiapan melakukan Tindak Pidana dipidana, jika ditentukan secara tegas dalam Undang-Undang. (3) Pidana untuk persiapan melakukan Tindak Pidana paling banyak l/2 (satu per dua) dari maksimum ancarnan pidana pokok untuk Tindak Pidana yang bersangkutan.

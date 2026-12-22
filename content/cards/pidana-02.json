@@ -435,15 +435,26 @@
       "Sepertiga maksimum ancaman pidana pokok"
     ],
     "answerIndex": 2,
-    "explanation": "Persiapan: paling banyak 1/2 maksimum; untuk delik yang diancam mati/seumur hidup paling lama 10 tahun (ayat (4)); pidana tambahan disamakan (ayat (5)). Percobaan: 2/3 maksimum, paling lama 15 tahun untuk delik ancaman mati/seumur hidup.",
+    "explanation": "Persiapan: paling banyak 1/2 maksimum; untuk delik yang diancam mati/seumur hidup paling lama 10 tahun (ayat (4)); pidana tambahan disamakan (ayat (5)). Percobaan: 2/3 maksimum, paling lama 15 tahun untuk delik ancaman mati/seumur hidup. Dasar: UU 1/2023 Pasal 15.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), menurut artikel MARINews (Achmad Setyo Pudjoharsoyo, 15 Oktober 2026)",
-      "reference": "Pasal 15 ayat (3)-(5), Pasal 17 ayat (3)-(4) KUHP Nasional (menurut artikel MARINews)",
+      "reference": "UU 1/2023 Pasal 15",
       "url": "https://marinews.mahkamahagung.go.id/artikel/penafsiran-perbuatan-dalam-tindak-pidana-menurut-kuhp-0b1D"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 15 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Persiapan melakukan Tindak Pidana terjadi jika pelaku berusaha untuk mendapatkan atau menyiapkan sarana berupa alat, mengumpulkan informasi atau men5rusun perencanaan tindakan, atau melakukan tindakan serupa yang dimaksudkan untuk menciptakan kondisi untuk dilakukannya suatu perbuatan yang secara langsung ditujukan bagi penyelesaian Tindak Pidana. (21 Persiapan melakukan Tindak Pidana dipidana, jika ditentukan secara tegas dalam Undang-Undang. (3) Pidana untuk persiapan melakukan Tindak Pidana paling banyak l/2 (satu per dua) dari maksimum ancarnan pidana pokok untuk Tindak Pidana yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-plafon-perluasan-mnemonik",

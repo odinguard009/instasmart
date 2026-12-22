@@ -1561,15 +1561,26 @@
       "ketentuan yang paling menguntungkan bagi pelaku, kecuali ditentukan lain"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 3 ayat (1) UU 1/2023: dalam hal ada perubahan peraturan setelah perbuatan dilakukan, diterapkan peraturan yang baru, kecuali ketentuan lama menguntungkan pelaku.",
+    "explanation": "Pasal 3 ayat (1) UU 1/2023: dalam hal ada perubahan peraturan setelah perbuatan dilakukan, diterapkan peraturan yang baru, kecuali ketentuan lama menguntungkan pelaku. Dasar: UU 1/2023 Pasal 3.",
     "simpleExplanation": "Kalau hukumannya diganti jadi lebih ringan, pelaku boleh ikut yang ringan. Kalau yang baru lebih berat, ia tetap pakai yang lama. Yang dipilih selalu yang lebih menguntungkan.",
     "source": {
       "title": "UU No. 1 Tahun 2023 tentang KUHP (Nasional)",
-      "reference": "Pasal 3"
+      "reference": "UU 1/2023 Pasal 3"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Dalam hal terdapat perubahan peraturan perundang- undangan sesudah perbuatan terjadi, diberlakukan peraturan perundang-undangan yang baru, kecuali ketentuan peraturan perundang-undangan yang lama menguntungkan bagi pelaku dan pembantu Tindak Pidana. l2l Dalam hal perbuatan yang te{adi tidak lagi merupakan Tindak Pidana menurut peraturan perundang- undangan yang baru, proses hukum terhadap tersangka atau terdakwa harus dihentikan demi hukum. (3) Dalam hal ketentuan sebagaimana dimaksud pada ayat (21 diterapkan bagi tersangka atau terdakwa yang berada dalam tahanan, tersangka atau terdakwa dibebaskan oleh Pejabat yang berwenang sesuai dengan tingkat pemeriksaan."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhp-pidana-pokok",

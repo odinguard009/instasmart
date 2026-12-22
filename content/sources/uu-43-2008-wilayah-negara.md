@@ -52,3 +52,15 @@
 ## Pasal 25
 
 "Perjanjian internasional sebagai hasil perundingan mengenai Batas Wilayah Negara serta Batas Wilayah Yurisdiksi di laut menjadi bagian yang tidak terpisahkan dari Undang-Undang ini."
+
+## UU 43/2008 Pasal 6 ayat (1) huruf a
+
+> a. di darat berbatas dengan Wilayah Negara: Malaysia, Papua Nugini, dan Timor Leste;
+
+## UU 43/2008 Pasal 6 ayat (1) huruf b
+
+> b. di laut berbatas dengan Wilayah Negara: Malaysia, Papua Nugini, Singapura, dan Timor Leste;
+
+## UU 43/2008 Pasal 14 ayat (1)
+
+> Pasal 14 (1) Untuk mengelola Batas Wilayah Negara dan mengelola Kawasan Perbatasan pada tingkat pusat dan daerah, Pemerintah dan pemerintah daerah membentuk Badan Pengelola nasional dan Badan Pengelola daerah.

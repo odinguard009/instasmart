@@ -121,3 +121,15 @@
 
 > Perjanjian internasional tidak berakhir karena suksesi negara, tetapi tetap berlaku selama negara pengganti menyatakan terikat pada perjanjian tersebut.
 
+
+## UU 24/2000 Pasal 7 ayat (2)
+
+> (2) Pejabat yang tidak memerlukan Surat Kuasa sebagaimana dimaksud dalam Pasal 1 Angka 3 adalah : a. Presiden, dan b. Menteri.
+
+## UU 24/2000 Pasal 10
+
+> Pasal 10 Pengesahan perjanjian internasional dilakukan dengan undang-undang apabila berkenaan dengan : a. masalah politik, perdamaian, pertahanan, dan keamanan negara; b. perubahan wilayah atau penetapan batas wilayah negara Republik Indonesia;
+
+## UU 24/2000 Pasal 20
+
+> Pasal 20 Perjanjian internasional tidak berakhir karena suksesi negara, tetapi tetap berlaku selama negara pengganti menyatakan terikat pada perjanjian tersebut.

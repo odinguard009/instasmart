@@ -93,3 +93,7 @@
 ## UU 30/2014 Pasal 14
 
 > Badan dan/atau Pejabat memperoleh Wewenang berwenang mengambil Pemerintahan melalui Mandat Keputusan yang tidak dan/atau Tindakan yang bersifat strategis yang berdampak pada perubahan status hukum pada aspek organisasi, kepegawaian, dan alokasi anggaran. Badan dan/atau Pejabat Pemerintahan yang memperoleh Wewenang melalui Mandat tanggung jawab Kewenangan tetap pada pemberi Mandat.
+
+## UU 30/2014 Pasal 24 (diubah UU 6/2023)
+
+> Pasal 24 Pejabat Pemerintahan yang menggunakan Diskresi harus memenuhi syarat: a. sesuai dengan tujuan Diskresi sebagaimana dimaksud dalam Pasal 22 ayat (2); b. sesuai dengan AUPB; c. berdasarkan alasan-alasan yang objektif; d. tidak menimbulkan Konflik Kepentingan; dan e. dilakukan dengan iktikad baik.

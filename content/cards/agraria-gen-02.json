@@ -70,10 +70,10 @@
       "tanah asing"
     ],
     "answerIndex": 0,
-    "explanation": "HGB dapat berdiri di atas tanah hak milik atau tanah negara.",
+    "explanation": "HGB dapat berdiri di atas tanah hak milik atau tanah negara. Dasar: UU 5/1960 Pasal 35 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 35 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -127,10 +127,10 @@
       "hanya setahun sekali"
     ],
     "answerIndex": 0,
-    "explanation": "Hak sewa diatur berdasarkan perjanjian sewa.",
+    "explanation": "Hak sewa diatur berdasarkan perjanjian sewa. Dasar: UU 5/1960 Pasal 44.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 44"
     },
     "needsVerification": true,
     "status": "draft",
@@ -961,13 +961,24 @@
       "pembatasan hak warga"
     ],
     "answerIndex": 0,
-    "explanation": "Pendaftaran tanah memberi kepastian dan perlindungan hukum.",
+    "explanation": "Pendaftaran tanah memberi kepastian dan perlindungan hukum. Dasar: UU 5/1960 Pasal 19 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 Pasal 19 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 Pasal 19 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Untuk menjamin kepastian hukum oleh Pemerintah diadakan pendaftaran tanah di seluruh wilayah Republik Indonesia menurut ketentuan - ketentuan yang diatur dengan Peraturan Pemerintah. Pendaftaran tersebut dalam ayat (1) pasal ini meliputi : pengukuran perpetaan dan pembukuan tanah; pendaftaran hak-hak atas tanah dan peralihan hak-hak tersebut; pemberian surat-surat tanda bukti hak, yang berlaku sebagai alat pembuktian yang kuat. Pendaftaran tanah diselenggarakan dengan mengingat keadaan Negara dan masyarakat, keperluan lalu lintas sosial ekonomi serta kemungkinan penyelenggaraannya, menurut pertimbangan Menteri Agraria. Dalam Peraturan Pemerintah diatur biaya-biaya yang bersangkutan dengan pe"
+        }
+      ]
+    }
   }
 ]

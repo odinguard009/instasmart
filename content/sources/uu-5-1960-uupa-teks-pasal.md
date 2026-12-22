@@ -145,3 +145,51 @@
 ## UU 5/1960 Pasal 12
 
 > Segala usaha bersama dalam lapangan agraria didasarkan atas kepentingan bersama dalam rangka kepentingan nasional, dalam bentuk koperasi atau bentuk-bentuk gotongroyong lainnya. Negara dapat bersama-sama dengan pihak lain menyelenggarakan usaha-usaha dalam lapangan agraria.
+
+## UU 5/1960 Pasal 6 dan Penjelasan Umum II angka 4
+
+> (4) Dasar yang keempat diletakkan dalam pasal 6, yaitu bahwa : “Semua hak atas tanah mempunyai fungsi sosial”. Ini berarti, bahwa hak atas tanah apapun yang ada pada seseorang tidaklah dapat dibenarkan, bahwa tanahnya itu akan dipergunakan (atau tidak dipergunakan) semata-mata untuk kepentingan pribadinya, apalagi kalau hal itu menimbulkan kerugian bagi masyarakat. Penggunaan tanah harus disesuaikan dengan keadaannya dan sifat daripada haknya, hingga bermanfaat baik bagi kesejahteraan dan kebahagiaan yang mempunyainya maupun bermanfaat pula bagi masyarakat dan Negara. Tetapi dalam pada itu ketentuan tersebut tidak berarti, bahwa kepentingan perseorangan akan terdesak sama sekali oleh kepenti
+
+## UU 5/1960 Pasal 3
+
+> Pasal 3 Dengan mengingat ketentuan-ketentuan dalam pasal 1 dan 2 pelaksanaan hak ulayat dan hakhak yang serupa itu dari masyarakat-masyarakat hukum adat, sepanjang menurut kenyataannya masih ada, harus sedemikian rupa sehingga sesuai dengan kepentingan nasional dan Negara, yang berdasarkan atas persatuan bangsa serta tidak boleh bertentangan dengan undang-undang dan peraturan-peraturan lain yang lebih tinggi.
+
+## UU 5/1960 Pasal 27 huruf a angka 3
+
+> Hak milik hapus bila : tanahnya jatuh kepada Negara : karena pencabutan hak berdasarkan pasal 18; karena penyerahan dengan sukarela oleh pemiliknya ; karena diterlantarkan; karena ketentuan pasal 21 ayat (3) dan pasal 26 ayat (2). tanahnya musnah. Bagian Bagian IV Hak guna-usaha Pasal 28 Hak guna-usaha adalah hak untuk mengusaha
+
+## UU 5/1960 Pasal 18
+
+> Pasal 18 Untuk kepentingan umum, termasuk kepentingan bangsa dan Negara serta kepentingan bersama dari rakyat, hak-hak atas tanah dapat dicabut, dengan memberi ganti kerugian yang layak dan menurut cara yang diatur dengan Undang-undang.
+
+## UU 5/1960 Pasal 30 ayat (1)
+
+> Yang dapat mempunyai hak guna-usaha ialah : warganegara Indonesia; badan hukum yang didirikan menurut hukum Indonesia dan berkedudukan di Indonesia. Orang atau badan hukum yang mempunyai hak guna usaha dan tidak lagi memenuhi syarat-syarat sebagai yang tersebu
+
+## UU 5/1960 Pasal 17
+
+> Tanah-tanah yang merupakan kelebihan dari batas maksimum termaksud dalam ayat (2) pasal ini diambil oleh Pemerintah dengan ganti kerugian, untuk selanjutnya dibagikan kepada rakyat yang membutuhkan menurut ketentuan-ketentuan dalam Peraturan Pemerintah. Tercapainya batas minimum termaksud dalam ayat (1) pasal ini, yang akan ditetapkan dengan peraturan perundangan, dilaksanakan secara berangsur-angsur. Pasal 18 Untuk
+
+## UU 5/1960 Pasal 5
+
+> Pasal 5 jo. 20 Undang-Undang Dasar; Dengan persetujuan Dewan Perwakilan Rakyat Gotong Royong. Memutuskan : Dengan mencabut: “Agrarische Wet” (Staatsblad 1870 No. 55) sebagai yang termuat dalam pasal 51 “Wet op de Staatsinrichting van Nederlands Indie” (Staatsblad 1925 No. 447) dan ketentuan dalam ayat-ayat lainnya dari pasal itu; “Domeinverklaring” tersebut dalam pasal 1 “Agrarisch Besluit” (Staatsblad 1870 No.118); “Algemene Domeinverklaring” tersebut dalam Staatsblad 1875 No. 119A; “Domeinverklaring untuk Sumatera” tersebut dalam pasal 1 dari Staatsblad 1874 No. 94f; “Domeinverklaring untuk keresidenan Menado” tersebut dalam pasal 1 dari Staatsblad 1877 No. 55; "Domeinverklaring untuk residentie Zuider en Oosterafdeling van Borneo” terseb
+
+## UU 5/1960 Pasal 15 (Penjelasan Umum II angka 4)
+
+> Berhubung dengan fungsi sosialnya, maka adalah suatu hal yang sewajarnya bahwa tanah itu harus dipelihara baik-baik, agar bertambah kesuburannya serta dicegah kerusakannya. Kewajiban memelihara tanah ini tidak saja dibebankan kepada pemiliknya atau pemegang haknya yang bersangkutan, melainkan menjadi beban pula dari setiap orang, badan hukum atau instansi yang mempunyai suatu hubungan hukum dengan tanah itu (pasal 15). Dalam melaksanakan ketentuan ini akan diperhatikan kepentingan fihak yang ekonomi lemah. (5) Sesu
+
+## UU 5/1960 Pasal 20 ayat (2) dan 26
+
+> Hak milik adalah hak turun-temurun, terkuat dan terpenuh yang dapat dipunyai orang atas tanah, dengan mengingat ketentuan dalam pasal 6. Hak milik dapat beralih dan dialihkan kepada pihak lain. Pasal 21 Hanya warganegara Indonesia dapat mempunyai hak milik. Ol
+
+## UU 5/1960 Pasal 42 dan 45
+
+> Yang dapat mempunyai hak pakai ialah : warga negara Indonesia; orang asing yang berkedudukan di Indonesia; badan hukum yang didirikan menurut hukum Indonesia dan berkedudukan di Indonesia; badan hukum asing yang mempunyai perwakilan di Indonesia. Pasal 43 Sepanjang meng
+
+## UU 5/1960 Pasal 7 dan 17
+
+> Pasal 7 Untuk tidak merugikan kepentingan umum maka pemilikan dan penguasaan tanah yang melampaui batas tidak diperkenankan.
+
+## UU 5/1960 Pasal 9 ayat (1)
+
+> Pasal 9 Hanya warganegara Indonesia dapat mempunyai hubungan yang sepenuhnya dengan bumi, air dan ruang angkasa, dalam batas-batas ketentuan pasal 1 dan pasal 2. Tiap-tiap warganegara Indonesia, baik laki-laki maupun wanita mempunyai kesempatan yang sama untuk memperoleh sesuatu hak atas tanah serta untuk mendapat manfaat dan hasilnya, baik bagi diri sendiri maupun keluarganya.

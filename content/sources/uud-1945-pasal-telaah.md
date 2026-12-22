@@ -338,3 +338,35 @@
 ## UUD 1945 Pasal 37
 
 > (3) Untuk mengubah pasal-pasal Undang-Undang Dasar, sidang Majelis Permusyawa ratan Rakyat d ihadiri sekurang-kura ngnya 2/3 dari jumla h anggota Majelis Permusyawaratan Rakyat. ****)
+
+## UUD 1945 Pasal 2
+
+> (1) Majelis Permusyawaratan Rakyat terdiri atas anggota Dewan Perwakilan Rakyat dan anggota Dewan Perwakilan Daerah yang dipilih melalui pemilihanumum dan diatur lebih lanjut dengan undang-undang.
+
+## UUD 1945 Pasal 11
+
+> (1) Presiden dengan persetujuan Dewan Perwakilan Rakyat menyatakan perang, membuat perdamaian dan perjanjian dengan negara lain.
+
+## UUD 1945 Pasal 13
+
+> (2) Dalam hal mengangkat duta, Presiden memperhatikan pertimbangan Dewan Perwakilan Rakyat.
+
+## UUD 1945 Pasal 23E
+
+> Pasal 23E (1) Untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara diadakan satu Badan Pemeriksa Keuangan yang bebas dan mandiri.***) (2) Hasil pemeriksaan keuangan negara diserahkan kepada Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan DewanPerwakilan Rakyat Daerah,sesuai dengan kewenangannya. ***) (3) Hasil pemeriksaan tersebut ditindaklanjuti oleh lembaga perwakilan dan/atau badan sesuai dengan undang-undang.
+
+## UUD 1945 Pasal 23F
+
+> Pasal 23F (1) Anggota Badan Pemeriksa Keuangan dipilih oleh Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan Dewan Perwakilan Daerah dandiresmikan oleh Presiden. ***) (2) PimpinanBadan Pemeriksa Keuangan dipilih dari dan oleh anggota.
+
+## UUD 1945 Pasal 28J
+
+> Pasal 28J (1) Setiap orang wajib menghormati hak asasi manusia orang lain dalam tertib kehidupan bermasyarakat, berbangsa, dan bernegara. **) (2) Dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak kebebasan orang lain dan untuk memenu hi tuntutan yang adil sesuai dengan pertimbangan moral, nilai-nilai agama, keamanan, dan ketertiban umum dalam suatu masyarakat demokratis.
+
+## UUD 1945 Pasal 22E
+
+> (2) Pemilihan umum diselenggarakan untuk memilih anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Presiden dan Wakil Presiden dan Dewan Perwakilan Rakyat Daerah.
+
+## UUD 1945 Pasal 3
+
+> (2) Majelis Permusyawaratan Rakyat melantik Presiden dan/atau Wakil Presiden. ***/

@@ -648,14 +648,25 @@
       "PTUN semata"
     ],
     "answerIndex": 0,
-    "explanation": "Hak uji materiil MA (perlu dicek).",
+    "explanation": "UUD 1945 Pasal 24A ayat (1) menyebut: \"(1) Mahkamah Agung berwenang mengadili pada tingkat kasasi, menguj i peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lainnya yang diberikan oleh undang-undang.\"",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; UU 30/2014 tentang Administrasi Pemerintahan (perlu dicek naskah resmi)"
+      "reference": "UUD 1945 Pasal 24A ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 24A ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "(1) Mahkamah Agung berwenang mengadili pada tingkat kasasi, menguj i peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lainnya yang diberikan oleh undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "ptun-g5-022",

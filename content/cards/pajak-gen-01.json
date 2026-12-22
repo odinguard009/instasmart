@@ -2053,11 +2053,22 @@
     "explanation": "Pajak hiburan daerah.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1983 Pasal 4A ayat (3) huruf h (naskah konsolidasi 2023)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1983 Pasal 4A ayat (3) huruf h (naskah konsolidasi 2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1983-pasal-telaah.md",
+          "quote": "h. jasa kesenian dan hiburan, meliputi semua jenis jasa yang dilakukan oleh pekerja seni dan hiburan yang merupakan objek pajak daerah dan retribusi daerah"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-074",
@@ -2374,11 +2385,22 @@
     "explanation": "Sanksi tidak menyampaikan SPT.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 6/1983 Pasal 7 ayat (1) (naskah konsolidasi 2023)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 Pasal 7 ayat (1) (naskah konsolidasi 2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-1983-pasal-telaah.md",
+          "quote": "(1) Apabila Surat Pemberitahuan tidak disampaikan dalam jangka waktu sebagaimana dimaksud dalam Pasal 3 ayat (3) atau batas waktu perpanjangan penyampaian Surat Pemberitahuan sebagaimana dimaksud dalam Pasal 3 ayat (4), dikenai sanksi administrasi berupa denda"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-086",

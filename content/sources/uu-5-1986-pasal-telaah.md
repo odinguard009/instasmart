@@ -15,3 +15,23 @@
 ## UU 5/1986 Pasal 3
 
 > (2) Jika suatu Badan atau Pejabat Tata Usaha Negara tidak mengeluarkan keputusan yang dimohon, sedangkan jangka waktu sebagaimana ditentukan data peraturan perundang-undangan dimaksud telah lewat, maka Badan atau Pejabat Tata Usaha Negara tersebut dianggap telah menolak mengeluarkan keputusan yang dimaksud.
+
+## UU 5/1986 Pasal 50
+
+> Pengadilan Tata Usaha Negara bertugas dan berwenang memeriksa, memutus, dan menyelesaikan sengketa Tata Usaha Negara di tingkat pertama.
+
+## UU 5/1986 Pasal 51
+
+> (1) Pengadilan Tinggi Tata Usaha Negara bertugas dan berwenang memeriksa dan memutus sengketa Tata Usaha Negara di tingkat banding.
+
+## UU 5/1986 Pasal 131
+
+> (1) Terhadap putusan tingkat terakhir Pengadilan dapat dimohonkan pemeriksaan kasasi kepada Mahkamah Agung.
+
+## UU 5/1986 Pasal 132
+
+> (1) Terhadap putusan Pengadilan yang telah memperoleh kekuatan hukum tetap dapat diajukan permohonan peninjauan kembali kepada Mahkamah Agung.
+
+## UU 5/1986 Pasal 54
+
+> (1) Gugatan sengketa Tata Usaha Negara diajukan kepada Pengadilan yang berwenang yang daerah hukumnya meliputi tempat kedudukan tergugat.

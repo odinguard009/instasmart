@@ -1,0 +1,8 @@
+# UU 12/2011 (pasal untuk telaah kartu)
+
+> Teks dari UU 12/2011 hasil ekstraksi atau salinan tidak resmi; salah baca bisa tersisa.
+> Disalin 22 Desember 2026.
+
+## UU 12/2011 Pasal 8
+
+> (1) Jenis Peraturan Perundang-undangan selain sebagaimana dimaksud dalam Pasal 7 ayat (1) mencakup peraturan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi, Badan Pemeriksa Keuangan, Komisi Yudisial, Bank Indonesia, Menteri, badan, lembaga, atau komisi yang setingkat yang dibentuk dengan Undang-Undang atau Pemerintah atas perintah Undang-Undang, Dewan Perwakilan Rakyat Daerah Provinsi, Gubernur, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, Bupati/Walikota, Kepala Desa atau yang setingkat.

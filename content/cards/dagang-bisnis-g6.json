@@ -792,14 +792,25 @@
       "pembeli semata"
     ],
     "answerIndex": 1,
-    "explanation": "Hak merek (perlu dicek UU 20/2016).",
+    "explanation": "UU 20/2016 Pasal 1 angka 5 menyebut: \"5. Hak atas Merek adalah hak eksklusif yang diberikan oleh negara kepada pemilik Merek yang terdaftar untuk jangka waktu tertentu dengan menggunakan sendiri Merek tersebut atau memberikan izin kepada pihak lain untuk menggunakannya.\"",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 40/2007 tentang PT; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi)"
+      "reference": "UU 20/2016 Pasal 1 angka 5"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 1 angka 5",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-pasal-telaah.md",
+          "quote": "5. Hak atas Merek adalah hak eksklusif yang diberikan oleh negara kepada pemilik Merek yang terdaftar untuk jangka waktu tertentu dengan menggunakan sendiri Merek tersebut atau memberikan izin kepada pihak lain untuk menggunakannya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-028",

@@ -1968,11 +1968,22 @@
     "explanation": "UU 27/2026 Pasal 75 ayat (1) huruf d dan ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 27/2026 Pasal 75 ayat (3)"
+      "reference": "UU 27/2026 (perjanjian kerja)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2026 (perjanjian kerja)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2026-pasal-telaah.md",
+          "quote": "(3) Perjanjian Kerja yang dibuat oleh para pihak yang bertentangan dengan ketentuan sebagaimana dimaksud pada ayat (1) huruf c dan huruf d batal demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g4-070",

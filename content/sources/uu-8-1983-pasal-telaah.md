@@ -15,3 +15,7 @@
 
 > Pasal 5 (1) Di samping pengenaan Pajak Pertambahan Nilai sebagaimana dimaksud dalam Pasal 4 ayat (1), dikenai juga Pajak Penjualan atas Barang Mewah terhadap: ) a. penyerahan Barang Kena Pajak yang tergolong mewah yang dilakukan oleh pengusaha yang menghasilkan barang tersebut di dalam Daerah Pabean dalam kegiatan usaha atau pekerjaannya; dan b. impor Barang Kena Pajak yang tergolong mewah. (2) Pajak Penjualan atas Barang Mewah dikenakan hanya 1 (satu) kali pada waktu penyerahan Barang Kena Pajak yang tergolong mewah oleh pengusaha yang menghasilkan atau pada waktu impor Barang Kena Pajak yang tergolong mewah. )
 
+
+## UU 8/1983 Pasal 4A
+
+> h. jasa kesenian dan hiburan, meliputi semua jenis jasa yang dilakukan oleh pekerja seni dan hiburan yang merupakan objek pajak daerah dan retribusi daerah

@@ -401,14 +401,25 @@
       "Mahkamah Agung"
     ],
     "answerIndex": 4,
-    "explanation": "PK ke MA (perlu dicek).",
+    "explanation": "UU 6/1983 Pasal 1 angka 37 (naskah konsolidasi 2023) menyebut: \"37. Putusan Peninjauan Kembali adalah putusan Mahkamah Agung atas permohonan peninjauan kembali yang diajukan oleh Wajib Pajak atau oleh Direktur Jenderal Pajak terhadap Putusan Banding atau Putusan Gugatan dari badan peradilan pajak.\"",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP; UU PPh; UU PPN; UU HPP 7/2021)",
-      "reference": "UU 6/1983 jo. UU 16/2009 tentang KUP; UU 7/2021 tentang HPP (perlu dicek naskah resmi)"
+      "reference": "UU 6/1983 Pasal 1 angka 37 (naskah konsolidasi 2023)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 Pasal 1 angka 37 (naskah konsolidasi 2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-1983-pasal-telaah.md",
+          "quote": "37. Putusan Peninjauan Kembali adalah putusan Mahkamah Agung atas permohonan peninjauan kembali yang diajukan oleh Wajib Pajak atau oleh Direktur Jenderal Pajak terhadap Putusan Banding atau Putusan Gugatan dari badan peradilan pajak."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g6-014",

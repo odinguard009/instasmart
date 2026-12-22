@@ -148,11 +148,22 @@
     "simpleExplanation": "DPR bikin undang-undang bersama presiden.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI 1945 naskah dalam satu naskah (Wikisumber); pasal disebut pada penjelasan kartu"
+      "reference": "UUD 1945 Pasal 20A ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 20A ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "(1) Dewan Perwakilan Rakyat memiliki fungsi legislasi, fungsi anggaran dan fungsi pengawasan."
+        }
+      ]
+    }
   },
   {
     "id": "twk5-mahkamah-agung",

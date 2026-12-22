@@ -455,23 +455,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Majelis Kehormatan Disiplin Kedokteran Indonesia (MKDKI) berwenang memeriksa…",
+    "question": "Menurut UU 17/2023, majelis disiplin profesi berwenang menentukan…",
     "options": [
-      "pelanggaran disiplin dokter",
-      "kasus pajak",
-      "sengketa pemilu",
-      "perkara tanah",
-      "pelanggaran lalu lintas menurut ketentuan lain"
+      "ada tidaknya pelanggaran disiplin profesi",
+      "besarnya ganti rugi perdata",
+      "hukuman pidana penjara",
+      "tarif pelayanan kesehatan",
+      "akreditasi rumah sakit"
     ],
     "answerIndex": 0,
-    "explanation": "MKDKI.",
+    "explanation": "Majelis menentukan ada tidaknya pelanggaran disiplin profesi. Dasar: UU 17/2023 Pasal 304 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 304 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 304 ayat (3) (teks salinan hasil konversi/ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(3) Majelis sebagaimana dimaksud pada ayat (2) menentukan ada tidaknya pelanggaran disiplin profesi yang dilakukan Tenaga Medis dan Tenaga Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-016",
@@ -527,23 +538,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Pasien yang dirugikan karena pelayanan dapat mengajukan pengaduan ke…",
+    "question": "Pengaduan pasien kepada majelis disiplin profesi paling sedikit memuat identitas pengadu, nama dan alamat tempat praktik serta waktu tindakan, dan…",
     "options": [
-      "MKDKI atau lembaga pengawas",
-      "Bawaslu",
-      "PTUN saja sesuai ketentuan",
-      "KPU",
-      "MK"
+      "alasan pengaduan",
+      "bukti pelunasan biaya",
+      "rekomendasi organisasi profesi",
+      "surat kuasa advokat",
+      "akta notaris"
     ],
     "answerIndex": 0,
-    "explanation": "Pengaduan pelayanan.",
+    "explanation": "Pengaduan memuat identitas pengadu, tempat praktik dan waktu tindakan, serta alasan pengaduan. Dasar: UU 17/2023 Pasal 305 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 305 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 305 ayat (2) (teks salinan hasil konversi/ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Pengaduan sebagaimana dimaksud pada ayat (1) paling sedikit harus memuat: a. identitas pengadu; b. nama dan alamat tempat praktik Tenaga Medis atau Tenaga Kesehatan dan waktu tindakan dilakukan; dan c. alasan pengaduan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-019",
@@ -1769,23 +1791,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Pasien yang meninggal karena tindakan tidak sesuai standar dapat diadukan ke…",
+    "question": "Menurut UU 17/2023, majelis disiplin profesi dapat bersifat…",
     "options": [
-      "Bawaslu",
-      "KPU",
-      "MK",
-      "MKDKI dan pengadilan sesuai kewenangan",
-      "PTUN saja menurut ketentuan lain"
+      "rahasia dan tertutup selamanya",
+      "komersial atau nirlaba",
+      "pusat saja tanpa sekretariat",
+      "permanen atau ad hoc",
+      "sukarela tanpa penetapan"
     ],
     "answerIndex": 3,
-    "explanation": "Pengaduan pasien meninggal.",
+    "explanation": "Majelis dapat bersifat permanen atau ad hoc. Dasar: UU 17/2023 Pasal 304 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 304 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 304 ayat (4) (teks salinan hasil konversi/ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(4) Majelis sebagaimana dimaksud pada ayat (2) dapat bersifat permanen atau ad hoc."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-068",

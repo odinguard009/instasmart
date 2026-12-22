@@ -711,23 +711,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Lembaga yang menilai kelayakan dokumen AMDAL di daerah biasanya…",
+    "question": "Setelah UU 6/2023, uji kelayakan lingkungan hidup atas dokumen Amdal dilakukan oleh…",
     "options": [
-      "sekolah semata",
-      "komisi penilai AMDAL",
-      "bank semata",
-      "pasar semata",
-      "kantor pos semata dalam ketentuan yang berlaku"
+      "komisi penilai Amdal kabupaten",
+      "tim uji kelayakan Lingkungan Hidup",
+      "panitia pengadaan barang",
+      "Komisi Yudisial",
+      "dewan sengketa konsumen"
     ],
     "answerIndex": 1,
-    "explanation": "Komisi AMDAL (perlu dicek).",
+    "explanation": "Uji kelayakan dilakukan tim uji kelayakan Lingkungan Hidup. Dasar: UU 6/2023 Pasal 22 (mengubah Pasal 24 UU 32/2009).",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; UU 18/2013 tentang P3H)",
-      "reference": "UU 32/2009 tentang PPLH; UU 18/2013 tentang P3H; UU 6/2023 (perlu dicek naskah resmi)"
+      "reference": "UU 6/2023 Pasal 22 (mengubah Pasal 24 UU 32/2009)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/2023 Pasal 22 (mengubah Pasal 24 UU 32/2009) (teks salinan hasil konversi/ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "Uji kelayakan Lingkungan Hidup sebagaimana dimaksud pada ayat (1) dilakukan oleh tim uji kelayakan Lingkungan Hidup yang dibentuk oleh lembaga uji kelayakan Lingkungan Hidup Pemerintah Pusat."
+        }
+      ]
+    }
   },
   {
     "id": "ling-g8-025",

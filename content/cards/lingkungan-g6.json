@@ -197,23 +197,34 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Izin lingkungan wajib dimiliki sebelum…",
+    "question": "Setelah UU 6/2023, keputusan kelayakan lingkungan hidup atau pernyataan kesanggupan pengelolaan lingkungan hidup yang telah disetujui pemerintah disebut…",
     "options": [
-      "karyawan diterima",
-      "usaha selesai dibangun",
-      "laporan keuangan diaudit dalam ketentuan yang berlaku",
-      "usaha atau kegiatan dimulai",
-      "pajak dibayar"
+      "Izin Lingkungan",
+      "Izin Gangguan",
+      "Rekomendasi UKL",
+      "Persetujuan Lingkungan",
+      "Sertifikat Laik Fungsi"
     ],
     "answerIndex": 3,
-    "explanation": "Izin lingkungan (perlu dicek).",
+    "explanation": "Istilah izin lingkungan diganti Persetujuan Lingkungan. Dasar: UU 6/2023 Pasal 22 (mengubah Pasal 1 angka 35 UU 32/2009).",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; Pasal 28H UUD 1945)",
-      "reference": "UU 32/2009 tentang PPLH; UUD NRI 1945 Pasal 28H ayat (1) (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 6/2023 Pasal 22 (mengubah Pasal 1 angka 35 UU 32/2009)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/2023 Pasal 22 (mengubah Pasal 1 angka 35 UU 32/2009) (teks salinan hasil konversi/ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "35. Persetujuan Lingkungan adalah keputusan kelayakan Lingkungan Hidup atau pernyataan kesanggupan pengelolaan Lingkungan Hidup yang telah mendapatkan persetujuan dari Pemerintah Pusat atau Pemerintah Daerah."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g6-010",
@@ -221,7 +232,7 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Pengawasan terhadap pelaksanaan izin lingkungan dilakukan oleh…",
+    "question": "Pengawasan terhadap pelaksanaan persetujuan lingkungan dilakukan oleh…",
     "options": [
       "pemerintah dan pemerintah daerah sesuai kewenangan",
       "warga yang tidak terkait",

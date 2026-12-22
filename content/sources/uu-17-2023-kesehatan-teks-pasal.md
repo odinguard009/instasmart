@@ -343,3 +343,15 @@
 ## UU 17/2023 Pasal 304 ayat (2)
 
 > (2) Dalam rangka penegakan disiplin profesi sebagaimana dimaksud pada ayat (1), Menteri membentuk majelis yang melaksanakan tugas di bidang disiplin profesi.
+
+## UU 17/2023 Pasal 304 ayat (3)
+
+> (3) Majelis sebagaimana dimaksud pada ayat (2) menentukan ada tidaknya pelanggaran disiplin profesi yang dilakukan Tenaga Medis dan Tenaga Kesehatan.
+
+## UU 17/2023 Pasal 304 ayat (4)
+
+> (4) Majelis sebagaimana dimaksud pada ayat (2) dapat bersifat permanen atau ad hoc.
+
+## UU 17/2023 Pasal 305 ayat (2)
+
+> (2) Pengaduan sebagaimana dimaksud pada ayat (1) paling sedikit harus memuat: a. identitas pengadu; b. nama dan alamat tempat praktik Tenaga Medis atau Tenaga Kesehatan dan waktu tindakan dilakukan; dan c. alasan pengaduan.

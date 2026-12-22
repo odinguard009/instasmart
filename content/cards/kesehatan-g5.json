@@ -514,23 +514,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Dokter yang melanggar disiplin dapat diperiksa oleh…",
+    "question": "Menurut UU 17/2023, majelis yang melaksanakan tugas di bidang disiplin profesi tenaga medis dan tenaga kesehatan dibentuk oleh…",
     "options": [
-      "Majelis Kehormatan Disiplin Kedokteran Indonesia",
-      "Komisi Yudisial",
-      "KPU",
-      "Mahkamah Konstitusi dalam ketentuan yang berlaku",
-      "Bawaslu"
+      "Menteri",
+      "Presiden",
+      "Konsil",
+      "organisasi profesi",
+      "direktur rumah sakit"
     ],
     "answerIndex": 0,
-    "explanation": "MKDKI.",
+    "explanation": "Menteri membentuk majelis disiplin profesi. Dasar: UU 17/2023 Pasal 304 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 304 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 304 ayat (2) (teks salinan hasil konversi/ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Dalam rangka penegakan disiplin profesi sebagaimana dimaksud pada ayat (1), Menteri membentuk majelis yang melaksanakan tugas di bidang disiplin profesi."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-020",

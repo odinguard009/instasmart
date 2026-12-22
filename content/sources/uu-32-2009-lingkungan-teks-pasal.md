@@ -341,3 +341,11 @@
 ## UU 32/2009 Penjelasan Pasal 2 huruf k
 
 > asas partisipatif" adalah bahwa setiap anggota masyarakat didorong untuk berperan aktif dalam proses pengambilan keputusan dan pelaksanaan perlindungan dan pengelolaan lingkungan hidup, baik secara langsung maupun tidak langsung.
+
+## UU 6/2023 Pasal 22 (mengubah Pasal 1 angka 35 UU 32/2009)
+
+> 35. Persetujuan Lingkungan adalah keputusan kelayakan Lingkungan Hidup atau pernyataan kesanggupan pengelolaan Lingkungan Hidup yang telah mendapatkan persetujuan dari Pemerintah Pusat atau Pemerintah Daerah.
+
+## UU 6/2023 Pasal 22 (mengubah Pasal 24 UU 32/2009)
+
+> Uji kelayakan Lingkungan Hidup sebagaimana dimaksud pada ayat (1) dilakukan oleh tim uji kelayakan Lingkungan Hidup yang dibentuk oleh lembaga uji kelayakan Lingkungan Hidup Pemerintah Pusat.

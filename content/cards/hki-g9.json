@@ -551,23 +551,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Karya seni batik yang diperdagangkan dan dilindungi hak cipta disebut…",
+    "question": "Karya seni batik dalam UU 28/2014 termasuk Ciptaan yang…",
     "options": [
-      "merek semata",
-      "rahasia dagang semata",
-      "paten semata",
-      "ciptaan seni rupa",
-      "tanda perdagangan semata"
+      "tidak dilindungi",
+      "hanya dilindungi sebagai merek",
+      "hanya dilindungi sebagai paten",
+      "karya seni batik atau seni motif lain dilindungi",
+      "dikuasai pedagang"
     ],
     "answerIndex": 3,
-    "explanation": "Batik sebagai seni rupa (perlu dicek).",
+    "explanation": "Dasar: UU 28/2014 Pasal 40 ayat (1) huruf j.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis (perlu dicek naskah resmi)"
+      "reference": "UU 28/2014 Pasal 40 ayat (1) huruf j"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 40 ayat (1) huruf j (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "karya seni batik atau seni motif lain;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g9-022",

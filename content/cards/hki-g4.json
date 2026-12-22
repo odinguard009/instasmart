@@ -112,23 +112,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Lembaga penyiaran memiliki hak terkait atas…",
+    "question": "Hak ekonomi Lembaga Penyiaran antara lain meliputi…",
     "options": [
-      "siaran yang diselenggarakan",
-      "hak rahasia cuaca dan lainnya",
-      "hak merek logo",
-      "hak paten alat",
-      "hak desain studio"
+      "Penyiaran ulang siaran",
+      "penjualan frekuensi radio",
+      "pengangkatan karyawan",
+      "penetapan tarif listrik",
+      "pencetakan buku pelajaran"
     ],
     "answerIndex": 0,
-    "explanation": "Hak terkait lembaga penyiaran.",
+    "explanation": "Dasar: UU 28/2014 Pasal 25 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 25 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 25 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Lembaga Penyiaran mempunyai hak ekonomi. Hak ekonomi Lembaga Penyiaran sebagaimana dimaksud pada ayat (1) meliputi hak melaksanakan sendiri, memberikan izin, atau melarang pihak lain untuk melakukan: Penyiaran ulang siaran;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-006",
@@ -719,23 +730,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pemilik desain industri berhak…",
+    "question": "Pemegang Hak Desain Industri berhak melarang orang lain tanpa persetujuannya…",
     "options": [
-      "menjual gratis",
-      "melarang pihak lain membuat produk serupa",
-      "mengubah pasar",
-      "menyerahkan kepada negara atau sejenisnya",
-      "menghapus merek"
+      "meneliti desain untuk pendidikan",
+      "membuat, memakai, atau menjual barang yang diberi Hak Desain Industri",
+      "membeli barang asli",
+      "membaca Daftar Umum",
+      "mengajukan desain sendiri yang berbeda"
     ],
     "answerIndex": 1,
-    "explanation": "Hak desain industri.",
+    "explanation": "Dasar: UU 31/2000 Pasal 9 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/2000 Pasal 9 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/2000 Pasal 9 ayat (1) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri.md",
+          "quote": "Pemegang Hak Desain Industri memiliki hak eksklusif untuk melaksanakan Hak Desain Industri yang dimilikinya dan untuk melarang orang lain yang tanpa persetujuannya membuat, memakai, menjual, mengimpor, mengekspor, dan/atau mengedarkan barang yang diberi Hak Desain Industri."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-029",
@@ -767,22 +789,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pelanggaran rahasia dagang dapat diajukan gugatan ganti rugi ke…",
+    "question": "Gugatan ganti rugi atas pelanggaran Rahasia Dagang diajukan ke…",
     "options": [
-      "PTUN",
-      "Pengadilan Militer",
+      "Pengadilan Niaga",
       "Pengadilan Agama",
-      "MK",
+      "Pengadilan Tata Usaha Negara",
+      "Mahkamah Konstitusi",
       "Pengadilan Negeri"
     ],
     "answerIndex": 4,
-    "explanation": "Gugatan rahasia dagang diajukan ke Pengadilan Negeri (UU 30/2000 Pasal 11).",
+    "explanation": "Dasar: UU 30/2000 Pasal 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2000 Pasal 11"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2000 Pasal 11 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang.md",
+          "quote": "Pemegang Hak Rahasia Dagang atau penerima Lisensi dapat menggugat siapa pun yang dengan sengaja dan tanpa hak melakukan perbuatan sebagaimana dimaksud dalam Pasal 4, berupa : a. gugatan ganti rugi; dan/atau b. penghentian semua perbuatan sebagaimana dimaksud dalam Pasal 4. (2) Gugatan sebagaimana dimaksud dalam ayat (1) diajukan ke Pengadilan Negeri."
+        }
+      ]
+    }
   }
 ]

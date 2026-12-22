@@ -233,3 +233,15 @@
 ## UU 28/2014 Pasal 55
 
 > Setiap Orang yang mengetahui pelanggaran Hak Cipta dan/atau Hak Terkait melalui sistem elektronik untuk Penggunaan Secara Komersial dapat melaporkan kepada Menteri.
+
+## UU 28/2014 Pasal 1 angka 24
+
+> Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang hukum.
+
+## UU 28/2014 Pasal 25 ayat (1)
+
+> Lembaga Penyiaran mempunyai hak ekonomi. Hak ekonomi Lembaga Penyiaran sebagaimana dimaksud pada ayat (1) meliputi hak melaksanakan sendiri, memberikan izin, atau melarang pihak lain untuk melakukan: Penyiaran ulang siaran;
+
+## UU 28/2014 Pasal 81
+
+> Kecuali diperjanjikan lain, Pemegang Hak Cipta atau pemilik Hak Terkait dapat melaksanakan sendiri atau memberikan Lisensi kepada pihak ketiga

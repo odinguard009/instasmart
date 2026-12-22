@@ -287,23 +287,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Hak ekonomi pencipta dapat dialihkan melalui…",
+    "question": "Selain pewarisan, hibah, dan wakaf, Hak Cipta dapat beralih atau dialihkan antara lain karena…",
     "options": [
-      "lisensi atau pengalihan",
-      "hadiah undian",
-      "tatapan mata",
-      "percakapan singkat sesuai ketentuan",
-      "sekadar pujian"
+      "wasiat atau perjanjian tertulis",
+      "pengumuman di media sosial",
+      "lewatnya waktu satu tahun",
+      "pendaftaran ulang",
+      "pemakaian oleh publik"
     ],
     "answerIndex": 0,
-    "explanation": "Hak ekonomi dapat dialihkan.",
+    "explanation": "Dasar: UU 28/2014 Pasal 16 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 16 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 16 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Hak Cipta dapat beralih atau dialihkan, baik seluruh maupun sebagian karena: pewarisan; hibah; wakaf; wasiat; perjanjian tertulis; sebab lain yang dibenarkan sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-011",
@@ -982,23 +993,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Undang-undang hak cipta mengatur pendaftaran ciptaan di…",
+    "question": "Menurut UU 28/2014, \"Menteri\" adalah menteri yang menyelenggarakan urusan pemerintahan di bidang…",
     "options": [
-      "Kantor Kelurahan",
-      "Kementerian Agama",
-      "Kepolisian Negara",
-      "Direktorat Jenderal Kekayaan Intelektual",
-      "Kementerian Pertanian dan lainnya"
+      "perdagangan",
+      "perindustrian",
+      "komunikasi",
+      "hukum",
+      "kebudayaan"
     ],
     "answerIndex": 3,
-    "explanation": "DJKI.",
+    "explanation": "Dasar: UU 28/2014 Pasal 1 angka 24.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 1 angka 24"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 1 angka 24 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang hukum."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-034",
@@ -1513,23 +1535,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Rahasia dagang dilindungi selama…",
+    "question": "Rahasia Dagang mendapat perlindungan apabila informasinya bersifat rahasia, bernilai ekonomi, dan…",
     "options": [
-      "tiga bulan",
-      "sepuluh tahun menurut ketentuan lain",
-      "dua hari",
-      "satu tahun",
-      "informasi tetap dirahasiakan"
+      "didaftarkan di DJKI",
+      "diumumkan di Berita Negara",
+      "dicatat di notaris",
+      "berumur paling lama 10 tahun",
+      "dijaga kerahasiaannya melalui upaya sebagaimana mestinya"
     ],
     "answerIndex": 4,
-    "explanation": "Perlindungan rahasia dagang.",
+    "explanation": "Dasar: UU 30/2000 Pasal 3 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2000 Pasal 3 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2000 Pasal 3 ayat (1) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang.md",
+          "quote": "Rahasia Dagang mendapat perlindungan apabila informasi tersebut bersifat rahasia, mempunyai nilai ekonomi, dan dijaga kerahasiaannya melalui upaya sebagaimana mestinya."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-052",
@@ -1537,23 +1570,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pelanggaran rahasia dagang berupa…",
+    "question": "Pelanggaran Rahasia Dagang juga terjadi apabila seseorang dengan sengaja…",
     "options": [
-      "menjual buah",
-      "bekerja di kantor atau sejenisnya",
-      "menulis buku",
-      "menyebar koran",
-      "pengungkapan informasi rahasia tanpa izin"
+      "mendaftarkan merek sendiri",
+      "membeli produk di pasar",
+      "membayar royalti terlambat",
+      "mengajukan paten sendiri",
+      "mengungkapkan Rahasia Dagang atau mengingkari kesepakatan untuk menjaganya"
     ],
     "answerIndex": 4,
-    "explanation": "Pelanggaran rahasia dagang.",
+    "explanation": "Dasar: UU 30/2000 Pasal 13.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2000 Pasal 13"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2000 Pasal 13 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang.md",
+          "quote": "Pelanggaran Rahasia Dagang juga terjadi apabila seseorang dengan sengaja mengungkapkan Rahasia Dagang, mengingkari kesepakatan atau mengingkari kewajiban tertulis atau tidak tertulis untuk menjaga Rahasia Dagang yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-053",
@@ -2083,23 +2127,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Desain industri yang dapat didaftar harus…",
+    "question": "Desain Industri dianggap baru apabila pada Tanggal Penerimaan desain itu…",
     "options": [
-      "tidak punya bentuk",
-      "sudah pernah diumumkan",
-      "mirip dengan desain orang lain atau sejenisnya",
-      "baru dan tidak sama dengan desain sebelumnya",
-      "bersifat umum"
+      "pernah dipakai di luar negeri",
+      "sudah dijual bebas",
+      "dibuat oleh pegawai negeri",
+      "tidak sama dengan pengungkapan yang telah ada sebelumnya",
+      "memiliki warna mencolok"
     ],
     "answerIndex": 3,
-    "explanation": "Syarat desain industri.",
+    "explanation": "Dasar: UU 31/2000 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/2000 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/2000 Pasal 2 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri.md",
+          "quote": "Hak Desain Industri diberikan untuk Desain Industri yang baru. (2) Desain Industri dianggap baru apabila pada Tanggal Penerimaan, Desain Industri tersebut tidak sama dengan pengungkapan yang telah ada sebelumnya."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-073",
@@ -2107,23 +2162,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Desain industri memberikan hak eksklusif kepada pemegang untuk…",
+    "question": "Hak eksklusif pemegang Desain Industri mencakup melarang orang lain tanpa persetujuannya…",
     "options": [
-      "memproduksi dan menjual produk berdesain itu",
-      "menutup pasar",
-      "menghapus merek",
-      "membagikan gratis dan lainnya",
-      "menjual tanah"
+      "membuat, memakai, menjual, mengimpor, mengekspor barang berdesain itu",
+      "membaca iklan barang itu",
+      "menyimpan foto barang itu",
+      "mengkritik desain itu",
+      "membeli barang asli"
     ],
     "answerIndex": 0,
-    "explanation": "Hak eksklusif desain.",
+    "explanation": "Dasar: UU 31/2000 Pasal 9 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/2000 Pasal 9 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/2000 Pasal 9 ayat (1) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri.md",
+          "quote": "Pemegang Hak Desain Industri memiliki hak eksklusif untuk melaksanakan Hak Desain Industri yang dimilikinya dan untuk melarang orang lain yang tanpa persetujuannya membuat, memakai, menjual, mengimpor, mengekspor, dan/atau mengedarkan barang yang diberi Hak Desain Industri."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-074",
@@ -2275,23 +2341,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Pemberian izin penggunaan karya dalam bentuk lisensi non-eksklusif berarti…",
+    "question": "Kecuali diperjanjikan lain, setelah memberi Lisensi (non-eksklusif), pemegang Hak Cipta…",
     "options": [
-      "tanpa batas waktu sama sekali atau sejenisnya",
-      "pemberi lisensi tidak berhak",
-      "izin hanya lisan",
-      "pemberi lisensi dapat memberi izin kepada pihak lain",
-      "hanya satu pihak boleh"
+      "kehilangan seluruh haknya",
+      "dilarang memakai ciptaannya",
+      "harus meminta izin penerima lisensi",
+      "dapat melaksanakan sendiri atau memberikan Lisensi kepada pihak ketiga",
+      "tidak dapat memberi lisensi lagi"
     ],
     "answerIndex": 3,
-    "explanation": "Lisensi non-eksklusif.",
+    "explanation": "Dasar: UU 28/2014 Pasal 81.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 81"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 81 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Kecuali diperjanjikan lain, Pemegang Hak Cipta atau pemilik Hak Terkait dapat melaksanakan sendiri atau memberikan Lisensi kepada pihak ketiga"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-081",

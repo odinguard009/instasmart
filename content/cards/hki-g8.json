@@ -490,23 +490,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pelanggaran rahasia dagang dapat berupa…",
+    "question": "Pelanggaran Rahasia Dagang juga terjadi apabila seseorang dengan sengaja…",
     "options": [
-      "pembuatan iklan",
-      "pengumuman harga",
-      "penerbitan artikel umum dalam ketentuan yang berlaku",
-      "pengungkapan atau penggunaan informasi tanpa izin",
-      "pemasangan logo"
+      "mendaftarkan merek sendiri",
+      "membeli produk di pasar",
+      "membayar royalti terlambat",
+      "mengungkapkan Rahasia Dagang atau mengingkari kesepakatan untuk menjaganya",
+      "mengajukan paten sendiri"
     ],
     "answerIndex": 3,
-    "explanation": "Pelanggaran rahasia dagang (perlu dicek).",
+    "explanation": "Dasar: UU 30/2000 Pasal 13.",
     "source": {
       "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "reference": "UU 30/2000 Pasal 13"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2000 Pasal 13 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang.md",
+          "quote": "Pelanggaran Rahasia Dagang juga terjadi apabila seseorang dengan sengaja mengungkapkan Rahasia Dagang, mengingkari kesepakatan atau mengingkari kewajiban tertulis atau tidak tertulis untuk menjaga Rahasia Dagang yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-019",

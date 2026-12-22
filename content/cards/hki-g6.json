@@ -1375,23 +1375,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Hak cipta atas lukisan berlaku bagi…",
+    "question": "Pelindungan Hak Cipta atas lukisan berlaku selama hidup Pencipta dan terus berlangsung selama…",
     "options": [
-      "pencipta lukisan dan ahli warisnya selama masa perlindungan",
-      "pemilik galeri selamanya",
-      "pembeli lukisan selamanya atau sejenisnya",
-      "pejabat desa",
-      "tetangga"
+      "70 (tujuh puluh) tahun setelah Pencipta meninggal dunia",
+      "10 tahun sejak dibuat",
+      "20 tahun setelah dipamerkan",
+      "25 tahun sejak didaftarkan",
+      "selamanya"
     ],
     "answerIndex": 0,
-    "explanation": "Lukisan dan hak cipta (perlu dicek).",
+    "explanation": "Dasar: UU 28/2014 Pasal 58 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 58 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 58 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Pelindungan Hak Cipta atas Ciptaan: buku, pamflet, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu atau musik dengan atau tanpa teks; drama, drama musikal, tari, koreografi, pewayangan, dan pantomim; karya seni rupa dalam segala bentuk seperti lukisan, gambar, ukiran, kaligrafi, seni pahat, patung, atau kolase; karya arsitektur; peta; dan karya seni batik atau seni motif lain, berlaku selama hidup Pencipta dan terus berlangsung selama 70 (tujuh puluh) tahun setelah Pencipta meninggal dunia, terhitung mulai tanggal 1 Januari tahun berikutnya."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-049",
@@ -1506,23 +1517,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Penggandaan karya cipta untuk kepentingan pribadi secara tertentu dapat dikecualikan dari pelanggaran jika…",
+    "question": "Tanpa izin Pencipta, penggandaan Ciptaan yang sudah diumumkan untuk kepentingan pribadi hanya boleh dibuat sebanyak…",
     "options": [
-      "dijadikan iklan",
-      "disebarluaskan untuk untung dan lainnya",
-      "dibisniskan",
-      "dijual kembali",
-      "tidak untuk tujuan komersial"
+      "5 salinan",
+      "10 salinan",
+      "50 salinan",
+      "tanpa batas",
+      "1 (satu) salinan"
     ],
     "answerIndex": 4,
-    "explanation": "Pengecualian (perlu dicek batasan).",
+    "explanation": "Dasar: UU 28/2014 Pasal 46 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 46 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 46 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Penggandaan untuk kepentingan pribadi atas Ciptaan yang telah dilakukan Pengumuman hanya dapat dibuat sebanyak 1 (satu) salinan dan dapat dilakukan tanpa izin Pencipta atau Pemegang Hak Cipta."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-054",

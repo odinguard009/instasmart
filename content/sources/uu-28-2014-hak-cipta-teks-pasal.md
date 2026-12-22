@@ -125,3 +125,15 @@
 ## UU 28/2014 Pasal 80 ayat (2)
 
 > Perjanjian Lisensi sebagaimana dimaksud pada ayat (1) berlaku selama jangka waktu tertentu dan tidak melebihi masa berlaku Hak Cipta dan Hak Terkait. Kecuali diperjanjikan lain, pelaksanaan perbuatan sebagaimana dimaksud pada ayat (1) disertai kewajiban penerima Lisensi untuk memberikan Royalti kepada Pemegang Hak Cipta atau pemilik Hak Terkait selama jangka waktu Lisensi. Penentuan besaran
+
+## UU 28/2014 Pasal 40 ayat (1)
+
+> terjemahan, tafsir, saduran, bunga rampai, basis data, adaptasi, aransemen, modifikasi dan karya lain dari hasil transformasi; ​ terjemahan, adaptasi, aransemen, transformasi, atau modifikasi ekspresi budaya tradisional; kompilasi Ciptaan atau data, baik dalam format yang dapat dibaca dengan Program Komputer maupun media lainnya; k
+
+## UU 28/2014 Pasal 40 ayat (1)
+
+> ilmu pengetahuan; lagu dan/atau musik dengan atau tanpa teks; drama, drama musikal, tari, koreografi, pewayangan, dan pantomim; karya seni rupa dalam segala bentuk seperti lukisan, gambar, ukiran, kaligrafi, seni pahat, patung, atau kolase; karya seni terapan; karya arsitektur; peta; karya seni batik atau seni motif lain; karya fotografi; Potret; karya s
+
+## UU 28/2014 Pasal 113 ayat (3)
+
+> Setiap Orang yang dengan tanpa hak dan/atau tanpa izin Pencipta atau pemegang Hak Cipta melakukan pelanggaran hak ekonomi Pencipta sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a, huruf b, huruf e, dan/atau huruf g untuk Penggunaan Secara Komersial dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau pidana denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).

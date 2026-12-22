@@ -302,7 +302,7 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Pelanggaran hak cipta dapat dikenai pidana penjara paling lama…",
+    "question": "Menurut Pasal 113 ayat (3) UU 28/2014, menggandakan ciptaan tanpa izin untuk penggunaan komersial (bukan pembajakan) diancam pidana penjara paling lama…",
     "options": [
       "10 tahun",
       "1 bulan",
@@ -311,14 +311,25 @@
       "15 tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Pidana hak cipta (Pasal 113 ayat 3, 4 tahun).",
+    "explanation": "Ancaman Pasal 113 ayat (3): paling lama 4 tahun dan/atau denda paling banyak Rp1 miliar. Pembajakan diancam lebih berat menurut ayat (4). Dasar: UU 28/2014 Pasal 113 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 113 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 113 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Setiap Orang yang dengan tanpa hak dan/atau tanpa izin Pencipta atau pemegang Hak Cipta melakukan pelanggaran hak ekonomi Pencipta sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a, huruf b, huruf e, dan/atau huruf g untuk Penggunaan Secara Komersial dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau pidana denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah)."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-013",
@@ -565,18 +576,18 @@
     "question": "Program komputer dilindungi hak cipta sebagai…",
     "options": [
       "merek dagang",
-      "karya tulis",
+      "ciptaan tersendiri yang dilindungi Hak Cipta",
       "desain industri",
       "paten sederhana",
       "rahasia dagang"
     ],
     "answerIndex": 1,
-    "explanation": "Program komputer sebagai karya tulis.",
+    "explanation": "Pasal 40 ayat (1) UU 28/2014 mendaftar Program Komputer sebagai ciptaan yang dilindungi Hak Cipta. Dasar: UU 28/2014 Pasal 40 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 40 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

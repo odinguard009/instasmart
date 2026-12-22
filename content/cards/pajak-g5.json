@@ -54,7 +54,7 @@
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
       "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 12 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -325,7 +325,7 @@
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
       "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -349,9 +349,20 @@
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
       "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1) (dikutip dari naskah konsolidasi 2023; pasal yang diubah sudah dalam bentuk terbaru)",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-1983-pasal-telaah.md",
+          "quote": "Pasal 29 (1) Direktur Jenderal Pajak berwenang melakukan pemeriksaan untuk menguji kepatuhan pemenuhan kewajiban perpajakan Wajib Pajak dan untuk tujuan lain dalam rangka melaksanakan ketentuan peraturan perundang-undangan perpajakan. ) (2) Untuk keperluan pemeriksaan, petugas pemeriksa harus memiliki tanda pengenal pemeriksa dan dilengkapi dengan Surat Perintah Pemeriksaan serta memperlihatkannya kepada Wajib Pajak yang diperiksa. ) (3) Wajib Pajak yang diperiksa wajib: ) a."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-013",
@@ -775,7 +786,7 @@
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
       "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

@@ -126,7 +126,7 @@
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -281,9 +281,20 @@
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1) (dikutip dari naskah konsolidasi 2023; pasal yang diubah sudah dalam bentuk terbaru)",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-1983-pasal-telaah.md",
+          "quote": "Pasal 29 (1) Direktur Jenderal Pajak berwenang melakukan pemeriksaan untuk menguji kepatuhan pemenuhan kewajiban perpajakan Wajib Pajak dan untuk tujuan lain dalam rangka melaksanakan ketentuan peraturan perundang-undangan perpajakan. ) (2) Untuk keperluan pemeriksaan, petugas pemeriksa harus memiliki tanda pengenal pemeriksa dan dilengkapi dengan Surat Perintah Pemeriksaan serta memperlihatkannya kepada Wajib Pajak yang diperiksa. ) (3) Wajib Pajak yang diperiksa wajib: ) a."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-099",
@@ -305,7 +316,7 @@
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf d"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -329,7 +340,7 @@
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -353,9 +364,20 @@
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1) (dikutip dari naskah konsolidasi 2023; pasal yang diubah sudah dalam bentuk terbaru)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1983-pasal-telaah.md",
+          "quote": "Pasal 25 (1) Besarnya angsuran pajak dalam tahun pajak berjalan yang harus dibayar sendiri oleh Wajib Pajak untuk setiap bulan adalah sebesar Pajak Penghasilan yang terutang menurut Surat Pemberitahuan Tahunan Pajak Penghasilan tahun pajak yang lalu dikurangi dengan: a."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-102",

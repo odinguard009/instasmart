@@ -26,3 +26,7 @@
 ## UU 2/2004 Pasal 1
 
 > Arbitrase Hubungan Industrial yang selanjutnya disebut arbitrase adalah penyelesaian suatu perselisihan kepentingan, dan perselisihan antar serikat pekerja/serikat buruh hanya dalam satu perusahaan, di luar Pengadilan Hubungan Industrial melalui kesepakatan tertulis dari para pihak yang berselisih untuk menyerahkan penyelesaian perselisihan kepada arbiter yang putusannya mengikat para pihak dan bersifat final.
+
+## UU 2/2004 Pasal 55
+
+> Pengadilan Hubungan Industrial merupakan pengadilan khusus yang berada pada lingkungan peradilan umum.

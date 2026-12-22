@@ -378,3 +378,55 @@
 ## UUD 1945 Bab VI, Pasal 18 ayat (1)
 
 > BAB VI PEMERINTAH DAERAH Pasal 18 (1) Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi dan daerah provinsi itu dibagi atas kabupaten dan kota , yang tiap-tiap provinsi, kabupaten, dan kota itu mempunyai pemerintahan daerah, yang diatur dengan undang-undang. **)
+
+## UUD 1945 Pasal 5
+
+> (1) Presiden berhak mengajukan rancangan undang-undang kepada Dewan Perwakilan Rakyat
+
+## UUD 1945 Pasal 24B
+
+> Pasal 24B (1) Komisi Yudisial bersifat mandiri yang berwenang mengusulkan pengangkatan hakim agung dan mempunyai wewenang lain dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat
+
+## UUD 1945 Pasal 24A
+
+> Pasal 24A (1) Mahkamah Agung berwenang mengadili pada tingkat kasasi
+
+## UUD 1945 Pasal 28H
+
+> Pasal 28H (1) Setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan medapatkan lingkungan hidup baik dan sehat serta berhak memperolehpelayanan kesehatan. **) (2) Setiap orang mendapat kemudahan dan perlakuan khusus untuk memperoleh kesempatan dan manfaat yang sama guna mencapai persamaan dan keadilan. **) (3) Setiap orang berhak atas jaminan sosial yang memungkinkan pengembangan dirinya secara utuh sebagai manusia yang bermartabat. **) (4) Setiap orang berhak mempunyai hak milik pribadi dan hak milik tersebut tidak boleh diambil alih secara sewenang-wenang oleh siapa pun.
+
+## UUD 1945 Pasal 28D
+
+> Pasal 28D (1) Setiap orang berhak atas pengakuan, jaminan, perlindungan, dan kepastianhukum yang adil serta perlakuan yang sama dihadapan hukum.
+
+## UUD 1945 Pasal 28I
+
+> (4) Perlindungan, pemajuan, penegakan, dan pemenuhan hak asasi manusia adalah tanggung jawab negara, terutama pemerintah.
+
+## UUD 1945 Pasal 20
+
+> (1) Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang undang. *) (2) Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama. *) (3) Jika rancangan undang-undang itu tidak mendapat persetujuan bersama, rancangan undang-undang itu tidak boleh diajukan lagi dalam persidangan Dewan Perwakilan Rakyat masa itu. *) (4) Presiden mengesahkan rancangan undang-undang yang telah disetujui bersama untuk menjadi undang-undang.
+
+## UUD 1945 Pasal 23
+
+> (2) Rancangan undang-undang anggaran pendapatan dan belanja negara diajukan oleh Presiden untuk dibahas bersama Dewan Perwakilan Rakyat
+
+## UUD 1945 Pasal 28C
+
+> Pasal 28C (1) Setiap orang berhak mengembangkan diri melaluipemenuhan kebutuhandasarnya, berhak mendapat pendidikan dan memperoleh manfaat dari ilmupengetahuan dan teknologi, seni dan budaya, demi meningkatkan kualitas hidupnya dan demi kesejahteraan umat manusia. **) (2) Setiap orang berhak untuk memajukan dirinya dalam memperjuangkan haknya secara kolektif untuk membangun masyarakat, bangsa dan negaranya.
+
+## UUD 1945 Pasal 28D
+
+> Pasal 28D (1) Setiap orang berhak atas pengakuan, jaminan, perlindungan, dan kepastianhukum yang adil serta perlakuan yang sama dihadapan hukum. **) (2) Setiap orang berhak untuk bekerja serta mendapat imbalan dan perlakuan yang adil dan layak dalam hubungan kerja. **) (3) Setiap warga negara berhak memperoleh kesempatan yang sama dalam pemerintahan.
+
+## UUD 1945 Pasal 28G
+
+> Pasal 28G (1) Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda yang dibawah kekuasaannya, serta berhak atas rasa aman dan perlindungan dari ancaman ketakutan untuk berbuat atau tidak berbuat sesuatu yang merupakan hak asasi. **) (2) Setiap orang berhak untuk bebas dari penyiksaan dan perlakuan yang merendahkan derajat martabat manusia dan berhak memperoleh su aka politik dari negara lain.
+
+## UUD 1945 Pasal 28E
+
+> Pasal 28E (1) Setiap orang bebas memeluk agama dan beribadat menurut agamanya, memilih pendidikan dan pengajaran, memilih pekerjaan, memilih kewarganegaraan, memilih tempat tinggal diwilayah negara da n meninggalkannya, serta berhak kembali. **) (2) Setiap orang atas kebebasan meyakini kepercayaan, menyatakan pikiran dan sikap, sesuai dengan hati nuraninya. **) (3) Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat.
+
+## UUD 1945 Pasal 22E
+
+> Pasal 22E (1) Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali. ***) (2) Pemilihan umum diselenggarakan untuk memilih anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Presiden dan Wakil Presiden dan Dewan Perwakilan Rakyat Daerah. ***) (3) Peserta pemilihan umum untuk memilih anggota Dewan Perwakilan Rakyat dan anggota Dewan Perwakilan Rakyat Daerah adalah partai politik. ***) (4) Peserta pemilihan umum untuk memilih anggota Dewan Perwakilan Daerah adalah perseorangan. ***) (5) Pemilihan umum diselenggarakan oleh suatu komisi pemilihan umum yang bersifat nasional, tetap, dan mandiri.

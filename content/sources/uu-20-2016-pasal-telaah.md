@@ -19,3 +19,7 @@
 ## UU 20/2016 Pasal 42
 
 > (5) Perjanjian Lisensi yang tidak dicatatkan tidak berakibat hukum pada pihak ketiga.
+
+## UU 20/2016 Pasal 35
+
+> (1) Merek terdaftar mendapat pelindungan hukum untuk jangka waktu 10 (sepuluh) tahun sejak Tanggal Penerimaan.  (2) Jangka waktu pelindungan sebagaimana dimaksud pada ayat (1) dapat diperpanjang untuk jangka waktu yang sama.

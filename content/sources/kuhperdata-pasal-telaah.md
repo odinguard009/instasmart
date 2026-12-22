@@ -26,3 +26,11 @@
 ## KUHPerdata Pasal 1927
 
 > Pasal 1927 Suatu pengakuan lisan yang diberikan di luar sidang pengadilan tidak dapat digunakan untuk pembuktian, kecuali dalam hal pembuktian dengan saksi-saksi diizinkan.
+
+## KUHPerdata Pasal 1381
+
+> karena pembaruan utang; karena perjumpaan utang atau kompensasi; karena percampuran utang
+
+## KUHPerdata Pasal 1965
+
+> Itikad baik harus selalu dianggap ada, dan barangsiapa mengajukan tuntutan atas dasar itikad buruk, wajib membuktikannya.

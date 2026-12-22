@@ -26,3 +26,27 @@
 ## UU 31/1997 Pasal 107
 
 > (2) Saksi diperiksa secara tersendiri, tetapi boleh dipertemukan yang satu dengan yang lain dan mereka waji b memberikan keterangan yang sebenarnya.
+
+## UU 31/1997 Pasal 1
+
+> Oditur Militer dan Oditur Militer Tingg i yang selanjutnya disebut Oditur adalah pejabat yang diberi wewenang untuk bertindak sebagai penuntut umum, sebagai pelaksana putusan atau penetapan Pengadilan
+
+## UU 31/1997 Pasal 15
+
+> (1) Pengadilan Militer dan Pengadilan Militer Tinggi bersidang untuk memeriksa dan memutuskan perkara pidana pada tingkat pertama
+
+## UU 31/1997 Pasal 15
+
+> (3) Pengadilan Militer Tinggi dan Pengadilan Militer Utama bersidang untuk memeriksa dan memutus perkara pidana pada tingkat banding
+
+## UU 31/1997 Pasal 141
+
+> (3) Dalam perkara yang menyangkut rahasia militer dan/atau rahasia negara, Hakim Ketua dapat menyatakan sidang tertutup untuk umum.
+
+## UU 31/1997 Pasal 216
+
+> (1) Penasihat Hukum yang mendampingi Tersangka di tingkat penyidikan atau Terdakwa di tingkat pemeriksaan di sidang Pengadilan harus atas perintah atau seizin Perwira Penyerahan Perkara atau pejabat lain yang ditunjuknya.
+
+## UU 31/1997 Pasal 218
+
+> (1) Penasihat Hukum sebagaimana dimaksud dalam Pasal 216 berhak menghubungi dan berbicara dengan Tersangka atau Terdakwa pada setiap tingkat pemeriksaan untuk kepentingan pembelaan perkaranya

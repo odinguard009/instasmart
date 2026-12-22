@@ -19,3 +19,7 @@
 ## UU 30/2014 Pasal 87
 
 > Pasal 87 Dengan berlakunya Undang-Undang ini, Keputusan Tata Usaha Negara sebagaimana dimaksud dalam Undang-Undang Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara sebagaimana telah diubah dengan Undang-Undang Nomor 9 Tahun 2004 dan Undang-Undang Nomor 51 Tahun 2009 harus dimaknai sebagai: penetapan tertulis yang juga mencakup tindakan faktual
+
+## UU 30/2014 Pasal 1
+
+> Delegasi adalah pelimpahan Kewenangan dari Badan dan/ atau Pejabat Pemerintahan yang lebih tinggi kepada Badan dan/ atau Pejabat Pemerintahan yang lebih rendah dengan tanggung jawab dan tanggung gugat beralih sepenuhnya kepada penerima delegasi.

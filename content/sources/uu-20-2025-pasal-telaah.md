@@ -34,3 +34,7 @@
 ## UU 20/2025 Pasal 173
 
 > (2) Tuntutan Ganti Rugi oleh Tersangka atau ahli warisnya atas Penangkapan atau Penahanan serta tindakan lain tanpa alasan yang sah berdasarkan Undang-Undang atau karena kekeliruan mengenai orang atau hukum yang diterapkan sebagaimana dimaksud pada ayat (1) diputus di sidang Praperadilan.
+
+## UU 20/2025 Pasal 32
+
+> (21 Dalam hal Penyidik melakukan intimidasi dan/ atau mengajukan pertanyaan yang bersifat menjerat terhadap Tersangka, Advokat atau Pemberi Bantuan Hukum dapat menyatakan keberatan. (3) Keberatan sebagaimana dimaksud pada ayat (2) dicatat dalam berita acara.

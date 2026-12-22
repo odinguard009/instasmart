@@ -7,3 +7,7 @@
 
 > Pasal 28 Pembuktian terhadap ada tidaknya unsur kesalahan dalam gugatan ganti rugi sebagaimana dimaksud dalam Pasal 19, Pasal 22, dan Pasal 23 merupakan beban dan tanggung jawab pelaku usaha.
 
+
+## UU 8/1999 Pasal 4 huruf c
+
+> hak atas informasi yang benar, jelas, dan jujur mengenai kondisi dan jaminan barang dan/atau jasa;

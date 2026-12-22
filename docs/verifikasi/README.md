@@ -1,6 +1,6 @@
 # Daftar kartu yang masih bertanda perlu diverifikasi
 
-`kartu-bertanda.csv`: 6117 kartu (diperbarui otomatis oleh skrip). Status ditentukan OTOMATIS dari teks kartu (nomor UU yang disebut), bukan hasil membaca kartu satu per satu.
+`kartu-bertanda.csv`: 6114 kartu (diperbarui otomatis oleh skrip). Status ditentukan OTOMATIS dari teks kartu (nomor UU yang disebut), bukan hasil membaca kartu satu per satu.
 
 | status | jumlah | arti |
 |---|---|---|

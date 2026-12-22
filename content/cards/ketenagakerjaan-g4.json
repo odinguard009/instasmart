@@ -248,18 +248,18 @@
     "question": "Hak pekerja untuk membentuk serikat pekerja dijamin oleh…",
     "options": [
       "UU 2/2002",
-      "UU 17/2003 menurut ketentuan lain",
+      "UU 17/2003",
       "UU 36/1999",
       "UU 21/2000 tentang Serikat Pekerja/Serikat Buruh",
       "UU 5/1960"
     ],
     "answerIndex": 3,
-    "explanation": "UU serikat pekerja.",
+    "explanation": "UU 21/2000 mengatur serikat pekerja; setiap pekerja berhak membentuk dan menjadi anggotanya (Pasal 5 ayat (1)).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 21/2000 Pasal 5 (teks disnaker.magetan.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -509,21 +509,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phi",
     "account": "buruh.paham",
-    "question": "Sengketa hak dalam hubungan industrial dapat diajukan ke PHI dalam jangka waktu…",
+    "question": "Perselisihan hak yang tidak selesai secara bipartit selanjutnya diselesaikan melalui…",
     "options": [
-      "satu tahun",
-      "sembilan puluh hari (perlu dicek)",
-      "tiga bulan",
-      "seumur hidup sesuai ketentuan",
-      "satu hari"
+      "arbitrase",
+      "konsiliasi",
+      "mediasi",
+      "PTUN",
+      "kasasi langsung"
     ],
-    "answerIndex": 1,
-    "explanation": "Jangka waktu gugatan (perlu dicek).",
+    "answerIndex": 2,
+    "explanation": "Konsiliasi dan arbitrase tidak mencakup perselisihan hak (UU 2/2004 Pasal 4 ayat (5)-(6)), sehingga ditempuh mediasi sebelum ke PHI.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 2/2004 Pasal 4 ayat (4)-(6)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -677,21 +677,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "PHK karena pekerja melakukan kesalahan berat dapat dilakukan tanpa pesangon jika…",
+    "question": "Pekerja yang dikualifikasikan mengundurkan diri karena mangkir berhak atas…",
     "options": [
-      "karena pekerja pintar dan lainnya",
-      "karena pekerja sakit",
-      "karena pekerja tua",
-      "diatur dalam perjanjian dan peraturan sesuai UU",
-      "tanpa alasan"
+      "pesangon 2 kali ketentuan",
+      "uang penggantian hak dan uang pisah",
+      "upah penuh satu tahun",
+      "pesangon dan penghargaan masa kerja 2 kali",
+      "tidak berhak atas apa pun"
     ],
-    "answerIndex": 3,
-    "explanation": "Kesalahan berat (perlu dicek).",
+    "answerIndex": 1,
+    "explanation": "UU 27/2026 Pasal 243 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 243 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -926,12 +926,12 @@
       "Bank Indonesia"
     ],
     "answerIndex": 0,
-    "explanation": "BPJS Ketenagakerjaan.",
+    "explanation": "Program BPJS Ketenagakerjaan meliputi JKK, JHT, jaminan pensiun, dan jaminan kematian (UU 24/2011 Pasal 6 ayat (2)).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 24/2011 Pasal 6 ayat (2) (kutipan peraturan.info)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1040,18 +1040,18 @@
     "question": "Kewajiban pengusaha menyediakan alat pelindung diri (APD) merupakan bagian dari…",
     "options": [
       "urusan RT",
-      "pelayanan publik atau sejenisnya",
+      "pelayanan publik",
       "kewajiban pemilu",
       "hak pajak",
       "keselamatan dan kesehatan kerja"
     ],
     "answerIndex": 4,
-    "explanation": "APD.",
+    "explanation": "APD termasuk pelindungan K3 yang biayanya ditanggung perusahaan (UU 27/2026 Pasal 130).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 130"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1109,21 +1109,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Pekerja outsourcing diatur dalam UU 13/2003 dengan syarat…",
+    "question": "Menurut UU 27/2026, perusahaan alih daya harus berbentuk…",
     "options": [
-      "tanpa jaminan",
-      "perusahaan penyedia jasa pekerja berbadan hukum",
-      "tanpa perjanjian menurut ketentuan lain",
-      "tanpa izin",
-      "tanpa upah"
+      "usaha perseorangan",
+      "badan hukum perseroan terbatas",
+      "persekutuan komanditer",
+      "koperasi desa",
+      "yayasan sosial"
     ],
     "answerIndex": 1,
-    "explanation": "Outsourcing (perlu dicek).",
+    "explanation": "UU 27/2026 Pasal 99 ayat (5): PT dan wajib memenuhi perizinan berusaha.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 99 ayat (5)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1137,17 +1137,17 @@
     "options": [
       "jumlah hari kerja yang dijalankan",
       "undian",
-      "kedekatan dengan pimpinan atau sejenisnya",
+      "kedekatan dengan pimpinan",
       "kebiasaan RT",
       "lama tinggal di kantor"
     ],
     "answerIndex": 0,
-    "explanation": "Harian lepas.",
+    "explanation": "Pada perjanjian kerja harian, upah dibayar berdasarkan kehadiran (PP 35/2021 Pasal 10).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "PP 35/2021 Pasal 10 (teks aturlah.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1162,16 +1162,16 @@
       "pedagang",
       "lembaga pelatihan kerja atau perusahaan",
       "kepolisian",
-      "kepala desa dan lainnya",
+      "kepala desa",
       "RT"
     ],
     "answerIndex": 1,
-    "explanation": "Pelatihan kerja.",
+    "explanation": "Pelatihan kerja diselenggarakan lembaga pelatihan kerja pemerintah, swasta, atau perusahaan (UU 27/2026 Pasal 20 ayat (1)).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 20 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1186,16 +1186,16 @@
       "bank dan notaris",
       "serikat pekerja dan pengusaha",
       "hakim dan jaksa",
-      "pemerintah dan pedagang sesuai ketentuan",
+      "pemerintah dan pedagang",
       "kepala desa dan RT"
     ],
     "answerIndex": 1,
-    "explanation": "PKB.",
+    "explanation": "PKB merupakan hasil perundingan serikat pekerja dengan pemberi kerja (UU 27/2026 Pasal 1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1210,16 +1210,16 @@
       "polisi",
       "pengusaha setelah berkonsultasi dengan pekerja",
       "kepala desa",
-      "pedagang pasar menurut ketentuan lain",
+      "pedagang pasar",
       "RT"
     ],
     "answerIndex": 1,
-    "explanation": "Peraturan perusahaan (perlu dicek).",
+    "explanation": "Peraturan perusahaan adalah peraturan tertulis yang dibuat oleh pengusaha (UU 27/2026 Pasal 1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1253,21 +1253,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Pekerja yang sakit berhak mendapat upah sesuai…",
+    "question": "Pekerja yang sakit sehingga tidak dapat bekerja, upahnya…",
     "options": [
-      "undian",
-      "keinginan RT",
-      "keinginan pengusaha saja dan lainnya",
-      "ketentuan dalam perjanjian dan UU",
-      "kebiasaan pasar"
+      "tidak dibayar sama sekali",
+      "tetap wajib dibayar oleh pemberi kerja",
+      "dibayar oleh rekan kerja",
+      "diganti cuti tahunan",
+      "menjadi utang pekerja"
     ],
-    "answerIndex": 3,
-    "explanation": "Upah sakit.",
+    "answerIndex": 1,
+    "explanation": "UU 27/2026 Pasal 149 ayat (2) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 149 ayat (2) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1277,21 +1277,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Pekerja penyandang disabilitas berhak mendapat…",
+    "question": "Perusahaan wajib mempekerjakan penyandang disabilitas paling sedikit … dari jumlah pekerja.",
     "options": [
-      "pekerjaan tanpa upah",
-      "pemutusan hubungan kerja sesuai ketentuan",
-      "kesempatan kerja yang sama",
-      "diskriminasi",
-      "pekerjaan tanpa hak"
+      "0,1%",
+      "1%",
+      "10%",
+      "25%",
+      "50%"
     ],
-    "answerIndex": 2,
-    "explanation": "Disabilitas dalam kerja.",
+    "answerIndex": 1,
+    "explanation": "UU 27/2026 Pasal 105 ayat (2); untuk pemerintah, BUMN, dan BUMD paling sedikit 2%.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 105 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1310,12 +1310,12 @@
       "satu jam"
     ],
     "answerIndex": 2,
-    "explanation": "Istirahat mingguan paling sedikit satu hari dalam seminggu (UU 6/2023 Pasal 79 ayat (2) huruf b).",
+    "explanation": "Istirahat mingguan 1 hari untuk 6 hari kerja atau 2 hari untuk 5 hari kerja (UU 27/2026 Pasal 118).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 6/2023 Pasal 79 ayat (2) huruf b (istirahat mingguan 1 hari untuk 6 hari kerja; minimal satu hari)"
+      "reference": "UU 27/2026 Pasal 118"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1327,19 +1327,19 @@
     "account": "buruh.paham",
     "question": "Pengusaha yang tidak membayar upah tepat waktu dapat dikenai…",
     "options": [
-      "pembebasan pajak atau sejenisnya",
+      "pembebasan pajak",
       "sanksi sesuai UU ketenagakerjaan",
       "penghargaan",
       "kenaikan saham",
       "bonus"
     ],
     "answerIndex": 1,
-    "explanation": "Keterlambatan upah.",
+    "explanation": "Keterlambatan membayar upah dikenai denda (UU 27/2026 Pasal 135).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 135"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1354,16 +1354,16 @@
       "paksaan atau intimidasi",
       "izin tetangga",
       "izin pedagang",
-      "izin kepala desa dan lainnya",
+      "izin kepala desa",
       "izin RT"
     ],
     "answerIndex": 0,
-    "explanation": "Kebebasan berserikat.",
+    "explanation": "Serikat pekerja dibentuk atas kehendak bebas tanpa tekanan atau campur tangan (UU 21/2000 Pasal 9).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 21/2000 Pasal 9 (teks disnaker.magetan.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1377,17 +1377,17 @@
     "options": [
       "musyawarah internal dan mekanisme organisasi",
       "gosip",
-      "pesan singkat sesuai ketentuan",
+      "pesan singkat",
       "surat kaleng",
       "undian"
     ],
     "answerIndex": 0,
-    "explanation": "Perselisihan serikat.",
+    "explanation": "Diselesaikan secara musyawarah oleh serikat yang bersangkutan; bila gagal, sesuai peraturan (UU 21/2000 Pasal 35-36).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 21/2000 Pasal 35 (teks disnaker.magetan.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1397,21 +1397,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pemberitahuan PHK kepada pekerja harus dilakukan paling lambat…",
+    "question": "Dalam masa percobaan, surat pemberitahuan PHK disampaikan paling lama … sebelum PHK.",
     "options": [
-      "dalam jangka waktu yang ditetapkan UU (perlu dicek)",
-      "sejam sebelum",
-      "setelah bekerja tiga tahun menurut ketentuan lain",
-      "sehari sebelum",
-      "tanpa pemberitahuan"
+      "1 bulan",
+      "3 bulan",
+      "14 hari kerja",
+      "7 hari kerja",
+      "6 bulan"
     ],
-    "answerIndex": 0,
-    "explanation": "Pemberitahuan PHK (perlu dicek).",
+    "answerIndex": 3,
+    "explanation": "PP 35/2021 Pasal 37 ayat (4); berlaku sepanjang tidak bertentangan dengan UU 27/2026 (Pasal 310).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "PP 35/2021 Pasal 37 ayat (4) (teks aturlah.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1502,12 +1502,12 @@
       "program JKK"
     ],
     "answerIndex": 4,
-    "explanation": "JKK.",
+    "explanation": "Program BPJS Ketenagakerjaan meliputi JKK, JHT, jaminan pensiun, dan jaminan kematian (UU 24/2011 Pasal 6 ayat (2)).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 24/2011 Pasal 6 ayat (2) (kutipan peraturan.info)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1594,16 +1594,16 @@
       "buruh tani",
       "pencari ikan",
       "pengamen jalanan",
-      "pedagang kaki lima menurut ketentuan lain",
+      "pedagang kaki lima",
       "magang yang memberi pengalaman kerja dengan perjanjian"
     ],
     "answerIndex": 4,
-    "explanation": "Magang (perlu dicek).",
+    "explanation": "Peserta pemagangan membuat perjanjian pemagangan tertulis dengan penyelenggara (UU 27/2026 Pasal 37 ayat (4)).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 37 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1615,19 +1615,19 @@
     "account": "buruh.paham",
     "question": "Perjanjian kerja harus memenuhi syarat sah berdasarkan…",
     "options": [
-      "kebiasaan pasar atau sejenisnya",
-      "kehendak sales",
-      "keinginan RT",
-      "Pasal 1320 KUHPerdata dan UU ketenagakerjaan",
-      "hukum adat"
+      "kebiasaan pasar",
+      "kehendak bagian penjualan",
+      "keinginan ketua RT",
+      "UU Ketenagakerjaan (kesepakatan, kecakapan, pekerjaan, tidak bertentangan dengan hukum)",
+      "hukum adat setempat"
     ],
     "answerIndex": 3,
-    "explanation": "Syarat sah perjanjian kerja.",
+    "explanation": "UU 27/2026 Pasal 75 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 75 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1637,21 +1637,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Perjanjian kerja yang bertentangan dengan UU ketenagakerjaan batal demi hukum untuk bagian yang…",
+    "question": "Perjanjian kerja yang pekerjaannya bertentangan dengan ketertiban umum atau peraturan perundang-undangan adalah…",
     "options": [
-      "bertentangan",
-      "menguntungkan pengusaha saja",
-      "menambah pekerjaan tanpa batas",
-      "sesuai keinginan pengusaha",
-      "mengurangi upah"
+      "tetap sah",
+      "dapat diperpanjang",
+      "batal demi hukum",
+      "menjadi PKWT",
+      "menjadi hibah"
     ],
-    "answerIndex": 0,
-    "explanation": "Batal demi hukum (perlu dicek).",
+    "answerIndex": 2,
+    "explanation": "UU 27/2026 Pasal 75 ayat (1) huruf d dan ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 75 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1661,21 +1661,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Hak pekerja atas perlindungan dari kekerasan di tempat kerja dijamin dalam…",
+    "question": "Menurut UU 27/2026, terhadap pelecehan dan kekerasan seksual di tempat kerja, pemberi kerja wajib menerapkan…",
     "options": [
-      "UU Pajak",
-      "UU ketenagakerjaan dan peraturan K3",
-      "UU Pemilu",
-      "UU Pertanahan sesuai ketentuan",
-      "UU Desa"
+      "kebijakan tanpa toleransi",
+      "kebijakan diam",
+      "denda bagi korban",
+      "mutasi korban",
+      "pemotongan upah korban"
     ],
-    "answerIndex": 1,
-    "explanation": "Kekerasan di kerja (perlu dicek).",
+    "answerIndex": 0,
+    "explanation": "UU 27/2026 Pasal 114 ayat (1) huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 114 ayat (1) huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1829,21 +1829,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Hak pekerja berkaitan dengan waktu kerja diatur dalam UU…",
+    "question": "Ketentuan waktu kerja pekerja saat ini diatur dalam…",
     "options": [
       "UU 36/1999",
       "UU 17/2003",
       "UU 2/2002",
       "UU 5/1960",
-      "UU 13/2003"
+      "UU 27/2026"
     ],
     "answerIndex": 4,
-    "explanation": "Waktu kerja.",
+    "explanation": "UU 27/2026 Pasal 115.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 115"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1853,21 +1853,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Jam kerja normal menurut UU 13/2003 adalah…",
+    "question": "Waktu kerja normal untuk 5 hari kerja menurut UU 27/2026 adalah…",
     "options": [
-      "dua belas jam sehari sesuai ketentuan",
-      "lima jam sehari",
-      "delapan jam sehari dan empat puluh jam seminggu (perlu dicek)",
-      "sepuluh jam sehari",
-      "enam jam sehari"
+      "12 jam sehari",
+      "5 jam sehari",
+      "8 jam sehari dan 40 jam seminggu",
+      "10 jam sehari",
+      "6 jam sehari"
     ],
     "answerIndex": 2,
-    "explanation": "Jam kerja normal (perlu dicek).",
+    "explanation": "UU 27/2026 Pasal 115.",
     "source": {
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2026 Pasal 115"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   }

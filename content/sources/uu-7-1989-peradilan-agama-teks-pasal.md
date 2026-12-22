@@ -117,3 +117,15 @@
 ## UU 7/1989 Pasal 68 ayat (2) jo. Pasal 80 ayat (2)
 
 > (2) Pemeriksaan permohonan cerai talak dilakukan dalam sidang tertutup.
+
+## UU 7/1989 Pasal 84
+
+> (1) Panitera Pengadilan atau pejabat Pengadilan yang ditunjuk berkewajiban selambat-lambatnya 30 (tiga puluh) hari mengirimkan satu helai salinan putusan Pengadilan yang telah memperoleh kekuatan hukum tetap, tanpa bermeterai kepada Pegawai Pencatat Nikah yang wilayahnya meliputi tempat kediaman penggugat dan tergugat, untuk mendaftarkan putusan perceraian dalam sebuah daftar yang.disediakan untuk itu.
+
+## UU 7/1989 Pasal 82
+
+> (1) Pada sidang pertama pemeriksaan gugatan perceraian, Hakim berusaha mendamaikan kedua pihak. (2) Dalam sidang perdamaian tersebut, suami istri harus datang secara pribadi, kecuali apabila salah satu pihak bertempat kediaman di luar negeri, dan tidak dapat datang menghadap secara pribadi dapat diwakili oleh kuasanya yang secara khusus dikuasakan untuk itu. (3) Apabila kedua pihak bertempat kediaman di luar negeri, maka penggugat pada sidang perdamaian tersebut harus menghadap secara pribadi. (4) Selama perkara belum diputuskan, usaha mendamaikan dapat dilakukan pada setiap sidang pemeriksaan.
+
+## UU 7/1989 Pasal 2
+
+> Peradilan Agama merupakan salah satu pelaksana kekuasaan kehakiman bagi rakyat pencari keadilan yang beragama Islam mengenai perkara perdata tertentu yang diatur dalam Undang-undang ini.

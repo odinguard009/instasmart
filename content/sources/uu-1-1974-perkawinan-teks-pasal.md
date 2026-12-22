@@ -89,3 +89,27 @@
 ## UU 1/1974 (judul)
 
 > UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 1 TAHUN 1974 TENTANG PERKAWINAN
+
+## UU 1/1974 Pasal 22
+
+> Perkawinan dapat dibatalkan, apabila para pihak tidak memenuhi syarat-syarat untuk melangsungkan perkawinan.
+
+## UU 1/1974 Pasal 39
+
+> Perceraian hanya dapat dilakukan di depan Sidang Pengadilan setelah Pengadilan yang bersangkutan berusaha dan tidak berhasil mendamaikan kedua belah pihak. Untuk melakukan perceraian harus ada cukup alasan, bahwa antara suami isteri itu tidak akan dapat hidup rukun sebagai suami isteri. Tata cara perceraian didepan sidang Pengadilan diatur dalam peraturan perundangan tersendiri.
+
+## UU 1/1974 Pasal 34
+
+> Suami wajib melindungi isterinya dan memberikan segala sesuatu keperluan hidup berumah tangga sesuai dengan kemampuannya. Isteri wajib mengatur urusan rumah-tangga sebaik-baiknya. Jika suami atau isteri melalaikan kewajibannya masing-masing dapat mengajukan gugatan kepada Pengadilan. BAB VII HARTA BENDA DALAM PERKAWINAN
+
+## UU 1/1974 Pasal 33
+
+> Suami isteri wajib saling cinta-mencintai hormat-menghormati, setia dan memberi bantuan lahir batin yang satu kepada yang lain.
+
+## UU 1/1974 Pasal 8
+
+> Perkawinan dilarang antara dua orang yang: berhubungan darah dalam garis keturunan lurus ke bawah ataupun ke atas; berhubungan darah dalam garis keturunan menyamping yaitu antara saudara, antara seorang dengan saudara orang tua dan antara seorang dengan saudara neneknya; berhubungan semenda, yaitu mertua, anak tiri menantu dan ibu/bapak tiri; berhubungan susuan, yaitu orang tua susuan, anak susuan, saudara susuan dan bibi/paman susuan; berhubungan saudara dengan isteri atau sebagai bibi atau kemenakan dari isteri, dalam hal seorang suami beristeri lebih dari seorang; mempunyai hubungan yang oleh agamanya atau peraturan lain yang berlaku, dilarang kawin.
+
+## UU 1/1974 Pasal 38
+
+> Perkawinan dapat putus karena: a. kematian, b. perceraian dan c. atas keputusan Pengadilan.

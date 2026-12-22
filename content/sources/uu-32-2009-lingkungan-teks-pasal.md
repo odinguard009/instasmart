@@ -137,3 +137,43 @@
 ## UU 32/2009 Pasal 29 ayat (1), sebelum dihapus UU 6/2023
 
 > (1) Dokumen amdal dinilai oleh Komisi Penilai Amdal yang dibentuk oleh Menteri, gubernur, atau bupati/walikota sesuai dengan kewenangannya.
+
+## UU 32/2009 Pasal 22
+
+> (1) Setiap usaha dan/atau kegiatan yang berdampak penting terhadap lingkungan hidup wajib memiliki amdal. (2) Dampak penting ditentukan berdasarkan kriteria: a. besarnya jumlah penduduk yang akan terkena dampak rencana usaha dan/atau kegiatan; b. luas wilayah penyebaran dampak; c. intensitas dan lamanya dampak berlangsung; d. banyaknya komponen lingkungan hidup lain yang akan terkena dampak; e. sifat kumulatif dampak; f. berbalik atau tidak berbaliknya dampak; dan/atau g. kriteria lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi.
+
+## UU 32/2009 Pasal 13
+
+> (1) Pengendalian pencemaran dan/atau kerusakan lingkungan hidup dilaksanakan dalam rangka pelestarian fungsi lingkungan hidup. (2) Pengendalian pencemaran dan/atau kerusakan lingkungan hidup sebagaimana dimaksud pada ayat (1) meliputi: a. pencegahan; b. penanggulangan; dan c. pemulihan. (3) Pengendalian pencemaran dan/atau kerusakan lingkungan hidup sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Pemerintah, pemerintah daerah, dan penanggung jawab usaha dan/atau kegiatan sesuai dengan kewenangan, peran, dan tanggung jawab masing-masing. Bagian Kedua . . . - 15 - Bagian Kedua Pencegahan
+
+## UU 32/2009 Pasal 96
+
+> Alat bukti yang sah dalam tuntutan tindak pidana lingkungan hidup terdiri atas: a. keterangan saksi; b. keterangan ahli; c. surat; d. petunjuk; e. keterangan terdakwa; dan/atau f. alat bukti lain, termasuk alat bukti yang diatur dalam peraturan perundang- undangan. BAB XV KETENTUAN PIDANA
+
+## UU 32/2009 Pasal 2
+
+> Perlindungan dan pengelolaan lingkungan hidup dilaksanakan berdasarkan asas: a. tanggung jawab negara; b. kelestarian dan keberlanjutan; c. keserasian dan keseimbangan; d. keterpaduan; e. manfaat; f. kehati-hatian; g. keadilan; h. ekoregion; i. keanekaragaman hayati; j. pencemar membayar; k. partisipatif; l. kearifan lokal; m. tata kelola pemerintahan yang baik; dan n. otonomi daerah. Bagian Kedua Tujuan
+
+## UU 32/2009 Pasal 70
+
+> (1) Masyarakat memiliki hak dan kesempatan yang sama dan seluas-luasnya untuk berperan aktif dalam perlindungan dan pengelolaan lingkungan hidup. (2) Peran masyarakat dapat berupa: a. pengawasan sosial; b. pemberian saran, pendapat, usul, keberatan, pengaduan; dan/atau c. penyampaian informasi dan/atau laporan. (3) Peran masyarakat dilakukan untuk: a. meningkatkan kepedulian dalam perlindungan dan pengelolaan lingkungan hidup; b. meningkatkan kemandirian, keberdayaan masyarakat, dan kemitraan; c. menumbuhkembangkan kemampuan dan kepeloporan masyarakat; d. menumbuhkembangkan ketanggapsegeraan masyarakat untuk melakukan pengawasan sosial; dan e. mengembangkan dan menjaga budaya dan kearifan lokal dalam rangka pelestarian fungsi lingkungan hidup.
+
+## UU 32/2009 Pasal 91
+
+> (1) Masyarakat berhak mengajukan gugatan perwakilan kelompok untuk kepentingan dirinya sendiri dan/atau untuk kepentingan masyarakat apabila mengalami kerugian akibat pencemaran dan/atau kerusakan lingkungan hidup. (2) Gugatan dapat diajukan apabila terdapat kesamaan fakta atau peristiwa, dasar hukum, serta jenis tuntutan di antara wakil kelompok dan anggota kelompoknya. (3) Ketentuan mengenai hak gugat masyarakat dilaksanakan sesuai dengan peraturan perundang-undangan. Paragraf 6 Hak Gugat Organisasi Lingkungan Hidup
+
+## UU 32/2009 Pasal 5
+
+> Perencanaan perlindungan dan pengelolaan lingkungan hidup dilaksanakan melalui tahapan: a.inventarisasi . . . - 10 - a. inventarisasi lingkungan hidup; b. penetapan wilayah ekoregion; dan c. penyusunan RPPLH. Bagian Kesatu Inventarisasi Lingkungan Hidup
+
+## UU 32/2009 Pasal 54
+
+> (1) Setiap orang yang melakukan pencemaran dan/atau perusakan lingkungan hidup wajib melakukan pemulihan fungsi lingkungan hidup. (2) Pemulihan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1) dilakukan dengan tahapan: a. penghentian sumber pencemaran dan pembersihan unsur pencemar; b. remediasi; c. rehabilitasi; d. restorasi; dan/atau e. cara lain yang sesuai dengan perkembangan ilmu pengetahuan dan teknologi. (3) Ketentuan lebih lanjut mengenai tata cara pemulihan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah. Pasal 55 . . . - 35 -
+
+## UU 32/2009 Pasal 92
+
+> (2) Hak mengajukan gugatan terbatas pada tuntutan untuk melakukan tindakan tertentu tanpa adanya tuntutan ganti rugi, kecuali biaya atau pengeluaran riil. (3) Organisasi lingkungan hidup dapat mengajukan gugatan apabila memenuhi persyaratan: a. berbentuk . . . - 57 - a. berbentuk badan hukum; b. menegaskan di dalam anggaran dasarnya bahwa organisasi tersebut didirikan untuk kepentingan pelestarian fungsi lingkungan hidup; dan c. telah melaksanakan kegiatan nyata sesuai dengan anggaran dasarnya paling singkat 2 (dua) tahun.
+
+## UU 32/2009 Pasal 98
+
+> (1) Setiap orang yang dengan sengaja melakukan perbuatan yang mengakibatkan dilampauinya baku mutu udara ambien, baku mutu air, baku mutu air laut, atau kriteria baku kerusakan lingkungan hidup, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan denda paling sedikit Rp3.000.000.000,00 (tiga miliar rupiah) dan paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).

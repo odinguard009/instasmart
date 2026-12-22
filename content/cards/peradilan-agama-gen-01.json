@@ -13,14 +13,25 @@
       "Buddha"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 2 UU 7/1989: peradilan agama bagi orang yang beragama Islam.",
+    "explanation": "Pasal 2 UU 7/1989: peradilan agama bagi orang yang beragama Islam. Dasar: UU 7/1989 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 7/1989 jo. UU 3/2006 jo. UU 50/2009)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (belum dicek ke naskah)"
+      "reference": "UU 7/1989 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "Peradilan Agama merupakan salah satu pelaksana kekuasaan kehakiman bagi rakyat pencari keadilan yang beragama Islam mengenai perkara perdata tertentu yang diatur dalam Undang-undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "pa-gen-002",

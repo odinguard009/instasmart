@@ -73,14 +73,25 @@
       "salah satu pihak tidak memenuhi syarat sahnya perkawinan"
     ],
     "answerIndex": 4,
-    "explanation": "Pembatalan perkawinan (perlu dicek Pasal 22).",
+    "explanation": "Pembatalan perkawinan (perlu dicek Pasal 22). Dasar: UU 1/1974 Pasal 22.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KUHPerdata Buku II tentang waris; KHI tentang kewarisan Islam)",
-      "reference": "UU 1/1974 tentang Perkawinan; KUHPerdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
+      "reference": "UU 1/1974 Pasal 22"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 22 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Perkawinan dapat dibatalkan, apabila para pihak tidak memenuhi syarat-syarat untuk melangsungkan perkawinan."
+        }
+      ]
+    }
   },
   {
     "id": "kw-g7-004",
@@ -132,14 +143,25 @@
       "diperoleh selama perkawinan semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Harta bawaan (perlu dicek Pasal 35 ayat 2).",
+    "explanation": "Harta bawaan (perlu dicek Pasal 35 ayat 2). Dasar: UU 1/1974 Pasal 35.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KUHPerdata Buku II tentang waris; KHI tentang kewarisan Islam)",
-      "reference": "UU 1/1974 tentang Perkawinan; KUHPerdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
+      "reference": "UU 1/1974 Pasal 35"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 35 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Harta benda yang diperoleh selama perkawinan menjadi harta bersama. Harta bawaan dari masing-masing suami dan isteri dan harta benda yang diperoleh masing-masing sebagai hadiah atau warisan, adalah dibawah penguasaan masing-masing sepanjang para pihak tidak menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "kw-g7-006",

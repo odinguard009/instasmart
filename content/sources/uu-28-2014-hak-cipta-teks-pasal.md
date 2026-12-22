@@ -149,3 +149,19 @@
 ## UU 28/2014 Pasal 44 ayat (1)
 
 > Penggunaan, pengambilan, Penggandaan, dan/atau pengubahan suatu Ciptaan dan/atau produk Hak Terkait secara seluruh atau sebagian yang substansial tidak dianggap sebagai pelanggaran Hak Cipta jika sumbernya disebutkan atau dicantumkan secara lengkap
+
+## UU 28/2014 Pasal 58
+
+> Pelindungan Hak Cipta atas Ciptaan: buku, pamflet, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu atau musik dengan atau tanpa teks; drama, drama musikal, tari, koreografi, pewayangan, dan pantomim; karya seni rupa dalam segala bentuk seperti lukisan, gambar, ukiran, kaligrafi, seni pahat, patung, atau kolase; karya arsitektur; peta; dan karya seni batik atau seni motif lain, berlaku selama hidup Pencipta dan terus berlangsung selama 70 (tujuh puluh) tahun setelah Pencipta meninggal dunia, terhitung mulai tanggal 1 Januari tahun berikutnya.
+
+## UU 28/2014 Pasal 44
+
+> Penggunaan, pengambilan, Penggandaan, dan/atau pengubahan suatu Ciptaan dan/atau produk Hak Terkait secara seluruh atau sebagian yang substansial tidak dianggap sebagai pelanggaran Hak Cipta jika sumbernya disebutkan atau dicantumkan secara lengkap untuk keperluan: pendidikan, penelitian, penulisan karya ilmiah, penyusunan laporan, penulisan kritik atau tinjauan suatu masalah dengan tidak merugikan kepentingan yang wajar dari Pencipta atau Pemegang Hak Cipta; keamanan serta penyelenggaraan pemerintahan, legislatif, dan peradilan; ceramah yang hanya untuk tujuan pendidikan dan ilmu pengetahuan; atau pertunjukan atau pementasan yang tidak dipungut bayaran dengan ketentuan tidak merugikan kepentingan yang wajar dari Pencipta.
+
+## UU 28/2014 Pasal 65
+
+> Pencatatan Ciptaan tidak dapat dilakukan terhadap seni lukis yang berupa logo atau tanda pembeda yang digunakan sebagai merek dalam perdagangan barang/jasa atau digunakan sebagai lambang organisasi, badan usaha, atau badan hukum. Bagian Kedua Tata Cara Pencatatan
+
+## UU 28/2014 Pasal 96
+
+> Pencipta, pemegang Hak Cipta dan/atau pemegang Hak Terkait atau ahli warisnya yang mengalami kerugian hak ekonomi berhak memperoleh Ganti Rugi. Ganti Rugi sebagaimana dimaksud pada ayat (1) diberikan dan dicantumkan sekaligus dalam amar putusan pengadilan tentang perkara tindak pidana Hak Cipta dan/atau Hak Terkait. Pembayaran Ganti Rugi kepada Pencipta, Pemegang Hak Cipta dan/atau pemilik Hak Terkait dibayarkan paling lama 6 (enam) bulan setelah putusan pengadilan yang berkekuatan hukum tetap.

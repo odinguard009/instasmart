@@ -772,20 +772,31 @@
     "account": "hierarki.uu",
     "question": "Pencabutan peraturan perundang-undangan dilakukan dengan…",
     "options": [
-      "peraturan pencabutan yang setingkat atau lebih tinggi",
+      "peraturan pencabutan yang tingkatannya sama atau lebih tinggi",
       "keputusan sepihak instansi",
       "pemberitahuan di koran",
       "tidak perlu dokumen"
     ],
     "answerIndex": 0,
-    "explanation": "Pencabutan memakai peraturan yang setingkat atau lebih tinggi.",
+    "explanation": "Dasar: Lampiran II angka 158 UU 12/2011.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
-      "reference": "UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan"
+      "reference": "Lampiran II angka 158 UU 12/2011"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Lampiran II angka 158 UU 12/2011",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "158. Peraturan Perundang-undangan hanya dapat dicabut de ngan Peraturan Perundang-undangan yang tingkatannya sama atau lebih tinggi."
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-030",

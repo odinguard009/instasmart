@@ -237,3 +237,11 @@
 ## UU 12/2011 Pasal 86 ayat (1)
 
 > Pasal 86 (1) Peraturan Perundang-undangan yang diundangkan dalam Lembaran Daerah adalah Peraturan Daerah Provinsi dan Peraturan Daerah Kabupaten/Kota.
+
+## Lampiran II angka 158 UU 12/2011
+
+> 158. Peraturan Perundang-undangan hanya dapat dicabut de ngan Peraturan Perundang-undangan yang tingkatannya sama atau lebih tinggi.
+
+## Lampiran II angka 61 UU 12/2011
+
+> 61. Batang tubuh Peraturan Perundang-undangan memuat semua materi muatan Peraturan Perundang-undangan yang dirumuskan dalam pasal atau beberapa pasal.

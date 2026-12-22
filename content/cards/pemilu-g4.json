@@ -601,23 +601,34 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Laporan dugaan pelanggaran pemilu dapat disampaikan oleh…",
+    "question": "Laporan pelanggaran pemilu merupakan laporan langsung dari…",
     "options": [
-      "hanya partai",
-      "hanya pengusaha",
-      "hanya pejabat",
-      "warga negara yang memiliki hak pilih atau peserta pemilu",
+      "Hanya pengurus partai politik peserta pemilu",
+      "Setiap orang, termasuk warga negara asing",
+      "Hanya saksi yang hadir di TPS",
+      "Warga negara Indonesia yang mempunyai hak pilih, peserta pemilu, atau pemantau pemilu",
       "siapa saja tanpa identitas dan lainnya"
     ],
     "answerIndex": 3,
-    "explanation": "Pelapor pelanggaran (perlu dicek).",
+    "explanation": "Dasar: UU 7/2017 Pasal 454.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 454"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 454",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Laporan pelanggaran Pemilu merupakan laporan langsung Warga Negara Indonesia yang mempunyai hak pilih, Peserta Pemilu, dan pemantau Pemilu"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-026",
@@ -1147,23 +1158,34 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Sanksi pidana bagi orang yang menghalangi pemilih menggunakan hak pilih berupa…",
+    "question": "Orang yang dengan sengaja menyebabkan orang lain kehilangan hak pilihnya dipidana dengan…",
     "options": [
-      "hukuman mati",
-      "pencabutan KTP tanpa dasar dan lainnya",
-      "pengasingan",
+      "pidana penjara paling lama tiga tahun dan denda",
+      "pidana kurungan paling lama satu tahun dan denda",
+      "pidana penjara paling lama enam tahun dan denda",
       "pembebasan",
-      "pidana penjara dan denda sesuai UU"
+      "pidana penjara paling lama dua tahun dan denda"
     ],
     "answerIndex": 4,
-    "explanation": "Sanksi penghalangan (perlu dicek).",
+    "explanation": "Dasar: UU 7/2017 Pasal 510.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 510"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 510",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Setiap orang yang dengan sengaja menyebabkan orang lain kehilangan hak pilihnya dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp24.OOO.OOO,O0 (dua puluh empa.t juta rupiah)."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-046",
@@ -1664,21 +1686,32 @@
     "account": "kotak.suara",
     "question": "Tim kampanye wajib didaftarkan kepada…",
     "options": [
-      "kepolisian semata sesuai ketentuan",
-      "kepala desa",
-      "pemilik lahan",
-      "KPU sesuai tingkat pemilu",
+      "Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota",
+      "Kementerian Dalam Negeri dan pemerintah daerah",
+      "DKPP dan sekretariatnya",
+      "KPU, KPU Provinsi, dan KPU Kabupaten/Kota",
       "RT"
     ],
     "answerIndex": 3,
-    "explanation": "Tim kampanye.",
+    "explanation": "Dasar: UU 7/2017 Pasal 272 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 272 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 272 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Pelaksana Kampanye Pemilu dan tim kamparrye sebagaimana dimaksud dalam Pasal 269, Pasal 27O, dan Pasal 271 harus didaftarkan pada KPU, KPU Provinsi, dan KPU Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-067",

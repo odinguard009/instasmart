@@ -634,23 +634,34 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Pengawasan terhadap ketaatan persetujuan lingkungan dilakukan oleh…",
+    "question": "Dalam melaksanakan pengawasan ketaatan di bidang lingkungan hidup, Pemerintah Pusat atau Daerah menetapkan…",
     "options": [
-      "petugas parkir",
+      "penyidik kepolisian daerah",
       "pejabat pengawas lingkungan hidup",
-      "petugas pasar",
-      "polisi lalu lintas sesuai ketentuan",
+      "komisi penilai Amdal",
+      "auditor lingkungan swasta",
       "petugas pemilu"
     ],
     "answerIndex": 1,
-    "explanation": "Pejabat pengawas lingkungan.",
+    "explanation": "Dasar: UU 32/2009 Pasal 71 ayat (3) jo. UU 6/2023.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 71 ayat (3) jo. UU 6/2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 71 ayat (3) jo. UU 6/2023",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-2023-cipta-kerja-lingkungan-teks-pasal.md",
+          "quote": "(3) Dalam melaksanakan pengawasan, Pemerintah Pusat atau Pemerintah Daerah menetapkan pejabat pengawas Lingkungan Hidup yang merupakan pejabat fungsional."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-023",

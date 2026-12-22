@@ -265,23 +265,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pemohon paten wajib mengajukan permohonan ke…",
+    "question": "Menurut UU Paten, permohonan paten diajukan oleh pemohon atau kuasanya kepada…",
     "options": [
-      "Mahkamah Konstitusi",
-      "Kejaksaan",
-      "Komnas HAM",
+      "Komisi Banding Paten",
+      "Pengadilan Niaga",
+      "Lembaga riset nasional",
       "Kementerian Pertanian dalam ketentuan yang berlaku",
-      "Direktorat Jenderal Kekayaan Intelektual"
+      "Menteri"
     ],
     "answerIndex": 4,
-    "explanation": "Permohonan paten (perlu dicek).",
+    "explanation": "Dasar: UU 13/2016 Pasal 24 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "reference": "UU 13/2016 Pasal 24 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 13/2016 Pasal 24 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-teks-pasal.md",
+          "quote": "Permohonan sebagaimana dimaksud pada ayat (1) diajukan oleh Pemohon atau Kuasanya kepada Menteri secara tertulis dalam Bahasa Indonesia dengan membayar biaya."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-011",

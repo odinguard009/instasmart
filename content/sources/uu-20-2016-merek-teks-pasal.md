@@ -105,3 +105,11 @@
 ## UU 20/2016 jo. UU 6/2023 Pasal 20
 
 > Pasal 20 Merek tidak dapat didaftar jika: a. bertentangan dengan ideologi negara, peraturan perundang-undangan, moralitas agama, kesusilaan, atau ketertiban umum; b. sama dengan, berkaitan dengan, atau hanya menyebut barang dan/atau jasa yang dimohonkan pendaftarannya; c. memuat unsur yang dapat menyesatkan masyarakat tentang asal, kualitas, jenis, ukuran, macam, tujuan penggunaan barang dan/ atau jasa yang dimohonkan pendaftarannya atau merupakan nama varietas tanaman yang dilindungi untuk barang dan/atau jasa yang seJems; d. memuat keterangan yang tidak sesuai dengan kualitas, manfaat, atau khasiat dari barang dan/atau jasa yang diproduksi; e. tidak memiliki daya pembeda;
+
+## UU 20/2016 Pasal 4 ayat (1)
+
+> Permohonan pendaftaran Merek diajukan oleh Pemohon atau Kuasanya kepada Menteri secara elektronik atau non-elektronik dalam bahasa Indonesia.
+
+## UU 20/2016 Pasal 41 ayat (1)
+
+> Hak atas Merek terdaftar dapat beralih atau dialihkan karena: h a. pewarisan, b. wasiat: c. wakaf; d. hibah: e. perjanjian; atau f. sebab lain yang dibenarkan oleh peraturan perundang-undangan.

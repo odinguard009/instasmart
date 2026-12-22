@@ -1216,23 +1216,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Lisensi paten wajib dicatat di…",
+    "question": "Menurut UU Paten, perjanjian lisensi paten harus…",
     "options": [
-      "Pengadilan Agama atau sejenisnya",
-      "Bank Indonesia",
-      "Direktorat Jenderal Kekayaan Intelektual",
-      "Kantor Pajak",
+      "disahkan oleh notaris saja",
+      "didaftarkan di Pengadilan Niaga",
+      "dicatat dan diumumkan oleh Menteri",
+      "disimpan oleh para pihak tanpa pencatatan",
       "Kelurahan"
     ],
     "answerIndex": 2,
-    "explanation": "Pencatatan lisensi paten.",
+    "explanation": "Dasar: UU 13/2016 Pasal 79 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 13/2016 Pasal 79 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 13/2016 Pasal 79 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-teks-pasal.md",
+          "quote": "Perjanjian Lisensi harus dicatat dan diumumkan oleh Menteri dengan dikenai biaya."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-041",

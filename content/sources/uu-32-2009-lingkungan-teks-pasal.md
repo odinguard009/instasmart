@@ -349,3 +349,7 @@
 ## UU 6/2023 Pasal 22 (mengubah Pasal 24 UU 32/2009)
 
 > Uji kelayakan Lingkungan Hidup sebagaimana dimaksud pada ayat (1) dilakukan oleh tim uji kelayakan Lingkungan Hidup yang dibentuk oleh lembaga uji kelayakan Lingkungan Hidup Pemerintah Pusat.
+
+## UU 32/2009 Pasal 1 angka 10
+
+> Kajian lingkungan hidup strategis, yang selanjutnya disingkat KLHS, adalah rangkaian analisis yang sistematis, menyeluruh, dan partisipatif untuk memastikan bahwa prinsip pembangunan berkelanjutan telah menjadi dasar dan terintegrasi dalam pembangunan suatu wilayah dan/atau kebijakan, rencana, dan/atau program.

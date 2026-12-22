@@ -595,23 +595,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pengalihan hak merek dapat dilakukan melalui…",
+    "question": "Hak atas merek terdaftar dapat beralih atau dialihkan karena…",
     "options": [
-      "undian",
-      "pengumuman di media dalam ketentuan yang berlaku",
-      "pinjaman semata",
-      "pengalihan tertulis dan pencatatan",
+      "pemakaian oleh pihak lain tanpa izin",
+      "pengumuman sepihak di media massa",
+      "berakhirnya jangka waktu perlindungan",
+      "pewarisan, wasiat, wakaf, hibah, perjanjian, atau sebab lain yang dibenarkan peraturan",
       "warisan lisan"
     ],
     "answerIndex": 3,
-    "explanation": "Pengalihan merek (perlu dicek).",
+    "explanation": "Dasar: UU 20/2016 Pasal 41 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek dan indikasi geografis, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "reference": "UU 20/2016 Pasal 41 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 41 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "Hak atas Merek terdaftar dapat beralih atau dialihkan karena: h a. pewarisan, b. wasiat: c. wakaf; d. hibah: e. perjanjian; atau f. sebab lain yang dibenarkan oleh peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g7-022",

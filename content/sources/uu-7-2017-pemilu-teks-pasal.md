@@ -255,3 +255,35 @@
 ## UU 7/2017 Pasal 204 ayat (1)
 
 > (1) KPU Kabupaten/Kota melakukan pemutakhiran data Pemilih berdasarkan daftar pemilih tetap Pemilu terakhir yang dirnutaktrirkan secara berkelanjutan.
+
+## UU 7/2017 Pasal 1
+
+> Panitia Pemilihan Kecamatan yang selanjutnya disingkat ppK adalah panitia yang dibentuk oleh KpU Kabupaten/Kota. untuk melaksanakan Pemilu di tingkat kecamatan
+
+## UU 7/2017 Pasal 454 ayat (1)
+
+> Pelanggaran Pemilu berasal dari temuan pelanggaran Pemilu dan laporan pelanggaran Pemilu.
+
+## UU 7/2017 Pasal 454
+
+> Laporan pelanggaran Pemilu merupakan laporan langsung Warga Negara Indonesia yang mempunyai hak pilih, Peserta Pemilu, dan pemantau Pemilu
+
+## UU 7/2017 Pasal 158 ayat (2)
+
+> Dalam hal anggota pxi'p yang berasal dari anggota Kpu atau Bawaslu diadukan ,melanggar kode etik penfJlenggara Pemilu, anggota yang tiersangkutan tidak dapat menjadi majelis etik DKPP unhrk pelanggaran yang diadukan tersebut.
+
+## UU 7/2017 Pasal 460 ayat (1)
+
+> Pelanggaran administratif Pemilu meliputi pelanggaran terhadap tata ca.ra, prosedur, atau mekanisme yang berkaitan dengan administrasi pelaksanaan Pemilu dalam setiap tahapan Penyelenggaraan Pemilu.
+
+## UU 7/2017 Pasal 510
+
+> Setiap orang yang dengan sengaja menyebabkan orang lain kehilangan hak pilihnya dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp24.OOO.OOO,O0 (dua puluh empa.t juta rupiah).
+
+## UU 7/2017 Pasal 272 ayat (1)
+
+> Pelaksana Kampanye Pemilu dan tim kamparrye sebagaimana dimaksud dalam Pasal 269, Pasal 27O, dan Pasal 271 harus didaftarkan pada KPU, KPU Provinsi, dan KPU Kabupaten/Kota.
+
+## UU 7/2017 Pasal 419
+
+> Penentuan perolehan jumlah kursi anggota DpR, DPRD provinsi, dan DPRD kabupaten/kota Partai Politik peserta pemilu didasarkan atas hasil penghihrngan selunrh suara sah dari setiap Partai Politik Peserta Pemilu yang memenuhi ketenhran pasat 414 di daerah pemilihan yang bersangkutan.

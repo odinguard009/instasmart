@@ -945,20 +945,31 @@
     "account": "hierarki.uu",
     "question": "Batang tubuh peraturan perundang-undangan memuat…",
     "options": [
-      "norma atau materi pokok",
+      "semua materi muatan yang dirumuskan dalam pasal atau beberapa pasal",
       "tanda tangan",
       "daftar pustaka",
       "kata pengantar"
     ],
     "answerIndex": 0,
-    "explanation": "Batang tubuh memuat materi pokok.",
+    "explanation": "Dasar: Lampiran II angka 61 UU 12/2011.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "Lampiran II angka 61 UU 12/2011"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Lampiran II angka 61 UU 12/2011",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "61. Batang tubuh Peraturan Perundang-undangan memuat semua materi muatan Peraturan Perundang-undangan yang dirumuskan dalam pasal atau beberapa pasal."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-038",

@@ -53,3 +53,7 @@
 ## PP 24/1997 Pasal 42 ayat (1)
 
 > Pasal 42 (1) Untuk pendaftaran peralihan hak karena pewarisan mengenai bidang tanah hak yang sudah didaftar dan hak milik atas satuan rumah susun sebagai yang diwajibkan menurut ketentuan sebagaimana dimaksud dalam Pasal 36, wajib diserahkan oleh yang menerima hak atas tanah atau hak milik atas satuan rumah susun yang bersangkutan sebagai warisan kepada Kantor Pertanahan, sertifikat hak yang bersangkutan, surat kematian orang yang namanya dicatat sebagai pemegang haknya dan surat tanda bukti s
+
+## PP 24/1997 Pasal 1 angka 10 dan 11
+
+> Pendaftaran tanah secara sistematik adalah kegiatan pendaftaran tanah untuk pertama kali yang dilakukan secara serentak yang meliputi semua obyek pendaftaran tanah yang belum didaftar dalam wilayah atau bagian wilayah suatu desa/kelurahan. * 11. pendaftaran tanah secara sporadik adalah kegiatan pendaftaran tanah untuk pertama kali mengenai satu

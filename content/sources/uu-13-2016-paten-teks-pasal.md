@@ -89,3 +89,11 @@
 ## UU 13/2016 jo. UU 65/2024 Pasal 30 ayat (1)
 
 > Pasal 30 (1) Permohonan dengan Hak Prioritas harus diajukan dalam waktu paling lama 12 (dua belas) bulan terhitung sejak tanggal prioritas.
+
+## UU 13/2016 Pasal 24 ayat (2)
+
+> Permohonan sebagaimana dimaksud pada ayat (1) diajukan oleh Pemohon atau Kuasanya kepada Menteri secara tertulis dalam Bahasa Indonesia dengan membayar biaya.
+
+## UU 13/2016 Pasal 79 ayat (1)
+
+> Perjanjian Lisensi harus dicatat dan diumumkan oleh Menteri dengan dikenai biaya.

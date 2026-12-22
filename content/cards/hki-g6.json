@@ -851,23 +851,34 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Permohonan merek diajukan kepada…",
+    "question": "Menurut UU Merek, permohonan pendaftaran merek diajukan kepada…",
     "options": [
-      "Kantor Pos",
-      "Direktorat Jenderal Kekayaan Intelektual",
-      "Kantor Desa",
-      "Kantor Camat",
+      "Komisi Banding Merek",
+      "Menteri",
+      "Pengadilan Niaga",
+      "Badan Standardisasi Nasional",
       "Kantor Polisi atau sejenisnya"
     ],
     "answerIndex": 1,
-    "explanation": "Permohonan merek.",
+    "explanation": "Dasar: UU 20/2016 Pasal 4 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2016 Pasal 4 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 4 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "Permohonan pendaftaran Merek diajukan oleh Pemohon atau Kuasanya kepada Menteri secara elektronik atau non-elektronik dalam bahasa Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-029",

@@ -514,21 +514,32 @@
     "account": "tanah.kita",
     "question": "PPAT adalah…",
     "options": [
-      "pejabat pengadilan",
-      "pejabat kantor desa",
-      "pejabat kepolisian",
+      "pegawai kantor pertanahan yang mengukur bidang tanah",
+      "pejabat desa yang menyimpan buku tanah",
+      "hakim yang memutus sengketa pertanahan",
       "penyidik pajak",
-      "pejabat pembuat akta tanah"
+      "pejabat umum yang diberi kewenangan membuat akta-akta tanah tertentu"
     ],
     "answerIndex": 4,
-    "explanation": "PPAT membuat akta tanah.",
+    "explanation": "Dasar: PP 24/1997 Pasal 1 angka 24.",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960, PP 24/1997, PP 18/2021)",
-      "reference": "UU 5/1960 (UUPA); PP 24/1997; PP 18/2021 (belum dicek ke naskah resmi)"
+      "reference": "PP 24/1997 Pasal 1 angka 24"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PP 24/1997 Pasal 1 angka 24",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "selanjutnya disebut PPAT adalah Pejabat umum yang diberi kewenangan untuk membuat akta-akta tanah tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-gen-019",

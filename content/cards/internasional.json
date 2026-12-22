@@ -844,7 +844,7 @@
     "account": "lintas.negara",
     "question": "Menurut definisi Pasal 1 angka 1, siapa yang dapat melakukan kegiatan Hubungan Luar Negeri?",
     "options": [
-      "Pemerintah, badan usaha, ormas, LSM, sampai WNI",
+      "pemerintah, lembaga negara, badan usaha, organisasi politik, organisasi masyarakat, lembaga swadaya masyarakat, atau warga negara Indonesia",
       "Hanya Presiden dan Menteri Luar Negeri beserta stafnya",
       "Hanya lembaga negara yang disebut dalam UUD",
       "Hanya Kementerian Luar Negeri dan perwakilannya"
@@ -856,9 +856,20 @@
       "reference": "UU 37/1999 Pasal 1 angka 1",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/1999 Pasal 1 angka 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-1999-hubungan-luar-negeri.md",
+          "quote": "Hubungan Luar Negeri adalah setiap kegiatan yang menyangkut aspek regional dan internasional yang dilakukan oleh pemerintah di tingkat pusat dan daerah, atau lembaga-lembaganya, lembaga negara, badan usaha, organisasi politik, organisasi masyarakat, lembaga swadaya masyarakat, atau warga negara Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-hln-presiden",
@@ -963,7 +974,7 @@
     "question": "Sebuah kementerian berencana membuat perjanjian internasional. Menurut Pasal 13, sebelum itu ia wajib…",
     "options": [
       "Meminta fatwa Mahkamah Agung lebih dahulu",
-      "Berkonsultasi dulu dengan Menteri Luar Negeri",
+      "melakukan konsultasi mengenai rencana tersebut dengan Menteri",
       "Mengumumkan rencananya di Berita Negara RI",
       "Meminta persetujuan DPR terlebih dahulu secara tertulis"
     ],
@@ -974,9 +985,20 @@
       "reference": "UU 37/1999 Pasal 13",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/1999 Pasal 13 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-1999-hubungan-luar-negeri.md",
+          "quote": "Lembaga Negara dan lembaga pemerintah, baik departemen maupun non departemen, yang mempunyai rencana untuk membuat perjanjian internasional, terlebih dahulu melakukan konsultasi mengenai rencana tersebut dengan Menteri."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-hln-surat-kuasa",

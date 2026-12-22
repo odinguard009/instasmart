@@ -97,14 +97,25 @@
       "alamat tetangga pasien dalam ketentuan yang berlaku dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Isi rekam medis.",
+    "explanation": "Isi rekam medis. Dasar: UU 17/2023 Penjelasan Pasal 173 ayat (1) huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Penjelasan Pasal 173 ayat (1) huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Penjelasan Pasal 173 ayat (1) huruf c (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “rekam medis” adalah dokumen yang berisikan data identitas Pasien, pemeriksaan, pengobatan, tindakan, dan pelayanan lain yang telah diberikan kepada Pasien"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-005",

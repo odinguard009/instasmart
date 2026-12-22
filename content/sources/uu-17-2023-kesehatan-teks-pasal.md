@@ -155,3 +155,11 @@
 ## UU 17/2023 Pasal 293 ayat (1)-(2)
 
 > (1) Setiap tindakan Pelayanan Kesehatan perseorangan yang dilakukan oleh Tenaga Medis dan Tenaga Kesehatan harus mendapat persetujuan. (2) Persetujuan sebagaimana dimaksud pada ayat (1) diberikan setelah Pasien mendapat penjelasan yang memadai.
+
+## UU 17/2023 Pasal 293 ayat (1), (2), (6), dan (7)
+
+> (6) Persetujuan tindakan sebagaimana dimaksud pada ayat (4) dan ayat (5) diberikan oleh Pasien yang bersangkutan. (7) Dalam hal Pasien yang bersangkutan sebagaimana dimaksud pada ayat (6) tidak cakap memberikan persetujuan, persetujuan tindakan dapat diberikan oleh yang mewakili.
+
+## UU 17/2023 Penjelasan Pasal 173 ayat (1) huruf c
+
+> Yang dimaksud dengan “rekam medis” adalah dokumen yang berisikan data identitas Pasien, pemeriksaan, pengobatan, tindakan, dan pelayanan lain yang telah diberikan kepada Pasien

@@ -17,3 +17,7 @@
 ## UU 31/1997 Pasal 80 ayat (3)
 
 > (3) Penahanan dilaksanakan di rumah tahanan militer atau tempat lain yang ditentukan oleh Panglima.
+
+## UU 31/1997 Pasal 100 ayat (1)
+
+> (1) Setiap orang yang menjadi korban atau yang mengalami atau menyaksikan atau melihat dan/atau mendengar secara langsung tentang terjadinya tindak pidana yang dilakukan oleh seseorang sebagaimana dimaksud dalam Pasal 9 angka 1 be rhak mengajukan laporan atau pengaduan kepada Penyidik baik lisan maupun tertulis.

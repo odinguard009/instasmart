@@ -209,3 +209,23 @@
 ## UU 8/1999 Pasal 15
 
 > Pasal 15 Pelaku usaha dalam menawarkan barang dan/atau jasa dilarang melakukan dengan cara pemaksaan atau cara lain yang dapat menimbulkan gangguan baik fisik maupun psikis terhadap konsumen.
+
+## UU 8/1999 Pasal 8 ayat (4)
+
+> Pelaku usaha yang melakukan pelanggaran pada ayat 1 dan ayat 2 dilarang memperdagangkan barang dan/atau jasa tersebut serta wajib menariknya dari peredaran.
+
+## UU 8/1999 Pasal 23
+
+> Pelaku usaha yang menolak dan/atau tidak memberi tanggapan dan/atau tidak memenuhi ganti rugi atas tuntutan konsumen sebagaimana dimaksud dalam Pasal 19 ayat 1, ayat 2, ayat 3, dan ayat 4, dapat digugat melalui badan penyelesaian sengketa konsumen atau mengajukan ke badan peradilan di tempat kedudukan konsumen.
+
+## UU 8/1999 Pasal 8 ayat (2)
+
+> Pelaku usaha dilarang memperdagangkan barang yang, rusak, cacat atau bekas, dan tercemar tanpa memberikan informasi secara lengkap dan benar atas barang dimaksud.
+
+## UU 8/1999 Pasal 7 huruf a
+
+> Pasal 7 Kewajiban pelaku usaha adalah: beritikad baik dalam melakukan kegiatan usahanya; memberikan informasi yang benar, jelas dan jujur mengenai kondisi dan jaminan barang dan/atau jasa serta memberi penjelasan pcnggunaan, perbaikan dan pemeliharaan; memperlakukan atau melayani konsumen secara benar dan jujur serta tidak diskriminatif;
+
+## UU 8/1999 Pasal 4 huruf a
+
+> Pasal 4 Hak konsumen adalah: hak atas kenyamanan, keamanan dan keselamatan dalam mengkonsurnsi barang dan/atau jasa;

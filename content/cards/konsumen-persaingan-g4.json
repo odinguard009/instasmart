@@ -1542,23 +1542,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Penarikan produk dari pasar (recall) oleh pelaku usaha dilakukan jika…",
+    "question": "Pelaku usaha yang melanggar larangan Pasal 8 ayat (1) dan (2) UU 8/1999 dilarang memperdagangkan barang itu serta wajib…",
     "options": [
-      "produk laku keras",
-      "produk ramai dibeli atau sejenisnya",
-      "produk berbahaya bagi konsumen",
-      "produk bagus",
-      "produk murah"
+      "menaikkan harganya",
+      "memberi label ulang saja",
+      "menariknya dari peredaran",
+      "menjualnya di daerah lain",
+      "menyimpannya untuk obral"
     ],
     "answerIndex": 2,
-    "explanation": "Recall produk.",
+    "explanation": "Dasar: UU 8/1999 Pasal 8 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 8 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 8 ayat (4) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku usaha yang melakukan pelanggaran pada ayat 1 dan ayat 2 dilarang memperdagangkan barang dan/atau jasa tersebut serta wajib menariknya dari peredaran."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-061",
@@ -1638,23 +1649,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Pengaduan konsumen dapat disampaikan kepada…",
+    "question": "Pelaku usaha yang menolak memberi ganti rugi dapat digugat konsumen melalui…",
     "options": [
-      "Komisi Yudisial atau sejenisnya",
-      "Bawaslu",
-      "Komisi Pemilu",
-      "Ombudsman saja",
-      "BPSK atau instansi terkait"
+      "notaris atau camat",
+      "ketua rukun tetangga",
+      "Komisi Pemilihan Umum",
+      "Badan Pemeriksa Keuangan",
+      "badan penyelesaian sengketa konsumen atau badan peradilan"
     ],
     "answerIndex": 4,
-    "explanation": "Pengaduan konsumen.",
+    "explanation": "Dasar: UU 8/1999 Pasal 23.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 23"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 23 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku usaha yang menolak dan/atau tidak memberi tanggapan dan/atau tidak memenuhi ganti rugi atas tuntutan konsumen sebagaimana dimaksud dalam Pasal 19 ayat 1, ayat 2, ayat 3, dan ayat 4, dapat digugat melalui badan penyelesaian sengketa konsumen atau mengajukan ke badan peradilan di tempat kedudukan konsumen."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-065",
@@ -1926,23 +1948,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Pelaku usaha wajib melayani konsumen tanpa diskriminasi berdasarkan…",
+    "question": "Menurut Pasal 7 huruf c UU 8/1999, pelaku usaha wajib melayani konsumen secara…",
     "options": [
-      "Pasal 5 huruf b",
-      "Pasal 49 ayat (1) atau sejenisnya",
-      "Pasal 7 huruf c UU 8/1999",
-      "Pasal 18 ayat (1)",
-      "Pasal 4 huruf a"
+      "sesuai urutan kekayaan konsumen",
+      "hanya bila konsumen membayar tunai",
+      "benar dan jujur serta tidak diskriminatif",
+      "menurut kedekatan pribadi dengan penjual",
+      "sesuka pelaku usaha"
     ],
     "answerIndex": 2,
-    "explanation": "Kewajiban melayani konsumen secara benar, jujur, dan tidak diskriminatif adalah butir ketiga (huruf c) Pasal 7 UU 8/1999.",
+    "explanation": "Dasar: UU 8/1999 Pasal 7 huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 7 huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 7 huruf c (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pasal 7 Kewajiban pelaku usaha adalah: beritikad baik dalam melakukan kegiatan usahanya; memberikan informasi yang benar, jelas dan jujur mengenai kondisi dan jaminan barang dan/atau jasa serta memberi penjelasan pcnggunaan, perbaikan dan pemeliharaan; memperlakukan atau melayani konsumen secara benar dan jujur serta tidak diskriminatif;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-077",
@@ -2009,23 +2042,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Konsumen dapat membatalkan perjanjian jika klausula baku melanggar…",
+    "question": "Klausula baku yang melanggar larangan Pasal 18 ayat (1) dan (2) UU 8/1999 dinyatakan…",
     "options": [
-      "UU Pemilu",
-      "ketentuan UU 8/1999",
-      "UU Kehutanan menurut ketentuan lain",
-      "UU Pertanian",
-      "UU Pajak"
+      "tetap berlaku penuh",
+      "batal demi hukum",
+      "sah jika sudah ditandatangani",
+      "ditunda berlakunya",
+      "hanya berlaku bagi penjual"
     ],
     "answerIndex": 1,
-    "explanation": "Pembatalan klausula baku.",
+    "explanation": "Dasar: UU 8/1999 Pasal 18 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 18 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 18 ayat (3) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku usaha dilarang mencantumkan klausula baku yang letak atau bentuknya sulit terlihat atau tidak dapat dibaca secara jelas, atau yang pengungkapannya sulit dimengerti. Setiap klausula baku yang telah ditetapkan oleh pelaku usaha pada dokumen atau perjanjian yang memenuhi ketentuan sebagaimana dimaksud pada ayat 1 dan ayat 2 dinyatakan batal demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-080",
@@ -2247,23 +2291,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Penjualan barang bekas harus diberi tanda agar konsumen tidak…",
+    "question": "Barang rusak, cacat, atau bekas tidak boleh diperdagangkan tanpa memberikan…",
     "options": [
       "senang",
       "sadar harga",
       "bingung soal ukuran",
       "bingung soal warna",
-      "tertipu"
+      "informasi secara lengkap dan benar"
     ],
     "answerIndex": 4,
-    "explanation": "Barang bekas diberi tanda.",
+    "explanation": "Dasar: UU 8/1999 Pasal 8 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 8 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 8 ayat (2) (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku usaha dilarang memperdagangkan barang yang, rusak, cacat atau bekas, dan tercemar tanpa memberikan informasi secara lengkap dan benar atas barang dimaksud."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-089",

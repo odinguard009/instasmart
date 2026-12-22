@@ -149,3 +149,7 @@
 ## UU 7/1989 Pasal 89 ayat (1)
 
 > Pasal 89 (1) Biaya perkara dalam bidang perkawinan dibebankan kepada penggugat atau pemohon.
+
+## UU 7/1989 Pasal 73 ayat (1)
+
+> Cerai Gugat Pasal 73 (1) Gugatan perceraian diajukan oleh istri atau kuasanya kepada Pengadilan

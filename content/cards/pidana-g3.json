@@ -546,19 +546,30 @@
     "options": [
       "ada pengakuan pelaku semata sesuai ketentuan",
       "ada perintah atasan",
-      "ada pengaduan dari korban yang berhak",
+      "dituntut atas dasar pengaduan",
       "ada berita di media",
       "ada laporan dari tetangga"
     ],
     "answerIndex": 2,
-    "explanation": "Delik aduan.",
+    "explanation": "Dasar: UU 1/2023 Pasal 24 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2023 Pasal 24 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 24 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 24 (1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-023",
@@ -1971,23 +1982,34 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana penjara dalam KUHP baru dapat dijatuhkan paling lama…",
+    "question": "Menurut Pasal 68 ayat (2) KUHP 2023, pidana penjara untuk waktu tertentu (tanpa pemberatan) dijatuhkan paling lama…",
     "options": [
-      "tanpa batas",
-      "seratus tahun",
-      "satu hari",
+      "10 tahun berturut-turut",
+      "25 tahun berturut-turut",
+      "30 tahun berturut-turut",
       "dua tahun saja atau sejenisnya",
-      "lima belas tahun untuk jenis tertentu sesuai pasal"
+      "15 tahun berturut-turut"
     ],
     "answerIndex": 4,
-    "explanation": "Batas penjara KUHP baru (hati-hati).",
+    "explanation": "Pasal 68 ayat (2): paling lama 15 tahun berturut-turut. Ayat (3) membolehkan sampai 20 tahun dalam hal tertentu. Dasar: UU 1/2023 Pasal 68 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2023 Pasal 68 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 68 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pidana penjara untuk waktu tertentu dijatuhkan paling lama 15 (lima belas) tahun berturut turut atau paling singkat 1 (satu) Hari, kecuali ditentukan minimum khusus."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-073",

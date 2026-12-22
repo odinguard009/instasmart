@@ -182,23 +182,34 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Manajemen ASN meliputi antara lain…",
+    "question": "Menurut Pasal 27 ayat (1) UU 20/2023, Manajemen ASN meliputi…",
     "options": [
-      "pembangunan jalan",
-      "perencanaan, pengadaan, pengembangan, dan pemberhentian",
-      "perdagangan saham",
-      "pengelolaan tambang dalam ketentuan yang berlaku",
+      "manajemen TNI dan manajemen Polri",
+      "manajemen PNS dan manajemen PPPK",
+      "manajemen BUMN dan manajemen swasta",
+      "manajemen pusat dan manajemen desa",
       "penjualan aset"
     ],
     "answerIndex": 1,
-    "explanation": "Manajemen ASN (perlu dicek).",
+    "explanation": "Dasar: UU 20/2023 Pasal 27 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; seleksi CASN dan SKD/SKB)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang BerAKHLAK dan seleksi CASN (perlu dicek peraturan terbaru)"
+      "reference": "UU 20/2023 Pasal 27 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 27 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-teks-pasal.md",
+          "quote": "Pasal 27 Manajemen ASN meliputi manaJemen PNS dan manajemen PPPK."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g11-008",

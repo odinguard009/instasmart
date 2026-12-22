@@ -796,14 +796,25 @@
       "cerai gugat"
     ],
     "answerIndex": 4,
-    "explanation": "Cerai gugat.",
+    "explanation": "Dasar: UU 7/1989 Pasal 73 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "reference": "UU 7/1989 Pasal 73 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 73 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "Cerai Gugat Pasal 73 (1) Gugatan perceraian diajukan oleh istri atau kuasanya kepada Pengadilan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-030",

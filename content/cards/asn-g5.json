@@ -453,23 +453,34 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Sistem pengembangan karier ASN didasarkan pada…",
+    "question": "Menurut UU 20/2023, Sistem Merit adalah penyelenggaraan sistem Manajemen ASN sesuai dengan…",
     "options": [
-      "kekerabatan",
-      "senioritas semata tanpa kinerja",
-      "undian",
-      "kompetensi dan kinerja",
+      "urutan senioritas semata",
+      "kedekatan dengan pejabat",
+      "kuota daerah asal",
+      "prinsip meritokrasi",
       "kedekatan pimpinan"
     ],
     "answerIndex": 3,
-    "explanation": "Pengembangan karier.",
+    "explanation": "Dasar: UU 20/2023 Pasal 1.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2023 Pasal 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-teks-pasal.md",
+          "quote": "Sistem Merit adalah penyelenggaraan sistem Manajemen ASN sesuai dengan prinsip meritokrasi."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-017",
@@ -477,23 +488,34 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Penilaian kinerja ASN dilakukan melalui…",
+    "question": "Menurut Pasal 40 UU 20/2023, pengelolaan kinerja Pegawai ASN dilaksanakan untuk…",
     "options": [
-      "kabar dari tetangga dan lainnya",
-      "penilaian sepihak",
-      "sistem manajemen kinerja",
-      "rumor",
+      "penentuan giliran cuti tahunan",
+      "pemilihan seragam dinas",
+      "pencapaian tujuan dan sasaran organisasi",
+      "penjadwalan upacara bendera",
       "undian"
     ],
     "answerIndex": 2,
-    "explanation": "Penilaian kinerja.",
+    "explanation": "Dasar: UU 20/2023 Pasal 40.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2023 Pasal 40"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 40",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-teks-pasal.md",
+          "quote": "Pasal 40 Pengelolaan kinerja Pegawai ASN dilaksanakan untuk pencapaian tujuan dan sasaran organisasi"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-018",

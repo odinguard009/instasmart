@@ -289,14 +289,25 @@
       "kepala daerah"
     ],
     "answerIndex": 0,
-    "explanation": "Rekomendasi KY (perlu dicek).",
+    "explanation": "Dasar: UU 18/2011 Pasal 22D ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "reference": "UU 18/2011 Pasal 22D ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 18/2011 Pasal 22D ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-18-2011-komisi-yudisial-teks-pasal.md",
+          "quote": "Pasal 22D (1) Dalam hal dugaan pelanggaran Kode Etik dan/atau Pedoman Perilaku Hakim dinyatakan terbukti sebagaimana dimaksud dalam Pasal 22C huruf a, Komisi Yudisial mengusulkan penjatuhan sanksi terhadap Hakim yang diduga melakukan pelanggaran kepada Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-013",
@@ -529,14 +540,25 @@
       "Dinas Pendidikan"
     ],
     "answerIndex": 1,
-    "explanation": "Mekanisme pengaduan (perlu dicek).",
+    "explanation": "Dasar: UU 18/2011 Pasal 20 ayat (1) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "reference": "UU 18/2011 Pasal 20 ayat (1) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 18/2011 Pasal 20 ayat (1) huruf b",
+      "quotes": [
+        {
+          "sourceFile": "uu-18-2011-komisi-yudisial-teks-pasal.md",
+          "quote": "Komisi Yudisial mempunyai tugas: a. melakukan pemantauan dan pengawasan terhadap perilaku Hakim; b. menerima laporan dari masyarakat berkaitan dengan pelanggaran Kode Etik dan/atau Pedoman Perilaku Hakim;"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-023",

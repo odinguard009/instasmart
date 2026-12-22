@@ -53,3 +53,7 @@
 ## UU 5/1986 jo. UU 9/2004 Pasal 2 huruf b
 
 > Pasal 2 Tidak termasuk dalam pengertian Keputusan Tata Usaha Negara menurut Undang-Undang ini: a. Keputusan Tata Usaha Negara yang merupakan perbuatan hukum perdata; b. Keputusan Tata Usaha Negara yang merupakan pengaturan yang bersifat umum;
+
+## UU 5/1986 Pasal 122
+
+> Terhadap putusan Pengadilan Tata Usaha Negara dapat dimintakan pemeriksaan banding oleh penggugat atau tergugat kepada Pengadilan Tinggi Tata Usaha Negara.

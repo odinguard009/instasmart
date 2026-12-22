@@ -86,3 +86,19 @@
 ## KUHP lama Pasal 53 ayat (1)
 
 > Pasal 53 (1) Mencoba melakukan kejahatan dipidana, jika niat untuk itu telah ternyata dari adanya permulaan pelaksanaan, dan tidak selesainya pelaksanaan itu, bukan semata-mata disebabkan karena kehendaknya sendiri.
+
+## KUHP lama Pasal 30 ayat (2)
+
+> Jika pidana denda tidak dibayar, ia diganti dengan pidana kurungan.
+
+## KUHP lama Pasal 14a ayat (1)
+
+> Pasal 14a (1) Apabila hakim menjatuhkan pidana paling lama satu tahun atau pidana kurungan, tidak termasuk pidana kurungan pengganti maka dalam putusnya hakim dapat memerintahkan pula bahwa pidana tidak usah dijalani, kecuali jika dikemudianhari ada putusan hakim yang menentukan lain
+
+## KUHP lama Pasal 39 ayat (1)
+
+> Pasal 39 (1) Barang-barang kepunyaan terpidana yang diperoleh dari kejahatan atau yang sengaja dipergunakan untuk melakukan kejahatan, dapat dirampas.
+
+## KUHP lama Pasal 15 ayat (1)
+
+> Pasal 15 (1) Jika terpidana telah menjalani dua pertiga dari lamanya pidana penjara yang dijatuhkan kepadanya, sekurang-kurangnya harus sembilan bulan, maka ia dapat dikenakan pelepasan bersyarat.

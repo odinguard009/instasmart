@@ -101,3 +101,11 @@
 ## UU 20/2023 Pasal 34 ayat (2) dan penjelasannya
 
 > Pengisian Jabatan Manajerial dari PPPK hanya diperuntukkan bagi jabatan pimpinan tinggi tertentu dengan prioritas untuk Instansi Pusat tertentu.
+
+## UU 20/2023 Pasal 27 ayat (1)
+
+> Pasal 27 Manajemen ASN meliputi manaJemen PNS dan manajemen PPPK.
+
+## UU 20/2023 Pasal 40
+
+> Pasal 40 Pengelolaan kinerja Pegawai ASN dilaksanakan untuk pencapaian tujuan dan sasaran organisasi

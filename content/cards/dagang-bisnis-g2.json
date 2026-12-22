@@ -403,23 +403,34 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "perseroan",
     "account": "pasal.dagang",
-    "question": "Modal dasar PT adalah…",
+    "question": "Menurut Pasal 31 ayat (1) UU 40/2007, modal dasar Perseroan terdiri atas…",
     "options": [
-      "modal yang disetor saja",
-      "kekayaan pribadi",
-      "jumlah modal yang disebut dalam anggaran dasar",
-      "modal bank sentral",
+      "seluruh utang jangka panjang Perseroan",
+      "seluruh laba yang belum dibagikan",
+      "seluruh nilai nominal saham",
+      "seluruh nilai aset tetap",
       "modal APBN"
     ],
     "answerIndex": 2,
-    "explanation": "Modal dasar.",
+    "explanation": "Dasar: UU 40/2007 Pasal 31 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 31 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 31 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Modal dasar Perseroan terdiri atas seluruh nilai nominal saham."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-014",

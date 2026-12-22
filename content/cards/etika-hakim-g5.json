@@ -616,23 +616,34 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim yang melakukan pelanggaran berat dapat dijatuhi sanksi…",
+    "question": "Manakah yang termasuk sanksi berat bagi hakim menurut UU 18/2011?",
     "options": [
-      "pemberhentian dengan tidak hormat",
-      "bonus",
-      "penghargaan",
-      "tambahan cuti",
+      "pemberhentian tetap tidak dengan hormat",
+      "teguran lisan",
+      "teguran tertulis",
+      "pernyataan tidak puas secara tertulis",
       "kenaikan pangkat dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Sanksi berat (perlu dicek).",
+    "explanation": "Dasar: UU 18/2011 Pasal 22D ayat (2) huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (etika dan perilaku hakim: KEPPH, Komisi Yudisial, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "reference": "UU 18/2011 Pasal 22D ayat (2) huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 18/2011 Pasal 22D ayat (2) huruf c",
+      "quotes": [
+        {
+          "sourceFile": "uu-18-2011-komisi-yudisial-teks-pasal.md",
+          "quote": "c. Sanksi berat terdiri atas: 1) pembebasan dari jabatan struktural; 2) hakim nonpalu lebih dari 6 (enam) bulan sampai dengan 2 (dua) tahun; 3) pemberhentian sementara; 4) pemberhentian tetap dengan hak pensiun; atau 5) pemberhentian tetap tidak dengan hormat"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g5-027",

@@ -654,23 +654,34 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana bersyarat dalam KUHP adalah…",
+    "question": "Pidana bersyarat dalam Pasal 14a KUHP lama berarti hakim memerintahkan bahwa…",
     "options": [
-      "pidana kerja paksa",
-      "penjara sementara",
-      "pidana denda langsung",
-      "pidana dengan syarat masa percobaan",
+      "pidana langsung dijalani di lembaga pemasyarakatan",
+      "terdakwa dibebaskan dari segala tuntutan",
+      "pidana diganti seluruhnya dengan denda",
+      "pidana tidak usah dijalani kecuali ada putusan hakim yang menentukan lain",
       "pidana mati"
     ],
     "answerIndex": 3,
-    "explanation": "Pidana bersyarat dengan masa percobaan.",
+    "explanation": "Dasar: KUHP lama Pasal 14a ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
-      "reference": "KUHP (UU 1/1946 jo. KUHP; KUHP baru UU 1/2023), belum dicek ke naskah"
+      "reference": "KUHP lama Pasal 14a ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP lama Pasal 14a ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-lama-wvs-teks-pasal.md",
+          "quote": "Pasal 14a (1) Apabila hakim menjatuhkan pidana paling lama satu tahun atau pidana kurungan, tidak termasuk pidana kurungan pengganti maka dalam putusnya hakim dapat memerintahkan pula bahwa pidana tidak usah dijalani, kecuali jika dikemudianhari ada putusan hakim yang menentukan lain"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-024",

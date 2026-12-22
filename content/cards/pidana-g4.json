@@ -300,14 +300,25 @@
       "kurungan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 10 KUHP lama (perlu dicek).",
+    "explanation": "Dasar: KUHP lama Pasal 10 huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "KUHP lama Pasal 10 huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP lama Pasal 10 huruf b",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-lama-wvs-teks-pasal.md",
+          "quote": "pidana tambahan 1. pencabutan hak-hak tertentu; 2. perampasan barang-barang tertentu; 3. pengumuman putusan hakim"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-013",
@@ -363,23 +374,34 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana denda dapat diganti dengan pidana kurungan apabila…",
+    "question": "Menurut KUHP lama, pidana denda diganti dengan pidana kurungan apabila…",
     "options": [
       "terpidana pindah kota",
       "terpidana sakit semata",
       "terpidana berprestasi",
       "terpidana ingin cepat bebas tanpa alasan",
-      "terpidana tidak mampu membayar"
+      "pidana denda tidak dibayar"
     ],
     "answerIndex": 4,
-    "explanation": "Pengganti denda (perlu dicek).",
+    "explanation": "Dasar: KUHP lama Pasal 30 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "KUHP lama Pasal 30 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP lama Pasal 30 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-lama-wvs-teks-pasal.md",
+          "quote": "Jika pidana denda tidak dibayar, ia diganti dengan pidana kurungan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-016",
@@ -636,23 +658,34 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Perampasan barang tertentu sebagai pidana tambahan dilakukan terhadap…",
+    "question": "Menurut Pasal 39 ayat (1) KUHP lama, barang yang dapat dirampas adalah barang kepunyaan terpidana yang…",
     "options": [
-      "barang milik negara lain",
-      "barang yang digunakan untuk melakukan tindak pidana",
-      "barang yang tidak terkait dalam ketentuan yang berlaku",
-      "barang milik tetangga",
+      "dibeli sebelum tindak pidana terjadi",
+      "diperoleh dari kejahatan atau sengaja dipergunakan untuk melakukan kejahatan",
+      "dimiliki oleh keluarga terpidana",
+      "dipakai untuk bekerja sehari-hari",
       "barang yang belum dibeli"
     ],
     "answerIndex": 1,
-    "explanation": "Perampasan barang (perlu dicek).",
+    "explanation": "Dasar: KUHP lama Pasal 39 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "KUHP lama Pasal 39 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP lama Pasal 39 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-lama-wvs-teks-pasal.md",
+          "quote": "Pasal 39 (1) Barang-barang kepunyaan terpidana yang diperoleh dari kejahatan atau yang sengaja dipergunakan untuk melakukan kejahatan, dapat dirampas."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-026",

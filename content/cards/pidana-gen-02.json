@@ -444,23 +444,34 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Asas pertanggungjawaban pidana menyatakan bahwa pidana hanya dijatuhkan kepada…",
+    "question": "Menurut Pasal 36 ayat (1) KUHP 2023, setiap orang hanya dapat dimintai pertanggungjawaban atas tindak pidana yang dilakukan…",
     "options": [
-      "orang yang bersalah",
-      "atasan semua",
-      "pihak ketiga",
-      "keluarga",
+      "dengan sengaja atau karena kealpaan",
+      "tanpa sengaja dan tanpa kealpaan",
+      "oleh orang lain tanpa sepengetahuannya",
+      "sebelum ada undang-undang yang mengaturnya",
       "tetangga"
     ],
     "answerIndex": 0,
-    "explanation": "Asas kesalahan: pertanggungjawaban pribadi.",
+    "explanation": "Dasar: UU 1/2023 Pasal 36 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum asas dan konsep hukum pidana)",
-      "reference": "KUHP lama dan baru (UU 1/2023), belum dicek ke naskah"
+      "reference": "UU 1/2023 Pasal 36 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 36 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 36 (1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-063",
@@ -540,23 +551,34 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Perintah jabatan yang sah sebagai alasan penghapus pidana disebut…",
+    "question": "Menurut Pasal 32 KUHP 2023, seseorang tidak dipidana jika perbuatan yang dilarang dilakukan untuk…",
     "options": [
-      "pemaksaan pribadi",
-      "pengecualian umum",
-      "perbuatan tanpa dasar",
+      "memenuhi permintaan atasan di perusahaan swasta",
+      "membalas perbuatan orang lain",
+      "mengejar keuntungan bagi diri sendiri",
       "kelalaian",
-      "menjalankan perintah undang-undang"
+      "melaksanakan perintah jabatan dari Pejabat yang berwenang"
     ],
     "answerIndex": 4,
-    "explanation": "Menjalankan perintah UU sebagai alasan pembenar.",
+    "explanation": "Dasar: UU 1/2023 Pasal 32.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum asas dan konsep hukum pidana)",
-      "reference": "KUHP lama dan baru (UU 1/2023), belum dicek ke naskah"
+      "reference": "UU 1/2023 Pasal 32"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 32",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 32 Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-067",

@@ -221,3 +221,7 @@
 ## UU 40/2007 jo. UU 6/2023 Pasal 1 angka 11
 
 > Pengambilalihan adalah perbuatan hukum yang dilakukan oleh badan hukum atau orang perseorangan untuk mengambil alih saham Perseroan yang mengakibatkan beralihnya pengendalian atas Perseroan tersebut.
+
+## UU 40/2007 Pasal 31 ayat (1)
+
+> Modal dasar Perseroan terdiri atas seluruh nilai nominal saham.

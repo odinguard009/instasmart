@@ -686,23 +686,34 @@
     "topicId": "kebangsaan",
     "subTopicId": "simbol-negara",
     "account": "nusantara.pintar",
-    "question": "Identitas kebangsaan Indonesia diwujudkan antara lain melalui…",
+    "question": "Menurut konsiderans UU 24/2009, bendera, bahasa, lambang negara, dan lagu kebangsaan merupakan sarana pemersatu, identitas, dan…",
     "options": [
-      "bahasa Indonesia dan Sang Merah Putih",
-      "lagu asing",
-      "bendera asing",
-      "bahasa asing",
+      "wujud eksistensi bangsa",
+      "alat promosi dagang",
+      "lambang golongan tertentu",
+      "hiasan upacara semata",
       "lambang asing"
     ],
     "answerIndex": 0,
-    "explanation": "Simbol kebangsaan.",
+    "explanation": "Dasar: UU 24/2009 Konsiderans Menimbang huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
-      "reference": "UUD 1945; UU 24/2009; UU 17/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 24/2009 Konsiderans Menimbang huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2009 Konsiderans Menimbang huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2009-simbol-negara-teks-pasal.md",
+          "quote": "bahwa bendera, bahasa, dan lambang negara, serta lagu kebangsaan Indonesia merupakan sarana pemersatu, identitas, dan wujud eksistensi bangsa"
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g6-030",

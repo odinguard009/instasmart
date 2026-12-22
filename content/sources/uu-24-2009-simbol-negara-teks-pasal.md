@@ -129,3 +129,7 @@
 ## UU 24/2009 Penjelasan Pasal 47 ayat (2)
 
 > Yang dimaksud dengan "sayap garuda berbulu 17, ekor berbulu 8, pangkal ekor berbulu 19, dan leher berbulu 45" adalah lambang tanggal 17 Agustus 1945 yang merupakan waktu pengumandangan proklamasi kemerdekaan Republik Indonesia.
+
+## UU 24/2009 Konsiderans Menimbang huruf a
+
+> bahwa bendera, bahasa, dan lambang negara, serta lagu kebangsaan Indonesia merupakan sarana pemersatu, identitas, dan wujud eksistensi bangsa

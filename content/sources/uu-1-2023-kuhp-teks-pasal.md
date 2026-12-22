@@ -321,3 +321,15 @@
 ## UU 1/2023 Pasal 477
 
 > Pasal 477 (1) Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang melakukan: a. pencurian benda suci keagamaan atau kepercayaan; b. pencurian benda purbakala;
+
+## UU 1/2023 Pasal 24 ayat (1)
+
+> Pasal 24 (1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan.
+
+## UU 1/2023 Pasal 36 ayat (1)
+
+> Pasal 36 (1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan.
+
+## UU 1/2023 Pasal 32
+
+> Pasal 32 Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.

@@ -141,3 +141,11 @@
 ## UU 7/1989 Pasal 84 ayat (4)
 
 > (4) Panitera berkewajiban memberikan akta cerai sebagai surat bukti cerai kepada para pihak selambat-lambatnya 7 (tujuh) hari terhitung setelah putusan yang memperoleh kekuatan hukum tetap tersebut diberitahukan kepada para pihak.
+
+## UU 7/1989 Pasal 65
+
+> Pasal 65 Perceraian hanya dapat dilakukan di depan sidang Pengadilan setelah Pengadilan yang bersangkutan berusaha dan tidak berhasil mendamaikan kedua belah pihak.
+
+## UU 7/1989 Pasal 89 ayat (1)
+
+> Pasal 89 (1) Biaya perkara dalam bidang perkawinan dibebankan kepada penggugat atau pemohon.

@@ -693,23 +693,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "acara-pa",
     "account": "serambi.syariah",
-    "question": "Pengadilan Agama memeriksa perkara perceraian dengan…",
+    "question": "Perceraian hanya dapat dilakukan di depan sidang Pengadilan setelah Pengadilan berusaha dan tidak berhasil…",
     "options": [
-      "paksaan",
-      "gosip",
-      "undian",
-      "upaya damai terlebih dahulu",
-      "langsung putusan dalam ketentuan yang berlaku"
+      "memeriksa harta bersama",
+      "memanggil kepala desa",
+      "menjual objek sengketa",
+      "mendamaikan kedua belah pihak",
+      "mengumumkan di media"
     ],
     "answerIndex": 3,
-    "explanation": "Upaya damai.",
+    "explanation": "Dasar: UU 7/1989 Pasal 65.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "reference": "UU 7/1989 Pasal 65"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 65 (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "Pasal 65 Perceraian hanya dapat dilakukan di depan sidang Pengadilan setelah Pengadilan yang bersangkutan berusaha dan tidak berhasil mendamaikan kedua belah pihak."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-027",
@@ -800,23 +811,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "acara-pa",
     "account": "serambi.syariah",
-    "question": "Itsbat nikah adalah permohonan untuk…",
+    "question": "Bila perkawinan tidak dapat dibuktikan dengan Akta Nikah, menurut KHI dapat diajukan … ke Pengadilan Agama.",
     "options": [
-      "penetapan sahnya pernikahan yang belum dicatat",
-      "meminta mahar",
-      "meminta warisan",
-      "meminta izin pesta dalam ketentuan yang berlaku",
-      "meminta cerai"
+      "itsbat nikah",
+      "cerai talak",
+      "dispensasi nikah",
+      "penetapan wali adhal",
+      "gugatan harta bersama"
     ],
     "answerIndex": 0,
-    "explanation": "Itsbat nikah.",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 7 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 7 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 7 ayat (2) (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "(2) Dalam hal perkawinan tidak dapat dibuktikan den gan Akata Nikah, dapat diajukan itsbat nikahnya ke Pengadilan Agama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-031",
@@ -1267,23 +1289,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "acara-pa",
     "account": "serambi.syariah",
-    "question": "Biaya perkara di Pengadilan Agama dibebankan kepada…",
+    "question": "Menurut UU 7/1989 Pasal 89, biaya perkara dalam bidang perkawinan dibebankan kepada…",
     "options": [
+      "negara sepenuhnya",
+      "penggugat atau pemohon",
+      "tergugat saja",
       "hakim",
-      "pihak yang mengajukan atau sesuai putusan",
-      "saksi",
-      "jaksa",
-      "panitera dalam ketentuan yang berlaku"
+      "saksi"
     ],
     "answerIndex": 1,
-    "explanation": "Biaya PA.",
+    "explanation": "Dasar: UU 7/1989 Pasal 89 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "reference": "UU 7/1989 Pasal 89 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1989 Pasal 89 ayat (1) (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-teks-pasal.md",
+          "quote": "Pasal 89 (1) Biaya perkara dalam bidang perkawinan dibebankan kepada penggugat atau pemohon."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-051",

@@ -121,3 +121,39 @@ Teks dari salinan PDF docs.paralegal.id/INPRES/1991/INPRES-1-1991.pdf (sumber pi
 ## KHI (Inpres 1/1991) Pasal 97
 
 > Pasal 97 Janda atau duda cerai masing-masing berhak seperdua dari harta bersama sepanjang tidak ditentukan lain dalam perjanjian perkawinan.
+
+## KHI (Inpres 1/1991) Pasal 171 huruf g
+
+> g. Hibah adalah pemberian suatu benda secara sukarela dan tanpa imbalan dari seseorang kepada aorang lain yang masih hidup untuk dimiliki.
+
+## KHI (Inpres 1/1991) Pasal 1 huruf i
+
+> i. Khuluk adalah perceraian yang terjadi atas permintaan isteri dengan memberikan tebusan atau iwadl kepada dan atas persetujuan suaminya;
+
+## KHI (Inpres 1/1991) Pasal 24 ayat (2)
+
+> Pasal 24 (1) Saksi dalam perkawinan merupakan rukun pelaksanaan akad nikah. (2) Setiap perkawinan harus disaksikan oleh dua orang saksi
+
+## KHI (Inpres 1/1991) Pasal 120
+
+> Pasal 120 Talak Ba`in Kubraa adalah talak y6ang terjadi untuk ketiga kalinya. Talak jenis ini tidak dapat dirujuk dan tidak dapat dinikahkan kembali
+
+## KHI (Inpres 1/1991) Pasal 163
+
+> (2) Rujuk dapat dilakukan dalam hal-hal : a. putusnya perkawinan karena talak, kecuali talak yang telah jatuh tiga kali talak yang dijatuhkan qobla al dukhul;
+
+## KHI (Inpres 1/1991) Pasal 163 ayat (1)
+
+> Pasal 163 (1) Seorang suami dapat merujuk isterunya yang dalam masaiddah.
+
+## KHI (Inpres 1/1991) Pasal 7 ayat (2)
+
+> (2) Dalam hal perkawinan tidak dapat dibuktikan den gan Akata Nikah, dapat diajukan itsbat nikahnya ke Pengadilan Agama.
+
+## KHI (Inpres 1/1991) Pasal 150
+
+> Pasal 150 Bekas suami berhak melakukan ruju` kepada bekas istrinya yang masih dalam iddah.
+
+## KHI (Inpres 1/1991) Pasal 156 huruf d
+
+> d. semua biaya hadhanah dan nafkah anak menjadi tanggung jawab ayah menurut kemampuannya,sekurang-kurangnya sampai anak tersebu t dewasa dapat mengurus diri sendiri (21 tahun)

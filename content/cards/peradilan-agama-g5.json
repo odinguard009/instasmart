@@ -158,23 +158,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Wasiat seseorang tidak boleh melebihi…",
+    "question": "Menurut KHI, wasiat hanya dibolehkan sebanyak-banyaknya…",
     "options": [
-      "dua pertiga harta",
-      "seluruh harta",
-      "sepertiga harta",
-      "seperempat harta",
-      "setengah harta"
+      "setengah dari harta warisan",
+      "dua pertiga dari harta warisan",
+      "sepertiga dari harta warisan kecuali semua ahli waris menyetujui",
+      "seluruh harta warisan tanpa syarat",
+      "seperdelapan dari harta warisan"
     ],
     "answerIndex": 2,
-    "explanation": "Ketentuan KHI tentang wasiat (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 195 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 195 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 195 ayat (2) (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "(2) Wasiat hanya diperbolehkan sebanyak-banyaknya sepertiga dari harta warisan kecuali apabila semua ahli waris menyetujui."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-007",
@@ -182,23 +193,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Hibah adalah pemberian sukarela suatu benda dari seseorang kepada orang lain…",
+    "question": "Menurut KHI, hibah adalah pemberian suatu benda secara sukarela dan tanpa imbalan kepada orang lain…",
     "options": [
-      "tanpa persetujuan penerima",
-      "dengan imbalan",
-      "saat pemberi masih hidup",
-      "setelah pemberi meninggal",
-      "hanya kepada keluarga"
+      "setelah pemberi meninggal dunia",
+      "dengan syarat harga dibayar tunai",
+      "yang masih hidup untuk dimiliki",
+      "yang harus dikembalikan",
+      "sebagai jaminan utang"
     ],
     "answerIndex": 2,
-    "explanation": "Pengertian hibah dalam KHI (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 171 huruf g.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 171 huruf g"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 171 huruf g (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "g. Hibah adalah pemberian suatu benda secara sukarela dan tanpa imbalan dari seseorang kepada aorang lain yang masih hidup untuk dimiliki."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-008",
@@ -254,23 +276,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Hak asuh anak yang belum mumayyiz (belum berumur 12 tahun) menurut KHI secara umum diberikan kepada…",
+    "question": "Menurut KHI Pasal 105, pemeliharaan anak yang belum mumayyiz atau belum berumur 12 tahun (setelah perceraian) adalah hak…",
     "options": [
       "ibunya",
-      "kakeknya",
-      "wali pengadilan",
-      "ayahnya",
-      "pamannya"
+      "paman dari pihak ayah",
+      "Balai Harta Peninggalan",
+      "saudara laki-laki pewaris",
+      "negara"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 105 KHI (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 105 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 105 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 105 huruf a (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 105 Dalam hal terjadinya perceraian : a. Pemeliharaan anak yang belum mumayyiz atau belum berumur 12 tahun adalah hak ibunya;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-011",
@@ -278,23 +311,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Dalam sengketa waris, anak perempuan tunggal mendapat bagian…",
+    "question": "Menurut KHI, anak perempuan bila hanya seorang ia mendapat…",
     "options": [
-      "setengah harta",
-      "seluruh harta",
-      "seperempat harta",
-      "tidak mendapat bagian",
-      "sepertiga harta"
+      "separoh bagian",
+      "seperempat bagian",
+      "seperenam bagian",
+      "seperdelapan bagian",
+      "dua pertiga bagian"
     ],
     "answerIndex": 0,
-    "explanation": "QS An-Nisa ayat 11 (perlu dicek penerapannya).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 176.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-012",
@@ -302,23 +346,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Bagian suami jika istri meninggal dan ada anak adalah…",
+    "question": "Menurut KHI, duda mendapat bagian … bila pewaris meninggalkan anak.",
     "options": [
-      "seperempat",
-      "sepertiga",
-      "setengah",
-      "seperenam",
-      "seperdelapan"
+      "seperempat bagian",
+      "separuh bagian",
+      "seperenam bagian",
+      "seperdelapan bagian",
+      "dua pertiga bagian"
     ],
     "answerIndex": 0,
-    "explanation": "Bagian suami 1/4 jika ada anak.",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 179.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 179"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 179 (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 179 Duda mendapat separoh bagian, bila pewaris tidak meninggalkan anak, dan bila pewaris meninggalkan anak, maka duda mendapat seperempat bagaian."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-013",
@@ -326,23 +381,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Bagian istri jika suami meninggal dan tidak ada anak adalah…",
+    "question": "Menurut KHI, janda mendapat bagian … bila pewaris tidak meninggalkan anak.",
     "options": [
-      "seperempat",
-      "sepertiga",
-      "seperdelapan",
-      "setengah",
-      "seperenam"
+      "seperempat bagian",
+      "separuh bagian",
+      "seperenam bagian",
+      "dua pertiga bagian",
+      "seluruh bagian"
     ],
     "answerIndex": 0,
-    "explanation": "Bagian istri 1/4 jika tidak ada anak.",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 180.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 180"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 180 (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 180 Janda mendapat seperempat bagian bila pewaris tidak meninggalkan anak, dan bila pewaris meninggalkan anak maka janda mendapat seperdelapan bagian."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-014",
@@ -350,23 +416,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Bagian ibu jika pewaris meninggal dan ada anak adalah…",
+    "question": "Menurut KHI, ibu mendapat bagian … bila ada anak atau dua saudara atau lebih.",
     "options": [
-      "setengah",
-      "seperempat",
-      "seperdelapan",
-      "sepertiga",
-      "seperenam"
+      "separuh bagian",
+      "seperempat bagian",
+      "dua pertiga bagian",
+      "seluruh bagian",
+      "seperenam bagian"
     ],
     "answerIndex": 4,
-    "explanation": "Bagian ibu 1/6 jika ada anak.",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 178 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 178 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 178 ayat (1) (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "(1) Ibu mendapat seperenam bagian bila ada anak ata u dua saudara atau lebih. Bila tidak ada anak atau dua orang saudara atau lebih, maka ia mendapat sepertiga bagian."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-015",
@@ -374,23 +451,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Masa iddah bagi istri yang ditinggal mati suaminya dan tidak dalam keadaan hamil adalah…",
+    "question": "Perkawinan putus karena kematian (walau qobla al dukhul): waktu tunggu istri menurut KHI Pasal 153 ditetapkan…",
     "options": [
-      "tiga bulan",
-      "dua bulan",
-      "empat bulan sepuluh hari",
-      "satu tahun",
-      "tiga kali suci dalam ketentuan yang berlaku"
+      "30 (tiga puluh) hari",
+      "90 (sembilan puluh) hari",
+      "130 (seratus tiga puluh) hari",
+      "1 (satu) tahun",
+      "7 (tujuh) hari"
     ],
     "answerIndex": 2,
-    "explanation": "Ketentuan iddah wafat (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf a (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "a. Apabila perkawinan putus karena kematian, walaupun qobla al dukhul, waktu tunggu ditetapkan 130 (seratus tiga puluh) hari"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-016",
@@ -398,23 +486,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Masa iddah bagi istri yang bercerai hidup dengan suaminya (talak) adalah…",
+    "question": "Bila perkawinan putus karena perceraian, waktu tunggu bagi istri yang masih berdatang bulan menurut KHI ditetapkan…",
     "options": [
-      "empat bulan sepuluh hari",
-      "tiga kali suci",
-      "satu bulan",
-      "enam bulan",
-      "dua minggu"
+      "1 (satu) kali suci",
+      "3 (tiga) kali suci, sekurang-kurangnya 90 hari",
+      "30 (tiga puluh) hari",
+      "1 (satu) tahun",
+      "130 (seratus tiga puluh) hari"
     ],
     "answerIndex": 1,
-    "explanation": "QS Al-Baqarah 228 (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf b (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "b. Apabila perkawinan putus karena perceraian,wakt utunggubagi yang masih haid ditetapkan 3 (tiga) kali suci dengan sukurang-kurangnya 90 (sembilan puluh) hari"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-017",
@@ -422,23 +521,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Rujuk dapat dilakukan dalam masa iddah talak…",
+    "question": "Rujuk dapat dilakukan bila perkawinan putus karena talak, kecuali talak yang telah jatuh tiga kali atau talak yang dijatuhkan…",
     "options": [
-      "li'an",
-      "ba'in kubra",
-      "khulu'",
-      "raj'i",
-      "fasakh"
+      "di depan sidang",
+      "dengan iwadl",
+      "setelah lima tahun",
+      "qobla al dukhul",
+      "melalui surat"
     ],
     "answerIndex": 3,
-    "explanation": "Istilah talak raj'i (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 163.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 163"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 163 (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "(2) Rujuk dapat dilakukan dalam hal-hal : a. putusnya perkawinan karena talak, kecuali talak yang telah jatuh tiga kali talak yang dijatuhkan qobla al dukhul;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-018",
@@ -446,23 +556,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Gugatan cerai yang diajukan oleh istri dengan mengembalikan mahar dikenal sebagai…",
+    "question": "Perceraian atas permintaan istri dengan memberikan tebusan atau iwadl kepada suami dengan persetujuannya disebut…",
     "options": [
-      "fasakh",
-      "li'an",
-      "talak",
+      "rujuk",
+      "talak raj’i",
+      "li’an",
       "khuluk",
-      "ila'"
+      "syiqaq"
     ],
     "answerIndex": 3,
-    "explanation": "Khuluk (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 1 huruf i.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 1 huruf i"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 1 huruf i (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "i. Khuluk adalah perceraian yang terjadi atas permintaan isteri dengan memberikan tebusan atau iwadl kepada dan atas persetujuan suaminya;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-019",
@@ -470,23 +591,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Akad nikah harus dihadiri oleh wali nikah dan…",
+    "question": "Menurut KHI, setiap perkawinan harus disaksikan oleh…",
     "options": [
-      "notaris",
+      "seorang saksi",
       "dua orang saksi",
       "empat orang saksi",
-      "tiga orang saksi",
-      "tanpa saksi"
+      "kepala desa saja",
+      "notaris"
     ],
     "answerIndex": 1,
-    "explanation": "Syarat sah nikah dalam hukum Islam (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 24 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 24 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 24 ayat (2) (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 24 (1) Saksi dalam perkawinan merupakan rukun pelaksanaan akad nikah. (2) Setiap perkawinan harus disaksikan oleh dua orang saksi"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-020",
@@ -1162,23 +1294,34 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Istri yang ditinggal mati suaminya dalam keadaan hamil memiliki masa iddah sampai…",
+    "question": "Bila perkawinan putus dan janda dalam keadaan hamil, waktu tunggu menurut KHI ditetapkan sampai…",
     "options": [
-      "empat bulan sepuluh hari",
+      "40 hari",
       "melahirkan",
-      "dua tahun",
       "tiga kali suci",
-      "enam bulan"
+      "satu tahun",
+      "ia menikah lagi"
     ],
     "answerIndex": 1,
-    "explanation": "QS At-Talaq 4 (perlu dicek).",
+    "explanation": "Dasar: KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "reference": "KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 153 ayat (2) huruf c (teks salinan pihak ketiga, hasil OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "c. Apabila perkawinan putus karena perceraian sedang janda tersebut dalam keadaan hamil, waktu tunggu ditetapkan sampai melahirkan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-048",

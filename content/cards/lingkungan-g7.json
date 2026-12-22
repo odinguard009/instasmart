@@ -243,23 +243,34 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Lembaga swadaya masyarakat bidang lingkungan dapat mengajukan…",
+    "question": "Lembaga swadaya masyarakat bidang lingkungan hidup berhak mengajukan gugatan untuk kepentingan…",
     "options": [
-      "gugatan perwakilan kepentingan lingkungan sesuai syarat",
-      "izin tambang",
-      "izin ekspor",
-      "sertifikat tanah dalam ketentuan yang berlaku",
-      "perizinan pabrik"
+      "pelestarian fungsi lingkungan hidup",
+      "keuntungan pribadi pengurusnya",
+      "penghapusan izin semua industri tanpa syarat",
+      "pemilihan kepala daerah",
+      "sengketa warisan"
     ],
     "answerIndex": 0,
-    "explanation": "LSM lingkungan (perlu dicek).",
+    "explanation": "Dasar: UU 32/2009 Pasal 92 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 PPLH, pengendalian pencemaran, pengelolaan limbah, konservasi)",
-      "reference": "UU 32/2009 tentang PPLH; PP pengelolaan limbah B3 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Pasal 92 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 92 ayat (1) (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "organisasi lingkungan hidup berhak mengajukan gugatan untuk kepentingan pelestarian fungsi lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g7-011",

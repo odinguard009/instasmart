@@ -317,3 +317,27 @@
 ## UU 32/2009 jo. UU 6/2023 Pasal 20 ayat (3)
 
 > (3) Setiap Orang diperbolehkan untuk membuang Limbah ke media Lingkungan Hidup dengan persyaratan: a. memenuhi Baku Mutu Lingkungan Hidup; dan b. mendapat persetujuan dari
+
+## UU 32/2009 Pasal 1 angka 8
+
+> 8. Daya tampung lingkungan hidup adalah kemampuan lingkungan hidup untuk menyerap zat, energi, dan/atau komponen lain yang masuk atau dimasukkan ke dalamnya.
+
+## UU 32/2009 Pasal 65 ayat (1)
+
+> Pasal 65 (1) Setiap orang berhak atas lingkungan hidup yang baik dan sehat sebagai bagian dari hak asasi manusia.
+
+## UU 32/2009 Penjelasan Pasal 2 huruf a
+
+> asas tanggung jawab negara" adalah: a. negara menjamin pemanfaatan sumber daya alam akan memberikan manfaat yang sebesar-besarnya bagi kesejahteraan dan mutu hidup rakyat, baik generasi masa kini maupun generasi masa depan. b. negara menjamin hak warga negara atas lingkungan hidup yang baik dan sehat.
+
+## UU 32/2009 Penjelasan Pasal 2 huruf j
+
+> asas pencemar membayar" adalah bahwa setiap penanggung jawab yang usaha dan/atau kegiatannya menimbulkan pencemaran dan/atau kerusakan lingkungan hidup wajib menanggung biaya pemulihan lingkungan.
+
+## UU 32/2009 Penjelasan Pasal 2 huruf b
+
+> asas kelestarian dan keberlanjutan" adalah bahwa setiap orang memikul kewajiban dan tanggung jawab terhadap generasi mendatang dan terhadap sesamanya dalam satu generasi dengan melakukan upaya pelestarian daya dukung ekosistem dan memperbaiki kualitas lingkungan hidup.
+
+## UU 32/2009 Penjelasan Pasal 2 huruf k
+
+> asas partisipatif" adalah bahwa setiap anggota masyarakat didorong untuk berperan aktif dalam proses pengambilan keputusan dan pelaksanaan perlindungan dan pengelolaan lingkungan hidup, baik secara langsung maupun tidak langsung.

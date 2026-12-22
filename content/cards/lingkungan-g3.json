@@ -29,23 +29,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas tanggung jawab negara dalam UU 32/2009 berarti…",
+    "question": "Menurut Penjelasan Pasal 2, asas tanggung jawab negara antara lain berarti negara menjamin…",
     "options": [
-      "negara membebaskan semua pelaku sesuai ketentuan",
-      "negara tidak bertanggung jawab",
-      "negara hanya mengawasi swasta",
-      "negara wajib menjamin pemanfaatan lingkungan untuk generasi kini dan mendatang",
-      "negara menjual lingkungan"
+      "keuntungan tetap bagi setiap pelaku usaha",
+      "bebasnya pembuangan limbah",
+      "kepemilikan hutan oleh perusahaan",
+      "hak warga negara atas lingkungan hidup yang baik dan sehat",
+      "penghapusan semua pungutan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 2 huruf a UU 32/2009.",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf a (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas tanggung jawab negara\" adalah: a. negara menjamin pemanfaatan sumber daya alam akan memberikan manfaat yang sebesar-besarnya bagi kesejahteraan dan mutu hidup rakyat, baik generasi masa kini maupun generasi masa depan. b. negara menjamin hak warga negara atas lingkungan hidup yang baik dan sehat."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-003",
@@ -53,23 +64,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas kehati-hatian dalam pengelolaan lingkungan berarti…",
+    "question": "Asas kehati-hatian: ketidakpastian dampak suatu usaha karena keterbatasan ilmu pengetahuan dan teknologi…",
     "options": [
-      "kegiatan bebas tanpa pengawasan",
-      "ketiadaan kepastian ilmiah tidak boleh menjadi alasan menunda tindakan pencegahan",
-      "izin diberikan cepat tanpa data",
-      "tidak perlu kajian dampak",
-      "kegiatan dilakukan tanpa pemeriksaan menurut ketentuan lain"
+      "menjadi alasan menunda semua tindakan",
+      "bukan alasan untuk menunda langkah meminimalisasi atau menghindari pencemaran",
+      "menghapus tanggung jawab pelaku usaha",
+      "membuat izin berlaku otomatis",
+      "hanya dibahas setelah kerusakan terbukti"
     ],
     "answerIndex": 1,
-    "explanation": "Asas kehati-hatian (Pasal 2).",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf f.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf f"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf f (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas kehati-hatian\" adalah bahwa ketidakpastian mengenai dampak suatu usaha dan/atau kegiatan karena keterbatasan penguasaan ilmu pengetahuan dan teknologi bukan merupakan alasan untuk menunda langkah-langkah meminimalisasi atau menghindari ancaman terhadap pencemaran dan/atau kerusakan lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-004",
@@ -77,23 +99,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas keadilan dalam pengelolaan lingkungan berarti…",
+    "question": "Asas keadilan: perlindungan lingkungan harus mencerminkan keadilan secara proporsional bagi setiap warga negara, baik…",
     "options": [
-      "keuntungan untuk satu kelompok",
-      "tidak perlu memperhatikan warga",
-      "hak lingkungan dimiliki pejabat",
-      "hanya perusahaan besar boleh memakai atau sejenisnya",
-      "pemanfaatan lingkungan dilakukan secara adil antar-generasi dan antar-kelompok"
+      "hanya bagi pemegang izin usaha",
+      "hanya bagi penduduk kota",
+      "menurut besarnya pajak yang dibayar",
+      "hanya bagi satu generasi",
+      "lintas daerah, lintas generasi, maupun lintas gender"
     ],
     "answerIndex": 4,
-    "explanation": "Asas keadilan (Pasal 2 huruf c-d).",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf g.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf g"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf g (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas keadilan\" adalah bahwa perlindungan dan pengelolaan lingkungan hidup harus mencerminkan keadilan secara proporsional bagi setiap warga negara, baik lintas daerah, lintas generasi, maupun lintas gender."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-005",
@@ -101,23 +134,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas partisipasi dalam pengelolaan lingkungan berarti…",
+    "question": "Asas partisipatif berarti setiap anggota masyarakat didorong untuk…",
     "options": [
-      "warga dilarang berpendapat dan lainnya",
-      "masyarakat berhak ikut serta dalam pengelolaan lingkungan",
-      "hanya pejabat yang berhak",
-      "warga harus diam saja",
-      "keputusan dibuat sepihak"
+      "menyerahkan semua keputusan kepada pelaku usaha",
+      "berperan aktif dalam pengambilan keputusan dan pelaksanaan perlindungan lingkungan",
+      "tidak ikut campur",
+      "hanya membayar pajak",
+      "menunggu perintah pengadilan"
     ],
     "answerIndex": 1,
-    "explanation": "Asas partisipasi (Pasal 2).",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf k.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf k"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf k (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas partisipatif\" adalah bahwa setiap anggota masyarakat didorong untuk berperan aktif dalam proses pengambilan keputusan dan pelaksanaan perlindungan dan pengelolaan lingkungan hidup, baik secara langsung maupun tidak langsung."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-006",
@@ -149,23 +193,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas pencemar membayar (polluter pays) berarti…",
+    "question": "Asas pencemar membayar berarti penanggung jawab usaha yang menimbulkan pencemaran wajib…",
     "options": [
-      "pencemar bebas membayar",
-      "pencemar wajib menanggung biaya pemulihan lingkungan",
-      "warga membayar pencemaran",
-      "tidak ada biaya",
-      "negara menanggung semua biaya menurut ketentuan lain"
+      "membayar iuran keanggotaan asosiasi",
+      "menanggung biaya pemulihan lingkungan",
+      "menyumbang dana kampanye",
+      "menerima subsidi dari negara",
+      "memindahkan usaha ke provinsi lain"
     ],
     "answerIndex": 1,
-    "explanation": "Polluter pays principle.",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf j.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf j"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf j (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas pencemar membayar\" adalah bahwa setiap penanggung jawab yang usaha dan/atau kegiatannya menimbulkan pencemaran dan/atau kerusakan lingkungan hidup wajib menanggung biaya pemulihan lingkungan."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-008",

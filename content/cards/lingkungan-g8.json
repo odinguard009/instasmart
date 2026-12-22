@@ -5,23 +5,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas tanggung jawab negara dalam UU PPLH berarti…",
+    "question": "Menurut Penjelasan Pasal 2, asas tanggung jawab negara antara lain berarti negara menjamin…",
     "options": [
-      "lingkungan hanya urusan pengusaha",
-      "negara wajib menjamin hak warga atas lingkungan hidup yang baik dan sehat",
-      "negara tidak bertanggung jawab atas lingkungan dalam ketentuan yang berlaku",
-      "lingkungan hanya urusan sekolah",
-      "tanggung jawab lingkungan hanya milik desa"
+      "keuntungan tetap bagi setiap pelaku usaha",
+      "hak warga negara atas lingkungan hidup yang baik dan sehat",
+      "bebasnya pembuangan limbah",
+      "kepemilikan hutan oleh perusahaan",
+      "penghapusan semua pungutan"
     ],
     "answerIndex": 1,
-    "explanation": "Asas tanggung jawab negara (perlu dicek Pasal 2 UU 32/2009).",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; UU 18/2013 tentang P3H)",
-      "reference": "UU 32/2009 tentang PPLH; UU 18/2013 tentang P3H; UU 6/2023 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf a (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas tanggung jawab negara\" adalah: a. negara menjamin pemanfaatan sumber daya alam akan memberikan manfaat yang sebesar-besarnya bagi kesejahteraan dan mutu hidup rakyat, baik generasi masa kini maupun generasi masa depan. b. negara menjamin hak warga negara atas lingkungan hidup yang baik dan sehat."
+        }
+      ]
+    }
   },
   {
     "id": "ling-g8-002",
@@ -29,23 +40,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas kehati-hatian dalam pengelolaan lingkungan berarti…",
+    "question": "Asas kehati-hatian: ketidakpastian dampak suatu usaha karena keterbatasan ilmu pengetahuan dan teknologi…",
     "options": [
-      "pengelolaan lingkungan tidak perlu dipantau",
-      "keputusan diambil tanpa informasi",
-      "tidak perlu mencegah kerusakan",
-      "kerusakan boleh dibiarkan selama belum pasti dalam ketentuan yang berlaku",
-      "ketidakpastian ilmiah tidak boleh dijadikan alasan menunda langkah pencegahan kerusakan"
+      "menjadi alasan menunda semua tindakan",
+      "menghapus tanggung jawab pelaku usaha",
+      "membuat izin berlaku otomatis",
+      "hanya dibahas setelah kerusakan terbukti",
+      "bukan alasan untuk menunda langkah meminimalisasi atau menghindari pencemaran"
     ],
     "answerIndex": 4,
-    "explanation": "Asas kehati-hatian (perlu dicek).",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf f.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; UU 18/2013 tentang P3H)",
-      "reference": "UU 32/2009 tentang PPLH; UU 18/2013 tentang P3H; UU 6/2023 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf f"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf f (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas kehati-hatian\" adalah bahwa ketidakpastian mengenai dampak suatu usaha dan/atau kegiatan karena keterbatasan penguasaan ilmu pengetahuan dan teknologi bukan merupakan alasan untuk menunda langkah-langkah meminimalisasi atau menghindari ancaman terhadap pencemaran dan/atau kerusakan lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "ling-g8-003",
@@ -88,23 +110,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas keadilan antargenerasi dalam pengelolaan lingkungan berarti…",
+    "question": "Kewajiban setiap orang terhadap generasi mendatang menurut asas kelestarian dan keberlanjutan dilakukan dengan…",
     "options": [
-      "sumber daya boleh habis hari ini",
-      "generasi mendatang tidak perlu diperhitungkan dalam ketentuan yang berlaku",
-      "lingkungan hanya untuk satu generasi",
-      "pemanfaatan lingkungan harus memperhatikan kebutuhan generasi mendatang",
-      "generasi sekarang berhak merusak semata"
+      "menghabiskan sumber daya sekarang",
+      "menunda semua konservasi",
+      "menyerahkan seluruhnya kepada swasta",
+      "upaya pelestarian daya dukung ekosistem dan memperbaiki kualitas lingkungan",
+      "mengabaikan dampak jangka panjang"
     ],
     "answerIndex": 3,
-    "explanation": "Asas keadilan antargenerasi (perlu dicek).",
+    "explanation": "Dasar: UU 32/2009 Penjelasan Pasal 2 huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; UU 18/2013 tentang P3H)",
-      "reference": "UU 32/2009 tentang PPLH; UU 18/2013 tentang P3H; UU 6/2023 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf b (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "asas kelestarian dan keberlanjutan\" adalah bahwa setiap orang memikul kewajiban dan tanggung jawab terhadap generasi mendatang dan terhadap sesamanya dalam satu generasi dengan melakukan upaya pelestarian daya dukung ekosistem dan memperbaiki kualitas lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "ling-g8-005",
@@ -322,23 +355,34 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Hak setiap orang atas lingkungan hidup yang baik dan sehat dijamin oleh…",
+    "question": "Menurut UU 32/2009 Pasal 65 ayat (1), lingkungan hidup yang baik dan sehat merupakan hak setiap orang sebagai bagian dari…",
     "options": [
-      "UUD NRI 1945 Pasal 28H ayat (1)",
-      "UU Perbankan semata",
-      "UU Pemilu semata",
-      "UU Kepailitan semata dalam ketentuan yang berlaku",
-      "UU Pajak semata"
+      "hak asasi manusia",
+      "hak milik perusahaan",
+      "hak prerogatif menteri",
+      "hak angket DPR",
+      "hak pengelolaan lahan"
     ],
     "answerIndex": 0,
-    "explanation": "Hak lingkungan (perlu dicek).",
+    "explanation": "Dasar: UU 32/2009 Pasal 65 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; UU 18/2013 tentang P3H)",
-      "reference": "UU 32/2009 tentang PPLH; UU 18/2013 tentang P3H; UU 6/2023 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Pasal 65 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 65 ayat (1) (teks Wikisumber/BPK hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "Pasal 65 (1) Setiap orang berhak atas lingkungan hidup yang baik dan sehat sebagai bagian dari hak asasi manusia."
+        }
+      ]
+    }
   },
   {
     "id": "ling-g8-012",

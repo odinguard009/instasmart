@@ -258,7 +258,7 @@
     "options": [
       "hibah tetangga",
       "sewa warisan",
-      "wasiat wajibah sesuai KHI",
+      "wasiat wajibah",
       "titipan RT",
       "undian keluarga dalam ketentuan yang berlaku"
     ],
@@ -268,9 +268,20 @@
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
       "reference": "KHI (Inpres 1/1991) Pasal 209"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 209 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 209 (1) Harta peninggalan anak angkat dibagi berdasarkan Pasal 176 sampai dengan Pasal 193 tersebut di atas, sedangkan terhadap orang tua angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta wasiat anak angkatnya. (2) Terhadap anak angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta warisan orang tua angkatnya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-011",
@@ -400,7 +411,7 @@
     "account": "nikah.waris.notes",
     "question": "Ahli waris laki-laki dalam hukum Islam umumnya mendapat bagian…",
     "options": [
-      "dua kali bagian perempuan (dalam kondisi tertentu)",
+      "dua berbanding satu dengan bagian anak perempuan",
       "tiga kali perempuan",
       "setengah dari perempuan dalam ketentuan yang berlaku",
       "tidak mendapat apa pun",
@@ -412,9 +423,20 @@
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
       "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-017",

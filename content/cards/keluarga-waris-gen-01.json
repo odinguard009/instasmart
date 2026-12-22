@@ -1744,7 +1744,7 @@
     "account": "nikah.waris.notes",
     "question": "Pembagian waris menurut hukum Islam dilakukan setelah…",
     "options": [
-      "pelunasan utang dan wasiat",
+      "ahli waris menyelesaikan hutang dan wasiat pewaris",
       "pembayaran pajak saja",
       "penjualan rumah",
       "pindah kota"
@@ -1755,9 +1755,20 @@
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
       "reference": "KHI (Inpres 1/1991) Pasal 175"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 175 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 175 (1) Kewajiban ahli waris terhadap pewaris adalah: a. mengurus dan menyelesaikan sampai pemakaman jenazah selesai; b. menyelesaikan baik hutang-hutang berupa pengobatan, perawatan, termasuk kewajiban pewaris maupun penagih piutang; c. menyelesaikan wasiat pewaris; d. membagi harta warisan di antara wahli waris yang berhak. (2) Tanggung jawab ahli waris terhadap hutang atau kewajiban pewaris hanya terbatas pada jumlah atau nilai harta peninggalannya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-067",
@@ -1767,7 +1778,7 @@
     "account": "nikah.waris.notes",
     "question": "Perkawinan yang dibatalkan membuat anak…",
     "options": [
-      "tetap berhak atas hubungan dengan orang tuanya",
+      "tidak terputus hubungan hukumnya dengan orang tuanya",
       "kehilangan semua hak",
       "menjadi anak negara",
       "tidak diakui"
@@ -1778,9 +1789,20 @@
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
       "reference": "KHI (Inpres 1/1991) Pasal 76"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 76 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 76 Batalnya suatu perkawinan tidak akan memutuskan hubungan hukum antara anak dengan orang tuanya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-068",

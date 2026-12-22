@@ -449,7 +449,7 @@
     "question": "Menurut hukum waris Islam, anak laki-laki dibandingkan anak perempuan mendapat bagian…",
     "options": [
       "tiga kali lipat",
-      "dua kali lipat",
+      "dua berbanding satu",
       "sama",
       "setengah",
       "tidak mendapat bagian"
@@ -460,9 +460,20 @@
       "title": "Latihan buatan sendiri (hukum keluarga dan waris: UU 1/1974, KUH Perdata Buku II, KHI)",
       "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g5-019",

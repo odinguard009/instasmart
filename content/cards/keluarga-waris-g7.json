@@ -217,7 +217,7 @@
     "account": "nikah.waris.notes",
     "question": "Hak asuh anak yang belum mumayyiz dalam KHI umumnya diberikan kepada…",
     "options": [
-      "ibu",
+      "ibunya",
       "paman semata",
       "ayah semata",
       "kakek semata",
@@ -229,9 +229,20 @@
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KUHPerdata Buku II tentang waris; KHI tentang kewarisan Islam)",
       "reference": "KHI (Inpres 1/1991) Pasal 105"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 105 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 105 Dalam hal terjadinya perceraian : a. Pemeliharaan anak yang belum mumayyiz atau belum berumur 12 tahun adalah hak ibunya; b. Pemeliharaan anak yang sudah mumayyiz diserahkan kepada anak untuk memilih diantara ayah atau ibunya sebagai pemegang hak pemeliharaanya; c. biaya pemeliharaanditanggung olehayahnya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-g7-008",
@@ -432,7 +443,7 @@
     "question": "Dalam hukum waris Islam, ahli waris laki-laki umumnya menerima…",
     "options": [
       "bagian yang sama semata",
-      "dua kali bagian ahli waris perempuan dengan derajat sama",
+      "dua berbanding satu dengan ahli waris perempuan sederajat",
       "bagian lebih kecil semata",
       "bagian dari undian semata",
       "bagian dari kepala desa semata dalam ketentuan yang berlaku"
@@ -443,9 +454,20 @@
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KUHPerdata Buku II tentang waris; KHI tentang kewarisan Islam)",
       "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "kw-g7-016",
@@ -540,7 +562,7 @@
     "options": [
       "harta dijual semata",
       "harta dibiarkan semata",
-      "utang dan wasiat diselesaikan",
+      "ahli waris menyelesaikan hutang dan wasiat pewaris",
       "harta dihibahkan semata",
       "harta dibagi sebelum utang semata"
     ],
@@ -550,9 +572,20 @@
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KUHPerdata Buku II tentang waris; KHI tentang kewarisan Islam)",
       "reference": "KHI (Inpres 1/1991) Pasal 175"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 175 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 175 (1) Kewajiban ahli waris terhadap pewaris adalah: a. mengurus dan menyelesaikan sampai pemakaman jenazah selesai; b. menyelesaikan baik hutang-hutang berupa pengobatan, perawatan, termasuk kewajiban pewaris maupun penagih piutang; c. menyelesaikan wasiat pewaris; d. membagi harta warisan di antara wahli waris yang berhak. (2) Tanggung jawab ahli waris terhadap hutang atau kewajiban pewaris hanya terbatas pada jumlah atau nilai harta peninggalannya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-g7-020",

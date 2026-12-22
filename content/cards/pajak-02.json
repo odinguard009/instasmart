@@ -551,11 +551,22 @@
     "explanation": "PPh Pasal 21 adalah pemotongan atas penghasilan pegawai.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
-      "reference": "UU 7/1983 Pasal 21 ayat (1)"
+      "reference": "UU 7/1983 Pasal 21"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/1983 Pasal 21",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1983-pasal-telaah.md",
+          "quote": "Pasal 21) (1) Pemotongan pajak atas penghasilan sehubungan dengan pekerjaan, jasa, atau kegiatan dengan nama dan dalam bentuk apa pun yang diterima atau diperoleh Wajib Pajak orang pribadi dalam negeri wajib dilakukan oleh: a. pemberi kerja yang membayar gaji, upah, honorarium, tunjangan, dan pembayaran lain sebagai imbalan sehubungan dengan pekerjaan yang dilakukan oleh pegawai atau bukan pegawai; b. bendahara pemerintah yang membayar gaji, upah, honorarium, tunjangan, dan pembayaran lain sehubungan dengan pekerjaan, jasa, atau kegiatan; c. dana pensiun atau badan lain yang membayarkan uang pensiun dan pembayaran lain dengan nama apa pun dalam rangka pensiun; d."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen-020",

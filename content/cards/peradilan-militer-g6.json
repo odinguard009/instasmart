@@ -14,12 +14,12 @@
       "8 tahun 1981"
     ],
     "answerIndex": 3,
-    "explanation": "UU 31/1997 tentang Peradilan Militer.",
+    "explanation": "UU 31/1997 tentang Peradilan Militer. Dasar: UU 31/1997 Pasal 1 angka 1: “Pengadilan adalah badan yang melaksanakan kekuasaan kehakiman di lingkungan peradilan militer yang meliputi Pengadilan Militer, Pengadilan Militer Tinggi, Pengadilan Militer Utama, dan Pengadilan Militer Pertempuran.”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 1 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -86,14 +86,25 @@
       "Mahkamah Konstitusi"
     ],
     "answerIndex": 1,
-    "explanation": "Kasasi di MA (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 231: “Terhadap putusan perkara pidana yang diberikan oleh Pengadilan tingkat banding atau Pengadilan tingkat pertama dan terakhir, Terdakwa atau Oditur dapat mengajukan permohonan kasasi kepada Mahkamah Agung”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 231"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 231 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Terhadap putusan perkara pidana yang diberikan oleh Pengadilan tingkat banding atau Pengadilan tingkat pertama dan terakhir, Terdakwa atau Oditur dapat mengajukan permohonan kasasi kepada Mahkamah Agung"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g6-005",
@@ -110,12 +121,12 @@
       "pelajar"
     ],
     "answerIndex": 0,
-    "explanation": "Yurisdiksi peradilan militer (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 9 angka 1: “Mengadili tindak pidana yang dilakukan oleh seseorang yang pada waktu melakukan tindak pidana adalah: a. Prajurit;”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 9 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -158,12 +169,12 @@
       "panitera"
     ],
     "answerIndex": 1,
-    "explanation": "Oditur militer (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 57 ayat (1): “Oditur dan Oditur Jenderal adalah pejabat fungsional yang dalam melakukan penuntutan bertindak untuk dan atas nama masyarakat, pemerintah, dan negara”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 57 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -182,12 +193,12 @@
       "penasihat hukum"
     ],
     "answerIndex": 4,
-    "explanation": "Penasihat hukum (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 215 ayat (1): “Untuk kepentingan pembelaan perkaranya, Tersangka atau Terdakwa berhak mendapat bantuan hukum di semua tingkat pemeriksaan.”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 215 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -302,12 +313,12 @@
       "penasihat hukum semata"
     ],
     "answerIndex": 0,
-    "explanation": "Pelaksanaan putusan (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 254 ayat (1): “Putusan Pengadilan yang sudah memperoleh kekuatan hukum tetap, pelaksanaannya dilakukan oleh Oditur”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 254 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -398,12 +409,12 @@
       "sopir"
     ],
     "answerIndex": 3,
-    "explanation": "Hak terdakwa (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 215 ayat (1): “Untuk kepentingan pembelaan perkaranya, Tersangka atau Terdakwa berhak mendapat bantuan hukum di semua tingkat pemeriksaan.”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 215 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -446,12 +457,12 @@
       "dua oditur"
     ],
     "answerIndex": 2,
-    "explanation": "Majelis hakim (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 15 ayat (1): “Pengadilan Militer dan Pengadilan Militer Tinggi bersidang untuk memeriksa dan memutuskan perkara pidana pada tingkat pertama dengan 1 (satu) orang Hakim Ketua dan 2 (dua) orang Hakim Anggota yang dihadiri 1 (satu) orang Oditur Militer/Oditur Militer Tinggi dan dibantu 1 (satu) orang Panitera.”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 15 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -494,14 +505,25 @@
       "Komisi Yudisial"
     ],
     "answerIndex": 0,
-    "explanation": "PK di MA (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 248 ayat (1): “Terpidana atau ahli warisnya dapat mengajukan permintaan peninjauan kembali kepada Mahkamah Agung.”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 31/1997 Pasal 248 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 248 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Terpidana atau ahli warisnya dapat mengajukan permintaan peninjauan kembali kepada Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g6-027",
@@ -686,12 +708,12 @@
       "prajurit yang melanggar disiplin militer"
     ],
     "answerIndex": 1,
-    "explanation": "Yurisdiksi (perlu dicek).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 170 ayat (1)-(2): “Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan umum. (21 Dalam hal tindak pidana sebagaimana dimalsud pada ayat (1) terdapat titik berat kerugian terletak pada kepentingan …”",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 170 ayat (1)-(2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   }

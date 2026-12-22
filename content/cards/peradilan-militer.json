@@ -83,14 +83,25 @@
       "Pengadilan adat"
     ],
     "answerIndex": 1,
-    "explanation": "Asas koneksitas: peradilan umum, kecuali menurut keputusan yang berwenang titik berat kerugian terletak pada kepentingan militer sehingga diadili peradilan militer. Pengaturan hukum acaranya ada di KUHAP; periksa ketentuan KUHAP baru (UU 20/2025).",
+    "explanation": "Asas koneksitas: peradilan umum, kecuali menurut keputusan yang berwenang titik berat kerugian terletak pada kepentingan militer sehingga diadili peradilan militer. Pengaturan hukum acaranya ada di KUHAP; periksa ketentuan KUHAP baru (UU 20/2025). Dasar: UU 20/2025 (KUHAP) Pasal 170 ayat (1)-(2): “Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan …”",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman; KUHAP",
-      "reference": "UU 48/2009 Pasal 16 dan ketentuan koneksitas dalam KUHAP"
+      "reference": "UU 20/2025 (KUHAP) Pasal 170 ayat (1)-(2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 170 ayat (1)-(2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan umum. (21 Dalam hal tindak pidana sebagaimana dimalsud pada ayat (1) terdapat titik berat kerugian terletak pada kepentingan militer, perkara tersebut harus diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan militer. (3)"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-ankum-bukan-ankot",

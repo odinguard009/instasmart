@@ -14,3 +14,7 @@
 
 > Pasal 8 (1) Setiap orang yang disangka, ditangkap, ditahan, dituntut, atau dihadapkan di depan pengadilan wajib dianggap tidak bersalah sebelum ada putusan pengadilan yang menyatakan kesalahannya dan telah memperoleh kekuatan hukum tetap.
 
+
+## Pasal 21 ayat (1)
+
+> Organisasi, administrasi, dan finansial Mahkamah Agung dan badan peradilan yang berada di bawahnya berada di bawah kekuasaan Mahkamah Agung.

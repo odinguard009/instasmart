@@ -482,3 +482,15 @@
 
 > Dalam hal Penangkapan dilakukan terhadap seorang Hakim, Penangkapan harus berdasarkan izin Ketua Mahkamah Agung.
 
+
+## Pasal 170 ayat (1)-(2)
+
+> Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan umum. (21 Dalam hal tindak pidana sebagaimana dimalsud pada ayat (1) terdapat titik berat kerugian terletak pada kepentingan militer, perkara tersebut harus diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan militer. (3)
+
+## Pasal 170 ayat (3)
+
+> Penyidikan perkara pidana sebagaimana dimaksud pada ayat (1) dilakukan bersama-sama Penyidik dan polisi militer Tentara Nasional Indonesia di bawah koordinasi Penuntut Umum dan oditur militer.
+
+## Pasal 172 ayat (2)
+
+> dalam lingkungan peradilan umum yang Mengadili tindak pidana sebagaimana dimaksud dalam Pasal L7O ayat (1), majelis Hakim terdiri atas Hakim ketua dari lingkungan peradilan umum dan Hakim anggota masing-masing ditetapkan dari peradilan umum dan peradilan militer secara berimbang.

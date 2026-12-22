@@ -22,3 +22,7 @@
 
 > **) BAB XIII PENDIDIKAN DAN KEBUDAYAAN****) Pasal 31 (1) Setiap warga negara berhak mendapat pendidikan.
 
+
+## Pasal 24 ayat (2)
+
+> Kekuasaan kehakiman dilakukan oleh sebuah Mahkamah Agung dan badan peradilan yang berada di bawahnya dalam lingkungan peradilan umum, lingkungan peradilan agama, lingkungan peradilan militer, lingkungan peradilan tata usaha negara, dan oleh sebuah Mahkamah Konstitusi

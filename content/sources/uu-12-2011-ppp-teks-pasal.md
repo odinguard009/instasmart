@@ -185,3 +185,19 @@
 ## UU 15/2019 perubahan Pasal 20 ayat (1)
 
 > (1) Penyusunan Prolegnas dilaksanakan oleh DPR, DPD, dan Pemerintah. (2) Pr
+
+## UU 12/2011 Pasal 82
+
+> Pasal 82 Peraturan Perundang-undangan yang diundangkan dalam Lembaran Negara Republik Indonesia, meliputi: a. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; b. Peraturan Pemerintah; c. Peraturan Presiden; dan d. Peraturan Perundang-undangan lain
+
+## UU 12/2011 Penjelasan Pasal 5 huruf b
+
+> Peraturan Perundang-undangan tersebut da pat dibatalkan atau batal demi hukum apabila dibuat ole h lembaga negara atau pejabat yang tidak berwenang.
+
+## UU 12/2011 Penjelasan Pasal 5 huruf d
+
+> Huruf d Yang dimaksud dengan “asas dapat dilaksanakan” adal ah bahwa setiap Pembentukan Peraturan Perundang-undang an harus memperhitungkan efektivitas Peraturan Perunda ng- undangan tersebut di dalam masyarakat, baik secara filosofis, sosiologis, maupun yuridis.
+
+## UU 12/2011 Pasal 18
+
+> Pasal 18 Dalam penyusunan Prolegnas sebagaimana dimaksud dalam Pasal 16, penyusunan daftar Rancangan Undang- Undang didasarkan atas: a. perintah Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. perintah Ketetapan Majelis Permusyawaratan Rakyat; c. perintah . . . - 11 - - 11 - c. perintah Undang-Undang lainnya; d. sistem perencanaan pembangunan nasional; e. rencana pembangunan jangka panjang nasional; f. rencana pembangunan jangka menengah; g. rencana kerja pemerintah dan rencana strategis DPR; dan h. aspirasi dan kebutuhan hukum masyarakat.

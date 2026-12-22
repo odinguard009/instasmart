@@ -17,6 +17,7 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 | UU 8/1999, UU 5/1999, UU 20/2023, UU 39/1999, UU 7/2017 | Tidak ditemukan pengganti yang sudah disahkan | Pencarian web 22 Desember 2026 saja; bukan pemeriksaan naskah |
 | UU 23/2002 Pasal 81 (1), 82; UU 15/2003 Pasal 6, 7; UU 20/2003 Pasal 69; UU 21/2007 Pasal 2; UU 40/2008 Pasal 15, 17; UU 44/2008 Pasal 29; UU 24/2009 Pasal 66-71; UU 8/2010 Pasal 2 (1), 3, 4, 5; UU 6/2011 Pasal 120 (1), 126 huruf e; UU 7/2011 Pasal 36; UU 18/2012 Pasal 136; UU 9/2013 Pasal 4; UU 13/2006 Pasal 37-39, 41 | Dicabut (diatur KUHP) | UU 1/2026 Pasal 622; sapuan 22 Desember 2026 atas semua kartu tak bertanda (dengan atau tanpa catatan) berbasis pencocokan teks nomor UU dan pasal; kartu yang tidak menyebut nomornya bisa terlewat |
 | UU 28/2014 Pasal 23 (5), 87 (1), 113 (2) | Inkonstitusional bersyarat | MK 28/PUU-XXIII/2025, 17 Desember 2025 (sebatas berita dan ringkasan) |
+| Ancaman pidana di UU di luar KUHP | UU 1/2026 Pasal I dan II: minimum khusus dihapus (kecuali HAM berat, terorisme, korupsi, TPPU); penjara dan denda kumulatif menjadi kumulatif alternatif; nilai denda diubah ke kategori (ada pengecualian, lihat ayat 6-11). Kartu yang hanya menyebut angka lama perlu dicek. |
 
 ## Batas pemeriksaan kutipan
 

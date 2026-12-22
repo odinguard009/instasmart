@@ -29,21 +29,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pemutusan hubungan kerja karena pekerja mangkir lima hari berturut-turut disebut…",
+    "question": "Pekerja yang mangkir 5 hari kerja berturut-turut tanpa keterangan tertulis dan sudah dipanggil 2 kali secara patut dapat di-PHK karena…",
     "options": [
-      "PHK karena pensiun",
-      "PHK karena efisiensi",
-      "PHK karena meninggal",
-      "pengunduran diri secara tidak langsung",
-      "PHK biasa"
+      "memasuki usia pensiun",
+      "efisiensi perusahaan",
+      "meninggal dunia",
+      "dikualifikasikan mengundurkan diri",
+      "penggabungan perusahaan"
     ],
     "answerIndex": 3,
-    "explanation": "Mangkir dapat dianggap mengundurkan diri (Pasal 168).",
+    "explanation": "Pasal 243 ayat (1): dikualifikasikan mengundurkan diri.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI)",
-      "reference": "UU 13/2003 jo. UU 6/2023; UU 2/2004 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 243 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -53,21 +53,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pekerja yang sedang hamil tidak dapat di-PHK kecuali…",
+    "question": "PHK dengan alasan pekerja sedang hamil…",
     "options": [
-      "karena usia kerja",
-      "tanpa alasan apa pun",
-      "saat sedang hamil tanpa izin",
-      "sesuai permintaan atasan",
-      "dengan izin tertulis dan alasan yang diatur"
+      "boleh bila disetujui atasan",
+      "boleh bila pesangon dibayar dua kali",
+      "dilarang dan batal demi hukum",
+      "boleh setelah surat peringatan",
+      "boleh bila usia kandungan sudah besar"
     ],
-    "answerIndex": 4,
-    "explanation": "Perlindungan pekerja hamil (Pasal 153).",
+    "answerIndex": 2,
+    "explanation": "Pasal 230 ayat (1) huruf e dan ayat (2): dilarang, dan PHK semacam itu batal demi hukum.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI)",
-      "reference": "UU 13/2003 jo. UU 6/2023; UU 2/2004 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 230 ayat (1) huruf e dan ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

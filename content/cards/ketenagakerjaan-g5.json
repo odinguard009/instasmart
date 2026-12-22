@@ -295,19 +295,19 @@
     "account": "buruh.paham",
     "question": "Pemutusan hubungan kerja (PHK) harus didahului oleh…",
     "options": [
-      "keputusan RT",
-      "tindakan spontan",
-      "surat kaleng",
-      "pesan singkat semata dalam ketentuan yang berlaku",
-      "perundingan antara pekerja dan pengusaha"
+      "keputusan rukun tetangga",
+      "tindakan spontan atasan",
+      "surat tanpa nama",
+      "pesan singkat dari rekan kerja",
+      "perundingan antara pekerja dan pemberi kerja"
     ],
     "answerIndex": 4,
-    "explanation": "PHK wajib diupayakan dihindari; jika PHK tetap diberitahukan, penyelesaiannya wajib melalui perundingan bipartit (Pasal 151 ayat (1) dan (3)).",
+    "explanation": "Pasal 228 ayat (3): maksud PHK wajib dirundingkan secara bipartit.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 ketenagakerjaan dan perubahannya; UU 2/2004 PPHI; UU 6/2023 Cipta Kerja)",
-      "reference": "UU 6/2023 (perubahan UU 13/2003) Pasal 151 ayat (3)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 228 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -319,19 +319,19 @@
     "account": "buruh.paham",
     "question": "Pesangon adalah…",
     "options": [
-      "tabungan pribadi",
-      "hibah dari teman",
-      "hadiah dari pemerintah dalam ketentuan yang berlaku dalam ketentuan yang berlaku",
-      "uang yang dibayarkan pengusaha akibat PHK sesuai ketentuan",
-      "bonus tahunan"
+      "tabungan pribadi pekerja di bank",
+      "hibah dari rekan kerja",
+      "hadiah dari pemerintah daerah",
+      "uang yang dibayarkan pemberi kerja akibat PHK",
+      "bonus tahunan atas laba perusahaan"
     ],
     "answerIndex": 3,
-    "explanation": "Dalam PHK, pengusaha wajib membayar uang pesangon dan/atau uang penghargaan masa kerja serta uang penggantian hak (Pasal 156 ayat (1)).",
+    "explanation": "Pasal 232 ayat (1)-(2).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 ketenagakerjaan dan perubahannya; UU 2/2004 PPHI; UU 6/2023 Cipta Kerja)",
-      "reference": "UU 6/2023 (perubahan UU 13/2003) Pasal 156 ayat (1)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 232 ayat (1)-(2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -344,18 +344,18 @@
     "question": "Uang penghargaan masa kerja diberikan kepada pekerja yang…",
     "options": [
       "telah bekerja dalam jangka waktu tertentu dan terkena PHK",
-      "mengundurkan diri tanpa sebab dalam ketentuan yang berlaku",
-      "pensiun dini tanpa masa kerja",
-      "baru masuk kerja",
-      "dipecat karena mencuri"
+      "mengundurkan diri pada minggu pertama",
+      "pensiun tanpa pernah bekerja",
+      "baru menandatangani perjanjian kerja",
+      "sedang menjalani masa percobaan bulan pertama"
     ],
     "answerIndex": 0,
-    "explanation": "Penghargaan masa kerja (perlu dicek).",
+    "explanation": "Pasal 232 ayat (3): mulai masa kerja 3 tahun; alasan PHK tertentu (mis. mengundurkan diri) tidak memberinya.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 ketenagakerjaan dan perubahannya; UU 2/2004 PPHI; UU 6/2023 Cipta Kerja)",
-      "reference": "UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 6/2023 (perlu dicek naskah resmi dan ketentuan pelaksana terbaru)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 232 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -392,18 +392,18 @@
     "question": "Pekerja yang mengundurkan diri atas kemauan sendiri berhak atas…",
     "options": [
       "pesangon penuh",
-      "uang pensiun seumur hidup dalam ketentuan yang berlaku",
+      "uang pensiun seumur hidup",
       "hibah tanah",
-      "uang penggantian hak sesuai ketentuan",
+      "uang penggantian hak dan uang pisah",
       "bonus tahunan"
     ],
     "answerIndex": 3,
-    "explanation": "Mengundurkan diri (perlu dicek).",
+    "explanation": "Pasal 242 ayat (1).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 ketenagakerjaan dan perubahannya; UU 2/2004 PPHI; UU 6/2023 Cipta Kerja)",
-      "reference": "UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 6/2023 (perlu dicek naskah resmi dan ketentuan pelaksana terbaru)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 242 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -607,19 +607,19 @@
     "account": "buruh.paham",
     "question": "Pengusaha dilarang melakukan PHK terhadap pekerja karena…",
     "options": [
-      "pekerja menikah dengan pegawai lain dalam ketentuan yang berlaku",
-      "pekerja pindah rumah semata",
-      "pekerja lulus sekolah",
-      "alasan yang diskriminatif, misalnya agama atau gender",
-      "pekerja berusia muda"
+      "pekerja terbukti mangkir 5 hari dan sudah dipanggil 2 kali",
+      "jangka waktu PKWT sudah berakhir",
+      "perusahaan dinyatakan pailit",
+      "perbedaan agama atau jenis kelamin pekerja",
+      "pekerja memasuki usia pensiun"
     ],
     "answerIndex": 3,
-    "explanation": "Larangan diskriminasi (perlu dicek).",
+    "explanation": "Pasal 230 ayat (1) huruf i: perbedaan paham, agama, aliran politik, suku, warna kulit, golongan, jenis kelamin, kondisi fisik, atau status perkawinan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 ketenagakerjaan dan perubahannya; UU 2/2004 PPHI; UU 6/2023 Cipta Kerja)",
-      "reference": "UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 6/2023 (perlu dicek naskah resmi dan ketentuan pelaksana terbaru)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 230 ayat (1) huruf i"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

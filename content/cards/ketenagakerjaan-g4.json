@@ -295,19 +295,19 @@
     "account": "buruh.paham",
     "question": "Pemutusan hubungan kerja (PHK) adalah…",
     "options": [
-      "kenaikan upah",
-      "pengakhiran hubungan kerja antara pekerja dan pengusaha",
-      "pindah tempat kerja",
-      "pergantian jam kerja dan lainnya",
-      "pemberian cuti"
+      "kenaikan upah yang disepakati kedua pihak",
+      "pengakhiran hubungan kerja antara pekerja dan pemberi kerja",
+      "pemindahan pekerja ke tempat kerja lain",
+      "pergantian jam kerja menjadi sistem sif",
+      "pemberian cuti panjang tanpa upah"
     ],
     "answerIndex": 1,
-    "explanation": "Pengertian PHK.",
+    "explanation": "Pasal 1: PHK adalah pengakhiran hubungan kerja karena suatu alasan tertentu.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003 Pasal 1 (definisi pemutusan hubungan kerja)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 1 (definisi Pemutusan Hubungan Kerja)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -317,21 +317,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pemutusan hubungan kerja harus dilakukan setelah…",
+    "question": "Bila PHK tidak dapat dihindari, maksud PHK wajib lebih dulu dibicarakan melalui…",
     "options": [
-      "pekerja tidur",
-      "pekerja makan siang",
-      "perundingan bipartit gagal",
-      "pekerja pulang cepat sesuai ketentuan",
-      "pekerja sakit"
+      "pengumuman di media massa",
+      "keputusan sepihak pimpinan",
+      "perundingan bipartit",
+      "pemungutan suara seluruh karyawan",
+      "laporan kepada kepolisian"
     ],
     "answerIndex": 2,
-    "explanation": "Bipartit sebelum PHK.",
+    "explanation": "Pasal 228 ayat (3): perundingan bipartit antara pemberi kerja dan serikat pekerja atau pekerja.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 228 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -583,19 +583,19 @@
     "account": "buruh.paham",
     "question": "Pekerja yang di-PHK berhak atas…",
     "options": [
-      "uang pesangon dan hak lainnya sesuai ketentuan",
-      "pengasingan",
-      "denda negara",
-      "hukuman penjara dan lainnya",
-      "pemotongan gaji"
+      "uang pesangon dan/atau hak lain menurut alasan PHK-nya",
+      "pembayaran upah penuh sampai usia pensiun",
+      "saham perusahaan sesuai lama bekerja",
+      "tunjangan negara tanpa syarat apa pun",
+      "jabatan baru di perusahaan lain"
     ],
     "answerIndex": 0,
-    "explanation": "Hak pekerja ter-PHK.",
+    "explanation": "Pasal 232 ayat (1): uang pesangon dan/atau uang penghargaan masa kerja dan uang penggantian hak, dengan faktor pengali menurut alasan PHK.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 232 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -607,19 +607,19 @@
     "account": "buruh.paham",
     "question": "Uang penghargaan masa kerja (UPMK) diberikan kepada pekerja yang…",
     "options": [
-      "tidak pernah bekerja sesuai ketentuan",
-      "baru masuk kerja",
-      "sedang cuti",
-      "sedang sakit",
+      "tidak pernah bekerja di perusahaan tersebut",
+      "baru bekerja kurang dari satu bulan",
+      "sedang cuti melahirkan",
+      "sedang sakit selama satu minggu",
       "di-PHK dan memenuhi masa kerja tertentu"
     ],
     "answerIndex": 4,
-    "explanation": "UPMK (perlu dicek).",
+    "explanation": "Pasal 232 ayat (3): mulai masa kerja 3 tahun.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 232 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -629,21 +629,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Uang penggantian hak diberikan kepada pekerja yang di-PHK berupa…",
+    "question": "Yang termasuk uang penggantian hak bagi pekerja yang di-PHK adalah…",
     "options": [
-      "tiket pesawat wisata menurut ketentuan lain",
-      "barang hadiah",
-      "uang saku anak",
-      "hutang negara",
-      "cuti yang belum diambil dan biaya transport"
+      "tiket liburan keluarga",
+      "biaya pulang ke tempat pekerja diterima bekerja",
+      "uang saku anak sekolah",
+      "pelunasan utang pribadi",
+      "sewa rumah seumur hidup"
     ],
-    "answerIndex": 4,
-    "explanation": "Penggantian hak (perlu dicek).",
+    "answerIndex": 1,
+    "explanation": "Pasal 232 ayat (4) huruf b: biaya atau ongkos pulang pekerja dan keluarganya.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 232 ayat (4) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -655,19 +655,19 @@
     "account": "buruh.paham",
     "question": "PHK karena pekerja mengundurkan diri secara sukarela berhak atas…",
     "options": [
-      "denda pengusaha",
-      "uang penggantian hak sesuai ketentuan",
-      "bonus tahunan",
-      "kenaikan jabatan",
-      "uang pesangon penuh atau sejenisnya"
+      "denda yang dibayar pengusaha",
+      "uang penggantian hak dan uang pisah",
+      "uang pesangon dua kali",
+      "kenaikan jabatan sebelum keluar",
+      "uang penghargaan masa kerja dua kali"
     ],
     "answerIndex": 1,
-    "explanation": "Mengundurkan diri (perlu dicek).",
+    "explanation": "Pasal 242 ayat (1).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 242 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -704,18 +704,18 @@
     "question": "PHK karena perusahaan tutup karena rugi terus-menerus berhak atas…",
     "options": [
       "tidak ada hak sama sekali",
-      "pidana penjara",
-      "kenaikan gaji",
-      "denda negara",
-      "pesangon sesuai ketentuan"
+      "uang pesangon sebesar 1 kali ketentuan",
+      "uang pesangon sebesar 3 kali ketentuan",
+      "hanya surat keterangan",
+      "uang pisah saja"
     ],
-    "answerIndex": 4,
-    "explanation": "Perusahaan tutup (perlu dicek).",
+    "answerIndex": 1,
+    "explanation": "Pasal 237: tutup karena rugi terus-menerus 2 tahun memberi pesangon 1 kali, penghargaan masa kerja 1 kali, dan uang penggantian hak.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 237"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -725,21 +725,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "PHK karena pekerja meninggal dunia berhak diterima ahli warisnya atas…",
+    "question": "Bila pekerja meninggal dunia, ahli warisnya diberi uang yang besarnya sama dengan perhitungan…",
     "options": [
-      "hak-hak yang belum dibayar",
-      "tiket wisata",
-      "rumah dinas",
-      "kenaikan pangkat menurut ketentuan lain",
-      "hadiah sisa"
+      "1 kali pesangon saja",
+      "2 kali pesangon, 1 kali penghargaan masa kerja, dan uang penggantian hak",
+      "uang pisah saja",
+      "3 kali upah pokok tanpa hak lain",
+      "1 kali penghargaan masa kerja saja"
     ],
-    "answerIndex": 0,
-    "explanation": "PHK karena meninggal.",
+    "answerIndex": 1,
+    "explanation": "Pasal 249.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 249"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -749,21 +749,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "PHK karena pekerja sakit berkepanjangan memerlukan…",
+    "question": "Pekerja yang sakit berkepanjangan dan tidak dapat bekerja setelah melampaui 12 bulan dapat mengajukan PHK dengan uang pesangon…",
     "options": [
-      "undian",
-      "gosip kantor",
-      "pesan singkat",
-      "keputusan tetangga atau sejenisnya",
-      "pertimbangan kesehatan dan prosedur sesuai UU"
+      "0,5 kali",
+      "1 kali",
+      "2 kali",
+      "3 kali",
+      "tidak ada"
     ],
-    "answerIndex": 4,
-    "explanation": "PHK karena sakit (perlu dicek).",
+    "answerIndex": 2,
+    "explanation": "Pasal 246 huruf a: 2 kali, ditambah penghargaan masa kerja 2 kali dan uang penggantian hak 1 kali.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 246"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -773,21 +773,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pekerja yang masih dalam masa percobaan dapat di-PHK dengan syarat…",
+    "question": "Perjanjian kerja waktu tidak tertentu dapat mensyaratkan masa percobaan paling lama…",
     "options": [
-      "tanpa pemberitahuan dan lainnya",
-      "dengan denda",
-      "pemberitahuan sebagaimana diatur",
-      "dengan pengasingan",
-      "dengan hukuman mati"
+      "1 bulan",
+      "6 bulan",
+      "3 bulan",
+      "12 bulan",
+      "2 tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Masa percobaan (perlu dicek).",
+    "explanation": "Pasal 92 ayat (1): paling lama 3 bulan. PKWT tidak boleh mensyaratkan masa percobaan (Pasal 86).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 92 ayat (1) dan Pasal 86"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -797,21 +797,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pengusaha yang melakukan PHK tanpa prosedur dapat dikenai…",
+    "question": "PHK yang dilakukan tanpa kesepakatan dan tanpa putusan yang berkekuatan hukum tetap mewajibkan pemberi kerja untuk…",
     "options": [
-      "kenaikan saham",
-      "penghargaan",
-      "penghapusan hutang sesuai ketentuan",
-      "bonus",
-      "sanksi sesuai UU ketenagakerjaan"
+      "memberi penghargaan kepada pekerja",
+      "mempekerjakan kembali pekerja yang bersangkutan",
+      "menaikkan jabatan pekerja",
+      "menutup perusahaan sementara",
+      "mengalihkan pekerja ke perusahaan lain"
     ],
-    "answerIndex": 4,
-    "explanation": "Sanksi PHK tidak prosedural.",
+    "answerIndex": 1,
+    "explanation": "Pasal 228 ayat (7).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 228 ayat (7)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1421,21 +1421,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pengusaha yang menutup usaha karena force majeure dapat…",
+    "question": "PHK karena keadaan memaksa (kahar) memberi hak uang pesangon sebesar…",
     "options": [
-      "menutup kantor tanpa aturan",
-      "tidak membayar pekerja sama sekali atau sejenisnya",
-      "dibebaskan dari sebagian kewajiban sesuai ketentuan",
-      "menambah pekerja",
-      "tidak membayar pajak"
+      "tidak ada",
+      "0,5 kali",
+      "1 kali",
+      "2 kali",
+      "3 kali"
     ],
     "answerIndex": 2,
-    "explanation": "Force majeure (perlu dicek).",
+    "explanation": "Pasal 239 huruf a: 1 kali, ditambah penghargaan masa kerja 1 kali dan uang penggantian hak.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 239"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1757,21 +1757,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pekerja yang di-PHK sebelum kontrak habis berhak atas…",
+    "question": "Bila salah satu pihak mengakhiri PKWT sebelum jangka waktunya berakhir (di luar alasan Pasal 81 ayat (1)), pihak itu wajib membayar…",
     "options": [
-      "ganti rugi sesuai perjanjian",
-      "pengasingan",
-      "hukuman mati",
-      "denda pemerintah sesuai ketentuan",
-      "penjara"
+      "denda kepada negara",
+      "ganti rugi sebesar upah sampai berakhirnya jangka waktu perjanjian",
+      "uang pisah satu bulan upah",
+      "pesangon dua kali ketentuan",
+      "tidak perlu membayar apa pun"
     ],
-    "answerIndex": 0,
-    "explanation": "PHK sebelum kontrak habis.",
+    "answerIndex": 1,
+    "explanation": "Pasal 90: ganti rugi sebesar upah pekerja sampai batas berakhirnya jangka waktu perjanjian kerja.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 90"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1783,19 +1783,19 @@
     "account": "buruh.paham",
     "question": "Hubungan kerja berakhir dengan sendirinya ketika…",
     "options": [
-      "pekerja ganti nomor HP",
-      "pekerja makan siang",
-      "pekerja pindah rumah",
-      "perjanjian kerja waktu tertentu habis masa berlakunya",
-      "pekerja punya hobi baru menurut ketentuan lain"
+      "pekerja mengganti nomor telepon",
+      "pekerja pindah rumah ke kota lain",
+      "jam makan siang berakhir",
+      "jangka waktu perjanjian kerja waktu tertentu habis",
+      "pekerja mengikuti pelatihan"
     ],
     "answerIndex": 3,
-    "explanation": "Berakhir karena kontrak habis.",
+    "explanation": "Pasal 81 ayat (1) huruf b.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 81 ayat (1) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1805,21 +1805,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "phk",
     "account": "buruh.paham",
-    "question": "Pekerja berhak atas kompensasi jika kontrak PKWT berakhir tanpa…",
+    "question": "Ketika PKWT berakhir, pemberi kerja wajib memberikan kepada pekerja…",
     "options": [
-      "kenaikan gaji atau sejenisnya",
-      "hadiah",
-      "bonus",
-      "hukuman",
-      "kompensasi sesuai ketentuan PKWT (perlu dicek)"
+      "uang kompensasi",
+      "uang pensiun",
+      "saham perusahaan",
+      "kenaikan upah berlaku surut",
+      "uang duka"
     ],
-    "answerIndex": 4,
-    "explanation": "Kompensasi PKWT (perlu dicek).",
+    "answerIndex": 0,
+    "explanation": "Pasal 88 ayat (1): uang kompensasi, sesuai masa kerja.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 88"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

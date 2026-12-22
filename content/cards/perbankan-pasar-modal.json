@@ -1028,7 +1028,7 @@
     "question": "Orang dalam yang mempunyai informasi orang dalam dilarang membeli atau menjual efek…",
     "options": [
       "Hanya efek emiten itu di pasar negosiasi",
-      "Emiten itu, atau perusahaan yang bertransaksi dengannya",
+      "Emiten atau Perusahaan Publik dimaksud, atau perusahaan lain yang melakukan transaksi dengannya",
       "Apa pun, termasuk reksa dana pasar uang dan surat berharga negara ritel",
       "Hanya bila nilainya di atas batas OJK"
     ],
@@ -1039,9 +1039,20 @@
       "reference": "UU 8/1995 jo. UU 4/2023 Pasal 95",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2023 Pasal 95 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Orang dalam dari Emiten atau Perusahaan Publik yang mempunyai informasi orang dalam dilarang melakukan pembelian atau penjualan atas Efek: a. Emiten atau Perusahaan Publik dimaksud; atau b. perusahaan lain yang melakukan transaksi dengan Emiten atau Perusahaan Publik yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-tipee",

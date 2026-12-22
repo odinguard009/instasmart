@@ -1305,18 +1305,29 @@
       "Hanya wartawan dan lembaga swadaya masyarakat terdaftar",
       "Hanya anggota DPR, DPD, dan DPRD yang sedang menjabat",
       "Setiap orang di seluruh dunia yang memiliki akses internet",
-      "WNI dan/atau badan hukum Indonesia yang meminta informasi"
+      "Warga negara dan/atau badan hukum Indonesia yang mengajukan permintaan informasi"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1 angka 12. Bandingkan 'Orang' (angka 10) yang lebih luas: perseorangan, kelompok, badan hukum, atau badan publik.",
+    "explanation": "Pemohon adalah WNI dan/atau badan hukum Indonesia yang mengajukan permintaan informasi. Dasar: UU 14/2008 Pasal 1 angka 12.",
     "source": {
       "title": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
-      "reference": "Pasal 1 angka 12",
+      "reference": "UU 14/2008 Pasal 1 angka 12",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2008 Pasal 1 angka 12 (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2008-keterbukaan-informasi-publik.md",
+          "quote": "12. Pemohon Informasi Publik adalah warga negara dan/atau badan hukum Indonesia yang mengajukan permintaan informasi publik sebagaimana diatur dalam Undang-Undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-kip-badan-publik",
@@ -1328,19 +1339,30 @@
     "options": [
       "Pasti bukan Badan Publik karena bukan lembaga negara",
       "Hanya Badan Publik jika berbadan hukum perseroan",
-      "Dapat termasuk Badan Publik",
+      "Dapat termasuk Badan Publik (dana dari sumbangan masyarakat)",
       "Badan Publik hanya bila dananya dari luar negeri"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1 angka 3: Badan Publik mencakup organisasi nonpemerintah sepanjang sebagian atau seluruh dananya bersumber dari APBN/APBD, sumbangan masyarakat, dan/atau luar negeri.",
+    "explanation": "Organisasi nonpemerintah yang didanai APBN/APBD, sumbangan masyarakat, dan/atau luar negeri termasuk Badan Publik. Dasar: UU 14/2008 Pasal 1 angka 3.",
     "source": {
       "title": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
-      "reference": "Pasal 1 angka 3",
+      "reference": "UU 14/2008 Pasal 1 angka 3",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2008 Pasal 1 angka 3 (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2008-keterbukaan-informasi-publik.md",
+          "quote": "3. Badan Publik adalah lembaga eksekutif, legislatif, yudikatif, dan badan lain yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara, yang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, atau organisasi nonpemerintah sepanjang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, sumbangan masyarakat, dan/atau luar negeri. 4. Komisi Informasi adalah lembaga mandiri yang berfungsi menjalankan Undang-Undang ini dan peraturan pelaksanaannya, menetapkan petunjuk teknis standar layanan informasi publik dan menyelesaikan sengketa informasi publik melalui mediasi dan/atau ajudikasi nonlitigasi. 5. "
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-kip-alasan",
@@ -1404,15 +1426,26 @@
       "6 bulan sekali"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 9 ayat (3): paling singkat 6 bulan sekali, dengan cara yang mudah dijangkau dan bahasa yang mudah dipahami (ayat (4)).",
+    "explanation": "Informasi berkala disampaikan paling singkat 6 bulan sekali. Dasar: UU 14/2008 Pasal 9 ayat (3).",
     "source": {
       "title": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
-      "reference": "Pasal 9 ayat (2)-(4)",
+      "reference": "UU 14/2008 Pasal 9 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2008 Pasal 9 ayat (3) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2008-keterbukaan-informasi-publik.md",
+          "quote": "paling singkat 6 (enam) bulan sekali. (4) Kewajiban menyebarluaskan Informasi Publik sebagaimana dimaksud pada ayat (1), disampaikan dengan cara yang mudah dijangkau oleh masyarakat dan dalam bahasa yang mudah dipahami. (5) Cara-cara sebagaimana dimaksud pada ayat (4) ditentukan lebih lanjut oleh Pejabat Pengelola Informasi dan Dokumentasi di Badan Publik terkait. (6) Ketentuan lebih lanjut mengenai kewajiban Badan Publik memberikan dan menyampaikan Informasi Publik secara berkala sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur dengan Petunjuk Teknis Komisi Informasi."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-kip-serta-merta",
@@ -1428,15 +1461,26 @@
       "Hanya jika ada permohonan tertulis"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 10 ayat (1): wajib diumumkan secara serta-merta, dengan cara yang mudah dijangkau dan bahasa yang mudah dipahami.",
+    "explanation": "Informasi yang mengancam hajat hidup orang banyak diumumkan secara serta-merta. Dasar: UU 14/2008 Pasal 10 ayat (1).",
     "source": {
       "title": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
-      "reference": "Pasal 10",
+      "reference": "UU 14/2008 Pasal 10 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2008 Pasal 10 ayat (1) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2008-keterbukaan-informasi-publik.md",
+          "quote": "(1) Badan Publik wajib mengumumkan secara serta-merta suatu informasi yang dapat mengancam hajat hidup orang banyak dan ketertiban umum. (2) Kewajiban menyebarluaskan Informasi Publik sebagaimana dimaksud pada ayat (1) disampaikan dengan cara yang mudah dijangkau oleh masyarakat dan dalam bahasa yang mudah dipahami."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-kip-setiap-saat",
@@ -1668,15 +1712,26 @@
       "Musyawarah adat di balai desa"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 23 (dan Pasal 1 angka 4). Mediasi dibantu mediator Komisi Informasi; Ajudikasi diputus oleh Komisi Informasi (Pasal 1 angka 6-7).",
+    "explanation": "Komisi Informasi menyelesaikan sengketa melalui Mediasi dan/atau Ajudikasi nonlitigasi. Dasar: UU 14/2008 Pasal 23.",
     "source": {
       "title": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
-      "reference": "Pasal 23",
+      "reference": "UU 14/2008 Pasal 23",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2008 Pasal 23 (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2008-keterbukaan-informasi-publik.md",
+          "quote": "Komisi Informasi adalah lembaga mandiri yang berfungsi menjalankan Undang-Undang ini dan peraturan pelaksanaannya, menetapkan petunjuk teknis standar layanan informasi publik dan menyelesaikan sengketa informasi publik melalui mediasi dan/atau ajudikasi nonlitigasi. 5. Sengketa Informasi Publik adalah sengketa yang terjadi antara badan publik dan pengguna informasi publik yang berkaitan dengan hak memperoleh dan menggunakan informasi berdasarkan perundang-undangan. 6. Mediasi adalah penyelesaian sengketa informasi publik antara para pihak melalui bantuan mediator komisi informasi. 7. Ajudikasi adalah proses penyelesaian sengketa informasi publik antara para pihak yang diputus oleh komisi informasi. 8. Pejabat Publik adalah orang yang ditunjuk dan diberi tugas untuk mend"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-kip-anggota",

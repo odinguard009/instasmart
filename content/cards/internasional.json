@@ -484,15 +484,26 @@
       "Suksesi negara"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1 angka 5. Deklarasi (angka 6) hanya menyatakan pemahaman/penafsiran dan tidak dimaksudkan memengaruhi hak dan kewajiban.",
+    "explanation": "Pernyataan sepihak untuk tidak menerima ketentuan tertentu disebut pensyaratan. Dasar: UU 24/2000 Pasal 1 angka 5.",
     "source": {
       "title": "UU No. 24 Tahun 2000 tentang Perjanjian Internasional",
-      "reference": "Pasal 1 angka 5-6",
+      "reference": "UU 24/2000 Pasal 1 angka 5",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2000/24TAHUN2000UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2000 Pasal 1 angka 5 (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2000-perjanjian-internasional.md",
+          "quote": "5. Pensyaratan (Reservation) adalah pernyataan sepihak suatu negara untuk tidak menerima berlakunya ketentuan tertentu pada perjanjian internasional, dalam rumusan yang dibuat ketika menandatangani, menerima, menyetujui, atau mengesahkan suatu perjanjian internasional yang bersifat multilateral."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-full-powers",
@@ -543,15 +554,26 @@
       "Surat Kuasa (Full Powers)"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1 angka 4 dan Pasal 7 ayat (3). Surat Kuasa untuk menandatangani/menerima naskah dan mengikatkan diri (Pasal 1 angka 3).",
+    "explanation": "Itu Surat Kepercayaan (Credentials). Dasar: UU 24/2000 Pasal 1 angka 4.",
     "source": {
       "title": "UU No. 24 Tahun 2000 tentang Perjanjian Internasional",
-      "reference": "Pasal 1 angka 3-4, Pasal 7",
+      "reference": "UU 24/2000 Pasal 1 angka 4",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2000/24TAHUN2000UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2000 Pasal 1 angka 4 (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2000-perjanjian-internasional.md",
+          "quote": "4. Surat Kepercayaan (Credentials) adalah surat yang dikeluarkan oleh Presiden atau Menteri yang memberikan kuasa kepada satu atau beberapa orang yang mewakili Pemerintah Republik Indonesia untuk menghadiri, merundingkan, dan/atau menerima hasil akhir suatu pertemuan internasional."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-reservasi-ditegaskan",
@@ -567,15 +589,26 @@
       "Diumumkan di Berita Negara"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 8 ayat (2). Pensyaratan dan pernyataan dapat ditarik kembali setiap saat lewat pernyataan tertulis (ayat (3)).",
+    "explanation": "Pensyaratan saat penandatanganan harus ditegaskan kembali saat pengesahan. Dasar: UU 24/2000 Pasal 8 ayat (2).",
     "source": {
       "title": "UU No. 24 Tahun 2000 tentang Perjanjian Internasional",
-      "reference": "Pasal 8",
+      "reference": "UU 24/2000 Pasal 8 ayat (2)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2000/24TAHUN2000UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2000 Pasal 8 ayat (2) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2000-perjanjian-internasional.md",
+          "quote": "(2) Pensyaratan dan pernyataan yang dilakukan pada saat penandatanganan perjanjian internasional harus ditegaskan kembali pada saat pengesahan perjanjian tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-pengesahan-uu",
@@ -626,15 +659,26 @@
       "Diundangkan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 11 ayat (2): untuk dievaluasi. Perjanjian yang materinya di luar Pasal 10 disahkan dengan keputusan presiden (ayat (1)).",
+    "explanation": "Salinan keppres pengesahan disampaikan kepada DPR untuk dievaluasi. Dasar: UU 24/2000 Pasal 11 ayat (2).",
     "source": {
       "title": "UU No. 24 Tahun 2000 tentang Perjanjian Internasional",
-      "reference": "Pasal 11",
+      "reference": "UU 24/2000 Pasal 11 ayat (2)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2000/24TAHUN2000UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2000 Pasal 11 ayat (2) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2000-perjanjian-internasional.md",
+          "quote": "(2) Pemerintah Republik Indonesia menyampaikan salinan setiap keputusan presiden yang mengesahkan suatu perjanjian internasional kepada Dewan Perwakilan Rakyat untuk dievaluasi."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-tanpa-pengesahan",
@@ -647,18 +691,29 @@
       "Hanya bila DPR memintanya",
       "Selalu, untuk setiap perjanjian",
       "Hanya untuk perjanjian multilateral",
-      "Bila dipersyaratkan perjanjian itu"
+      "Sepanjang dipersyaratkan perjanjian"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 9 ayat (1). Ada perjanjian yang langsung berlaku setelah penandatanganan atau pertukaran nota diplomatik (Pasal 15 ayat (1)).",
+    "explanation": "Pengesahan dilakukan sepanjang dipersyaratkan perjanjian. Dasar: UU 24/2000 Pasal 9 ayat (1).",
     "source": {
       "title": "UU No. 24 Tahun 2000 tentang Perjanjian Internasional",
-      "reference": "Pasal 9, Pasal 15",
+      "reference": "UU 24/2000 Pasal 9 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2000/24TAHUN2000UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2000 Pasal 9 ayat (1) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2000-perjanjian-internasional.md",
+          "quote": "(1) Pengesahan perjanjian internasional oleh Pemerintah Republik Indonesia dilakukan sepanjang dipersyaratkan oleh perjanjian internasional tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-berakhir-suksesi",

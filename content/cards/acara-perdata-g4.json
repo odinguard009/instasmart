@@ -1070,14 +1070,25 @@
       "Mahkamah Konstitusi"
     ],
     "answerIndex": 2,
-    "explanation": "PK.",
+    "explanation": "PK. Dasar: UU 48/2009 Pasal 24 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, Rv, UU 14/1985 jo. UU 3/2009 tentang MA, hukum acara perdata)",
-      "reference": "HIR/RBg; UU 14/1985 jo. UU 3/2009; UU 48/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 48/2009 Pasal 24 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 24 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Terhadap putusan pengadilan yang telah memperoleh kekuatan hukum tetap, pihak-pihak yang bersangkutan dapat mengajukan peninjauan kembali kepada Mahkamah Agung, apabila terdapat hal atau keadaan tertentu yang ditentukan dalam undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-g4-046",

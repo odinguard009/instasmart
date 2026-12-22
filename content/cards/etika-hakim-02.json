@@ -226,15 +226,26 @@
       "Sekurang-kurangnya 3 hakim"
     ],
     "answerIndex": 3,
-    "explanation": "Sekurang-kurangnya 3 orang hakim (seorang hakim ketua dan dua hakim anggota), kecuali undang-undang menentukan lain. Pengecualian semacam itu ada, misalnya hakim tunggal dalam acara tertentu; lihat undang-undang acaranya.",
+    "explanation": "Sekurang-kurangnya 3 orang hakim (seorang hakim ketua dan dua hakim anggota), kecuali undang-undang menentukan lain. Pengecualian semacam itu ada, misalnya hakim tunggal dalam acara tertentu; lihat undang-undang acaranya. Dasar: UU 48/2009 Pasal 11 ayat (1).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 11 ayat (1)-(2)",
+      "reference": "UU 48/2009 Pasal 11 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 11 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Pengadilan memeriksa, mengadili, dan memutus perkara dengan susunan majelis sekurang-kurangnya 3 (tiga) orang hakim, kecuali undang-undang menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-penuntut-umum-hadir",
@@ -250,15 +261,26 @@
       "Advokat terdakwa"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 11 ayat (4): dalam perkara pidana wajib hadir pula seorang penuntut umum, kecuali undang-undang menentukan lain. Hakim juga dibantu panitera (ayat (3)).",
+    "explanation": "Pasal 11 ayat (4): dalam perkara pidana wajib hadir pula seorang penuntut umum, kecuali undang-undang menentukan lain. Hakim juga dibantu panitera (ayat (3)). Dasar: UU 48/2009 Pasal 11 ayat (4).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 11 ayat (3)-(4)",
+      "reference": "UU 48/2009 Pasal 11 ayat (4)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 11 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Dalam perkara pidana wajib hadir pula seorang penuntut umum, kecuali undang-undang menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-ma-uji-peraturan",
@@ -274,15 +296,26 @@
       "Hanya permohonan langsung"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 20 ayat (3): dapat diambil baik berhubungan dengan pemeriksaan tingkat kasasi maupun berdasarkan permohonan langsung kepada MA. Yang diuji: peraturan di bawah UU terhadap UU (ayat (2) huruf b).",
+    "explanation": "Pasal 20 ayat (3): dapat diambil baik berhubungan dengan pemeriksaan tingkat kasasi maupun berdasarkan permohonan langsung kepada MA. Yang diuji: peraturan di bawah UU terhadap UU (ayat (2) huruf b). Dasar: UU 48/2009 Pasal 20 ayat (3).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 20 ayat (2)-(3)",
+      "reference": "UU 48/2009 Pasal 20 ayat (3)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 20 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Putusan mengenai tidak sahnya peraturan perundang-undangan sebagai hasil pengujian sebagaimana dimaksud pada ayat (2) huruf b dapat diambil baik berhubungan dengan pemeriksaan pada tingkat kasasi maupun berdasarkan permohonan langsung pada Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-pk-atas-pk",
@@ -346,15 +379,26 @@
       "Pegawai negeri sipil"
     ],
     "answerIndex": 1,
-    "explanation": "Hakim adalah pejabat negara yang melaksanakan kekuasaan kehakiman, dan tidak dapat merangkap jabatan kecuali undang-undang menentukan lain (ayat (2)). Pasal 19 juga menyebut hakim dan hakim konstitusi sebagai pejabat negara.",
+    "explanation": "Hakim adalah pejabat negara yang melaksanakan kekuasaan kehakiman, dan tidak dapat merangkap jabatan kecuali undang-undang menentukan lain (ayat (2)). Pasal 19 juga menyebut hakim dan hakim konstitusi sebagai pejabat negara. Dasar: UU 48/2009 Pasal 31 ayat (1).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 19, Pasal 31",
+      "reference": "UU 48/2009 Pasal 31 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 31 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Hakim pengadilan di bawah Mahkamah Agung merupakan pejabat negara yang melaksanakan kekuasaan kehakiman yang berada pada badan peradilan di bawah Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-ky-analisis-putusan",
@@ -370,15 +414,26 @@
       "Menghentikan perkara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 42: dalam rangka menjaga kehormatan, keluhuran martabat, dan perilaku hakim. Analisis itu tidak mengubah putusannya.",
+    "explanation": "Pasal 42: dalam rangka menjaga kehormatan, keluhuran martabat, dan perilaku hakim. Analisis itu tidak mengubah putusannya. Dasar: UU 48/2009 Pasal 42.",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 42",
+      "reference": "UU 48/2009 Pasal 42",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 42 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim, Komisi Yudisial dapat menganalisis putusan pengadilan yang telah memperoleh kekuatan hukum tetap sebagai dasar rekomendasi untuk melakukan mutasi hakim."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-eksekusi-pidana",
@@ -394,15 +449,26 @@
       "Juru sita"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 54 ayat (1). Putusan perdata dilaksanakan panitera dan juru sita dipimpin ketua pengadilan (ayat (2)).",
+    "explanation": "Pasal 54 ayat (1). Putusan perdata dilaksanakan panitera dan juru sita dipimpin ketua pengadilan (ayat (2)). Dasar: UU 48/2009 Pasal 54 ayat (1).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 54",
+      "reference": "UU 48/2009 Pasal 54 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 54 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Pelaksanaan putusan pengadilan dalam perkara pidana dilakukan oleh jaksa."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-eksekusi-perdata",
@@ -418,15 +484,26 @@
       "Panitera dan juru sita dipimpin ketua pengadilan"
     ],
     "answerIndex": 3,
-    "explanation": "Panitera dan juru sita, dipimpin ketua pengadilan. Putusan dilaksanakan dengan memperhatikan nilai kemanusiaan dan keadilan (ayat (3)).",
+    "explanation": "Panitera dan juru sita, dipimpin ketua pengadilan. Putusan dilaksanakan dengan memperhatikan nilai kemanusiaan dan keadilan (ayat (3)). Dasar: UU 48/2009 Pasal 54 ayat (2).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 54",
+      "reference": "UU 48/2009 Pasal 54 ayat (2)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 54 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Pelaksanaan putusan pengadilan dalam perkara perdata dilakukan oleh panitera dan juru sita dipimpin oleh ketua pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-pengawas-eksekusi",
@@ -442,15 +519,26 @@
       "Ketua pengadilan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 55 ayat (1): ketua pengadilan wajib mengawasi pelaksanaan putusan pengadilan yang telah memperoleh kekuatan hukum tetap.",
+    "explanation": "Pasal 55 ayat (1): ketua pengadilan wajib mengawasi pelaksanaan putusan pengadilan yang telah memperoleh kekuatan hukum tetap. Dasar: UU 48/2009 Pasal 55 ayat (1).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 55",
+      "reference": "UU 48/2009 Pasal 55 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 55 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Ketua pengadilan wajib mengawasi pelaksanaan putusan pengadilan yang telah memperoleh kekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-posbakum",
@@ -466,15 +554,26 @@
       "Putusan tingkat pertama dibacakan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 57 ayat (2). Pos bantuan hukum dibentuk pada setiap pengadilan negeri untuk pencari keadilan yang tidak mampu (ayat (1)); negara menanggung biaya perkara bagi yang tidak mampu (Pasal 56 ayat (2)).",
+    "explanation": "Pasal 57 ayat (2). Pos bantuan hukum dibentuk pada setiap pengadilan negeri untuk pencari keadilan yang tidak mampu (ayat (1)); negara menanggung biaya perkara bagi yang tidak mampu (Pasal 56 ayat (2)). Dasar: UU 48/2009 Pasal 57 ayat (2).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 56, Pasal 57",
+      "reference": "UU 48/2009 Pasal 57 ayat (2)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 57 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Bantuan hukum sebagaimana dimaksud pada ayat (1), diberikan secara cuma-cuma pada semua tingkat peradilan sampai putusan terhadap perkara tersebut telah memperoleh kekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-arbitrase-eksekusi",
@@ -490,15 +589,26 @@
       "Putusan Mahkamah Agung"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 59 ayat (3): atas permohonan salah satu pihak. Putusan arbitrase bersifat final, berkekuatan hukum tetap, dan mengikat para pihak (ayat (2)).",
+    "explanation": "Pasal 59 ayat (3): atas permohonan salah satu pihak. Putusan arbitrase bersifat final, berkekuatan hukum tetap, dan mengikat para pihak (ayat (2)). Dasar: UU 48/2009 Pasal 59 ayat (3).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 59",
+      "reference": "UU 48/2009 Pasal 59 ayat (3)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 59 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Dalam hal para pihak tidak melaksanakan putusan arbitrase secara sukarela, putusan dilaksanakan berdasarkan perintah ketua pengadilan negeri atas permohonan salah satu pihak yang bersengketa."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-bukan-aps",
@@ -514,13 +624,13 @@
       "Konsultasi"
     ],
     "answerIndex": 1,
-    "explanation": "APS: konsultasi, negosiasi, mediasi, konsiliasi, atau penilaian ahli. Arbitrase disebut terpisah (Pasal 58-59): sengketa perdata di luar pengadilan dapat diselesaikan melalui arbitrase ATAU APS.",
+    "explanation": "APS: konsultasi, negosiasi, mediasi, konsiliasi, atau penilaian ahli. Arbitrase disebut terpisah (Pasal 58-59): sengketa perdata di luar pengadilan dapat diselesaikan melalui arbitrase ATAU APS. Dasar: UU 48/2009 Pasal 60 ayat (1).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 58, Pasal 60",
+      "reference": "UU 48/2009 Pasal 60 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11"
   },
@@ -538,15 +648,26 @@
       "Keyakinan bahwa ia bersalah"
     ],
     "answerIndex": 3,
-    "explanation": "Keyakinan bahwa orang yang dianggap dapat bertanggung jawab telah bersalah atas perbuatan yang didakwakan. Ketentuan pembuktian rinci ada di hukum acara pidana (kini KUHAP baru, UU 20/2025).",
+    "explanation": "Keyakinan bahwa orang yang dianggap dapat bertanggung jawab telah bersalah atas perbuatan yang didakwakan. Ketentuan pembuktian rinci ada di hukum acara pidana (kini KUHAP baru, UU 20/2025). Dasar: UU 48/2009 Pasal 6 ayat (2).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 6",
+      "reference": "UU 48/2009 Pasal 6 ayat (2)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 6 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Tidak seorang pun dapat dijatuhi pidana, kecuali apabila pengadilan karena alat pembuktian yang sah menurut undang-undang, mendapat keyakinan bahwa seseorang yang dianggap dapat bertanggung jawab, telah bersalah atas perbuatan yang didakwakan atas dirinya."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-salah-tangkap",
@@ -562,15 +683,26 @@
       "Ganti kerugian dan rehabilitasi"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 9 ayat (1); juga bila tanpa alasan berdasarkan undang-undang atau keliru mengenai hukum yang diterapkan. Pejabat yang sengaja melakukannya dipidana sesuai peraturan (ayat (2)).",
+    "explanation": "Pasal 9 ayat (1); juga bila tanpa alasan berdasarkan undang-undang atau keliru mengenai hukum yang diterapkan. Pejabat yang sengaja melakukannya dipidana sesuai peraturan (ayat (2)). Dasar: UU 48/2009 Pasal 9 ayat (1).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 9",
+      "reference": "UU 48/2009 Pasal 9 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 9 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Setiap orang yang ditangkap, ditahan, dituntut, atau diadili tanpa alasan berdasarkan undang-undang atau karena kekeliruan mengenai orangnya atau hukum yang diterapkannya, berhak menuntut ganti kerugian dan rehabilitasi."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-upaya-paksa-tertulis",

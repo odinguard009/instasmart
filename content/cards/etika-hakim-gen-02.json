@@ -1046,14 +1046,25 @@
       "tetap memutus"
     ],
     "answerIndex": 3,
-    "explanation": "Konflik kepentingan finansial.",
+    "explanation": "Konflik kepentingan finansial. Dasar: UU 48/2009 Pasal 17 ayat (5).",
     "source": {
       "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 48/2009 Pasal 17 ayat (5)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 17 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Seorang hakim atau panitera wajib mengundurkan diri dari persidangan apabila ia mempunyai kepentingan langsung atau tidak langsung dengan perkara yang sedang diperiksa, baik atas kehendaknya sendiri maupun atas permintaan pihak yang berperkara."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-103",

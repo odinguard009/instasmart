@@ -1256,15 +1256,26 @@
       "Hukum tidak ada atau kurang jelas"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 10 ayat (1) UU 48/2009: pengadilan wajib memeriksa dan mengadilinya. Dalam pengantar ilmu hukum, kewajiban ini sering dikaitkan dengan penemuan hukum oleh hakim.",
+    "explanation": "Pasal 10 ayat (1) UU 48/2009: pengadilan wajib memeriksa dan mengadilinya. Dalam pengantar ilmu hukum, kewajiban ini sering dikaitkan dengan penemuan hukum oleh hakim. Dasar: UU 48/2009 Pasal 10 ayat (1).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 10 ayat (1)",
+      "reference": "UU 48/2009 Pasal 10 ayat (1)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 10 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Pengadilan dilarang menolak untuk memeriksa, mengadili, dan memutus suatu perkara yang diajukan dengan dalih bahwa hukum tidak ada atau kurang jelas, melainkan wajib untuk memeriksa dan mengadilinya."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-pn-damai-perdata",
@@ -1280,15 +1291,26 @@
       "Usaha penyelesaian perkara perdata secara perdamaian"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 10 ayat (2) UU 48/2009.",
+    "explanation": "Pasal 10 ayat (2) UU 48/2009. Dasar: UU 48/2009 Pasal 10 ayat (2).",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 10 ayat (2)",
+      "reference": "UU 48/2009 Pasal 10 ayat (2)",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 10 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-teks-pasal.md",
+          "quote": "Ketentuan sebagaimana dimaksud pada ayat (1) tidak menutup usaha penyelesaian perkara perdata secara perdamaian."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-pn-humor-hukum-kosong",

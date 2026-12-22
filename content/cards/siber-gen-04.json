@@ -62,14 +62,25 @@
       "tatap muka saja"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1 angka 2 UU ITE.",
+    "explanation": "Pasal 1 angka 2 UU ITE. Dasar: UU 11/2008 Pasal 1 angka 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 Pasal 1 angka 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 Pasal 1 angka 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-teks-pasal.md",
+          "quote": "Transaksi Elektronik adalah perbuatan hukum yang dilakukan dengan menggunakan Komputer, jaringan Komputer, dan/atau media elektronik lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-004",
@@ -134,14 +145,25 @@
       "kepolisian"
     ],
     "answerIndex": 2,
-    "explanation": "PSrE menerbitkan sertifikat.",
+    "explanation": "PSrE menerbitkan sertifikat. Dasar: UU 11/2008 Pasal 1 angka 10.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 Pasal 1 angka 10"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 Pasal 1 angka 10 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-teks-pasal.md",
+          "quote": "Penyelenggara Sertifikasi Elektronik adalah badan hukum yang berfungsi sebagai pihak yang layak dipercaya, yang memberikan dan mengaudit Sertifikat Elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-007",

@@ -86,14 +86,25 @@
       "difoto saja"
     ],
     "answerIndex": 0,
-    "explanation": "Tanda tangan elektronik.",
+    "explanation": "Tanda tangan elektronik. Dasar: UU 11/2008 Pasal 11 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016; UU 27/2022 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 Pasal 11 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 Pasal 11 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-teks-pasal.md",
+          "quote": "Tanda Tangan Elektronik memiliki kekuatan hukum dan akibat hukum yang sah selama memenuhi persyaratan sebagai berikut: data pembuatan Tanda Tangan Elektronik terkait hanya kepada Penanda Tangan; data pembuatan Tanda Tangan Elektronik pada saat proses penandatanganan elektronik hanya berada dalam kuasa Penanda Tangan; segala perubahan terhadap Tanda Tangan Elektronik yang terjadi setelah waktu penandatanganan dapat diketahui; segala perubahan terhadap Informasi Elektronik yang terkait dengan Tanda Tangan Elektronik tersebut setelah waktu penandatanganan dapat diketahui; terdapat cara tertentu yang dipakai untuk mengidentifikasi siapa Penandatangannya; dan terdapat cara tertentu untuk menunjukkan bahwa Penanda Tangan telah memberikan persetujuan terhad"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-005",

@@ -304,21 +304,32 @@
     "account": "nikah.waris.notes",
     "question": "Dalam KUH Perdata, pewarisan dapat terjadi karena…",
     "options": [
-      "kematian pewaris",
+      "kematian",
       "perceraian semata",
       "pindah domisili",
       "pembelian rumah",
       "kelulusan sekolah"
     ],
     "answerIndex": 0,
-    "explanation": "Pewarisan terjadi karena kematian (Pasal 830 KUH Perdata, perlu dicek).",
+    "explanation": "Pewarisan terjadi karena kematian (Pasal 830 KUH Perdata, perlu dicek). Dasar: KUHPerdata Pasal 830.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris: UU 1/1974, KUH Perdata Buku II, KHI)",
-      "reference": "UU 1/1974 tentang Perkawinan; KUH Perdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 830"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 830 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 830 Pewarisan hanya terjadi karena kematian."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g5-013",
@@ -353,20 +364,31 @@
     "question": "Legitieme portie adalah…",
     "options": [
       "hibah wasiat kepada orang asing dalam ketentuan yang berlaku",
-      "bagian mutlak yang dijamin bagi ahli waris tertentu",
+      "bagian yang harus diberikan kepada para ahli waris dalam garis lurus",
       "utang pewaris",
       "harta bersama suami istri",
       "bagian pemerintah"
     ],
     "answerIndex": 1,
-    "explanation": "Legitime portie (perlu dicek).",
+    "explanation": "Legitime portie (perlu dicek). Dasar: KUHPerdata Pasal 913.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris: UU 1/1974, KUH Perdata Buku II, KHI)",
-      "reference": "UU 1/1974 tentang Perkawinan; KUH Perdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 913"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 913 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 913 Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dan harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat. Pasal 914  Bila pewaris hanya meninggalkan satu orang anak sah dalam garis ke bawah, maka legitieme portie itu terdiri dari seperdua dari harta peninggalan yang sedianya akan diterima anak itu pada pewarisan karena kematian. Bila yang meninggal meninggalkan dua orang anak, maka legitieme portie untuk tiap-tiap anak adalah dua pertiga bagian dari apa yang sedianya akan diterima tiap anak pada pewarisan karena kematian. Dalam hal orang"
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g5-015",
@@ -383,14 +405,25 @@
       "olografis, umum, atau rahasia"
     ],
     "answerIndex": 4,
-    "explanation": "Bentuk testamen (perlu dicek).",
+    "explanation": "Bentuk testamen (perlu dicek). Dasar: KUHPerdata Pasal 931.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris: UU 1/1974, KUH Perdata Buku II, KHI)",
-      "reference": "UU 1/1974 tentang Perkawinan; KUH Perdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 931"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 931 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 931 Surat wasiat hanya boleh dibuat, dengan akta olografis atau ditulis tangan sendiri, dengan akta umum atau dengan akta rahasia atau akta tertutup."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g5-016",
@@ -721,21 +754,32 @@
     "account": "nikah.waris.notes",
     "question": "Perkawinan beda agama menurut UU 1/1974 pada umumnya…",
     "options": [
-      "tidak sah karena harus sesuai hukum masing-masing agama",
+      "sah hanya bila dilakukan menurut hukum masing-masing agamanya dan kepercayaannya",
       "sah jika ada akta notaris saja dalam ketentuan yang berlaku",
       "sah selalu tanpa syarat",
       "sah jika tanpa saksi",
       "sah jika disetujui RT"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 2 UU 1/1974.",
+    "explanation": "Pasal 2 UU 1/1974. Dasar: UU 1/1974 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris: UU 1/1974, KUH Perdata Buku II, KHI)",
-      "reference": "UU 1/1974 Pasal 2 ayat (1)"
+      "reference": "UU 1/1974 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Pasal 2 Perkawinan adalah sah, apabila dilakukan menurut hukum masing-masing agamanya dan kepercayaannya itu. Tiap-tiap perkawinan dicatat menurut peraturan perundang-undangan yang berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g5-031",

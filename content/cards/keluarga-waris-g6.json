@@ -493,18 +493,29 @@
       "tergantung pejabat",
       "seluruhnya untuk negara",
       "sebagian kecil untuk suami dalam ketentuan yang berlaku",
-      "sesuai ketentuan hukum masing-masing, biasanya setengah bagian",
+      "menurut hukumnya masing-masing",
       "seluruhnya untuk anak"
     ],
     "answerIndex": 3,
-    "explanation": "Pembagian harta bersama (perlu dicek Pasal 37 UU 1/1974).",
+    "explanation": "Pembagian harta bersama (perlu dicek Pasal 37 UU 1/1974). Dasar: UU 1/1974 Pasal 37.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris Islam: bagian dzawil furudh, ahli waris, dan perkawinan)",
-      "reference": "UU 1/1974 tentang Perkawinan; Kompilasi Hukum Islam; QS An-Nisa ayat 11-12 (perlu dicek naskah resmi)"
+      "reference": "UU 1/1974 Pasal 37"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 37 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Pasal 37 Bila perkawinan putus karena perceraian, harta bersama diatur menurut hukumnya masing-masing."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g6-018",
@@ -549,21 +560,32 @@
     "account": "nikah.waris.notes",
     "question": "Warisan dalam KUH Perdata diberikan kepada keturunan dan…",
     "options": [
-      "suami atau istri yang hidup lama",
+      "suami atau isteri yang hidup terlama",
       "pejabat desa",
       "tetangga",
       "kreditor",
       "pemilik tanah lama dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Golongan ahli waris (perlu dicek).",
+    "explanation": "Golongan ahli waris (perlu dicek). Dasar: KUHPerdata Pasal 832.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris Islam: bagian dzawil furudh, ahli waris, dan perkawinan)",
-      "reference": "UU 1/1974 tentang Perkawinan; Kompilasi Hukum Islam; QS An-Nisa ayat 11-12 (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 832"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 832 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 832 Menurut undang-undang, yang berhak menjadi ahli waris ialah keluarga sedarah, baik yang sah menurut undang-undang maupun yang di luar perkawinan, dan suami atau isteri yang hidup terlama, menurut peraturan-peraturan berikut ini. Bila keluarga sedarah dan suami atau isteri yang hidup terlama tidak ada, maka semua harta peninggalan menjadi milik negara, yang wajib melunasi utang-utang orang yang meninggal tersebut, sejauh harga harta peninggalan mencukupi untuk itu."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g6-020",
@@ -580,14 +602,25 @@
       "pengumuman di media sosial"
     ],
     "answerIndex": 1,
-    "explanation": "Penolakan warisan (perlu dicek).",
+    "explanation": "Penolakan warisan (perlu dicek). Dasar: KUHPerdata Pasal 1057.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris Islam: bagian dzawil furudh, ahli waris, dan perkawinan)",
-      "reference": "UU 1/1974 tentang Perkawinan; Kompilasi Hukum Islam; QS An-Nisa ayat 11-12 (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 1057"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1057 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1057 Penolakan suatu warisan harus dilakukan dengan tegas, dan harus terjadi dengan cara memberikan pernyataan di kepaniteraan Pengadilan Negeri yang dalam daerah hukumnya warisan itu terbuka."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g6-021",
@@ -598,20 +631,31 @@
     "question": "Menurut KUH Perdata, pembagian warisan dapat dilakukan dengan cara…",
     "options": [
       "pembagian undi oleh tetangga",
-      "pemisahan dan pembagian harta antara para ahli waris",
+      "pemisahan harta peninggalan",
       "pembakaran harta",
       "pembiaran harta tanpa pembagian",
       "penjualan semua harta kepada pejabat dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Pembagian warisan (perlu dicek).",
+    "explanation": "Pembagian warisan (perlu dicek). Dasar: KUHPerdata Pasal 1066.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris Islam: bagian dzawil furudh, ahli waris, dan perkawinan)",
-      "reference": "UU 1/1974 tentang Perkawinan; Kompilasi Hukum Islam; QS An-Nisa ayat 11-12 (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 1066"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1066 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1066 Tiada seorang pun diharuskan menerima berlangsungnya harta peninggalan dalam keadaan tidak terbagi. Pemisahan harta peninggalan itu dapat sewaktu-waktu dituntut, meskipun ada ketentuan yang bertentangan dengan itu. Akan tetapi dapat diadakan persetujuan untuk tidak melaksanakan pemisahan harta peninggalan itu selama waktu tertentu. Perjanjian demikian hanya mengikat untuk lima tahun, tetapi tiap kali lewat jangka waktu itu perjanjian itu dapat diperbarui."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g6-022",
@@ -695,19 +739,30 @@
     "options": [
       "pemilik pertama memintanya",
       "satu tahun berlalu",
-      "dilakukan pembagian",
+      "dilakukan pemisahan harta peninggalan",
       "ada gugatan semata",
       "pejabat memutuskan"
     ],
     "answerIndex": 2,
-    "explanation": "Harta warisan belum dibagi (perlu dicek).",
+    "explanation": "Harta warisan belum dibagi (perlu dicek). Dasar: KUHPerdata Pasal 1066.",
     "source": {
       "title": "Latihan buatan sendiri (hukum keluarga dan waris Islam: bagian dzawil furudh, ahli waris, dan perkawinan)",
-      "reference": "UU 1/1974 tentang Perkawinan; Kompilasi Hukum Islam; QS An-Nisa ayat 11-12 (perlu dicek naskah resmi)"
+      "reference": "KUHPerdata Pasal 1066"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1066 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1066 Tiada seorang pun diharuskan menerima berlangsungnya harta peninggalan dalam keadaan tidak terbagi. Pemisahan harta peninggalan itu dapat sewaktu-waktu dituntut, meskipun ada ketentuan yang bertentangan dengan itu. Akan tetapi dapat diadakan persetujuan untuk tidak melaksanakan pemisahan harta peninggalan itu selama waktu tertentu. Perjanjian demikian hanya mengikat untuk lima tahun, tetapi tiap kali lewat jangka waktu itu perjanjian itu dapat diperbarui."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g6-026",

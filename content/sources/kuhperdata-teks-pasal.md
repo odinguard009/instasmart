@@ -942,3 +942,39 @@
 ## KUHPerdata Pasal 1425
 
 > Pasal 1425 Jika dua orang saling berutang, maka terjadilah antara mereka suatu perjumpaan utang yang menghapuskan utang-utang kedua orang tersebut dengan cara dan dalam hal-hal berikut. Pasal 1426  Perjumpaan terjadi demi hukum, bahkan tanpa setahu debitur, dan kedua utang itu saling menghapuskan pada saat utang itu bersama-sama ada, bertimbal balik untuk jumlah yang sama.
+
+## KUHPerdata Pasal 913
+
+> Pasal 913 Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dan harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat. Pasal 914  Bila pewaris hanya meninggalkan satu orang anak sah dalam garis ke bawah, maka legitieme portie itu terdiri dari seperdua dari harta peninggalan yang sedianya akan diterima anak itu pada pewarisan karena kematian. Bila yang meninggal meninggalkan dua orang anak, maka legitieme portie untuk tiap-tiap anak adalah dua pertiga bagian dari apa yang sedianya akan diterima tiap anak pada pewarisan karena kematian. Dalam hal orang
+
+## KUHPerdata Pasal 913
+
+> Pasal 913 Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dan harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat. Pasal 914  Bila pewaris hanya meninggalkan satu orang anak sah dalam garis ke bawah, maka legitieme portie itu terdiri dari seperdua dari harta peninggalan yang sedianya akan diterima anak itu pada pewarisan karena kematian. Bila yang meninggal meninggalkan dua orang anak, maka legitieme portie untuk tiap-tiap anak adalah dua pertiga bagian dari apa yang sedianya akan diterima tiap anak pada pewarisan karena kematian. Dalam hal orang
+
+## KUHPerdata Pasal 147
+
+> Pasal 147 Perjanjian kawin harus dibuat dengan akta notaris sebelum pernikahan berlangsung, dan akan menjadi batal bila tidak dibuat secara demikian. Perjanjian itu akan mulai berlaku pada saat pernikahan dilangsungkan, tidak boleh ditentukan saat lain untuk itu.
+
+## KUHPerdata Pasal 1057
+
+> Pasal 1057 Penolakan suatu warisan harus dilakukan dengan tegas, dan harus terjadi dengan cara memberikan pernyataan di kepaniteraan Pengadilan Negeri yang dalam daerah hukumnya warisan itu terbuka.
+
+## KUHPerdata Pasal 875
+
+> Pasal 875 Surat wasiat atau testamen adalah sebuah akta berisi pernyataan seseorang tentang apa yang dikehendakinya terjadi setelah ia meninggal, yang dapat dicabut kembali olehnya.
+
+## KUHPerdata Pasal 957
+
+> Pasal 957 Hibah wasiat ialah suatu penetapan khusus, di mana pewaris memberikan kepada satu atau beberapa orang barang-barang tertentu, atau semua barang-barang dan macam tertentu, misalnya, semua barang-barang bergerak atau barang-barang tetap, atau hak pakai hasil atas sebagian atau semua barangnya. Pasal 958  Semua hibah wasiat yang murni dan tidak bersyarat, sejak hari meninggalnya pewaris, memberikan hak kepada penerima hibah wasiat (legitaris), untuk menuntut barang yang dihibahkan, dan hak ini beralih kepada sekalian ahli waris atau penggantinya.
+
+## KUHPerdata Pasal 2
+
+> Pasal 2 Anak yang ada dalam kandungan seorang perempuan dianggap telah lahir, setiap kali kepentingan si anak menghendakinya. Bila telah mati sewaktu dilahirkan, dia dianggap tidak pernah ada.
+
+## KUHPerdata Pasal 1066
+
+> Pasal 1066 Tiada seorang pun diharuskan menerima berlangsungnya harta peninggalan dalam keadaan tidak terbagi. Pemisahan harta peninggalan itu dapat sewaktu-waktu dituntut, meskipun ada ketentuan yang bertentangan dengan itu. Akan tetapi dapat diadakan persetujuan untuk tidak melaksanakan pemisahan harta peninggalan itu selama waktu tertentu. Perjanjian demikian hanya mengikat untuk lima tahun, tetapi tiap kali lewat jangka waktu itu perjanjian itu dapat diperbarui.
+
+## KUHPerdata Pasal 913
+
+> Pasal 913 Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dan harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat. Pasal 914  Bila pewaris hanya meninggalkan satu orang anak sah dalam garis ke bawah, maka legitieme portie itu terdiri dari seperdua dari harta peninggalan yang sedianya akan diterima anak itu pada pewarisan karena kematian. Bila yang meninggal meninggalkan dua orang anak, maka legitieme portie untuk tiap-tiap anak adalah dua pertiga bagian dari apa yang sedianya akan diterima tiap anak pada pewarisan karena kematian. Dalam hal orang

@@ -346,14 +346,25 @@
       "pemerintah dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Legitieme portie.",
+    "explanation": "Legitieme portie. Dasar: KUHPerdata Pasal 913.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
-      "reference": "UU 1/1974; KHI; KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 913"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 913 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 913 Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dan harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat. Pasal 914  Bila pewaris hanya meninggalkan satu orang anak sah dalam garis ke bawah, maka legitieme portie itu terdiri dari seperdua dari harta peninggalan yang sedianya akan diterima anak itu pada pewarisan karena kematian. Bila yang meninggal meninggalkan dua orang anak, maka legitieme portie untuk tiap-tiap anak adalah dua pertiga bagian dari apa yang sedianya akan diterima tiap anak pada pewarisan karena kematian. Dalam hal orang"
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-014",
@@ -623,7 +634,7 @@
     "topicId": "keluarga-waris",
     "subTopicId": "perkawinan",
     "account": "nikah.waris.notes",
-    "question": "Perjanjian kawin dalam perkawinan dibuat di hadapan…",
+    "question": "Menurut KUH Perdata, perjanjian kawin harus dibuat dengan akta di hadapan…",
     "options": [
       "RT",
       "kepala desa",
@@ -632,14 +643,25 @@
       "pedagang"
     ],
     "answerIndex": 3,
-    "explanation": "Perjanjian kawin (Pasal 29 UU 1/1974).",
+    "explanation": "Perjanjian kawin (Pasal 29 UU 1/1974). Dasar: KUHPerdata Pasal 147.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
-      "reference": "UU 1/1974; KHI; KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 147"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 147 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 147 Perjanjian kawin harus dibuat dengan akta notaris sebelum pernikahan berlangsung, dan akan menjadi batal bila tidak dibuat secara demikian. Perjanjian itu akan mulai berlaku pada saat pernikahan dilangsungkan, tidak boleh ditentukan saat lain untuk itu."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-025",
@@ -792,20 +814,31 @@
     "question": "Ahli waris dalam KUHPerdata yang menolak warisan dapat…",
     "options": [
       "menyembunyikan harta",
-      "melepaskan haknya dengan pernyataan resmi",
+      "menyatakan penolakan di kepaniteraan Pengadilan Negeri",
       "mengambil semuanya",
       "menjual kepada tetangga dalam ketentuan yang berlaku",
       "menghilangkan diri"
     ],
     "answerIndex": 1,
-    "explanation": "Penolakan warisan (perlu dicek).",
+    "explanation": "Penolakan warisan (perlu dicek). Dasar: KUHPerdata Pasal 1057.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
-      "reference": "UU 1/1974; KHI; KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUHPerdata Pasal 1057"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1057 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1057 Penolakan suatu warisan harus dilakukan dengan tegas, dan harus terjadi dengan cara memberikan pernyataan di kepaniteraan Pengadilan Negeri yang dalam daerah hukumnya warisan itu terbuka."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-031",

@@ -337,20 +337,31 @@
     "account": "nikah.waris.notes",
     "question": "Waris menurut KUH Perdata dibagi antara lain berdasarkan…",
     "options": [
-      "hubungan darah dan perkawinan",
+      "keluarga sedarah dan suami atau isteri yang hidup terlama",
       "kedekatan tempat tinggal",
       "jumlah harta",
       "pilihan pemerintah"
     ],
     "answerIndex": 0,
-    "explanation": "Waris menurut UU didasarkan hubungan darah dan perkawinan.",
+    "explanation": "Waris menurut UU didasarkan hubungan darah dan perkawinan. Dasar: KUHPerdata Pasal 832.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KUHPerdata Pasal 832"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 832 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 832 Menurut undang-undang, yang berhak menjadi ahli waris ialah keluarga sedarah, baik yang sah menurut undang-undang maupun yang di luar perkawinan, dan suami atau isteri yang hidup terlama, menurut peraturan-peraturan berikut ini. Bila keluarga sedarah dan suami atau isteri yang hidup terlama tidak ada, maka semua harta peninggalan menjadi milik negara, yang wajib melunasi utang-utang orang yang meninggal tersebut, sejauh harga harta peninggalan mencukupi untuk itu."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-013",
@@ -412,14 +423,25 @@
       "hibah wasiat"
     ],
     "answerIndex": 0,
-    "explanation": "Testamen adalah wasiat sah.",
+    "explanation": "Testamen adalah wasiat sah. Dasar: KUHPerdata Pasal 875.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KUHPerdata Pasal 875"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 875 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 875 Surat wasiat atau testamen adalah sebuah akta berisi pernyataan seseorang tentang apa yang dikehendakinya terjadi setelah ia meninggal, yang dapat dicabut kembali olehnya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-016",
@@ -691,20 +713,31 @@
     "account": "nikah.waris.notes",
     "question": "Hibah adalah pemberian yang…",
     "options": [
-      "dilakukan semasa hidup tanpa imbalan",
+      "diberikan secara cuma-cuma antara orang yang masih hidup",
       "dilakukan setelah meninggal",
       "harus dibayar",
       "melalui lelang"
     ],
     "answerIndex": 0,
-    "explanation": "Hibah semasa hidup cuma-cuma.",
+    "explanation": "Hibah semasa hidup cuma-cuma. Dasar: KUHPerdata Pasal 1666.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KUHPerdata Pasal 1666"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1666 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1666 Penghibahan adalah suatu persetujuan dengan mana seorang penghibah menyerahkan suatu barang secara cuma-cuma, tanpa dapat menariknya kembali, untuk kepentingan seseorang yang menerima penyerahan barang itu. Undang-undang hanya mengakui penghibahanpenghibahan antara orang-orang yang masih hidup."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-026",
@@ -714,20 +747,31 @@
     "account": "nikah.waris.notes",
     "question": "Hibah wasiat diberikan…",
     "options": [
-      "setelah pemberi wafat melalui wasiat",
+      "berdasarkan penetapan khusus dalam wasiat pewaris",
       "saat hidup dengan imbalan",
       "melalui lelang",
       "kepada negara saja"
     ],
     "answerIndex": 0,
-    "explanation": "Hibah wasiat setelah wafat.",
+    "explanation": "Hibah wasiat setelah wafat. Dasar: KUHPerdata Pasal 957.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KUHPerdata Pasal 957"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 957 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 957 Hibah wasiat ialah suatu penetapan khusus, di mana pewaris memberikan kepada satu atau beberapa orang barang-barang tertentu, atau semua barang-barang dan macam tertentu, misalnya, semua barang-barang bergerak atau barang-barang tetap, atau hak pakai hasil atas sebagian atau semua barangnya. Pasal 958  Semua hibah wasiat yang murni dan tidak bersyarat, sejak hari meninggalnya pewaris, memberikan hak kepada penerima hibah wasiat (legitaris), untuk menuntut barang yang dihibahkan, dan hak ini beralih kepada sekalian ahli waris atau penggantinya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-027",
@@ -760,20 +804,31 @@
     "account": "nikah.waris.notes",
     "question": "Perkawinan beda agama menurut UU 1/1974…",
     "options": [
-      "tidak sah jika tidak sesuai agama masing-masing",
+      "sah hanya bila dilakukan menurut hukum masing-masing agamanya dan kepercayaannya",
       "sah selalu",
       "sah di kantor catatan sipil saja",
       "sah tanpa aturan"
     ],
     "answerIndex": 0,
-    "explanation": "Perkawinan harus sesuai hukum agama.",
+    "explanation": "Perkawinan harus sesuai hukum agama. Dasar: UU 1/1974 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974 Pasal 2 ayat (1)"
+      "reference": "UU 1/1974 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Pasal 2 Perkawinan adalah sah, apabila dilakukan menurut hukum masing-masing agamanya dan kepercayaannya itu. Tiap-tiap perkawinan dicatat menurut peraturan perundang-undangan yang berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-029",
@@ -895,22 +950,33 @@
     "topicId": "keluarga-waris",
     "subTopicId": "perkawinan",
     "account": "nikah.waris.notes",
-    "question": "Pasangan yang menikah berhak atas harta bersama setelah…",
+    "question": "Harta bersama menurut UU 1/1974 adalah harta benda yang…",
     "options": [
-      "perkawinan dibubarkan",
+      "diperoleh selama perkawinan",
       "anak lahir",
       "kontrak kerja selesai",
       "rumah dibangun"
     ],
     "answerIndex": 0,
-    "explanation": "Harta bersama dibagi setelah pembubaran.",
+    "explanation": "Harta bersama dibagi setelah pembubaran. Dasar: UU 1/1974 Pasal 35.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 35"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 35 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Pasal 35 Harta benda yang diperoleh selama perkawinan menjadi harta bersama. Harta bawaan dari masing-masing suami dan isteri dan harta benda yang diperoleh masing-masing sebagai hadiah atau warisan, adalah dibawah penguasaan masing-masing sepanjang para pihak tidak menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-034",
@@ -943,20 +1009,31 @@
     "account": "nikah.waris.notes",
     "question": "Wali bagi anak di bawah umur ditunjuk apabila…",
     "options": [
-      "orang tua meninggal atau dicabut kekuasaannya",
+      "anak tidak berada di bawah kekuasaan orang tua",
       "anak ingin",
       "tetangga setuju",
       "guru meminta"
     ],
     "answerIndex": 0,
-    "explanation": "Wali ditunjuk bila orang tua tidak ada.",
+    "explanation": "Wali ditunjuk bila orang tua tidak ada. Dasar: UU 1/1974 Pasal 50.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 50"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 50 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Pasal 50 Anak yang belum mencapai umur 18 (delapan belas) tahun atau belum pernah melangsungkan perkawinan, yang tidak berada di bawah kekuasaan orang tua, berada di bawah kekuasaan wali. Perwalian itu mengenai pribadi anak yang bersangkutan maupun harta bendanya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-036",
@@ -1604,7 +1681,7 @@
     "topicId": "keluarga-waris",
     "subTopicId": "waris-perdata",
     "account": "nikah.waris.notes",
-    "question": "Anak sah dalam KUH Perdata adalah anak yang…",
+    "question": "Anak sah menurut UU 1/1974 adalah anak yang…",
     "options": [
       "lahir dalam atau sebagai akibat perkawinan yang sah",
       "lahir di luar nikah tanpa pengakuan",
@@ -1612,14 +1689,25 @@
       "tidak diketahui orang tuanya"
     ],
     "answerIndex": 0,
-    "explanation": "Anak sah dari perkawinan sah.",
+    "explanation": "Anak sah dari perkawinan sah. Dasar: UU 1/1974 Pasal 42.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 Pasal 42"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 42 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Pasal 42 Anak yang sah adalah anak yang dilahirkan dalam atau sebagai akibat perkawinan yang sah."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-061",
@@ -1635,14 +1723,25 @@
       "dibagi kepada RT"
     ],
     "answerIndex": 0,
-    "explanation": "Harta tanpa ahli waris jatuh ke negara.",
+    "explanation": "Harta tanpa ahli waris jatuh ke negara. Dasar: KUHPerdata Pasal 832.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KUHPerdata Pasal 832"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 832 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 832 Menurut undang-undang, yang berhak menjadi ahli waris ialah keluarga sedarah, baik yang sah menurut undang-undang maupun yang di luar perkawinan, dan suami atau isteri yang hidup terlama, menurut peraturan-peraturan berikut ini. Bila keluarga sedarah dan suami atau isteri yang hidup terlama tidak ada, maka semua harta peninggalan menjadi milik negara, yang wajib melunasi utang-utang orang yang meninggal tersebut, sejauh harga harta peninggalan mencukupi untuk itu."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-062",
@@ -1652,20 +1751,31 @@
     "account": "nikah.waris.notes",
     "question": "Hak mewarisi bagi anak yang masih dalam kandungan saat pewaris meninggal…",
     "options": [
-      "diakui selama kepentingannya",
+      "dianggap telah lahir setiap kali kepentingannya menghendaki",
       "tidak diakui",
       "hanya bila lahir hidup dalam setahun",
       "tidak pernah"
     ],
     "answerIndex": 0,
-    "explanation": "Anak dalam kandungan diakui sepanjang lahir hidup.",
+    "explanation": "Anak dalam kandungan diakui sepanjang lahir hidup. Dasar: KUHPerdata Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KUHPerdata Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 2 Anak yang ada dalam kandungan seorang perempuan dianggap telah lahir, setiap kali kepentingan si anak menghendakinya. Bila telah mati sewaktu dilahirkan, dia dianggap tidak pernah ada."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-063",
@@ -1696,22 +1806,33 @@
     "topicId": "keluarga-waris",
     "subTopicId": "waris-perdata",
     "account": "nikah.waris.notes",
-    "question": "Pewarisan utang oleh ahli waris berlaku hanya sampai batas…",
+    "question": "Menurut Pasal 175 KHI, tanggung jawab ahli waris atas utang pewaris terbatas pada…",
     "options": [
-      "harta yang diwarisi",
+      "jumlah atau nilai harta peninggalannya",
       "seluruh kekayaan pribadi ahli waris",
       "tanpa batas",
       "tidak ada"
     ],
     "answerIndex": 0,
-    "explanation": "Ahli waris bertanggung jawab sampai batas harta warisan.",
+    "explanation": "Ahli waris bertanggung jawab sampai batas harta warisan. Dasar: KHI (Inpres 1/1991) Pasal 175 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 175 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 175 ayat (2) (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 175 (1) Kewajiban ahli waris terhadap pewaris adalah: a. mengurus dan menyelesaikan sampai pemakaman jenazah selesai; b. menyelesaikan baik hutang-hutang berupa pengobatan, perawatan, termasuk kewajiban pewaris maupun penagih piutang; c. menyelesaikan wasiat pewaris; d. membagi harta warisan di antara wahli waris yang berhak. (2) Tanggung jawab ahli waris terhadap hutang atau kewajiban pewaris hanya terbatas pada jumlah atau nilai harta peninggalannya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-065",

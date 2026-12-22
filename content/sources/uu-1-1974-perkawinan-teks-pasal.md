@@ -133,3 +133,23 @@
 ## UU 1/1974 Pasal 29 ayat (1)
 
 > Pada waktu atau sebelum perkawinan dilangsungkan, kedua pihak atas persetujuan bersama dapat mengadakan perjanjian tertulis yang disahkan oleh Pegawai pencatat perkawinan, setelah mana isinya berlaku juga terhadap pihak ketiga sepanjang pihak ketiga tersangkut.
+
+## UU 1/1974 Pasal 37
+
+> Pasal 37 Bila perkawinan putus karena perceraian, harta bersama diatur menurut hukumnya masing-masing.
+
+## UU 1/1974 Pasal 2
+
+> Pasal 2 Perkawinan adalah sah, apabila dilakukan menurut hukum masing-masing agamanya dan kepercayaannya itu. Tiap-tiap perkawinan dicatat menurut peraturan perundang-undangan yang berlaku.
+
+## UU 1/1974 Pasal 35
+
+> Pasal 35 Harta benda yang diperoleh selama perkawinan menjadi harta bersama. Harta bawaan dari masing-masing suami dan isteri dan harta benda yang diperoleh masing-masing sebagai hadiah atau warisan, adalah dibawah penguasaan masing-masing sepanjang para pihak tidak menentukan lain.
+
+## UU 1/1974 Pasal 50
+
+> Pasal 50 Anak yang belum mencapai umur 18 (delapan belas) tahun atau belum pernah melangsungkan perkawinan, yang tidak berada di bawah kekuasaan orang tua, berada di bawah kekuasaan wali. Perwalian itu mengenai pribadi anak yang bersangkutan maupun harta bendanya.
+
+## UU 1/1974 Pasal 42
+
+> Pasal 42 Anak yang sah adalah anak yang dilahirkan dalam atau sebagai akibat perkawinan yang sah.

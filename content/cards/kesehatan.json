@@ -446,15 +446,26 @@
       "Perlu penetapan dari ketua pengadilan negeri"
     ],
     "answerIndex": 2,
-    "explanation": "Ayat (9)-(11): tidak diperlukan persetujuan; tindakan berdasarkan kepentingan terbaik pasien yang diputuskan tenaga medis/kesehatan, lalu diinformasikan setelah pasien cakap atau wakilnya hadir.",
+    "explanation": "Ayat (9)-(11): tidak diperlukan persetujuan; tindakan berdasarkan kepentingan terbaik pasien yang diputuskan tenaga medis/kesehatan, lalu diinformasikan setelah pasien cakap atau wakilnya hadir. Dasar: UU 17/2023 Pasal 293 ayat (9)-(10).",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 293 ayat (9)-(11)",
+      "reference": "UU 17/2023 Pasal 293 ayat (9)-(10)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 293 ayat (9)-(10) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(9) Dalam hal keadaan Pasien sebagaimana dimaksud pada ayat (6) tidak cakap dan memerlukan tindakan Gawat Darurat, tetapi tidak ada pihak yang dapat dimintai persetujuan, tidak diperlukan persetujuan tindakan. (10) Tindakan sebagaimana dimaksud pada ayat (9) dilakukan berdasarkan kepentingan terbaik Pasien yang diputuskan oleh Tenaga Medis atau Tenaga Kesehatan yang memberikan pelayanan kepada Pasien."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-isi-penjelasan",
@@ -1266,23 +1277,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Menurut Pasal 291 ayat (2), standar profesi tiap jenis tenaga medis disusun oleh Konsil serta Kolegium dan ditetapkan oleh…",
+    "question": "Menurut Pasal 291 ayat (2) UU 17/2023 sebagaimana dimaknai Putusan MK 182/PUU-XXII/2024, standar profesi tiap jenis tenaga medis disusun oleh Konsil serta Kolegium…",
     "options": [
-      "Majelis Kehormatan",
-      "Organisasi profesi",
-      "Menteri",
-      "Presiden"
+      "dengan persetujuan Majelis Disiplin Profesi",
+      "dengan melibatkan organisasi profesi yang ditetapkan oleh Menteri yang hanya bersifat administratif",
+      "dan ditetapkan dengan Peraturan Presiden",
+      "dengan persetujuan Dewan Perwakilan Rakyat"
     ],
-    "answerIndex": 2,
-    "explanation": "Pasal 291 ayat (2): disusun oleh Konsil serta Kolegium dan ditetapkan oleh Menteri. Standar pelayanan diatur dengan Peraturan Menteri (ayat (3)).",
+    "answerIndex": 1,
+    "explanation": "Sejak Putusan MK 182/PUU-XXII/2024 (30 Januari 2026), frasa \"dan ditetapkan oleh Menteri\" dimaknai: dengan melibatkan organisasi profesi yang ditetapkan oleh Menteri yang hanya bersifat administratif. Dasar: UU 17/2023 Pasal 291 ayat (2) sebagaimana dimaknai Putusan MK 182/PUU-XXII/2024.",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 291",
+      "reference": "UU 17/2023 Pasal 291 ayat (2) sebagaimana dimaknai Putusan MK 182/PUU-XXII/2024",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 291 ayat (2) sebagaimana dimaknai Putusan MK 182/PUU-XXII/2024 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-putusan-mk.md",
+          "quote": "sehingga norma Pasal 291 ayat (2) selengkapnya berbunyi “Standar profesi sebagaimana dimaksud pada ayat (1) untuk setiap jenis Tenaga Medis dan Tenaga Kesehatan disusun oleh Konsil serta Kolegium dengan melibatkan organisasi profesi yang ditetapkan oleh Menteri yang hanya bersifat administratif”"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-uu-kendali-mutu",
@@ -1678,15 +1700,26 @@
       "Kamar VIP gratis"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 189 ayat (1) huruf f: fasilitas bagi pasien tidak mampu, pelayanan gawat darurat tanpa uang muka, ambulans gratis, dll.",
+    "explanation": "Pasal 189 ayat (1) huruf f: fasilitas bagi pasien tidak mampu, pelayanan gawat darurat tanpa uang muka, ambulans gratis, dll. Dasar: UU 17/2023 Pasal 189 ayat (1) huruf f.",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 189 ayat (1) huruf f",
+      "reference": "UU 17/2023 Pasal 189 ayat (1) huruf f",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 189 ayat (1) huruf f (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "f. melaksanakan fungsi sosial antara lain dengan memberikan fasilitas pelayanan bagi Pasien tidak mampu atau miskin, pelayanan Gawat Darurat tanpa uang muka, ambulans gratis,"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-rs-rs-tolak-keinginan",
@@ -1702,10 +1735,10 @@
       "Berkewajiban menolak keinginan tersebut"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 189 ayat (1) huruf k: RS wajib menolak keinginan pasien yang bertentangan dengan standar profesi, etika, dan peraturan.",
+    "explanation": "Pasal 189 ayat (1) huruf k: RS wajib menolak keinginan pasien yang bertentangan dengan standar profesi, etika, dan peraturan. Dasar: UU 17/2023 Pasal 189 ayat (1) huruf k.",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 189 ayat (1) huruf k",
+      "reference": "UU 17/2023 Pasal 189 ayat (1) huruf k",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
     "needsVerification": true,
@@ -1726,15 +1759,26 @@
       "Menjadikan seluruh lingkungannya kawasan tanpa rokok"
     ],
     "answerIndex": 3,
-    "explanation": "Seluruh lingkungan RS adalah kawasan tanpa rokok, bukan hanya ruang rawat.",
+    "explanation": "Seluruh lingkungan RS adalah kawasan tanpa rokok, bukan hanya ruang rawat. Dasar: UU 17/2023 Pasal 189 ayat (1) huruf t.",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 189 ayat (1) huruf t",
+      "reference": "UU 17/2023 Pasal 189 ayat (1) huruf t",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 189 ayat (1) huruf t (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "t. memberlakukan seluruh lingkungan Rumah Sakit sebagai kawasan tanpa rokok."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-rs-rs-sanksi",
@@ -1750,15 +1794,26 @@
       "Ganti rugi kepada negara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 189 ayat (2): pelanggaran kewajiban dikenai sanksi administratif.",
+    "explanation": "Pasal 189 ayat (2): pelanggaran kewajiban dikenai sanksi administratif. Dasar: UU 17/2023 Pasal 189 ayat (2).",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 189 ayat (2)",
+      "reference": "UU 17/2023 Pasal 189 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 189 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Pelanggaran atas kewajiban sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-rs-rs-info-hak",
@@ -1798,15 +1853,26 @@
       "Sarana ibadah, parkir, ruang tunggu, sarana disabilitas"
     ],
     "answerIndex": 3,
-    "explanation": "Huruf i menyebut sarana ibadah, tempat parkir, ruang tunggu, sarana untuk penyandang disabilitas, wanita menyusui, anak-anak, dan lansia.",
+    "explanation": "Huruf i menyebut sarana ibadah, tempat parkir, ruang tunggu, sarana untuk penyandang disabilitas, wanita menyusui, anak-anak, dan lansia. Dasar: UU 17/2023 Pasal 189 ayat (1) huruf i.",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 189 ayat (1) huruf i",
+      "reference": "UU 17/2023 Pasal 189 ayat (1) huruf i",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 189 ayat (1) huruf i (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "i. menyediakan sarana dan prasarana umum yang layak, antara lain sarana ibadah, tempat parkir, ruang tunggu, sarana untuk penyandang disabilitas, wanita menyusui, anak-anak, dan lanjut usia;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-rs-hak-rs",
@@ -1857,15 +1923,26 @@
       "Boleh, sesuai ketentuan peraturan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 191 huruf g: mempromosikan layanan sesuai ketentuan peraturan.",
+    "explanation": "Pasal 191 huruf g: mempromosikan layanan sesuai ketentuan peraturan. Dasar: UU 17/2023 Pasal 191 huruf g.",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 191 huruf g",
+      "reference": "UU 17/2023 Pasal 191 huruf g",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 191 huruf g (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "g. mempromosikan layanan Kesehatan yang ada di Rumah Sakit sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-rs-tolak-pengobatan",
@@ -2056,10 +2133,10 @@
       "Membeli alat kesehatan"
     ],
     "answerIndex": 0,
-    "explanation": "Huruf b: memakai alat, metode, atau cara lain yang menimbulkan kesan ia tenaga medis/kesehatan ber-STR/SIP.",
+    "explanation": "Huruf b: memakai alat, metode, atau cara lain yang menimbulkan kesan ia tenaga medis/kesehatan ber-STR/SIP. Dasar: UU 17/2023 Pasal 312 huruf b.",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 312 huruf b",
+      "reference": "UU 17/2023 Pasal 312 huruf b",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
     "needsVerification": true,

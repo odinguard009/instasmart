@@ -279,3 +279,35 @@
 ## UU 17/2023 Pasal 285 ayat (1)
 
 > Pasal 285 (1) Tenaga Medis dan Tenaga Kesehatan dalam menjalankan praktik harus dilakukan sesuai dengan kewenangan yang didasarkan pada kompetensi yang dimilikinya. (2) Tenaga EUl( INOONESI.A -L22- (2) Tenaga Medis dan T
+
+## UU 17/2023 Pasal 293 ayat (9)-(10)
+
+> (9) Dalam hal keadaan Pasien sebagaimana dimaksud pada ayat (6) tidak cakap dan memerlukan tindakan Gawat Darurat, tetapi tidak ada pihak yang dapat dimintai persetujuan, tidak diperlukan persetujuan tindakan. (10) Tindakan sebagaimana dimaksud pada ayat (9) dilakukan berdasarkan kepentingan terbaik Pasien yang diputuskan oleh Tenaga Medis atau Tenaga Kesehatan yang memberikan pelayanan kepada Pasien.
+
+## UU 17/2023 Pasal 189 ayat (1) huruf f
+
+> f. melaksanakan fungsi sosial antara lain dengan memberikan fasilitas pelayanan bagi Pasien tidak mampu atau miskin, pelayanan Gawat Darurat tanpa uang muka, ambulans gratis,
+
+## UU 17/2023 Pasal 189 ayat (1) huruf k
+
+> k. menolak keinginan Pasien yang bertentangan dengan standar profesi dan etika serta ketentuan peraturan perundang-undangan;
+
+## UU 17/2023 Pasal 189 ayat (1) huruf t
+
+> t. memberlakukan seluruh lingkungan Rumah Sakit sebagai kawasan tanpa rokok.
+
+## UU 17/2023 Pasal 189 ayat (2)
+
+> (2) Pelanggaran atas kewajiban sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan.
+
+## UU 17/2023 Pasal 189 ayat (1) huruf i
+
+> i. menyediakan sarana dan prasarana umum yang layak, antara lain sarana ibadah, tempat parkir, ruang tunggu, sarana untuk penyandang disabilitas, wanita menyusui, anak-anak, dan lanjut usia;
+
+## UU 17/2023 Pasal 191 huruf g
+
+> g. mempromosikan layanan Kesehatan yang ada di Rumah Sakit sesuai dengan ketentuan peraturan perundang-undangan.
+
+## UU 17/2023 Pasal 312 huruf b
+
+> b. menggunakan alat, metode, atau cara lain dalam memberikan pelayanan kepada masyarakat yang menimbulkan kesan yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan yang telah memiliki STR dan/atau SIP;

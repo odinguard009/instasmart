@@ -11,3 +11,7 @@
 
 > Pasal 48 (1) Dalam hal suatu Badan atau Pejabat Tata Usaha Negara diberi wewenang oleh atau berdasarkan peraturan perundang-undangan untuk menyelesaikan secara administratif sengketa Tata Usaha Negara tertentu, maka batal atau tidak sah, dengan atau tanpa disertai tuntutan ganti rugi dan/administratif yang tersedia. (2) Pengadilan baru berwenang memeriksa, memutus, dan menyelesaikan sengketa Tata Usaha Negara sebagaimana dimaksud dalam ayat (1) jika seluruh upaya administratif yang bersangkutan telah digunakan.
 
+
+## UU 5/1986 Pasal 3
+
+> (2) Jika suatu Badan atau Pejabat Tata Usaha Negara tidak mengeluarkan keputusan yang dimohon, sedangkan jangka waktu sebagaimana ditentukan data peraturan perundang-undangan dimaksud telah lewat, maka Badan atau Pejabat Tata Usaha Negara tersebut dianggap telah menolak mengeluarkan keputusan yang dimaksud.

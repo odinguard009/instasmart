@@ -184,23 +184,34 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Dokter yang melanggar disiplin kedokteran diperiksa oleh…",
+    "question": "Menurut Pasal 304 UU 17/2023, pelanggaran disiplin profesi tenaga medis ditentukan oleh…",
     "options": [
       "Komisi Pemilihan Umum",
       "Badan Pertanahan",
       "Ombudsman semata",
       "Komisi Yudisial semata dalam ketentuan yang berlaku",
-      "Majelis Kehormatan Disiplin Kedokteran Indonesia"
+      "Majelis di bidang disiplin profesi yang dibentuk Menteri"
     ],
     "answerIndex": 4,
-    "explanation": "MKDKI (perlu dicek).",
+    "explanation": "Pasal 304 ayat (2)-(3) UU 17/2023: Menteri membentuk majelis yang menentukan ada tidaknya pelanggaran disiplin profesi.",
     "source": {
       "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 17/2023 Pasal 304"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 304 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Dalam rangka penegakan disiplin profesi sebagaimana dimaksud pada ayat (1), Menteri membentuk majelis yang melaksanakan tugas di bidang disiplin profesi."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-009",
@@ -579,23 +590,34 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Pasien yang merasa dirugikan dapat mengajukan pengaduan kepada…",
+    "question": "Menurut Pasal 305 ayat (1) UU 17/2023, pasien yang dirugikan tindakan tenaga medis dapat mengadu kepada…",
     "options": [
       "bank",
       "kantor pajak",
-      "Majelis Kehormatan Disiplin Kedokteran atau lembaga terkait",
+      "Majelis disiplin profesi (majelis sebagaimana dimaksud Pasal 304)",
       "kantor kelurahan semata dalam ketentuan yang berlaku",
       "kepolisian lalu lintas"
     ],
     "answerIndex": 2,
-    "explanation": "Pengaduan pasien (perlu dicek).",
+    "explanation": "Pasal 305 ayat (1) UU 17/2023: pasien atau keluarganya dapat mengadukan kepada majelis sebagaimana dimaksud dalam Pasal 304.",
     "source": {
       "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "reference": "UU 17/2023 Pasal 305 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 305 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(1) Pasien atau keluarganya yang kepentingannya dirugikan atas tindakan Tenaga Medis atau Tenaga Kesehatan dalam memberikan Pelayanan Kesehatan dapat mengadukan kepada majelis sebagaimana dimaksud dalam Pasal 304."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-026",

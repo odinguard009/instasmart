@@ -477,10 +477,10 @@
       "20 persen"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 245 UU 7/2017.",
+    "explanation": "Pasal 245 UU 7/2017. Dasar: UU 7/2017 Pasal 245.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 245"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1099,14 +1099,25 @@
       "PPS"
     ],
     "answerIndex": 4,
-    "explanation": "PPS: panitia pemutakhiran data pemilih tingkat desa.",
+    "explanation": "PPS: panitia pemutakhiran data pemilih tingkat desa. Dasar: UU 7/2017 Pasal 54.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 54"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 54 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "PPS dibentuk untuk menyelenggarakan pemilu di keluralran/desa. PPS berkedudukan di kelurahan/desa. PPS dibentuk oleh KPU Kabupaten/Kota paling lambat 6 (enam) bulan sebelum Penyelenggaraan pemilu dan dibubarkan paling lambat 2 (dua) bulan setelah hari pemungutan suara. Dalam hal terjadi penghitungan dan pemungutan suara ulang, Pemilu susulan, dan Pemilu lanjutan, masa kerja PPS dtperpanjang dan PPS dibubarkan paling lambat 2 (dua) bulan setelah pemungutan suara dimaksud."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-049",

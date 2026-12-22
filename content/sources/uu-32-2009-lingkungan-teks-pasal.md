@@ -177,3 +177,11 @@
 ## UU 32/2009 Pasal 98
 
 > (1) Setiap orang yang dengan sengaja melakukan perbuatan yang mengakibatkan dilampauinya baku mutu udara ambien, baku mutu air, baku mutu air laut, atau kriteria baku kerusakan lingkungan hidup, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan denda paling sedikit Rp3.000.000.000,00 (tiga miliar rupiah) dan paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).
+
+## UU 32/2009 Pasal 74
+
+> (1) Pejabat pengawas lingkungan hidup sebagaimana dimaksud dalam Pasal 71 ayat (3) berwenang: a. melakukan pemantauan; b. meminta keterangan; c. membuat salinan dari dokumen dan/atau membuat catatan yang diperlukan; d. memasuki tempat tertentu; e. memotret; f. membuat rekaman audio visual; g. mengambil sampel; h. memeriksa peralatan; i. memeriksa instalasi dan/atau alat transportasi; dan/atau j. menghentikan pelanggaran tertentu. (2) Dalam melaksanakan tugasnya, pejabat pengawas lingkungan hidup dapat melakukan koordinasi dengan pejabat penyidik pegawai negeri sipil. (3) Penanggung jawab usaha dan/atau kegiatan dilarang menghalangi pelaksanaan tugas pejabat pengawas lingkungan hidup.
+
+## UU 32/2009 Pasal 14
+
+> Instrumen pencegahan pencemaran dan/atau kerusakan lingkungan hidup terdiri atas: a. KLHS; b. tata ruang; c. baku mutu lingkungan hidup; d. kriteria baku kerusakan lingkungan hidup; e. amdal; f. UKL-UPL; g. perizinan; h. instrumen ekonomi lingkungan hidup; i. peraturan perundang-undangan berbasis lingkungan hidup; j. anggaran berbasis lingkungan hidup; k. analisis risiko lingkungan hidup; l. audit lingkungan hidup; dan m. instrumen lain sesuai dengan kebutuhan dan/atau perkembangan ilmu pengetahuan. Paragraf 1 Kajian Lingkungan Hidup Strategis

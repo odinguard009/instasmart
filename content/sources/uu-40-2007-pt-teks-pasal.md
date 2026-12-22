@@ -157,3 +157,7 @@
 ## UU 40/2007 Pasal 1
 
 > Penggabungan adalah perbuatan hukum yang dilakukan oleh satu Perseroan atau lebih untuk menggabungkan diri dengan Perseroan lain yang telah ada yang mengakibatkan aktiva dan pasiva dari Perseroan yang menggabungkan diri beralih karena hukum kepada Perseroan yang menerima penggabungan dan selanjutnya status badan hukum Perseroan yang menggabungkan diri berakhir karena hukum. Peleburan adalah perbuatan hukum yang dilakukan oleh dua Perseroan atau lebih untuk meleburkan diri dengan cara mendirikan satu Perseroan baru yang karena hukum memperoleh aktiva dan pasiva dari Perseroan yang meleburkan diri dan status badan hukum Perseroan yang meleburkan diri berakhir karena hukum.
+
+## UU 40/2007 Pasal 142
+
+> (2) Dalam hal terjadi pembubaran Perseroan sebagaimana dimaksud pada ayat (1), a. wajib diikuti dengan likuidasi yang dilakukan oleh likuidator atau kurator; dan b. Perseroan tidak dapat melakukan perbuatan hukum, kecuali diperlukan untuk membereskan semua urusan Perseroan dalam rangka likuidasi. (3) Dalam hal pembubaran terjadi berdasarkan keputusan RUPS, jangka waktu berdirinya yang ditetapkan dalam anggaran dasar telah berakhir atau dengan dicabutnya kepailitan berdasarkan keputusan pengadilan niaga dan RUPS tidak menunjuk likuidator, Direksi bertindak selaku likuidator.

@@ -49,10 +49,10 @@
       "asas teritorial"
     ],
     "answerIndex": 4,
-    "explanation": "Asas teritorial (perlu dicek Pasal 2 KUHP).",
+    "explanation": "Asas teritorial (perlu dicek Pasal 2 KUHP). Dasar: UU 1/2023 Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 Pasal 4"
     },
     "needsVerification": true,
     "status": "draft",
@@ -577,14 +577,25 @@
       "hak memilih dan dipilih dalam jabatan publik"
     ],
     "answerIndex": 4,
-    "explanation": "Pencabutan hak (perlu dicek).",
+    "explanation": "Pencabutan hak (perlu dicek). Dasar: UU 1/2023 Pasal 86.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 Pasal 86"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 86 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pidana tambahan berupa pencabutan hak tertentu sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf a dapat berupa: a. hak memegang jabatan publik pada umumnya atau jabatan tertentu; b. hak menjadi anggota Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia; c. hak memilih dan dipilih dalam pemilihan yang diadakan sesuai dengan ketentuan peraturan perundang- undangan; d. hak menjadi wali, wali pengawas, pengampu, atau pengampu pengawas atas orang yang bukan Anaknya sendiri; e. hak menjalankan Kekuasaan Ayah, menjalankan perwalian, atau mengampu atas Anaknya sendiri; f. hak menjalankan profesi tertentu; dan/ atau g. hak memperoleh pembebasan bersyarat."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-025",

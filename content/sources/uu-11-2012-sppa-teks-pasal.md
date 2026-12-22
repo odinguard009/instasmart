@@ -182,3 +182,11 @@
 ## UU 11/2012 Pasal 23 ayat (2)
 
 > (2) Dalam setiap tingkat pemeriksaan, Anak Korban atau Anak Saksi wajib didampingi oleh orang tua dan/atau orang yang dipercaya oleh Anak Korban dan/atau Anak Saksi, atau Pekerja Sosial.
+
+## UU 11/2012 Pasal 81
+
+> (5) Pidana penjara terhadap Anak hanya digunakan sebagai upaya terakhir. (6) Jika tindak pidana yang dilakukan Anak merupakan tindak pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup , pidana yang dijatuhkan adalah pidana penjara paling lama 10 (sepuluh) tahun.
+
+## UU 11/2012 Pasal 1
+
+> Dalam Undang-Undang ini yang dimaksud dengan: 1. Sistem Peradilan Pidana Anak adalah keseluruhan proses penyelesaian perkara Anak yang berhadapan dengan hukum, mulai tahap penyelidikan sampai dengan tahap pembimbingan setelah menjalani pidana. 2. Anak . . . - 3 - 2. Anak yang Berhadapan dengan Hukum adalah anak yang berkonflik dengan hukum, anak yang menjadi korban tindak pidana, dan anak yang menjadi saksi tindak pidana. 3. Anak yang Berkonflik dengan Hukum yang selanjutnya disebut Anak adalah anak yang telah berumur 12 (dua belas) tahun, tetapi belum berumur 18 (delapan belas) tahun yang diduga melakukan tindak pidana. 4.

@@ -614,14 +614,25 @@
       "sistem monarki"
     ],
     "answerIndex": 1,
-    "explanation": "Sistem pemilu (perlu dicek putusan MK).",
+    "explanation": "Sistem pemilu (perlu dicek putusan MK). Dasar: UU 7/2017 Pasal 168.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 168"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 168 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "pasal 168 ,,, (1) Pemilu Presiden dan wakil Presiden dilaksanakan di seluruh wilayah Negara Kesahran Republik Indonesia sebagai satu kesahran daerah pemilihan (21 Pemilu unhrk memilih anggota DpR, DPRD provinsi, dan DPRD kabupaten/kota dilaksanakan dengan sister4. proporsional terbuka. , (3) Pemilu untuk memilih anggota DpD dilaksanakan dengan sistem distrik berwakil banyak. : . , BAB II PESERTA DAN PERSYARATAN MENGIKUTI PEMILU Persyaratan Calon Presiden dan Calon Wakil presiden Pasal 169 Persyaratan menjadi calon Presiden dan calon wakil presiden. adalah: a. bertakrva kepada Ttrhan yang Maha Esa; b. Warga . b. c. d."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-028",

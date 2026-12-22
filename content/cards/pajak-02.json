@@ -404,14 +404,25 @@
       "cukai"
     ],
     "answerIndex": 0,
-    "explanation": "Pajak daerah dipungut dan dikelola oleh pemerintah daerah.",
+    "explanation": "Pajak daerah dipungut dan dikelola oleh pemerintah daerah. Dasar: UU 14/2002 Pasal 1.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
-      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+      "reference": "UU 14/2002 Pasal 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2002 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-teks-pasal.md",
+          "quote": "Dalam Undang-undang ini yang dimaksud dengan : 1. Pejabat yang berwenang adalah Direktur Jenderal Pajak, Direktur Jenderal Bea dan Cukai, Gubernur, Bupati/Walikota, atau pejabat yang ditunjuk untuk melaksanakan peraturan perundang-undangan perpajakan. 2. Pajak adalah semua jenis Pajak yang dipungut oleh Pemerintah Pusat, termasuk Bea Masuk dan Cukai, dan Pajak yang dipungut oleh Pemerintah Daerah, berdasarkan peraturan perundang-undangan yang berlaku. 3. Peraturan perundang-undangan perpajakan adalah semua peraturan di bidang perpajakan. 4."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen-019",

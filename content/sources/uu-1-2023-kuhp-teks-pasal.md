@@ -141,3 +141,47 @@
 ## UU 1/2023 Pasal 15
 
 > (1) Persiapan melakukan Tindak Pidana terjadi jika pelaku berusaha untuk mendapatkan atau menyiapkan sarana berupa alat, mengumpulkan informasi atau men5rusun perencanaan tindakan, atau melakukan tindakan serupa yang dimaksudkan untuk menciptakan kondisi untuk dilakukannya suatu perbuatan yang secara langsung ditujukan bagi penyelesaian Tindak Pidana. (21 Persiapan melakukan Tindak Pidana dipidana, jika ditentukan secara tegas dalam Undang-Undang. (3) Pidana untuk persiapan melakukan Tindak Pidana paling banyak l/2 (satu per dua) dari maksimum ancarnan pidana pokok untuk Tindak Pidana yang bersangkutan.
+
+## UU 1/2023 Pasal 21
+
+> (1) Setiap Orang dipidana sebagai pembantu Tindak Pidana jika dengan sengaja: a. memberi kesempatan, sar€rna, atau keterangan untuk melakukan Tindak Pidana; atau b. memberi bantuan pada waktu Tindak Pidana dilakukan. (21 Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku untuk pembantuan melakukan Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II. (3) Pidana untuk pembantuan melakukan Tindak Pidana paling banyak 213 (dua per tiga) dari maksimum ancarnan pidana pokok untuk Tindak Pidana yang bersangkutan. (41 Pembantuan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.
+
+## UU 1/2023 Pasal 70
+
+> (1) Dengan tetap mempertimbangkan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54, pidana penjara sedapat mungkin tidak dijatuhkan jika ditemukan keadaan: a. terdakwa adalah Anak; b. terdakwa berumur di atas 75 (tujuh puluh lima) tahun; c. terdakwa baru pertama kali melakukan Tindak Pidana; d. kerugian dan penderitaan Korban tidak terlalu besar; e. terdakwa telah membayar ganti rugi kepada Korban; f.terdakwa... www.peraturan.go.id REFUBIJK INDONESIA f. terdakwa tidak menyadari bahwa Tindak Pidana yang dilakukan akan menimbulkan kerugian yang besar; g. Tindak Pidana terjadi karena hasutan yang sangat kuat dari orang lain; h. Korban Tindak Pidana mendorong atau menggerakkan terjadinya Tindak Pidana tersebut; i.
+
+## UU 1/2023 Pasal 70
+
+> penjatuhan pidana yang lebih ringan tidak akan mengurangi sifat berat Tindak Pidana yang dilakukan terdakwa; n. Tindak Pidana terjadi di kalangan keluarga; dan/ atau o. Tindak Pidana terjadi karena kealpaan. (21 Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi: a. Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih; b. Tindak Pidana yang diancam dengan pidana minimum khusus; c. Tindak Pidana tertentu yang sangat membahayakan atau merugikan masyarakat; atau d.
+
+## UU 1/2023 Pasal 72
+
+> (3) Pidana denda yang dapat dijatuhkan berdasarkan ketentuan sebagaimana dimaksud pada ayat (1) adalah pidana denda paling banyak kategori V dan pidana denda paling sedikit kategori III. (41 Ketentuan sebagaimana dimaksud pada ayat (21 huruf c tidak berlaku bagi orang yang pernah dijatuhi pidana penjara untuk Tindak Pidana yang dilakukan sebelum berumur 18 (delapan belas) tahun. Pasal T2 (1) Narapidana yang telah menjalani paling singkat 2l 3 ldua per tiga) dari pidana penjara yang dijatuhkan dengan ketentuan 213 ldua per tiga) tersebut tidak kurang dari 9 (sembilan) Bulan dapat diberi pembebasan bersyarat. (21 Narapidana yang menjalani beberapa pidana penjara berturut turut rlianggap jumlah pidananya sebagai 1 (satu) pidana.
+
+## UU 1/2023 Pasal 86
+
+> Pidana tambahan berupa pencabutan hak tertentu sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf a dapat berupa: a. hak memegang jabatan publik pada umumnya atau jabatan tertentu; b. hak menjadi anggota Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia; c. hak memilih dan dipilih dalam pemilihan yang diadakan sesuai dengan ketentuan peraturan perundang- undangan; d. hak menjadi wali, wali pengawas, pengampu, atau pengampu pengawas atas orang yang bukan Anaknya sendiri; e. hak menjalankan Kekuasaan Ayah, menjalankan perwalian, atau mengampu atas Anaknya sendiri; f. hak menjalankan profesi tertentu; dan/ atau g. hak memperoleh pembebasan bersyarat.
+
+## UU 1/2023 Pasal 99 (diubah UU 1/2026)
+
+> (3) Pidana mati dilaksanakan dengan menembak terpidana sampai mati oleh regu tembak atau dengan cara lain yang ditentukan dalam Undang-Undang. (4) Pelaksanaan . . . www.peraturan.go.id I'NI'trtITEEtA (41 Pelaksanaan pidana mati terhadap perempuan hamil, perempuan yang sedang menyusui bayinya, atau orang yang sakit jiwa ditunda sampai perempuan tersebut melahirkan, perempuan tersebut tidak lagi menyusui bayinya, atau orang yang sakit jiwa tersebut sembuh. Pasal l0O (1) Hakim menjatuhkan pidana mati dengan masa percobaan selama 10 (sepuluh) tahun dengan memperhatikan: a. rasa penyesalan terdakwa dan ada harapan untuk memperbaiki diri; atau b. peran terdakwa dalam Tindak Pidana.
+
+## UU 1/2023 Pasal 136 (diubah UU 1/2026)
+
+> setelah melampaui waktu 20 (dua puluh) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 20 (dua puluh) tahun, pidana penjara seumur hidup, atau pidana mati. (21 Dalam hal Tindak Pidana dilakukan oleh Anak, tenggang waktu gugurnya kewenangan untuk menuntut karena kedaluwarsa sebagaimana dimaksud pada ayat (l) dikurangi menjadi 1/3 (satu per
+
+## UU 1/2023 Pasal 136 (diubah UU 1/2026)
+
+> (1) Kewenangan penuntutan dinyatakan gugur karena kedaluwarsa apabila: a. setelah melampaui waktu 3 (tiga) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 1 (satu) tahun dan/ atau hanya denda paling banyak kategori III; b. setelah melampaui waktu 6 (enam) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 1 (satu) tahun dan paling lama 3 (tiga) tahun; c. setelah melampaui waktu 12 (dua belas) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 3 (tiga) tahun dan paling lama 7 (tujuh) tahun; d. setelah melampaui waktu 18 (delapan belas) tahun untuk Tindal< Pidana yang diancam dengan pidana penjara di atas 7 (tujuh) tahun dan paling lama 15 (lima belas) tahun; dan e. setelah . . .
+
+## UU 1/2023 Pasal 597 (diubah UU 1/2026)
+
+> (1) Setiap Orang yang melakukan perbuatan yang menurut hukum yang hidup dalam masyarakat dinyatakan sebagai perbuatan yang dilarang, diancam dengan pidana. (21 Pidana sebagaimana dimaksud pada ayat (1) berupa pemenuhan kewajiban adat sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf f. a b BAB XXXV. . . www.peraturan.go.id lt BAB XXXV TINDAK PIDANA KHUSUS Bagian Kesatu Tindak Pidana Berat Terhadap Hak Asasi Manusia
+
+## UU 1/2023 Pasal 624
+
+> Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.
+
+## UU 1/2023 Pasal 624
+
+> Diundangkan di Jakarta pada tanggal 2 Januari

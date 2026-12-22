@@ -324,14 +324,25 @@
       "pokok dan tambahan"
     ],
     "answerIndex": 4,
-    "explanation": "Denda pokok, pencabutan tambahan.",
+    "explanation": "Denda pokok, pencabutan tambahan. Dasar: UU 1/2023 Pasal 66.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum asas dan konsep hukum pidana)",
-      "reference": "KUHP lama dan baru (UU 1/2023), belum dicek ke naskah"
+      "reference": "UU 1/2023 Pasal 66"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 66 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pidana tambahan sebagaimana dimaksud dalam Pasal 64 huruf b terdiri atas: a. pencabutan hak tertentu; b. perampasan Barang tertentu dan/ atau tagihan; c. pengumuman putusan hakim; d. pembayaran ganti nrgi; e. pencabutan izin tertentu; dan f. pemenuhan kewajiban adat setempat. Pidana tambahan sebagaimana dimaksud pada ayat (l) dapat dikenakan dalam hal penjatuhan pidana pokok saja tidak cukup untuk mencapai tujuan (2t (3) Pidana tambahan sebagaimana dimaksud pada ayat (1) dapat dijatuhkan 1 (satu) jenis atau lebih. (41 Pidana tambahan untuk percobaan dan pembantuan sama dengan pidana tambahan untuk Tindak Pidananya."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-059",

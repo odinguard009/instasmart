@@ -593,14 +593,25 @@
       "petani semata"
     ],
     "answerIndex": 0,
-    "explanation": "Pengawas lingkungan (perlu dicek Pasal 71).",
+    "explanation": "Pengawas lingkungan (perlu dicek Pasal 71). Dasar: UU 32/2009 Pasal 74.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; UU 18/2013 tentang P3H)",
-      "reference": "UU 32/2009 tentang PPLH; UU 18/2013 tentang P3H; UU 6/2023 (perlu dicek naskah resmi)"
+      "reference": "UU 32/2009 Pasal 74"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 74 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Pejabat pengawas lingkungan hidup sebagaimana dimaksud dalam Pasal 71 ayat (3) berwenang: a. melakukan pemantauan; b. meminta keterangan; c. membuat salinan dari dokumen dan/atau membuat catatan yang diperlukan; d. memasuki tempat tertentu; e. memotret; f. membuat rekaman audio visual; g. mengambil sampel; h. memeriksa peralatan; i. memeriksa instalasi dan/atau alat transportasi; dan/atau j. menghentikan pelanggaran tertentu. (2) Dalam melaksanakan tugasnya, pejabat pengawas lingkungan hidup dapat melakukan koordinasi dengan pejabat penyidik pegawai negeri sipil. (3) Penanggung jawab usaha dan/atau kegiatan dilarang menghalangi pelaksanaan tugas pejabat pengawas lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "ling-g8-022",

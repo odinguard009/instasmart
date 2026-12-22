@@ -372,14 +372,25 @@
       "iklan produk"
     ],
     "answerIndex": 2,
-    "explanation": "Instrumen (KLHS, Amdal).",
+    "explanation": "Instrumen (KLHS, Amdal). Dasar: UU 32/2009 Pasal 14.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH; UU 18/2008 tentang Pengelolaan Sampah; UU 41/1999 tentang Kehutanan)",
-      "reference": "UU 32/2009; UU 18/2008; UU 41/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 14"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 14 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "Instrumen pencegahan pencemaran dan/atau kerusakan lingkungan hidup terdiri atas: a. KLHS; b. tata ruang; c. baku mutu lingkungan hidup; d. kriteria baku kerusakan lingkungan hidup; e. amdal; f. UKL-UPL; g. perizinan; h. instrumen ekonomi lingkungan hidup; i. peraturan perundang-undangan berbasis lingkungan hidup; j. anggaran berbasis lingkungan hidup; k. analisis risiko lingkungan hidup; l. audit lingkungan hidup; dan m. instrumen lain sesuai dengan kebutuhan dan/atau perkembangan ilmu pengetahuan. Paragraf 1 Kajian Lingkungan Hidup Strategis"
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g5-016",
@@ -717,14 +728,25 @@
       "tetangga"
     ],
     "answerIndex": 1,
-    "explanation": "Pengawas lingkungan.",
+    "explanation": "Pengawas lingkungan. Dasar: UU 32/2009 Pasal 74.",
     "source": {
       "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH; UU 18/2008 tentang Pengelolaan Sampah; UU 41/1999 tentang Kehutanan)",
-      "reference": "UU 32/2009; UU 18/2008; UU 41/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 32/2009 Pasal 74"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 74 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "(1) Pejabat pengawas lingkungan hidup sebagaimana dimaksud dalam Pasal 71 ayat (3) berwenang: a. melakukan pemantauan; b. meminta keterangan; c. membuat salinan dari dokumen dan/atau membuat catatan yang diperlukan; d. memasuki tempat tertentu; e. memotret; f. membuat rekaman audio visual; g. mengambil sampel; h. memeriksa peralatan; i. memeriksa instalasi dan/atau alat transportasi; dan/atau j. menghentikan pelanggaran tertentu. (2) Dalam melaksanakan tugasnya, pejabat pengawas lingkungan hidup dapat melakukan koordinasi dengan pejabat penyidik pegawai negeri sipil. (3) Penanggung jawab usaha dan/atau kegiatan dilarang menghalangi pelaksanaan tugas pejabat pengawas lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g5-029",

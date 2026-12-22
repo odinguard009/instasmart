@@ -97,3 +97,7 @@
 ## UU 30/2014 Pasal 24 (diubah UU 6/2023)
 
 > Pasal 24 Pejabat Pemerintahan yang menggunakan Diskresi harus memenuhi syarat: a. sesuai dengan tujuan Diskresi sebagaimana dimaksud dalam Pasal 22 ayat (2); b. sesuai dengan AUPB; c. berdasarkan alasan-alasan yang objektif; d. tidak menimbulkan Konflik Kepentingan; dan e. dilakukan dengan iktikad baik.
+
+## UU 30/2014 Pasal 42
+
+> Bagian Ketiga Konflik Kepentingan Pasal 42 {{PUU-pasal| Pejabat Pemerintahan yang berpotensi memiliki Konflik Kepentingan dilarang menetapkan dan/atau melakukan Keputusan dan/atau Tindakan. Dalam hal Pejabat Pemerintahan memiliki Konflik Kepentingan sebagaimana dimaksud pada ayat (1) maka Keputusan dan/atau Tindakan ditetapkan dan/atau dilakukan oleh Atasan Pejabat atau pejabat lain sesuai dengan ketentuan peraturan perundang-undangan. Atasan Pejabat sebagaimana dimaksud pada ayat (2) terdiri atas: Presiden bagi menteri/pimpinan lembaga dan kepala daerah; menteri/pimpinan lembaga bagi pejabat di lingkungannya; kepala daerah bagi pejabat daerah; dan atasan langsung dari Pejabat Pemerintahan.

@@ -664,15 +664,26 @@
       "Pejabat itu sendiri dengan catatan"
     ],
     "answerIndex": 0,
-    "explanation": "Ayat (1): pejabat itu dilarang menetapkan keputusan. Ayat (2): ditetapkan oleh Atasan Pejabat atau pejabat lain sesuai ketentuan peraturan perundang-undangan.",
+    "explanation": "Ayat (1): pejabat itu dilarang menetapkan keputusan. Ayat (2): ditetapkan oleh Atasan Pejabat atau pejabat lain sesuai ketentuan peraturan perundang-undangan. Dasar: UU 30/2014 Pasal 42.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 42",
+      "reference": "UU 30/2014 Pasal 42",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 42 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Bagian Ketiga Konflik Kepentingan Pasal 42 {{PUU-pasal| Pejabat Pemerintahan yang berpotensi memiliki Konflik Kepentingan dilarang menetapkan dan/atau melakukan Keputusan dan/atau Tindakan. Dalam hal Pejabat Pemerintahan memiliki Konflik Kepentingan sebagaimana dimaksud pada ayat (1) maka Keputusan dan/atau Tindakan ditetapkan dan/atau dilakukan oleh Atasan Pejabat atau pejabat lain sesuai dengan ketentuan peraturan perundang-undangan. Atasan Pejabat sebagaimana dimaksud pada ayat (2) terdiri atas: Presiden bagi menteri/pimpinan lembaga dan kepala daerah; menteri/pimpinan lembaga bagi pejabat di lingkungannya; kepala daerah bagi pejabat daerah; dan atasan langsung dari Pejabat Pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-atasan-kepala-daerah",

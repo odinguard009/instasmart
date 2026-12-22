@@ -1721,14 +1721,25 @@
       "18 Agustus"
     ],
     "answerIndex": 3,
-    "explanation": "Hari Kemerdekaan.",
+    "explanation": "Hari Kemerdekaan. Dasar: UU 24/2009 Pasal 7.",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009 (Bendera, Bahasa, Lambang), UU 17/2014 (MPR, DPR, DPD, DPRD))",
-      "reference": "UUD 1945; UU 24/2009; Ketetapan MPR (belum dicek ke naskah resmi)"
+      "reference": "UU 24/2009 Pasal 7"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2009 Pasal 7 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2009-simbol-negara-teks-pasal.md",
+          "quote": "1. Pengibaran dan/atau pemasangan Bendera Negara sebagaimana dimaksud dalam Pasal 6 dilakukan pada waktu antara matahari terbit hingga matahari terbenam. 2. Dalam keadaan tertentu pengibaran dan/atau pemasangan Bendera Negara dapat dilakukan pada malam hari. 3. Bendera Negara wajib dikibarkan pada setiap peringatan Hari Kemerdekaan Bangsa Indonesia tanggal 17 Agustus oleh warga negara yang menguasai hak penggunaan rumah, gedung atau kantor, satuan pendidikan, transportasi umum, dan transportasi pribadi di seluruh wilayah Negara Kesatuan Republik Indonesia dan di kantor perwakilan Republik Indonesia di luar negeri. 4."
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g5-069",

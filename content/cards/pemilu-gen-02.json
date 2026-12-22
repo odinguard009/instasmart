@@ -1092,14 +1092,25 @@
       "hanya di desa"
     ],
     "answerIndex": 1,
-    "explanation": "Pemilu serentak sesuai UU 7/2017.",
+    "explanation": "Pemilu serentak sesuai UU 7/2017. Dasar: UU 7/2017 Pasal 167.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 167"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 167 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "(3) Ketenhran mengenai hrgas, fungsi, wewenang, dan tata kerja tim pemeriksa daerah diahrr dengan Peraturan DKpp. Pasal 165 Ketenhran lebih lanjut mengenai organisasi, ttrgas, fungsi, wewenang dan tata kerja sekretariat DKPP diahrr dengan Peraturan Presiden. I Pasal 166 Pengisian jabatan dalam stnrkhrr organisasi Sekretariat DKpp ditetapkan dengan keputusan Sekretaris DKpp. BUKU. . . {D PRES I DEN REPUBLIK INDONESIA - 116 - BUKU KETIGA PEI,AKSANAAN PEMILU BAB I UMUM Pasal 167 (1) Pemilu dilaksanakan setiap S (lima) tahun sekali. (21 Hari, tanggal, dan waktu pemungutan suara pemilu ditetapkan dengan kepuhrsan KpU. (3) Pemungutan suara dilaksanakan secara serentak pada hari libur atau hari yang diliburkan secara nasional."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-098",

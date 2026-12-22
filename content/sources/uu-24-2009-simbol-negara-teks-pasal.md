@@ -97,3 +97,7 @@
 ## UU 24/2009 Pasal 59
 
 > 1. Lagu Kebangsaan wajib diperdengarkan dan/atau dinyanyikan: 1. untuk menghormati Presiden dan/atau Wakil Presiden; 2. untuk menghormati Bendera Negara pada waktu pengibaran atau penurunan Bendera Negara yang diadakan dalam upacara; 3. dalam acara resmi yang diselenggarakan oleh pemerintah; 4. dalam acara pembukaan sidang paripurna Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah dan Dewan Perwakilan Daerah; 5. untuk menghormati kepala negara atau kepala pemerintahan negara sahabat dalam kunjungan resmi; 6. dalam acara atau kegiatan olahraga internasional; dan 7. dalam acara ataupun kompetisi ilmu pengetahuan, teknologi, dan seni internasional yang diselenggarakan di Indonesia. 1.
+
+## UU 24/2009 Pasal 7
+
+> 1. Pengibaran dan/atau pemasangan Bendera Negara sebagaimana dimaksud dalam Pasal 6 dilakukan pada waktu antara matahari terbit hingga matahari terbenam. 2. Dalam keadaan tertentu pengibaran dan/atau pemasangan Bendera Negara dapat dilakukan pada malam hari. 3. Bendera Negara wajib dikibarkan pada setiap peringatan Hari Kemerdekaan Bangsa Indonesia tanggal 17 Agustus oleh warga negara yang menguasai hak penggunaan rumah, gedung atau kantor, satuan pendidikan, transportasi umum, dan transportasi pribadi di seluruh wilayah Negara Kesatuan Republik Indonesia dan di kantor perwakilan Republik Indonesia di luar negeri. 4.

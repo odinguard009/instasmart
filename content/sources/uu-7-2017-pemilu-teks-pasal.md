@@ -167,3 +167,23 @@
 ## UU 7/2017 Pasal 467 ayat (4)
 
 > Permohonan penyelesaian sengketa proses Pemilu sebagaimana dimaksud pada ayat (2) disampaikan secara tertulis dan paling sedikit memuat: a. nama dan alamat pemohon; b. pihak termohon; dan c. keputusan KPU, keputusan KPU Provinsi, dan/atau keputusan KPU Kabupaten/Kota yang menjadi sebab sengketa. (4) Permohonan (4) PRESIDEN REPUBLIK INOONESIA -27A- Permohonan penyelesaian sengketa proses Pemilu sebagaimana dimaksud pada ayat (2) disampaikan paling lama 3 (figa) hari kerja sejak tanggal penetapan
+
+## UU 7/2017 Pasal 245
+
+> (5) Yang dimaksud dengan "masukan dan tanggapan dari masyarakaf adalah yang berkaitan dengan persyaratan administrasi calon dalam daftar calon sementara anggota DPR, DPRD provinsi, dan DPRD kabupaten/kota yang disertai identitas diri pemberi masukan dan tanggapan. Ayat (6) Pengumuman persentase keterwakilan peremputrn dalam daftar calon sementara dalam ketentuan ini dilakukan sekuang- kurangnya pada 1 (satu) media cetak selarna 1 (satu) hari dan pada 1 (satu) media elektronik selama I (satu) hari. Pasal 253. . . m PRESIOEN REPIJBLIK INDONESIA _73- Pasal 253 Cukup jelas. Pasal 254 Cukup jelas. Pasal 255 Cukup jelas. Pasal 256 Cukup jelas.
+
+## UU 7/2017 Pasal 168
+
+> pasal 168 ,,, (1) Pemilu Presiden dan wakil Presiden dilaksanakan di seluruh wilayah Negara Kesahran Republik Indonesia sebagai satu kesahran daerah pemilihan (21 Pemilu unhrk memilih anggota DpR, DPRD provinsi, dan DPRD kabupaten/kota dilaksanakan dengan sister4. proporsional terbuka. , (3) Pemilu untuk memilih anggota DpD dilaksanakan dengan sistem distrik berwakil banyak. : . , BAB II PESERTA DAN PERSYARATAN MENGIKUTI PEMILU Persyaratan Calon Presiden dan Calon Wakil presiden Pasal 169 Persyaratan menjadi calon Presiden dan calon wakil presiden. adalah: a. bertakrva kepada Ttrhan yang Maha Esa; b. Warga . b. c. d.
+
+## UU 7/2017 Pasal 54
+
+> PPS dibentuk untuk menyelenggarakan pemilu di keluralran/desa. PPS berkedudukan di kelurahan/desa. PPS dibentuk oleh KPU Kabupaten/Kota paling lambat 6 (enam) bulan sebelum Penyelenggaraan pemilu dan dibubarkan paling lambat 2 (dua) bulan setelah hari pemungutan suara. Dalam hal terjadi penghitungan dan pemungutan suara ulang, Pemilu susulan, dan Pemilu lanjutan, masa kerja PPS dtperpanjang dan PPS dibubarkan paling lambat 2 (dua) bulan setelah pemungutan suara dimaksud.
+
+## UU 7/2017 Pasal 167
+
+> (3) Ketenhran mengenai hrgas, fungsi, wewenang, dan tata kerja tim pemeriksa daerah diahrr dengan Peraturan DKpp. Pasal 165 Ketenhran lebih lanjut mengenai organisasi, ttrgas, fungsi, wewenang dan tata kerja sekretariat DKPP diahrr dengan Peraturan Presiden. I Pasal 166 Pengisian jabatan dalam stnrkhrr organisasi Sekretariat DKpp ditetapkan dengan keputusan Sekretaris DKpp. BUKU. . . {D PRES I DEN REPUBLIK INDONESIA - 116 - BUKU KETIGA PEI,AKSANAAN PEMILU BAB I UMUM Pasal 167 (1) Pemilu dilaksanakan setiap S (lima) tahun sekali. (21 Hari, tanggal, dan waktu pemungutan suara pemilu ditetapkan dengan kepuhrsan KpU. (3) Pemungutan suara dilaksanakan secara serentak pada hari libur atau hari yang diliburkan secara nasional.
+
+## UU 7/2017 Pasal 167
+
+> (4) Tatrapan Penyelenggaraan Pemilu meliputi: : a. perenc€rnaan program dan anggaran serta penJrusunan perahrran pelaksanaan Penyelenggaraan pemilu; b. pemutaktriran data Pemilih dan penJrusunan daftar, Pemilih; d. penetapan Peserta Pemilu; e. penetapan jumlah kursi dan penetapan daerah pemilihan; f. pencalonan Presiden dan wat<il presiden serta anggota DPR, DPD, DPRD provinsi, dan DpRD kabupaten/kota; g. masa Kampanye Pemilu; h. Masa Tenang; i. pemungutan dan penghitungan suara; I j. penetapan hasil Pemilu; dan k. pengucapan sumpah/ianji presiden dan wakil presidea serta anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota. (5)Pemungutan... (s) (6) (71 (8) REpu J5[ t,'oo=] =r,o .L17.

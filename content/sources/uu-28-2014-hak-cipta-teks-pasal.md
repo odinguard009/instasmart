@@ -169,3 +169,7 @@
 ## UU 28/2014 Pasal 59 ayat (1)
 
 > Pelindungan Hak Cipta atas Ciptaan: karya fotografi; Potret; karya sinematografi; permainan video; Program Komputer; perwajahan karya tulis; terjemahan, tafsir, saduran, bunga rampai, basis data, adaptasi, aransemen, modifikasi dan karya lain dari hasil transformasi; terjemahan, adaptasi, aransemen, transformasi atau modifikasi ekspresi budaya tradisional; kompilasi Ciptaan atau data, baik dalam format yang dapat dibaca dengan Program Komputer atau media lainnya; dan kompilasi ekspresi budaya tradisional selama kompilasi tersebut merupakan karya yang asli, berlaku selama 50 (lima puluh) tahun sejak pertama kali dilakukan Pengumuman. Pelindungan Hak Cipta atas Ciptaan berupa karya seni terapan berlaku selama 25 (dua puluh lima) tahun sejak pertama kal
+
+## UU 28/2014 Pasal 40
+
+> Ciptaan yang dilindungi meliputi Ciptaan dalam bidang ilmu pengetahuan, seni, dan sastra, terdiri atas: buku, pamflet, perwajahan karya tulis yang diterbitkan, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu dan/atau musik dengan atau tanpa teks; drama, drama musikal, tari, koreografi, pewayangan, dan pantomim; karya seni rupa dalam segala bentuk seperti lukisan, gambar, ukiran, kaligrafi, seni pahat, patung, atau kolase; karya seni terapan; karya arsitektur; peta; karya seni batik atau seni motif lain; karya fotografi; Potret; karya sinematografi;

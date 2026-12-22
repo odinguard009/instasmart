@@ -149,3 +149,11 @@
 ## UU 8/1999 Pasal 18
 
 > Pelaku usaha dilarang mencantumkan klausula baku yang letak atau bentuknya sulit terlihat atau tidak dapat dibaca secara jelas, atau yang pengungkapannya sulit dimengerti. Setiap klausula baku yang telah ditetapkan oleh pelaku usaha pada dokumen atau perjanjian yang memenuhi ketentuan sebagaimana dimaksud pada ayat 1 dan ayat 2 dinyatakan batal demi hukum. Pelaku usaha wajib menyesuaikan klausula baku yang bertentangan dengan Undang-undang ini.
+
+## UU 8/1999 Pasal 8
+
+> Pelaku usaha dilarang memproduksi dan/atau memperdagangkan barang dan/atau jasa yang: tidak memenuhi atau tidak sesuai dengan standar yang dipersyaratkan dan ketentuan peraturan perundang-undangan; tidak sesuai dengan berat bersih, isi bersih atau netto, dan jumlah dalam hitungan sebagaimana yang dinyatakan dalam label atau etiket barang tersebut; tidak sesuai dengan ukuran, takaran, timbangan dan jumlah dalam hitungan menurut ukuran yang sebenarnya;
+
+## UU 8/1999 Pasal 60
+
+> Badan penyelesaian sengketa konsumen berwenang menjatuhkan sanksi administratif terhadap pelaku usaha yang melanggar Pasal 19 ayat 2 dan ayat 3, Pasal 20, Pasal 25, dan Pasal 26. Sanksi administratif berupa penetapan ganti rugi paling banyak Rp 200.000.000,00 (dua ratus juta rupiah). Tata cara penetapan sanksi administratif sebagaimana dimaksud pada ayat 1 diatur lebih lanjut dalam peraturan perundang-undangan. Bagian Kedua Sanksi Pidana

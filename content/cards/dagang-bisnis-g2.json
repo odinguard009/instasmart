@@ -545,14 +545,25 @@
       "karyawan mundur"
     ],
     "answerIndex": 3,
-    "explanation": "Pembubaran perseroan.",
+    "explanation": "Pembubaran perseroan. Dasar: UU 40/2007 Pasal 142.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 142"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 142 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "(2) Dalam hal terjadi pembubaran Perseroan sebagaimana dimaksud pada ayat (1), a. wajib diikuti dengan likuidasi yang dilakukan oleh likuidator atau kurator; dan b. Perseroan tidak dapat melakukan perbuatan hukum, kecuali diperlukan untuk membereskan semua urusan Perseroan dalam rangka likuidasi. (3) Dalam hal pembubaran terjadi berdasarkan keputusan RUPS, jangka waktu berdirinya yang ditetapkan dalam anggaran dasar telah berakhir atau dengan dicabutnya kepailitan berdasarkan keputusan pengadilan niaga dan RUPS tidak menunjuk likuidator, Direksi bertindak selaku likuidator."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-020",

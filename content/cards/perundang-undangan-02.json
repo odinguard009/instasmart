@@ -214,7 +214,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 5 (salinan agregator, isi cocok dengan teks resmi hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Yang dimaksud dengan “asas kejelasan tujuan” adalah bahwa setiap Pembentukan Peraturan Perundang-undangan harus mempunyai tujuan yang jelas yang hendak dicapai."
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-009",

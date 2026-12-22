@@ -1435,7 +1435,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 45 (salinan agregator, isi cocok dengan teks resmi hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-buku-kesatu.md",
+          "quote": "(1) Korporasi merupakan subjek Tindak Pidana. (2) Korporasi sebagaimana dimaksud pada ayat (1) mencakup badan hukum yang berbentuk perseroan terbatas, yayasan, koperasi, badan usaha milik negara, badan usaha milik daerah, atau yang disamakan dengan itu, serta perkumpulan baik yang berbadan hukum maupun tidak berbadan hukum, badan usaha yang berbentuk firma, persekutuan komanditer, atau yang disamakan dengan itu sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-beneficial-owner",
@@ -1949,7 +1960,7 @@
       "reference": "UU 1/2023 Pasal 99 (diubah UU 1/2026)",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -1997,7 +2008,7 @@
       "reference": "UU 1/2023 Pasal 100 (diubah UU 1/2026)",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2045,7 +2056,7 @@
       "reference": "UU 1/2023 Pasal 132 (diubah UU 1/2026)",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-11-12"
   },

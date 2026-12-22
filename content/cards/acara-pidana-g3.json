@@ -329,7 +329,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 Pasal 113 (salinan agregator, isi cocok dengan teks resmi hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhap-2025-upaya-paksa-praperadilan.md",
+          "quote": "Dalam keadaan mendesak, Penyidik dapat melakukan Penggeledahan tanpa izin dari ketua pengadilan negeri."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-013",

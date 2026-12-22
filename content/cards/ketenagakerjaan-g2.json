@@ -1435,9 +1435,20 @@
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI, UU 6/2023 (Cipta Kerja))",
       "reference": "UU 21/2000 Pasal 18 ayat (1) (teks disnaker.magetan.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 21/2000 Pasal 18 ayat (1) (teks disnaker.magetan.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2000-pasal-telaah.md",
+          "quote": "Pasal 18 (1) Serikat pekerja/serikat buruh, federasi dan konfede rasi serikat pekerja/serikat buruh yang telah terbentuk memberitahukan secara tertulis kepada instansi pemerintah yang bertanggung jawab di bidang ketenagakerjaan setempat untuk dicatat."
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g2-050",
@@ -1459,7 +1470,7 @@
       "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI, UU 6/2023 (Cipta Kerja))",
       "reference": "UU 21/2000 Pasal 28 (teks disnaker.magetan.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

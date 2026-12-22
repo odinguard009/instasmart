@@ -725,9 +725,20 @@
       "title": "Latihan buatan sendiri (UU 13/2003 ketenagakerjaan dan perubahannya; UU 2/2004 PPHI; UU 6/2023 Cipta Kerja)",
       "reference": "UU 21/2000 Pasal 25 ayat (1) (teks disnaker.magetan.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 21/2000 Pasal 25 ayat (1) (teks disnaker.magetan.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2000-pasal-telaah.md",
+          "quote": "Pasal 25 (1) Serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh yang telah mempunyai nomor bukti pencatatan berhak : a. membuat perjanjian kerja bersama den gan pengusaha; b. mewakili pekerja/buruh dalam menyelesaikan perselisihan industrial; c. mewakili pekerja/buruh dalam lembaga ketenagakerjaan; d. membentuk lembaga atau melakukan kegiatan yang berkaitan dengan usaha peningkatan kesejahteraan pekerja/buruh;"
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g5-026",

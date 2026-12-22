@@ -636,15 +636,30 @@
       "Keduanya 5 tahun dan dapat diperpanjang"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 260 ayat (4): STR berlaku seumur hidup. Pasal 264 ayat (3): SIP berlaku 5 tahun dan dapat diperpanjang (syaratnya termasuk kecukupan satuan kredit profesi). SIP juga tidak berlaku bila tempat praktik berubah.",
+    "explanation": "STR berlaku seumur hidup; SIP berlaku 5 tahun. Dasar: UU 17/2023 Pasal 260 ayat (4) dan Pasal 264 ayat (3).",
     "source": {
       "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Pasal 260 ayat (4), Pasal 264",
+      "reference": "UU 17/2023 Pasal 260 ayat (4) dan Pasal 264 ayat (3)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 260 ayat (4) dan Pasal 264 ayat (3) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(3) SIP sebagaimana dimaksud pada ayat (1) berlaku selama 5 (lima) tahun dan dapat diperpanjang selama memenuhi persyaratan. (4) Persyaratan perpanjangan SIP sebagaimana dimaksud pada ayat (3) meliputi: a. STR;"
+        },
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(4) STR sebagaimana dimaksud pada ayat (1) berlaku seumur hidup."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-sanksi-disiplin",

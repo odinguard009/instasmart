@@ -1559,15 +1559,26 @@
       "Penggunanya dari Indonesia dan setuju dari wilayah RI"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 18A ayat (1) (UU 1/2024): pengguna berasal dari Indonesia dan memberi persetujuan dari/di yurisdiksi Indonesia; tempat pelaksanaan kontrak di Indonesia; dan/atau PSE punya tempat usaha atau berkegiatan usaha di Indonesia. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (1).",
+    "explanation": "Berlaku hukum Indonesia bila pengguna berasal dari Indonesia dan memberi persetujuan dari wilayah RI. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (1).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
       "reference": "UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (1)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (1) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-terkonsolidasi.md",
+          "quote": "(1) Kontrak Elektronik internasional yang menggunakan klausula baku yang dibuat oleh Penyelenggara Sistem Elektronik diatur dengan hukum Indonesia dalam hal: - pengguna layanan Penyelenggara Sistem Elektronik sebagai salah satu pihak dalam Transalxsi Elektronik berasal dari Indonesia dan memberikan persetujuannya dari atau dalam yurisdiksi Indonesia; - tempat pelaksanaan kontrak ada di wilayah Indonesia; dan/atau - Penyelenggara Sistem Elektronik memiliki tempat usaha atau melakukan kegiatan usaha di wilayah Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-bahasa-18a",
@@ -1688,15 +1699,26 @@
       "Surat dari kepala desa"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 26 ayat (3). Ayat (4): PSE wajib menyediakan mekanisme penghapusan informasi yang sudah tidak relevan. Ketentuan ini sering disebut \"hak untuk dilupakan\".",
+    "explanation": "Penghapusan dilakukan atas permintaan berdasarkan penetapan pengadilan. Dasar: UU 11/2008 jo. UU 19/2016 Pasal 26 ayat (3).",
     "source": {
       "title": "UU No. 11 Tahun 2008 tentang ITE sebagaimana diubah UU 19/2016, UU 1/2024, dan UU 1/2026 (naskah terkonsolidasi)",
-      "reference": "Pasal 26 ayat (3)-(4)",
+      "reference": "UU 11/2008 jo. UU 19/2016 Pasal 26 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_11_Tahun_2008.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 jo. UU 19/2016 Pasal 26 ayat (3) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-terkonsolidasi.md",
+          "quote": "(3) Setiap Penyelenggara Sistem Elektronik wajib menghapus Informasi Elektronik dan/atau Dokumen Elektronik yang tidak relevan yang berada di bawah kendalinya atas permintaan Orang yang bersangkutan berdasarkan penetapan pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "siber-ite-gugatan-26-2",

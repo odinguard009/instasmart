@@ -1499,15 +1499,26 @@
       "Laut bebas milik bersama semua negara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1 angka 3: Wilayah Yurisdiksi adalah wilayah di luar Wilayah Negara tempat negara memiliki hak-hak berdaulat dan kewenangan tertentu. Bedakan kedaulatan (Wilayah Negara) dengan hak berdaulat (Wilayah Yurisdiksi).",
+    "explanation": "ZEE, Landas Kontinen, dan Zona Tambahan adalah Wilayah Yurisdiksi di luar Wilayah Negara. Dasar: UU 43/2008 Pasal 1 angka 3.",
     "source": {
       "title": "UU No. 43 Tahun 2008 tentang Wilayah Negara",
-      "reference": "Pasal 1 angka 3 dan Pasal 7",
+      "reference": "UU 43/2008 Pasal 1 angka 3",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-43-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 43/2008 Pasal 1 angka 3 (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-43-2008-wilayah-negara.md",
+          "quote": "Wilayah Yurisdiksi adalah wilayah di luar Wilayah Negara yang terdiri atas Zona Ekonomi Eksklusif, Landas Kontinen, dan Zona Tambahan di mana negara memiliki hak-hak berdaulat dan kewenangan tertentu lainnya"
+        }
+      ]
+    }
   },
   {
     "id": "internasional-wn-zona-tambahan",
@@ -1698,15 +1709,26 @@
       "Peta buatan Badan Pengelola nasional saja"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 6 ayat (2). Bila tidak berbatasan dengan negara lain, Indonesia menetapkan batas secara unilateral berdasarkan peraturan dan hukum internasional (ayat (3)). Perjanjian hasil perundingan batas menjadi bagian tak terpisahkan dari UU ini (Pasal 25).",
+    "explanation": "Ditetapkan berdasarkan perjanjian bilateral dan/atau trilateral. Dasar: UU 43/2008 Pasal 6 ayat (2).",
     "source": {
       "title": "UU No. 43 Tahun 2008 tentang Wilayah Negara",
-      "reference": "Pasal 6 dan 25",
+      "reference": "UU 43/2008 Pasal 6 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-43-tahun-2008"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 43/2008 Pasal 6 ayat (2) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-43-2008-wilayah-negara.md",
+          "quote": "(2) Batas Wilayah Negara sebagaimana dimaksud pada ayat (1), termasuk titik-titik koordinatnya ditetapkan berdasarkan perjanjian bilateral dan/atau trilateral."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-wn-lintas-damai",

@@ -207,3 +207,7 @@ Catatan putusan Mahkamah Konstitusi yang ditampilkan halaman itu pada Pasal 5 (d
 > (7) Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) dalam melaksanakan tugasnya memberitahukan dimulainya penyidikan kepada Penontut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia.  
 > (7a) Dalam hal penyidikan sudah selesai, Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) menyampaikan hasil penyidikannya kepada Penuntut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia.  
 > (8) Dalam rangka mengungkap tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik, penyidik dapat bekerja sanna dengan penyidik negara lain untuk berbagi informasi dan alat bukti sesuai dengan ketentuan peraturan perundang-undangan.
+
+## UU 11/2008 jo. UU 1/2024 Pasal 18A ayat (1) (kutipan gabungan baris)
+
+> (1) Kontrak Elektronik internasional yang menggunakan klausula baku yang dibuat oleh Penyelenggara Sistem Elektronik diatur dengan hukum Indonesia dalam hal: - pengguna layanan Penyelenggara Sistem Elektronik sebagai salah satu pihak dalam Transalxsi Elektronik berasal dari Indonesia dan memberikan persetujuannya dari atau dalam yurisdiksi Indonesia; - tempat pelaksanaan kontrak ada di wilayah Indonesia; dan/atau - Penyelenggara Sistem Elektronik memiliki tempat usaha atau melakukan kegiatan usaha di wilayah Indonesia.

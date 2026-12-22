@@ -777,15 +777,26 @@
       "Sampah rumah tangga yang dibuang ke sungai"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1: limbah = sisa suatu usaha dan/atau kegiatan. Limbah B3 = sisa usaha/kegiatan yang mengandung B3.",
+    "explanation": "Limbah adalah sisa suatu usaha dan/atau kegiatan. Dasar: UU 32/2009 jo. UU 6/2023 Pasal 1 (definisi limbah).",
     "source": {
       "title": "UU No. 32 Tahun 2009 tentang PPLH (sebagaimana diubah UU 6/2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 1 (definisi)",
+      "reference": "UU 32/2009 jo. UU 6/2023 Pasal 1 (definisi limbah)",
       "url": "https://www.datahukum.com/peraturan/UU_32_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 jo. UU 6/2023 Pasal 1 (definisi limbah) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-perencanaan-amdal-sanksi.md",
+          "quote": "Limbah adalah sisa suatu usaha dan/atau kegiatan."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-pa-persetujuan-lingkungan",
@@ -797,19 +808,30 @@
     "options": [
       "Persetujuan warga sekitar secara tertulis",
       "Sertifikat ramah lingkungan dari lembaga swadaya masyarakat terakreditasi",
-      "Keputusan kelayakan/pernyataan kesanggupan yang disetujui pemerintah",
+      "Keputusan kelayakan atau pernyataan kesanggupan pengelolaan yang mendapat persetujuan Pemerintah",
       "Persetujuan lingkungan yang diterbitkan bupati"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 1 (definisi Persetujuan Lingkungan) versi UU 6/2023.",
+    "explanation": "Keputusan kelayakan atau pernyataan kesanggupan yang disetujui pemerintah. Dasar: UU 32/2009 jo. UU 6/2023 Pasal 1 (definisi Persetujuan Lingkungan).",
     "source": {
       "title": "UU No. 32 Tahun 2009 tentang PPLH (sebagaimana diubah UU 6/2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 1 (definisi)",
+      "reference": "UU 32/2009 jo. UU 6/2023 Pasal 1 (definisi Persetujuan Lingkungan)",
       "url": "https://www.datahukum.com/peraturan/UU_32_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 jo. UU 6/2023 Pasal 1 (definisi Persetujuan Lingkungan) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-perencanaan-amdal-sanksi.md",
+          "quote": "Persetujuan Lingkungan adalah keputusan kelayakan Lingkungan Hidup atau pernyataan kesanggupan pengelolaan Lingkungan Hidup yang telah mendapatkan persetujuan dari Pemerintah Pusat atau Pemerintah Daerah."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-pa-tahap-perencanaan",

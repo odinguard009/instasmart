@@ -32,17 +32,28 @@
       "Tanggung jawab berdasarkan kesalahan",
       "Tanggung jawab praduga tidak bersalah",
       "Tanggung jawab renteng negara",
-      "Tanggung jawab mutlak (strict liability)"
+      "Tanggung jawab mutlak"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 88. Rumusan pasal ini diubah UU Cipta Kerja (frasa \"tanpa perlu pembuktian unsur kesalahan\" tidak lagi tercantum); periksa rumusan yang berlaku.",
+    "explanation": "Tanggung jawab mutlak atas kerugian yang terjadi. Dasar: UU 32/2009 jo. UU 6/2023 Pasal 88.",
     "source": {
       "title": "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup sebagaimana diubah UU No. 6 Tahun 2023",
-      "reference": "Pasal 88"
+      "reference": "UU 32/2009 jo. UU 6/2023 Pasal 88"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 jo. UU 6/2023 Pasal 88 (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-lingkungan-teks-pasal.md",
+          "quote": "Pasal 88 Setiap Orang yang tindakannya, usahanya, dan/ atau kegiatannya menggunakan B3, menghasilkan dan/atau mengelola Limbah B3, dan/atau yang menimbulkan Ancaman Serius terhadap Lingkungan Hidup bertanggung jawab mutlak atas kerugian yang terjadi dari usaha dan/atau kegiatannya."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-hak-gugat-organisasi",
@@ -507,20 +518,31 @@
     "question": "Badan usaha pencemar dipindahtangankan dan diubah bentuk usahanya. Tanggung jawab hukumnya…",
     "options": [
       "Hanya tersisa tanggung jawab pidana",
-      "Tidak lepas karena pengalihan itu",
+      "Tidak melepaskan tanggung jawab hukum badan usaha tersebut",
       "Beralih sepenuhnya kepada negara",
       "Hapus karena subjeknya berubah"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 87 ayat (2): pemindahtanganan atau pengubahan sifat dan bentuk usaha tidak melepaskan tanggung jawab hukum dan/atau kewajiban badan usaha tersebut.",
+    "explanation": "Pemindahtanganan atau perubahan bentuk usaha tidak melepaskan tanggung jawab. Dasar: UU 32/2009 Pasal 87 ayat (2).",
     "source": {
       "title": "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup",
-      "reference": "Pasal 87 ayat (2)",
+      "reference": "UU 32/2009 Pasal 87 ayat (2)",
       "url": "https://jdih.esdm.go.id/common/dokumen-external/UU%2032%20Tahun%202009%20(PPLH).pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 32/2009 Pasal 87 ayat (2) (kutipan di content/sources; bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh.md",
+          "quote": "(2) Setiap orang yang melakukan pemindahtanganan, pengubahan sifat dan bentuk usaha, dan/atau kegiatan dari suatu badan usaha yang melanggar hukum tidak melepaskan tanggung jawab hukum dan/atau kewajiban badan usaha tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-kedaluwarsa-b3",

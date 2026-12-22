@@ -131,3 +131,15 @@
 ## Pasal 51
 
 > Monopoli dan/atau pemusatan kegiatan yang berkaitan dengan produksi dan/atau pemasaran barang dan/atau jasa yang menguasai hajat hidup orang banyak serta cabang-cabang produksi yang penting bagi negara diatur dengan Undang-Undang dan diselenggarakan oleh Badan Usaha Milik Negara dan/atau badan/atau lembaga yang dibentuk atau ditunjuk oleh Pemerintah.
+
+## UU 5/1999 Pasal 10 ayat (2) (kutipan gabungan baris)
+
+> Pasal 10 (1) Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha pesaingnya, yang dapat menghalangi pelaku usaha lain untuk melakukan usaha yang sama, baik untuk tujuan pasar dalam negeri maupun pasar luar negeri. (2) Pelaku usaha dilarang membuat perjanjian pelaku usaha pesaingnya, untuk menolak menjual setiap barang dan/atau jasa dari pelaku usaha lain sehingga perbuatan tersebut:
+
+## UU 5/1999 Pasal 15 ayat (2) (kutipan gabungan baris)
+
+> Pasal 15 (1) Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain yang memuat persyaratan bahwa pihak yang menerima barang dan/atau jasa hanya akan memasok atau tidak memasok kembali barang dan/atau jasa tersebut kepada pihak tertentu dan/atau pada tempat tertentu. (2) Pelaku usaha dilarang membuat perjanjian dengan pihak lain yang memuat persyaratan bahwa pihak yang menerima barang dan/atau jasa tertentu harus bersedia membeli barang dan/atau jasa lain dari pelaku usaha pemasok.
+
+## UU 5/1999 Pasal 19 huruf b (kutipan gabungan baris)
+
+> Pasal 19 Pelaku usaha dilarang melakukan satu atau beberapa kegiatan, baik sendiri maupun bersama pelaku usaha lain, yang dapat mengakibatkan terjadinya praktek monopoli dan/atau persaingan usaha tidak sehat berupa: a. menolak dan/atau menghalangi pelaku usaha tertentu untuk melakukan kegiatan usaha yang sama pada pasar bersangkutan; atau b. menghalangi konsumen atau pelanggan pelaku usaha pesaingnya untuk tidak melakukan hubungan usaha dengan pelaku usaha pesaingnya itu;

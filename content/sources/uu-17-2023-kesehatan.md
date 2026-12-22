@@ -394,3 +394,7 @@
 ## Pasal 312
 
 > Setiap orang dilarang: a. tanpa hak menggunakan identitas berupa gelar atau bentuk lain yang menimbulkan kesan bagi masyarakat yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan yang telah memiliki STR dan/atau SIP; b. menggunakan alat, metode, atau cara lain dalam memberikan pelayanan kepada masyarakat yang menimbulkan kesan yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan yang telah memiliki STR dan/atau SIP; dan c. melakukan praktik sebagai Tenaga Medis atau Tenaga Kesehatan tanpa memiliki STR dan/atau SIP.
+
+## UU 17/2023 Pasal 260 ayat (4) dan Pasal 264 ayat (3) (kutipan gabungan baris)
+
+> (3) SIP sebagaimana dimaksud pada ayat (1) berlaku selama 5 (lima) tahun dan dapat diperpanjang selama memenuhi persyaratan. (4) Persyaratan perpanjangan SIP sebagaimana dimaksud pada ayat (3) meliputi: a. STR;

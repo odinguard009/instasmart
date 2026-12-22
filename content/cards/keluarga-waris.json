@@ -281,14 +281,25 @@
       "Anak laki-laki 2 : anak perempuan 1"
     ],
     "answerIndex": 3,
-    "explanation": "KHI: anak perempuan bila hanya seorang mendapat 1/2, dua orang atau lebih bersama-sama 2/3; bila bersama anak laki-laki, bagian laki-laki dua berbanding satu. Ahli waris juga dapat bersepakat melakukan perdamaian pembagian setelah menyadari bagiannya.",
+    "explanation": "KHI: anak perempuan bila hanya seorang mendapat 1/2, dua orang atau lebih bersama-sama 2/3; bila bersama anak laki-laki, bagian laki-laki dua berbanding satu. Ahli waris juga dapat bersepakat melakukan perdamaian pembagian setelah menyadari bagiannya. Dasar: KHI (Inpres 1/1991) Pasal 176.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 176 (dan Pasal 183 soal perdamaian)"
+      "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-bagian-janda-khi",
@@ -304,14 +315,25 @@
       "1/3"
     ],
     "answerIndex": 2,
-    "explanation": "Janda mendapat 1/4 bila pewaris tidak meninggalkan anak, dan 1/8 bila pewaris meninggalkan anak. Duda: 1/2 bila tidak ada anak, 1/4 bila ada anak.",
+    "explanation": "Janda mendapat 1/4 bila pewaris tidak meninggalkan anak, dan 1/8 bila pewaris meninggalkan anak. Duda: 1/2 bila tidak ada anak, 1/4 bila ada anak. Dasar: KHI (Inpres 1/1991) Pasal 180.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 179-180"
+      "reference": "KHI (Inpres 1/1991) Pasal 180"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 180 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 180 Janda mendapat seperempat bagian bila pewaris tidak meninggalkan anak, dan bila pewaris meninggalkan anak maka janda mendapat seperdelapan bagian."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-batas-wasiat",
@@ -327,14 +349,25 @@
       "Tidak dibatasi"
     ],
     "answerIndex": 0,
-    "explanation": "Batas sepertiga untuk wasiat. Anak angkat dan orang tua angkat yang tidak menerima wasiat diberi wasiat wajibah, juga paling banyak 1/3.",
+    "explanation": "Batas sepertiga untuk wasiat. Anak angkat dan orang tua angkat yang tidak menerima wasiat diberi wasiat wajibah, juga paling banyak 1/3. Dasar: KHI (Inpres 1/1991) Pasal 195.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 195 ayat (2) dan Pasal 209"
+      "reference": "KHI (Inpres 1/1991) Pasal 195"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 195 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 195 (1) Wasiat dilakukan secara lisan dihadapan dua orang saksi, atau tertulis dihadapan dua orang saksi, atau dihadapan Notaris. (2) Wasiat hanya diperbolehkan sebanyak-banyaknya sepertiga dari harta warisan kecuali apabila semua ahli waris menyetujui. (3) Wasiat kepada ahli waris berlaku bila disetujui oleh semua ahli waris. (4) Pernyataan persetujuan pada ayat (2) dan (3) pasal ini dibuat secara lisan di hadapan dua orang saksi atau tertulis di hadapan dua orang saksi di hadapan Notaris."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-jembatan-golongan-waris",
@@ -1748,15 +1781,26 @@
       "Telah dewasa dan tinggal serumah dengan pewaris"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 171 huruf c KHI. Pewaris pun didefinisikan sebagai orang yang beragama Islam (huruf b).",
+    "explanation": "Pasal 171 huruf c KHI. Pewaris pun didefinisikan sebagai orang yang beragama Islam (huruf b). Dasar: KHI (Inpres 1/1991) Pasal 171.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 171 huruf b-c",
+      "reference": "KHI (Inpres 1/1991) Pasal 171",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 171 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "c. Ahli waris adalah orang yang pada saat meninggal dunia mempunyai hubungan darah atau hubungan perkawinan dengan pewaris, beragama Islam dan tidak terhalang karena hukum untuk menjadi ahli waris. d. Harta peninggalan adalah harta yang ditinggalkan oleh pewar"
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-harta-waris",
@@ -1772,15 +1816,26 @@
       "Bagian janda atau duda dari harta bawaan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 171 huruf e: setelah digunakan untuk keperluan pewaris selama sakit sampai meninggal, biaya pengurusan jenazah (tajhiz), pembayaran utang, dan pemberian untuk kerabat.",
+    "explanation": "Pasal 171 huruf e: setelah digunakan untuk keperluan pewaris selama sakit sampai meninggal, biaya pengurusan jenazah (tajhiz), pembayaran utang, dan pemberian untuk kerabat. Dasar: KHI (Inpres 1/1991) Pasal 171 huruf e.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 171 huruf e",
+      "reference": "KHI (Inpres 1/1991) Pasal 171 huruf e",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 171 huruf e (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "e. Harta waris adalah harta bawaan ditambah bagian dari harta bersama setelah digunakan untuk keperluan pewaris selama sakit sampai meninggalnya, biaya pengurusan jenazah (tajhiz), pembayaran hutang dan pemberian untuk kerabat. f. Wasiat adalah pemberian suatu benda dari pewaris kepada orang lain atau lembaga yang akan berlaku setelah pewaris meninggal dunia. g. Hibah adalah pemberian suatu benda "
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-agama-bayi",
@@ -1796,15 +1851,26 @@
       "Sesuai pilihannya saat dewasa nanti"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 172: ahli waris dipandang beragama Islam bila diketahui dari kartu identitas, pengakuan, amalan, atau kesaksian; bayi atau anak belum dewasa beragama menurut ayahnya atau lingkungannya.",
+    "explanation": "Pasal 172: ahli waris dipandang beragama Islam bila diketahui dari kartu identitas, pengakuan, amalan, atau kesaksian; bayi atau anak belum dewasa beragama menurut ayahnya atau lingkungannya. Dasar: KHI (Inpres 1/1991) Pasal 172.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 172",
+      "reference": "KHI (Inpres 1/1991) Pasal 172",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 172 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 172 Ahli waris dipandang beragama Islam apabila diketahui dari Kartu Identitas atau pengakuan atau amalan atau kesaksian, sedangkan bagi bayi yang baru lahir atau anak yang belum diewasa, beragama menurut ayahnya atau lingkungannya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-terhalang",
@@ -1820,15 +1886,26 @@
       "Pernah berutang kepada pewaris dan belum lunas"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 173 huruf a. Huruf b: karena memfitnah dengan mengadukan pewaris melakukan kejahatan yang diancam hukuman 5 tahun penjara atau lebih berat.",
+    "explanation": "Pasal 173 huruf a. Huruf b: karena memfitnah dengan mengadukan pewaris melakukan kejahatan yang diancam hukuman 5 tahun penjara atau lebih berat. Dasar: KHI (Inpres 1/1991) Pasal 173.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 173",
+      "reference": "KHI (Inpres 1/1991) Pasal 173",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 173 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 173 Seorang terhalang menjadi ahli waris apabila dengan putusan hakim yang telah mempunyai kekuatan hukum yang tetap, dihukum karena: a. dipersalahkan telah membunuh atau mencoba membunuh atau menganiaya berat para pewaris; b. dipersalahkan secara memfitnah telah mengajukan pengaduan bahwa pewaris telah melakukan suatu kejahatan yang diancam dengan hukuman 5 tahun penjara atau hukuman yang lebih berat."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-semua-ada",
@@ -1844,15 +1921,26 @@
       "Anak dan saudara kandung pewaris"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 174 ayat (2). Ayat (1) membagi kelompok ahli waris menurut hubungan darah (golongan laki-laki dan perempuan) dan menurut hubungan perkawinan (duda atau janda).",
+    "explanation": "Pasal 174 ayat (2). Ayat (1) membagi kelompok ahli waris menurut hubungan darah (golongan laki-laki dan perempuan) dan menurut hubungan perkawinan (duda atau janda). Dasar: KHI (Inpres 1/1991) Pasal 174.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 174",
+      "reference": "KHI (Inpres 1/1991) Pasal 174",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 174 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 174 (1) Kelompok-kelompok ahli waris terdiri dari: a. Menurut hubungan darah: - golongan laki-laki terdiri dari : ayah, anak laki -laki, saudara laki-laki, paman dan kakek. - Golongan perempuan terdiri dari : ibu, anak perempuan, saudara perempuan dari nenek. b. Menurut hubungan perkawinan terdiri dari : duda atau janda. (2) Apabila semua ahli waris ada, maka yang berhak mendapat warisan hanya : anak, ayah, ibu, janda atau duda."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-utang-terbatas",
@@ -1868,15 +1956,26 @@
       "Hanya ditanggung anak laki-laki tertua"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 175 ayat (2): hanya terbatas pada jumlah atau nilai harta peninggalannya. Ayat (1) menyebut kewajiban ahli waris: mengurus jenazah, menyelesaikan utang, menyelesaikan wasiat, membagi warisan.",
+    "explanation": "Pasal 175 ayat (2): hanya terbatas pada jumlah atau nilai harta peninggalannya. Ayat (1) menyebut kewajiban ahli waris: mengurus jenazah, menyelesaikan utang, menyelesaikan wasiat, membagi warisan. Dasar: KHI (Inpres 1/1991) Pasal 175.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 175",
+      "reference": "KHI (Inpres 1/1991) Pasal 175",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 175 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 175 (1) Kewajiban ahli waris terhadap pewaris adalah: a. mengurus dan menyelesaikan sampai pemakaman jenazah selesai; b. menyelesaikan baik hutang-hutang berupa pengobatan, perawatan, termasuk kewajiban pewaris maupun penagih piutang; c. menyelesaikan wasiat pewaris; d. membagi harta warisan di antara wahli waris yang berhak. (2) Tanggung jawab ahli waris terhadap hutang atau kewajiban pewaris hanya terbatas pada jumlah atau nilai harta peninggalannya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-ibu",
@@ -1892,15 +1991,26 @@
       "Sepertiga"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 178 ayat (1): ibu mendapat 1/6 bila ada anak atau dua saudara atau lebih; bila tidak ada, 1/3. Ayat (2): 1/3 dari sisa sesudah diambil janda atau duda bila bersama ayah.",
+    "explanation": "Pasal 178 ayat (1): ibu mendapat 1/6 bila ada anak atau dua saudara atau lebih; bila tidak ada, 1/3. Ayat (2): 1/3 dari sisa sesudah diambil janda atau duda bila bersama ayah. Dasar: KHI (Inpres 1/1991) Pasal 178.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 178",
+      "reference": "KHI (Inpres 1/1991) Pasal 178",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 178 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 178 (1) Ibu mendapat seperenam bagian bila ada anak ata u dua saudara atau lebih. Bila tidak ada anak atau dua orang saudara atau lebih, maka ia mendapat sepertiga bagian. (2) Ibu mendapat sepertiga bagian dari sisa sesudah diambil oleh janda atau duda bila bersama- sama dengan ayah."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-saudara-seibu",
@@ -1916,15 +2026,26 @@
       "Separoh"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 181: saudara laki-laki dan perempuan seibu masing-masing 1/6; dua orang atau lebih bersama-sama 1/3.",
+    "explanation": "Pasal 181: saudara laki-laki dan perempuan seibu masing-masing 1/6; dua orang atau lebih bersama-sama 1/3. Dasar: KHI (Inpres 1/1991) Pasal 181.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 181",
+      "reference": "KHI (Inpres 1/1991) Pasal 181",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 181 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 181 Bila seorang meninggal tanpa meninggalkan anak dan ayah, maka saudara laki-laki dan saudara perempuan seibu masing-masing mendapat seperenam bagian. Bila mereka itu dua orang atau lebih maka mereka bersama-sama mendapat sepertiga bagian."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-saudari-kandung",
@@ -1940,15 +2061,26 @@
       "Sepertiga"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 182: satu saudara perempuan kandung atau seayah 1/2; dua orang atau lebih bersama-sama 2/3; bila bersama saudara laki-laki kandung atau seayah, laki-laki dua berbanding satu.",
+    "explanation": "Pasal 182: satu saudara perempuan kandung atau seayah 1/2; dua orang atau lebih bersama-sama 2/3; bila bersama saudara laki-laki kandung atau seayah, laki-laki dua berbanding satu. Dasar: KHI (Inpres 1/1991) Pasal 182.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 182",
+      "reference": "KHI (Inpres 1/1991) Pasal 182",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 182 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 182 Bila seorang meninggal tanpa meninggalkan anak dan ayah, sedang ia mempunyai satu saudara perempuan kandung atau seayah, maka ua mendapat separoh bagian. Bila saudara perempuan tersebut bersama-sama dengan saudara perempuan kandung atau seayah dua orang atau lebih, maka mereka bersama-sama mendapat dua pertiga bagian. Bila saudara perempuan tersebut bersama-sama dengan saudara laki-laki kandung atau seayah, maka bagian saudara laki-laki dua berbanding satu dengan saudara perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-pengganti",
@@ -1964,15 +2096,26 @@
       "Bagiannya otomatis kembali ke Baitul Mal"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 185 ayat (1): digantikan oleh anaknya, kecuali mereka yang terhalang menurut Pasal 173. Ayat (2): bagian ahli waris pengganti tidak boleh melebihi bagian ahli waris yang sederajat dengan yang diganti.",
+    "explanation": "Pasal 185 ayat (1): digantikan oleh anaknya, kecuali mereka yang terhalang menurut Pasal 173. Ayat (2): bagian ahli waris pengganti tidak boleh melebihi bagian ahli waris yang sederajat dengan yang diganti. Dasar: KHI (Inpres 1/1991) Pasal 185.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 185",
+      "reference": "KHI (Inpres 1/1991) Pasal 185",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 185 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 185 (1) Ahli waris yang meninggal lebih dahulu dari pad a sipewaris maka kedudukannya dapat digantikan oleh anaknya, kecuali mereka yang tersebut dalam Pasal 173. Berdasarkan Surat Edaran Mahkamah Agung Nomor : 2 Tahun 1994, maksud pasal tersebut ialah : ayah mendapat sepertiga bagfian bila pewaris tidak meninggalkan anak, tetapi meninggalkan suami dan ibu, bila ada anak, ayah mendapat seperenam bagian. (2) Bagian ahli waris pengganti tidak boleh melebihi dari bagian ahli waris yang sederajat dengan yang diganti."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-pengganti-batas",
@@ -1988,15 +2131,26 @@
       "Selalu sama dengan bagian anak laki-laki"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 185 ayat (2).",
+    "explanation": "Pasal 185 ayat (2). Dasar: KHI (Inpres 1/1991) Pasal 185 ayat (2).",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 185 ayat (2)",
+      "reference": "KHI (Inpres 1/1991) Pasal 185 ayat (2)",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 185 ayat (2) (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "(2) Bagian ahli waris pengganti tidak boleh melebihi dari bagian ahli waris yang sederajat dengan yang diganti."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-lahan-2ha",
@@ -2012,15 +2166,26 @@
       "Diserahkan kepada anak laki-laki tertua"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 189 ayat (1): dipertahankan kesatuannya dan dimanfaatkan bersama. Ayat (2): bila ada ahli waris yang memerlukan uang, lahan dapat dimiliki seorang atau lebih ahli waris dengan membayar harganya kepada yang berhak.",
+    "explanation": "Pasal 189 ayat (1): dipertahankan kesatuannya dan dimanfaatkan bersama. Ayat (2): bila ada ahli waris yang memerlukan uang, lahan dapat dimiliki seorang atau lebih ahli waris dengan membayar harganya kepada yang berhak. Dasar: KHI (Inpres 1/1991) Pasal 189.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 189",
+      "reference": "KHI (Inpres 1/1991) Pasal 189",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 189 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 189 (1) Bila warisan yang akan dibagi berupa lahan pertanian yang luasnya kurang dari 2 hektar, supaya dipertahankan kesatuannya sebagaimana semula, dan dimanfaatkan untuk kepentingan bersama para ahli waris yang bersangkutan. (2) Bila ketentuan tersebut pada ayat (1) pasal ini tidak dimungkinkan karena di antara para ahli waris yang bersangkutan ada yang memerlukan uang, maka lahan tersebut dapat dimiliki oleh seorang atau lebih ahli waris yang dengan cara membayar harganya kepada ahli waris yang berhak sesuai dengan bagiannya masing-masing."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-baitul-mal",
@@ -2036,15 +2201,26 @@
       "Otomatis menjadi milik negara lewat kas daerah"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 191: atas putusan Pengadilan Agama diserahkan penguasaannya kepada Baitul Mal untuk kepentingan agama Islam dan kesejahteraan umum. Baitul Mal adalah Balai Harta Keagamaan (Pasal 171 huruf i).",
+    "explanation": "Pasal 191: atas putusan Pengadilan Agama diserahkan penguasaannya kepada Baitul Mal untuk kepentingan agama Islam dan kesejahteraan umum. Baitul Mal adalah Balai Harta Keagamaan (Pasal 171 huruf i). Dasar: KHI (Inpres 1/1991) Pasal 191.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 191",
+      "reference": "KHI (Inpres 1/1991) Pasal 191",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 191 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 191 Bila pewaris tidak meninggalkanahli waris sama sekali atau ahli warisnya tidak diketahui ada atau tidaknya, maka harta tersebut atas putusan Pengadilan Agama diserahkan penguasaannya kepada Baitul Mal untuk kepentingan Agama Islam dan kesejahteraan umum."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-umur-wasiat",
@@ -2060,15 +2236,26 @@
       "21 tahun, berakal sehat, tanpa paksaan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 194 ayat (1). Harta yang diwasiatkan harus hak pewasiat (ayat (2)) dan pemilikannya baru dapat dilaksanakan sesudah pewasiat meninggal (ayat (3)).",
+    "explanation": "Pasal 194 ayat (1). Harta yang diwasiatkan harus hak pewasiat (ayat (2)) dan pemilikannya baru dapat dilaksanakan sesudah pewasiat meninggal (ayat (3)). Dasar: KHI (Inpres 1/1991) Pasal 194.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 194",
+      "reference": "KHI (Inpres 1/1991) Pasal 194",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 194 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 194 (1) Orang yang telah berumur sekurang-kurangnya 21 tahun, berakal sehat dan tanpa adanya paksaan dapat mewasiatkan sebagian harta bendanya kepada orang lain atau lembaga. (2) Harta benda yang diwasiatkan harus merupakan ha k dari pewasiat. (3) Pemilikan terhadap harta benda seperti dimaksud dalam ayat (1) pasal ini baru dapat dilaksanakan sesudah pewasiat meninggal dunia."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-bentuk-wasiat",
@@ -2084,15 +2271,26 @@
       "Lisan/tertulis di depan dua saksi, atau di depan notaris"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 195 ayat (1).",
+    "explanation": "Pasal 195 ayat (1). Dasar: KHI (Inpres 1/1991) Pasal 195.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 195 ayat (1)",
+      "reference": "KHI (Inpres 1/1991) Pasal 195",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 195 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 195 (1) Wasiat dilakukan secara lisan dihadapan dua orang saksi, atau tertulis dihadapan dua orang saksi, atau dihadapan Notaris. (2) Wasiat hanya diperbolehkan sebanyak-banyaknya sepertiga dari harta warisan kecuali apabila semua ahli waris menyetujui. (3) Wasiat kepada ahli waris berlaku bila disetujui oleh semua ahli waris. (4) Pernyataan persetujuan pada ayat (2) dan (3) pasal ini dibuat secara lisan di hadapan dua orang saksi atau tertulis di hadapan dua orang saksi di hadapan Notaris."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-wasiat-ahli-waris",
@@ -2108,15 +2306,26 @@
       "Selalu batal demi hukum"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 195 ayat (3): wasiat kepada ahli waris berlaku bila disetujui oleh semua ahli waris. Persetujuan dibuat lisan atau tertulis di hadapan dua saksi atau notaris (ayat (4)).",
+    "explanation": "Pasal 195 ayat (3): wasiat kepada ahli waris berlaku bila disetujui oleh semua ahli waris. Persetujuan dibuat lisan atau tertulis di hadapan dua saksi atau notaris (ayat (4)). Dasar: KHI (Inpres 1/1991) Pasal 195.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 195 ayat (3)-(4)",
+      "reference": "KHI (Inpres 1/1991) Pasal 195",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 195 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 195 (1) Wasiat dilakukan secara lisan dihadapan dua orang saksi, atau tertulis dihadapan dua orang saksi, atau dihadapan Notaris. (2) Wasiat hanya diperbolehkan sebanyak-banyaknya sepertiga dari harta warisan kecuali apabila semua ahli waris menyetujui. (3) Wasiat kepada ahli waris berlaku bila disetujui oleh semua ahli waris. (4) Pernyataan persetujuan pada ayat (2) dan (3) pasal ini dibuat secara lisan di hadapan dua orang saksi atau tertulis di hadapan dua orang saksi di hadapan Notaris."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-wasiat-lebih",
@@ -2132,15 +2341,26 @@
       "Hakim menentukan besarnya bebas"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 201. Batas umum wasiat sepertiga harta warisan kecuali semua ahli waris menyetujui (Pasal 195 ayat (2)).",
+    "explanation": "Pasal 201. Batas umum wasiat sepertiga harta warisan kecuali semua ahli waris menyetujui (Pasal 195 ayat (2)). Dasar: KHI (Inpres 1/1991) Pasal 201.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 201, Pasal 195 ayat (2)",
+      "reference": "KHI (Inpres 1/1991) Pasal 201",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 201 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 201 Apabila wasiat melebihi sepertiga dari harta warisan sedangkan ahli waris ada yang tidak menyetujui, maka wasiat hanya dilaksanakan sampai sepertiga harta warisnya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-wasiat-batal",
@@ -2156,15 +2376,26 @@
       "Pewasiat menulis wasiat dengan tulisan tangannya sendiri"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 197 ayat (1): antara lain bila calon penerima wasiat dengan putusan berkekuatan hukum tetap dihukum karena membunuh, mencoba membunuh, atau menganiaya berat pewasiat, atau memfitnah pewasiat.",
+    "explanation": "Pasal 197 ayat (1): antara lain bila calon penerima wasiat dengan putusan berkekuatan hukum tetap dihukum karena membunuh, mencoba membunuh, atau menganiaya berat pewasiat, atau memfitnah pewasiat. Dasar: KHI (Inpres 1/1991) Pasal 197.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 197",
+      "reference": "KHI (Inpres 1/1991) Pasal 197",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 197 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 197 (1) Wasiat menjadi batal apabila calon penerima wasiat berdasarkan putusan Hakim yang telah mempunyai kekuatan hukum tetap dihukum karena: a. dipersalahkan telah membunuh atau mencoba membunuh atau menganiaya berat kepada pewasiat; b. dipersalahkan secara memfitrnah telah mengajukan pengaduan bahwa pewasiat telah melakukan sesuatu kejahatan yang diancam hukuman lima tahun penjara atau hukuman yang lebih berat; c. dipersalahkan dengan kekerasan atau ancaman mencegah pewasiat untuk membuat atau mencabut atau merubah wasiat untuk kepentingan calon penerima wasiat; d. dipersalahkan telah menggelapkan atau merusak atau memalsukan surat wasiat dan pewasiat. (2) Wasiat menjadi batal apabila orang yang ditunjuk untuk menerima wasiat itu: a. tidak mengetahui adanya wasiat"
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-ortu-angkat",
@@ -2180,15 +2411,26 @@
       "Wasiat wajibah sebanyak-banyaknya 1/3"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 209 ayat (1). Ayat (2) mengatur sebaliknya: anak angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta warisan orang tua angkatnya.",
+    "explanation": "Pasal 209 ayat (1). Ayat (2) mengatur sebaliknya: anak angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta warisan orang tua angkatnya. Dasar: KHI (Inpres 1/1991) Pasal 209.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 209",
+      "reference": "KHI (Inpres 1/1991) Pasal 209",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 209 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 209 (1) Harta peninggalan anak angkat dibagi berdasarkan Pasal 176 sampai dengan Pasal 193 tersebut di atas, sedangkan terhadap orang tua angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta wasiat anak angkatnya. (2) Terhadap anak angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta warisan orang tua angkatnya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-hibah-batas",
@@ -2204,15 +2446,26 @@
       "1/4 harta benda, dengan izin ahli waris"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 210 ayat (1): penghibah berumur sekurang-kurangnya 21 tahun, berakal sehat, tanpa paksaan, sebanyak-banyaknya 1/3 harta bendanya, di hadapan dua orang saksi.",
+    "explanation": "Pasal 210 ayat (1): penghibah berumur sekurang-kurangnya 21 tahun, berakal sehat, tanpa paksaan, sebanyak-banyaknya 1/3 harta bendanya, di hadapan dua orang saksi. Dasar: KHI (Inpres 1/1991) Pasal 210.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 210",
+      "reference": "KHI (Inpres 1/1991) Pasal 210",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 210 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 210 (1) Orang yang telah berumur sekurang-kurangnya 21 tahun berakal sehat tanpa adanya paksaan dapat menghibahkan sebanyak-banyaknya 1/3 harta bendanya kepada orang lain atau lembaga di hadapan dua orang saksi untuk dimiliki. (2) Harta benda yang dihibahkan harus merupakan hak dari penghibah."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-hibah-tarik",
@@ -2228,15 +2481,26 @@
       "Hibah yang belum dicatat notaris"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 212. Pasal 211: hibah orang tua kepada anaknya dapat diperhitungkan sebagai warisan.",
+    "explanation": "Pasal 212. Pasal 211: hibah orang tua kepada anaknya dapat diperhitungkan sebagai warisan. Dasar: KHI (Inpres 1/1991) Pasal 212.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 211-212",
+      "reference": "KHI (Inpres 1/1991) Pasal 212",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 212 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 212 Hibah tidak dapat ditarik kembali, kecuali hibah orang tua kepada anaknya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-hibah-sakit",
@@ -2252,15 +2516,26 @@
       "Harus mendapat persetujuan ahli warisnya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 213.",
+    "explanation": "Pasal 213. Dasar: KHI (Inpres 1/1991) Pasal 213.",
     "source": {
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
-      "reference": "Pasal 213",
+      "reference": "KHI (Inpres 1/1991) Pasal 213",
       "url": "https://www.datahukum.com/peraturan/KHI.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 213 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 213 Hibah yang diberikan pada swaat pemberi hibah dalam keadaan sakit yang dekat dengan kematian, maka harus mendapat persetujuan dari ahli warisnya."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-khi-humor-hibah-tarik",

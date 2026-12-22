@@ -475,20 +475,31 @@
     "account": "nikah.waris.notes",
     "question": "Bagian anak laki-laki dalam waris Islam dibanding anak perempuan adalah…",
     "options": [
-      "dua banding satu",
+      "dua berbanding satu",
       "sama besar",
       "satu banding dua",
       "tidak ada bagian"
     ],
     "answerIndex": 0,
-    "explanation": "Anak laki-laki dua kali bagian anak perempuan.",
+    "explanation": "Anak laki-laki dua kali bagian anak perempuan. Dasar: KHI (Inpres 1/1991) Pasal 176.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-019",
@@ -498,20 +509,31 @@
     "account": "nikah.waris.notes",
     "question": "Suami dalam waris Islam memperoleh bagian…",
     "options": [
-      "seperdua jika tidak ada anak",
+      "separoh jika tidak ada anak",
       "tiga per empat selalu",
       "seperenam selalu",
       "nol"
     ],
     "answerIndex": 0,
-    "explanation": "Suami: 1/2 tanpa anak, 1/4 dengan anak.",
+    "explanation": "Suami: 1/2 tanpa anak, 1/4 dengan anak. Dasar: KHI (Inpres 1/1991) Pasal 179.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 179"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 179 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 179 Duda mendapat separoh bagian, bila pewaris tidak meninggalkan anak, dan bila pewaris meninggalkan anak, maka duda mendapat seperempat bagaian."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-020",
@@ -527,14 +549,25 @@
       "nol"
     ],
     "answerIndex": 0,
-    "explanation": "Istri: 1/4 tanpa anak, 1/8 dengan anak.",
+    "explanation": "Istri: 1/4 tanpa anak, 1/8 dengan anak. Dasar: KHI (Inpres 1/1991) Pasal 180.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 180"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 180 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 180 Janda mendapat seperempat bagian bila pewaris tidak meninggalkan anak, dan bila pewaris meninggalkan anak maka janda mendapat seperdelapan bagian."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-021",
@@ -544,20 +577,31 @@
     "account": "nikah.waris.notes",
     "question": "Penghalang kewarisan dalam hukum Islam antara lain…",
     "options": [
-      "pembunuhan terhadap pewaris",
+      "membunuh atau mencoba membunuh pewaris",
       "berbeda tempat tinggal",
       "perbedaan usia",
       "perbedaan pekerjaan"
     ],
     "answerIndex": 0,
-    "explanation": "Pembunuhan pewaris menghalangi waris.",
+    "explanation": "Pembunuhan pewaris menghalangi waris. Dasar: KHI (Inpres 1/1991) Pasal 173.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 173"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 173 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 173 Seorang terhalang menjadi ahli waris apabila dengan putusan hakim yang telah mempunyai kekuatan hukum yang tetap, dihukum karena: a. dipersalahkan telah membunuh atau mencoba membunuh atau menganiaya berat para pewaris; b. dipersalahkan secara memfitnah telah mengajukan pengaduan bahwa pewaris telah melakukan suatu kejahatan yang diancam dengan hukuman 5 tahun penjara atau hukuman yang lebih berat."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-022",
@@ -573,14 +617,25 @@
       "dua per tiga"
     ],
     "answerIndex": 0,
-    "explanation": "Wasiat maksimal 1/3 harta.",
+    "explanation": "Wasiat maksimal 1/3 harta. Dasar: KHI (Inpres 1/1991) Pasal 195.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 195"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 195 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 195 (1) Wasiat dilakukan secara lisan dihadapan dua orang saksi, atau tertulis dihadapan dua orang saksi, atau dihadapan Notaris. (2) Wasiat hanya diperbolehkan sebanyak-banyaknya sepertiga dari harta warisan kecuali apabila semua ahli waris menyetujui. (3) Wasiat kepada ahli waris berlaku bila disetujui oleh semua ahli waris. (4) Pernyataan persetujuan pada ayat (2) dan (3) pasal ini dibuat secara lisan di hadapan dua orang saksi atau tertulis di hadapan dua orang saksi di hadapan Notaris."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-023",
@@ -1001,22 +1056,33 @@
     "topicId": "keluarga-waris",
     "subTopicId": "waris-islam",
     "account": "nikah.waris.notes",
-    "question": "Wasiat wajibah dalam hukum waris Islam berlaku bagi…",
+    "question": "Wasiat wajibah menurut Kompilasi Hukum Islam berlaku bagi…",
     "options": [
-      "cucu yang orang tuanya wafat lebih dulu",
+      "anak angkat atau orang tua angkat yang tidak menerima wasiat",
       "pejabat negara",
       "guru",
       "tetangga"
     ],
     "answerIndex": 0,
-    "explanation": "Wasiat wajibah untuk cucu tertentu.",
+    "explanation": "Cucu yang orang tuanya wafat lebih dulu diatur sebagai ahli waris pengganti (Pasal 185), bukan wasiat wajibah. Dasar: KHI (Inpres 1/1991) Pasal 209.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 209"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 209 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 209 (1) Harta peninggalan anak angkat dibagi berdasarkan Pasal 176 sampai dengan Pasal 193 tersebut di atas, sedangkan terhadap orang tua angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta wasiat anak angkatnya. (2) Terhadap anak angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta warisan orang tua angkatnya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-041",
@@ -1296,14 +1362,25 @@
       "pengakuan"
     ],
     "answerIndex": 0,
-    "explanation": "KHI mengatur wasiat wajibah untuk anak angkat.",
+    "explanation": "KHI mengatur wasiat wajibah untuk anak angkat. Dasar: KHI (Inpres 1/1991) Pasal 209.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 209"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 209 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 209 (1) Harta peninggalan anak angkat dibagi berdasarkan Pasal 176 sampai dengan Pasal 193 tersebut di atas, sedangkan terhadap orang tua angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta wasiat anak angkatnya. (2) Terhadap anak angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta warisan orang tua angkatnya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-053",
@@ -1673,10 +1750,10 @@
       "pindah kota"
     ],
     "answerIndex": 0,
-    "explanation": "Pembagian setelah utang dan wasiat.",
+    "explanation": "Pembagian setelah utang dan wasiat. Dasar: KHI (Inpres 1/1991) Pasal 175.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 175"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1696,10 +1773,10 @@
       "tidak diakui"
     ],
     "answerIndex": 0,
-    "explanation": "Anak tetap berhak.",
+    "explanation": "Anak tetap berhak. Dasar: KHI (Inpres 1/1991) Pasal 76.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 76"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1902,10 +1979,10 @@
       "saudara ipar"
     ],
     "answerIndex": 0,
-    "explanation": "Suami termasuk ahli waris istri.",
+    "explanation": "Suami termasuk ahli waris istri. Dasar: KHI (Inpres 1/1991) Pasal 179.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 179"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1919,20 +1996,31 @@
     "account": "nikah.waris.notes",
     "question": "Anak perempuan tunggal tanpa anak laki-laki dalam waris Islam memperoleh bagian…",
     "options": [
-      "setengah",
+      "separoh",
       "seluruh harta",
       "sepertiga",
       "seperenam"
     ],
     "answerIndex": 0,
-    "explanation": "Anak perempuan tunggal memperoleh 1/2.",
+    "explanation": "Anak perempuan tunggal memperoleh 1/2. Dasar: KHI (Inpres 1/1991) Pasal 176.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-077",
@@ -1942,20 +2030,31 @@
     "account": "nikah.waris.notes",
     "question": "Dua anak perempuan atau lebih tanpa anak laki-laki memperoleh bagian bersama sebesar…",
     "options": [
-      "dua per tiga",
+      "dua pertiga",
       "seperdua",
       "seperempat",
       "sepertiga"
     ],
     "answerIndex": 0,
-    "explanation": "Dua anak perempuan atau lebih memperoleh 2/3.",
+    "explanation": "Dua anak perempuan atau lebih memperoleh 2/3. Dasar: KHI (Inpres 1/1991) Pasal 176.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI (Inpres 1/1991) Pasal 176"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI (Inpres 1/1991) Pasal 176 (salinan pihak ketiga, OCR)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 176 Anak perempuan bila hanya seorang ia mendapat separoh bagian, bila dua orang atau lebih mereka bersama-sama mendapzt dua pertiga bagian, da n apabila anask perempuan bersama-sama dengan anak laki-laki, maka bagian anak laki-laki adalah dua berbanding satu dengan anak perempuan."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-078",

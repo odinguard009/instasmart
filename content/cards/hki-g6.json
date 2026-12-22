@@ -484,7 +484,7 @@
       "kepala desa"
     ],
     "answerIndex": 3,
-    "explanation": "Royalti (perlu dicek). Dasar: UU 28/2014 Pasal 87 ayat (2).",
+    "explanation": "Pasal 87 ayat (2): royalti dibayar melalui Lembaga Manajemen Kolektif; untuk lagu/musik, PP 56/2021 menyalurkannya lewat LMKN. Putusan MK 28/PUU-XXIII/2025 menafsirkan Pasal 87 ayat (1), bukan ayat (2). Dasar: UU 28/2014 Pasal 87 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
       "reference": "UU 28/2014 Pasal 87 ayat (2)"
@@ -963,18 +963,29 @@
       "disebarkan RT",
       "dijual di koran",
       "diumumkan ke publik atau sejenisnya",
-      "bersifat rahasia dan bernilai ekonomi",
+      "tidak diketahui umum, bernilai ekonomi, dan dijaga kerahasiaannya",
       "dibagikan di pasar"
     ],
     "answerIndex": 3,
-    "explanation": "Rahasia dagang.",
+    "explanation": "Rahasia dagang. Dasar: UU 30/2000 Pasal 1 angka 1.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2000 Pasal 1 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2000 Pasal 1 angka 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang.md",
+          "quote": "Rahasia Dagang adalah informasi yang tidak diketahui oleh umum di bidang teknologi dan/atau bisnis, mempunyai nilai ekonomi karena berguna dalam kegiatan usaha, dan dijaga kerahasiaannya oleh pemilik Rahasia Dagang."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-033",

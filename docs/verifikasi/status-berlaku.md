@@ -15,9 +15,12 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 | UU 35/2009 Pasal 112, 113, 117, 118, 122, 123 | Dicabut (diatur KUHP) | UU 1/2026 perubahan atas UU 1/2023 Pasal 622 |
 | UU 11/2008 jo. UU 1/2024 Pasal 27 (1),(3), 28 (2), 30, 31 (1),(2), 36, 45 (1),(3), 45A (2), 46, 47, 51 (2) | Disebut dicabut; Pasal 45 ayat (3) rancu karena rumusan UU 1/2024 mengatur judi | UU 1/2026 perubahan atas UU 1/2023 Pasal 622 |
 | UU 8/1999, UU 5/1999, UU 20/2023, UU 39/1999, UU 7/2017 | Tidak ditemukan pengganti yang sudah disahkan | Pencarian web 22 Desember 2026 saja; bukan pemeriksaan naskah |
-| UU 23/2002 Pasal 81 (1), 82; UU 15/2003 Pasal 6, 7; UU 20/2003 Pasal 69; UU 21/2007 Pasal 2; UU 40/2008 Pasal 15, 17; UU 44/2008 Pasal 29; UU 24/2009 Pasal 66-71; UU 8/2010 Pasal 2 (1), 3, 4, 5; UU 6/2011 Pasal 120 (1), 126 huruf e; UU 7/2011 Pasal 36; UU 18/2012 Pasal 136; UU 9/2013 Pasal 4; UU 13/2006 Pasal 37-39, 41 | Dicabut (diatur KUHP) | UU 1/2026 Pasal 622; tidak ada kartu terverifikasi yang merujuk pasal-pasal ini |
+| UU 23/2002 Pasal 81 (1), 82; UU 15/2003 Pasal 6, 7; UU 20/2003 Pasal 69; UU 21/2007 Pasal 2; UU 40/2008 Pasal 15, 17; UU 44/2008 Pasal 29; UU 24/2009 Pasal 66-71; UU 8/2010 Pasal 2 (1), 3, 4, 5; UU 6/2011 Pasal 120 (1), 126 huruf e; UU 7/2011 Pasal 36; UU 18/2012 Pasal 136; UU 9/2013 Pasal 4; UU 13/2006 Pasal 37-39, 41 | Dicabut (diatur KUHP) | UU 1/2026 Pasal 622; sapuan 22 Desember 2026 atas semua kartu tak bertanda (dengan atau tanpa catatan) berbasis pencocokan teks nomor UU dan pasal; kartu yang tidak menyebut nomornya bisa terlewat |
 | UU 28/2014 Pasal 23 (5), 87 (1), 113 (2) | Inkonstitusional bersyarat | MK 28/PUU-XXIII/2025, 17 Desember 2025 (sebatas berita dan ringkasan) |
 
 ## Batas pemeriksaan kutipan
 
-Audit 22 Desember 2026 membandingkan 1.695 kutipan unik dengan unduhan mentah yang masih ada: 44 tidak cocok persis. Sebagian besar karena kepala halaman PDF atau koreksi OCR; kelompok UU 30/2014 (penjelasan asas) dan beberapa kartu `skb-*` belum bisa dicek ulang karena unduhan mentahnya tidak ada. `verify:quotes` hanya membandingkan kartu dengan berkas di `content/sources/`, bukan dengan naskah resmi.
+- `verify:quotes` hanya mencocokkan kata antara kunci dan kutipan, dan kutipan ditambahkan ke berkas sumber milik repo ini. Lolos pemeriksaan ini tidak membuktikan kutipan sama dengan naskah UU.
+- Audit 22 Desember 2026 membandingkan 1.699 kutipan unik dengan unduhan naskah hukum saja (berkas kerja yang memuat ID kartu dibuang). 46 tidak cocok persis. Yang diperiksa menunjukkan sisa OCR, kepala halaman, atau penanda daftar; satu kutipan memuat ekor Penjelasan dan sudah dipangkas. Kutipan grasi dan Pengadilan Tipikor dicocokkan dengan salinan Wikisumber dan JDIH Aceh yang diambil ulang.
+- Pencocokan longgar tersebut bukan perbandingan kata demi kata, dan banyak naskah berasal dari salinan pihak ketiga, bukan Lembaran Negara.
+- Verifikasi dilakukan AI, bukan pemeriksaan ahli hukum.

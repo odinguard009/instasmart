@@ -201,3 +201,7 @@
 ## UU 8/1999 Pasal 44 ayat (3)
 
 > membantu konsumen dalam memperjuangkan haknya, termasuk menerima keluhan atau pengaduan konsumen;
+
+## UU 8/1999 Pasal 25 ayat (1)
+
+> Pelaku usaha yang memproduksi barang yang pemanfaatannya berkelanjutan dalam batas waktu sekurang-kurangnya 1 (satu) tahun wajib menyediakan suku cadang dan/atau fasilitas purna jual dan wajib memenuhi jaminan atau garansi sesuai dengan yang diperjanjikan.

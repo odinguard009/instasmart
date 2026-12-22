@@ -138,21 +138,32 @@
     "account": "pasar.adil",
     "question": "Pelaku usaha wajib menyediakan suku cadang dan layanan purna jual untuk…",
     "options": [
-      "barang yang diperdagangkan",
+      "barang yang pemanfaatannya berkelanjutan sekurang-kurangnya 1 (satu) tahun",
       "barang ekspor saja",
       "barang hadiah saja",
       "barang pameran saja sesuai ketentuan",
       "barang bekas saja"
     ],
     "answerIndex": 0,
-    "explanation": "Purna jual dan suku cadang.",
+    "explanation": "Purna jual dan suku cadang. Dasar: UU 8/1999 Pasal 25 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 25 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 25 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pelaku usaha yang memproduksi barang yang pemanfaatannya berkelanjutan dalam batas waktu sekurang-kurangnya 1 (satu) tahun wajib menyediakan suku cadang dan/atau fasilitas purna jual dan wajib memenuhi jaminan atau garansi sesuai dengan yang diperjanjikan."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g5-007",

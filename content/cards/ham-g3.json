@@ -134,10 +134,10 @@
       "UU Pajak"
     ],
     "answerIndex": 0,
-    "explanation": "Hukum acara pidana berlaku (Pasal 10).",
+    "explanation": "Hukum acara pidana berlaku (Pasal 10). Dasar: UU 26/2000 Pasal 10.",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Pasal 28A-28J (belum dicek ke naskah resmi)"
+      "reference": "UU 26/2000 Pasal 10"
     },
     "needsVerification": true,
     "status": "draft",
@@ -206,14 +206,25 @@
       "Mahkamah Agung"
     ],
     "answerIndex": 4,
-    "explanation": "Kasasi ke MA.",
+    "explanation": "Kasasi ke MA. Dasar: UU 26/2000 Pasal 33.",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Pasal 28A-28J (belum dicek ke naskah resmi)"
+      "reference": "UU 26/2000 Pasal 33"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 26/2000 Pasal 33 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham-teks-pasal.md",
+          "quote": "kasasi ke Mahkamah Agung, perkara tersebut diperiksa dan diputus dalam waktu paling lama 90 (sembilan puluh) hari terhitung sejak perkara dilimpahkan ke Mahkamah Agung. (2) Pemeriksaan perkara sebagaimana dimaksud dalam ayat (1) dilakukan oleh majelis hakim yang berjumlah 5 (lima) orang terdiri atas 2 (dua) orang Hakim Agung dan 3 (tiga) orang hakim ad hoc. (3) Jumlah hakim ad hoc di Mahkamah Agung sebagaimana dimaksud dalam ayat (2) sekurang-kurangnya 3 (tiga) orang. (4) Hakim ad hoc di Mahkamah Agung diangkat oleh Presiden selaku Kepala Negara atas usulan Dewan Perwakilan Rakyat Republik Indonesia. (5) Hakim ad hoc sebagaimana dimaksud dalam ayat (4) diangkat untuk satu kali masa jabatan selama 5 (lima) tahun. (6) Untuk dapat diangkat menjadi"
+        }
+      ]
+    }
   },
   {
     "id": "ham-g3-010",
@@ -230,10 +241,10 @@
       "hukuman penjara"
     ],
     "answerIndex": 0,
-    "explanation": "Tidak ada kedaluwarsa untuk pelanggaran HAM berat.",
+    "explanation": "Tidak ada kedaluwarsa untuk pelanggaran HAM berat. Dasar: UU 26/2000 Pasal 46.",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Pasal 28A-28J (belum dicek ke naskah resmi)"
+      "reference": "UU 26/2000 Pasal 46"
     },
     "needsVerification": true,
     "status": "draft",
@@ -505,10 +516,10 @@
       "PTUN"
     ],
     "answerIndex": 3,
-    "explanation": "Pengadilan HAM untuk pelanggaran berat.",
+    "explanation": "Pengadilan HAM untuk pelanggaran berat. Dasar: UU 26/2000 Pasal 1 angka 4 jo. Pasal 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Pasal 28A-28J (belum dicek ke naskah resmi)"
+      "reference": "UU 26/2000 Pasal 1 angka 4 jo. Pasal 4"
     },
     "needsVerification": true,
     "status": "draft",

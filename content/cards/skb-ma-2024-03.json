@@ -13,14 +13,25 @@
       "UU 16/2004"
     ],
     "answerIndex": 0,
-    "explanation": "Pengadilan HAM diatur dalam UU 26/2000 tentang Pengadilan Hak Asasi Manusia.",
+    "explanation": "Pengadilan HAM diatur dalam UU 26/2000 tentang Pengadilan Hak Asasi Manusia. Dasar: UU 26/2000 (judul).",
     "source": {
       "title": "UU 26/2000",
-      "reference": "Pengumuman MA No. 41/SEK/PENG.KP1.1.6/XI/2024 (materi pokok SKB MA TA 2024)"
+      "reference": "UU 26/2000 (judul)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 26/2000 (judul) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 26 TAHUN 2000 TENTANG PENGADILAN HAK ASASI MANUSIA"
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-pajak-uu14",

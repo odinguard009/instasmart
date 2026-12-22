@@ -65,3 +65,15 @@
 ## UU 10/1998 Pasal 37B UU Perbankan
 
 > (2) Untuk menjamin simpanan masyarakat pada bank sebagaimana dimaksud dalam ayat (1) dibentuk Lembaga Penjamin Simpanan. (3) Lembaga Penjamin Simpanan sebagaimana dimaksud dalam ayat (2) berbentuk badan hukum Indonesia. (4) Ketentuan mengenai penjaminan dana masyarakat dan Lembaga Penjamin Simpanan, diatur lebih lanjut dengan Peraturan Pemerintah.
+
+## UU 4/2023 Pasal 14 (Pasal 35 UU Perbankan)
+
+> Bank wajib mengumumkan laporan keuangan dan laporan lainnya dalam waktu dan bentuk yang ditetapkan oleh Otoritas Jasa Keuangan.
+
+## UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 15 UU Perbankan)
+
+> Wali Amanat adalah kegiatan usaha yang dapat dilakukan oleh Bank Umum untuk mewakili kepentingan pemegang Surat Berharga berdasarkan perjanjian antara Bank Umum dan emiten Surat Berharga yang bersangkutan.
+
+## UU 10/1998 Pasal 8 UU Perbankan
+
+> (1) Dalam memberikan kredit atau pembiayaan berdasarkan Prinsip Syariah, Bank Umum wajib mempunyai keyakinan berdasarkan analisis yang mendalam atas iktikad dan kemampuan serta kesanggupan Nasabah Debitur untuk melunasi utangnya atau mengembalikan pembiayaan dimaksud sesuai dengan yang diperjanjikan.

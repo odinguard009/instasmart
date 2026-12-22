@@ -61,14 +61,25 @@
       "Nasabah penyimpan dan simpanannya"
     ],
     "answerIndex": 3,
-    "explanation": "Sejak UU 10/1998, rahasia bank dipersempit menjadi keterangan mengenai nasabah penyimpan dan simpanannya. Pengecualian antara lain untuk kepentingan perpajakan dan peradilan pidana dengan izin yang ditentukan.",
+    "explanation": "Sejak UU 10/1998, rahasia bank dipersempit menjadi keterangan mengenai nasabah penyimpan dan simpanannya. Pengecualian antara lain untuk kepentingan perpajakan dan peradilan pidana dengan izin yang ditentukan. Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 28 UU Perbankan).",
     "source": {
       "title": "UU No. 7 Tahun 1992 tentang Perbankan sebagaimana diubah UU No. 10 Tahun 1998 (dan UU 4/2023 tentang P2SK)",
-      "reference": "Pasal 1 angka 28 dan Pasal 40"
+      "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 28 UU Perbankan)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 28 UU Perbankan) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "Rahasia Bank adalah informasi yang berhubungan dengan keterangan mengenai Nasabah Penyimpan dan Simpanan dari Nasabah Penyimpan."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-penjaminan-lps",

@@ -156,10 +156,10 @@
       "hanya menjual tiket"
     ],
     "answerIndex": 2,
-    "explanation": "BPR.",
+    "explanation": "BPR. Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 4 UU Perbankan).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 4 UU Perbankan)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -228,10 +228,10 @@
       "tidak boleh ditarik"
     ],
     "answerIndex": 1,
-    "explanation": "Giro.",
+    "explanation": "Giro. Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 6 UU Perbankan).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 6 UU Perbankan)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -252,10 +252,10 @@
       "pada waktu jatuh tempo sesuai perjanjian"
     ],
     "answerIndex": 4,
-    "explanation": "Deposito.",
+    "explanation": "Deposito. Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 7 UU Perbankan).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 7 UU Perbankan)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -276,14 +276,25 @@
       "hanya lewat tetangga menurut ketentuan lain dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Tabungan.",
+    "explanation": "Tabungan. Dasar: UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 9 UU Perbankan).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 9 UU Perbankan)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 9 UU Perbankan) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "Tabungan adalah Simpanan yang penarikannya hanya dapat dilakukan menurut syarat tertentu yang disepakati, tetapi tidak dapat ditarik dengan eek, bilyet giro, dan/ a tau alat lainnya yang dipersamakan dengan itu."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g4-012",
@@ -1186,14 +1197,25 @@
       "kemampuan bayar debitur"
     ],
     "answerIndex": 4,
-    "explanation": "Analisis kredit.",
+    "explanation": "Analisis kredit. Dasar: UU 10/1998 Pasal 8 UU Perbankan.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU 10/1998 Pasal 8 UU Perbankan"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 10/1998 Pasal 8 UU Perbankan (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-perbankan-teks-pasal.md",
+          "quote": "(1) Dalam memberikan kredit atau pembiayaan berdasarkan Prinsip Syariah, Bank Umum wajib mempunyai keyakinan berdasarkan analisis yang mendalam atas iktikad dan kemampuan serta kesanggupan Nasabah Debitur untuk melunasi utangnya atau mengembalikan pembiayaan dimaksud sesuai dengan yang diperjanjikan."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g4-049",

@@ -415,7 +415,7 @@
     "question": "Menurut Pasal 43 ayat (1), permohonan kasasi hanya dapat diajukan jika pemohon…",
     "options": [
       "Sudah melunasi biaya eksekusi",
-      "Sudah menempuh banding",
+      "telah menggunakan upaya hukum banding",
       "Sudah mengajukan verzet",
       "Sudah mencoba mediasi ulang"
     ],
@@ -426,9 +426,20 @@
       "reference": "UU 14/1985 Pasal 43 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-1985"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/1985 Pasal 43 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-1985-mahkamah-agung-kasasi-pk.md",
+          "quote": "(1) Permohonan kasasi dapat diajukan hanya jika pemohon terhadap perkaranya telah menggunakan upaya hukum banding kecuali ditentukan lain oleh Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-ma-kdkh",
@@ -614,7 +625,7 @@
     "question": "Menurut Pasal 50 ayat (1), pemeriksaan kasasi dilakukan MA berdasarkan…",
     "options": [
       "Sidang pembuktian ulang",
-      "Surat-surat (berkas)",
+      "Surat-surat",
       "Keterangan ahli wajib",
       "Pemeriksaan setempat"
     ],
@@ -625,9 +636,20 @@
       "reference": "UU 14/1985 Pasal 50 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-1985"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/1985 Pasal 50 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-1985-mahkamah-agung-kasasi-pk.md",
+          "quote": "(1) Pemeriksaan kasasi dilakukan oleh Mahkamah Agung, berdasarkan surat-surat"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-ma-tidak-terikat",
@@ -743,9 +765,20 @@
       "reference": "UU 14/1985 Pasal 67 huruf c",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-1985"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/1985 Pasal 67 huruf c (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-1985-mahkamah-agung-kasasi-pk.md",
+          "quote": "Permohonan peninjauan kembali putusan perkara perdata yang telah memperoleh kekuatan hukum tetap dapat diajukan hanya berdasarkan alasan-alasan sebagai berikut: a. apabila putusan didasarkan pada suatu kebohongan atau tipu muslihat pihak lawan yang diketahui setelah perkaranya diputus atau didasarkan pada bukti-bukti yang kemudian oleh hakim pidana dinyatakan palsu; b. apabila setelah perkara diputus, ditemukan surat-surat bukti yang bersifat menentukan yang pada waktu perkara diperiksa tidak dapat ditemukan; c. apabila telah dikabulkan suatu hal yang tidak dituntut atau lebih dari pada yang dituntut"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-ma-pk-ahli-waris",
@@ -828,7 +861,7 @@
       "14 hari sejak menerima salinan",
       "7 hari sejak menerima salinan",
       "180 hari sejak menerima salinan",
-      "30 hari sejak menerima salinan"
+      "30 (tiga puluh) hari setelah tanggal diterimanya salinan permohonan peninjauan kembali"
     ],
     "answerIndex": 3,
     "explanation": "Pasal 72: panitera mengirim salinan permohonan kepada lawan paling lambat 14 hari; untuk alasan huruf a atau b, lawan dapat menjawab dalam 30 hari setelah menerima salinan. Dasar: UU 14/1985 Pasal 72 ayat (2).",
@@ -837,9 +870,20 @@
       "reference": "UU 14/1985 Pasal 72 ayat (2)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-14-tahun-1985"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/1985 Pasal 72 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-1985-mahkamah-agung-kasasi-pk.md",
+          "quote": "(2) Tenggang waktu bagi fihak lawan untuk mengajukan jawabannya sebagaimana dimaksudkan ayat (1) huruf a adalah 30 (tiga puluh) hari setelah tanggal diterimanya salinan permohonan peninjauan kembali."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-ma-pk-dikabulkan",

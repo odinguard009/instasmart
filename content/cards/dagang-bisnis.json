@@ -2177,19 +2177,30 @@
     "options": [
       "Wajib melapor ke menteri dalam 3 bulan",
       "Wajib membuat pendaftaran ulang bersama",
-      "Dibebaskan dari kewajiban mendaftar",
+      "Yang lain dibebaskan daripada kewajiban tersebut",
       "Tetap wajib mendaftar sendiri-sendiri"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 5 ayat (3). Dasar: UU 3/1982 Pasal 5.",
+    "explanation": "Pasal 5 ayat (3). Dasar: UU 3/1982 Pasal 5 ayat (3).",
     "source": {
       "title": "UU No. 3 Tahun 1982 tentang Wajib Daftar Perusahaan",
-      "reference": "UU 3/1982 Pasal 5",
+      "reference": "UU 3/1982 Pasal 5 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_3_Tahun_1982.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 3/1982 Pasal 5 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-1982-wajib-daftar-perusahaan.md",
+          "quote": "Apabila perusahaan dimiliki oleh beberapa orang, para pemilik berkewajiban untuk melakukan pendaftaran. Apabila salah seorang daripada mereka telah memenuhi kewajibannya, yang lain dibebaskan daripada kewajiban tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-wdp-pengecualian",

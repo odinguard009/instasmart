@@ -89,3 +89,27 @@
 > https://spplaw.id/korpus/pasal/UU-04-2026/pasal_~i_angka_58
 
 > Bank Syariah adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan investasi dan menyalurkan kepada masyarakat dalam bentuk pembiayaan dan dapat melakukan kegiatan usaha layanan jasa keuangan lainnya berdasarkan Prinsip Syariah.
+
+## UU 4/2023 Pasal 14 angka 1 (Pasal 1 angka 4 UU Perbankan)
+
+> Bank Perekonomian Rakyat yang selanjutnya disingkat BPR adalah Bank yang melaksanakan kegiatan usaha secara konvensional atau berdasarkan Prinsip Syariah yang dalam kegiatannya tidak memberikan jasa dalam lalu lintas giral secara langsung.
+
+## UU 4/2023 Pasal 14 (Pasal 10 huruf b UU Perbankan)
+
+> Bank Umum dilarang: b. melakukan usaha perasuransian, kecuali memasarkan produk asuransi dalam rangka kerja sama
+
+## UU 4/2023 Pasal 14 (Pasal 14 huruf a UU Perbankan)
+
+> BPR dilarang: a. menerima Simpanan berupa Giro;
+
+## UU 4/2023 Pasal 14 (Pasal 14 huruf b UU Perbankan)
+
+> BPR dilarang: b. melakukan kegiatan usaha dalam valuta asing, kecuali kegiatan usaha penukaran valuta asing;
+
+## UU 4/2023 Pasal 14 (Pasal 29 ayat (4) UU Perbankan)
+
+> Pengawasan secara langsung terhadap Bank oleh Otoritas Jasa Keuangan dilakukan melalui pemeriksaan, baik secara berkala maupun sewaktu-waktu apabila diperlukan.
+
+## UU 4/2026 Pasal I angka 54 (Pasal 1 angka 22 UU Perbankan)
+
+> Agunan adalah jaminan tambahan yang diserahkan Nasabah Debitur kepada Bank dalam rangka pemberian fasilitas Kredit atau Pembiayaan Berdasarkan Prinsip Syariah.

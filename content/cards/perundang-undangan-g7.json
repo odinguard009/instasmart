@@ -311,14 +311,25 @@
       "hanya rekomendasi dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Sifat putusan MK (perlu dicek).",
+    "explanation": "Sifat putusan MK (perlu dicek). Dasar: UUD NRI 1945 Pasal 24C ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 pembentukan peraturan; UUD NRI 1945; UU MK dan UU MA)",
-      "reference": "UU 12/2011 jo. UU 15/2019; UUD NRI 1945 Pasal 24A dan 24C; UU 24/2003 jo. UU 8/2011 (MK) (perlu dicek naskah resmi)"
+      "reference": "UUD NRI 1945 Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD NRI 1945 Pasal 24C ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar, memutus sengk eta kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum. ***) (2) Mahkamah Konstitusi wajib memberikan putusan atas pendapat"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g7-013",

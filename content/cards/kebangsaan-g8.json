@@ -1235,14 +1235,25 @@
       "27"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 30 pertahanan dan keamanan.",
+    "explanation": "Pasal 30 pertahanan dan keamanan. Dasar: UUD NRI 1945 Pasal 30 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, Lambang dan Lagu Kebangsaan, sejarah konstitusi)",
-      "reference": "UUD 1945; UU 24/2009; Tap MPR; sejarah (belum dicek ke naskah resmi)"
+      "reference": "UUD NRI 1945 Pasal 30 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD NRI 1945 Pasal 30 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "(1) Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. **) (2) Usa"
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g8-046",

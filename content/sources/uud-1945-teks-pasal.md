@@ -270,3 +270,35 @@
 ## UUD 1945 Pasal 32 ayat (2)
 
 > (2) Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. ****) BAB XIV PEREKONOMIAN NASIONAL DAN KESE
+
+## UUD NRI 1945 Pasal 20 ayat (2)
+
+> Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama. *) (3) Jika r
+
+## UUD NRI 1945 Pasal 22E ayat (2)
+
+> Pemilihan umum diselenggarakan untuk memilih anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Presiden dan Wakil Presiden dan Dewan Perwakilan Rakyat Daerah. ***) (3) Peserta pemilihan umum u
+
+## UUD NRI 1945 Pasal 3 ayat (2)
+
+> Majelis Permusyawaratan Rakyat melantik Presiden dan/atau Wakil Presiden. ***/****) (3) Ma
+
+## UUD NRI 1945 Pasal 18B ayat (2)
+
+> Negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat serta hak-hak tradisonalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip Negara Kesatuan Republik Indonesia, yang diatur dalam undang-undang. **) B
+
+## UUD NRI 1945 Pasal 30 ayat (1)
+
+> (1) Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. **) (2) Usa
+
+## UUD NRI 1945 Pasal 23 ayat (1)
+
+> Anggaran pendapatan dan belanja negara sebagai wujud dari pengelolaan keuangan negara ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar b
+
+## UUD NRI 1945 Pasal 22E ayat (4)
+
+> Peserta pemilihan umum untuk memilih anggota Dewan Perwakilan Daerah adalah perseorangan. ***) (5) P
+
+## UUD NRI 1945 Pasal 24C ayat (1)
+
+> Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar, memutus sengk eta kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum. ***) (2) Mahkamah Konstitusi wajib memberikan putusan atas pendapat

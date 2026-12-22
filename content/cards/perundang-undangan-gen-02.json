@@ -460,14 +460,25 @@
       "surat edaran"
     ],
     "answerIndex": 0,
-    "explanation": "APBN ditetapkan dengan UU.",
+    "explanation": "APBN ditetapkan dengan UU. Dasar: UUD NRI 1945 Pasal 23 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "UUD NRI 1945 Pasal 23 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD NRI 1945 Pasal 23 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Anggaran pendapatan dan belanja negara sebagai wujud dari pengelolaan keuangan negara ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar b"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-020",

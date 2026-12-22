@@ -43,3 +43,7 @@
 ## UU 5/1986 Pasal 62
 
 > (1) Dalam rapat permusyawaratan, Ketua Pengadilan berwenang memutuskan dengan suatu penetapan yang dilengkapi dengan pertimbangan-pertimbangan bahwa gugatan yang diajukan itu dinyatakan tidak diterima atau tidak berdasar, dalam hal : .g m a.pokok gugatan tersebut nyata-nyata tidak termasuk dalam wewenang Pengadilan; ha b.syarat-syarat gugatan sebagaimana dimaksud dalam Pasal 56 tidak dipenuhi oleh penggugat sekalipun ia telah diberi tahu dan diperringatkan; c.gugatan tersebut tidak didasarkan pada alasan-alasan yang layak; d.apa yang dituntut dalam gugatan sebenarnya sudah terpenuhi oleh Keputusan m Tata Usaha Negara yang digugat; e.gugatan diajukan sebelum waktunya atau telah lewat waktunya.
+
+## UU 5/1986 Pasal 53
+
+> (1) Seseorang atau badan hukum perdata yang merasa kepentingannya dirugikan oleh suatu Keputusan Tata Usaha Negara dapat mengajukan gugatan tertulis kepada Pengadilan yang berwenang berisi tuntutan agar Keputusan Tata Usaha Negara yang disengketakan itu dinyatakan batal atau tidak sah

@@ -116,14 +116,24 @@
       "Sumpah pemutus (decisoir)"
     ],
     "answerIndex": 3,
-    "explanation": "Sumpah pemutus (Pasal 156 HIR) dapat dibebankan walau tidak ada bukti sama sekali. Sumpah pelengkap (Pasal 155) dibebankan hakim karena jabatan bila bukti belum cukup.",
+    "explanation": "KUH Perdata Pasal 1929: Pasal 1929 Ada dua macam sumpah dihadapan Hakim: sumpah yang diperintahkan oleh pihak yang satu kepada pihak yang lain untuk pemutusan suatu perkara; sumpah itu disebut sumpah pemutus; sumpah yang diperintahkan oleh Hakim karena jabatan kepada salah satu pihak.",
     "source": {
-      "title": "HIR (Herzien Inlandsch Reglement)",
-      "reference": "Pasal 155-156"
+      "title": "KUH Perdata",
+      "reference": "KUH Perdata Pasal 1929"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUH Perdata Pasal 1929",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1929 Ada dua macam sumpah dihadapan Hakim: sumpah yang diperintahkan oleh pihak yang satu kepada pihak yang lain untuk pemutusan suatu perkara; sumpah itu disebut sumpah pemutus; sumpah yang diperintahkan oleh Hakim karena jabatan kepada salah satu pihak."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-sita-jaminan",

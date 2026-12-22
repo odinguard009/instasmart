@@ -14,14 +14,24 @@
       "pengadilan negeri tempat tergugat berdomisili"
     ],
     "answerIndex": 4,
-    "explanation": "Asas actor sequitur forum rei: gugatan diajukan ke pengadilan tempat tergugat berdomisili (kompetensi relatif).",
+    "explanation": "HIR Pasal 118 ayat (1): (1) Tuntutan (gugatan) perdata yang pada tingkat pertama termasuk lingkup wewenang pengadilan negeri, harus diajukan dengan surat permintaan (surat gugatan) yang ditandatangan oleh penggugat, atau oleh wakilnya menurut pasal 123, kepada ketua pengadilan negeri di tempat diam si tergugat, atau jika tempat diamnya tidak diketahui, kepada ketua pengadilan negeri di tempat tinggalnya yang sebenarnya. (KUHPerd. 15; IR. 101.)",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "HIR",
+      "reference": "HIR Pasal 118 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "HIR Pasal 118 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "hir-1926.md",
+          "quote": "(1) Tuntutan (gugatan) perdata yang pada tingkat pertama termasuk lingkup wewenang pengadilan negeri, harus diajukan dengan surat permintaan (surat gugatan) yang ditandatangan oleh penggugat, atau oleh wakilnya menurut pasal 123, kepada ketua pengadilan negeri di tempat diam si tergugat, atau jika tempat diamnya tidak diketahui, kepada ketua pengadilan negeri di tempat tinggalnya yang sebenarnya. (KUHPerd. 15; IR. 101.)"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-002",
@@ -182,14 +192,24 @@
       "Rp500.000.000"
     ],
     "answerIndex": 4,
-    "explanation": "PERMA 4/2019 mengatur gugatan sederhana dengan nilai materiil paling banyak Rp500 juta.",
+    "explanation": "PERMA 4/2019 Pasal 1 angka 1: 1. Penyelesaian Gugatan Sederhana adalah tata cara pemeriksaan di persidangan terhadap gugatan perdata dengan nilai gugatan materiil paling banyak Rp500.000.000,00 (lima ratus juta rupiah) yang diselesaikan dengan tata cara dan pembuktiannya sederhana.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "PERMA 4/2019",
+      "reference": "PERMA 4/2019 Pasal 1 angka 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "PERMA 4/2019 Pasal 1 angka 1",
+      "quotes": [
+        {
+          "sourceFile": "perma-4-2019-gugatan-sederhana.md",
+          "quote": "1. Penyelesaian Gugatan Sederhana adalah tata cara pemeriksaan di persidangan terhadap gugatan perdata dengan nilai gugatan materiil paling banyak Rp500.000.000,00 (lima ratus juta rupiah) yang diselesaikan dengan tata cara dan pembuktiannya sederhana."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-009",
@@ -230,14 +250,24 @@
       "gugatan verzet"
     ],
     "answerIndex": 0,
-    "explanation": "Rekonvensi adalah gugatan balik dari tergugat, diajukan bersama jawaban.",
+    "explanation": "HIR Pasal 132a ayat (1): Pasal 132 a (1) Dalam tiap-tiap perkara, tergugat berhak mengajukan tuntutan balik (REKONVENSI), kecuali; (Rv.244) i. Bila penggugat semula itu menuntut karena suatu sifat, sedangkan tuntutan balik itu mengenai dirinya sendiri, atau sebaliknya ; (KUHperd 383, 452, 1655) ii. Bila pengadilan negeri yang memeriksa tuntutan asal tidak berhak memeriksa tuntutan balik itu, berhubung dengan pokok perselisihan itu. iii. Dalam perkara perselisihan tentang pelaksanaan putusan haki",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "HIR",
+      "reference": "HIR Pasal 132a ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "HIR Pasal 132a ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "Pasal 132 a (1) Dalam tiap-tiap perkara, tergugat berhak mengajukan tuntutan balik (REKONVENSI), kecuali; (Rv.244) i. Bila penggugat semula itu menuntut karena suatu sifat, sedangkan tuntutan balik itu mengenai dirinya sendiri, atau sebaliknya ; (KUHperd 383, 452, 1655) ii. Bila pengadilan negeri yang memeriksa tuntutan asal tidak berhak memeriksa tuntutan balik itu, berhubung dengan pokok perselisihan itu. iii. Dalam perkara perselisihan tentang pelaksanaan putusan hakim. (2) Jika dalam pemeriksaan tingkat pertama tidak diajukan tuntutan balik maka dalam banding tak boleh lagi diajukan tuntutan itu."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-011",
@@ -350,14 +380,24 @@
       "rehabilitasi"
     ],
     "answerIndex": 3,
-    "explanation": "Tergugat dapat mengajukan verzet (perlawanan) terhadap putusan verstek.",
+    "explanation": "HIR Pasal 129 ayat (1): Pasal 129 (1) Tergugat yang dihukum dengan keputusan tanpa kehadiran dan tidak menerima keputusan itu boleh mengajukan perlawanan (VERZET). (2) Jika keputusan hakim itu diberitahukan kepada orang yang kalah itu sendiri, maka perlawanan itu hanya boleh diterima dalam 14 hari sesudah pemberitahuan itu. Jika keputusan hakim itu diberitahukan bukan kepada orang yang kalah itu sendiri, maka perlawanan itu boleh diterima sampai pada hari kedelapan sesudah teguran tersebut pada ",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "HIR",
+      "reference": "HIR Pasal 129 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "HIR Pasal 129 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "Pasal 129 (1) Tergugat yang dihukum dengan keputusan tanpa kehadiran dan tidak menerima keputusan itu boleh mengajukan perlawanan (VERZET). (2) Jika keputusan hakim itu diberitahukan kepada orang yang kalah itu sendiri, maka perlawanan itu hanya boleh diterima dalam 14 hari sesudah pemberitahuan itu. Jika keputusan hakim itu diberitahukan bukan kepada orang yang kalah itu sendiri, maka perlawanan itu boleh diterima sampai pada hari kedelapan sesudah teguran tersebut pada pasal 196, atau dalam hal ia tidak menghadap sesudah dipanggil dengan patut, sampai pada hari kedelapan sesudah dijalankan surat perintah ketua tersebut pada Pasal 197. (Rv. 83). (3) Tuntutan perlawanan itu diajukan dan diperiksa dengan cara biasa bagi perkara perdata. (4) Jika tuntutan perlawanan itu telah diajukan kepada"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-016",
@@ -745,14 +785,24 @@
       "hanya keterangan terdakwa"
     ],
     "answerIndex": 3,
-    "explanation": "Alat bukti: surat, saksi, persangkaan, pengakuan, sumpah (HIR 164/RBg 284).",
+    "explanation": "HIR Pasal 164: Alat-alat bukti, Yaitu: bukti tertulis, (KUHPerd. 1867 dst.; IR. 165, 168; S. 1867-29.) bukti saksi, (KUHPerd. 1895; IR. 168 dst.) persangkaan, (KUHPerd. 1915; IR. 173.) pengakuan, (KUHPerd. 1923 dst.; IR. 174 dst.) sumpah, (KUHPerd. 1929 dst.; IR. 155 dst., 177, 381.) semuanya dengan memperhatikan peraturan yang diperintahkan dalam pasal-pasal berikut. (KUHPerd. 1866; JR. 295.)",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "HIR",
+      "reference": "HIR Pasal 164"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "HIR Pasal 164",
+      "quotes": [
+        {
+          "sourceFile": "hir-1926.md",
+          "quote": "Alat-alat bukti, Yaitu: bukti tertulis, (KUHPerd. 1867 dst.; IR. 165, 168; S. 1867-29.) bukti saksi, (KUHPerd. 1895; IR. 168 dst.) persangkaan, (KUHPerd. 1915; IR. 173.) pengakuan, (KUHPerd. 1923 dst.; IR. 174 dst.) sumpah, (KUHPerd. 1929 dst.; IR. 155 dst., 177, 381.) semuanya dengan memperhatikan peraturan yang diperintahkan dalam pasal-pasal berikut. (KUHPerd. 1866; JR. 295.)"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-032",
@@ -793,14 +843,24 @@
       "para pihak saja"
     ],
     "answerIndex": 0,
-    "explanation": "Akta otentik dibuat pejabat umum, misalnya notaris.",
+    "explanation": "HIR Pasal 165: Pasal 165 Akta otentik, yaitu suatu surat yang dibuat oleh atau di hadapan pegawai umum yang berwenang untuk membuatnya, mewujudkan bukti yang cukup bagi kedua belah pihak dan ahli waris masing-masing serta sekalian orang yang mendapat hak darinya tentang segala hal yang disebut di dalam surat itu dan tentang hal yang tercantum dalam surat itu sebagai pemberitahuan; tetapi yang tersebut terahir ini hanya sekedar yang diberitahukan itu langsung menyangkut pokok akta itu. (KUHPerd 1",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "HIR",
+      "reference": "HIR Pasal 165"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "HIR Pasal 165",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "Pasal 165 Akta otentik, yaitu suatu surat yang dibuat oleh atau di hadapan pegawai umum yang berwenang untuk membuatnya, mewujudkan bukti yang cukup bagi kedua belah pihak dan ahli waris masing-masing serta sekalian orang yang mendapat hak darinya tentang segala hal yang disebut di dalam surat itu dan tentang hal yang tercantum dalam surat itu sebagai pemberitahuan; tetapi yang tersebut terahir ini hanya sekedar yang diberitahukan itu langsung menyangkut pokok akta itu. (KUHPerd 1868, 1870)."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-034",
@@ -817,14 +877,24 @@
       "dibuat notaris"
     ],
     "answerIndex": 3,
-    "explanation": "Akta di bawah tangan tidak dibuat pejabat umum.",
+    "explanation": "KUH Perdata Pasal 1874: Pasal 1874 Yang dianggap sebagai tulisan di bawah tangan adalah akta yang ditandatangani di bawah tangan, surat, daftar, surat urusan rumah tangga dan tulisan-tulisan yang lain yang dibuat tanpa perantaraan seorang pejabat umum. Dengan penandatanganan sebuah tulisan di bawah tangan disamakan pembubuhan suatu cap jempol dengan suatu pernyataan yang bertanggal dari seorang Notaris atau seorang pejabat lain yang ditunjuk undang-undang yang menyatakan bahwa pembubuh cap jempo",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "KUH Perdata",
+      "reference": "KUH Perdata Pasal 1874"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUH Perdata Pasal 1874",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1874 Yang dianggap sebagai tulisan di bawah tangan adalah akta yang ditandatangani di bawah tangan, surat, daftar, surat urusan rumah tangga dan tulisan-tulisan yang lain yang dibuat tanpa perantaraan seorang pejabat umum. Dengan penandatanganan sebuah tulisan di bawah tangan disamakan pembubuhan suatu cap jempol dengan suatu pernyataan yang bertanggal dari seorang Notaris atau seorang pejabat lain yang ditunjuk undang-undang yang menyatakan bahwa pembubuh cap jempol itu dikenal olehnya atau telah diperkenalkan kepadanya, bahwa si akta telah dijelaskan kepada orang itu, dan bahwa setelah itu cap jempol tersebut dibubuhkan pada tulisan tersebut di hadapan pejabat yang bersangkutan. Pegawai ini harus membuktikan tulisan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-035",
@@ -889,14 +959,24 @@
       "panitera kepada hakim"
     ],
     "answerIndex": 1,
-    "explanation": "Sumpah pemutus (decisoir) diberikan kepada lawan untuk memutus perkara.",
+    "explanation": "KUH Perdata Pasal 1929: Pasal 1929 Ada dua macam sumpah dihadapan Hakim: sumpah yang diperintahkan oleh pihak yang satu kepada pihak yang lain untuk pemutusan suatu perkara; sumpah itu disebut sumpah pemutus; sumpah yang diperintahkan oleh Hakim karena jabatan kepada salah satu pihak.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "KUH Perdata",
+      "reference": "KUH Perdata Pasal 1929"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUH Perdata Pasal 1929",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1929 Ada dua macam sumpah dihadapan Hakim: sumpah yang diperintahkan oleh pihak yang satu kepada pihak yang lain untuk pemutusan suatu perkara; sumpah itu disebut sumpah pemutus; sumpah yang diperintahkan oleh Hakim karena jabatan kepada salah satu pihak."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-038",
@@ -1524,14 +1604,24 @@
       "tidak punya KTP"
     ],
     "answerIndex": 1,
-    "explanation": "HIR 120 membolehkan gugatan lisan bagi yang tidak dapat menulis.",
+    "explanation": "HIR Pasal 120: Pasal 120 Jika penggugat tidak cakap menulis, maka tuntutan boleh diajukan secara lisan kepada ketua PN; ketua akan mencatat tuntutan itu atau menyuruh mencatatnya.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "HIR",
+      "reference": "HIR Pasal 120"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "HIR Pasal 120",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "Pasal 120 Jika penggugat tidak cakap menulis, maka tuntutan boleh diajukan secara lisan kepada ketua PN; ketua akan mencatat tuntutan itu atau menyuruh mencatatnya."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-065",

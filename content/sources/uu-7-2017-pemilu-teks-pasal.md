@@ -203,3 +203,19 @@
 ## UU 7/2017 Pasal 281
 
 > IGmpanye Pemilu yang mengikutsertakan presiden, wakilPresiden, menteri, gubernur, wakil gubernur, bupati, wakilbupati, walikota, dan wakil walit<ota hanrs memenuhi ketenhran: a. Id"k menggunakan fasilitas dalam jabatannya, kecualiIiasilitas pengamanan bagi pejabat negara sebagaimana diatur dalam ketentuan peraturan perundang-u.d"t gr1r;, b. menjalani cuti di luar tanggungan negara. Cuti dan jadwal cuti sebagaimana dimaksud pada ayat (1) huruf b dilaksanakan dengan memperhatikan- keberlangsungan hrgas penyelenggaraan rregara dan penyelenggaraan pemerintahan daerah- Ketentuan lebih lanjut mengenai keikutsertaan pejabat legara sebagaimana dimaksud pada ayat (l) dan ayat (2) diahrr dengan Peraturan KPU.
+
+## UU 7/2017 Pasal 295
+
+> Media massa cetak, media daring, dan media sosial menyediakanhalaman dan waktu yang adil dan berimbang untuk plr."t riberita dan wawancara serta untrrk pemasErng;, ikl"r, Ii.p;y; . Pasal 296 r; Komisi Penyiaran Indonesia atau Dewan pers melakukarr , pengawasan atas pemberitaan, penyiaran, dan iklan I(ampanyePemllu yang dilakukan oleh lembaga penyiaran atau media ""1"cetak. Pasal 297 Ketentuan lebih lanjut mengenai pemberitaan, penyiaran, daniklan Kampanye diatur dengan peraturan KpU.
+
+## UU 7/2017 Pasal 202 ayat (1)
+
+> (1) KPU Kabupaten/Kota menggunakan data penduduk potensial pemilih Pemilu sebagaimana dimaksud dalam Pasal 2Ol ayat (5) untuk disandingkan dengan daftar pemilih; tetap Pemilu terakhir yang dimutakhirkan secara berkelanjutan sebagai bahan penyusunan daftar Pemilih. (21 Daftar Pemilih sebagaimana dimaksud pada ayat (1) paling sedikit memuat nomor induk kependudukan, narna, tanggal lahir, jenis kelamin, dan alamat Warga Negara Indonesia, yang mempunyai hak memilih. (3) Ketentuan lebih lanjut mengenai tata cara penyusunan daftar Pemilih diahrr dalam Peraturan KPU.
+
+## UU 7/2017 Pasal 155 ayat (2)
+
+> (1) DKPP bersifat tetap dan berkedudukan di ibu kota negara. ,, (21 DKPP dibenhrk untuk memeriksa dan memuhrs aduan dan/atau laporan adanya dugaan pelanggaran kode etik yang, dilakttkan oleh anggota KPU, anggota KPU provinsi, anggota, KPU KabupatenfKota, anggota Bawaslu, anggota Bawaslu Provinsi dan anggota Bawaslu lhbupaten/Kota (3) DKPP dibenhrk paling lama 2 (dua) bulan sejak anggota Kpu dan anggota Bawaslu mengucapkan sumpatr/janji. (41 DKPP sebagaimana dimaksud pada ayat (1) berjumlah7 (tu.iuh) orang yang terdiri atas: a. 1 (satu) orang ex offtciodari unsur KpU; i b. 1 (satu) .
+
+## UU 7/2017 Pasal 210 ayat (1)
+
+> (1) Daftar pemilih tetap sebagaimana dimaksud dalam Pasal 208 ayat (21 dapat dilengkapi daftar pemilih tambahan paling lambat 30 (tiga puluh) hari sebelum hari pemungutan suara. (21 Daftar pemilih tambahan sebagaimana dimaksud pada ayat (1) terdiri atas data Pemilih yang telah terdaftar dalam daftar pemilih tetap di suatu TPS yang karena keadaan tertentrr Pemilih tidak dapat menggunakan haknya untuk memilih di TPS tempat yang bersangkutan terdaftar (6) (3) Untuk. . .

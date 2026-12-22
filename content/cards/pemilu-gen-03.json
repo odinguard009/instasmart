@@ -62,14 +62,25 @@
       "daftar pejabat"
     ],
     "answerIndex": 3,
-    "explanation": "Pemilih terdaftar di DPT atau DPTb.",
+    "explanation": "Pemilih terdaftar di DPT atau DPTb. Dasar: UU 7/2017 Pasal 210 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 210 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 210 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "(1) Daftar pemilih tetap sebagaimana dimaksud dalam Pasal 208 ayat (21 dapat dilengkapi daftar pemilih tambahan paling lambat 30 (tiga puluh) hari sebelum hari pemungutan suara. (21 Daftar pemilih tambahan sebagaimana dimaksud pada ayat (1) terdiri atas data Pemilih yang telah terdaftar dalam daftar pemilih tetap di suatu TPS yang karena keadaan tertentrr Pemilih tidak dapat menggunakan haknya untuk memilih di TPS tempat yang bersangkutan terdaftar (6) (3) Untuk. . ."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-103",

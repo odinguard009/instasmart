@@ -161,3 +161,19 @@
 ## UU 8/1999 Pasal 62
 
 > Pelaku Usaha yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 8, Pasal 9, Pasal 10, Pasal 13 ayat 2, Pasal 15, Pasal 1 ayat 1 huruf a, huruf b, huruf c, huruf c, ayat 2, dan Pasal 18 dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak Rp 2.000.000.000,00 (dua miliar rupiah). Pelaku usaha yang, melanggar ketentuan sebagaimana dimaksud dalam Pasal 11, Pasal 12, Pasal 13 ayat 1, Pasal 14, Pasal 16, dan Pasal 17 ayat 1 huruf d dan huruf f dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak Rp 500.000.000.00 (lima ratus juta rupiah). Terhadap pelanggaran yang mengakibatkan luka berat, sakit berat, cacat tetap atau kematian diberlakukan ketentuan pidana yang berlaku.
+
+## UU 8/1999 Pasal 18 ayat (4)
+
+> Pelaku usaha wajib menyesuaikan klausula baku yang bertentangan dengan Undang-undang ini. BAB VI TANGGUNG JAWAB PELAKU USAHA
+
+## UU 8/1999 Pasal 46 ayat (1) huruf b
+
+> Gugatan atas pelanggaran pelaku usaha dapat dilakukan oleh: seorang konsumen yang dirugikan atau ahli waris yang bersangkutan; sekelompok konsumen yang mempunyai kepentinyan yang sama; Lembaga perlindungan konsumen swadaya masyarakat yang memenuhi syarat, yaitu berbentuk badan hukum atau yayasan, yang dalam anggaran dasarnya menyebutkan dengan tegas bahwa tujuan didirikannya organisasi tersebut adalah untuk kepentingan perlindungan konsumen dan telah melaksanakan kegiatan sesuai dengan anggaran dasarnya;
+
+## UU 8/1999 Pasal 7 huruf d
+
+> Kewajiban pelaku usaha adalah: beritikad baik dalam melakukan kegiatan usahanya; memberikan informasi yang benar, jelas dan jujur mengenai kondisi dan jaminan barang dan/atau jasa serta memberi penjelasan pcnggunaan, perbaikan dan pemeliharaan; memperlakukan atau melayani konsumen secara benar dan jujur serta tidak diskriminatif; menjamin mutu barang dan/atau jasa yang diproduksi dan/atau diperdagangkan berdasarkan ketentuan standar mutu barang dan/atau jasa yang berlaku;
+
+## UU 8/1999 Pasal 26
+
+> Pelaku usaha yang memperdagangkan jasa wajib memenuhi jaminan dan/atau garansi yang disepakati dan/atau yang diperjanjikan.

@@ -206,14 +206,25 @@
       "menyerahkan putusan kepada panitera"
     ],
     "answerIndex": 0,
-    "explanation": "Tanggung jawab atas putusan.",
+    "explanation": "Tanggung jawab atas putusan. Dasar: UU 48/2009 Pasal 53 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 48/2009 Pasal 53 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 53 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kekuasaan-kehakiman-teks-pasal.md",
+          "quote": "(1) Dalam memeriksa dan memutus perkara, hakim bertanggung jawab atas penetapan dan putusan yang dibuatnya. (2) Penetapan dan putusan sebagaimana dimaksud pada ayat (1) harus memuat pertimbangan hukum hakim yang didasarkan pada alasan dan dasar hukum yang tepat dan benar. BAB X PELAKSANAAN PUTUSAN PENGADILAN"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-010",

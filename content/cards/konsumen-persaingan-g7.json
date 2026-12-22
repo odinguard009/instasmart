@@ -645,14 +645,25 @@
       "hadiah undian"
     ],
     "answerIndex": 3,
-    "explanation": "Kewajiban jasa (perlu dicek).",
+    "explanation": "Kewajiban jasa (perlu dicek). Dasar: UU 8/1999 Pasal 7 huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 8/1999 Pasal 7 huruf d"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 7 huruf d (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Kewajiban pelaku usaha adalah: beritikad baik dalam melakukan kegiatan usahanya; memberikan informasi yang benar, jelas dan jujur mengenai kondisi dan jaminan barang dan/atau jasa serta memberi penjelasan pcnggunaan, perbaikan dan pemeliharaan; memperlakukan atau melayani konsumen secara benar dan jujur serta tidak diskriminatif; menjamin mutu barang dan/atau jasa yang diproduksi dan/atau diperdagangkan berdasarkan ketentuan standar mutu barang dan/atau jasa yang berlaku;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g7-026",

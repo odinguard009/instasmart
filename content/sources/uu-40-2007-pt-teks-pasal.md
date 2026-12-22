@@ -169,3 +169,11 @@
 ## UU 40/2007 Pasal 3 ayat (1)
 
 > Pemegang saham Perseroan tidak bertanggung jawab secara pribadi atas perikatan yang dibuat atas nama Perseroan dan tidak bertanggung jawab atas kerugian Perseroan melebihi saham yang dimiliki. Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku apabila: persyaratan Perseroan sebagai badan hukum belum atau tidak terpenuhi; pemegang saham yang bersangkutan baik langsung maupun tidak langsung dengan itikad buruk memanfaatkan Perseroan untuk kepentingan pribadi; pemegang saham yang bersangkutan terlibat dalam perbuatan melawan hukum yang dilakukan oleh Perseroan;
+
+## UU 40/2007 Pasal 57 ayat (1)
+
+> (1) Dalam anggaran dasar dapat diatur persyaratan mengenai pemindahan hak atas saham, yaitu: a. keharusan menawarkan terlebih dahulu kepada pemegang saham dengan klasifikasi tertentu atau pemegang saham lainnya; b. keharusan mendapatkan persetujuan terlebih dahulu dari Organ Perseroan; dan/atau c. keharusan mendapatkan persetujuan terlebih dahulu dari instansi yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.
+
+## UU 40/2007 Pasal 7 ayat (1) dan (4)
+
+> Perseroan didirikan oleh 2 (dua) orang atau lebih dengan akta notaris yang dibuat dalam bahasa Indonesia. Setiap pendiri Perseroan wajib mengambil bagian saham pada saat Perseroan didirikan. Ketentuan sebagaimana dimaksud pada ayat (2) tidak berlaku dalam rangka Peleburan. Perseroan memperoleh status badan hukum pada tanggal diterbitkannya Keputusan Menteri mengenai pengesahan badan hukum Perseroan.

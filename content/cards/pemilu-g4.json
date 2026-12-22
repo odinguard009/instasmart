@@ -1140,10 +1140,10 @@
       "pemilik warung"
     ],
     "answerIndex": 0,
-    "explanation": "Iklan kampanye.",
+    "explanation": "Iklan kampanye. Dasar: UU 7/2017 Pasal 295.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 295"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1476,14 +1476,25 @@
       "sopir"
     ],
     "answerIndex": 1,
-    "explanation": "PPS.",
+    "explanation": "PPS. Dasar: UU 7/2017 Pasal 54 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 54 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 54 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "PPS dibentuk untuk menyelenggarakan pemilu di keluralran/desa. PPS berkedudukan di kelurahan/desa. PPS dibentuk oleh KPU Kabupaten/Kota paling lambat 6 (enam) bulan sebelum Penyelenggaraan pemilu dan dibubarkan paling lambat 2 (dua) bulan setelah hari pemungutan suara. Dalam hal terjadi penghitungan dan pemungutan suara ulang, Pemilu susulan, dan Pemilu lanjutan, masa kerja PPS dtperpanjang dan PPS dibubarkan paling lambat 2 (dua) bulan setelah pemungutan suara dimaksud."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-063",

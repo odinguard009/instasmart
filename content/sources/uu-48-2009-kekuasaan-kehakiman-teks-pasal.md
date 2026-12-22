@@ -17,3 +17,11 @@
 ## UU 48/2009 Pasal 26
 
 > (1) Putusan pengadilan tingkat pertama dapat dimintakan banding kepada pengadilan tinggi oleh pihak-pihak yang bersangkutan, kecuali undang-undang menentukan lain. (2) Putusan pengadilan tingkat pertama, yang tidak merupakan pembebasan dari dakwaan atau putusan lepas dari segala tuntutan hukum, dapat dimintakan banding kepada pengadilan tinggi oleh pihak-pihak yang bersangkutan, kecuali undang-undang menentukan lain.
+
+## UU 48/2009 Pasal 53 ayat (1)
+
+> (1) Dalam memeriksa dan memutus perkara, hakim bertanggung jawab atas penetapan dan putusan yang dibuatnya. (2) Penetapan dan putusan sebagaimana dimaksud pada ayat (1) harus memuat pertimbangan hukum hakim yang didasarkan pada alasan dan dasar hukum yang tepat dan benar. BAB X PELAKSANAAN PUTUSAN PENGADILAN
+
+## UU 48/2009 Pasal 54 ayat (2)
+
+> (1) Pelaksanaan putusan pengadilan dalam perkara pidana dilakukan oleh jaksa. (2) Pelaksanaan putusan pengadilan dalam perkara perdata dilakukan oleh panitera dan juru sita dipimpin oleh ketua pengadilan. (3) Putusan pengadilan dilaksanakan dengan memperhatikan nilai kemanusiaan dan keadilan.

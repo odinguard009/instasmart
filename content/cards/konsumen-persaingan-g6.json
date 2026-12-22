@@ -274,10 +274,10 @@
       "memuat informasi yang jelas tentang barang"
     ],
     "answerIndex": 4,
-    "explanation": "Label barang.",
+    "explanation": "Label barang. Dasar: UU 8/1999 Pasal 8 ayat (1) huruf i.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 8 ayat (1) huruf i"
     },
     "needsVerification": true,
     "status": "draft",
@@ -322,10 +322,10 @@
       "mencantumkan tanpa aturan"
     ],
     "answerIndex": 0,
-    "explanation": "Klausula baku.",
+    "explanation": "Klausula baku. Dasar: UU 8/1999 Pasal 18 ayat (4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 18 ayat (4)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -451,14 +451,25 @@
       "hakim"
     ],
     "answerIndex": 2,
-    "explanation": "Class action konsumen (perlu dicek).",
+    "explanation": "Class action konsumen (perlu dicek). Dasar: UU 8/1999 Pasal 46 ayat (1) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 46 ayat (1) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 46 ayat (1) huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Gugatan atas pelanggaran pelaku usaha dapat dilakukan oleh: seorang konsumen yang dirugikan atau ahli waris yang bersangkutan; sekelompok konsumen yang mempunyai kepentinyan yang sama; Lembaga perlindungan konsumen swadaya masyarakat yang memenuhi syarat, yaitu berbentuk badan hukum atau yayasan, yang dalam anggaran dasarnya menyebutkan dengan tegas bahwa tujuan didirikannya organisasi tersebut adalah untuk kepentingan perlindungan konsumen dan telah melaksanakan kegiatan sesuai dengan anggaran dasarnya;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-017",

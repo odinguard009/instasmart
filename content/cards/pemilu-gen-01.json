@@ -560,14 +560,25 @@
       "Kementerian Dalam Negeri saja"
     ],
     "answerIndex": 1,
-    "explanation": "KPU menyusun DPT.",
+    "explanation": "KPU menyusun DPT. Dasar: UU 7/2017 Pasal 202 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 202 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 202 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "(1) KPU Kabupaten/Kota menggunakan data penduduk potensial pemilih Pemilu sebagaimana dimaksud dalam Pasal 2Ol ayat (5) untuk disandingkan dengan daftar pemilih; tetap Pemilu terakhir yang dimutakhirkan secara berkelanjutan sebagai bahan penyusunan daftar Pemilih. (21 Daftar Pemilih sebagaimana dimaksud pada ayat (1) paling sedikit memuat nomor induk kependudukan, narna, tanggal lahir, jenis kelamin, dan alamat Warga Negara Indonesia, yang mempunyai hak memilih. (3) Ketentuan lebih lanjut mengenai tata cara penyusunan daftar Pemilih diahrr dalam Peraturan KPU."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-022",

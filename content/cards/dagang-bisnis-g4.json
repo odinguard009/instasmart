@@ -370,14 +370,25 @@
       "UU Pemilu"
     ],
     "answerIndex": 2,
-    "explanation": "Peralihan saham.",
+    "explanation": "Peralihan saham. Dasar: UU 40/2007 Pasal 57 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 57 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 57 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "(1) Dalam anggaran dasar dapat diatur persyaratan mengenai pemindahan hak atas saham, yaitu: a. keharusan menawarkan terlebih dahulu kepada pemegang saham dengan klasifikasi tertentu atau pemegang saham lainnya; b. keharusan mendapatkan persetujuan terlebih dahulu dari Organ Perseroan; dan/atau c. keharusan mendapatkan persetujuan terlebih dahulu dari instansi yang berwenang sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-015",

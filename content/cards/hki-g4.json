@@ -158,12 +158,12 @@
       "pengadilan negeri"
     ],
     "answerIndex": 0,
-    "explanation": "Pewarisan hak cipta.",
+    "explanation": "Pewarisan hak cipta. Dasar: UU 28/2014 Pasal 16 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 16 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -182,14 +182,25 @@
       "hak rahasia"
     ],
     "answerIndex": 0,
-    "explanation": "Hak moral: pencantuman nama.",
+    "explanation": "Hak moral: pencantuman nama. Dasar: UU 28/2014 Pasal 5 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 5 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 5 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Hak moral sebagaimana dimaksud dalam Pasal 4 merupakan hak yang melekat secara abadi pada diri Pencipta untuk: tetap mencantumkan atau tidak mencantumkan namanya pada salinan sehubungan dengan pemakaian Ciptaannya untuk umum;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-009",

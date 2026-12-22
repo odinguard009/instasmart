@@ -1,0 +1,127 @@
+# UU 28/2014 (teks pasal)
+
+> Teks dari https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014 (salinan pihak ketiga).
+
+## UU 28/2014 Pasal 1
+
+> Dalam Undang-Undang ini yang dimaksud dengan: Hak Cipta adalah hak eksklusif pencipta yang timbul secara otomatis berdasarkan prinsip deklaratif setelah suatu ciptaan diwujudkan dalam bentuk nyata tanpa mengurangi pembatasan sesuai dengan ketentuan peraturan perundang-undangan.
+
+## UU 28/2014 Pasal 5 ayat (2)
+
+> Hak moral sebagaimana dimaksud pada ayat (1) tidak dapat dialihkan selama Pencipta masih hidup, tetapi pelaksanaan hak tersebut dapat dialihkan dengan wasiat atau sebab lain sesuai dengan ketentuan peraturan perundang-undangan setelah Pencipta meninggal dunia.
+
+## UU 28/2014 Pasal 83 ayat (1)
+
+> Perjanjian Lisensi harus dicatatkan oleh Menteri dalam daftar umum perjanjian Lisensi Hak Cipta dengan dikenai biaya. Perjanjian Lisensi yang tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 82 tidak dapat dicatat dalam daftar umum perjanjian Lisensi. Jika perjanjian Lisensi tidak dicatat dalam daftar umum sebagaimana dimaksud pada ayat (1), perjanjian Lisensi tersebut tidak mempunyai
+
+## UU 28/2014 Pasal 41
+
+> setiap ide, prosedur, sistem, metode, konsep, prinsip, temuan atau data walaupun telah diungkapkan, dinyatakan, digambarkan, dijelaskan, atau digabungkan dalam sebuah Ciptaan; dan alat, benda, atau produk yang diciptakan hanya untuk menyelesaikan masalah teknis atau yang bentuknya hanya ditujukan untuk kebutuhan
+
+## UU 28/2014 Pasal 1
+
+> Hak Terkait adalah hak yang berkaitan dengan Hak Cipta yang merupakan hak eksklusif bagi pelaku pertunjukan, produser fonogram, atau lembaga Penyiaran. Pelaku Pertunjukan adalah seorang atau beberapa orang yang secara sendiri-sendiri atau bersama-sama menampilkan dan mempertunjukkan suatu Ciptaan. ​ Produser Fonogram adalah orang atau badan hukum yang pertama kali merekam dan memiliki tanggung
+
+## UU 28/2014 Pasal 89 ayat (1)
+
+> Untuk pengelolaan Royalti Hak Cipta bidang lagu dan/atau musik dibentuk 2 (dua) Lembaga Manajemen Kolektif nasional yang masing-masing merepresentasikan keterwakilan sebagai berikut: kepentingan Pencipta;
+
+## UU 28/2014 Pasal 87 ayat (1)
+
+> Untuk mendapatkan hak ekonomi setiap Pencipta, Pemegang Hak Cipta, pemilik Hak Terkait menjadi anggota Lembaga Manajemen Kolektif agar dapat menarik imbalan yang wajar dari pengguna yang memanfaatkan Hak Cipta dan Hak Terkait dalam bentuk layanan publik yang bersifat komersial.
+
+## UU 28/2014 Pasal 9 ayat (1)
+
+> penerjemahan Ciptaan; pengadaptasian, pengaransemenan, atau pentransformasian Ciptaan; ​ Pendistribusian Ciptaan atau salinannya; pertunjukan Ciptaan; Pengumuman Ciptaan; Komunikasi Ciptaan; penyewaan Ciptaan. Setiap Orang yang melaksanakan hak ekonomi sebagaimana dimaksud pada ayat (1) wajib mendapatkan izin Pencipta atau Pemegang Hak Cipta. Setiap Orang yang tanpa izin Pencipta atau Pemegang
+
+## UU 28/2014 Pasal 99 ayat (1)
+
+> Pencipta, Pemegang Hak Cipta, atau pemilik Hak Terkait berhak mengajukan gugatan ganti rugi kepada Pengadilan Niaga atas pelanggaran Hak Cipta atau produk Hak Terkait. ​ Gugatan ganti rugi sebagaimana dimaksud pada ayat (1) dapat berupa permintaan untuk menyerahkan seluruh atau sebagian penghasilan yang diperoleh dari penyelenggaraan ceramah, pertemuan ilmiah, pertunjukan atau pameran karya yang
+
+## UU 28/2014 Pasal 5 ayat (1)
+
+> dan mempertahankan haknya dalam hal terjadi distorsi Ciptaan, mutilasi Ciptaan, modifikasi Ciptaan, atau hal yang bersifat merugikan kehormatan diri atau reputasinya. Hak moral sebagaimana dimaksud pada ayat (1) tidak dapat dialihkan selama Pencipta masih hidup, tetapi pelaksanaan hak tersebut dapat dialihkan dengan wasiat atau sebab lain sesuai dengan ketentuan peraturan perundang-undangan
+
+## UU 28/2014 Pasal 9 ayat (3)
+
+> Setiap Orang yang tanpa izin Pencipta atau Pemegang Hak Cipta dilarang melakukan Penggandaan dan/atau Penggunaan Secara Komersial
+
+## UU 28/2014 Pasal 5 ayat (1)
+
+> Hak moral sebagaimana dimaksud dalam Pasal 4 merupakan hak yang melekat secara abadi pada diri Pencipta untuk: tetap mencantumkan atau tidak mencantumkan namanya pada salinan sehubungan dengan pemakaian Ciptaannya untuk umum;
+
+## UU 28/2014 Pasal 16 ayat (2)
+
+> Hak Cipta merupakan benda bergerak tidak berwujud. ​ Hak Cipta dapat beralih atau dialihkan, baik seluruh maupun sebagian karena: pewarisan; hibah; wakaf; wasiat; perjanjian tertulis; sebab lain yang dibenarkan sesuai dengan ketentuan peraturan perundang-undangan. Hak Cipta dapat dijadikan sebagai objek jaminan fidusia. Ketentuan mengenai Hak Cipta sebagai objek jaminan fidusia sebagaimana
+
+## UU 28/2014 Pasal 40 ayat (1)
+
+> Ciptaan yang dilindungi meliputi Ciptaan dalam bidang ilmu pengetahuan, seni, dan sastra, terdiri atas: buku, pamflet, perwajahan karya tulis yang diterbitkan, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu dan/atau musik dengan atau tanpa teks;
+
+## UU 28/2014 Pasal 59 ayat (1)
+
+> Pelindungan Hak Cipta atas Ciptaan: karya fotografi; Potret; karya sinematografi; permainan video; Program Komputer; perwajahan karya tulis; terjemahan, tafsir, saduran, bunga rampai, basis data, adaptasi, aransemen, modifikasi dan karya lain dari hasil transformasi; terjemahan, adaptasi, aransemen, transformasi atau modifikasi ekspresi budaya tradisional; kompilasi Ciptaan atau data, baik dalam
+
+## UU 28/2014 Pasal 40 ayat (1)
+
+> Ciptaan yang dilindungi meliputi Ciptaan dalam bidang ilmu pengetahuan, seni, dan sastra, terdiri atas: buku, pamflet, perwajahan karya tulis yang diterbitkan, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu dan/atau musik dengan atau tanpa teks; drama, drama musikal, tari,
+
+## UU 28/2014 Pasal 1
+
+> Pencipta adalah seorang atau beberapa orang yang secara sendiri-sendiri atau bersama-sama menghasilkan suatu ciptaan yang bersifat khas dan pribadi. Ciptaan adalah setiap hasil karya cipta di bidang ilmu pengetahuan, seni, dan sastra yang dihasilkan atas inspirasi, kemampuan, pikiran, imajinasi, kecekatan, keterampilan, alau keahlian yang diekspresikan dalam bentuk nyata. Pemegang Hak Cipta
+
+## UU 28/2014 Pasal 58 ayat (1)
+
+> dan karya seni batik atau seni motif lain, berlaku selama hidup Pencipta dan terus berlangsung selama 70 (tujuh puluh) tahun setelah Pencipta meninggal dunia, terhitung mulai tanggal 1 Januari tahun berikutnya.
+
+## UU 28/2014 Pasal 64 ayat (2)
+
+> Pencatatan Ciptaan dan produk Hak Terkait sebagaimana dimaksud pada ayat (1) bukan merupakan syarat untuk mendapatkan Hak Cipta dan Hak
+
+## UU 28/2014 Pasal 120
+
+> Tindak pidana sebagaimana dimaksud dalam Undang-Undang ini merupakan delik aduan. BAB XVIII KETENTUAN
+
+## UU 28/2014 Pasal 42
+
+> putusan pengadilan atau penetapan hakim; dan kitab suci atau simbol keagamaan. ​ BAB VI PEMBATASAN HAK
+
+## UU 28/2014 Pasal 59 ayat (2)
+
+> Pelindungan Hak Cipta atas Ciptaan berupa karya seni terapan berlaku selama 25 (dua puluh lima) tahun sejak pertama kali dilakukan
+
+## UU 28/2014 Pasal 60 ayat (1)
+
+> Hak Cipta atas ekspresi budaya tradisional yang dipegang oleh negara sebagaimana dimaksud dalam Pasal 38 ayat (1) berlaku tanpa batas waktu. ​ Hak Cipta atas Ciptaan yang Penciptanya tidak diketahui yang dipegang oleh negara sebagaimana dimaksud Pasal 39 ayat (1) dan ayat (3) berlaku selama 50 (lima puluh) tahun sejak Ciptaan tersebut pertama kali dilakukan Pengumuman. Hak Cipta atas Ciptaan yang
+
+## UU 28/2014 Pasal 63 ayat (1)
+
+> dan Lembaga Penyiaran, berlaku selama 20 (dua puluh) tahun sejak karya siarannya pertama kali disiarkan. Masa berlaku pelindungan hak ekonomi sebagaimana dimaksud pada ayat (1) terhitung mulai tanggal 1 Januari tahun berikutnya. BAB X PENCATATAN CIPTAAN DAN PRODUK HAK TERKAIT Bagian Kesatu
+
+## UU 28/2014 Pasal 57 ayat (2)
+
+> Hak moral Pencipta sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf c dan huruf d berlaku selama berlangsungnya jangka waktu Hak Cipta atas Ciptaan yang bersangkutan. Paragraf 2 Masa Berlaku Hak
+
+## UU 28/2014 Pasal 46 ayat (1)
+
+> Penggandaan untuk kepentingan pribadi atas Ciptaan yang telah dilakukan Pengumuman hanya dapat dibuat sebanyak 1 (satu) salinan dan dapat dilakukan tanpa izin Pencipta atau Pemegang Hak Cipta. Penggandaan untuk kepentingan pribadi sebagaimana dimaksud pada ayat (1) tidak mencakup: karya arsitektur dalam bentuk bangunan atau konstruksi lain; seluruh atau bagian yang substansial dari suatu buku
+
+## UU 28/2014 Pasal 12 ayat (1)
+
+> Setiap Orang dilarang melakukan Penggunaan Secara Komersial, Penggandaan, Pengumuman, Pendistribusian, dan/atau Komunikasi atas Potret yang dibuatnya guna kepentingan reklame atau periklanan secara komersial tanpa persetujuan tertulis dari orang yang dipotret atau ahli warisnya.
+
+## UU 28/2014 Pasal 31
+
+> Kecuali terbukti sebaliknya, yang dianggap sebagai pencipta, yaitu Orang yang namanya: disebut dalam Ciptaan; dinyatakan sebagai Pencipta pada suatu Ciptaan; disebutkan dalam surat pencatatan Ciptaan; dan/atau tercantum dalam daftar umum Ciptaan sebagai pencipta.
+
+## UU 28/2014 Pasal 11 ayat (2)
+
+> Hak ekonomi untuk melakukan Pendistribusian Ciptaan atau salinannya sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf e tidak berlaku terhadap Ciptaan atau salinannya yang telah dijual atau yang telah dialihkan kepemilikan Ciptaan kepada siapapun.
+
+## UU 28/2014 Pasal 95 ayat (4)
+
+> Selain pelanggaran Hak Cipta dan/atau Hak Terkait dalam bentuk Pembajakan, sepanjang para pihak yang bersengketa diketahui keberadaannya dan/atau berada di wilayah Negara Kesatuan Republik Indonesia harus menempuh terlebih dahulu penyelesaian sengketa melalui mediasi sebelum melakukan tuntutan pidana.
+
+## UU 28/2014 Pasal 80 ayat (2)
+
+> Perjanjian Lisensi sebagaimana dimaksud pada ayat (1) berlaku selama jangka waktu tertentu dan tidak melebihi masa berlaku Hak Cipta dan Hak Terkait. Kecuali diperjanjikan lain, pelaksanaan perbuatan sebagaimana dimaksud pada ayat (1) disertai kewajiban penerima Lisensi untuk memberikan Royalti kepada Pemegang Hak Cipta atau pemilik Hak Terkait selama jangka waktu Lisensi. Penentuan besaran

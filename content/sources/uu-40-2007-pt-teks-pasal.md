@@ -129,3 +129,7 @@
 ## UU 40/2007 Pasal 69 ayat (1)
 
 > Persetujuan laporan tahunan termasuk pengesahan laporan keuangan serta laporan tugas pengawasan Dewan Komisaris dilakukan oleh RUPS. ​
+
+## UU 40/2007 Pasal 37 ayat (1) huruf b
+
+> jumlah nilai nominal seluruh saham yang dibeli kembali oleh Perseroan dan gadai saham atau jaminan fidusia atas saham yang dipegang oleh Perseroan sendiri dan/atau Perseroan lain yang sahamnya secara langsung atau tidak langsung dimiliki oleh Perseroan, tidak melebihi 10% (sepuluh persen) dari jumlah modal yang ditempatkan dalam Perseroan, kecuali diatur lain dalam peraturan perundang undangan di bidang pasar modal. 

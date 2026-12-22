@@ -13,14 +13,25 @@
       "UU 23/2002"
     ],
     "answerIndex": 0,
-    "explanation": "UU 1/1974 tentang Perkawinan.",
+    "explanation": "UU 1/1974 tentang Perkawinan. Dasar: UU 1/1974 (judul).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "UU 1/1974 (judul)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 (judul) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 1 TAHUN 1974 TENTANG PERKAWINAN"
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-002",

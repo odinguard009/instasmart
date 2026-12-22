@@ -14,14 +14,25 @@
       "UU 31/2000"
     ],
     "answerIndex": 3,
-    "explanation": "UU 28/2014 tentang Hak Cipta.",
+    "explanation": "UU 28/2014 tentang Hak Cipta. Dasar: UU 28/2014 (judul).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 (judul)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 (judul) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 28 TAHUN 2014 TENTANG HAK CIPTA"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-002",

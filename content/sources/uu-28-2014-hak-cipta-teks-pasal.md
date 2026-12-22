@@ -137,3 +137,15 @@
 ## UU 28/2014 Pasal 113 ayat (3)
 
 > Setiap Orang yang dengan tanpa hak dan/atau tanpa izin Pencipta atau pemegang Hak Cipta melakukan pelanggaran hak ekonomi Pencipta sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a, huruf b, huruf e, dan/atau huruf g untuk Penggunaan Secara Komersial dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau pidana denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
+
+## UU 28/2014 (judul)
+
+> UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 28 TAHUN 2014 TENTANG HAK CIPTA
+
+## UU 28/2014 Pasal 1 angka 22
+
+> Lembaga Manajemen Kolektif adalah institusi yang berbentuk badan hukum nirlaba yang diberi kuasa oleh Pencipta, Pemegang Hak Cipta, dan/atau pemilik Hak Terkait guna mengelola hak ekonominya dalam bentuk menghimpun dan mendistribusikan royalti.
+
+## UU 28/2014 Pasal 44 ayat (1)
+
+> Penggunaan, pengambilan, Penggandaan, dan/atau pengubahan suatu Ciptaan dan/atau produk Hak Terkait secara seluruh atau sebagian yang substansial tidak dianggap sebagai pelanggaran Hak Cipta jika sumbernya disebutkan atau dicantumkan secara lengkap

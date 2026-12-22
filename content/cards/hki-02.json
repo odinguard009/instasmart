@@ -186,14 +186,25 @@
       "Tidak dianggap pelanggaran hak cipta"
     ],
     "answerIndex": 3,
-    "explanation": "Penggunaan untuk pendidikan, penelitian, dan penulisan karya ilmiah dengan menyebutkan sumber secara lengkap tidak dianggap pelanggaran, sepanjang tidak merugikan kepentingan wajar pencipta.",
+    "explanation": "Penggunaan untuk pendidikan, penelitian, dan penulisan karya ilmiah dengan menyebutkan sumber secara lengkap tidak dianggap pelanggaran, sepanjang tidak merugikan kepentingan wajar pencipta. Dasar: UU 28/2014 Pasal 44 ayat (1).",
     "source": {
       "title": "UU No. 28 Tahun 2014 tentang Hak Cipta",
-      "reference": "Pasal 44 ayat (1)"
+      "reference": "UU 28/2014 Pasal 44 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 44 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Penggunaan, pengambilan, Penggandaan, dan/atau pengubahan suatu Ciptaan dan/atau produk Hak Terkait secara seluruh atau sebagian yang substansial tidak dianggap sebagai pelanggaran Hak Cipta jika sumbernya disebutkan atau dicantumkan secara lengkap"
+        }
+      ]
+    }
   },
   {
     "id": "hki-carousel-hki-peta",

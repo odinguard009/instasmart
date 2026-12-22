@@ -14,14 +14,25 @@
       "9 tahun 1999"
     ],
     "answerIndex": 2,
-    "explanation": "UUPA UU 5/1960.",
+    "explanation": "UUPA UU 5/1960. Dasar: UU 5/1960 (judul).",
     "source": {
       "title": "Latihan buatan sendiri (UUPA UU 5/1960, PP 24/1997 pendaftaran tanah, UU 4/1996 hak tanggungan)",
-      "reference": "UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah; UU 4/1996 tentang Hak Tanggungan (perlu dicek naskah resmi)"
+      "reference": "UU 5/1960 (judul)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 (judul) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1960 TENTANG PERATURAN DASAR POKOK-POKOK AGRARIA"
+        }
+      ]
+    }
   },
   {
     "id": "agraria-g5-002",

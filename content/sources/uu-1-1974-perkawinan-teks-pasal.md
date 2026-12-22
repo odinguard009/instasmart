@@ -85,3 +85,7 @@
 ## UU 1/1974 Pasal 7 ayat (1) (sebelum diubah UU 16/2019)
 
 > Perkawinan hanya diizinkan jika pihak pria sudah mencapai umur 19 (sembilan belas) tahun dan pihak wanita sudah mencapai umur 16 (enam belas) tahun.
+
+## UU 1/1974 (judul)
+
+> UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 1 TAHUN 1974 TENTANG PERKAWINAN

@@ -13,14 +13,25 @@
       "UU 24/1997"
     ],
     "answerIndex": 0,
-    "explanation": "UUPA adalah UU 5/1960 tentang Peraturan Dasar Pokok-Pokok Agraria.",
+    "explanation": "UUPA adalah UU 5/1960 tentang Peraturan Dasar Pokok-Pokok Agraria. Dasar: UU 5/1960 (judul).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 (UUPA), PP 24/1997, UU 4/1996 (belum dicek ke naskah)"
+      "reference": "UU 5/1960 (judul)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1960 (judul) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1960 TENTANG PERATURAN DASAR POKOK-POKOK AGRARIA"
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-002",

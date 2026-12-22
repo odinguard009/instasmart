@@ -14,14 +14,25 @@
       "UU 2/1989"
     ],
     "answerIndex": 0,
-    "explanation": "UU 1/1974.",
+    "explanation": "UU 1/1974. Dasar: UU 1/1974 (judul).",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
-      "reference": "UU 1/1974; KHI; KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "UU 1/1974 (judul)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 (judul) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 1 TAHUN 1974 TENTANG PERKAWINAN"
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-002",

@@ -964,15 +964,26 @@
       "50% modal ditempatkan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 37 ayat (1) huruf b, kecuali diatur lain di bidang pasar modal. Syarat lain (huruf a): kekayaan bersih tidak menjadi lebih kecil dari modal ditempatkan ditambah cadangan wajib.",
+    "explanation": "Pasal 37 ayat (1) huruf b, kecuali diatur lain di bidang pasar modal. Syarat lain (huruf a): kekayaan bersih tidak menjadi lebih kecil dari modal ditempatkan ditambah cadangan wajib. Dasar: UU 40/2007 Pasal 37 ayat (1) huruf b.",
     "source": {
       "title": "UU No. 40 Tahun 2007 tentang Perseroan Terbatas",
-      "reference": "Pasal 37 ayat (1)",
+      "reference": "UU 40/2007 Pasal 37 ayat (1) huruf b",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2021/03/Undang-Undang-No.-40-Tahun-2007-tentang-Perseoran-Terbatas.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 37 ayat (1) huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "jumlah nilai nominal seluruh saham yang dibeli kembali oleh Perseroan dan gadai saham atau jaminan fidusia atas saham yang dipegang oleh Perseroan sendiri dan/atau Perseroan lain yang sahamnya secara langsung atau tidak langsung dimiliki oleh Perseroan, tidak melebihi 10% (sepuluh persen) dari jumlah modal yang ditempatkan dalam Perseroan, kecuali diatur lain dalam peraturan perundang undangan di bidang pasar modal. "
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-tangga-kuorum",

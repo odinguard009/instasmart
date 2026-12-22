@@ -89,3 +89,11 @@
 ## UU 30/1999 Pasal 1
 
 > Arbiter adalah seorang atau lebih yang dipilih oleh para pihak yang bersengketa atau yang ditunjuk oleh Pengadilan Negeri atau oleh lembaga arbitrase, untuk memberikan putusan mengenai sengketa tertentu yang diserahkan penyelesaiannya melalui arbitrase. 8. Lembaga Arbitrase adalah badan yang dipilih oleh para pihak yang bersengketa untuk memberikan putusan mengenai sengketa tertentu; lembaga tersebut juga dapat memberikan pendapat yang mengikat mengenai suatu hubungan hukum tertentu dalam hal belum timbul sengketa. 9.
+
+## UU 30/1999 Pasal 52 dan 53
+
+> Para pihak dalam suatu perjanjian berhak untuk memohon pendapat yang mengikat dari lembaga arbitrase atas hubungan hukum tertentu dari suatu perjanjian.
+
+## UU 30/1999 Pasal 52 dan 53
+
+> Terhadap pendapat yang mengikat sebagaimana dimaksud dalam Pasal 52 tidak dapat dilakukan perlawanan melalui upaya hukum apapun.

@@ -370,3 +370,11 @@
 ## UUD 1945 Pasal 3
 
 > (2) Majelis Permusyawaratan Rakyat melantik Presiden dan/atau Wakil Presiden. ***/
+
+## UUD 1945 Bab XA, Pasal 28A
+
+> BAB XA HAK ASASI MANUSIA Pasal 28A Setiap orang berhak untuk hidup serta berhak mempertahankan hidup dan kehidupannya.
+
+## UUD 1945 Bab VI, Pasal 18 ayat (1)
+
+> BAB VI PEMERINTAH DAERAH Pasal 18 (1) Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi dan daerah provinsi itu dibagi atas kabupaten dan kota , yang tiap-tiap provinsi, kabupaten, dan kota itu mempunyai pemerintahan daerah, yang diatur dengan undang-undang. **)

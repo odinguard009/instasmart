@@ -15,3 +15,7 @@
 ## UU 48/2009 Pasal 3 ayat (1) dan (2)
 
 > Pasal 3 (1) Dalam menjalankan tugas dan fungsinya, hakim dan hakim konstitusi wajib menjaga kemandirian peradilan. (2) Segala campur tangan dalam urusan peradilan oleh pihak lain di luar kekuasaan kehakiman dilarang, kecuali dalam hal-hal sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. (3) Setiap orang yang dengan sengaja melanggar ketentuan sebagaimana dimaksud pada ayat (2) dipidana sesuai dengan ketentuan peraturan perundang-undangan.
+
+## UU 48/2009 Pasal 40 ayat (1)
+
+> (1) Dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim dilakukan pengawasan eksternal oleh Komisi Yudisial.

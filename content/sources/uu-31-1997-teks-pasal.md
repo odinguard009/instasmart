@@ -115,3 +115,31 @@
 ## Pasal 231
 
 > Terhadap putusan perkara pidana yang diberikan oleh Pengadilan tingkat banding atau Pengadilan tingkat pertama dan terakhir, Terdakwa atau Oditur dapat mengajukan permohonan kasasi kepada Mahkamah Agung, kecuali terhadap putusan bebas dari segala dakwaan.
+
+## UU 31/1997 Pasal 69 ayat (1)
+
+> Pasal 69 (1) Penyidik adalah: a. Atasan yang Berhak Menghukum; b. Polisi Militer; dan c. Oditur.
+
+## UU 31/1997 Pasal 77 ayat (1)
+
+> Pasal 77 (1) Pelaksanaan tugas penangkapan dilakukan oleh Penyidik atau anggota Polisi Militer atau anggota bawahan Atasan yang Berhak Menghukum yang bersangkutan d engan memperhatikan surat perintah penangkapan yang mencantumkan identitas Tersangka, menyebutkan alasan penangkapan, uraian singkat perkara kejahatan yang dipersangkakan, dan tempat ia diperiksa.
+
+## UU 31/1997 Pasal 78 ayat (1)
+
+> Pasal 78 (1) Untuk kepentingan penyidikan Atasan yang Berhak Menghukum dengan surat keputusanny a, berwenang melakukan penahanan Tersangka untuk paling lama 20 (dua puluh) hari.
+
+## UU 31/1997 Pasal 16 ayat (1)
+
+> Pasal 16 (1) Hakim Ketua dalam persidangan Pengadilan Militer paling rendah berpangkat Mayor, sedang Hakim Anggota dan Oditur Militer paling rendah berpangkat Kapten.
+
+## UU 31/1997 Pasal 215 ayat (2)
+
+> Pasal 215 (1) Untuk kepentingan pembelaan perkaranya, Tersangka atau Terdakwa berhak mendapat bantuan hukum di semua tingkat pemeriksaan. (2) Bantuan hukum sebagaimana dimaksud pada ayat (1) diutamakan dari dinas bantuan hukum yang ada di lingkungan Angkatan Bersenjata.
+
+## UU 31/1997 Pasal 216 ayat (1)
+
+> Pasal 216 (1) Penasihat Hukum yang mendampingi Tersangka di tingkat penyidikan atau Terdakwa di tingkat pemeriksaan di sidang Pengadilan harus atas perintah atau seizin Perwira Penyerahan Perkara atau pejabat lain yang ditunjuknya.
+
+## UU 31/1997 Pasal 1 angka 4
+
+> 4. Hakim Militer, Hakim Militer Tinggi, Hakim Militer Utama, yang selanjutnya disebut Hakim adalah pejabat yang masing -masing melaksanakan kekuasaan kehakiman pada pengadilan.

@@ -326,23 +326,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Penasihat hukum dalam peradilan militer boleh berasal dari…",
+    "question": "Bantuan hukum bagi Tersangka atau Terdakwa dalam peradilan militer diutamakan dari…",
     "options": [
-      "sopir",
-      "pedagang",
-      "advokat atau perwira hukum yang memenuhi syarat",
-      "warga biasa tanpa izin dan lainnya",
-      "tetangga"
+      "kantor notaris",
+      "kantor kelurahan",
+      "dinas bantuan hukum di lingkungan Angkatan Bersenjata",
+      "partai politik",
+      "perusahaan asuransi"
     ],
     "answerIndex": 2,
-    "explanation": "Penasihat hukum (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 215 ayat (2). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 215 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 215 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 215 (1) Untuk kepentingan pembelaan perkaranya, Tersangka atau Terdakwa berhak mendapat bantuan hukum di semua tingkat pemeriksaan. (2) Bantuan hukum sebagaimana dimaksud pada ayat (1) diutamakan dari dinas bantuan hukum yang ada di lingkungan Angkatan Bersenjata."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-014",
@@ -614,23 +625,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Penyelidikan tindak pidana militer dilakukan oleh…",
+    "question": "Menurut UU 31/1997, Penyidik dalam perkara pidana militer adalah Atasan yang Berhak Menghukum, …",
     "options": [
-      "polisi militer dan oditur militer",
-      "sopir",
-      "pedagang",
-      "kepala desa dan lainnya",
-      "RT"
+      "Polisi Militer, dan Oditur",
+      "Polisi Negara, dan Jaksa",
+      "hakim militer, dan panitera",
+      "Provos, dan penasihat hukum",
+      "Camat, dan Lurah"
     ],
     "answerIndex": 0,
-    "explanation": "Penyelidikan militer (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 69 ayat (1). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 69 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 69 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 69 (1) Penyidik adalah: a. Atasan yang Berhak Menghukum; b. Polisi Militer; dan c. Oditur."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-026",
@@ -638,23 +660,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Penangkapan prajurit yang diduga melakukan tindak pidana dilakukan oleh…",
+    "question": "Penangkapan menurut Pasal 77 dilakukan oleh Penyidik, anggota Polisi Militer, atau…",
     "options": [
-      "sopir",
-      "warga biasa sesuai ketentuan",
-      "polisi militer atau pejabat yang berwenang",
-      "pedagang",
-      "RT"
+      "warga sipil mana pun",
+      "penasihat hukum Tersangka",
+      "anggota bawahan Atasan yang Berhak Menghukum yang bersangkutan",
+      "panitera Pengadilan Militer",
+      "anggota partai politik"
     ],
     "answerIndex": 2,
-    "explanation": "Penangkapan prajurit (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 77 ayat (1). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 77 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 77 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 77 (1) Pelaksanaan tugas penangkapan dilakukan oleh Penyidik atau anggota Polisi Militer atau anggota bawahan Atasan yang Berhak Menghukum yang bersangkutan d engan memperhatikan surat perintah penangkapan yang mencantumkan identitas Tersangka, menyebutkan alasan penangkapan, uraian singkat perkara kejahatan yang dipersangkakan, dan tempat ia diperiksa."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-027",
@@ -662,23 +695,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Penahanan prajurit yang diduga melakukan tindak pidana militer memerlukan…",
+    "question": "Untuk kepentingan penyidikan, penahanan Tersangka dengan surat keputusan Atasan yang Berhak Menghukum paling lama…",
     "options": [
-      "surat kabar",
-      "pesan singkat",
-      "surat undangan menurut ketentuan lain",
-      "surat perintah penahanan dari pejabat yang berwenang",
-      "surat cuti"
+      "3 (tiga) hari",
+      "7 (tujuh) hari",
+      "60 (enam puluh) hari",
+      "20 (dua puluh) hari",
+      "1 (satu) tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Penahanan prajurit (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 78 ayat (1). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 78 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 78 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 78 (1) Untuk kepentingan penyidikan Atasan yang Berhak Menghukum dengan surat keputusanny a, berwenang melakukan penahanan Tersangka untuk paling lama 20 (dua puluh) hari."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-028",
@@ -686,23 +730,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Sidang peradilan militer dilakukan dengan susunan majelis yang terdiri dari…",
+    "question": "Hakim Ketua dalam persidangan Pengadilan Militer paling rendah berpangkat…",
     "options": [
-      "hakim pajak",
-      "hakim agama",
-      "hakim konstitusi atau sejenisnya",
-      "hakim militer dan hakim anggota militer",
-      "hakim TUN"
+      "Letnan Dua",
+      "Sersan",
+      "Kolonel",
+      "Mayor",
+      "Brigadir Jenderal"
     ],
     "answerIndex": 3,
-    "explanation": "Majelis militer (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 16 ayat (1). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 16 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 16 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 16 (1) Hakim Ketua dalam persidangan Pengadilan Militer paling rendah berpangkat Mayor, sedang Hakim Anggota dan Oditur Militer paling rendah berpangkat Kapten."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-029",
@@ -1291,23 +1346,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Prajurit yang ditahan berhak untuk…",
+    "question": "Untuk kepentingan pembelaan, Tersangka atau Terdakwa berhak mendapat…",
     "options": [
-      "tidak boleh minum",
-      "dipaksa mengaku",
-      "mendapat penasihat hukum dan diperiksa segera",
-      "tidak diberi tahu apa-apa",
-      "tidak boleh bertemu keluarga sesuai ketentuan"
+      "kenaikan pangkat sementara",
+      "cuti di luar tanggungan",
+      "bantuan hukum di semua tingkat pemeriksaan",
+      "pembebasan otomatis",
+      "penggantian hakim sesuka hati"
     ],
     "answerIndex": 2,
-    "explanation": "Hak tersangka militer (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 215 ayat (1). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 215 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 215 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 215 (1) Untuk kepentingan pembelaan perkaranya, Tersangka atau Terdakwa berhak mendapat bantuan hukum di semua tingkat pemeriksaan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-051",

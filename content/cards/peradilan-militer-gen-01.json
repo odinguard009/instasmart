@@ -165,22 +165,33 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "pakhoot.bijak",
-    "question": "Pejabat yang memeriksa dan memutus perkara dalam peradilan militer disebut…",
+    "question": "Pejabat yang melaksanakan kekuasaan kehakiman pada pengadilan militer disebut…",
     "options": [
       "Hakim Militer",
-      "Oditur Militer",
-      "Panitera Umum",
-      "Penyidik KPK"
+      "Oditur",
+      "Penyidik Pembantu",
+      "Panitera"
     ],
     "answerIndex": 0,
-    "explanation": "Hakim militer memeriksa dan memutus perkara militer.",
+    "explanation": "Dasar: UU 31/1997 Pasal 1 angka 4. Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Peradilan Militer, KUHPM, Hukum Disiplin Militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer, UU 25/2014 tentang Hukum Disiplin Militer (belum dicek ke naskah)"
+      "reference": "UU 31/1997 Pasal 1 angka 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 1 angka 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "4. Hakim Militer, Hakim Militer Tinggi, Hakim Militer Utama, yang selanjutnya disebut Hakim adalah pejabat yang masing -masing melaksanakan kekuasaan kehakiman pada pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "mil-gen-008",

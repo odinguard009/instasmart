@@ -527,23 +527,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Penasihat hukum dalam perkara militer dapat berasal dari…",
+    "question": "Penasihat Hukum yang mendampingi Tersangka/Terdakwa prajurit harus…",
     "options": [
-      "saksi",
-      "atasan langsung wajib dalam ketentuan yang berlaku",
-      "keluarga saja",
-      "pejabat kantor",
-      "advokat atau pihak yang memenuhi syarat"
+      "ditunjuk oleh Presiden",
+      "berasal dari partai politik",
+      "tanpa izin siapa pun",
+      "dipilih oleh Oditur",
+      "atas perintah atau seizin Perwira Penyerah Perkara atau pejabat yang ditunjuk"
     ],
     "answerIndex": 4,
-    "explanation": "Penasihat hukum (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 216 ayat (1). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara dan disiplin militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM (perlu dicek naskah resmi)"
+      "reference": "UU 31/1997 Pasal 216 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 216 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 216 (1) Penasihat Hukum yang mendampingi Tersangka di tingkat penyidikan atau Terdakwa di tingkat pemeriksaan di sidang Pengadilan harus atas perintah atau seizin Perwira Penyerahan Perkara atau pejabat lain yang ditunjuknya."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g7-021",
@@ -551,23 +562,34 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Dalam perkara militer, tersangka berhak mendapat pemberitahuan tentang…",
+    "question": "Surat perintah penangkapan mencantumkan identitas Tersangka dan menyebutkan…",
     "options": [
-      "jumlah pasukan",
-      "jadwal liburan",
-      "alasan penahanan dan hak-haknya",
-      "nomor telepon atasan dalam ketentuan yang berlaku",
-      "gaji"
+      "besar gaji Tersangka",
+      "nama hakim yang akan mengadili",
+      "alasan penangkapan dan uraian singkat perkara yang dipersangkakan",
+      "vonis yang akan dijatuhkan",
+      "daftar kekayaan keluarga"
     ],
     "answerIndex": 2,
-    "explanation": "Hak tersangka (perlu dicek).",
+    "explanation": "Dasar: UU 31/1997 Pasal 77 ayat (1). Penyebutan ABRI dalam UU ini sekarang berarti TNI.",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara dan disiplin militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM (perlu dicek naskah resmi)"
+      "reference": "UU 31/1997 Pasal 77 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 77 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Pasal 77 (1) Pelaksanaan tugas penangkapan dilakukan oleh Penyidik atau anggota Polisi Militer atau anggota bawahan Atasan yang Berhak Menghukum yang bersangkutan d engan memperhatikan surat perintah penangkapan yang mencantumkan identitas Tersangka, menyebutkan alasan penangkapan, uraian singkat perkara kejahatan yang dipersangkakan, dan tempat ia diperiksa."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g7-022",

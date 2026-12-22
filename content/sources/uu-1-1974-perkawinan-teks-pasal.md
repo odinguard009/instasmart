@@ -153,3 +153,7 @@
 ## UU 1/1974 Pasal 42
 
 > Pasal 42 Anak yang sah adalah anak yang dilahirkan dalam atau sebagai akibat perkawinan yang sah.
+
+## UU 1/1974 Pasal 1 (dari Wikisumber, dibaca 22 Desember 2026; ejaan sumber dipertahankan)
+
+> Perkawinan ialah ikatan lahir bathin antara seorang pria dengan seorang wanita sebagai suami isteri dengan tujuan membentuk keluarga (rumah tangga) yang bahagia dan kekal berdasarkn ketuhanan Yang Maha Esa

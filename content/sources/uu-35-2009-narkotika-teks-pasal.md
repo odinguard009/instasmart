@@ -107,3 +107,5 @@
 ## UU 35/2009 Pasal 103 ayat (1) huruf b
 
 > menetapkan untuk memerintahkan yang bersangkutan menjalani pengobatan dan/atau perawatan melalui rehabilitasi jika Pecandu Narkotika tersebut tidak terbukti bersalah melakukan tindak pidana Narkotika.
+
+> Catatan: sebagian kutipan di bawah diambil dari transkripsi Wikisumber (id.wikisource.org), bukan naskah resmi.

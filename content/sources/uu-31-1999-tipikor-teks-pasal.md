@@ -131,3 +131,9 @@
 ## UU 31/1999 jo. UU 20/2001 Pasal 38C
 
 > Pasal 38 C Apabila setelah putusan pengadilan telah memperoleh kekuatan hukum tetap, diketahui masih terdapat harta benda milik terpidana yang diduga atau patut diduga juga berasal dari tindak pidana korupsi yang belum dikenakan perampasan untuk negara sebagaimana dimaksud dalam Pasal 38 B ayat (2), maka negara dapat melakukan gugatan perdata terhadap terpidana dan atau ahli warisnya.
+
+> Catatan: sebagian kutipan di bawah diambil dari transkripsi Wikisumber (id.wikisource.org), bukan naskah resmi.
+
+## UU 31/1999 jo. UU 20/2001 Pasal 26A
+
+> a. alat bukti lain yang berupa informasi yang diucapkan, dikirim, diterima, atau disimpan secara elektronik dengan alat optik atau yang serupa dengan itu; dan b. dokumen, yakni setiap rekaman data atau informasi

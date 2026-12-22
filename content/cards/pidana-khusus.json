@@ -847,7 +847,7 @@
     "question": "Laporan Transaksi Keuangan Mencurigakan wajib disampaikan ke PPATK paling lama…",
     "options": [
       "14 hari kerja sejak transaksi",
-      "3 hari kerja sejak diketahui",
+      "3 hari kerja setelah penyedia jasa keuangan mengetahui adanya unsur Transaksi Keuangan Mencurigakan",
       "30 hari sejak transaksi",
       "1 hari kerja sejak transaksi"
     ],
@@ -858,9 +858,20 @@
       "reference": "UU 8/2010 Pasal 25 ayat (1)",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-8-tahun-2010"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/2010 Pasal 25 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-2010-tppu.md",
+          "quote": "(1) Penyampaian laporan Transaksi Keuangan Mencurigakan sebagaimana dimaksud dalam Pasal 23 ayat (1) huruf a dilakukan sesegera mungkin paling lama 3 (tiga) hari kerja setelah penyedia jasa keuangan mengetahui adanya unsur Transaksi Keuangan Mencurigakan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-tppu-tenggat-tunai",
@@ -1154,7 +1165,7 @@
     "options": [
       "Memilih salah satu penyidikan saja dan menghentikan yang lain",
       "Menunda TPPU sampai tindak pidana asal diputus",
-      "Menggabungkan kedua penyidikan dan memberi tahu PPATK",
+      "menggabungkan penyidikan tindak pidana asal dengan penyidikan TPPU dan memberitahukannya kepada PPATK",
       "Menyerahkan semua penyidikan ke PPATK"
     ],
     "answerIndex": 2,
@@ -1164,9 +1175,20 @@
       "reference": "UU 8/2010 Pasal 75",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-8-tahun-2010"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/2010 Pasal 75 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-2010-tppu.md",
+          "quote": "Dalam hal penyidik menemukan bukti permulaan yang cukup terjadinya tindak pidana Pencucian Uang dan tindak pidana asal, penyidik menggabungkan penyidikan tindak pidana asal dengan penyidikan tindak pidana Pencucian Uang dan memberitahukannya kepada PPATK."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-tppu-in-absentia",
@@ -1585,7 +1607,7 @@
       "Membawanya hanya di dalam kota tempat tinggal",
       "Jumlahnya di bawah satu gram untuk sekali pakai",
       "Melapor lebih dulu ke kantor polisi terdekat",
-      "Punya bukti sah, misalnya salinan resep"
+      "mempunyai bukti yang sah bahwa Narkotika diperoleh secara sah"
     ],
     "answerIndex": 3,
     "explanation": "Pasal 53 ayat (2)-(3). Penjelasan ayat (3): bukti yang sah antara lain surat keterangan dokter, salinan resep, atau label/etiket. Dasar: UU 35/2009 Pasal 53 ayat (3).",
@@ -1594,9 +1616,20 @@
       "reference": "UU 35/2009 Pasal 53 ayat (3)",
       "url": "https://www.datahukum.com/peraturan/UU_35_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 35/2009 Pasal 53 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-35-2009-narkotika-teks-pasal.md",
+          "quote": "Pasien sebagaimana dimaksud pada ayat (2) harus mempunyai bukti yang sah bahwa Narkotika yang dimiliki, disimpan, dan/atau dibawa untuk digunakan diperoleh secara sah"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-nark-korban",
@@ -1946,7 +1979,7 @@
     "question": "Pasal 103 UU Narkotika: bagi pecandu yang TIDAK terbukti bersalah, hakim dapat memerintahkan rehabilitasi dalam bentuk…",
     "options": [
       "Surat edaran kepada keluarga",
-      "Penetapan, yang bukan vonis",
+      "penetapan untuk menjalani pengobatan dan/atau perawatan melalui rehabilitasi",
       "Putusan, yang merupakan vonis",
       "Rekomendasi kepada BNN"
     ],
@@ -1957,9 +1990,20 @@
       "reference": "UU 35/2009 Pasal 103 ayat (1) huruf b",
       "url": "https://www.datahukum.com/peraturan/UU_35_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 35/2009 Pasal 103 ayat (1) huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-35-2009-narkotika-teks-pasal.md",
+          "quote": "menetapkan untuk memerintahkan yang bersangkutan menjalani pengobatan dan/atau perawatan melalui rehabilitasi jika Pecandu Narkotika tersebut tidak terbukti bersalah melakukan tindak pidana Narkotika."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-nark-masa-rehab",
@@ -2247,9 +2291,20 @@
       "reference": "UU 31/1999 jo. UU 20/2001 Pasal 26A",
       "url": "https://www.datahukum.com/peraturan/UU_31_Tahun_1999.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1999 jo. UU 20/2001 Pasal 26A (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1999-tipikor-teks-pasal.md",
+          "quote": "a. alat bukti lain yang berupa informasi yang diucapkan, dikirim, diterima, atau disimpan secara elektronik dengan alat optik atau yang serupa dengan itu; dan b. dokumen, yakni setiap rekaman data atau informasi"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-tk-tim-gabungan",

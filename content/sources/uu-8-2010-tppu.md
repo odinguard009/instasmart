@@ -92,3 +92,5 @@
 ## UU 8/2010 Pasal 18 ayat (5)
 
 > Prinsip mengenali Pengguna Jasa sekurang-kurangnya memuat: identifikasi Pengguna Jasa, verifikasi Pengguna Jasa, dan pemantauan Transaksi Pengguna Jasa.
+
+> Catatan: sebagian kutipan di bawah diambil dari transkripsi Wikisumber (id.wikisource.org), bukan naskah resmi.

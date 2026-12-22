@@ -115,3 +115,43 @@
 ## UU 17/2023 Pasal 312 huruf a
 
 > Setiap orang dilarang: a. tanpa hak menggunakan identitas berupa gelar atau bentuk lain yang menimbulkan kesan bagi masyarakat yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan yang telah memiliki STR dan/atau SIP;
+
+## UU 17/2023 Pasal 296 ayat (5)
+
+> (5) Rekam medis sebagaimana dimaksud pada ayat (3) harus disimpan dan dijaga kerahasiaannya oleh Tenaga Medis, Tenaga Kesehatan, dan pimpinan Fasilitas Pelayanan Kesehatan.
+
+## UU 17/2023 Pasal 296 ayat (1)-(2)
+
+> (1) Setiap Tenaga Medis dan Tenaga Kesehatan yang memberikan Pelayanan Kesehatan perseorangan wajib membuat rekam medis.
+
+## UU 17/2023 Pasal 296 ayat (1)-(2)
+
+> (2) Dalam hal Pelayanan Kesehatan perseorangan sebagaimana dimaksud pada ayat (1) dilaksanakan pada Fasilitas Pelayanan Kesehatan selain tempat praktik mandiri, penyelenggaraan rekam medis merupakan tanggung jawab Fasilitas Pelayanan Kesehatan.
+
+## UU 17/2023 Pasal 277 huruf a
+
+> a. memberikan informasi yang lengkap dan jujur tentang masalah kesehatannya;
+
+## UU 17/2023 Pasal 263 ayat (3)
+
+> (3) SIP sebagaimana dimaksud pada ayat (2) diterbitkan oleh Pemerintah Daerah kabupaten/kota tempat Tenaga Medis atau Tenaga Kesehatan menjalankan praktiknya.
+
+## UU 17/2023 Pasal 260 ayat (1) dan Pasal 263 ayat (1)
+
+> (1) Setiap Tenaga Medis dan Tenaga Kesehatan yang akan menjalankan praktik wajib memiliki STR.
+
+## UU 17/2023 Pasal 260 ayat (1) dan Pasal 263 ayat (1)
+
+> (1) Jenis Tenaga Medis dan Tenaga Kesehatan tertentu dalam menjalankan praktik keprofesiannya wajib memiliki izin.
+
+## UU 17/2023 Pasal 174 ayat (2)
+
+> (2) Dalam kondisi Gawat Darurat sebagaimana dimaksud pada ayat (1), Fasilitas Pelayanan Kesehatan milik Pemerintah Pusat, Pemerintah Daerah, dan/atau masyarakat dilarang menolak Pasien dan/atau meminta uang muka serta dilarang mendahulukan segala urusan administratif sehingga menyebabkan tertundanya Pelayanan Kesehatan.
+
+## UU 17/2023 Pasal 293 ayat (2), (3), dan (5)
+
+> (3) Penjelasan sebagaimana dimaksud pada ayat (2) paling sedikit mencakup: a. diagnosis; b. indikasi; c. tindakan Pelayanan Kesehatan yang dilakukan dan tujuannya; d. risiko dan komplikasi yang mungkin terjadi; e. alternatif tindakan lain dan risikonya; f. risiko apabila tindakan tidak dilakukan; dan g. prognosis setelah memperoleh tindakan.
+
+## UU 17/2023 Pasal 293 ayat (1)-(2)
+
+> (1) Setiap tindakan Pelayanan Kesehatan perseorangan yang dilakukan oleh Tenaga Medis dan Tenaga Kesehatan harus mendapat persetujuan. (2) Persetujuan sebagaimana dimaksud pada ayat (1) diberikan setelah Pasien mendapat penjelasan yang memadai.

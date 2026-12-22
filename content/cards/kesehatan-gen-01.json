@@ -128,14 +128,29 @@
       "penjamin"
     ],
     "answerIndex": 0,
-    "explanation": "Setiap fasilitas pelayanan dan tenaga kesehatan wajib membuat rekam medis.",
+    "explanation": "Setiap fasilitas pelayanan dan tenaga kesehatan wajib membuat rekam medis. Dasar: UU 17/2023 Pasal 296 ayat (1)-(2).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Kesehatan, UU Praktik Kedokteran, UU Rumah Sakit)",
-      "reference": "UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran (belum dicek ke naskah)"
+      "reference": "UU 17/2023 Pasal 296 ayat (1)-(2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 296 ayat (1)-(2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(1) Setiap Tenaga Medis dan Tenaga Kesehatan yang memberikan Pelayanan Kesehatan perseorangan wajib membuat rekam medis."
+        },
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Dalam hal Pelayanan Kesehatan perseorangan sebagaimana dimaksud pada ayat (1) dilaksanakan pada Fasilitas Pelayanan Kesehatan selain tempat praktik mandiri, penyelenggaraan rekam medis merupakan tanggung jawab Fasilitas Pelayanan Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kes-gen-007",
@@ -427,14 +442,25 @@
       "diberikan kepada media"
     ],
     "answerIndex": 0,
-    "explanation": "Pasien berkewajiban memberi informasi yang benar dan lengkap.",
+    "explanation": "Pasien berkewajiban memberi informasi yang benar dan lengkap. Dasar: UU 17/2023 Pasal 277 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Kesehatan, UU Praktik Kedokteran, UU Rumah Sakit)",
-      "reference": "UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran (belum dicek ke naskah)"
+      "reference": "UU 17/2023 Pasal 277 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 277 huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "a. memberikan informasi yang lengkap dan jujur tentang masalah kesehatannya;"
+        }
+      ]
+    }
   },
   {
     "id": "kes-gen-020",

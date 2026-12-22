@@ -14,14 +14,25 @@
       "fasilitas pelayanan kesehatan"
     ],
     "answerIndex": 4,
-    "explanation": "Penyimpanan rekam medis.",
+    "explanation": "Penyimpanan rekam medis. Dasar: UU 17/2023 Pasal 296 ayat (5).",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 296 ayat (5)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 296 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(5) Rekam medis sebagaimana dimaksud pada ayat (3) harus disimpan dan dijaga kerahasiaannya oleh Tenaga Medis, Tenaga Kesehatan, dan pimpinan Fasilitas Pelayanan Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g4-002",

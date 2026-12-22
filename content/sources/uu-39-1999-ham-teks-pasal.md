@@ -113,3 +113,15 @@
 ## UU 39/1999 Pasal 33
 
 > (1) Setiap orang berhak untuk bebas dari penyiksaan, penghukuman atau perlakuan yang kejam, tidak manusiawi, merendahkan derajat dan martabat kemanusiaannya. (2) Setiap orang berhak untuk bebas dari penghilangan paksa dan penghilangan nyawa.
+
+## UU 39/1999 judul UU 39/1999
+
+> TENTANG HAK ASASI MANUSIA DENGAN RAHMAT
+
+## UU 39/1999 Pasal 1 angka 7
+
+> Komisi Nasional Hak Asasi Manusia yang selanjutnya disebut Komnas HAM adalah lembaga mandiri yang kedudukannya setingkat dengan lembaga negara lainnya yang berfungsi melaksanakan pengkajian, penelitian, penyuluhan, pemantauan, dan mediasi hak asasi manusia. BA
+
+## UU 39/1999 Pasal 28 ayat (1)
+
+> Setiap orang berhak mencari suaka untuk memperoleh perlindungan politik dari negara lain. (2) Hak sebagaimana dimaksud dalam ayat (1) tidak berlaku bagi mereka yang melakukan kejah

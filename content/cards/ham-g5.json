@@ -1169,14 +1169,25 @@
       "9"
     ],
     "answerIndex": 0,
-    "explanation": "Hak suaka (perlu dicek nomor pasal).",
+    "explanation": "Hak suaka (perlu dicek nomor pasal). Dasar: UU 39/1999 Pasal 28 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD 1945 Bab XA)",
-      "reference": "UU 39/1999; UU 26/2000; UUD 1945 Bab XA (belum dicek ke naskah resmi)"
+      "reference": "UU 39/1999 Pasal 28 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 28 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "Setiap orang berhak mencari suaka untuk memperoleh perlindungan politik dari negara lain. (2) Hak sebagaimana dimaksud dalam ayat (1) tidak berlaku bagi mereka yang melakukan kejah"
+        }
+      ]
+    }
   },
   {
     "id": "ham-g5-046",

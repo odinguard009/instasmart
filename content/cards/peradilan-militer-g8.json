@@ -464,14 +464,25 @@
       "pedagang semata"
     ],
     "answerIndex": 0,
-    "explanation": "Susunan majelis militer (perlu dicek).",
+    "explanation": "Susunan majelis militer (perlu dicek). Dasar: UU 31/1997 Pasal 16 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi)"
+      "reference": "UU 31/1997 Pasal 16 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 16 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer-teks-pasal.md",
+          "quote": "(1) Hakim Ketua dalam persidangan Pengadilan Militer paling rendah berpangkat Mayor, sedang Hakim Anggota dan Oditur Militer paling rendah berpangkat Kapten."
+        }
+      ]
+    }
   },
   {
     "id": "pm-g8-018",

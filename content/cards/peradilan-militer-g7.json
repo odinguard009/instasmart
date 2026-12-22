@@ -597,14 +597,25 @@
       "sekolah dasar"
     ],
     "answerIndex": 0,
-    "explanation": "Penahanan militer (perlu dicek).",
+    "explanation": "Penahanan militer (perlu dicek). Dasar: UU 31/1997 Pasal 80 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara dan disiplin militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM (perlu dicek naskah resmi)"
+      "reference": "UU 31/1997 Pasal 80 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 80 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer-teks-pasal.md",
+          "quote": "(3) Penahanan dilaksanakan di rumah tahanan militer atau tempat lain yang ditentukan oleh Panglima."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g7-024",

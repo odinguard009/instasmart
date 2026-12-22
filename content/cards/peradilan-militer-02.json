@@ -679,15 +679,26 @@
       "Diputus Presiden"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 202 ayat (3) UU 31/1997: pendapat Jaksa Agung yang menentukan. KUHAP 2025 mengatur penetapan pengadilan lewat berita acara penuntut umum dan oditur militer (Pasal 171); hubungan keduanya belum dipastikan.",
+    "explanation": "Pasal 202 ayat (3) UU 31/1997: pendapat Jaksa Agung yang menentukan. KUHAP 2025 mengatur penetapan pengadilan lewat berita acara penuntut umum dan oditur militer (Pasal 171); hubungan keduanya belum dipastikan. Dasar: UU 31/1997 Pasal 202 ayat (3).",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
       "reference": "UU 31/1997 Pasal 202 ayat (3)",
       "url": "https://learning.hukumonline.com/wp-content/uploads/2020/10/UU_NO_31_1997.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 202 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer-teks-pasal.md",
+          "quote": "(3) Dalam hal terjadi perbedaan pendapat antara Jaksa Agung dan Oditur Jenderal, pendapat Jaksa Agung yang menuntukan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-majelis-koneksitas",

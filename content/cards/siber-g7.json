@@ -38,10 +38,10 @@
       "UU nomor 11 tahun 2008"
     ],
     "answerIndex": 0,
-    "explanation": "UU PDP (perlu dicek).",
+    "explanation": "UU PDP (perlu dicek). Dasar: UU 27/2022 (judul dan Pasal 1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 (judul dan Pasal 1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -97,10 +97,10 @@
       "hanya menjual data"
     ],
     "answerIndex": 3,
-    "explanation": "Definisi pengendali (perlu dicek).",
+    "explanation": "Definisi pengendali (perlu dicek). Dasar: UU 27/2022 Pasal 1 angka 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 Pasal 1 angka 4"
     },
     "needsVerification": true,
     "status": "draft",
@@ -156,10 +156,10 @@
       "menyebarkan data pribadi"
     ],
     "answerIndex": 1,
-    "explanation": "Hak subjek data (perlu dicek).",
+    "explanation": "Hak subjek data (perlu dicek). Dasar: UU 27/2022 Pasal 6 dan 7.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 Pasal 6 dan 7"
     },
     "needsVerification": true,
     "status": "draft",
@@ -215,10 +215,10 @@
       "tetangga"
     ],
     "answerIndex": 2,
-    "explanation": "Kewajiban pemberitahuan (perlu dicek).",
+    "explanation": "Kewajiban pemberitahuan (perlu dicek). Dasar: UU 27/2022 Pasal 46 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 Pasal 46 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -239,10 +239,10 @@
       "hak paten digital"
     ],
     "answerIndex": 1,
-    "explanation": "Hak penghapusan data (perlu dicek).",
+    "explanation": "Hak penghapusan data (perlu dicek). Dasar: UU 27/2022 Pasal 8.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 Pasal 8"
     },
     "needsVerification": true,
     "status": "draft",
@@ -263,10 +263,10 @@
       "hadiah"
     ],
     "answerIndex": 3,
-    "explanation": "Sanksi (perlu dicek).",
+    "explanation": "Sanksi (perlu dicek). Dasar: UU 27/2022 Pasal 57 dan 67.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 Pasal 57 dan 67"
     },
     "needsVerification": true,
     "status": "draft",
@@ -287,14 +287,25 @@
       "surat tanpa tanda tangan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Kekuatan dokumen elektronik (perlu dicek).",
+    "explanation": "Kekuatan dokumen elektronik (perlu dicek). Dasar: UU 11/2008 Pasal 5.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 11/2008 Pasal 5"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 Pasal 5 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-teks-pasal.md",
+          "quote": "Pasal 5 (1) Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya merupakan alat bukti hukum yang sah. (2) Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya sebagaimana dimaksud pada ayat (1) merupakan perluasan dari alat bukti yang sah sesuai dengan Hukum Acara yang berlaku di Indonesia. (3) Informasi Elektronik dan/atau Dokumen Elektronik dinyatakan sah apabila menggunakan Sistem Elektronik sesuai dengan ketentuan yang diatur dalam Undang-Undang ini. (4) Ketentuan mengenai Informasi Elektronik dan/atau Dokumen Elektronik sebagaimana dimaksud pada ayat (1) ti"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g7-012",
@@ -311,10 +322,10 @@
       "memastikan identitas penandatangan dan keutuhan dokumen"
     ],
     "answerIndex": 4,
-    "explanation": "Fungsi tanda tangan elektronik (perlu dicek).",
+    "explanation": "Fungsi tanda tangan elektronik (perlu dicek). Dasar: UU 11/2008 Pasal 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 11/2008 Pasal 11"
     },
     "needsVerification": true,
     "status": "draft",
@@ -335,10 +346,10 @@
       "menjaga keamanan dan keandalan sistemnya"
     ],
     "answerIndex": 4,
-    "explanation": "Kewajiban penyelenggara (perlu dicek).",
+    "explanation": "Kewajiban penyelenggara (perlu dicek). Dasar: UU 11/2008 Pasal 15.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 11/2008 Pasal 15"
     },
     "needsVerification": true,
     "status": "draft",
@@ -719,10 +730,10 @@
       "kerahasiaan negara dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Transparansi (perlu dicek).",
+    "explanation": "Transparansi (perlu dicek). Dasar: UU 27/2022 Pasal 16 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 Pasal 16 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -850,10 +861,10 @@
       "hak melindungi data pribadi dari penyalahgunaan"
     ],
     "answerIndex": 4,
-    "explanation": "Privasi (perlu dicek).",
+    "explanation": "Privasi (perlu dicek). Dasar: UU 27/2022 Pasal 1 angka 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "UU 27/2022 Pasal 1 angka 2"
     },
     "needsVerification": true,
     "status": "draft",

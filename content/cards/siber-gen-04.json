@@ -143,10 +143,10 @@
       "memilih presiden"
     ],
     "answerIndex": 2,
-    "explanation": "Agen elektronik (UU ITE).",
+    "explanation": "Agen elektronik (UU ITE). Dasar: UU 11/2008 Pasal 21.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 Pasal 21"
     },
     "needsVerification": true,
     "status": "draft",
@@ -298,14 +298,25 @@
       "28"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 29 UU ITE: ancaman kekerasan.",
+    "explanation": "Pasal 29 UU ITE: ancaman kekerasan. Dasar: UU 1/2024 (perubahan UU 11/2008) Pasal 29.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2024 (perubahan UU 11/2008) Pasal 29"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2024 (perubahan UU 11/2008) Pasal 29 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "Pasal 29 Setiap Orang dengan sengaja dan tanpa hak Informasi Elektronik dan/atau Dokumen Elektronik secara langsung kepada korban yang berisi ancam.rn kekerasan dan/ atau menakut- nakuti."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-012",
@@ -441,14 +452,25 @@
       "33"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 33 UU ITE: gangguan sistem.",
+    "explanation": "Pasal 33 UU ITE: gangguan sistem. Dasar: UU 11/2008 Pasal 33.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 Pasal 33"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 Pasal 33 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-teks-pasal.md",
+          "quote": "Pasal 33 Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan tindakan apa pun yang berakibat terganggunya Sistem Elektronik dan/atau mengakibatkan Sistem Elektronik menjadi tidak bekerja sebagaimana mestinya."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-018",
@@ -465,14 +487,25 @@
       "34"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 34 UU ITE: alat kejahatan.",
+    "explanation": "Pasal 34 UU ITE: alat kejahatan. Dasar: UU 11/2008 Pasal 34.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2008 Pasal 34"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2008 Pasal 34 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-teks-pasal.md",
+          "quote": "Pasal 34 (1) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum memproduksi, menjual, mengadakan untuk digunakan, mengimpor, mendistribusikan, menyediakan, atau memiliki: a. perangkat keras atau perangkat lunak Komputer yang dirancang atau secara khusus dikembangkan untuk memfasilitasi perbuatan sebagaimana dimaksud dalam"
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-019",
@@ -609,10 +642,10 @@
       "sanksi administratif"
     ],
     "answerIndex": 4,
-    "explanation": "Sanksi administratif PSE.",
+    "explanation": "Sanksi administratif PSE. Dasar: UU 27/2022 Pasal 57.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 57"
     },
     "needsVerification": true,
     "status": "draft",
@@ -657,10 +690,10 @@
       "penambahan iklan"
     ],
     "answerIndex": 2,
-    "explanation": "Hak untuk dilupakan.",
+    "explanation": "Hak untuk dilupakan. Dasar: UU 27/2022 Pasal 8.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 8"
     },
     "needsVerification": true,
     "status": "draft",
@@ -740,10 +773,10 @@
       "menggandakan data"
     ],
     "answerIndex": 0,
-    "explanation": "Minimalisasi data.",
+    "explanation": "Minimalisasi data. Dasar: UU 27/2022 Pasal 16 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 16 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -764,10 +797,10 @@
       "salah dengan sengaja"
     ],
     "answerIndex": 0,
-    "explanation": "Akurasi data.",
+    "explanation": "Akurasi data. Dasar: UU 27/2022 Pasal 16 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 16 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -788,10 +821,10 @@
       "yang diperlukan untuk tujuan pemrosesan"
     ],
     "answerIndex": 4,
-    "explanation": "Pembatasan penyimpanan.",
+    "explanation": "Pembatasan penyimpanan. Dasar: UU 27/2022 Pasal 16 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 16 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -871,10 +904,10 @@
       "hak pengendali"
     ],
     "answerIndex": 0,
-    "explanation": "Hak keberatan atas keputusan otomatis.",
+    "explanation": "Hak keberatan atas keputusan otomatis. Dasar: UU 27/2022 Pasal 10 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 10 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -919,10 +952,10 @@
       "tidak penting"
     ],
     "answerIndex": 2,
-    "explanation": "Data keuangan sebagai spesifik.",
+    "explanation": "Data keuangan sebagai spesifik. Dasar: UU 27/2022 Pasal 4 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 4 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -943,10 +976,10 @@
       "izin RT"
     ],
     "answerIndex": 3,
-    "explanation": "Dasar kontrak sebagai dasar pemrosesan.",
+    "explanation": "Dasar kontrak sebagai dasar pemrosesan. Dasar: UU 27/2022 Pasal 20 ayat (2) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 20 ayat (2) huruf b"
     },
     "needsVerification": true,
     "status": "draft",
@@ -967,10 +1000,10 @@
       "sanksi administratif dan denda"
     ],
     "answerIndex": 4,
-    "explanation": "Sanksi PDP.",
+    "explanation": "Sanksi PDP. Dasar: UU 27/2022 Pasal 57.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 57"
     },
     "needsVerification": true,
     "status": "draft",
@@ -991,10 +1024,10 @@
       "sebatas teguran saja"
     ],
     "answerIndex": 2,
-    "explanation": "Denda administratif PDP (persentase pendapatan).",
+    "explanation": "Denda administratif PDP (persentase pendapatan). Dasar: UU 27/2022 Pasal 57 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 57 ayat (3)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1050,10 +1083,10 @@
       "sepenuhnya diatur UU PDP"
     ],
     "answerIndex": 1,
-    "explanation": "Pengecualian rumah tangga.",
+    "explanation": "Pengecualian rumah tangga. Dasar: UU 27/2022 Pasal 2 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 2 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1074,10 +1107,10 @@
       "menetapkan hakim"
     ],
     "answerIndex": 1,
-    "explanation": "Kewenangan lembaga PDP.",
+    "explanation": "Kewenangan lembaga PDP. Dasar: UU 27/2022 Pasal 60.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 60"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1133,10 +1166,10 @@
       "menyimpan di tempat umum"
     ],
     "answerIndex": 0,
-    "explanation": "Keamanan teknis dan organisasi.",
+    "explanation": "Keamanan teknis dan organisasi. Dasar: UU 27/2022 Pasal 35.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 35"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1157,10 +1190,10 @@
       "pelantikan"
     ],
     "answerIndex": 1,
-    "explanation": "Kebocoran data.",
+    "explanation": "Kebocoran data. Dasar: UU 27/2022 Pasal 57 dan 67.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 57 dan 67"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1181,10 +1214,10 @@
       "hanya subjek data"
     ],
     "answerIndex": 0,
-    "explanation": "Tanggung jawab pengendali/prosesor.",
+    "explanation": "Tanggung jawab pengendali/prosesor. Dasar: UU 27/2022 Pasal 51.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 51"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1288,10 +1321,10 @@
       "data barang"
     ],
     "answerIndex": 0,
-    "explanation": "Catatan kriminal spesifik.",
+    "explanation": "Catatan kriminal spesifik. Dasar: UU 27/2022 Pasal 4 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 4 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1312,10 +1345,10 @@
       "khusus"
     ],
     "answerIndex": 4,
-    "explanation": "Perlindungan khusus data anak.",
+    "explanation": "Perlindungan khusus data anak. Dasar: UU 27/2022 Pasal 25.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 25"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1336,10 +1369,10 @@
       "popularitas aplikasi"
     ],
     "answerIndex": 2,
-    "explanation": "Tujuan PDP.",
+    "explanation": "Tujuan PDP. Dasar: UU 27/2022 Pasal 1 angka 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 1 angka 2"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1384,10 +1417,10 @@
       "dipakai tanpa batas"
     ],
     "answerIndex": 1,
-    "explanation": "Pengenalan wajah dan privasi.",
+    "explanation": "Pengenalan wajah dan privasi. Dasar: UU 27/2022 Pasal 17.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 17"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1408,10 +1441,10 @@
       "kepentingan iklan semata"
     ],
     "answerIndex": 1,
-    "explanation": "Pengawasan CCTV dan privasi.",
+    "explanation": "Pengawasan CCTV dan privasi. Dasar: UU 27/2022 Pasal 17.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 17"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1432,10 +1465,10 @@
       "dibiarkan tanpa perlindungan"
     ],
     "answerIndex": 3,
-    "explanation": "Perlindungan rekaman CCTV.",
+    "explanation": "Perlindungan rekaman CCTV. Dasar: UU 27/2022 Pasal 35 dan 39.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 35 dan 39"
     },
     "needsVerification": true,
     "status": "draft",

@@ -96,7 +96,7 @@
 
 ## UU 4/2023 Pasal 14 (Pasal 10 huruf b UU Perbankan)
 
-> Bank Umum dilarang: b. melakukan usaha perasuransian, kecuali memasarkan produk asuransi dalam rangka kerja sama
+> melakukan usaha perasuransian, kecuali memasarkan produk asuransi dalam rangka kerja sama
 
 ## UU 4/2023 Pasal 14 (Pasal 14 huruf a UU Perbankan)
 
@@ -104,7 +104,7 @@
 
 ## UU 4/2023 Pasal 14 (Pasal 14 huruf b UU Perbankan)
 
-> BPR dilarang: b. melakukan kegiatan usaha dalam valuta asing, kecuali kegiatan usaha penukaran valuta asing;
+> melakukan kegiatan usaha dalam valuta asing, kecuali kegiatan usaha penukaran valuta asing;
 
 ## UU 4/2023 Pasal 14 (Pasal 29 ayat (4) UU Perbankan)
 

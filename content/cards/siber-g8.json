@@ -508,23 +508,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Penghinaan atau pencemaran nama baik melalui media elektronik diatur dalam UU ITE dan menjadi…",
+    "question": "Menurut KUHP Nasional, pencemaran nama baik, termasuk yang dilakukan lewat media elektronik, hanya dituntut jika ada…",
     "options": [
       "delik biasa tanpa aduan",
       "bukan tindak pidana",
-      "delik aduan",
+      "pengaduan dari korban tindak pidana",
       "tindak pidana ringan semata",
       "delik kebiasaan"
     ],
     "answerIndex": 2,
-    "explanation": "Delik aduan (perlu dicek).",
+    "explanation": "KUHP Nasional Pasal 440.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "KUHP Nasional Pasal 440"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 440 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 440 Tindak Pidana sebagairnana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana."
+        }
+      ]
+    }
   },
   {
     "id": "siber-g8-017",
@@ -532,23 +543,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Penyebaran informasi yang menimbulkan kebencian berbasis SARA di media elektronik diatur dalam UU ITE pada…",
+    "question": "Pernyataan permusuhan berbasis ras atau etnis yang disebarkan lewat teknologi informasi dan berakibat kekerasan kini dipidana berdasarkan…",
     "options": [
-      "Pasal 30",
-      "Pasal 1 angka 1 dalam ketentuan yang berlaku",
-      "Pasal 5",
-      "Pasal 28 ayat (2)",
-      "Pasal 15"
+      "Pasal 28 ayat (2) UU ITE",
+      "Pasal 27 ayat (1) UU ITE",
+      "Pasal 332 KUHP",
+      "Pasal 243 KUHP",
+      "Pasal 441 KUHP"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 28 ayat (2) UU 19/2016 (teks dicek di Wikisumber). Berita bohong yang menimbulkan keonaran diatur UU 1/1946, bukan Pasal 28 ayat (2).",
+    "explanation": "Pasal II UU 1/2024 membatasi Pasal 27 ayat (1), 27A dan 28 ayat (2) UU ITE sampai KUHP Nasional berlaku (2 Januari 2026). Kini: KUHP Nasional Pasal 243 ayat (1) (diubah UU 1/2026).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang PDP (perlu dicek naskah resmi)"
+      "reference": "KUHP Nasional Pasal 243 ayat (1) (diubah UU 1/2026)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 243 ayat (1) (diubah UU 1/2026) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 243 (1) Setiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum atau memperdengarkan rekaman sehingga terdengar oleh umum atau menyebarluaskan dengan sarana teknologi informasi, yang berisi pernyataan perasaan permusuhan dengan maksud agar isinya diketahui atau lebih diketahui oleh umum, terhadap satu atau beberapa golongan atau kelompok penduduk Indonesia berdasarkan ras, kebangsaan, etnis, warna kulit, jenis kelamin, atau disabilitas yang berakibat timbulnya Kekerasan terhadap orang atau Barang, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV."
+        }
+      ]
+    }
   },
   {
     "id": "siber-g8-018",

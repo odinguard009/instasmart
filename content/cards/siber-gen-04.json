@@ -265,23 +265,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "UU 1/2024 menyisipkan larangan menyerang kehormatan atau nama baik lewat sistem elektronik ke UU ITE sebagai Pasal…",
+    "question": "Sejak 2 Januari 2026, pidana pencemaran nama baik dapat ditambah 1/3 jika dilakukan dengan sarana teknologi informasi. Ketentuan ini ada di KUHP Nasional Pasal…",
     "options": [
-      "35",
-      "27A",
-      "27B",
-      "30",
-      "31"
+      "263",
+      "441",
+      "332",
+      "362",
+      "378"
     ],
     "answerIndex": 1,
-    "explanation": "Disisipkan UU 1/2024. Hubungannya dengan KUHP Nasional Pasal 433 dan 441 (UU 1/2026 mengalihkan Pasal 27 ayat (3) UU 11/2008 ke Pasal 441) belum dipastikan.",
+    "explanation": "Pasal II UU 1/2024 membatasi Pasal 27 ayat (1), 27A dan 28 ayat (2) UU ITE sampai KUHP Nasional berlaku (2 Januari 2026). Kini: KUHP Nasional Pasal 441 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 1/2024 Pasal 27A"
+      "reference": "KUHP Nasional Pasal 441 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 441 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 441 (1) Ketentuan pidana sebagaimana dimaksud dalam Pasal 433 sampai dengan Pasal 439 dapat ditambah 1/3 (satu per tiga) jika dilakukan dengan sarana teknologi informasi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-011",
@@ -347,23 +358,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Pelanggaran ketentuan kesusilaan di dunia maya dapat dijerat dengan UU ITE Pasal…",
+    "question": "Sejak 2 Januari 2026, menyebarluaskan pornografi, termasuk lewat media elektronik, dipidana menurut KUHP Nasional Pasal…",
     "options": [
-      "35",
-      "30",
-      "27 ayat (1)",
-      "34",
-      "28 ayat (1)"
+      "263",
+      "332",
+      "407",
+      "441",
+      "362"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 27 ayat (1) kesusilaan.",
+    "explanation": "Pasal II UU 1/2024 membatasi Pasal 27 ayat (1), 27A dan 28 ayat (2) UU ITE sampai KUHP Nasional berlaku (2 Januari 2026). Kini: KUHP Nasional Pasal 407 ayat (1) (diubah UU 1/2026).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "KUHP Nasional Pasal 407 ayat (1) (diubah UU 1/2026)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 407 ayat (1) (diubah UU 1/2026) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 407 (1) Setiap Orang yang memproduksi, membuat, memperbanyak, menggandakan, menyebarluaskan, menyiarkan, mengimpor, mengekspor, menawarkan, memperjualbelikan, menyewakan, atau menyediakan Pornografi, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-014",
@@ -371,23 +393,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Kebencian berbasis SARA di media elektronik diatur dalam UU ITE Pasal…",
+    "question": "Menyebarluaskan lewat teknologi informasi pernyataan permusuhan berdasarkan ras atau etnis yang berakibat kekerasan kini diatur dalam KUHP Nasional Pasal…",
     "options": [
-      "30",
-      "28 ayat (2)",
-      "31",
-      "29",
-      "27 ayat (1)"
+      "263",
+      "243",
+      "332",
+      "407",
+      "441"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 28 ayat (2) UU 19/2016 mengatur penyebaran informasi berbau SARA (teks dicek di id.wikisource.org).",
+    "explanation": "Pasal II UU 1/2024 membatasi Pasal 27 ayat (1), 27A dan 28 ayat (2) UU ITE sampai KUHP Nasional berlaku (2 Januari 2026). Kini: KUHP Nasional Pasal 243 ayat (1) (diubah UU 1/2026).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 19/2016 tentang ITE (teks dicek di id.wikisource.org)"
+      "reference": "KUHP Nasional Pasal 243 ayat (1) (diubah UU 1/2026)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 243 ayat (1) (diubah UU 1/2026) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 243 (1) Setiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum atau memperdengarkan rekaman sehingga terdengar oleh umum atau menyebarluaskan dengan sarana teknologi informasi, yang berisi pernyataan perasaan permusuhan dengan maksud agar isinya diketahui atau lebih diketahui oleh umum, terhadap satu atau beberapa golongan atau kelompok penduduk Indonesia berdasarkan ras, kebangsaan, etnis, warna kulit, jenis kelamin, atau disabilitas yang berakibat timbulnya Kekerasan terhadap orang atau Barang, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-015",

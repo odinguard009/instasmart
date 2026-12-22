@@ -660,23 +660,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Pencemaran nama baik melalui media elektronik diatur dalam UU ITE dengan ancaman…",
+    "question": "Menurut KUHP Nasional Pasal 441, pidana pencemaran nama baik yang dilakukan dengan sarana teknologi informasi…",
     "options": [
-      "kerja sosial wajib tanpa batas sesuai ketentuan",
-      "pidana mati",
-      "pengasingan",
-      "pencabutan KTP",
-      "pidana penjara dan denda sesuai pasal"
+      "menjadi pidana mati",
+      "dikurangi seluruhnya",
+      "diganti kerja sosial wajib",
+      "dihapus",
+      "dapat ditambah 1/3 (satu per tiga)"
     ],
     "answerIndex": 4,
-    "explanation": "Pencemaran nama baik (perlu dicek pasal).",
+    "explanation": "Pasal II UU 1/2024 membatasi Pasal 27 ayat (1), 27A dan 28 ayat (2) UU ITE sampai KUHP Nasional berlaku (2 Januari 2026). Kini: KUHP Nasional Pasal 441 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016; UU 27/2022 (belum dicek ke naskah resmi)"
+      "reference": "KUHP Nasional Pasal 441 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 441 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 441 (1) Ketentuan pidana sebagaimana dimaksud dalam Pasal 433 sampai dengan Pasal 439 dapat ditambah 1/3 (satu per tiga) jika dilakukan dengan sarana teknologi informasi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-027",

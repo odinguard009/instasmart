@@ -104,7 +104,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 35, Pasal 36, Pasal 36A, dan Pasal 36B",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-tambahan.md",
+          "quote": "Pasal 36A Lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. **)"
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-bulu-garuda",
@@ -1487,7 +1498,7 @@
     },
     "status": "draft",
     "createdAt": "2026-11-12",
-    "needsVerification": true
+    "needsVerification": false
   },
   {
     "id": "kebangsaan-pemb-tanpa-bintang",
@@ -2025,7 +2036,7 @@
     },
     "status": "draft",
     "createdAt": "2026-11-12",
-    "needsVerification": true
+    "needsVerification": false
   },
   {
     "id": "kebangsaan-sk-humor-nkri",

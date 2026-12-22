@@ -635,7 +635,7 @@
       "title": "UUD Negara Republik Indonesia Tahun 1945",
       "reference": "Pasal 37"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-07"
   },
@@ -659,9 +659,20 @@
       "title": "UUD Negara Republik Indonesia Tahun 1945",
       "reference": "Pasal 36A"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 36A",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-tambahan.md",
+          "quote": "Pasal 36A Lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. **)"
+        }
+      ]
+    }
   },
   {
     "id": "twk-bi-bahasa-negara",

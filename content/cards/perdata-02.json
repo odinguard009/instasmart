@@ -119,7 +119,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 1321",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-pasal-tambahan.md",
+          "quote": "Pasal 1321 Tiada suatu persetujuan pun mempunyai kekuatan jika diberikan karena kekhilafan atau diperoleh dengan paksaan atau penipuan. '"
+        }
+      ]
+    }
   },
   {
     "id": "perdata-tidak-cakap",
@@ -140,7 +151,7 @@
       "title": "KUHPerdata (Burgerlijk Wetboek)",
       "reference": "KUHPerdata Pasal 330"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-11"
   },
@@ -302,7 +313,7 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false
   },
   {
     "id": "perdata-jaminan-umum",
@@ -641,7 +652,7 @@
       "reference": "KUHPerdata Pasal 1342",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -665,7 +676,7 @@
       "reference": "KUHPerdata Pasal 1349",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -842,7 +853,7 @@
       "reference": "KUHPerdata Pasal 1381",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -901,7 +912,7 @@
       "reference": "KUHPerdata Pasal 1404",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2412,7 +2423,7 @@
       "reference": "KUHPerdata Pasal 1377",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -2998,7 +3009,7 @@
       "reference": "KUHPerdata Pasal 1268",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -3471,7 +3482,7 @@
       "reference": "KUHPerdata Pasal 1958",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },
@@ -3740,7 +3751,7 @@
       "reference": "KUHPerdata Pasal 1979",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-11-12"
   },

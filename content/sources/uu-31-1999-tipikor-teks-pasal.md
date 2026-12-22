@@ -63,3 +63,31 @@
 ## UU 31/1999 Pasal 18 ayat (1) huruf b
 
 > pembayaran uang pengganti yang jumlahnya sebayak-banyaknya sama dengan harta benda yag diperoleh dari tindak pidana korupsi;
+
+## UU 31/1999 jo. UU 20/2001 judul undang-undang
+
+> PERUBAHAN ATAS UNDANG-UNDANG NOMOR 31 TAHUN 1999 TENTANG PEMBERANTASAN TINDAK PIDANA KORUPSI DENGAN RAHMAT TUHAN YANG MAHA ESA PRE
+
+## UU 31/1999 jo. UU 20/2001 Pasal 12B ayat (1)
+
+> (1) Setiap gratifikasi kepada pegawai negeri atau penyelenggara negara dianggap pemberian suap, apabila berhubungan dengan jabatannya dan yang berlawanan dengan kewajiban atau tugasnya, dengan ketentuan sebagai berikut: yang nilainya Rp 10.000.000,00 (sepuluh juta rupiah) atau lebih, pembuktian bahwa gratifikasi tersebut bukan merupakan suap dilakukan oleh penerima gratifikasi; yang nilainya kurang dari Rp 10.000.000,00 (sepuluh juta rupiah), pembuktian bahwa gratifikasi tersebut suap dilakukan oleh penuntut umum.
+
+## UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (1)-(2)
+
+> Pasal 12 C (1) Ketentuan sebagaimana dimaksud dalam Pasal 12 B ayat (1) tidak berlaku, jika penerima melaporkan gratifikasi yang diterimanya kepada Komisi Pemberantasan Tindak Pidana Korupsi. (2) Penyampaian laporan sebagaimana dimaksud dalam ayat (1) wajib dilakukan oleh penerima gratifikasi paling lambat 30 (tiga puluh) hari kerja terhitung sejak tanggal gratifikasi tersebut diterima. (3) Komisi Pemberantasan Tindak Pidana Korupsi dalam waktu paling lamb
+
+## UU 31/1999 jo. UU 20/2001 Pasal 41 ayat (1)-(2)
+
+> Pasal 41 (1) Masyarakat dapat berperan serta membantu upaya pencegahan dan pemberantasan tindak pidana korupsi. (2) Peran serta masyarakat sebagaimana dimaksud dalam ayat (1) diwujudkan dalam bentuk : a. hak mencari, memperoleh, dan memberikan informasi adanya dugaan telah terjadi tindak pidana korupsi; b. hak untuk memperoleh pelayanan dalam mencari, memperoleh dan memberikan informasi adanya dugaan telah terjadi tindak pidana korupsi kepada penegak hukum yang menangani perkara tindak pidana korupsi; c. hak menyam
+
+## UU 31/1999 jo. UU 20/2001 Pasal 37A ayat (2)
+
+> (2) Dalam hal terdakwa tidak dapat membuktikan tentang kekayaan yang tidak seimbang dengan penghasilannya atau sumber penambahan kekayaannya, maka keterangan sebagaimana dimaksud dalam ayat (1) digunakan untuk memperkuat alat bukti yang sudah ada bahwa terdakwa telah melakukan tindak pidana korupsi. (3) Ketentuan sebagaimana dim
+
+## UU 31/1999 jo. UU 20/2001 Pasal 12
+
+> Pasal 12 Dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 4 (empat) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit Rp 200.000.000,00 (dua ratus juta rupiah) dan paling banyak Rp 1.000.000.000,00 (satu m
+
+## UU 31/1999 jo. UU 20/2001 Pasal 18 ayat (1) huruf a
+
+> a. perampasan barang bergerak yang berwujud atau yang tidak berwujud atau barang tidak bergerak yang digunakan untuk atau yang diperoleh dari tindak pidana korupsi, termasuk perusahaan milik terpidana di mana tindak pidana korupsi

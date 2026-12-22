@@ -68,3 +68,15 @@
 ## Pasal 79
 
 "(1)  Dalam hal terdakwa telah dipanggil secara sah dan patut tidak hadir di sidang pengadilan tanpa alasan yang sah, perkara dapat diperiksa dan diputus tanpa hadirnya terdakwa. (2)  Dalam hal terdakwa hadir pada sidang berikutnya sebelum putusan dijatuhkan, terdakwa wajib diperiksa dan segala keterangan saksi dan surat yang dibacakan dalam sidang sebelumnya dianggap sebagai diucapkan dalam sidang yang sekarang. (3)  Putusan yang dijatuhkan tanpa kehadiran terdakwa diumumkan oleh penuntut umum pada papan pengumuman pengadilan, kantor pemerintah daerah, atau diberitahukan kepada kuasanya. (4)  Dalam hal terdakwa meninggal dunia sebelum putusan dijatuhkan dan terdapat bukti yang cukup kuat bahwa yang bersangkutan telah melakukan tindak pidana Pencucian Uang, hakim atas tuntutan penuntut umum memutuskan perampasan Harta Kekayaan yang telah disita. (5)  Penetapan perampasan sebagaimana dimaksud pada ayat (4) tidak dapat dimohonkan upaya hukum. (6)  Setiap Orang yang berkepentingan dapat mengajukan keberatan kepada pengadilan yang telah menjatuhkan penetapan sebagaimana dimaksud pada ayat (5) dalam waktu 30 (tiga puluh) hari sejak tanggal pengumuman sebagaimana dimaksud pada ayat (3)."
+
+## UU 8/2010 Pasal 23 ayat (1)
+
+> Pasal 23 (1) Penyedia jasa keuangan sebagaimana dimaksud dalam Pasal 17 ayat (1) huruf a wajib menyampaikan laporan kepada PPATK yang meliputi: a. Transaksi Keuangan Mencurigakan; b. Transaksi Keuangan Tunai dalam jumlah
+
+## UU 8/2010 Pasal 17 ayat (1)
+
+> Pasal 17 (1) Pihak Pelapor meliputi: a. penyedia jasa keuangan: 1. bank; 2. perusahaan pembiayaan; 3. perusahaan asurans
+
+## UU 8/2010 Pasal 69
+
+> Pasal 69 Untuk dapat dilakukan penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan terhadap tindak pidana Pencucian Uang tidak wajib dibuktikan terlebih dahulu tindak pidana asalnya. Pasal 70 (1) Penyidik, penun

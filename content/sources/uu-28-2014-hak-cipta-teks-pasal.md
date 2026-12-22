@@ -165,3 +165,7 @@
 ## UU 28/2014 Pasal 96
 
 > Pencipta, pemegang Hak Cipta dan/atau pemegang Hak Terkait atau ahli warisnya yang mengalami kerugian hak ekonomi berhak memperoleh Ganti Rugi. Ganti Rugi sebagaimana dimaksud pada ayat (1) diberikan dan dicantumkan sekaligus dalam amar putusan pengadilan tentang perkara tindak pidana Hak Cipta dan/atau Hak Terkait. Pembayaran Ganti Rugi kepada Pencipta, Pemegang Hak Cipta dan/atau pemilik Hak Terkait dibayarkan paling lama 6 (enam) bulan setelah putusan pengadilan yang berkekuatan hukum tetap.
+
+## UU 28/2014 Pasal 59 ayat (1)
+
+> Pelindungan Hak Cipta atas Ciptaan: karya fotografi; Potret; karya sinematografi; permainan video; Program Komputer; perwajahan karya tulis; terjemahan, tafsir, saduran, bunga rampai, basis data, adaptasi, aransemen, modifikasi dan karya lain dari hasil transformasi; terjemahan, adaptasi, aransemen, transformasi atau modifikasi ekspresi budaya tradisional; kompilasi Ciptaan atau data, baik dalam format yang dapat dibaca dengan Program Komputer atau media lainnya; dan kompilasi ekspresi budaya tradisional selama kompilasi tersebut merupakan karya yang asli, berlaku selama 50 (lima puluh) tahun sejak pertama kali dilakukan Pengumuman. Pelindungan Hak Cipta atas Ciptaan berupa karya seni terapan berlaku selama 25 (dua puluh lima) tahun sejak pertama kal

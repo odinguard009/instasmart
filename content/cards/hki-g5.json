@@ -5,22 +5,33 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Masa perlindungan program komputer sebagai karya tulis adalah…",
+    "question": "Masa perlindungan hak cipta atas program komputer adalah…",
     "options": [
       "seumur hidup pencipta saja tanpa tambahan",
       "dua puluh tahun sejak diumumkan",
       "seumur hidup pencipta ditambah 70 tahun",
       "sepuluh tahun sejak diumumkan",
-      "seumur hidup pencipta ditambah 50 tahun"
+      "lima puluh tahun sejak pertama kali diumumkan"
     ],
-    "answerIndex": 2,
-    "explanation": "Program komputer termasuk karya tulis; masa perlindungan mengikuti Pasal 58 UU 28/2014.",
+    "answerIndex": 4,
+    "explanation": "Program komputer dilindungi 50 (lima puluh) tahun sejak pertama kali dilakukan pengumuman (Pasal 59 ayat (1)), bukan seumur hidup pencipta ditambah 70 tahun seperti karya tulis pada Pasal 58. Dasar: UU 28/2014 Pasal 59 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta)",
-      "reference": "UU 28/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 59 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 59 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Pelindungan Hak Cipta atas Ciptaan: karya fotografi; Potret; karya sinematografi; permainan video; Program Komputer; perwajahan karya tulis; terjemahan, tafsir, saduran, bunga rampai, basis data, adaptasi, aransemen, modifikasi dan karya lain dari hasil transformasi; terjemahan, adaptasi, aransemen, transformasi atau modifikasi ekspresi budaya tradisional; kompilasi Ciptaan atau data, baik dalam format yang dapat dibaca dengan Program Komputer atau media lainnya; dan kompilasi ekspresi budaya tradisional selama kompilasi tersebut merupakan karya yang asli, berlaku selama 50 (lima puluh) tahun sejak pertama kali dilakukan Pengumuman. Pelindungan Hak Cipta atas Ciptaan berupa karya seni terapan berlaku selama 25 (dua puluh lima) tahun sejak pertama kal"
+        }
+      ]
+    }
   }
 ]

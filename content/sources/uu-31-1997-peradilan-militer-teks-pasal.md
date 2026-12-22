@@ -25,3 +25,39 @@
 ## UU 31/1997 Pasal 1 angka 24
 
 > 24. Penghentian penuntutan adalah tindakan Perwira Penyerah Perkara untuk tidak menyerahkan perkara pidana ke Pengadilan dalam lingkungan peradilan militer atau Pengadilan dalam lingkungan peradilan umum yang berwenang karena tidak terdapat cukup bukti atau perbuatannya ternyata bukan merupakan tindak pidana dalam hal dan menurut cara yang diatur dalam Undang-undang ini.
+
+## UU 31/1997 Pasal 139 ayat (1)
+
+> (1) Berdasarkan penetapan hari sidang sebagaimana dimaksud dalam Pasal 136 ayat (2), Oditur mengeluarkan surat kepada Terdakwa dan Saksi yang memuat hari, tanggal, panggilan waktu, tempat sidang, dan untuk perkara apa mereka dipanggil.
+
+## UU 31/1997 Pasal 152 ayat (2)
+
+> (2) Dalam hal Saksi tidak hadir, meskipun sudah dipanggil dengan sah dan Hakim Ketua mempunyai cukup alasan untuk menduga bahwa Saksi itu tidak akan mau hadir, Hakim Ketua dapat memerintahkan supaya Saksi tersebut dihadapkan ke persidangan.
+
+## UU 31/1997 Pasal 182 ayat (2)
+
+> (2) Terhadap tuntutan sebagaimana dimaksud pada ayat (1), Terdakwa dan/atau Penasihat Hukum mengajukan pembelaannya
+
+## UU 31/1997 Pasal 105
+
+> sebelum dimulainya pemeriksaan oleh Penyidik, Penyidik wajib memberitahukan kepada Tersangka tentang haknya untuk mendapatkan bantuan Hukum atau bahwa ia dalam perkaranya itu wajib didampingi oleh Penasihat Hukum.
+
+## UU 31/1997 Pasal 108 ayat (1)
+
+> (1) Keterangan Tersangka dan/atau Saksi kepada Penyidik diberikan tanpa tekanan dari siapapun dan/atau dalam bentuk apapun.
+
+## UU 31/1997 Pasal 38 ayat (1)
+
+> (1) Panitera bertugas menyelenggarakan administrasi perkara dan membantu Hakim dengan mengikuti serta mencatat jalannya sidang.
+
+## UU 31/1997 Pasal 21
+
+> Hakim sebagaimana dimaksud dalam Pasal 18, Pasal 19, dan Pasal 20 diangkat dan diberhentikan oleh Presiden selaku Kepala Negara atas usul Panglima berdasarkan persetujuan Ketua Mahkamah Agung.
+
+## UU 31/1997 Pasal 80 ayat (2)
+
+> (2) Tembusan surat perintah pelaksanaan penahanan atau perpanjangan penahanan sebaga imana dimaksud pada ayat (1) diberikan kepada keluarganya.
+
+## UU 31/1997 Pasal 14 ayat (3)-(4)
+
+> (3) Apabila perlu, Pengadilan Militer dan Pengadilan Militer Tinggi dapat bersidang di luar tempat kedudukannya. (4) Apabila perlu, Pengadilan Militer dan Pengadilan Militer Tinggi dapat bersidang di luar daerah hukumnya atas izin Kepala Pengadilan Militer Utama.

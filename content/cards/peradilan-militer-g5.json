@@ -311,10 +311,10 @@
       "hakim"
     ],
     "answerIndex": 0,
-    "explanation": "Panitera.",
+    "explanation": "Panitera. Dasar: UU 31/1997 Pasal 38 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 38 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -950,19 +950,30 @@
     "options": [
       "keputusan sopir",
       "keputusan RT",
-      "keputusan Panglima TNI sesuai peraturan",
+      "keputusan Presiden atas usul Panglima dengan persetujuan Ketua MA",
       "keputusan kepala desa dan lainnya",
       "keputusan pedagang"
     ],
     "answerIndex": 2,
-    "explanation": "Pengangkatan hakim militer (perlu dicek).",
+    "explanation": "Hakim militer diangkat dan diberhentikan Presiden selaku Kepala Negara atas usul Panglima berdasarkan persetujuan Ketua MA. Dasar: UU 31/1997 Pasal 21.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 21"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer-teks-pasal.md",
+          "quote": "Hakim sebagaimana dimaksud dalam Pasal 18, Pasal 19, dan Pasal 20 diangkat dan diberhentikan oleh Presiden selaku Kepala Negara atas usul Panglima berdasarkan persetujuan Ketua Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-038",
@@ -1254,10 +1265,10 @@
       "hak prajurit yang dijamin dalam hukum acara"
     ],
     "answerIndex": 4,
-    "explanation": "Hak prajurit (perlu dicek).",
+    "explanation": "Hak prajurit (perlu dicek). Dasar: UU 31/1997 Pasal 80 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 80 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1302,10 +1313,10 @@
       "keinginan pedagang"
     ],
     "answerIndex": 2,
-    "explanation": "Sidang di luar gedung (perlu dicek).",
+    "explanation": "Sidang di luar gedung (perlu dicek). Dasar: UU 31/1997 Pasal 14 ayat (3)-(4).",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU 31/1997 Pasal 14 ayat (3)-(4)"
     },
     "needsVerification": true,
     "status": "draft",

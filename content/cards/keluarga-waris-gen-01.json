@@ -1840,7 +1840,7 @@
     "topicId": "keluarga-waris",
     "subTopicId": "waris-islam",
     "account": "nikah.waris.notes",
-    "question": "Pemberian hak waris kepada anak tiri dalam KHI diatur melalui…",
+    "question": "Menurut KHI, anak angkat yang tidak menerima wasiat mendapat bagian dari warisan orang tua angkatnya melalui…",
     "options": [
       "wasiat wajibah",
       "wasiat biasa",
@@ -1848,14 +1848,25 @@
       "sewa"
     ],
     "answerIndex": 0,
-    "explanation": "Wasiat wajibah untuk anak tiri tertentu.",
+    "explanation": "KHI Pasal 209 ayat (2): paling banyak 1/3 harta warisan orang tua angkat.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "reference": "KHI Pasal 209 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI Pasal 209 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 209 (1) Harta peninggalan anak angkat dibagi berdasarkan Pasal 176 sampai dengan Pasal 193 tersebut di atas, sedangkan terhadap orang tua angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta wasiat anak angkatnya. (2) Terhadap anak angkat yang tidak menerima wasiat diberi wasiat wajibah sebanyak-banyaknya 1/3 dari harta warisan orang tua angkatnya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-066",

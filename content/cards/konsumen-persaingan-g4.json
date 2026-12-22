@@ -645,23 +645,34 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Pelaku usaha dilarang menawarkan barang dengan cara yang…",
+    "question": "Menurut Pasal 15 UU 8/1999, pelaku usaha dilarang menawarkan barang dan/atau jasa dengan cara…",
     "options": [
       "jelas dan terbuka",
-      "menimbulkan kebingungan konsumen",
+      "pemaksaan atau cara lain yang menimbulkan gangguan fisik maupun psikis",
       "transparan dan jujur atau sejenisnya",
       "sesuai aturan",
       "sesuai standar"
     ],
     "answerIndex": 1,
-    "explanation": "Larangan promosi menyesatkan.",
+    "explanation": "UU 8/1999 Pasal 15.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 15"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 15 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pasal 15 Pelaku usaha dalam menawarkan barang dan/atau jasa dilarang melakukan dengan cara pemaksaan atau cara lain yang dapat menimbulkan gangguan baik fisik maupun psikis terhadap konsumen."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-025",

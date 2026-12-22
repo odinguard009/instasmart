@@ -243,23 +243,34 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Pelanggaran hak cipta secara daring dapat dilaporkan kepada…",
+    "question": "Menurut Pasal 55 UU 28/2014, pelanggaran hak cipta lewat sistem elektronik untuk penggunaan komersial dapat dilaporkan kepada…",
     "options": [
       "KPK saja",
       "Bawaslu",
       "Komisi Yudisial sesuai ketentuan",
       "Ombudsman saja",
-      "penyidik pegawai negeri sipil"
+      "Menteri"
     ],
     "answerIndex": 4,
-    "explanation": "Pelaporan daring.",
+    "explanation": "Menteri memverifikasi laporan tersebut (Pasal 55).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 28/2014 Pasal 55"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 28/2014 Pasal 55 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Setiap Orang yang mengetahui pelanggaran Hak Cipta dan/atau Hak Terkait melalui sistem elektronik untuk Penggunaan Secara Komersial dapat melaporkan kepada Menteri."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-011",

@@ -205,3 +205,7 @@
 ## UU 8/1999 Pasal 25 ayat (1)
 
 > Pelaku usaha yang memproduksi barang yang pemanfaatannya berkelanjutan dalam batas waktu sekurang-kurangnya 1 (satu) tahun wajib menyediakan suku cadang dan/atau fasilitas purna jual dan wajib memenuhi jaminan atau garansi sesuai dengan yang diperjanjikan.
+
+## UU 8/1999 Pasal 15
+
+> Pasal 15 Pelaku usaha dalam menawarkan barang dan/atau jasa dilarang melakukan dengan cara pemaksaan atau cara lain yang dapat menimbulkan gangguan baik fisik maupun psikis terhadap konsumen.

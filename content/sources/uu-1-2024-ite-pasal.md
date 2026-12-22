@@ -54,3 +54,7 @@
 ## UU 11/2008 jo. UU 1/2024 Pasal 40A ayat (1)
 
 > Pasal 4OA (U Pemerintah bertanggung jawab dalam mendorong terciptanya ekosistem digital yang adil, akuntabel, aman, dan inovatif.
+
+## UU 1/2024 Pasal 27A
+
+> Pasal 27A Setiap Orang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum dalam bentuk Informasi Elektronik dan/atau Dokumen Elektronik yang dilakukan melalui Sistem Elektronik.

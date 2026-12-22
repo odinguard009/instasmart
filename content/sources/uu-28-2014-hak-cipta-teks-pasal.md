@@ -229,3 +229,7 @@
 ## UU 28/2014 Pasal 9 ayat (3)
 
 > Setiap Orang yang tanpa izin Pencipta atau Pemegang Hak Cipta dilarang melakukan Penggandaan dan/atau Penggunaan Secara Komersial Ciptaan.
+
+## UU 28/2014 Pasal 55
+
+> Setiap Orang yang mengetahui pelanggaran Hak Cipta dan/atau Hak Terkait melalui sistem elektronik untuk Penggunaan Secara Komersial dapat melaporkan kepada Menteri.

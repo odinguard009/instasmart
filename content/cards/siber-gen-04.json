@@ -265,23 +265,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Perbuatan menyebarkan informasi yang memuat penghinaan dan dilakukan lewat media sosial diatur dalam UU ITE pada Pasal…",
+    "question": "Penghinaan lewat media sosial (menyerang kehormatan atau nama baik) kini diatur dalam UU ITE pada Pasal…",
     "options": [
       "35",
-      "27 ayat (3)",
-      "27 ayat (1)",
+      "27A",
+      "27B",
       "30",
       "31"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 27 ayat (3) jo. Pasal 45.",
+    "explanation": "UU 1/2024 menyisipkan Pasal 27A menggantikan Pasal 27 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2024 Pasal 27A"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2024 Pasal 27A (teks jdih.komdigi.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-pasal.md",
+          "quote": "Pasal 27A Setiap Orang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum dalam bentuk Informasi Elektronik dan/atau Dokumen Elektronik yang dilakukan melalui Sistem Elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-011",
@@ -1321,7 +1332,7 @@
     "topicId": "siber",
     "subTopicId": "pdp",
     "account": "data.pribadi",
-    "question": "Data pribadi tentang pandangan politik termasuk…",
+    "question": "Menurut UU 27/2022, data pribadi berupa catatan kejahatan termasuk…",
     "options": [
       "data publik",
       "data pajak",
@@ -1330,14 +1341,25 @@
       "data umum"
     ],
     "answerIndex": 2,
-    "explanation": "Pandangan politik spesifik.",
+    "explanation": "UU 27/2022 Pasal 4 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "reference": "UU 27/2022 Pasal 4 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 4 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-teks-pasal.md",
+          "quote": "Data Pribadi yang bersifat spesifik sebagaimana dimaksud pada ayat (1) huruf a meliputi: data dan informasi kesehatan; data biometrik; data genetika; catatan kejahatan; data anak; data keuangan pribadi; dan/atau data lainnya sesuai dengan ketentuan peraturan perundang-undangan. Data Pribadi yang bersifat umum sebagaimana dimaksud pada ayat (1) huruf b meliputi: nama lengkap; jenis kelamin; agama; status perkawinan;"
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-050",

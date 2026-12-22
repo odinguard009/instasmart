@@ -813,23 +813,34 @@
     "topicId": "han-ptun",
     "subTopicId": "ktun-gugatan",
     "account": "ktun.final",
-    "question": "Pejabat TUN yang mengabaikan kewajiban hukumnya dapat digugat dengan dasar…",
+    "question": "Pejabat tidak menetapkan keputusan atas permohonan warga sampai batas waktu lewat. Menurut UU 30/2014 (diubah UU 6/2023), akibatnya…",
     "options": [
       "PMH perdata",
       "wanprestasi",
       "pidana",
-      "fiktif negatif",
-      "fiktif positif saja"
+      "permohonan dianggap dikabulkan secara hukum (fiktif positif)",
+      "permohonan dianggap ditolak (fiktif negatif)"
     ],
     "answerIndex": 3,
-    "explanation": "Fiktif negatif (perlu dicek).",
+    "explanation": "UU 30/2014 Pasal 53 ayat (4) sebagaimana diubah UU 6/2023. Fiktif negatif (Pasal 3 UU 5/1986) sudah tidak dipakai untuk hal ini.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN dan AUPB)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "(4) Apabila dalam batas waktu sebagaimana dimaksud pada ayat (2), Badan dan/ atau Pejabat Pemerintahan tidak menetapkan dan/ atau melakukan Keputusan dan/atau Tindakan, permohonan dianggap dikabulkan secara hukum."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g3-032",
@@ -861,23 +872,34 @@
     "topicId": "han-ptun",
     "subTopicId": "ktun-gugatan",
     "account": "ktun.final",
-    "question": "Batas waktu jawaban pejabat terhadap permohonan dalam fiktif negatif umumnya adalah…",
+    "question": "Bila peraturan tidak menentukan batas waktu, pejabat wajib menetapkan keputusan atas permohonan paling lama…",
     "options": [
       "satu tahun",
       "tiga hari saja dan lainnya",
-      "sepuluh hari kerja atau sesuai UU sektoral",
+      "5 hari kerja setelah permohonan diterima secara lengkap",
       "seumur hidup",
       "tanpa batas"
     ],
     "answerIndex": 2,
-    "explanation": "Batas waktu fiktif negatif (perlu dicek).",
+    "explanation": "UU 30/2014 Pasal 53 ayat (2) sebagaimana diubah UU 6/2023.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN dan AUPB)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Jika ketentuan peraturan perundang-undangan tidak menentukan batas waktu kewajiban sebagaimana dimaksud pada ayat (1), Sadan dan/ atau Pejabat Pemerintahan wajib menetapkan dan/ atau melakukan Keputusan dan/atau Tindakan dalam waktu paling lama 5 (lima) hari kerja setelah permohonan diterima secara lengkap"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g3-034",

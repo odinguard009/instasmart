@@ -40,7 +40,7 @@
     "topicId": "pidana-khusus",
     "subTopicId": "korupsi",
     "account": "anti.rasuah",
-    "question": "Pasal 2 ayat (1) UU Tipikor mengatur tentang…",
+    "question": "Pasal 603 KUHP Nasional (UU 1/2023), pengganti ketentuan lama UU Tipikor, mengatur tentang…",
     "options": [
       "perbuatan melawan hukum yang memperkaya diri atau orang lain dan merugikan keuangan negara",
       "gratifikasi semata",
@@ -49,14 +49,25 @@
       "penyuapan hakim semata"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 2 UU 31/1999 jo. 20/2001 (perlu dicek).",
+    "explanation": "Pasal 2 ayat (1) dan Pasal 3 UU 31/1999 dicabut KUHP Nasional dan diganti Pasal 603 dan 604.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1999 jo. UU 20/2001 tipikor; UU 8/2010 TPPU; UU 35/2009 narkotika; UU 30/2002 KPK)",
-      "reference": "UU 31/1999 jo. UU 20/2001 tentang Tipikor; UU 8/2010 tentang TPPU; UU 35/2009 tentang Narkotika; UU 30/2002 tentang KPK (perlu dicek naskah resmi)"
+      "reference": "KUHP Nasional Pasal 603"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 603 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 6O3 Setiap Orang yang secara melawan hukum melakukan perbuatan memperkaya diri sendiri, orang lain, atau Korporasi yang menrgikan keuangan negara atau perekonomian negara, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-g5-003",
@@ -64,7 +75,7 @@
     "topicId": "pidana-khusus",
     "subTopicId": "korupsi",
     "account": "anti.rasuah",
-    "question": "Pasal 3 UU Tipikor mengatur tentang…",
+    "question": "Pasal 604 KUHP Nasional (UU 1/2023), pengganti ketentuan lama UU Tipikor, mengatur tentang…",
     "options": [
       "pembakaran hutan",
       "perbuatan orang biasa tanpa jabatan dalam ketentuan yang berlaku",
@@ -73,14 +84,25 @@
       "penipuan online"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 3 (perlu dicek).",
+    "explanation": "Pasal 2 ayat (1) dan Pasal 3 UU 31/1999 dicabut KUHP Nasional dan diganti Pasal 603 dan 604.",
     "source": {
       "title": "Latihan buatan sendiri (UU 31/1999 jo. UU 20/2001 tipikor; UU 8/2010 TPPU; UU 35/2009 narkotika; UU 30/2002 KPK)",
-      "reference": "UU 31/1999 jo. UU 20/2001 tentang Tipikor; UU 8/2010 tentang TPPU; UU 35/2009 tentang Narkotika; UU 30/2002 tentang KPK (perlu dicek naskah resmi)"
+      "reference": "KUHP Nasional Pasal 604"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 604 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 604 Setiap Orang yang dengan tujuan menguntungkan diri sendiri, orang lain, atau Korporasi menyalahgunakan kewenangan, kesempatan, atau sarana yang ada padanya karena jabatan atau kedudukan yang merugikan keuangan negara atau perekonomian negara, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-g5-004",

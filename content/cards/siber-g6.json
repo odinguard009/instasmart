@@ -887,23 +887,34 @@
     "topicId": "siber",
     "subTopicId": "pdp",
     "account": "data.pribadi",
-    "question": "Kewajiban pengendali data untuk menghapus data pribadi berakhir jika…",
+    "question": "Menurut Pasal 42 UU 27/2022, pengendali data wajib mengakhiri pemrosesan data pribadi antara lain jika…",
     "options": [
       "data belum dipakai",
       "data punya nilai jual menurut ketentuan lain",
       "data disukai pengguna",
-      "tujuan pemrosesan sudah tercapai dan tidak ada dasar hukum lagi",
+      "tujuan pemrosesan data pribadi telah tercapai",
       "data sudah tua"
     ],
     "answerIndex": 3,
-    "explanation": "Penghapusan data.",
+    "explanation": "UU 27/2022 Pasal 42 ayat (1) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 27/2022 Pasal 42 dan 43"
+      "reference": "UU 27/2022 Pasal 42 ayat (1) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 42 ayat (1) huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp.md",
+          "quote": "b. tujuan pemrosesan Data Pribadi telah tercapai; atau"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-036",
@@ -935,23 +946,34 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Akses ilegal ke sistem elektronik orang lain dilarang berdasarkan UU ITE karena…",
+    "question": "Mengakses sistem elektronik milik orang lain tanpa hak kini dipidana berdasarkan…",
     "options": [
-      "sistemnya baru",
-      "melanggar hak dan keamanan sistem",
-      "sistemnya kecil",
-      "sistemnya mahal",
-      "sistemnya lambat dan lainnya"
+      "Pasal 30 UU ITE",
+      "Pasal 332 KUHP",
+      "Pasal 27A UU ITE",
+      "Pasal 28 UU ITE",
+      "Pasal 35 UU ITE"
     ],
     "answerIndex": 1,
-    "explanation": "Catatan: Pasal 30 UU ITE sudah dicabut; akses ilegal kini diatur KUHP (Pasal 332). Akses ilegal.",
+    "explanation": "Pasal 30 dan 46 UU ITE sudah diganti Pasal 332 KUHP Nasional (UU 1/2023 sebagaimana diubah UU 1/2026).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 (teks Wikisumber; Pasal 27 sudah diubah UU 19/2016 dan UU 1/2024)"
+      "reference": "KUHP Nasional Pasal 332 (diubah UU 1/2026)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHP Nasional Pasal 332 (diubah UU 1/2026) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 332 (1) Setiap Orang yang tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik milik orang lain dengan cara apa pun, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V."
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-038",

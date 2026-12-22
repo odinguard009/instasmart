@@ -1147,23 +1147,34 @@
     "topicId": "han-ptun",
     "subTopicId": "ktun-gugatan",
     "account": "ktun.final",
-    "question": "Pejabat yang mengabaikan permohonan warga tanpa alasan dapat digugat dengan…",
+    "question": "Permohonan warga diabaikan pejabat sampai lewat batas waktu. Menurut UU 30/2014 (diubah UU 6/2023), permohonan itu…",
     "options": [
       "PMH perdata",
       "wanprestasi",
-      "fiktif positif saja",
+      "permohonan gugur dengan sendirinya",
       "gugatan pidana",
-      "fiktif negatif"
+      "permohonan dianggap dikabulkan secara hukum (fiktif positif)"
     ],
     "answerIndex": 4,
-    "explanation": "Fiktif negatif (perlu dicek).",
+    "explanation": "UU 30/2014 Pasal 53 ayat (4) sebagaimana diubah UU 6/2023. Fiktif negatif (Pasal 3 UU 5/1986) sudah tidak dipakai untuk hal ini.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/1986 jo. UU 9/2004 jo. UU 51/2009 tentang PTUN; AUPB; UU 30/2014 tentang Administrasi Pemerintahan)",
-      "reference": "UU 5/1986 jo. UU 9/2004 jo. UU 51/2009; UU 30/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "(4) Apabila dalam batas waktu sebagaimana dimaksud pada ayat (2), Badan dan/ atau Pejabat Pemerintahan tidak menetapkan dan/ atau melakukan Keputusan dan/atau Tindakan, permohonan dianggap dikabulkan secara hukum."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-g4-045",

@@ -191,3 +191,7 @@
 ## UU 30/2014 jo. UU 6/2023 Pasal 1 angka 23
 
 > 23. Delegasi adalah pelimpahan Kewenangan dari Sadan dan/ atau Pejabat Pemerintahan yang lebih tinggi kepada Badan dan/atau Pejabat Pemerintahan yang lebih rendah dengan tanggung jawab dan tanggung gugat beralih sepenuhnya kepada penerima delegasi.
+
+## UU 30/2014 jo. UU 6/2023 Pasal 53 ayat (2)
+
+> Jika ketentuan peraturan perundang-undangan tidak menentukan batas waktu kewajiban sebagaimana dimaksud pada ayat (1), Sadan dan/ atau Pejabat Pemerintahan wajib menetapkan dan/ atau melakukan Keputusan dan/atau Tindakan dalam waktu paling lama 5 (lima) hari kerja setelah permohonan diterima secara lengkap

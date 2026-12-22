@@ -488,23 +488,34 @@
     "topicId": "keluarga-waris",
     "subTopicId": "waris-islam",
     "account": "nikah.waris.notes",
-    "question": "Ahli waris yang tidak berhak menerima warisan dalam hukum Islam disebut…",
+    "question": "Menurut KHI Pasal 173, orang yang dihukum karena membunuh atau mencoba membunuh pewaris…",
     "options": [
       "pailit",
-      "mahjub atau terhalang",
+      "terhalang menjadi ahli waris",
       "bankrut dalam ketentuan yang berlaku",
       "muflis",
       "wakaf"
     ],
     "answerIndex": 1,
-    "explanation": "Hijab (perlu dicek).",
+    "explanation": "KHI Pasal 173.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
-      "reference": "UU 1/1974; KHI; KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KHI Pasal 173"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KHI Pasal 173 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "Pasal 173 Seorang terhalang menjadi ahli waris apabila dengan putusan hakim yang telah mempunyai kekuatan hukum yang tetap, dihukum karena: a. dipersalahkan telah membunuh atau mencoba membunuh atau menganiaya berat para pewaris; b. dipersalahkan secara memfitnah telah mengajukan pengaduan bahwa pewaris telah melakukan suatu kejahatan yang diancam dengan hukuman 5 tahun penjara atau hukuman yang lebih berat."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-018",

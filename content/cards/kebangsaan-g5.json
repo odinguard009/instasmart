@@ -1806,14 +1806,25 @@
       "1 Juni 1945"
     ],
     "answerIndex": 0,
-    "explanation": "Bendera saat Proklamasi. Dasar: UU 24/2009 Pasal 5 ayat (1).",
+    "explanation": "Bendera saat Proklamasi. Dasar: UU 24/2009 Pasal 5.",
     "source": {
       "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009 (Bendera, Bahasa, Lambang), UU 17/2014 (MPR, DPR, DPD, DPRD))",
-      "reference": "UU 24/2009 Pasal 5 ayat (1)"
+      "reference": "UU 24/2009 Pasal 5"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 24/2009 Pasal 5 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2009-simbol-negara-teks-pasal.md",
+          "quote": "1. Bendera Negara yang dikibarkan pada Proklamasi Kemerdekaan Bangsa Indonesia tanggal 17 Agustus 1945 di Jalan Pegangsaan Timur Nomor 56 Jakarta disebut Bendera Pusaka Sang Saka Merah Putih. 2. Bendera Pusaka Sang Saka Merah Putih disimpan dan dipelihara di Monumen Nasional Jakarta. #### Bagian Kedua Penggunaan Bendera Negara"
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g5-073",

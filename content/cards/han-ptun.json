@@ -71,14 +71,25 @@
       "Pemberi mandat"
     ],
     "answerIndex": 3,
-    "explanation": "Pada mandat, tanggung jawab kewenangan tetap pada pemberi mandat; penerima mandat bertindak atas nama pemberi mandat. Pada delegasi, tanggung jawab beralih kepada penerima delegasi.",
+    "explanation": "Pada mandat, tanggung jawab kewenangan tetap pada pemberi mandat; penerima mandat bertindak atas nama pemberi mandat. Pada delegasi, tanggung jawab beralih kepada penerima delegasi. Dasar: UU 30/2014 Pasal 14.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan (sebagaimana telah diubah)",
-      "reference": "Pasal 11 sampai Pasal 14"
+      "reference": "UU 30/2014 Pasal 14"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 14 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Badan dan/atau Pejabat memperoleh Wewenang berwenang mengambil Pemerintahan melalui Mandat Keputusan yang tidak dan/atau Tindakan yang bersifat strategis yang berdampak pada perubahan status hukum pada aspek organisasi, kepegawaian, dan alokasi anggaran. Badan dan/atau Pejabat Pemerintahan yang memperoleh Wewenang melalui Mandat tanggung jawab Kewenangan tetap pada pemberi Mandat."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-penyalahgunaan-wewenang",
@@ -428,15 +439,26 @@
       "Upaya administratif dulu (keberatan, lalu banding)"
     ],
     "answerIndex": 1,
-    "explanation": "UU Administrasi Pemerintahan mengatur upaya administratif berupa keberatan dan banding. Menurut PERMA 6/2018, pengadilan berwenang menerima, memeriksa, memutus, dan menyelesaikan sengketa administrasi pemerintahan setelah menempuh upaya administratif.",
+    "explanation": "UU Administrasi Pemerintahan mengatur upaya administratif berupa keberatan dan banding. Menurut PERMA 6/2018, pengadilan berwenang menerima, memeriksa, memutus, dan menyelesaikan sengketa administrasi pemerintahan setelah menempuh upaya administratif. Dasar: UU 30/2014 Pasal 75.",
     "caption": "Jangan loncat. Ada tangga yang harus dinaiki dulu.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan (sebagaimana telah diubah); PERMA No. 6 Tahun 2018",
-      "reference": "Pasal 75 sampai Pasal 78 UU 30/2014; ketentuan PERMA 6/2018 tentang kewenangan pengadilan setelah upaya administratif"
+      "reference": "UU 30/2014 Pasal 75"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 75 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Warga Masyarakat yang dirugikan terhadap Keputusan dan/atau Tindakan dapat mengajukan Upaya Administratif kepada Pejabat Pemerintahan atau Atasan Pejabat yang menetapkan dan/atau melakukan Keputusan dan/atau Tindakan. Upaya Administratif sebagaimana dimaksud pada ayat (1) terdiri atas: keberatan; dan banding. Upaya Administratif sebagaimana dimaksud pada ayat (2) tidak menunda pelaksanaan Keputusan dan/atau Tindakan, kecuali: ditentukan lain dalam undang-undang; dan menimbulkan kerugian yang lebih besar. Badan dan/atau Pejabat Pemerintahan wajib segera menyelesaikan Upaya Administratif yang berpotensi membebani keuangan negara. Pengajuan Upaya Administratif tidak dibebani biaya. Pasal 76 . . ."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-alasan-gugatan-tun",

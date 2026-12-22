@@ -81,3 +81,19 @@
 ## UU 24/2009 Pasal 36 ayat (2)
 
 > Nama geografi sebagaimana dimaksud pada ayat (1) hanya memiliki 1 (satu) nama resmi.
+
+## UU 24/2009 Pasal 5
+
+> 1. Bendera Negara yang dikibarkan pada Proklamasi Kemerdekaan Bangsa Indonesia tanggal 17 Agustus 1945 di Jalan Pegangsaan Timur Nomor 56 Jakarta disebut Bendera Pusaka Sang Saka Merah Putih. 2. Bendera Pusaka Sang Saka Merah Putih disimpan dan dipelihara di Monumen Nasional Jakarta. #### Bagian Kedua Penggunaan Bendera Negara
+
+## UU 24/2009 Pasal 12
+
+> Apabila Presiden atau Wakil Presiden sebagaimana dimaksud pada ayat (4) meninggal dunia, pengibaran Bendera Negara setengah tiang dilakukan selama tiga hari berturut-turut di seluruh wilayah Negara Kesatuan Republik Indonesia dan semua kantor perwakilan Republik Indonesia di luar negeri. 6. Apabila pimpinan lembaga negara dan menteri atau pejabat setingkat menteri sebagaimana dimaksud pada ayat (4) meninggal dunia, pengibaran Bendera Negara setengah tiang dilakukan selama dua hari berturut-turut terbatas pada gedung atau kantor pejabat negara yang bersangkutan. 7.
+
+## UU 24/2009 Pasal 60
+
+> 1. Lagu Kebangsaan dapat dinyanyikan dengan diiringi alat musik, tanpa diiringi alat musik, ataupun diperdengarkan secara instrumental. 2. Lagu Kebangsaan yang diiringi alat musik, dinyanyikan lengkap satu strofe, dengan satu kali ulangan pada refrein. 1. Lagu Kebangsaan yang tidak diiringi alat musik, dinyanyikan lengkap satu stanza pertama, dengan satu kali ulangan pada bait ketiga stanza pertama.
+
+## UU 24/2009 Pasal 59
+
+> 1. Lagu Kebangsaan wajib diperdengarkan dan/atau dinyanyikan: 1. untuk menghormati Presiden dan/atau Wakil Presiden; 2. untuk menghormati Bendera Negara pada waktu pengibaran atau penurunan Bendera Negara yang diadakan dalam upacara; 3. dalam acara resmi yang diselenggarakan oleh pemerintah; 4. dalam acara pembukaan sidang paripurna Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah dan Dewan Perwakilan Daerah; 5. untuk menghormati kepala negara atau kepala pemerintahan negara sahabat dalam kunjungan resmi; 6. dalam acara atau kegiatan olahraga internasional; dan 7. dalam acara ataupun kompetisi ilmu pengetahuan, teknologi, dan seni internasional yang diselenggarakan di Indonesia. 1.

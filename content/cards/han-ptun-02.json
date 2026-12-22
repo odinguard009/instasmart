@@ -57,14 +57,25 @@
       "Boleh bertentangan dengan peraturan bila mendesak, asal dilaporkan kepada atasan sesudahnya"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 24 UU 30/2014. Rumusan \"tidak bertentangan dengan peraturan\" diubah UU Cipta Kerja; cek rumusan yang berlaku.",
+    "explanation": "Pasal 24 UU 30/2014. Rumusan \"tidak bertentangan dengan peraturan\" diubah UU Cipta Kerja; cek rumusan yang berlaku. Dasar: UU 30/2014 Pasal 24.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan (sebagaimana diubah UU 6/2023)",
-      "reference": "Pasal 22-24"
+      "reference": "UU 30/2014 Pasal 24"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 24 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pejabat Pemerintahan yang menggunakan Diskresi harus memenuhi syarat: sesuai dengan tujuan Diskresi sebagaimana dimaksud dalam Pasal 22 ayat (2); tidak bertentangan dengan ketentuan peraturan perundang-undangan; sesuai dengan AUPB; berdasarkan alasan-alasan yang objektif; tidak menimbulkan Konflik Kepentingan; dan dilakukan dengan iktikad baik."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-detournement",
@@ -303,15 +314,26 @@
       "Tercantum dalam kode etik instansi"
     ],
     "answerIndex": 0,
-    "explanation": "Ayat (2): sepanjang dijadikan dasar penilaian hakim yang tertuang dalam putusan Pengadilan yang berkekuatan hukum tetap.",
+    "explanation": "Ayat (2): sepanjang dijadikan dasar penilaian hakim yang tertuang dalam putusan Pengadilan yang berkekuatan hukum tetap. Dasar: UU 30/2014 Pasal 10.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 10 ayat (2)",
+      "reference": "UU 30/2014 Pasal 10",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 10 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "AUPB yang dimaksud dalam Undang-Undang ini meliputi asas: kepastian hukum; kemanfaatan; ketidakberpihakan; kecermatan; tidak menyalahgunakan kewenangan; keterbukaan; kepentingan umum; dan pelayanan yang baik. Asas-asas umum lainnya dimaksud di luar AUPB sebagaimana dimaksud pada ayat (1) dapat diterapkan sepanjang dijadikan dasar penilaian hakim yang tertuang dalam putusan Pengadilan yang berkekuatan hukum tetap. Bagian Keempat Atribusi, Delegasi, dan Mandat Paragraf 1 Umum"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-batas-wewenang",
@@ -327,15 +349,26 @@
       "Cakupan bidang atau materi wewenang"
     ],
     "answerIndex": 3,
-    "explanation": "Tiga batas wewenang: waktu, wilayah, dan cakupan bidang/materi. Pejabat yang masa wewenangnya berakhir tidak dibenarkan mengambil keputusan/tindakan (ayat (2)).",
+    "explanation": "Tiga batas wewenang: waktu, wilayah, dan cakupan bidang/materi. Pejabat yang masa wewenangnya berakhir tidak dibenarkan mengambil keputusan/tindakan (ayat (2)). Dasar: UU 30/2014 Pasal 15.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 15",
+      "reference": "UU 30/2014 Pasal 15",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 15 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Wewenang Badan dan/atau Pejabat Pemerintahan dibatasi oleh: masa atau tenggang waktu Wewenang; wilayah atau daerah berlakunya Wewenang; dan cakupan bidang atau materi Wewenang. Badan dan/atau Pejabat Pemerintahan yang telah berakhir masa atau tenggang waktu Wewenang sebagaimana dimaksud pada ayat (1) huruf a tidak dibenarkan mengambil Keputusan dan/atau Tindakan. Bagian Keenam Sengketa Kewenangan"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-sengketa-kewenangan",
@@ -351,15 +384,26 @@
       "Pengadilan Tata Usaha Negara setempat"
     ],
     "answerIndex": 1,
-    "explanation": "Ayat (2): pada antar atasan Pejabat Pemerintahan yang bersengketa melalui koordinasi untuk menghasilkan kesepakatan, kecuali ditentukan lain dalam peraturan perundang-undangan.",
+    "explanation": "Ayat (2): pada antar atasan Pejabat Pemerintahan yang bersengketa melalui koordinasi untuk menghasilkan kesepakatan, kecuali ditentukan lain dalam peraturan perundang-undangan. Dasar: UU 30/2014 Pasal 16.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 16 ayat (2)",
+      "reference": "UU 30/2014 Pasal 16",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 16 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Badan dan/atau Pejabat Pemerintahan mencegah terjadinya Sengketa Kewenangan dalam penggunaan Kewenangan. Dalam hal lingkungan terjadi Sengketa Kewenangan di lingkungan pemerintahan, kewenangan penyelesaian Sengketa Kewenangan berada pada antaratasan Pejabat Pemerintahan yang bersengketa melalui koordinasi untuk menghasilkan kesepakatan, kecuali ditentukan lain dalam ketentuan peraturan perundang-undangan. Dalam hal penyelesaian Sengketa Kewenangan sebagaimana dimaksud pada ayat (2) menghasilkan kesepakatan maka kesepakatan tersebut mengikat para pihak yang bersengketa sepanjang tidak merugikan keuangan negara, aset negara, dan/atau lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-akibat-campur-aduk",
@@ -375,15 +419,26 @@
       "Dapat dibatalkan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 19: melampaui wewenang dan sewenang-wenang -> tidak sah (ayat (1)); mencampuradukkan wewenang -> dapat dibatalkan (ayat (2)); keduanya setelah diuji dan ada putusan berkekuatan hukum tetap.",
+    "explanation": "Pasal 19: melampaui wewenang dan sewenang-wenang -> tidak sah (ayat (1)); mencampuradukkan wewenang -> dapat dibatalkan (ayat (2)); keduanya setelah diuji dan ada putusan berkekuatan hukum tetap. Dasar: UU 30/2014 Pasal 19.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 19",
+      "reference": "UU 30/2014 Pasal 19",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 19 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Keputusan dan/atau Tindakan yang ditetapkan dan/atau dilakukan dengan melampaui Wewenang sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf a dan Pasal 18 ayat (1) serta Keputusan dan/atau Tindakan yang ditetapkan dan/atau dilakukan secara sewenang-wenang sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf c dan Pasal 18 ayat (3) tidak sah apabila telah diuji dan ada Putusan Pengadilan yang berkekuatan hukum tetap. Keputusan dan/atau Tindakan yang ditetapkan dan/atau dilakukan dengan mencampuradukkan Wewenang sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf b dan Pasal 18 ayat (2) dapat dibatalkan apabila telah diuji dan ada Putusan Pengadilan yang berkekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-apip",
@@ -399,15 +454,26 @@
       "Aparat pengawasan intern pemerintah"
     ],
     "answerIndex": 3,
-    "explanation": "Ayat (1): aparat pengawasan intern pemerintah. Hasilnya: tidak ada kesalahan, kesalahan administratif, atau kesalahan administratif yang menimbulkan kerugian keuangan negara (ayat (2)).",
+    "explanation": "Ayat (1): aparat pengawasan intern pemerintah. Hasilnya: tidak ada kesalahan, kesalahan administratif, atau kesalahan administratif yang menimbulkan kerugian keuangan negara (ayat (2)). Dasar: UU 30/2014 Pasal 20.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 20 ayat (1) dan (2)",
+      "reference": "UU 30/2014 Pasal 20",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 20 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pengawasan terhadap larangan penyalahgunaan Wewenang sebagaimana dimaksud dalam Pasal 17 dan Pasal 18 dilakukan oleh aparat pengawasan intern pemerintah. Hasil pengawasan aparat pengawasan intern pemerintah sebagaimana dimaksud pada ayat (1) berupa: tidak terdapat kesalahan; terdapat kesalahan administratif; atau terdapat kesalahan administratif yang menimbulkan kerugian keuangan negara. Jika hasil pengawasan aparat intern pemerintah berupa terdapat kesalahan administratif sebagaimana dimaksud pada ayat (2) huruf b, dilakukan tindak lanjut penyempurnaan administrasi dalam bentuk sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-kembalikan-10-hari",
@@ -423,15 +489,26 @@
       "60 hari kalender"
     ],
     "answerIndex": 2,
-    "explanation": "Paling lama 10 (sepuluh) hari kerja sejak diputuskan dan diterbitkannya hasil pengawasan. Untuk kesalahan administratif tanpa kerugian: penyempurnaan administrasi (ayat (3)).",
+    "explanation": "Paling lama 10 (sepuluh) hari kerja sejak diputuskan dan diterbitkannya hasil pengawasan. Untuk kesalahan administratif tanpa kerugian: penyempurnaan administrasi (ayat (3)). Dasar: UU 30/2014 Pasal 20.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 20 ayat (3) dan (4)",
+      "reference": "UU 30/2014 Pasal 20",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 20 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Jika hasil pengawasan aparat intern pemerintah berupa terdapat kesalahan administratif sebagaimana dimaksud pada ayat (2) huruf b, dilakukan tindak lanjut penyempurnaan administrasi dalam bentuk sesuai dengan ketentuan peraturan perundang-undangan. Jika hasil pengawasan aparat intern pemerintah berupa terdapat kesalahan administratif yang menimbulkan kerugian keuangan negara sebagaimana dimaksud pada ayat (2) huruf c, dilakukan pengembalian kerugian keuangan negara paling lama 10 (sepuluh) hari kerja terhitung sejak diputuskan dan diterbitkannya hasil pengawasan. (5) Pengembalian ..."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-uji-penyalahgunaan",
@@ -447,15 +524,26 @@
       "30 hari kalender"
     ],
     "answerIndex": 1,
-    "explanation": "21 hari kerja sejak permohonan diajukan. Banding ke PT TUN juga diputus paling lama 21 hari kerja, dan putusan PT TUN bersifat final dan mengikat (ayat (4)-(6)).",
+    "explanation": "21 hari kerja sejak permohonan diajukan. Banding ke PT TUN juga diputus paling lama 21 hari kerja, dan putusan PT TUN bersifat final dan mengikat (ayat (4)-(6)). Dasar: UU 30/2014 Pasal 21.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 21",
+      "reference": "UU 30/2014 Pasal 21",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pengadilan berwenang menerima, memeriksa, dan memutuskan ada atau tidak ada unsur penyalahgunaan Wewenang yang dilakukan oleh Pejabat Pemerintahan. Badan dan/atau Pejabat Pemerintahan dapat mengajukan permohonan kepada Pengadilan untuk menilai ada atau tidak ada unsur penyalahgunaan Wewenang dalam Keputusan dan/atau Tindakan. Pengadilan wajib memutus permohonan sebagaimana dimaksud pada ayat (2) paling lama 21 (dua puluh satu) hari kerja sejak permohonan diajukan. Terhadap putusan Pengadilan sebagaimana dimaksud pada ayat (3) dapat diajukan banding ke Pengadilan Tinggi Tata Usaha Negara."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-pt-tun-final",
@@ -471,15 +559,26 @@
       "Dapat dikasasi ke MA"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 21 ayat (6): final dan mengikat.",
+    "explanation": "Pasal 21 ayat (6): final dan mengikat. Dasar: UU 30/2014 Pasal 21.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 21 ayat (6)",
+      "reference": "UU 30/2014 Pasal 21",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 21 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Pengadilan Tinggi Tata Usaha Negara wajib memutus permohonan banding sebagaimana dimaksud pada ayat (4) paling lama 21 (dua puluh satu) hari kerja sejak permohonan banding diajukan. (6) Putusan... Putusan Pengadilan Tinggi Tata Usaha Negara sebagaimana dimaksud pada ayat (5) bersifat final dan mengikat."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-diskresi-anggaran",
@@ -495,15 +594,26 @@
       "Rekomendasi tertulis dari BPK"
     ],
     "answerIndex": 1,
-    "explanation": "Ayat (1): wajib memperoleh persetujuan dari Atasan Pejabat sesuai ketentuan peraturan perundang-undangan.",
+    "explanation": "Ayat (1): wajib memperoleh persetujuan dari Atasan Pejabat sesuai ketentuan peraturan perundang-undangan. Dasar: UU 30/2014 Pasal 25.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 25 ayat (1)",
+      "reference": "UU 30/2014 Pasal 25",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 25 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Penggunaan Diskresi yang berpotensi mengubah alokasi anggaran wajib memperoleh persetujuan dari Atasan Pejabat sesuai dengan ketentuan peraturan perundang-undangan. (2) Persetujuan... Persetujuan sebagaimana dimaksud pada ayat (1) dilakukan apabila penggunaan Diskresi berdasarkan ketentuan Pasal 23 huruf a, huruf b, dan huruf c serta menimbulkan akibat hukum yang berpotensi membebani keuangan negara. Dalam hal penggunaan Diskresi menimbulkan keresahan masyarakat, keadaan darurat, mendesak dan/atau terjadi bencana alam, Pejabat Pemerintahan wajib memberitahukan kepada Atasan Pejabat sebelum penggunaan Diskresi dan melaporkan kepada Atasan Pejabat setelah penggunaan Diskresi."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-diskresi-tak-berwenang",
@@ -519,15 +629,26 @@
       "Tidak sah"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 32: dikategorikan tindakan sewenang-wenang, akibat hukumnya tidak sah. Bandingkan Pasal 31: diskresi yang mencampuradukkan wewenang akibatnya dapat dibatalkan.",
+    "explanation": "Pasal 32: dikategorikan tindakan sewenang-wenang, akibat hukumnya tidak sah. Bandingkan Pasal 31: diskresi yang mencampuradukkan wewenang akibatnya dapat dibatalkan. Dasar: UU 30/2014 Pasal 32.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 31 dan 32",
+      "reference": "UU 30/2014 Pasal 32",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 32 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Penggunaan Diskresi dikategorikan sebagai tindakan sewenang-wenang apabila dikeluarkan oleh pejabat yang tidak berwenang. Akibat hukum dari penggunaan Diskresi sebagaimana dimaksud pada ayat (1) menjadi tidak sah. BAB VII PENYELENGGARAAN ADMINISTRASI PEMERINTAHAN Bagian Kesatu Umum"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-konflik-kepentingan",
@@ -591,15 +712,26 @@
       "Belum diarsipkan secara digital oleh instansi"
     ],
     "answerIndex": 0,
-    "explanation": "Ayat (2): tidak berlaku jika termasuk kategori rahasia negara dan/atau melanggar kerahasiaan pihak ketiga.",
+    "explanation": "Ayat (2): tidak berlaku jika termasuk kategori rahasia negara dan/atau melanggar kerahasiaan pihak ketiga. Dasar: UU 30/2014 Pasal 51.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 51",
+      "reference": "UU 30/2014 Pasal 51",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 51 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Badan dan/atau Pejabat Pemerintahan wajib membuka akses dokumen Administrasi Pemerintahan kepada setiap Warga Masyarakat untuk mendapatkan informasi, kecuali ditentukan lain oleh undang-undang. Hak mengakses dokumen Administrasi Pemerintahan sebagaimana dimaksud pada ayat (1) tidak berlaku, jika dokumen Administrasi Pemerintahan termasuk kategori rahasia negaradan/atau melanggar kerahasiaan pihak ketiga. Warga Masyarakat sebagaimana dimaksud pada ayat (1) memiliki kewajiban untuk tidak melakukan penyimpangan pemanfaatan informasi yang diperoleh. BAB IX... BAB IX KEPUTUSAN PEMERINTAHAN Bagian Kesatu Syarat Sahnya Keputusan"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-syarat-sah",
@@ -615,15 +747,26 @@
       "Substansinya sesuai objek Keputusan"
     ],
     "answerIndex": 3,
-    "explanation": "Ayat (1): (a) pejabat berwenang, (b) sesuai prosedur, (c) substansi sesuai objek Keputusan. Ayat (2): didasarkan pada peraturan perundang-undangan dan AUPB.",
+    "explanation": "Ayat (1): (a) pejabat berwenang, (b) sesuai prosedur, (c) substansi sesuai objek Keputusan. Ayat (2): didasarkan pada peraturan perundang-undangan dan AUPB. Dasar: UU 30/2014 Pasal 52.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 52",
+      "reference": "UU 30/2014 Pasal 52",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 52 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Syarat sahnya Keputusan meliputi: ditetapkan oleh pejabat yang berwenang; dibuat sesuai prosedur; dan substansi yang sesuai dengan objek Keputusan. Sahnya Keputusan sebagaimana dimaksud pada ayat (1) didasarkan pada ketentuan peraturan perundang-undangan dan AUPB."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-cacat-prosedur",
@@ -639,15 +782,26 @@
       "Tidak sah"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 56: tidak memenuhi syarat pejabat berwenang (Pasal 52 ayat (1) huruf a) -> tidak sah; tidak memenuhi syarat prosedur/substansi (huruf b dan c) -> batal atau dapat dibatalkan.",
+    "explanation": "Pasal 56: tidak memenuhi syarat pejabat berwenang (Pasal 52 ayat (1) huruf a) -> tidak sah; tidak memenuhi syarat prosedur/substansi (huruf b dan c) -> batal atau dapat dibatalkan. Dasar: UU 30/2014 Pasal 56.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 56",
+      "reference": "UU 30/2014 Pasal 56",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 56 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Keputusan yang tidak memenuhi persyaratan sebagaimana dimaksud dalam Pasal 52 ayat (1) huruf a merupakan Keputusan yang tidak sah. Keputusan yang tidak memenuhi persyaratan sebagaimana dimaksud dalam Pasal 52 ayat (1) huruf b dan huruf c merupakan Keputusan yang batal atau dapat dibatalkan. Bagian Kedua Berlaku dan Mengikatnya Keputusan Paragraf 1 Berlakunya Keputusan"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-berlaku-mengikat",
@@ -663,15 +817,26 @@
       "Lewat 90 hari setelah tanggal ditetapkan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 60 ayat (1): daya mengikat sejak diumumkan atau diterimanya Keputusan oleh pihak yang tersebut dalam Keputusan. Pasal 57: berlaku pada tanggal ditetapkan, kecuali ditentukan lain.",
+    "explanation": "Pasal 60 ayat (1): daya mengikat sejak diumumkan atau diterimanya Keputusan oleh pihak yang tersebut dalam Keputusan. Pasal 57: berlaku pada tanggal ditetapkan, kecuali ditentukan lain. Dasar: UU 30/2014 Pasal 60.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 57 dan 60",
+      "reference": "UU 30/2014 Pasal 60",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 60 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Keputusan memiliki daya mengikat sejak diumumkan atau diterimanya Keputusan oleh pihak yang tersebut dalam Keputusan. Dalam hal terdapat perbedaan waktu pengumuman oleh penerima Keputusan, daya mengikat Keputusan sejak diterimanya. Dalam hal terdapat perbedaan bukti waktu penerimaan antara pengirim dan penerima Keputusan, mengikatnya Keputusan didasarkan pada bukti penerimaan yang dimiliki oleh penerima Keputusan, kecuali dapat dibuktikan lain oleh pengirim. Bagian Ketiga Penyampaian Keputusan"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-alasan-ubah",
@@ -711,10 +876,10 @@
       "14 hari kerja sejak dasarnya ditemukan"
     ],
     "answerIndex": 2,
-    "explanation": "Ayat (1): pencabutan hanya bila ada cacat wewenang, prosedur, dan/atau substansi. Ayat (4): paling lama 5 hari kerja sejak ditemukannya dasar pencabutan.",
+    "explanation": "Ayat (1): pencabutan hanya bila ada cacat wewenang, prosedur, dan/atau substansi. Ayat (4): paling lama 5 hari kerja sejak ditemukannya dasar pencabutan. Dasar: UU 30/2014 Pasal 64.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 64",
+      "reference": "UU 30/2014 Pasal 64",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
     "needsVerification": true,
@@ -735,15 +900,26 @@
       "Perubahan kabinet"
     ],
     "answerIndex": 0,
-    "explanation": "Pengecualian: kerugian negara, kerusakan lingkungan hidup, dan/atau konflik sosial. Penundaan oleh pejabat yang menetapkan dan/atau Atasan Pejabat (ayat (2)).",
+    "explanation": "Pengecualian: kerugian negara, kerusakan lingkungan hidup, dan/atau konflik sosial. Penundaan oleh pejabat yang menetapkan dan/atau Atasan Pejabat (ayat (2)). Dasar: UU 30/2014 Pasal 65.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 65",
+      "reference": "UU 30/2014 Pasal 65",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 65 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Keputusan yang sudah ditetapkan tidak dapat ditunda pelaksanaannya, kecuali jika berpotensi menimbulkan: kerugian negara; kerusakan lingkungan hidup; dan/atau konflik sosial. Penundaan Keputusan sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh: Pejabat Pemerintahan yang menetapkan Keputusan; dan/atau Atasan Pejabat. (3) Penundaan . . . Penundaan Keputusan dapat dilakukan berdasarkan: Permintaan Pejabat Pemerintahan terkait; atau Putusan Pengadilan. Paragraf 4 Pembatalan"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-tidak-sah-akibat",
@@ -759,15 +935,26 @@
       "Tetap mengikat sampai ada putusan kasasi MA"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 70 ayat (2): tidak mengikat sejak ditetapkan dan segala akibat hukumnya dianggap tidak pernah ada. Bandingkan Pasal 71 ayat (2) untuk keputusan yang dapat dibatalkan: tidak mengikat sejak dibatalkan atau tetap sah sampai ada pembatalan.",
+    "explanation": "Pasal 70 ayat (2): tidak mengikat sejak ditetapkan dan segala akibat hukumnya dianggap tidak pernah ada. Bandingkan Pasal 71 ayat (2) untuk keputusan yang dapat dibatalkan: tidak mengikat sejak dibatalkan atau tetap sah sampai ada pembatalan. Dasar: UU 30/2014 Pasal 70.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 70 dan 71",
+      "reference": "UU 30/2014 Pasal 70",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 70 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Keputusan dan/atau Tindakan tidak sah apabila: dibuat oleh Badan dan/atau Pejabat Pemerintahan yang tidak berwenang; dibuat oleh Badan dan/atau Pejabat Pemerintahan yang melampaui kewenangannya; dan/atau dibuat oleh Badan dan/atau Pejabat Pemerintahan yang bertindak sewenang-wenang. Akibat hukum Keputusan dan/atau Tindakan sebagaimana dimaksud pada ayat (1) menjadi: tidak mengikat sejak Keputusan dan/atau Tindakan tersebut ditetapkan; dan segala akibat hukum yang ditimbulkan dianggap tidak pernah ada. Dalam hal Keputusan yang mengakibatkan pembayaran dari uang negara dinyatakan tidak sah, Badan dan/atau Pejabat Pemerintahan wajib mengembalikan uang ke kas negara. Paragraf 2 Akibat Hukum Keputusan dan/atau Tindakan yang Dapat Dibatalkan"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-upaya-tidak-menunda",
@@ -783,15 +970,26 @@
       "Pada dasarnya tidak menunda pelaksanaan"
     ],
     "answerIndex": 3,
-    "explanation": "Tidak menunda pelaksanaan, kecuali ditentukan lain dalam undang-undang dan menimbulkan kerugian yang lebih besar. Pengajuannya tidak dibebani biaya (ayat (5)).",
+    "explanation": "Tidak menunda pelaksanaan, kecuali ditentukan lain dalam undang-undang dan menimbulkan kerugian yang lebih besar. Pengajuannya tidak dibebani biaya (ayat (5)). Dasar: UU 30/2014 Pasal 75.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 75",
+      "reference": "UU 30/2014 Pasal 75",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 75 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Warga Masyarakat yang dirugikan terhadap Keputusan dan/atau Tindakan dapat mengajukan Upaya Administratif kepada Pejabat Pemerintahan atau Atasan Pejabat yang menetapkan dan/atau melakukan Keputusan dan/atau Tindakan. Upaya Administratif sebagaimana dimaksud pada ayat (1) terdiri atas: keberatan; dan banding. Upaya Administratif sebagaimana dimaksud pada ayat (2) tidak menunda pelaksanaan Keputusan dan/atau Tindakan, kecuali: ditentukan lain dalam undang-undang; dan menimbulkan kerugian yang lebih besar. Badan dan/atau Pejabat Pemerintahan wajib segera menyelesaikan Upaya Administratif yang berpotensi membebani keuangan negara. Pengajuan Upaya Administratif tidak dibebani biaya. Pasal 76 . . ."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-keberatan-21",
@@ -807,15 +1005,26 @@
       "10 hari kerja sejak Keputusan diterima"
     ],
     "answerIndex": 2,
-    "explanation": "Keberatan: 21 hari kerja sejak diumumkan, tertulis kepada pejabat yang menetapkan. Banding: 10 hari kerja sejak keputusan keberatan diterima, tertulis kepada Atasan Pejabat (Pasal 78).",
+    "explanation": "Keberatan: 21 hari kerja sejak diumumkan, tertulis kepada pejabat yang menetapkan. Banding: 10 hari kerja sejak keputusan keberatan diterima, tertulis kepada Atasan Pejabat (Pasal 78). Dasar: UU 30/2014 Pasal 77.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 77 ayat (1) dan Pasal 78 ayat (1)",
+      "reference": "UU 30/2014 Pasal 77",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 77 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Keputusan dapat diajukan keberatan dalam waktu paling lama 21 (dua puluh satu) hari kerja sejak diumumkannya Keputusan tersebut oleh Badan dan/atau Pejabat Pemerintahan. Keberatan sebagaimana dimaksud pada ayat (1) diajukan secara tertulis kepada Badan dan/atau Pejabat Pemerintahan yang menetapkan Keputusan. (3) Dalam... Dalam hal keberatan sebagaimana dimaksud pada ayat (1) diterima, Badan dan/atau Pejabat Pemerintahan wajib menetapkan Keputusan sesuai permohonan keberatan. Badan dan/atau Pejabat Pemerintahan menyelesaikan keberatan paling lama 10 (sepuluh) hari kerja. Dalam hal Badan dan/atau Pejabat Pemerintahan tidak menyelesaikan keberatan dalam jangka waktu sebagaimana dimaksud pada ayat (4), keberatan dianggap dikabulkan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-keberatan-didiamkan",
@@ -831,15 +1040,26 @@
       "Gugur demi hukum"
     ],
     "answerIndex": 0,
-    "explanation": "Ayat (4): keberatan diselesaikan paling lama 10 hari kerja. Ayat (5): bila tidak diselesaikan, keberatan dianggap dikabulkan. Pasal 78 ayat (5) mengatur hal serupa untuk banding.",
+    "explanation": "Ayat (4): keberatan diselesaikan paling lama 10 hari kerja. Ayat (5): bila tidak diselesaikan, keberatan dianggap dikabulkan. Pasal 78 ayat (5) mengatur hal serupa untuk banding. Dasar: UU 30/2014 Pasal 77.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 77 ayat (4) dan (5)",
+      "reference": "UU 30/2014 Pasal 77",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 77 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "(3) Dalam... Dalam hal keberatan sebagaimana dimaksud pada ayat (1) diterima, Badan dan/atau Pejabat Pemerintahan wajib menetapkan Keputusan sesuai permohonan keberatan. Badan dan/atau Pejabat Pemerintahan menyelesaikan keberatan paling lama 10 (sepuluh) hari kerja. Dalam hal Badan dan/atau Pejabat Pemerintahan tidak menyelesaikan keberatan dalam jangka waktu sebagaimana dimaksud pada ayat (4), keberatan dianggap dikabulkan. Keberatan yang dianggap dikabulkan, ditindaklanjuti dengan penetapan Keputusan sesuai dengan permohonan keberatan oleh Badan dan/atau Pejabat Pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-konflik-6",

@@ -265,3 +265,35 @@
 ## KUHP Pasal 132 ayat (2) (diubah UU 1/2026)
 
 > (2) Kewenangan penuntutan terhadap Korporasi tidak gugur jika terjadi: a. kepailitan; b. perubahan nama; c. penggabungan; d. peleburan; e. pengambilalihan; f. pemisahan; atau g. pembubaran.
+
+## UU 1/2023 Pasal 1 ayat (1)
+
+> Pasal 1 (1) Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan.
+
+## UU 1/2023 Pasal 20
+
+> Setiap Orang dipidana sebagai pelaku Tindak Pidana jika: a. melakukan sendiri Tindak Pidana; b. melakukan Tindak Pidana dengan perantaraan alat atau menyuruh orang lain yang tidak dapat
+
+## UU 1/2023 Pasal 34
+
+> Pasal 34 Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancarnan serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain.
+
+## UU 1/2023 Pasal 45 ayat (1)
+
+> Pasal 45 Korporasi merupakan subjek Tindak Pidana.
+
+## UU 1/2023 Pasal 54 ayat (1)
+
+> Pasal 54 (1) Dalam pemidanaan wajib dipertimbangkan: a. bentuk kesalahan pelaku Tindak Pidana; b. motif dan tujuan melakukan Tindak Pidana; c. sikap batin pelaku Tindak Pidana;
+
+## UU 1/2023 Pasal 65 ayat (1)
+
+> Pasal 65 (1) Pidana pokok sebagaimana dimaksud dalam Pasal 64 huruf a terdiri atas: a. pidana penjara; b. pidana tutupan; c. pidana pengawasan; d. pidana denda; dan e. pidana kerja sosial.
+
+## UU 1/2023 Pasal 67
+
+> Pasal 67 Pidana yang bersifat khusus sebagaimana dimaksud dalam Pasal 64 huruf c merupakan pidana mati yang selalu diancamkan secara alternatif.
+
+## UU 1/2023 Pasal 85 ayat (1)
+
+> Pasal 85 (1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara kurang dari 5 (lima) tahun dan hakim menjatuhkan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.

@@ -74,3 +74,15 @@
 ## KUHP lama Pasal 45
 
 > Pasal 45 Dalam hal penuntutan pidana terhadap orang yang belum dewasa karena melakukan suatu perbuatan sebelum umur enam belas tahun
+
+## KUHP lama Pasal 362
+
+> Pasal 362 Barang siapa mengambil barang sesuatu, yang seluruhnya atau sebagian kepunyaan orang lain, dengan maksud untuk dimiliki secara melawan hukum, diancam karena pencurian, dengan pidana penjara paling lama lima tahun atau pidana denda paling banyak sembilan ratus rupiah.
+
+## KUHP lama Pasal 55 ayat (1)
+
+> Pasal 55 (1) Dipidana sebagai pelaku tindak pidana: 1. mereka yang melakukan, yang menyuruh melakukan, dan yang turut serta melakukan perbuatan;
+
+## KUHP lama Pasal 53 ayat (1)
+
+> Pasal 53 (1) Mencoba melakukan kejahatan dipidana, jika niat untuk itu telah ternyata dari adanya permulaan pelaksanaan, dan tidak selesainya pelaksanaan itu, bukan semata-mata disebabkan karena kehendaknya sendiri.

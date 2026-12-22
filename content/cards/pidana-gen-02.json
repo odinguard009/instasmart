@@ -564,23 +564,34 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Pembelaan darurat (noodweer) hanya berlaku apabila…",
+    "question": "Menurut Pasal 34 UU 1/2023, pembelaan terpaksa dilakukan terhadap serangan atau ancaman serangan yang…",
     "options": [
-      "korban ingin membalas",
-      "ada saksi",
-      "serangan bersifat melawan hukum dan seketika",
-      "ada uang",
-      "pelaku sedang tidur"
+      "sudah lama berlalu",
+      "sah menurut perintah jabatan",
+      "seketika dan melawan hukum",
+      "hanya berupa sindiran",
+      "direncanakan bersama korban"
     ],
     "answerIndex": 2,
-    "explanation": "Noodweer: serangan melawan hukum seketika.",
+    "explanation": "Serangan harus seketika dan melawan hukum. Dasar: UU 1/2023 Pasal 34.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum asas dan konsep hukum pidana)",
-      "reference": "KUHP lama dan baru (UU 1/2023), belum dicek ke naskah"
+      "reference": "UU 1/2023 Pasal 34"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 34 (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 34 Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancarnan serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-068",

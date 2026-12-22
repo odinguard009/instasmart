@@ -665,18 +665,29 @@
       "tambahan wajib",
       "pokok biasa tanpa syarat sesuai ketentuan",
       "ringan",
-      "khusus yang bersifat alternatif",
+      "bersifat khusus yang selalu diancamkan secara alternatif",
       "administratif"
     ],
     "answerIndex": 3,
-    "explanation": "Pidana mati dalam KUHP baru (UU 1/2023).",
+    "explanation": "Pidana mati adalah pidana khusus yang diancamkan alternatif. Dasar: UU 1/2023 Pasal 67.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2023 Pasal 67"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 67 (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 67 Pidana yang bersifat khusus sebagaimana dimaksud dalam Pasal 64 huruf c merupakan pidana mati yang selalu diancamkan secara alternatif."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-027",
@@ -1211,20 +1222,31 @@
     "question": "Pedoman pemidanaan dalam KUHP baru memuat antara lain…",
     "options": [
       "jenis kendaraan",
-      "tingkat kesalahan, motif, dan dampak tindak pidana",
+      "bentuk kesalahan, motif dan tujuan, serta sikap batin pelaku",
       "warna pakaian terdakwa menurut ketentuan lain",
       "hobi terdakwa",
       "tinggi badan terdakwa"
     ],
     "answerIndex": 1,
-    "explanation": "Pedoman pemidanaan (UU 1/2023).",
+    "explanation": "Pasal 54 mewajibkan pertimbangan antara lain bentuk kesalahan, motif, dan sikap batin. Dasar: UU 1/2023 Pasal 54 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2023 Pasal 54 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 54 ayat (1) (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 54 (1) Dalam pemidanaan wajib dipertimbangkan: a. bentuk kesalahan pelaku Tindak Pidana; b. motif dan tujuan melakukan Tindak Pidana; c. sikap batin pelaku Tindak Pidana;"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-048",

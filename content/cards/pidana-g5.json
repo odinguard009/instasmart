@@ -160,23 +160,34 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Penyertaan dalam tindak pidana mencakup…",
+    "question": "Menurut Pasal 20 UU 1/2023, yang dipidana sebagai pelaku Tindak Pidana antara lain orang yang…",
     "options": [
-      "pelaku, yang menyuruhlakukan, yang turut serta, dan yang membantu",
-      "hanya hakim semata",
-      "hanya pelaku utama semata dalam ketentuan yang berlaku",
-      "hanya jaksa semata",
-      "hanya saksi semata"
+      "melakukan sendiri Tindak Pidana",
+      "hanya melihat tindak pidana terjadi",
+      "melaporkan tindak pidana kepada polisi",
+      "menjadi korban tindak pidana",
+      "menjadi saksi di persidangan"
     ],
     "answerIndex": 0,
-    "explanation": "Penyertaan (perlu dicek).",
+    "explanation": "Pelaku mencakup yang melakukan sendiri, lewat perantara, turut serta, atau menggerakkan orang lain. Dasar: UU 1/2023 Pasal 20.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 1/2023 Pasal 20"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 20 (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Setiap Orang dipidana sebagai pelaku Tindak Pidana jika: a. melakukan sendiri Tindak Pidana; b. melakukan Tindak Pidana dengan perantaraan alat atau menyuruh orang lain yang tidak dapat"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g5-008",
@@ -193,14 +204,25 @@
       "paksaan semata"
     ],
     "answerIndex": 1,
-    "explanation": "Alasan pembenar (perlu dicek).",
+    "explanation": "Pembelaan terpaksa membuat perbuatan tidak dipidana (Pasal 34). Dasar: UU 1/2023 Pasal 34.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 1/2023 Pasal 34"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 34 (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 34 Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancarnan serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g5-009",
@@ -339,23 +361,34 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana kerja sosial bertujuan untuk…",
+    "question": "Menurut Pasal 85 ayat (1), pidana kerja sosial dapat dijatuhkan jika tindak pidana diancam pidana penjara kurang dari…",
     "options": [
-      "mengganti pidana penjara semata",
-      "menghukum tanpa tujuan",
-      "menambah beban negara",
-      "memisahkan pelaku dari keluarga selamanya dalam ketentuan yang berlaku",
-      "memberi kesempatan pelaku berkontribusi bagi masyarakat"
+      "10 (sepuluh) tahun",
+      "15 (lima belas) tahun",
+      "20 (dua puluh) tahun",
+      "1 (satu) tahun",
+      "5 (lima) tahun"
     ],
     "answerIndex": 4,
-    "explanation": "Kerja sosial (perlu dicek UU 1/2023).",
+    "explanation": "Syaratnya ancaman di bawah 5 tahun dan vonis paling lama 6 bulan atau denda kategori II. Dasar: UU 1/2023 Pasal 85 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 1/2023 Pasal 85 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 85 ayat (1) (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 85 (1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara kurang dari 5 (lima) tahun dan hakim menjatuhkan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g5-015",

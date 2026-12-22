@@ -201,3 +201,23 @@
 ## UU 1/2023 Pasal 35
 
 > Ketiadaan sifat melawan hukum dari Tindak Pidana sebagaimana dimaksud dalam Pasal 12 ayal (2) merupakan alasan pembenar. Bagian Kedua Pertanggungl awaban Pidana Paragraf 1 Umum
+
+## UU 1/2023 Pasal 17
+
+> (1) Percobaan melakukan Tindak Pidana terjadi jika niat pelaku telah nyata dari adanya permulaan pelaksanaan dari Tindak Pidana yang ditqju, tetapi pelaksanaannya tidak selesai, tidak mencapai hasil, atau tidak menimbulkan akibat yang dilarang, bukan karena semata-mata atas kehendaknya sendiri. l2l Permulaan pelaksanaan sebagaimana dimaksud pada ayat (1) terjadi jika: a. perbuatan yang dilakukan itu diniatkan atau ditqiukan untuk te{adinya Tindak Pidana; dan b. perbuatan yang dilakukan langsung berpotensi menimbulkan Tindak Pidana yang dituju.
+
+## UU 1/2023 Pasal 482
+
+> (l) Dipidana karena pemerasan dengan pidana penjara paling lama 9 (sembilan) tahun, Setiap Orang yang dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, memaksa orang dengan Kekerasan atau Ancaman Kekerasan untuk: a. memberikan suatu Barang, yang sebagian atau seluruhnya milik orang tersebut atau milik orang lain; atau b. memberi utang, membuat pengakuan utang, atau menghapuskan piutang. (2) Ketentuan sebagaimana dimaksud dalam Pasal 479 ayat (21 sampai dengan ayat (4) berlaku juga bagi pemerasan sebagaimana dimaksud pada ayat (1).
+
+## UU 1/2023 Pasal 78 ayat (1)
+
+> (1) Pidana denda merupakan sejumlah uang yang wajib dibayar oleh terpidana berdasarkan putusan pengadilan. (21 Jika tidak ditentukan minimum khusus, pidana denda ditetapkan paling sedikit Rp50.000,00 (lima puluh ribu rupiah).
+
+## UU 1/2023 Pasal 8 ayat (1)
+
+> (1) Ketentuan pidana dalam Undang-Undang berlaku bagi setiap warga negara Indonesia yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia. (21 Ketentuan sebagaimana dimaksud pada ayat (1) berlaku jika perbuatan tersebut juga merupakan Tindak Pidana di negara tempat Tindak Pidana dilakukan. (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku untuk Tindak Pidana yang diancam dengan pidana denda paling banyak kategori III.
+
+## UU 1/2023 Pasal 81
+
+> (l) Pidana denda wajib dibayar dalam jangka waktu tertentu yang dimuat dalam putusan pengadilan. (21 Putusan pengadilan sebagaimana dimaksud pada ayat (1) dapat menentukan pembayaran pidana denda dengan cara mengangsur. (3) Jika pidana denda sebagaimana dimaksud pada ayat (1) tidak dibayar dalam jangka waktu yang telah ditentukan, kekayaan atau pendapatan terpidana dapat disita dan dilelang oleh jaksa untuk melunasi pidana denda yang tidak dibayar.

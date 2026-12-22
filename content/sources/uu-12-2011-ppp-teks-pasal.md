@@ -157,3 +157,27 @@
 ## UU 12/2011 Pasal 8
 
 > 1) Jenis Peraturan Perundang-undangan selain sebagaimana dimaksud dalam Pasal 7 ayat (1) mencakup peraturan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi, Badan Pemeriksa Keuangan, Komisi Yudisial, Bank Indonesia, Menteri, badan, lembaga, atau komisi yang setingkat yang dibentuk dengan Undang-Undang atau Pemerintah atas perintah Undang-Undang, Dewan Perwakilan Rakyat Daerah Provinsi, Gubernur, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, Bupati/Walikota, Kepala Desa atau yang setingkat.
+
+## UU 12/2011 Pasal 10 ayat (1) dan 13
+
+> Materi muatan Peraturan Presiden berisi materi yang diperintahkan oleh Undang-Undang, materi untuk melaksanakan Peraturan Pemerintah, atau materi untu k melaksanakan penyelenggaraan kekuasaan pemerintahan.
+
+## UU 12/2011 Pasal 67
+
+> Dua tingkat pembicaraan sebagaimana dimaksud dalam Pasal 66 terdiri atas: a. pembicaraan tingkat I dalam rapat komisi, rapat gabungan komisi, rapat Badan Legislasi, rapat Badan Anggaran, atau rapat Panitia Khusus; dan b. pembicaraan tingkat II dalam rapat paripurna.
+
+## UU 12/2011 Pasal 1 angka 3
+
+> 3. Undang-Undang adalah Peraturan Perundang- undangan yang dibentuk oleh Dewan Perwakilan Rakyat dengan persetujuan bersama Presiden. 4. Peraturan Pemerintah Pengganti Undang-Undang adalah Peraturan Perundang-undangan yang ditetapkan oleh Presiden dalam hal ihwal kegentinga n yang memaksa. 5.
+
+## UU 12/2011 Pasal 43 ayat (1) dan (2)
+
+> (1) Rancangan Undang-Undang dapat berasal dari DPR atau Presiden. (2) Rancangan Undang-Undang yang berasal dari DPR sebagaimana dimaksud pada ayat (1) dapat berasal dari DPD. (3) Rancangan Undang-Undang yang berasal dari DPR, Presiden, atau DPD harus disertai Naskah Akademik. (4) Ketentuan sebagaimana dimaksud pada ayat (3) tidak berlaku bagi Rancangan Undang-Undang mengenai: a. Anggaran Pendapatan dan Belanja Negara; b. penetapan Peraturan Pemerintah Pengganti Undang-Undang menjadi Undang-Undang; atau c. pencabutan Undang-Undang atau pencabutan Peraturan Pemerintah Pengganti Undang-Undang.
+
+## UU 12/2011 Pasal 1 angka 1
+
+> 1. Pembentukan Peraturan Perundang-undangan adalah pembuatan Peraturan Perundang-undangan yang mencakup tahapan perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan. 2.
+
+## UU 12/2011 Pasal 8 ayat (2)
+
+> (2) Peraturan Perundang-undangan sebagaimana dimaksud pada ayat (1) diakui keberadaannya dan mempunyai kekuatan hukum mengikat sepanjang diperintahkan oleh Peraturan Perundang-undangan yang lebih tinggi atau dibentuk berdasarkan kewenangan. Pasal 9 . . . - 8 - - 8 -

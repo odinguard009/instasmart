@@ -182,14 +182,25 @@
       "dilarang dan diancam dengan pidana"
     ],
     "answerIndex": 4,
-    "explanation": "Pengertian tindak pidana.",
+    "explanation": "Pengertian tindak pidana. Dasar: UU 1/2023 Pasal 12.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2023 Pasal 12"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 12 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Tindak Pidana merupakan perbuatan yang oleh peraturan perundang-undangan diancam dengan sanksi pidana dan/ atau tindakan. l2l Untuk dinyatakan sebagai Tindak Pidana, suatu perbuatan yang diancam dengan sanksi pidana dan/atau tindakan oleh peraturan perundang- undangan harus bersifat melawan hukum atau bertentangan dengan hukum yang hidup dalam masyarakat. (3) Setiap Tindak Pidana selalu bersifat melawan hukum, kecuali ada alasan pembenar. Paragraf 2 Permufakatan Jahat"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-009",
@@ -649,14 +660,25 @@
       "kapan saja tanpa batas"
     ],
     "answerIndex": 1,
-    "explanation": "Pidana denda.",
+    "explanation": "Pidana denda. Dasar: UU 1/2023 Pasal 81.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2023 Pasal 81"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 81 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(l) Pidana denda wajib dibayar dalam jangka waktu tertentu yang dimuat dalam putusan pengadilan. (21 Putusan pengadilan sebagaimana dimaksud pada ayat (1) dapat menentukan pembayaran pidana denda dengan cara mengangsur. (3) Jika pidana denda sebagaimana dimaksud pada ayat (1) tidak dibayar dalam jangka waktu yang telah ditentukan, kekayaan atau pendapatan terpidana dapat disita dan dilelang oleh jaksa untuk melunasi pidana denda yang tidak dibayar."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-028",

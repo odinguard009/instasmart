@@ -494,14 +494,25 @@
       "tidak ada batas"
     ],
     "answerIndex": 2,
-    "explanation": "Banding pajak 3 bulan.",
+    "explanation": "Banding pajak 3 bulan. Dasar: UU 14/2002 Pasal 35 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 14/2002 Pasal 35 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2002 Pasal 35 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-teks-pasal.md",
+          "quote": "(1) Banding diajukan dengan Surat Banding dalam Bahasa Indonesia kepada Pengadilan Pajak. (2) Banding diajukan dalam jangka waktu 3 (tiga) bulan sejak tanggal diterima Keputusan yang dibanding, kecuali diatur lain dalam peraturan perundang-undangan perpajakan. (3) Jangka waktu sebagaimana dimaksud dalam ayat (2) tidak mengikat apabila jangka waktu dimaksud tidak dapat dipenuhi karena keadaan di luar kekuasaan pemohon Banding."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-022",
@@ -518,14 +529,25 @@
       "Kementerian Keuangan"
     ],
     "answerIndex": 0,
-    "explanation": "Pengadilan Pajak berada di bawah MA (UU 14/2002).",
+    "explanation": "Pengadilan Pajak berada di bawah MA (UU 14/2002). Dasar: UU 14/2002 Pasal 5 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 14/2002 Pasal 5 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2002 Pasal 5 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-teks-pasal.md",
+          "quote": "(1) Pembinaan teknis peradilan bagi Pengadilan Pajak dilakukan oleh Mahkamah Agung. (2) Pembinaan organisasi, administrasi, dan keuangan bagi Pengadilan Pajak dilakukan oleh Departemen Keuangan. (3) Pembinaan sebagaimana dimaksud dalam ayat (1) dan ayat (2) tidak boleh mengurangi kebebasan Hakim dalam memeriksa dan memutus Sengketa Pajak. BAB II SUSUNAN PENGADILAN PAJAK Bagian Pertama Umum"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-023",
@@ -542,14 +564,25 @@
       "DJP"
     ],
     "answerIndex": 1,
-    "explanation": "PK pajak ke MA.",
+    "explanation": "PK pajak ke MA. Dasar: UU 14/2002 Pasal 89 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 14/2002 Pasal 89 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2002 Pasal 89 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-teks-pasal.md",
+          "quote": "(1) Permohonan peninjauan kembali sebagaimana dimaksud dalam Pasal 77 ayat (3) hanya dapat diajukan 1 (satu) kali kepada Mahkamah Agung melalui Pengadilan Pajak. (2) Permohonan peninjauan kembali tidak menangguhkan atau menghentikan pelaksanaan putusan Pengadilan Pajak. (3) Permohonan peninjauan kembali dapat dicabut sebelum diputus, dan dalam hal sudah dicabut permohonan peninjauan kembali tersebut tidak dapat diajukan lagi."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-024",

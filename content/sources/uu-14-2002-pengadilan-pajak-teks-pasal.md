@@ -85,3 +85,7 @@
 ## UU 14/2002 Pasal 59
 
 > Setiap orang yang karena pekerjaan atau jabatannya wajib merahasiakan segala sesuatu sehubungan dengan pekerjaan atau jabatannya, untuk keperluan persidangan kewajiban merahasiakan dimaksud ditiadakan.
+
+## UU 14/2002 Pasal 5 ayat (1)
+
+> (1) Pembinaan teknis peradilan bagi Pengadilan Pajak dilakukan oleh Mahkamah Agung. (2) Pembinaan organisasi, administrasi, dan keuangan bagi Pengadilan Pajak dilakukan oleh Departemen Keuangan. (3) Pembinaan sebagaimana dimaksud dalam ayat (1) dan ayat (2) tidak boleh mengurangi kebebasan Hakim dalam memeriksa dan memutus Sengketa Pajak. BAB II SUSUNAN PENGADILAN PAJAK Bagian Pertama Umum

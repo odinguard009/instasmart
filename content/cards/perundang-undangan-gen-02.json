@@ -483,14 +483,25 @@
       "Ombudsman"
     ],
     "answerIndex": 0,
-    "explanation": "Prolegnas disusun DPR dan pemerintah.",
+    "explanation": "Prolegnas disusun DPR dan pemerintah. Dasar: UU 12/2011 Pasal 20 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "UU 12/2011 Pasal 20 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 20 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "(1) Penyusunan Prolegnas dilaksanakan oleh DPR dan Pemerintah. (2) Prolegnas . . . - 12 - - 12 - (2) Prolegnas ditetapkan untuk jangka menengah dan tahunan berdasarkan skala prioritas pembentukan Rancangan Undang-Undang. (3) Penyusunan dan penetapan Prolegnas jangka menengah dilakukan pada awal masa keanggotaan DPR sebagai Prolegnas untuk jangka waktu 5 (lima) tahun. (4) Prolegnas jangka menengah dapat dievaluasi setiap akhir tahun bersamaan dengan penyusunan dan penetapan Prolegnas prioritas tahunan."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-021",

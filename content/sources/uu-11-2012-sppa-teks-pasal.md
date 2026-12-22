@@ -198,3 +198,19 @@
 ## UU 11/2012 Pasal 3
 
 > Setiap Anak dalam proses peradilan pidana berhak: a. diperlakukan secara manusiawi dengan memperhatikan kebutuhan sesuai dengan umurnya; b. dipisahkan . . . - 6 - b. dipisahkan dari orang dewasa; c. memperoleh bantuan hukum dan bantuan lain secara efektif; d. melakukan kegiatan rekreasional; e. bebas dari penyiksaan, penghukuman atau perlakuan lain yang kejam, tidak manusiawi, serta merendahkan derajat dan martabatnya; f. tidak dijatuhi pidana mati atau pidana seumur hidup; g. tidak ditangkap, ditahan, atau dipenjara , kecuali sebagai upaya terakhir dan dalam waktu yang paling singkat; h. memperoleh keadilan di muka pengadilan Anak yang objektif, tidak memihak, dan dalam sidang yang tertutup untuk umum; i. tidak dipublikasikan identitasnya; j.
+
+## UU 11/2012 Pasal 82 ayat (1)
+
+> (1) Tindakan yang dapat dikenakan kepada Anak meliputi: a. pengembalian kepada orang tua/Wali; b. penyerahan kepada seseorang; c. perawatan di rumah sakit jiwa; d. perawatan di LPKS; e. kewajiban . . . - 38 - e. kewajiban mengikuti pendidikan formal dan/atau pelatihan yang diadakan oleh pemerintah atau badan swasta; f. pencabutan surat izin mengemudi; dan/atau g. perbaikan akibat tindak pidana. (2) Tindakan sebagaimana dimaksud pada ayat (1) huruf d, huruf e, dan huruf f dikenakan paling lama 1 (satu) tahun.
+
+## UU 11/2012 Pasal 1 angka 20
+
+> 20. Lembaga Pembinaan Khusus Anak yang selanjutnya disingkat LPKA adalah lembaga atau tempat Anak menjalani masa pidananya. 21. Lembaga . . . - 5 - 21. Lembaga Penempatan Anak Sementara yang selanjutnya disingkat LPAS adalah tempat sementara bagi Anak selama proses peradilan berlangsung. 22.
+
+## UU 11/2012 Pasal 53 ayat (1)
+
+> (1) Anak disidangkan dalam ruang sidang khusus Anak. (2) Ruang tunggu sidang Anak dipisahkan dari ruang tunggu sidang orang dewasa. (3) Waktu sidang Anak didahulukan dari waktu sidang orang dewasa.
+
+## UU 11/2012 Pasal 52 ayat (6)
+
+> (6) Dalam hal Diversi tidak berhasil dilaksanakan, perkara dilanjutkan ke tahap persidangan.

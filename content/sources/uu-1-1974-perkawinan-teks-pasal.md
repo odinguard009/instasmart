@@ -113,3 +113,7 @@
 ## UU 1/1974 Pasal 38
 
 > Perkawinan dapat putus karena: a. kematian, b. perceraian dan c. atas keputusan Pengadilan.
+
+## UU 1/1974 Pasal 63 ayat (1)
+
+> Yang dimaksud dengan Pengadilan dalam Undang undang ini ialah Pengadilan Agama bagi mereka yang beragama Islam Pengadilan Umum bagi lainnya. Setiap Keputusan Pengadilan Agama dikukuhkan oleh pengadilan Umum. BAB XIII KETENTUAN PERALIHAN

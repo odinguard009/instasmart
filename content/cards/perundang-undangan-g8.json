@@ -392,10 +392,10 @@
       "wartawan semata"
     ],
     "answerIndex": 0,
-    "explanation": "Inisiatif RUU (perlu dicek Pasal 5 UU 12/2011).",
+    "explanation": "Inisiatif RUU (perlu dicek Pasal 5 UU 12/2011). Dasar: UU 12/2011 Pasal 43 ayat (1) dan (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 15/2019 dan UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan (perlu dicek naskah resmi)"
+      "reference": "UU 12/2011 Pasal 43 ayat (1) dan (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -416,10 +416,10 @@
       "menjadi lirik lagu semata"
     ],
     "answerIndex": 1,
-    "explanation": "Naskah akademik (perlu dicek).",
+    "explanation": "Naskah akademik (perlu dicek). Dasar: UU 12/2011 Pasal 1 angka 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 15/2019 dan UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan (perlu dicek naskah resmi)"
+      "reference": "UU 12/2011 Pasal 1 angka 11"
     },
     "needsVerification": true,
     "status": "draft",
@@ -724,13 +724,24 @@
       "keputusan pegawai semata"
     ],
     "answerIndex": 1,
-    "explanation": "Tahapan pembentukan (perlu dicek).",
+    "explanation": "Tahapan pembentukan (perlu dicek). Dasar: UU 12/2011 Pasal 1 angka 1.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 15/2019 dan UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan (perlu dicek naskah resmi)"
+      "reference": "UU 12/2011 Pasal 1 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 1 angka 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "1. Pembentukan Peraturan Perundang-undangan adalah pembuatan Peraturan Perundang-undangan yang mencakup tahapan perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan. 2."
+        }
+      ]
+    }
   }
 ]

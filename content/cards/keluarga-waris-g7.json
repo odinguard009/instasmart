@@ -178,14 +178,25 @@
       "Pengadilan Agama"
     ],
     "answerIndex": 4,
-    "explanation": "Kompetensi perceraian (perlu dicek).",
+    "explanation": "Kompetensi perceraian (perlu dicek). Dasar: UU 1/1974 Pasal 63 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KUHPerdata Buku II tentang waris; KHI tentang kewarisan Islam)",
-      "reference": "UU 1/1974 tentang Perkawinan; KUHPerdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
+      "reference": "UU 1/1974 Pasal 63 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 63 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan Pengadilan dalam Undang undang ini ialah Pengadilan Agama bagi mereka yang beragama Islam Pengadilan Umum bagi lainnya. Setiap Keputusan Pengadilan Agama dikukuhkan oleh pengadilan Umum. BAB XIII KETENTUAN PERALIHAN"
+        }
+      ]
+    }
   },
   {
     "id": "kw-g7-007",

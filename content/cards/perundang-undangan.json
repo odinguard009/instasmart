@@ -619,10 +619,10 @@
       "Tindak lanjut putusan MK"
     ],
     "answerIndex": 3,
-    "explanation": "Perpres: materi yang diperintahkan UU, untuk melaksanakan PP, atau untuk melaksanakan penyelenggaraan kekuasaan pemerintahan. Tindak lanjut putusan MK adalah materi muatan UU (Pasal 10).",
+    "explanation": "Perpres: materi yang diperintahkan UU, untuk melaksanakan PP, atau untuk melaksanakan penyelenggaraan kekuasaan pemerintahan. Tindak lanjut putusan MK adalah materi muatan UU (Pasal 10). Dasar: UU 12/2011 Pasal 10 ayat (1) dan 13.",
     "source": {
       "title": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan",
-      "reference": "Pasal 10, Pasal 13",
+      "reference": "UU 12/2011 Pasal 10 ayat (1) dan 13",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-12-tahun-2011"
     },
     "needsVerification": true,
@@ -1606,15 +1606,26 @@
       "Rapat komisi"
     ],
     "answerIndex": 0,
-    "explanation": "Pembicaraan tingkat I dapat di rapat komisi, gabungan komisi, Badan Legislasi, Badan Anggaran, atau Panitia Khusus.",
+    "explanation": "Pembicaraan tingkat I dapat di rapat komisi, gabungan komisi, Badan Legislasi, Badan Anggaran, atau Panitia Khusus. Dasar: UU 12/2011 Pasal 67.",
     "source": {
       "title": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan sebagaimana diubah dengan UU No. 15 Tahun 2019 dan UU No. 13 Tahun 2022",
-      "reference": "Pasal 66-67",
+      "reference": "UU 12/2011 Pasal 67",
       "url": "https://www.datahukum.com/peraturan/UU_12_Tahun_2011.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 67 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Dua tingkat pembicaraan sebagaimana dimaksud dalam Pasal 66 terdiri atas: a. pembicaraan tingkat I dalam rapat komisi, rapat gabungan komisi, rapat Badan Legislasi, rapat Badan Anggaran, atau rapat Panitia Khusus; dan b. pembicaraan tingkat II dalam rapat paripurna."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-pb-tujuh-hari",

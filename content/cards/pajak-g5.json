@@ -409,14 +409,25 @@
       "Pengadilan Negeri"
     ],
     "answerIndex": 0,
-    "explanation": "Pengadilan Pajak (perlu dicek).",
+    "explanation": "Pengadilan Pajak (perlu dicek). Dasar: UU 14/2002 Pasal 31 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU 14/2002 Pasal 31 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2002 Pasal 31 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-teks-pasal.md",
+          "quote": "(1) Pengadilan Pajak mempunyai tugas dan wewenang memeriksa dan memutus Sengketa Pajak. (2) Pengadilan Pajak dalam hal Banding hanya memeriksa dan memutus sengketa atas keputusan keberatan, kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-018",
@@ -433,14 +444,25 @@
       "Mahkamah Agung"
     ],
     "answerIndex": 4,
-    "explanation": "PK pajak (perlu dicek).",
+    "explanation": "PK pajak (perlu dicek). Dasar: UU 14/2002 Pasal 89 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU 14/2002 Pasal 89 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 14/2002 Pasal 89 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-teks-pasal.md",
+          "quote": "(1) Permohonan peninjauan kembali sebagaimana dimaksud dalam Pasal 77 ayat (3) hanya dapat diajukan 1 (satu) kali kepada Mahkamah Agung melalui Pengadilan Pajak. (2) Permohonan peninjauan kembali tidak menangguhkan atau menghentikan pelaksanaan putusan Pengadilan Pajak. (3) Permohonan peninjauan kembali dapat dicabut sebelum diputus, dan dalam hal sudah dicabut permohonan peninjauan kembali tersebut tidak dapat diajukan lagi."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-019",

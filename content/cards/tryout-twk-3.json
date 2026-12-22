@@ -41,11 +41,22 @@
     "simpleExplanation": "Lima tahun, boleh dipilih lagi sekali.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI Tahun 1945 (naskah Wikisumber)"
+      "reference": "UUD 1945 Pasal 7"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 7",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "Presiden dan Wakil Presiden memegang jabatan selama lima tahun, dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan."
+        }
+      ]
+    }
   },
   {
     "id": "twk3-pilih-langsung",
@@ -65,11 +76,22 @@
     "simpleExplanation": "Sekarang rakyat langsung memilih presiden.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI Tahun 1945 (naskah Wikisumber)"
+      "reference": "UUD 1945 Pasal 6A ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 6A ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "(1) Presiden dan Wakil Presiden dipilih dalam satu pasangan secara langsung oleh rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "twk3-lembaga-mk",

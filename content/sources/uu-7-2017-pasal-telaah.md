@@ -23,3 +23,7 @@
 ## UU 7/2017 Pasal 13
 
 > d. menetapkan dan m€ngumumkan hasil rekapitulasiperghitungan suara tingkat nasional
+
+## UU 7/2017 Pasal 60
+
+> c. melaksanakan pemungutan dan penghitungan suara di rps;

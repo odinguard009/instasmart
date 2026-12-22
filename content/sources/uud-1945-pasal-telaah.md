@@ -50,3 +50,31 @@
 ## UUD 1945 Pasal 14
 
 > (1) Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung.
+
+## UUD 1945 Pasal 14
+
+> (2) Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat.
+
+## UUD 1945 Pasal 7
+
+> Presiden dan Wakil Presiden memegang jabatan selama lima tahun, dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan.
+
+## UUD 1945 Pasal 6A
+
+> (1) Presiden dan Wakil Presiden dipilih dalam satu pasangan secara langsung oleh rakyat.
+
+## UUD 1945 Pasal 3
+
+> (1) Majelis Permusyawaratan Rakyat berwenang mengubah dan menetapkan Undang-Undang Dasar.
+
+## UUD 1945 Pasal 24
+
+> (2) Kekuasaan kehakiman dilakukan oleh sebuah Mahkamah Agung
+
+## UUD 1945 Pasal 31
+
+> (1) Setiap warga negara berhak mendapat pendidikan.
+
+## UUD 1945 Pasal 1
+
+> (2) Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang Undang Dasar.

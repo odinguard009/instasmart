@@ -183,7 +183,7 @@
     "simpleExplanation": "MA itu yang mengadili perkara.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI 1945 naskah dalam satu naskah (Wikisumber); pasal disebut pada penjelasan kartu"
+      "reference": "UUD 1945 Pasal 24 ayat (2)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -207,11 +207,22 @@
     "simpleExplanation": "Setiap warga berhak sekolah.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI Tahun 1945 (naskah Wikisumber)"
+      "reference": "UUD 1945 Pasal 31 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 31 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "(1) Setiap warga negara berhak mendapat pendidikan."
+        }
+      ]
+    }
   },
   {
     "id": "twk5-hak-kesehatan",
@@ -495,10 +506,21 @@
     "simpleExplanation": "Kedaulatan di tangan rakyat.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI Tahun 1945 (naskah Wikisumber)"
+      "reference": "UUD 1945 Pasal 1 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 1 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "(2) Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang Undang Dasar."
+        }
+      ]
+    }
   }
 ]

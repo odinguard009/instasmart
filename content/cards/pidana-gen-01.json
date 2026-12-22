@@ -618,11 +618,22 @@
     "explanation": "Abolisi oleh Presiden.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
-      "reference": "KUHP (UU 1/1946 jo. KUHP; KUHP baru UU 1/2023), belum dicek ke naskah"
+      "reference": "UUD 1945 Pasal 14 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 14 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "(2) Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-022",

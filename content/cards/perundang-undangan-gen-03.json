@@ -1101,11 +1101,22 @@
     "explanation": "Peraturan desa diakui dan berlaku di desa.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011 Pasal 8 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 8 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pasal-telaah.md",
+          "quote": "(1) Jenis Peraturan Perundang-undangan selain sebagaimana dimaksud dalam Pasal 7 ayat (1) mencakup peraturan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi, Badan Pemeriksa Keuangan, Komisi Yudisial, Bank Indonesia, Menteri, badan, lembaga, atau komisi yang setingkat yang dibentuk dengan Undang-Undang atau Pemerintah atas perintah Undang-Undang, Dewan Perwakilan Rakyat Daerah Provinsi, Gubernur, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, Bupati/Walikota, Kepala Desa atau yang setingkat."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-040",

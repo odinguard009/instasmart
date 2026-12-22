@@ -113,11 +113,22 @@
     "explanation": "Asas nasional aktif.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 (KUHP)"
+      "reference": "UU 1/2023 Pasal 8 ayat (1) jo UU 1/2026 (hanya ayat (3) yang dihapus)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 8 ayat (1) jo UU 1/2026 (hanya ayat (3) yang dihapus)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-pasal-telaah.md",
+          "quote": "(1) Ketentuan pidana dalam Undang-Undang berlaku bagi setiap warga negara Indonesia yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-006",

@@ -125,3 +125,7 @@
 ## UU 4/2026 Pasal I angka 45 (Pasal 7 ayat (1) UU Bank Indonesia)
 
 > Bank Indonesia bertujuan mencapai stabilitas nilai rupiah, memelihara stabilitas Sistem Pembayaran, dan turut menjaga stabilitas Sistem Keuangan dalam rangka mendukung pertumbuhan ekonomi yang berkelanjutan.
+
+## UU 4/2026 Pasal I angka 58 (Pasal 1 angka 13 UU Perbankan Syariah)
+
+> Akad adalah kesepakatan tertulis antara Bank Syariah atau UUS dan pihak lain yang memuat adanya hak dan kewajiban bagi masing-masing pihak sesuai dengan Prinsip Syariah.

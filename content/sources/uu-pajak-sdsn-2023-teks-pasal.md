@@ -252,3 +252,7 @@
 ## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 8 ayat (1)
 
 > PASAL 8 (1) Wajib Pajak dengan kemauan sendiri dapat membetulkan Surat Pemberitahuan yang telah disampaikan dengan menyampaikan pernyataan tertulis dengan syarat Direktur Jenderal Pajak belum melakukan tindakan pemeriksaan. *****) (1a) Dalam hal pembetulan Surat Pemberitahuan sebagaimana dimaksud pada ayat (1) menyatakan rugi at
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (3)
+
+> (3) Keberatan harus diajukan dalam jangka waktu 3 (tiga) bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan atau pemungutan pajak sebagaimana dimaksud pada ayat (1) kecuali apabila Wajib Pajak dapat menunjukkan bahwa jangka waktu tersebut tidak dapat dipenuhi karena kead

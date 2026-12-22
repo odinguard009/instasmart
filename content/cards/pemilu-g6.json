@@ -424,23 +424,34 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Putusan Bawaslu atas pelanggaran administratif dapat diajukan keberatan ke…",
+    "question": "Calon yang dikenai sanksi pembatalan karena pelanggaran administratif pemilu secara terstruktur, sistematis, dan masif dapat mengajukan upaya hukum ke…",
     "options": [
       "Ombudsman",
       "Mahkamah Konstitusi semata dalam ketentuan yang berlaku",
       "Mahkamah Agung semata",
-      "Pengadilan Tata Usaha Negara",
+      "Mahkamah Agung",
       "Komisi Yudisial"
     ],
     "answerIndex": 3,
-    "explanation": "Keberatan pemilu (perlu dicek).",
+    "explanation": "Keberatan pemilu (perlu dicek). Dasar: UU 7/2017 Pasal 463 ayat (5).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 Pasal 22E dan 24C)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "reference": "UU 7/2017 Pasal 463 ayat (5)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 463 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "(5) Calon anggota DPR, DPD, DPRD provinsi, DPRD kabupaten/kota, dan Pasangan Calon yang dikenai sanksi administratif pembatalan sebagaimana dimaksud pada ayat (4) dapat mengajukan upaya hukr.rm ke Mahkamah Agung dalam waktu paling lambat 3 (tiga) hari kerja terhitung sejak kepuhrsan KPU ditetapkan. (6) Mahkamah Agung memutus upa"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g6-019",

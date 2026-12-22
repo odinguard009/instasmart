@@ -219,3 +219,7 @@
 ## UU 7/2017 Pasal 210 ayat (1)
 
 > (1) Daftar pemilih tetap sebagaimana dimaksud dalam Pasal 208 ayat (21 dapat dilengkapi daftar pemilih tambahan paling lambat 30 (tiga puluh) hari sebelum hari pemungutan suara. (21 Daftar pemilih tambahan sebagaimana dimaksud pada ayat (1) terdiri atas data Pemilih yang telah terdaftar dalam daftar pemilih tetap di suatu TPS yang karena keadaan tertentrr Pemilih tidak dapat menggunakan haknya untuk memilih di TPS tempat yang bersangkutan terdaftar (6) (3) Untuk. . .
+
+## UU 7/2017 Pasal 463 ayat (5)
+
+> (5) Calon anggota DPR, DPD, DPRD provinsi, DPRD kabupaten/kota, dan Pasangan Calon yang dikenai sanksi administratif pembatalan sebagaimana dimaksud pada ayat (4) dapat mengajukan upaya hukr.rm ke Mahkamah Agung dalam waktu paling lambat 3 (tiga) hari kerja terhitung sejak kepuhrsan KPU ditetapkan. (6) Mahkamah Agung memutus upa

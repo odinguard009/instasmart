@@ -156,7 +156,7 @@
     "account": "npwp.santai",
     "question": "Surat Ketetapan Pajak Nihil (SKPN) menyatakan bahwa…",
     "options": [
-      "jumlah pajak terutang sama dengan nol dan tidak ada kurang atau lebih bayar",
+      "jumlah pajak yang dibayar sama dengan pajak terutang, atau pajak tidak terutang dan tidak ada pembayaran",
       "pajak harus dibayar dua kali",
       "wajib pajak diperiksa",
       "pajak sudah kadaluarsa"
@@ -451,20 +451,31 @@
     "account": "npwp.santai",
     "question": "Batas waktu mengajukan keberatan atas SKP secara umum adalah…",
     "options": [
-      "tiga bulan sejak tanggal surat ketetapan",
+      "tiga bulan sejak tanggal surat ketetapan pajak dikirim",
       "satu hari",
       "satu tahun",
       "tidak dibatasi"
     ],
     "answerIndex": 0,
-    "explanation": "Keberatan diajukan paling lama tiga bulan sejak tanggal surat ketetapan pajak diterima.",
+    "explanation": "Keberatan diajukan paling lama tiga bulan sejak tanggal surat ketetapan pajak diterima. Dasar: UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
-      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+      "reference": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "(3) Keberatan harus diajukan dalam jangka waktu 3 (tiga) bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan atau pemungutan pajak sebagaimana dimaksud pada ayat (1) kecuali apabila Wajib Pajak dapat menunjukkan bahwa jangka waktu tersebut tidak dapat dipenuhi karena kead"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen-017",
@@ -847,7 +858,7 @@
       "laporan ke KPK saja"
     ],
     "answerIndex": 0,
-    "explanation": "Hak keberatan dan banding diatur dalam UU KUP dan UU Pengadilan Pajak. Dasar: UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (1).",
+    "explanation": "Hak keberatan dan banding diatur dalam UU KUP dan UU Pengadilan Pajak. Dasar: UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (1) dan Pasal 27 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
       "reference": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (1)"

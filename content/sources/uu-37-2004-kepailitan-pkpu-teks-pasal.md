@@ -97,3 +97,43 @@
 ## UU 37/2004 Pasal 1 angka 7
 
 > Pengadilan adalah Pengadilan Niaga dalam lingkungan peradilan umum. 8. Hakim Pengawas adalah hakim yang ditunjuk oleh Pengadilan dalam putusan pailit atau putusan penundaan kewajiban pembayaran utang. 9. Hari adalah hari kalender dan apabila hari terakhir dari suatu tenggang waktu jatuh pada hari Minggu atau hari libur, berlaku hari berikutnya. 10.
+
+## UU 37/2004 Pasal 70 ayat (1) dan (2)
+
+> (1) Kurator sebagaimana dimaksud dalam Pasal 69 adalah : a. Balai Harta Peninggalan; atau  b. Kurator lainnya. (2) Yang dapat menjadi Kurator sebagaimana dimaksud pada ayat (1) huruf b, adalah: a. orang perseorangan yang berdomisili di Indonesia, yang memiliki keahlian khusus yang dibutuhkan dalam rangka mengurus dan/atau membereskan harta pailit;
+
+## UU 37/2004 Pasal 15 ayat (1)
+
+> (1) Dalam putusan pernyataan pailit, harus diangkat Kurator dan seorang Hakim Pengawas yang ditunjuk dari hakim Pengadilan.
+
+## UU 37/2004 Pasal 115 ayat (1)
+
+> (1) Semua Kreditor wajib menyerahkan piutangnya masing-masing kepada Kurator
+
+## UU 37/2004 Pasal 1 angka 5
+
+> 5. Kurator adalah Balai Harta Peninggalan atau orang perseorangan yang diangkat oleh Pengadilan untuk mengurus dan memberes-kan harta Debitor Pailit di bawah pengawasan Hakim Pengawas sesuai dengan Undang-Undang ini.
+
+## UU 37/2004 Pasal 222 ayat (2)
+
+> (2) Debitor yang tidak dapat atau memperkirakan tidak akan dapat melanjutkan membayar utang-utangnya yang sudah jatuh waktu dan dapat ditagih, dapat memohon penundaan kewajiban pembayaran utang, dengan maksud untuk mengajukan rencana perdamaian yang meliputi tawaran pembayaran sebagian atau seluruh utang kepada Kreditor.
+
+## UU 37/2004 Pasal 202 ayat (1)
+
+> (1) Segera setelah kepada Kreditor yang telah dicocokkan, dibayarkan jumlah penuh piutang mereka, atau segera setelah daftar pembagian penutup menjadi mengikat maka berakhirlah kepailitan,
+
+## UU 37/2004 Pasal 166 ayat (1)
+
+> (1) Dalam hal pengesahan perdamaian telah memperoleh kekuatan hukum tetap, kepailitan berakhir.
+
+## UU 37/2004 Pasal 113 ayat (1)
+
+> (1) Paling lambat 14 (empat belas) hari setelah putusan pernyataan pailit diucapkan, Hakim Pengawas harus menetapkan: a. batas akhir pengajuan tagihan;
+
+## UU 37/2004 Pasal 2 ayat (1) dan (2)
+
+> (1) Debitor yang mempunyai dua atau lebih Kreditor dan tidak membayar lunas sedikitnya satu utang yang telah jatuh waktu dan dapat ditagih, dinyatakan pailit dengan putusan Pengadilan, baik atas permohonannya sendiri maupun atas permohonan satu atau lebih kreditornya.  (2) Permohonan sebagaimana dimaksud pada ayat (1) dapat juga diajukan oleh kejaksaan untuk kepentingan umum.
+
+## UU 37/2004 Pasal 185 ayat (1) dan (2)
+
+> (1) Semua benda harus dijual di muka umum sesuai dengan tata cara yang ditentukan dalam peraturan perundang-undangan. (2) Dalam hal penjualan di muka umum sebagaimana dimaksud pada ayat (1) tidak tercapai maka penjualan di bawah tangan dapat dilakukan dengan izin Hakim Pengawas.

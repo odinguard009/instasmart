@@ -668,18 +668,29 @@
       "sopir",
       "tetangga",
       "pedagang pasar sesuai ketentuan",
-      "debitur atau kreditur",
+      "Debitor atau Kreditor",
       "kepala desa"
     ],
     "answerIndex": 3,
-    "explanation": "Pemohon pailit.",
+    "explanation": "Pemohon pailit. Dasar: UU 37/2004 Pasal 2 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 2 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 2 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Debitor yang mempunyai dua atau lebih Kreditor dan tidak membayar lunas sedikitnya satu utang yang telah jatuh waktu dan dapat ditagih, dinyatakan pailit dengan putusan Pengadilan, baik atas permohonannya sendiri maupun atas permohonan satu atau lebih kreditornya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-023",
@@ -690,20 +701,31 @@
     "question": "Utang yang dapat menjadi dasar pailit harus…",
     "options": [
       "tidak diakui",
-      "jatuh tempo dan dapat ditagih",
+      "telah jatuh waktu dan dapat ditagih",
       "belum jatuh tempo",
       "tanpa dasar",
       "berupa janji lisan saja menurut ketentuan lain"
     ],
     "answerIndex": 1,
-    "explanation": "Syarat utang pailit.",
+    "explanation": "Syarat utang pailit. Dasar: UU 37/2004 Pasal 2 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 2 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 2 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Debitor yang mempunyai dua atau lebih Kreditor dan tidak membayar lunas sedikitnya satu utang yang telah jatuh waktu dan dapat ditagih, dinyatakan pailit dengan putusan Pengadilan, baik atas permohonannya sendiri maupun atas permohonan satu atau lebih kreditornya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-024",
@@ -720,14 +742,25 @@
       "menjadi saksi"
     ],
     "answerIndex": 0,
-    "explanation": "Kurator.",
+    "explanation": "Kurator. Dasar: UU 37/2004 Pasal 1 angka 5.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 1 angka 5"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 1 angka 5 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "5. Kurator adalah Balai Harta Peninggalan atau orang perseorangan yang diangkat oleh Pengadilan untuk mengurus dan memberes-kan harta Debitor Pailit di bawah pengawasan Hakim Pengawas sesuai dengan Undang-Undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-025",
@@ -797,20 +830,31 @@
     "question": "Penundaan kewajiban pembayaran utang (PKPU) memberi kesempatan kepada debitur untuk…",
     "options": [
       "menjual rumah tanpa izin menurut ketentuan lain",
-      "menyusun rencana pembayaran utang",
+      "mengajukan rencana perdamaian yang meliputi tawaran pembayaran sebagian atau seluruh utang",
       "menghilang",
       "membuat utang baru",
       "menghindari kreditur"
     ],
     "answerIndex": 1,
-    "explanation": "PKPU.",
+    "explanation": "PKPU. Dasar: UU 37/2004 Pasal 222 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 222 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 222 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(2) Debitor yang tidak dapat atau memperkirakan tidak akan dapat melanjutkan membayar utang-utangnya yang sudah jatuh waktu dan dapat ditagih, dapat memohon penundaan kewajiban pembayaran utang, dengan maksud untuk mengajukan rencana perdamaian yang meliputi tawaran pembayaran sebagian atau seluruh utang kepada Kreditor."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-028",
@@ -875,14 +919,25 @@
       "tidak punya jaminan"
     ],
     "answerIndex": 1,
-    "explanation": "Kreditur separatis.",
+    "explanation": "Kreditur separatis. Dasar: UU 37/2004 Pasal 55 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 55 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 55 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Dengan tetap memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 56, Pasal 57, dan Pasal 58, setiap Kreditor pemegang gadai, jaminan fidusia, hak tanggungan, hipotek, atau hak agunan atas kebendaan lainnya, dapat mengeksekusi haknya seolah-olah tidak terjadi kepailitan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-031",
@@ -1915,20 +1970,31 @@
     "question": "Kepailitan berakhir ketika…",
     "options": [
       "debitur pindah kota dan lainnya",
-      "harta pailit telah dibereskan dan utang terbayar sebagian atau seluruhnya",
+      "piutang Kreditor yang dicocokkan dibayar penuh atau daftar pembagian penutup menjadi mengikat",
       "kurator berganti",
       "debitur menikah",
       "hakim pensiun"
     ],
     "answerIndex": 1,
-    "explanation": "Berakhir pailit.",
+    "explanation": "Berakhir pailit. Dasar: UU 37/2004 Pasal 202 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 202 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 202 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Segera setelah kepada Kreditor yang telah dicocokkan, dibayarkan jumlah penuh piutang mereka, atau segera setelah daftar pembagian penutup menjadi mengikat maka berakhirlah kepailitan,"
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-070",
@@ -1941,17 +2007,28 @@
       "bekerja sebagai karyawan sesuai ketentuan",
       "hidup normal",
       "memilih makanan",
-      "mengurus dan menguasai hartanya sendiri",
+      "menguasai dan mengurus kekayaannya yang termasuk harta pailit",
       "beribadah"
     ],
     "answerIndex": 3,
-    "explanation": "Dampak pailit.",
+    "explanation": "Dampak pailit. Dasar: UU 37/2004 Pasal 24 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
-      "reference": "UU 40/2007; UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "reference": "UU 37/2004 Pasal 24 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 24 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Debitor demi hukum kehilangan haknya untuk menguasai dan mengurus kekayaannya yang termasuk dalam harta pailit, sejak tanggal putusan pernyataan pailit diucapkan."
+        }
+      ]
+    }
   }
 ]

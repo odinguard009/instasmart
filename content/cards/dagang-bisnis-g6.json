@@ -336,20 +336,31 @@
     "question": "PKPU atau penundaan kewajiban pembayaran utang bertujuan untuk…",
     "options": [
       "memaksa debitur pindah negara",
-      "memberi kesempatan debitur merestrukturisasi utang",
+      "mengajukan rencana perdamaian yang meliputi tawaran pembayaran sebagian atau seluruh utang",
       "mempercepat penjualan toko",
       "menghapus semua aset debitur",
       "menghentikan usaha tanpa alasan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "PKPU (perlu dicek).",
+    "explanation": "PKPU (perlu dicek). Dasar: UU 37/2004 Pasal 222 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 40/2007 tentang PT; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi)"
+      "reference": "UU 37/2004 Pasal 222 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 222 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(2) Debitor yang tidak dapat atau memperkirakan tidak akan dapat melanjutkan membayar utang-utangnya yang sudah jatuh waktu dan dapat ditagih, dapat memohon penundaan kewajiban pembayaran utang, dengan maksud untuk mengajukan rencana perdamaian yang meliputi tawaran pembayaran sebagian atau seluruh utang kepada Kreditor."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-012",
@@ -366,14 +377,25 @@
       "membuat undang-undang"
     ],
     "answerIndex": 1,
-    "explanation": "Tugas kurator (perlu dicek).",
+    "explanation": "Tugas kurator (perlu dicek). Dasar: UU 37/2004 Pasal 1 angka 5.",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 40/2007 tentang PT; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi)"
+      "reference": "UU 37/2004 Pasal 1 angka 5"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 1 angka 5 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "5. Kurator adalah Balai Harta Peninggalan atau orang perseorangan yang diangkat oleh Pengadilan untuk mengurus dan memberes-kan harta Debitor Pailit di bawah pengawasan Hakim Pengawas sesuai dengan Undang-Undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-013",
@@ -390,14 +412,25 @@
       "memegang hak jaminan kebendaan"
     ],
     "answerIndex": 4,
-    "explanation": "Kreditur separatis (perlu dicek).",
+    "explanation": "Kreditur separatis (perlu dicek). Dasar: UU 37/2004 Pasal 55 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
-      "reference": "UU 40/2007 tentang PT; UU 37/2004 tentang Kepailitan dan PKPU; KUHD (perlu dicek naskah resmi)"
+      "reference": "UU 37/2004 Pasal 55 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 37/2004 Pasal 55 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu-teks-pasal.md",
+          "quote": "(1) Dengan tetap memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 56, Pasal 57, dan Pasal 58, setiap Kreditor pemegang gadai, jaminan fidusia, hak tanggungan, hipotek, atau hak agunan atas kebendaan lainnya, dapat mengeksekusi haknya seolah-olah tidak terjadi kepailitan."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-014",

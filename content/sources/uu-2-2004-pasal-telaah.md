@@ -10,3 +10,7 @@
 ## UU 2/2004 Pasal 2
 
 > Pasal 2 Jenis Perselisihan Hubungan Industrial meliputi : a. perselisihan hak; b. perselisihan kepentingan; c. perselisihan pemutusan hubungan kerja; dan d. perselisihan antar serikat pekerja/serikat buruh hanya dalam satu perusahaan.
+
+## UU 2/2004 Pasal 1
+
+> Perundingan bipartit adalah perundingan antara pekerja/buruh atau serikat pekerja/serikat buruh dengan pengusaha untuk menyelesaikan perselisihan hubungan industrial.

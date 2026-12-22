@@ -26,3 +26,7 @@
 ## UU 20/2025 Pasal 231
 
 > (3) Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum dengan ketentuan bahwa Terdakwa atau Advokatnya selalu mendapat giliran terakhir.
+
+## UU 20/2025 Pasal 170
+
+> (1) Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan umum.

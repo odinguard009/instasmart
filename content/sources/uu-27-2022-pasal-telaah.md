@@ -15,3 +15,7 @@
 ## UU 27/2022 Pasal 20
 
 > (1) meliputi: persetujuan yang sah secara eksplisit dari Subjek Data Pribadi untuk 1 (satu) atau beberapa tujuan tertentu yang telah disampaikan oleh Pengendali Data Pribadi kepada Subjek Data Pribadi; pemenuhan kewajiban perjanjian dalam hal Subjek Data Pribadi merupakan salah satu pihak atau untuk memenuhi permintaan Subjek Data Pribadi pada saat akan melakukan perjanjian; pemenuhan kewajiban hukum dari Pengendali Data Pribadi sesuai dengan ketentuan peraturan perundang-undangan; pemenuhan pelindungan kepentingan vital Subjek Data Pribadi; pelaksanaan tugas dalam rangka kepentingan umum, pelayanan publik, atau pelaksanaan kewenangan Pengendali Data Pribadi berdasarkan peraturan perundang-undangan; dan/atau pemenuhan kepentingan yang sah lainnya dengan memperhatikan tu
+
+## UU 27/2022 Pasal 43
+
+> Pengendali Data Pribadi wajib menghapus Data Pribadi dalam hal: Data Pribadi tidak lagi diperlukan untuk pencapaian tujuan pemrosesan Data Pribadi;

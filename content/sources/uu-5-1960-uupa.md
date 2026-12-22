@@ -245,3 +245,7 @@
 
 > d. badan hukum asing yang mempunyai perwakilan di Indonesia.
 
+
+## UU 5/1960 (judul)
+
+> NOMOR 5 TAHUN 1960 TENTANG PERATURAN DASAR POKOK - POKOK AGRARIA

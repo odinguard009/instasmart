@@ -244,12 +244,12 @@
       "tidak dibatasi"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 233 KUHAP: banding diajukan dalam tujuh hari.",
+    "explanation": "Sesuai Pasal 285 ayat (2) KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 285 ayat (2) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -313,12 +313,12 @@
       "jaksa saja"
     ],
     "answerIndex": 0,
-    "explanation": "Berita acara dibuat pejabat yang berwenang dalam pemeriksaan.",
+    "explanation": "Sesuai Pasal 36 ayat (1) KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 36 ayat (1) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -428,12 +428,12 @@
       "nomor rekening"
     ],
     "answerIndex": 0,
-    "explanation": "Surat dakwaan memuat uraian tindak pidana.",
+    "explanation": "Sesuai Pasal 75 ayat (2) huruf b KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 75 ayat (2) huruf b (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -566,12 +566,12 @@
       "TUN"
     ],
     "answerIndex": 0,
-    "explanation": "Tipiring diperiksa dengan acara khusus.",
+    "explanation": "Sesuai Pasal 258 ayat (1)-(2) KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 258 ayat (1)-(2) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -581,20 +581,21 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Pemeriksaan cepat diterapkan pada perkara…",
+    "question": "Acara pemeriksaan cepat diterapkan pada perkara…",
     "options": [
-      "yang sederhana dan tidak rumit",
-      "yang berat dan kompleks",
-      "korupsi besar",
-      "narkotika lintas negara"
+      "tindak pidana ringan dengan ancaman penjara paling lama 6 bulan atau denda paling banyak kategori II",
+      "semua tindak pidana korupsi",
+      "semua perkara yang rumit",
+      "perkara terorisme",
+      "perkara dengan ancaman pidana mati"
     ],
     "answerIndex": 0,
-    "explanation": "Acara cepat untuk perkara sederhana.",
+    "explanation": "Sesuai Pasal 258 ayat (2) KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 258 ayat (2) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -796,12 +797,12 @@
       "saksi meninggal"
     ],
     "answerIndex": 0,
-    "explanation": "Pemeriksaan tambahan dilakukan bila berkas belum lengkap.",
+    "explanation": "Sesuai Pasal 61 ayat (2)-(3) KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 61 ayat (2)-(3) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -834,20 +835,21 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Terdakwa berhak mengajukan keberatan atas dakwaan dalam bentuk…",
+    "question": "Menurut KUHAP baru, terdakwa yang berpendapat pengadilan tidak berwenang atau surat dakwaan harus dibatalkan dapat mengajukan…",
     "options": [
-      "eksepsi",
-      "gugatan perdata",
-      "banding langsung",
-      "laporan polisi"
+      "pledoi",
+      "perlawanan (keberatan atas dakwaan)",
+      "replik",
+      "duplik",
+      "kasasi"
     ],
-    "answerIndex": 0,
-    "explanation": "Eksepsi adalah keberatan atas dakwaan.",
+    "answerIndex": 1,
+    "explanation": "Sesuai Pasal 206 ayat (1) KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 206 ayat (1) (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1026,12 +1028,12 @@
       "panitera"
     ],
     "answerIndex": 0,
-    "explanation": "Jaksa berwenang sebagai penuntut umum sesuai KUHAP.",
+    "explanation": "Sesuai Pasal 1 angka 10 KUHAP (UU 20/2025).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 1 angka 10 (teks jdih.kemnaker.go.id)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

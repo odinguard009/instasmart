@@ -143,14 +143,25 @@
       "kepala desa semata"
     ],
     "answerIndex": 2,
-    "explanation": "SPT tahunan (perlu dicek UU KUP).",
+    "explanation": "SPT tahunan (perlu dicek UU KUP). Dasar: UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 1 angka 11.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP; UU PPh; UU PPN; UU HPP 7/2021)",
-      "reference": "UU 6/1983 jo. UU 16/2009 tentang KUP; UU 7/2021 tentang HPP (perlu dicek naskah resmi)"
+      "reference": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 1 angka 11"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 1 angka 11 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Surat Pemberitahuan adalah surat yang oleh Wajib Pajak digunakan untuk melaporkan penghitungan dan/atau pembayaran pajak, objek pajak dan/atau bukan objek pajak, dan/atau harta dan kewajiban sesuai dengan ketentuan peraturan perundang-undangan perpajakan. ***) 12. Surat Pemberitahuan Masa adalah Sur"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g6-006",

@@ -192,3 +192,63 @@
 ## UU Bea Meterai Pasal 3 ayat (1)
 
 > Bea Meterai dikenakan atas : a. Dokumen yang dibuat sebagai alat untuk menerangkan mengenai suatu kejadian yang bersifat perdata; dan b. Dokumen yang digunakan sebagai alat bukti di pengadilan. (2) Dokumen yang bersifat perdata sebagaimana
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 1 angka 11
+
+> Surat Pemberitahuan adalah surat yang oleh Wajib Pajak digunakan untuk melaporkan penghitungan dan/atau pembayaran pajak, objek pajak dan/atau bukan objek pajak, dan/atau harta dan kewajiban sesuai dengan ketentuan peraturan perundang-undangan perpajakan. ***) 12. Surat Pemberitahuan Masa adalah Sur
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 17A ayat (1)
+
+> PASAL 17A (1) Direktur Jenderal Pajak, setelah melakukan pemeriksaan, menerbitkan Surat Ketetapan Pajak Nihil apabila jumlah kredit pajak atau jumlah pajak yang dibayar sama dengan jumlah pajak yang terutang, atau pajak tidak terutang dan tidak ada kredit pajak atau tidak ada pembayaran pajak. ***) (2) Tata cara penerbitan Surat Ketetapan Pajak Nihil diatur dengan atau berdasarkan Peraturan Menteri Keuangan. ***) Pen
+
+## UU Perpajakan (SDSN 2023) UU 7/1983 (PPh) Pasal 22 ayat (1)
+
+> PASAL 22 (1) Menteri Keuangan dapat menetapkan: a. bendahara pemerintah untuk memungut pajak sehubungan dengan pembayaran atas penyerahan barang; b. badan-badan tertentu untuk memungut pajak dari Wajib Pajak yang melakukan kegiatan di bidang impor atau kegiatan usaha di bidang lain; dan c. Wajib Pajak badan tertentu untuk memungut pajak dari pembeli atas penjualan barang yang tergolong sangat mewah. i*****) (2) Keten
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 13 ayat (1)
+
+> PASAL 13 (1) Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak Kurang Bayar dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak setelah dilakukan tindakan pemeriksaan dalam hal sebagai berikut: ******) a. terdapat pajak yang tidak atau kurang dibayar; b. Surat Pemberitahuan tidak disampaikan dalam jangka waktu sebagaimana dimaksud dalam Pasal 3 ayat (3) dan setelah ditegur secara tertulis tidak disampaikan pada waktunya sebagaimana ditentukan dalam Surat Teguran;
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 17 ayat (1)
+
+> PASAL 17 (1) Direktur Jenderal Pajak, setelah melakukan pemeriksaan, menerbitkan Surat Ketetapan Pajak Lebih Bayar apabila jumlah kredit pajak atau jumlah pajak yang dibayar lebih besar daripada jumlah pajak yang terutang. ***) (2) Berdasarkan permohonan Wajib Pajak, Direktur Jenderal Pajak, setelah meneliti kebenaran pembayaran
+
+## UU Perpajakan (SDSN 2023) UU 8/1983 (PPN) Pasal 4 ayat (1)
+
+> PASAL 4 (1) Pajak Pertambahan Nilai dikenakan atas: ***) a. penyerahan Barang Kena Pajak di dalam Daerah Pabean yang dilakukan oleh Pengusaha; b. impor Barang Kena Pajak; c. penyerahan Jasa Kena Pajak di dalam Daerah Pabean yang dilakukan oleh Pengusaha; d. pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean; e. pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean; f. ekspor Barang Kena Pajak Berwujud oleh Pengusaha Kena Pajak; g.eksp
+
+## UU Perpajakan (SDSN 2023) UU 7/1983 (PPh) Pasal 2 ayat (1)
+
+> PASAL 2 *******) (1) Yang menjadi subjek pajak adalah: a. 1. orang pribadi; dan 2. warisan yang belum terbagi sebagai satu kesatuan menggantikan yang berhak; b. badan; dan c. bentuk usaha tetap. (1a) Bentuk usaha tetap merupakan subjek pajak yang perlakuan perpajakannya dipersamakan dengan subjek pa
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 7 ayat (1)
+
+> PASAL 7 (1) Apabila Surat Pemberitahuan tidak disampaikan dalam jangka waktu sebagaimana dimaksud dalam Pasal 3 ayat (3) atau batas waktu perpanjangan penyampaian Surat Pemberitahuan sebagaimana dimaksud dalam Pasal 3 ayat (4), dikenai sanksi administrasi berupa denda sebesar Rp500.000,00 (lima ratus ribu rupiah) untuk Surat Pemberitahuan Masa Pajak Pertambahan Nilai, Rp100.000,00 (seratus ribu rupiah) untuk Surat Pemberitahuan Masa lainnya, dan sebesar Rp1.000.000,00 (satu juta rupiah) untuk Su
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 14 ayat (1)
+
+> PASAL 14 (1) Direktur Jenderal Pajak dapat menerbitkan Surat Tagihan Pajak apabila: ******) a. Pajak Penghasilan dalam tahun berjalan tidak atau kurang dibayar; b. dari hasil penelitian terdapat kekurangan pembayaran pajak sebagai akibat salah tulis dan/atau salah hitung; c. Wajib Pajak dikenai sanksi administratif berupa denda dan/atau bunga; d. pengusaha yang telah dikukuhkan sebagai Pengusaha Kena Pajak, tetapi tidak membuat faktur pajak atau terlambat membuat faktur pajak; e. pengusaha yang telah dikukuhkan sebagai Pengusaha Kena Pajak yang tidak mengisi faktur pajak secara lengkap sebagai
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (1)
+
+> PASAL 25 (1) Wajib Pajak dapat mengajukan keberatan hanya kepada Direktur Jenderal Pajak atas suatu: ***) a. Surat Ketetapan Pajak Kurang Bayar; b. Surat Ketetapan Pajak Kurang Bayar Tambahan; c. Surat Ketetapan Pajak Nihil; d. Surat Ketetapan Pajak Lebih Bayar; atau e. pemotongan atau pemungutan pajak oleh pihak ketiga berdasarkan ketentuan peraturan perundang-undangan perpajakan. (2) Keberatan diajukan secara tertu
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 1 angka 6
+
+> Nomor Pokok Wajib Pajak adalah nomor yang diberikan kepada Wajib Pajak sebagai sarana dalam administrasi perpajakan yang dipergunakan sebagai tanda pengenal diri atau identitas Wajib Pajak dalam melaksanakan hak dan kewajiban perpajakannya. ***) 7. M
+
+## UU Perpajakan (SDSN 2023) UU 8/1983 (PPN) Pasal 5 ayat (1)
+
+> PASAL 5 (1) Di samping pengenaan Pajak Pertambahan Nilai sebagaimana dimaksud dalam Pasal 4 ayat (1), dikenai juga Pajak Penjualan atas Barang Mewah terhadap: ***) a. penyerahan Barang Kena Pajak yang tergolong mewah yang dilakukan oleh pengusaha yang menghasilkan barang tersebut di dalam Daerah Pabean dalam kegiatan usaha atau pekerjaannya; dan b. impor Barang Kena Pajak yang tergolong mewah. (2) Pajak Penjualan ata
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 19 ayat (1)
+
+> PASAL 19 *******) (1) Apabila Surat Ketetapan Pajak Kurang Bayar atau Surat Ketetapan Pajak Kurang Bayar Tambahan, serta Surat Keputusan Pembetulan, Surat Keputusan Keberatan, Putusan Banding atau Putusan Peninjauan Kembali, yang menyebabkan jumlah pajak yang masih harus dibayar bertambah, pada saat atau kurang dibayar, atas jatuh tempo pelunasan tidak jumlah pajak yang tidak atau kurang dibayar itu dikenai sanksi administratif berupa bunga sebesar tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan untuk seluruh masa, yang dihitung sejak berakhirnya tanggal jatuh tempo sampai dengan tanggal pembayaran atau tanggal diterbitkannya Surat Tagihan Pajak, dan dikenakan paling lama 24 (dua
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 29 ayat (1)
+
+> PASAL 29 (1) Direktur Jenderal Pajak berwenang melakukan pemeriksaan untuk menguji kepatuhan pemenuhan kewajiban perpajakan Wajib Pajak dan untuk tujuan lain dalam rangka melaksanakan ketentuan peraturan perundang-undangan perpajakan. ***) (2) Untuk keperluan pemeriksaan, petugas pemeriksa harus mem
+
+## UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 8 ayat (1)
+
+> PASAL 8 (1) Wajib Pajak dengan kemauan sendiri dapat membetulkan Surat Pemberitahuan yang telah disampaikan dengan menyampaikan pernyataan tertulis dengan syarat Direktur Jenderal Pajak belum melakukan tindakan pemeriksaan. *****) (1a) Dalam hal pembetulan Surat Pemberitahuan sebagaimana dimaksud pada ayat (1) menyatakan rugi at

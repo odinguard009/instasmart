@@ -405,14 +405,25 @@
       "pajak yang terutang sama dengan nol"
     ],
     "answerIndex": 4,
-    "explanation": "SKPN: nihil.",
+    "explanation": "SKPN: nihil. Dasar: UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 17A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 17A ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 17A ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "PASAL 17A (1) Direktur Jenderal Pajak, setelah melakukan pemeriksaan, menerbitkan Surat Ketetapan Pajak Nihil apabila jumlah kredit pajak atau jumlah pajak yang dibayar sama dengan jumlah pajak yang terutang, atau pajak tidak terutang dan tidak ada kredit pajak atau tidak ada pembayaran pajak. ***) (2) Tata cara penerbitan Surat Ketetapan Pajak Nihil diatur dengan atau berdasarkan Peraturan Menteri Keuangan. ***) Pen"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-016",

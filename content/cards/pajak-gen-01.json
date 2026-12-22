@@ -288,11 +288,22 @@
     "explanation": "PKP berdasar omzet sesuai ketentuan. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 3A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 3A ayat (1)"
+      "reference": "UU 8/1983 Pasal 3A"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1983 Pasal 3A",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1983-pasal-telaah.md",
+          "quote": "(1) huruf a, huruf c, huruf f, huruf g, dan huruf h, kecuali pengusaha kecil yang batasannya ditetapkan oleh Menteri Keuangan, wajib melaporkan usahanya untuk dikukuhkan sebagai Pengusaha Kena Pajak, dan wajib memungut, menyetor, dan melaporkan Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah yang terutang.***) (1a) Pengusaha Kecil sebagaimana dimaksud pada ayat"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-011",

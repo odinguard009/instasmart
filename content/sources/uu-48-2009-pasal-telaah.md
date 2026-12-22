@@ -26,3 +26,11 @@
 ## UU 48/2009 Pasal 2
 
 > (1) Peradilan dilakukan "DEMI KEADILAN BERDASARKAN KETUHANAN YANG MAHA ESA".
+
+## UU 48/2009 Pasal 17
+
+> (3) Seorang hakim wajib mengundurkan diri dari persidangan apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga, atau hubungan suami atau istri meskipun telah bercerai, dengan ketua, salah seorang hakim anggota, jaksa, advokat, atau panitera.
+
+## UU 48/2009 Pasal 13
+
+> (1) Semua sidang pemeriksaan pengadilan adalah terbuka untuk umum, kecuali undang-undang menentukan lain.

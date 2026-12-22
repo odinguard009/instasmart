@@ -19,3 +19,7 @@
 ## UU 8/1983 Pasal 4A
 
 > h. jasa kesenian dan hiburan, meliputi semua jenis jasa yang dilakukan oleh pekerja seni dan hiburan yang merupakan objek pajak daerah dan retribusi daerah
+
+## UU 8/1983 Pasal 3A
+
+> (1) huruf a, huruf c, huruf f, huruf g, dan huruf h, kecuali pengusaha kecil yang batasannya ditetapkan oleh Menteri Keuangan, wajib melaporkan usahanya untuk dikukuhkan sebagai Pengusaha Kena Pajak, dan wajib memungut, menyetor, dan melaporkan Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah yang terutang.***) (1a) Pengusaha Kecil sebagaimana dimaksud pada ayat

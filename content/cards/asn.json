@@ -47,11 +47,22 @@
     "explanation": "Pegawai ASN = Pegawai Negeri Sipil dan Pegawai Pemerintah dengan Perjanjian Kerja.",
     "source": {
       "title": "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
-      "reference": "Pasal 1, 6"
+      "reference": "UU 20/2023 Pasal 1"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-pasal-telaah.md",
+          "quote": "Pasal 1 Dalam Undang-Undang ini yang dimaksud dengan: 1. Aparatur Sipil Negara yang selanjutnya disingkat ASN adalah profesi bagi pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja yang bekerja pada instansi pemerintah. 2. Pegawai Aparatur Sipil Negara yang selanjutnya disebut Pegawai ASN adalah pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja yang diangkat oleh pejabat pembina kepegawaian dan diserahi tugas dalam suatu jabatan pemerintahan atau diserahi tugas negara lainnya dan diberikan penghasilan berdasarkan peraturan perundang­ undangan. 3. Pegawai Negeri Sipil yang selanjutnya disingkat PNS adalah warga negara Indonesia yang memenuhi syarat tertentu, diangkat sebagai Pegawai ASN secara tetap oleh pejabat pembina kepegawaian untu"
+        }
+      ]
+    }
   },
   {
     "id": "asn-akuntabel",

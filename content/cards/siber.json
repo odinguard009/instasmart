@@ -186,11 +186,22 @@
     "explanation": "Pasal 20 ayat (2): persetujuan, perjanjian, kewajiban hukum, kepentingan vital, tugas pelayanan publik/kewenangan, dan kepentingan sah lainnya.",
     "source": {
       "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
-      "reference": "Pasal 20"
+      "reference": "UU 27/2022 Pasal 20"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": false
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 27/2022 Pasal 20",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pasal-telaah.md",
+          "quote": "(1) meliputi: persetujuan yang sah secara eksplisit dari Subjek Data Pribadi untuk 1 (satu) atau beberapa tujuan tertentu yang telah disampaikan oleh Pengendali Data Pribadi kepada Subjek Data Pribadi; pemenuhan kewajiban perjanjian dalam hal Subjek Data Pribadi merupakan salah satu pihak atau untuk memenuhi permintaan Subjek Data Pribadi pada saat akan melakukan perjanjian; pemenuhan kewajiban hukum dari Pengendali Data Pribadi sesuai dengan ketentuan peraturan perundang-undangan; pemenuhan pelindungan kepentingan vital Subjek Data Pribadi; pelaksanaan tugas dalam rangka kepentingan umum, pelayanan publik, atau pelaksanaan kewenangan Pengendali Data Pribadi berdasarkan peraturan perundang-undangan; dan/atau pemenuhan kepentingan yang sah lainnya dengan memperhatikan tu"
+        }
+      ]
+    }
   },
   {
     "id": "siber-notifikasi",

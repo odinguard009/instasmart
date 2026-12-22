@@ -27,3 +27,11 @@
 ## UU 7/2017 Pasal 60
 
 > c. melaksanakan pemungutan dan penghitungan suara di rps;
+
+## UU 7/2017 Pasal 13
+
+> Pasal 13 KPU berwenang: a. menetapkan tata ke$a KpU, KpU provinsi, KpUIGbupaten/Kota, ppK, pps, Kpps,'ppLN, dan KppsLli; b. menetapkan Peraturan KpU untuk setiap tahapan pemilu; c. menetapkan peserta pemilu; d. menetapkan dan m€ngumumkan hasil rekapitulasiperghitungan suara tingkat nasional berdasarkan hasilrekapitulasi penghitungan suara di KpU provinsi-";t"ilPemilu Presiden dan Wakit presiden dan untuk pemiluanggota DPR serta hasil rekapitulasi penghitungan suara disetiap KPU provinsi untuk pemilu ""gi.* ipD derrgar,membuat berita acara penghitungan sGrra dan sertiffrathasil penghitungan suara; e. menerbitkan keputusan KpU unttrk mengesahkan hasilPemilu dan mengumurnkannya; f. menetapkan . . . h. i. R E p u J.Tn= t,',?o=| * .,, o -L4- . menetapkan dan mengumumkan pgro
+
+## UU 7/2017 Pasal 60
+
+> Pasal 60 KPPS bertugas: a. mengumumkan daftar pemilih tetap di TpS; b. menyerahkan daftar pemilih tetap kepada saksi peserta Pemilu yang hadir dan Pengawas TpS dan dalam hal peserta Pemilu tidak memiliki saksi, daftar pemilih tetap diseratrkan kepada Peserta Pemilu; c. melaksanakan pemungutan dan penghitungan suara di rps; d. membuat berita acara pemungutan dan penghihrngan suara serta membuat sertifikat penghitungan suara dan wajib menyeratrkannya kepada saksi peserta pemilu, pengawas TPS, dan PPK melalui ppS; e. melaksanakan tugas lain yang diberikan oleh Kpu, Kpu Provinsi, KPU lhbupaten/Kota, ppK, dan pps sesuai dengan perahrran penrndang-undangan ; f. meny-ampaikan surat undangan atau pemberitahuan kepada pemilih sesuai dengan daftar pemilih tetap ,rrrttrtmenggunaka

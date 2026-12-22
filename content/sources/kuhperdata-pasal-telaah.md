@@ -10,3 +10,11 @@
 ## KUHPerdata Pasal 1874
 
 > Yang dianggap sebagai tulisan di bawah tangan adalah akta yang ditandatangani di bawah tangan, surat, daftar, surat urusan rumah tangga dan tulisan-tulisan yang lain yang dibuat tanpa perantaraan seorang pejabat umum.
+
+## KUHPerdata Pasal 916
+
+> Pasal 916 Legitieme portie dan anak yang lahir di luar perkawinan tetapi telah diakui dengan sah, ialah seperdua dari bagian yang oleh undang-undang sedianya diberikan kepada anak di luar kawin itu pada pewarisan karena kematian. Pasal 91ba Dalam hal untuk menghitung legitieme portie harus diperhatikan para ahli waris yang menjadi ahli waris karena kematian tetapi bukan legitimaris (ahli waris menurut undang-undang), maka bila kepada orang-orang lain daripada ahli waris termasud itu dihibahkan, baik dengan akta semasa hidup maupun dengan surat wasiat, jumlah yang lebih besar daripada bagian yang dapat dikenakan penetapan bila para ahli waris demikian tidak ada, hibah-hibah yang dimaksud itu harus dipotong sampai sama dengan jumlah yang diperbolehkan tersebut dan tuntuta
+
+## KUHPerdata Pasal 1912
+
+> Pasal 1912 Orang yang belum genap lima belas tahun, orang yang berada di bawah pengampuan karena dungu, gila atau mata gelap, atau orang yang atas perintah Hakim telah dimasukkan dalam tahanan selama perkara diperiksa Pengadilan tidak dapat diterima sebagai saksi. Hakim boleh mendengar anak yang belum dewasa atau orang yang berada di bawah pengampuan yang kadang-kadang dapat berpikir saat itu tanpa suatu penyumpahan, tetapi keterangan mereka hanya dapat dianggap sebagai penjelasan. Juga Hakim tidak boleh mempercayai apa yang menurut orang tak cakap itu telah didengarnya, dilihatnya, dihadirinya dan dialaminya, biarpun itu semua disertai keterangan tentang bagaimana ia mengetahuinya; Hakim hanya boleh menggunakannya untuk mengetahui dan mendapatkan petunjuk-petunjuk ke a

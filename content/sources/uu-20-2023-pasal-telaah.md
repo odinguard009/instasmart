@@ -43,3 +43,19 @@
 ## UU 20/2023 Pasal 1
 
 > Pejabat Pembina Kepegawaian adalah pejabat yang mempunyai kewenangan menetapkan pengangkatan, pemindahan, dan pemberhentian
+
+## UU 20/2023 Pasal 26
+
+> (1) Presiden selaku pemegang kekuasaan pemerintahan merupakan pemegang kekuasaan tertinggi dalam kebijakan, pembinaan profesi, dan Manajemen ASN.
+
+## UU 20/2023 Pasal 4
+
+> Pasal 4 Kode etik dan kode perilaku bertujuan untuk menjaga martabat dan kehormatan ASN serta kepentingan bangsa dan negara. Nilai dasar ASN dijabarkan dalam kode etik dan kode perilaku ASN sebagai berikut: a. berorientasi pelayanan, yaitu komitmen memberikan pelayanan prima demi kepuasan masyarakat, meliputi: 1. memahami dan memenuhi kebutuhan masyarakat; 2. ramah, cekatan, solutif, dan dapat diandalkan; dan 3. melakukan perbaikan tiada henti; b. akuntabel, yaitu bertanggung jawab atas kepercayaan yang diberikan, meliputi: 1. melaksanakan tugas dengan JUJur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi; 2. menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien; dan 3. tidak menyalahgunakan kewenangan jabatan; c. kom
+
+## UU 20/2023 Pasal 1
+
+> Pasal 1 Dalam Undang-Undang ini yang dimaksud dengan: 1. Aparatur Sipil Negara yang selanjutnya disingkat ASN adalah profesi bagi pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja yang bekerja pada instansi pemerintah. 2. Pegawai Aparatur Sipil Negara yang selanjutnya disebut Pegawai ASN adalah pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja yang diangkat oleh pejabat pembina kepegawaian dan diserahi tugas dalam suatu jabatan pemerintahan atau diserahi tugas negara lainnya dan diberikan penghasilan berdasarkan peraturan perundang­ undangan. 3. Pegawai Negeri Sipil yang selanjutnya disingkat PNS adalah warga negara Indonesia yang memenuhi syarat tertentu, diangkat sebagai Pegawai ASN secara tetap oleh pejabat pembina kepegawaian untu
+
+## UU 20/2023 Pasal 60
+
+> (1) dalam waktu paling lambat 5 (lima) tahun PNS yang bersangkutan diberhentikan dengan hormat. Pasal 61 ... SK No 202826 A PRESIDEN REPUBLIK INDONESIA - 27 -

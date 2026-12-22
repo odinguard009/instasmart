@@ -6,3 +6,7 @@
 ## UU 2/2004 Pasal 1
 
 > 12. Mediator Hubungan Industrial yang selanjutnya disebut mediator adalah pegawai instansi pemerintah yang bertanggung jawab di bidang ketenagakerjaan yang memenuhi syarat-syarat sebagai mediator yang ditetapkan oleh Menteri
+
+## UU 2/2004 Pasal 2
+
+> Pasal 2 Jenis Perselisihan Hubungan Industrial meliputi : a. perselisihan hak; b. perselisihan kepentingan; c. perselisihan pemutusan hubungan kerja; dan d. perselisihan antar serikat pekerja/serikat buruh hanya dalam satu perusahaan.

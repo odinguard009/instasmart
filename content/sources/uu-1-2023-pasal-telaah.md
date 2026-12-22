@@ -31,3 +31,27 @@
 ## UU 1/2023 Pasal 132
 
 > (1) Kewenangan penuntutan dinyatakan gugur jika: a. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama; b. tersangka atau terdakwa meninggal dunia;
+
+## UU 1/2023 Pasal 607
+
+> (1) Setiap Orang yang: a. menempatkan, mentransfer, mengalihkan, membelanjakan, membayarkan, menghibahkan, menitipkan, membawa ke luar negeri, mengubah bentuk, menukarkan dengan mata uang atau Surat berharga atau perbuatan lain atas Harta Kekayaan yang diketahuinya atau patut diduganya merupakan hasil Tindak Pidana dengan tujuan menyembunyikan atau menyamarkan asal usul Harta Kekayaan, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan pidana denda paling banyak kategori VII; b. menyembunyikan atau menyamarkan asal usul, sumber, lokasi, peruntukan, pengalihan hak-hak, atau kepemilikan yang sebenarnya atas Harta Kekayaan yang diketahuinya atau patut diduganya merupakan hasil Tindak Pidana, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun
+
+## UU 1/2023 Pasal 20
+
+> Pasal 20 Setiap Orang dipidana sebagai pelaku Tindak Pidana jika: a. melakukan sendiri Tindak Pidana; b. melakukan Tindak Pidana dengan perantaraan alat atau menyuruh orang lain yang tidak dapat dipertan ggun gj awabkan ; c. turut serta melakukan Tindak Pidana; atau d. menggerakkan orang lain supaya melakukan Tindak Pidana dengan cara memberi atau menjanjikan sesuatu, menyalahgunakan kekuasaan atau martabat, melakukan Kekerasan, menggunakan Ancaman Kekerasan, melakukan penyesatan, atau dengan memberi kesempatan, sarana, atau keterangan. Pasal 21 . . . SK No l610l0A www.peraturan.go.id I ll - 11- Pasal 2 I
+
+## UU 1/2023 Pasal 24
+
+> (1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan. (21 Tindak Pidana aduan harus ditentukan secara tegas dalam Undang-Undang.
+
+## UU 1/2023 Pasal 31
+
+> Pasal 31 Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.
+
+## UU 1/2023 Pasal 39
+
+> Pasal 39 Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/ atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan. SK No l610l5 A
+
+## UU 1/2023 Pasal 32
+
+> Pasal 32 Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.

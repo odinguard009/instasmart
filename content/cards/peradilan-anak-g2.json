@@ -64,7 +64,7 @@
     "topicId": "peradilan-anak",
     "subTopicId": "batas-umur",
     "account": "ruang.anak",
-    "question": "Anak menurut UU SPPA adalah seseorang yang belum berusia…",
+    "question": "Anak Korban menurut UU SPPA adalah anak yang mengalami penderitaan akibat tindak pidana dan belum berumur…",
     "options": [
       "16 tahun",
       "17 tahun",
@@ -73,14 +73,25 @@
       "18 tahun"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 1 angka 3: anak berkonflik dengan hukum adalah anak yang belum berumur 18 tahun (dan telah berumur 12 tahun).",
+    "explanation": "Dasar: UU 11/2012 Pasal 1 angka 4.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 1 angka 3 dan angka 4 (asal salinan belum tercatat)"
+      "reference": "UU 11/2012 Pasal 1 angka 4"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 1 angka 4 (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Anak yang Menjadi Korban Tindak Pidana yang selanjutnya disebut Anak Korban adalah anak yang belum berumur 18 (delapan belas) tahun yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang disebabkan oleh tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-004",
@@ -217,23 +228,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Musyawarah diversi melibatkan…",
+    "question": "Proses Diversi dilakukan melalui musyawarah dengan melibatkan…",
     "options": [
       "hanya jaksa",
       "hanya polisi",
       "hanya advokat dan lainnya",
       "hanya hakim",
-      "anak, orang tua, korban, dan pihak terkait"
+      "Anak dan orang tua/Walinya, korban, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 8 ayat (1): musyawarah Diversi melibatkan anak dan orang tua/wali, korban dan/atau orang tua/wali, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional.",
+    "explanation": "Dasar: UU 11/2012 Pasal 8 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 8 ayat (1) (asal salinan belum tercatat)"
+      "reference": "UU 11/2012 Pasal 8 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 8 ayat (1) (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 8 (1) Proses Diversi dilakukan melalui musyawarah dengan melibatkan Anak dan orang tua/ Walinya, korban dan/atau orang tua/ Walinya, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional berdasarkan pendekatan Keadilan Restoratif."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-009",
@@ -300,23 +322,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Pembimbing kemasyarakatan wajib membuat laporan penelitian kemasyarakatan untuk…",
+    "question": "Pembimbing Kemasyarakatan membuat laporan penelitian kemasyarakatan untuk kepentingan…",
     "options": [
       "menentukan pemilu",
       "menghukum orang tua dan lainnya",
       "menentukan pajak",
       "menghapus perkara",
-      "membantu hakim menentukan langkah penyelesaian"
+      "Diversi, penyidikan, penuntutan, dan persidangan"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 60 UU SPPA.",
+    "explanation": "Dasar: UU 11/2012 Pasal 65.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 65"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 65 (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 65 Pembimbing Kemasyarakatan bertugas: a. membuat laporan penelitian kemasyarakatan untu k kepentingan Diversi , me lakukan pendampingan, pembimbingan, dan pengawasan terhadap Anak selama proses Diversi dan pelaksanaan kesepakatan, termasuk melaporkan nya kepada pengadilan apabila Diversi tidak dilaksanakan; b. membuat laporan penelitian kemasyar akatan untuk kepentingan penyidikan, penuntutan, dan persidangan dalam perkara Anak , baik di dalam maupun di luar sidang, termasuk di dalam"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-012",
@@ -464,7 +497,7 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Anak yang ditahan ditempatkan di…",
+    "question": "Tempat sementara bagi Anak selama proses peradilan berlangsung disebut…",
     "options": [
       "rumah pribadi",
       "Lembaga Penempatan Anak Sementara (LPAS)",
@@ -473,14 +506,25 @@
       "rumah ibadah"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1 angka 21: LPAS adalah tempat sementara bagi Anak selama proses peradilan berlangsung.",
+    "explanation": "Dasar: UU 11/2012 Pasal 1 angka 21.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 1 angka 21 (asal salinan belum tercatat)"
+      "reference": "UU 11/2012 Pasal 1 angka 21"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 1 angka 21 (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "20. Lembaga Pembinaan Khusus Anak yang selanjutnya disingkat LPKA adalah lembaga atau tempat Anak menjalani masa pidananya. 21. Lembaga . . . - 5 - 21. Lembaga Penempatan Anak Sementara yang selanjutnya disingkat LPAS adalah tempat sementara bagi Anak selama proses peradilan berlangsung. 22."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-017",
@@ -724,23 +768,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Anak saksi tindak pidana berhak atas…",
+    "question": "Dalam pemberitaan di media cetak atau elektronik, identitas Anak Saksi…",
     "options": [
-      "perlindungan identitas dan keamanan",
+      "wajib dirahasiakan dalam pemberitaan",
       "penahanan",
       "uang tunai dari pelaku dan lainnya",
       "gelar",
       "pekerjaan tetap"
     ],
     "answerIndex": 0,
-    "explanation": "Hak anak saksi.",
+    "explanation": "Dasar: UU 11/2012 Pasal 19 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 19 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 19 ayat (1) (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 19 (1) Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-026",
@@ -1305,23 +1360,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Hak anak untuk didengar pendapatnya dalam proses peradilan disebut…",
+    "question": "Asas SPPA yang berkaitan dengan hak Anak untuk didengar pendapatnya adalah…",
     "options": [
       "hak pilih",
       "hak suara partai dan lainnya",
       "hak kepemilikan",
-      "hak partisipasi anak",
+      "penghargaan terhadap pendapat Anak",
       "hak paten"
     ],
     "answerIndex": 3,
-    "explanation": "Hak partisipasi.",
+    "explanation": "Dasar: UU 11/2012 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 2 (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 2 Sistem Peradilan Pidana Anak dilaksanakan berdasarkan asas: a. pelindungan; b. keadilan; c. nondiskriminasi; d. kepentingan terbaik bagi Anak; e. penghargaan terhadap pendapat Anak; f. kelangsungan hidup dan tumbuh kembang Anak; g. pembinaan dan pembimbingan Anak; h. proporsional; i. perampasan kemerdekaan dan pemidanaan sebagai upaya terakhir; dan j. penghindaran pembalasan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-047",
@@ -1388,23 +1454,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Asas penyelesaian perkara anak yang mengutamakan kepentingan terbaik anak disebut…",
+    "question": "Asas SPPA yang mengutamakan kepentingan Anak dalam setiap keputusan disebut asas…",
     "options": [
-      "the best interest of the child",
+      "kepentingan terbaik bagi Anak",
       "audi et alteram partem dan lainnya",
       "lex specialis",
       "res judicata",
       "ne bis in idem"
     ],
     "answerIndex": 0,
-    "explanation": "Asas kepentingan terbaik anak.",
+    "explanation": "Dasar: UU 11/2012 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 2 (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 2 Sistem Peradilan Pidana Anak dilaksanakan berdasarkan asas: a. pelindungan; b. keadilan; c. nondiskriminasi; d. kepentingan terbaik bagi Anak; e. penghargaan terhadap pendapat Anak; f. kelangsungan hidup dan tumbuh kembang Anak; g. pembinaan dan pembimbingan Anak; h. proporsional; i. perampasan kemerdekaan dan pemidanaan sebagai upaya terakhir; dan j. penghindaran pembalasan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-050",
@@ -1851,23 +1928,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Pidana tambahan bagi anak berupa perampasan barang hasil tindak pidana dapat dijatuhkan jika…",
+    "question": "Pidana tambahan bagi Anak terdiri atas perampasan keuntungan yang diperoleh dari tindak pidana atau…",
     "options": [
       "pengacara setuju",
       "tetangga menuntut dan lainnya",
-      "diatur oleh undang-undang",
+      "pemenuhan kewajiban adat",
       "hakim suka",
       "jaksa minta"
     ],
     "answerIndex": 2,
-    "explanation": "Pidana tambahan dalam SPPA.",
+    "explanation": "Dasar: UU 11/2012 Pasal 71 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 71 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 71 ayat (2) (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(2) Pidana tambahan terdiri atas: a. perampasan keuntungan yang diperoleh dari tindak pidana; atau b. pemenuhan kewajiban adat. (3) Apabila dalam hukum materiil diancam pidana kumulatif berupa penjara dan denda, pidana denda diganti dengan pelatihan kerja. (4) Pidana yang dijatuhkan kepada Anak"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-067",

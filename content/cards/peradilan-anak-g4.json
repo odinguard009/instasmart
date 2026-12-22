@@ -1371,23 +1371,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Pelaku anak dapat dikenai tindakan berupa penyerahan kepada…",
+    "question": "Tindakan yang dapat dikenakan kepada Anak meliputi pengembalian kepada orang tua/Wali dan penyerahan kepada…",
     "options": [
       "pemilik warung sesuai ketentuan",
-      "negara atau lembaga pembinaan tertentu",
+      "seseorang",
       "tetangga",
       "penjual",
       "pedagang"
     ],
     "answerIndex": 1,
-    "explanation": "Tindakan penyerahan (perlu dicek).",
+    "explanation": "Dasar: UU 11/2012 Pasal 82 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 82 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 82 ayat (1) (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(1) Tindakan yang dapat dikenakan kepada Anak meliputi: a. pengembalian kepada orang tua/Wali; b. penyerahan kepada seseorang; c. perawatan di rumah sakit jiwa; d. perawatan di LPKS; e. kewajiban . . . - 38 - e. kewajiban mengikuti pendidikan formal dan/atau pelatihan yang diadakan oleh pemerintah atau badan swasta; f. pencabutan surat izin mengemudi; dan/atau g. perbaikan akibat tindak pidana. (2) Tindakan sebagaimana dimaksud pada ayat (1) huruf d, huruf e, dan huruf f dikenakan paling lama 1 (satu) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-047",
@@ -1583,23 +1594,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Hak anak untuk didengar pendapatnya dalam proses peradilan termasuk…",
+    "question": "Asas SPPA yang berkaitan dengan hak Anak untuk didengar pendapatnya adalah…",
     "options": [
       "hak bersuara di pemilu",
       "hak memilih presiden",
-      "hak partisipasi anak",
+      "penghargaan terhadap pendapat Anak",
       "hak menjadi pejabat",
       "hak menjadi hakim"
     ],
     "answerIndex": 2,
-    "explanation": "Hak partisipasi anak.",
+    "explanation": "Dasar: UU 11/2012 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 2 (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 2 Sistem Peradilan Pidana Anak dilaksanakan berdasarkan asas: a. pelindungan; b. keadilan; c. nondiskriminasi; d. kepentingan terbaik bagi Anak; e. penghargaan terhadap pendapat Anak; f. kelangsungan hidup dan tumbuh kembang Anak; g. pembinaan dan pembimbingan Anak; h. proporsional; i. perampasan kemerdekaan dan pemidanaan sebagai upaya terakhir; dan j. penghindaran pembalasan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-054",
@@ -1690,23 +1712,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "batas-umur",
     "account": "ruang.anak",
-    "question": "Anak yang belum berusia 12 tahun dalam tindak pidana biasanya ditangani dengan…",
+    "question": "Jika anak belum berumur 12 tahun diduga melakukan tindak pidana, Penyidik, Pembimbing Kemasyarakatan, dan Pekerja Sosial dapat memutuskan untuk…",
     "options": [
       "denda tanpa batas",
       "hukuman mati",
       "penjara seumur hidup dan lainnya",
       "pengasingan",
-      "pendekatan pembinaan dan perlindungan"
+      "menyerahkannya kembali kepada orang tua/Wali"
     ],
     "answerIndex": 4,
-    "explanation": "Penanganan usia di bawah 12.",
+    "explanation": "Dasar: UU 11/2012 Pasal 21 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 21 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 21 ayat (1) (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 21 (1) Dalam hal Anak belum berumur 12 (dua belas) tahun melakukan atau diduga melakukan tindak pidana, Penyidik, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional mengambil keputusan untuk: a. menyerahkannya kembali kepada orang tua/Wali; atau b. mengikutsertakannya dalam program pendidikan, pembinaan, dan pembimbingan di instansi pemerintah atau LPKS di instansi yang menangani bidang kesejahteraan sosial , baik di tingkat pusat maupun daerah , paling lama 6 (enam) bulan. (2) Keputusan sebagaimana dimaksud pada ayat (1) diserahkan ke pengadilan untuk ditetapkan dalam waktu"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-058",
@@ -1869,23 +1902,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Anak yang dijadikan saksi berhak atas…",
+    "question": "Dalam pemberitaan di media cetak atau elektronik, identitas Anak Saksi…",
     "options": [
-      "perlindungan identitas dan keamanan",
+      "wajib dirahasiakan dalam pemberitaan",
       "hukuman saksi",
       "pembayaran pribadi atau sejenisnya",
       "pemaksaan bersaksi",
       "pengumuman nama"
     ],
     "answerIndex": 0,
-    "explanation": "Perlindungan saksi anak.",
+    "explanation": "Dasar: UU 11/2012 Pasal 19 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 19 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 19 ayat (1) (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Pasal 19 (1) Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-065",

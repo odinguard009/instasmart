@@ -658,23 +658,34 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Penjatuhan putusan bagi anak harus memuat…",
+    "question": "Sebelum menjatuhkan putusan perkara Anak, Hakim wajib mempertimbangkan…",
     "options": [
       "hobi hakim",
       "nama tetangga",
-      "pertimbangan tentang kepentingan anak",
+      "laporan penelitian kemasyarakatan dari Pembimbing Kemasyarakatan",
       "jadwal makan",
       "daftar harga barang dan lainnya"
     ],
     "answerIndex": 2,
-    "explanation": "Isi putusan anak.",
+    "explanation": "Dasar: UU 11/2012 Pasal 60 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 60 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 60 ayat (3) (teks hasil ekstraksi jdih.kemenkeu.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(3) Hakim wajib mempertimbangkan laporan penelitian kemasyarakatan dari Pembimbing Kemasyarakatan sebelum menjatuhkan putusan perkara."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-026",

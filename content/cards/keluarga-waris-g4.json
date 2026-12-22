@@ -206,14 +206,25 @@
       "di jalan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 42 UU 1/1974.",
+    "explanation": "Pasal 42 UU 1/1974. Dasar: UU 1/1974 Pasal 42.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KHI; KUHPerdata Buku II tentang waris; hukum waris Islam)",
-      "reference": "UU 1/1974; KHI; KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "UU 1/1974 Pasal 42"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/1974 Pasal 42 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Anak yang sah adalah anak yang dilahirkan dalam atau sebagai akibat perkawinan yang sah."
+        }
+      ]
+    }
   },
   {
     "id": "keluarga-waris-g4-010",

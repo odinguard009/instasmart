@@ -3,6 +3,8 @@
 > Diambil pada 12 November 2026 dari naskah terkonsolidasi di DataHukum (situs agregator, bukan naskah resmi): https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html
 > Menurut halaman itu: disahkan 10 November 1995, LN Tahun 1995 Nomor 64; diubah UU 4/2023 tentang P2SK (dan sebagian lagi oleh UU 4/2026 serta UU 1/2026 untuk pasal pidana). Yang dikutip adalah rumusan terakhir di halaman itu. Pasal yang belum diubah masih menyebut "Bapepam"; fungsi Bapepam kini dijalankan OJK. Teks dikutip apa adanya; butir huruf ditampilkan sebagai tanda "-" karena hurufnya tidak ikut di salinan. Ancaman pidana tidak dikutip. Semua kartu dari sumber ini needsVerification sampai dicocokkan dengan naskah resmi.
 
+> Catatan 22 Desember 2026: kutipan tambahan di akhir berkas diambil dari (a) salinan resmi UU 8/1995 di ojk.go.id untuk pasal yang tidak diubah, (b) salinan UU 4/2023 untuk pasal yang diubah (teks hasil ekstraksi PDF, salah baca OCR "rn" menjadi "m" dikoreksi), (c) Pasal 100A versi UU 4/2026 dari spplaw.id (pihak ketiga, hasil ekstraksi): https://spplaw.id/korpus/pasal/UU-04-2026/pasal_~i_angka_66_pasal_100~a
+
 ## Pasal 1 (sebagian definisi; nomor angka tidak ikut di salinan)
 
 > Bursa Efek adalah penyelenggara pasar di pasar modal untuk transaksi bursa.  
@@ -192,3 +194,7 @@
 > - pembatalan pendaftaran.  
 > (3)  
 > Ketentuan lebih lanjut mengenai sanksi administratif sebagaimana dimaksud dalam ayat (1) dan ayat (2) ditetapkan dengan Peraturan Pemerintah.
+
+## UU 8/1995 jo. UU 4/2026 Pasal 100A ayat (2)
+
+> Dalam menetapkan untuk tidak melanjutkan ke tahap penyelidikan sebagaimana dimaksud pada ayat (1), Otoritas Jasa Keuangan melakukan penilaian dengan mempertimbangkan: a. nilai transaksi dari tindak pidana atau dampak tindak pidana; b. ada atau tidak adanya penyelesaian atas kerugian yang timbul akibat tindak pidana; c. akibat tindak pidana terhadap kegiatan penawaran dan/atau perdagangan Efek secara keseluruhan; dan d. dampak kerugian terhadap sistem Pasar Modal atau kepentingan pemodal atau investor dan/atau masyarakat.

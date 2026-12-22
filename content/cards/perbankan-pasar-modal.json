@@ -953,15 +953,26 @@
       "Jabatan dan popularitas pelaku"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 100A ayat (1)-(2); bila tidak dilanjutkan, OJK dapat menjatuhkan sanksi administratif dan/atau perintah tertulis (ayat (3)).",
+    "explanation": "Pasal 100A ayat (1)-(2); bila tidak dilanjutkan, OJK dapat menjatuhkan sanksi administratif dan/atau perintah tertulis (ayat (3)). Dasar: UU 8/1995 jo. UU 4/2026 Pasal 100A ayat (2).",
     "source": {
       "title": "UU No. 8 Tahun 1995 tentang Pasar Modal sebagaimana diubah UU 4/2023 (P2SK), naskah terkonsolidasi",
-      "reference": "Pasal 100A",
+      "reference": "UU 8/1995 jo. UU 4/2026 Pasal 100A ayat (2)",
       "url": "https://www.datahukum.com/peraturan/UU_8_Tahun_1995.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1995 jo. UU 4/2026 Pasal 100A ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Dalam menetapkan untuk tidak melanjutkan ke tahap penyelidikan sebagaimana dimaksud pada ayat (1), Otoritas Jasa Keuangan melakukan penilaian dengan mempertimbangkan: a. nilai transaksi dari tindak pidana atau dampak tindak pidana; b. ada atau tidak adanya penyelesaian atas kerugian yang timbul akibat tindak pidana; c. akibat tindak pidana terhadap kegiatan penawaran dan/atau perdagangan Efek secara keseluruhan; dan d. dampak kerugian terhadap sistem Pasar Modal atau kepentingan pemodal atau investor dan/atau masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-pm-sanksi-admin",

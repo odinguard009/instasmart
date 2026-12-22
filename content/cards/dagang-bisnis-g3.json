@@ -110,14 +110,25 @@
       "jaksa"
     ],
     "answerIndex": 0,
-    "explanation": "Pemberhentian direksi oleh RUPS.",
+    "explanation": "Pemberhentian direksi oleh RUPS. Dasar: UU 40/2007 Pasal 105 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 105 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 105 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Anggota Direksi dapat diberhentikan sewaktu-waktu berdasarkan keputusan RUPS dengan menyebutkan alasannya."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g3-006",
@@ -134,12 +145,12 @@
       "utang bank"
     ],
     "answerIndex": 0,
-    "explanation": "Dividen dari laba.",
+    "explanation": "Dividen dari laba. Dasar: UU 40/2007 Pasal 71 ayat (2) dan Pasal 71 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 71 ayat (2) dan Pasal 71 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -158,14 +169,25 @@
       "50 persen"
     ],
     "answerIndex": 1,
-    "explanation": "Cadangan wajib 20% (Pasal 70).",
+    "explanation": "Cadangan wajib 20% (Pasal 70). Dasar: UU 40/2007 Pasal 70 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004, KUH Perdata, UU 5/1999)",
-      "reference": "UU 40/2007; UU 37/2004; KUH Perdata; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 40/2007 Pasal 70 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 70 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Penyisihan laba bersih sebagaimana dimaksud pada ayat (1) dilakukan sampai cadangan mencapai paling sedikit 20 % (dua puluh persen) dari jumlah modal yang ditempatkan dan disetor."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g3-008",

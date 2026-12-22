@@ -160,7 +160,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 77",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-2010-pasal-telaah.md",
+          "quote": "Pasal 77 Untuk kepentingan pemeriksaan di sidang pengadilan, terdakwa wajib membuktikan bahwa Harta Kekayaannya bukan merupakan hasil tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-tppu-tanpa-predikat",

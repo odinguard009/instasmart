@@ -199,7 +199,7 @@
       "tanggung jawab tanpa batas",
       "tanggung jawab pidana",
       "tidak ada tanggung jawab",
-      "tanggung jawab hanya sebatas saham yang dimiliki"
+      "tidak bertanggung jawab atas kerugian perseroan melebihi saham yang dimiliki"
     ],
     "answerIndex": 4,
     "explanation": "Tanggung jawab terbatas. Dasar: UU 40/2007 Pasal 3 ayat (1).",
@@ -207,9 +207,20 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
       "reference": "UU 40/2007 Pasal 3 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 3 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Pemegang saham Perseroan tidak bertanggung jawab secara pribadi atas perikatan yang dibuat atas nama Perseroan dan tidak bertanggung jawab atas kerugian Perseroan melebihi saham yang dimiliki."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-008",
@@ -267,7 +278,7 @@
     "account": "pasal.dagang",
     "question": "Pendirian PT dilakukan dengan akta notaris, dan status badan hukum diperoleh setelah didaftarkan kepada…",
     "options": [
-      "Menteri yang menangani hukum",
+      "Menteri",
       "RT",
       "camat",
       "kepala desa sesuai ketentuan",
@@ -279,9 +290,20 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
       "reference": "UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 7 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Perseroan memperoleh status badan hukum setelah didaftarkan kepada Menteri dan mendapatkan bukti pendaftaran."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-011",
@@ -362,7 +384,7 @@
     "question": "Penggabungan (merger) PT berarti…",
     "options": [
       "saham dibuang",
-      "dua perseroan atau lebih bergabung menjadi satu",
+      "satu perseroan atau lebih menggabungkan diri dengan perseroan lain yang telah ada",
       "modal dikurangi tanpa dasar",
       "perseroan dibubarkan begitu saja dan lainnya",
       "satu perseroan dibagi dua"
@@ -373,9 +395,20 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
       "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 9"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Penggabungan adalah perbuatan hukum yang dilakukan oleh satu Perseroan atau lebih untuk menggabungkan diri dengan Perseroan lain yang telah ada yang mengakibatkan aktiva dan pasiva dari Perseroan yang menggabungkan diri beralih karena hukum kepada Perseroan yang menerima penggabungan dan selanjutnya status badan hukum Perseroan yang menggabungkan diri berakhir karena hukum."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-014",
@@ -491,7 +524,7 @@
     "question": "Perseroan terbuka adalah perseroan yang…",
     "options": [
       "hanya dimiliki satu orang dan lainnya",
-      "sahamnya dijual kepada publik melalui pasar modal",
+      "Perseroan Publik atau perseroan yang melakukan penawaran umum saham di bidang pasar modal",
       "tidak punya pengurus",
       "tidak punya saham",
       "dimiliki keluarga saja"
@@ -502,9 +535,20 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
       "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 7"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 7 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Perseroan Terbuka adalah Perseroan Publik atau Perseroan yang melakukan penawaran umum saham, sesuai dengan ketentuan peraturan perundang-undangan di bidang pasar modal."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-018",
@@ -1717,7 +1761,7 @@
     "account": "pasal.dagang",
     "question": "Pemisahan (spin off) perseroan berarti…",
     "options": [
-      "perseroan membagi usahanya menjadi dua perseroan atau lebih",
+      "perseroan memisahkan usaha sehingga aktiva dan pasiva beralih kepada perseroan lain",
       "perseroan dijual ke pemerintah atau sejenisnya",
       "modal dihapus",
       "perseroan menghilang",
@@ -1729,9 +1773,20 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
       "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 12"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 12 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Pemisahan adalah perbuatan hukum yang dilakukan oleh Perseroan untuk memisahkan usaha yang mengakibatkan seluruh aktiva dan pasiva Perseroan beralih karena hukum kepada 2 (dua) Perseroan atau lebih atau sebagian aktiva dan pasiva Perseroan beralih karena hukum kepada 1 (satu) Perseroan atau lebih."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-065",
@@ -1741,7 +1796,7 @@
     "account": "pasal.dagang",
     "question": "Akuisisi perseroan berarti…",
     "options": [
-      "pengambilalihan saham yang menyebabkan perubahan pengendali",
+      "pengambilalihan saham yang mengakibatkan beralihnya pengendalian atas perseroan",
       "penjualan tanah",
       "pengurangan karyawan dan lainnya",
       "pembagian dividen",
@@ -1753,9 +1808,20 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan; KUHD)",
       "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 11"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 11 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Pengambilalihan adalah perbuatan hukum yang dilakukan oleh badan hukum atau orang perseorangan untuk mengambil alih saham Perseroan yang mengakibatkan beralihnya pengendalian atas Perseroan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g4-066",

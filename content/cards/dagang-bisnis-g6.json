@@ -173,7 +173,7 @@
     "options": [
       "tanpa batas",
       "seluruh harta pribadinya",
-      "hanya sebesar nilai saham yang dimiliki",
+      "tidak bertanggung jawab atas kerugian perseroan melebihi saham yang dimiliki",
       "tidak bertanggung jawab sama sekali semata karena tidak aktif",
       "sesuai jabatan semata"
     ],
@@ -183,9 +183,20 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
       "reference": "UU 40/2007 Pasal 3 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 Pasal 3 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Pemegang saham Perseroan tidak bertanggung jawab secara pribadi atas perikatan yang dibuat atas nama Perseroan dan tidak bertanggung jawab atas kerugian Perseroan melebihi saham yang dimiliki."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-g6-007",
@@ -803,7 +814,7 @@
     "question": "Perseroan terbuka adalah perseroan yang…",
     "options": [
       "hanya dimiliki pemerintah daerah dalam ketentuan yang berlaku",
-      "sahamnya ditawarkan kepada publik",
+      "Perseroan Publik atau perseroan yang melakukan penawaran umum saham di bidang pasar modal",
       "tidak boleh menjual saham",
       "tidak punya pemegang saham",
       "hanya dimiliki satu orang semata"
@@ -814,8 +825,19 @@
       "title": "Latihan buatan sendiri (UU 40/2007 tentang Perseroan Terbatas; UU 37/2004 tentang Kepailitan dan PKPU; KUHD)",
       "reference": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 7"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 40/2007 jo. UU 6/2023 Pasal 1 angka 7 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Perseroan Terbuka adalah Perseroan Publik atau Perseroan yang melakukan penawaran umum saham, sesuai dengan ketentuan peraturan perundang-undangan di bidang pasar modal."
+        }
+      ]
+    }
   }
 ]

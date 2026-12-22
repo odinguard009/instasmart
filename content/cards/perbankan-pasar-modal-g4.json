@@ -1536,14 +1536,29 @@
       "KPK"
     ],
     "answerIndex": 1,
-    "explanation": "Peredaran uang.",
+    "explanation": "Bank Indonesia satu-satunya lembaga yang berwenang mengedarkan Rupiah; pencetakan juga dilakukan BI (Pasal 14 ayat (1)). Dasar: UU 7/2011 Pasal 16 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2011 Pasal 16 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2011 Pasal 16 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2011-mata-uang-teks-pasal.md",
+          "quote": "Bank Indonesia merupakan satu satunya lembaga yang berwenang mengedarkan Rupiah kepada masyarakat."
+        },
+        {
+          "sourceFile": "uu-7-2011-mata-uang-teks-pasal.md",
+          "quote": "Pencetakan Rupiah dilakukan oleh Bank Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g4-059",

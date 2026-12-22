@@ -69,18 +69,29 @@
       "peraturan dibuat tanpa lembaga",
       "peraturan dibuat siapa saja",
       "peraturan dibuat hakim sendiri",
-      "peraturan dibentuk oleh lembaga yang berwenang",
+      "dibuat oleh lembaga negara atau pejabat Pembentuk yang berwenang",
       "peraturan dibuat warga"
     ],
     "answerIndex": 3,
-    "explanation": "Asas kelembagaan Pasal 5 huruf b.",
+    "explanation": "Peraturan harus dibuat pejabat atau lembaga yang berwenang. Dasar: UU 12/2011 Penjelasan Pasal 5 huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf b (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"asas kelembagaan atau pejabat pembentuk yang tepat\" adalah bahwa setiap jenis Per aturan Perundang-undangan harus dibuat oleh lembaga negara atau pejabat Pembentuk Peraturan Perundang-undangan yang berwenang."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-072",

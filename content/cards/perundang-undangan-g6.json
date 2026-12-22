@@ -763,7 +763,7 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Peraturan perundang-undangan yang bertentangan dengan UUD dapat diuji oleh…",
+    "question": "Jika suatu Undang-Undang diduga bertentangan dengan UUD 1945, pengujiannya dilakukan oleh…",
     "options": [
       "Mahkamah Agung dalam ketentuan yang berlaku",
       "KPK",
@@ -772,14 +772,25 @@
       "Ombudsman"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 24C UUD 1945.",
+    "explanation": "Uji UU terhadap UUD adalah kewenangan MK. Dasar: UU 12/2011 Pasal 9 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 tentang pembentukan peraturan perundang-undangan; UUD NRI 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019; UUD NRI 1945 Pasal 24A dan 24C (perlu dicek naskah resmi)"
+      "reference": "UU 12/2011 Pasal 9 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 9 ayat (1) (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "(1) Dalam hal suatu Undang-Undang diduga bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pengujiannya dilakukan oleh Mahkamah Konstitusi."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g6-032",

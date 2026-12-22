@@ -110,20 +110,31 @@
     "account": "hierarki.uu",
     "question": "Asas kejelasan rumusan dalam pembentukan peraturan berarti…",
     "options": [
-      "rumusan jelas, sistematis, dan mudah dipahami",
-      "rumusan sengaja dibuat rumit",
-      "rumusan tanpa bahasa Indonesia",
-      "rumusan rahasia"
+      "bahasa hukum yang jelas dan mudah dimengerti",
+      "bahasa asing agar berlaku internasional",
+      "rumusan yang sengaja terbuka untuk ditafsirkan bebas",
+      "istilah daerah yang beragam"
     ],
     "answerIndex": 0,
-    "explanation": "Asas kejelasan rumusan mengharuskan bahasa yang jelas.",
+    "explanation": "Rumusan harus sistematis, dengan bahasa hukum yang jelas. Dasar: UU 12/2011 Penjelasan Pasal 5 huruf f.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf f"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf f (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"asas kejelasan rumusan\" adala h bahwa setiap Peraturan Perundang-undangan harus memenuhi persyaratan teknis penyusunan Peraturan Perundang-undangan, sistematika, pilihan kata atau istilah, serta bahasa hukum yang jelas dan mudah dimengerti"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-006",
@@ -133,20 +144,31 @@
     "account": "hierarki.uu",
     "question": "Asas kesesuaian jenis dan materi muatan berarti…",
     "options": [
-      "materi muatan sesuai dengan jenis peraturannya",
-      "materi muatan bebas di semua jenis",
-      "materi muatan hanya UUD",
-      "materi muatan dari kepala desa"
+      "materi muatan yang tepat sesuai dengan jenis dan hierarki",
+      "materi yang sama untuk semua jenis peraturan",
+      "materi yang dipilih menurut anggaran",
+      "materi yang disusun tanpa melihat hierarki"
     ],
     "answerIndex": 0,
-    "explanation": "Materi muatan harus sesuai jenis peraturannya.",
+    "explanation": "Materi muatan harus sesuai jenis dan hierarki. Dasar: UU 12/2011 Penjelasan Pasal 5 huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf c (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"asas kesesuaian antara jenis, hierarki, dan materi muatan\" adalah bahwa dalam Pembentukan Peraturan Perundang-undangan harus bena r- benar memperhatikan materi muatan yang tepat sesuai dengan jenis dan hierarki Peraturan Perundang-undangan. Huruf d"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-007",
@@ -841,22 +863,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Lembaga yang berwenang menyatakan peraturan daerah bertentangan dengan UU adalah…",
+    "question": "Jika peraturan di bawah Undang-Undang diduga bertentangan dengan Undang-Undang, pengujiannya dilakukan oleh…",
     "options": [
-      "MA",
-      "KPK",
-      "Ombudsman",
-      "KPU"
+      "Mahkamah Agung",
+      "Mahkamah Konstitusi",
+      "Komisi Yudisial",
+      "Dewan Perwakilan Rakyat"
     ],
     "answerIndex": 0,
-    "explanation": "Pengujian perda terhadap UU dilakukan MA.",
+    "explanation": "Uji peraturan di bawah UU terhadap UU adalah kewenangan MA. Dasar: UU 12/2011 Pasal 9 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "UU 12/2011 Pasal 9 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Pasal 9 ayat (2) (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "(2) Dalam hal suatu Peraturan Perundang-undangan di bawah Undang-Undang diduga bertentangan dengan Undang-Undang, pengujiannya dilakukan oleh Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-035",

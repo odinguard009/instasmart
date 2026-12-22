@@ -235,20 +235,31 @@
     "account": "hierarki.uu",
     "question": "Asas kedayagunaan dan kehasilgunaan berarti…",
     "options": [
-      "peraturan dibuat karena benar-benar dibutuhkan dan bermanfaat",
+      "peraturan dibuat karena memang benar-benar dibutuhkan dan bermanfaat",
       "semua warga boleh ikut menyusun",
       "peraturan berlaku surut",
       "peraturan hanya untuk pejabat"
     ],
     "answerIndex": 0,
-    "explanation": "Asas ini menghendaki peraturan benar-benar dibutuhkan dan bermanfaat bagi masyarakat.",
+    "explanation": "Asas kedayagunaan dan kehasilgunaan menekankan kebutuhan dan manfaat. Dasar: UU 12/2011 Penjelasan Pasal 5 huruf e.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
-      "reference": "UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan"
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf e"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf e (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"asas kedayagunaan dan kehasilgunaan\" adalah bahwa setiap Peraturan Perundang- undangan dibuat karena memang benar-benar dibutuhkan dan bermanfaat dalam mengatur kehidupan bermasyarakat, berbangsa, dan bernegara."
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-010",
@@ -258,20 +269,31 @@
     "account": "hierarki.uu",
     "question": "Asas keterbukaan dalam pembentukan peraturan berarti…",
     "options": [
-      "masyarakat memperoleh kesempatan memberi masukan",
+      "transparan dan terbuka sehingga masyarakat mempunyai kesempatan memberikan masukan",
       "rahasia negara dibuka seluruhnya",
       "peraturan tidak perlu diumumkan",
       "semua proses dilakukan tertutup"
     ],
     "answerIndex": 0,
-    "explanation": "Asas keterbukaan memberi kesempatan masyarakat memberi masukan secara bermakna.",
+    "explanation": "Keterbukaan: proses transparan dan masyarakat dapat memberi masukan. Dasar: UU 12/2011 Penjelasan Pasal 5 huruf g.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
-      "reference": "UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan"
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf g"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf g (teks ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"asas keterbukaan\" adalah bahw a dalam Pembentukan Peraturan Perundang-undangan mula i dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan bersifat transparan dan terbuka. Dengan demikian, seluruh lapisan masyaraka t mempunyai kesempatan yang seluas-luasnya untuk memberikan masukan"
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-011",

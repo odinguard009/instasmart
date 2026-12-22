@@ -205,3 +205,31 @@
 ## UU 12/2011 Pasal 9 ayat (1) jo. UU 13/2022
 
 > Pasal 9 (1) Dalam hal suatu Undang-Undang diduga bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pengujiannya dilakukan oleh Mahkamah Konstitusi. (2) Dalam hal suatu Peraturan Perundang-undangan di bawah Undang-Undang diduga bertentangan dengan Undang-Undang, pengujiannya dilakukan oleh Mahkamah Agung.
+
+## UU 12/2011 Penjelasan Pasal 5 huruf e
+
+> Yang dimaksud dengan "asas kedayagunaan dan kehasilgunaan" adalah bahwa setiap Peraturan Perundang- undangan dibuat karena memang benar-benar dibutuhkan dan bermanfaat dalam mengatur kehidupan bermasyarakat, berbangsa, dan bernegara.
+
+## UU 12/2011 Penjelasan Pasal 5 huruf g
+
+> Yang dimaksud dengan "asas keterbukaan" adalah bahw a dalam Pembentukan Peraturan Perundang-undangan mula i dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan bersifat transparan dan terbuka. Dengan demikian, seluruh lapisan masyaraka t mempunyai kesempatan yang seluas-luasnya untuk memberikan masukan
+
+## UU 12/2011 Penjelasan Pasal 5 huruf f
+
+> Yang dimaksud dengan "asas kejelasan rumusan" adala h bahwa setiap Peraturan Perundang-undangan harus memenuhi persyaratan teknis penyusunan Peraturan Perundang-undangan, sistematika, pilihan kata atau istilah, serta bahasa hukum yang jelas dan mudah dimengerti
+
+## UU 12/2011 Penjelasan Pasal 5 huruf c
+
+> Yang dimaksud dengan "asas kesesuaian antara jenis, hierarki, dan materi muatan" adalah bahwa dalam Pembentukan Peraturan Perundang-undangan harus bena r- benar memperhatikan materi muatan yang tepat sesuai dengan jenis dan hierarki Peraturan Perundang-undangan. Huruf d
+
+## UU 12/2011 Penjelasan Pasal 5 huruf b
+
+> Yang dimaksud dengan "asas kelembagaan atau pejabat pembentuk yang tepat" adalah bahwa setiap jenis Per aturan Perundang-undangan harus dibuat oleh lembaga negara atau pejabat Pembentuk Peraturan Perundang-undangan yang berwenang.
+
+## UU 12/2011 Pasal 7 ayat (1) huruf a
+
+> (1) Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+
+## UU 12/2011 Pasal 8 ayat (1)
+
+> (1) Jenis Peraturan Perundang-undangan selain sebagaimana dimaksud dalam Pasal 7 ayat (1) mencakup peraturan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi,

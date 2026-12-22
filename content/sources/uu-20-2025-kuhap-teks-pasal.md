@@ -542,3 +542,19 @@
 ## UU 20/2025 Pasal 135
 
 > Apabila perkara sudah diputus maka benda yang disita sebagaimana dimaksud dalam Pasal 134 dikembalikan kepada orang yang berhak, kecuali jika menurut putusan Hakim benda tersebut dirampas untuk negara atau dimusnahkan atau jika benda tersebut masih diperlukan sebagai bukti dalam perkara lain.
+
+## UU 20/2025 (KUHAP) Pasal 102 ayat (2)
+
+> (2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (l) telah terlampaui, Penyidik dapat mengajukan permohonan perpanjangan Penahanan kepada Penuntut Umum untuk jangka waktu paling lama 40 (empat puluh) Hari.
+
+## UU 20/2025 (KUHAP) Pasal 158 huruf e dan Pasal 159 ayat (1)
+
+> Pasal 158 Pengadilan negeri berwenang untuk memeriksa dan memutus, sesuai dengan ketentuan dalam Undang-Undang ini mengenai: a. sah atau tidaknya pelaksanaan Upaya Paksa; b. sah atau tidaknya penghentian Penyidikan atau penghentian Penuntutan ; c. permintaan . . . SK No273680A PRESIDEN IIEFUBUK INDONESIA -47 - c. permintaan Ganti Rugi dan/ atau Rehabilitasi bagi seseorang yang perkara pidananya dihentikan pada tahap Penyidikan atau Penuntutan; d. Penyitaan benda atau barang yang tidak ada kaitannya dengan tindak pidana; e. penundaan terhadap pen€rnganan perkara tanpa alasan yang sah;
+
+## UU 20/2025 (KUHAP) Pasal 163 ayat (3) huruf d
+
+> d. dalam hal putusan menetapkan bahwa Penggeledahan, Penyitaan, Penyadapan, dan pemeriksaan surat tidak sah, barang bukti yang diperoleh dari Penggeledahan, Penyitaan, Penyadapan, dan pemeriksaan surat tidak sah tidak dapat digunakan sebagai alat bukti;
+
+## UU 20/2025 (KUHAP) Pasal 144 huruf v
+
+> v. mendapatkan Restitusi melalui penetapan pengadilan yang diajukan setelah Putusan Pengadilan berkekuatan hukum tetap;

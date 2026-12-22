@@ -1680,15 +1680,26 @@
       "laporan korban saja"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 90 ayat (1) UU 20/2025 (menurut kutipan di content/sources/kuhap-2025-upaya-paksa-praperadilan.md; teks UU belum dicocokkan langsung).",
+    "explanation": "Penetapan tersangka berdasarkan minimal 2 alat bukti. Dasar: UU 20/2025 (KUHAP) Pasal 90 ayat (1).",
     "simpleExplanation": "Menunjuk orang jadi tersangka tidak boleh asal. Harus ada minimal DUA bukti sah, seperti dua kunci untuk membuka satu pintu.",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
-      "reference": "Pasal 90 ayat (1)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 90 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 90 ayat (1) (teks Wikisource/ekstraksi, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Penetapan Tersangka dilakukan Penyidik terhadap seseorang yang diduga melakukan tindak pidana berdasarkan minimal 2 (dua) alat bukti."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhap-tangkap",
@@ -1739,15 +1750,26 @@
       "40 hari"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 102 ayat (1)-(2) UU 20/2025 (menurut kutipan di content/sources; teks UU belum dicocokkan langsung).",
+    "explanation": "Perpanjangan oleh penuntut umum paling lama 40 hari. Dasar: UU 20/2025 (KUHAP) Pasal 102 ayat (2).",
     "simpleExplanation": "Tahanan di kantor polisi: 20 hari dulu, boleh ditambah jaksa 40 hari. Total paling lama 60 hari. Jangan tertukar dengan tahanan oleh jaksa (20 + 30).",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
-      "reference": "Pasal 102 ayat (1)-(2)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 102 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 102 ayat (2) (teks Wikisource/ekstraksi, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (l) telah terlampaui, Penyidik dapat mengajukan permohonan perpanjangan Penahanan kepada Penuntut Umum untuk jangka waktu paling lama 40 (empat puluh) Hari."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhap-dpa",

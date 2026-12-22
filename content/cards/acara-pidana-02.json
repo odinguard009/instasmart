@@ -3177,15 +3177,26 @@
       "Harus disita ulang dengan izin ketua PN"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 163 ayat (3): berlaku juga untuk penyadapan dan pemeriksaan surat yang tidak sah.",
+    "explanation": "Barang bukti dari upaya paksa tidak sah tidak dapat digunakan sebagai alat bukti. Dasar: UU 20/2025 (KUHAP) Pasal 163 ayat (3) huruf d.",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
-      "reference": "Pasal 163 ayat (3)",
+      "reference": "UU 20/2025 (KUHAP) Pasal 163 ayat (3) huruf d",
       "url": "https://www.datahukum.com/peraturan/UU_20_Tahun_2025.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 163 ayat (3) huruf d (teks Wikisource/ekstraksi, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "d. dalam hal putusan menetapkan bahwa Penggeledahan, Penyitaan, Penyadapan, dan pemeriksaan surat tidak sah, barang bukti yang diperoleh dari Penggeledahan, Penyitaan, Penyadapan, dan pemeriksaan surat tidak sah tidak dapat digunakan sebagai alat bukti;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-banding",

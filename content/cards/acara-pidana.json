@@ -507,16 +507,27 @@
       "Tidak cukup"
     ],
     "answerIndex": 1,
-    "explanation": "Keterangan terdakwa saja tidak cukup untuk membuktikan bahwa terdakwa bersalah; harus disertai alat bukti yang sah lainnya (Pasal 240 ayat (4) UU 20/2025, menurut kutipan Hukumonline; sama dengan Pasal 189 ayat (4) KUHAP lama).",
+    "explanation": "Keterangan terdakwa saja tidak cukup; harus disertai alat bukti sah lain. Dasar: UU 20/2025 (KUHAP) Pasal 240 ayat (4).",
     "caption": "Pengakuan itu penting, tapi bukan segalanya.",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025)",
-      "reference": "Pasal 240 ayat (4), menurut kutipan Klinik Hukumonline di content/sources/kuhap-2025.md; cocokkan dengan teks UU",
+      "reference": "UU 20/2025 (KUHAP) Pasal 240 ayat (4)",
       "url": "https://www.hukumonline.com/klinik/a/jenis-alat-bukti-sah-menurut-kuhap-baru-lt657ae25924ac9/"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 240 ayat (4) (teks Wikisource/ekstraksi, bukan Lembaran Negara)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Keterangan Terdakwa saja tidak cukup untuk membuktikan bahwa Terdakwa bersalah melalukan perbuatan yang didakwakan kepadanya, melainkan harus disertai dengan alat bukti yang sah lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-alat-bukti-kuhap-lama",

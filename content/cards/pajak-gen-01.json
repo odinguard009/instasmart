@@ -14,14 +14,25 @@
       "memaksa, tanpa mendapat imbalan langsung"
     ],
     "answerIndex": 4,
-    "explanation": "Ciri pajak: memaksa dan tidak ada imbalan langsung.",
+    "explanation": "Ciri pajak: memaksa dan tidak ada imbalan langsung. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 1.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pajak adalah kontribusi wajib kepada negara yang terutang oleh orang pribadi atau badan yang bersifat memaksa berdasarkan Undang-Undang, dengan tidak mendapatkan imbalan secara langsung dan digunakan untuk keperluan negara bagi sebesar-besarnya kemakmuran rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-002",
@@ -38,14 +49,25 @@
       "PBB"
     ],
     "answerIndex": 3,
-    "explanation": "PPh atas penghasilan.",
+    "explanation": "PPh atas penghasilan. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Yang menjadi objek pajak adalah penghasilan, yaitu setiap tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib Pajak, baik yang berasal dari Indonesia maupun dari luar Indonesia, yang dapat dipakai untuk konsumsi atau untuk menambah kekayaan Wajib Pajak yang bersangkutan, dengan nama dan dalam bentuk apa pun, termasuk:"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-003",
@@ -62,14 +84,25 @@
       "warisan"
     ],
     "answerIndex": 1,
-    "explanation": "PPN atas konsumsi barang/jasa.",
+    "explanation": "PPN atas konsumsi barang/jasa. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Penjelasan Pasal 7 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Penjelasan Pasal 7 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Penjelasan Pasal 7 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pajak Pertambahan Nilai dikenakan atas konsumsi Barang Kena Pajak dan/atau Jasa Kena pajak di dalam Daerah Pabean. Oleh karena itu, atas eks"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-004",
@@ -110,10 +143,10 @@
       "hewan ternak"
     ],
     "answerIndex": 2,
-    "explanation": "Bea meterai atas dokumen.",
+    "explanation": "Bea meterai atas dokumen. Dasar: UU Bea Meterai Pasal 3 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU Bea Meterai Pasal 3 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -182,14 +215,25 @@
       "pemerintah daerah saja"
     ],
     "answerIndex": 1,
-    "explanation": "Subjek PPh: OP dan badan.",
+    "explanation": "Subjek PPh: OP dan badan. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 2 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 2 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 2 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Yang menjadi subjek pajak adalah: a. 1. orang pribadi; dan 2. warisan yang belum terbagi sebagai satu kesatuan menggantikan yang berhak; b. badan; dan c. bentuk"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-009",
@@ -206,14 +250,25 @@
       "identitas wajib pajak"
     ],
     "answerIndex": 4,
-    "explanation": "NPWP identitas wajib pajak.",
+    "explanation": "NPWP identitas wajib pajak. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 6.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 6"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 6 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Nomor Pokok Wajib Pajak adalah nomor yang diberikan kepada Wajib Pajak sebagai sarana dalam administrasi perpajakan yang dipergunakan sebagai tanda pengenal diri atau identitas Wajib Pajak dalam melaksanakan hak dan kewajiban perpajakannya."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-010",
@@ -230,10 +285,10 @@
       "batas tertentu yang diatur undang-undang"
     ],
     "answerIndex": 4,
-    "explanation": "PKP berdasar omzet sesuai ketentuan.",
+    "explanation": "PKP berdasar omzet sesuai ketentuan. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 3A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 3A ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -254,10 +309,10 @@
       "akhir Desember"
     ],
     "answerIndex": 2,
-    "explanation": "Batas SPT OP: akhir Maret.",
+    "explanation": "Batas SPT OP: akhir Maret. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 3 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 3 ayat (3)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -278,10 +333,10 @@
       "tidak ada batas waktu"
     ],
     "answerIndex": 1,
-    "explanation": "Batas SPT badan: akhir April.",
+    "explanation": "Batas SPT badan: akhir April. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 3 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 3 ayat (3)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -302,10 +357,10 @@
       "wajib pajak lebih bayar"
     ],
     "answerIndex": 1,
-    "explanation": "SKPKB untuk kekurangan bayar.",
+    "explanation": "SKPKB untuk kekurangan bayar. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 13 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 13 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -326,10 +381,10 @@
       "penyerahan barang"
     ],
     "answerIndex": 3,
-    "explanation": "STP sebagai tagihan.",
+    "explanation": "STP sebagai tagihan. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 14 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 14 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -374,10 +429,10 @@
       "sanksi pidana"
     ],
     "answerIndex": 1,
-    "explanation": "SKPLB.",
+    "explanation": "SKPLB. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -398,14 +453,25 @@
       "1 tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Kedaluwarsa penetapan 5 tahun (UU KUP Pasal 13).",
+    "explanation": "Kedaluwarsa penetapan 5 tahun (UU KUP Pasal 13). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 13 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 13 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 13 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak Kurang Bayar dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak setelah dilakukan tindakan pemeriksaan dalam hal sebagai berikut:"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-018",
@@ -422,14 +488,25 @@
       "Komisi Yudisial"
     ],
     "answerIndex": 3,
-    "explanation": "Keberatan diajukan ke DJP.",
+    "explanation": "Keberatan diajukan ke DJP. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Wajib Pajak dapat mengajukan keberatan hanya kepada Direktur Jenderal Pajak atas suatu:"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-019",
@@ -446,14 +523,25 @@
       "30 hari"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai bunyi UU KUP.",
+    "explanation": "Sesuai bunyi UU KUP. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Keberatan harus diajukan dalam jangka waktu 3 (tiga) bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan atau pemungutan pajak sebagaimana dimaksud pada ayat (1) kecuali apabila Wajib Pajak da"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-020",
@@ -470,14 +558,25 @@
       "12 bulan sejak surat keberatan diterima"
     ],
     "answerIndex": 4,
-    "explanation": "Batas putusan keberatan 12 bulan (UU KUP).",
+    "explanation": "Batas putusan keberatan 12 bulan (UU KUP). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Direktur Jenderal Pajak dalam jangka waktu paling lama 12 (dua belas) bulan sejak tanggal surat keberatan diterima harus memberi keputusan atas keberatan yang diajukan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-021",
@@ -623,10 +722,10 @@
       "UU Kesehatan"
     ],
     "answerIndex": 1,
-    "explanation": "Ketentuan pidana pajak dalam UU KUP.",
+    "explanation": "Ketentuan pidana pajak dalam UU KUP. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 39 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 39 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -671,10 +770,10 @@
       "hakim"
     ],
     "answerIndex": 1,
-    "explanation": "Pemeriksaan oleh pejabat pajak.",
+    "explanation": "Pemeriksaan oleh pejabat pajak. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -695,10 +794,10 @@
       "DJP"
     ],
     "answerIndex": 4,
-    "explanation": "Pengembalian kelebihan bayar.",
+    "explanation": "Pengembalian kelebihan bayar. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -719,10 +818,10 @@
       "sama untuk semua"
     ],
     "answerIndex": 1,
-    "explanation": "Tarif progresif PPh OP.",
+    "explanation": "Tarif progresif PPh OP. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a"
     },
     "needsVerification": true,
     "status": "draft",
@@ -743,14 +842,25 @@
       "10 persen"
     ],
     "answerIndex": 2,
-    "explanation": "UU HPP: lapisan terendah 5%.",
+    "explanation": "UU HPP: lapisan terendah 5%. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Tarif pajak yang diterapkan atas Penghasilan Kena Pajak bagi: a. Wajib Pajak orang pribadi dalam negeri sebagai berikut : Lapisan Penghasilan Kena Pajak Tarif Pajak sampai dengan Rp60.000.000,00 (enam puluh juta rupiah) 5% (lima persen) di atas Rp60.000.000,00 (enam puluh juta rupiah) sampai 15% dengan Rp250.000.000,00 (dua ratus lima puluh juta rupiah) (lima belas persen) di atas Rp 250.000.000,00 (dua ratus lima puluh juta rupiah) 25% sampai dengan Rp500.000.000,00 (lima ratus juta rupiah) (dua puluh lima persen) di atas Rp500.000.000,00 (lima ratus ju"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-031",
@@ -767,14 +877,25 @@
       "25 persen"
     ],
     "answerIndex": 0,
-    "explanation": "UU HPP: lapisan tertinggi 35%.",
+    "explanation": "UU HPP: lapisan tertinggi 35%. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1) huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Tarif pajak yang diterapkan atas Penghasilan Kena Pajak bagi: a. Wajib Pajak orang pribadi dalam negeri sebagai berikut : Lapisan Penghasilan Kena Pajak Tarif Pajak sampai dengan Rp60.000.000,00 (enam puluh juta rupiah) 5% (lima persen) di atas Rp60.000.000,00 (enam puluh juta rupiah) sampai 15% dengan Rp250.000.000,00 (dua ratus lima puluh juta rupiah) (lima belas persen) di atas Rp 250.000.000,00 (dua ratus lima puluh juta rupiah) 25% sampai dengan Rp500.000.000,00 (lima ratus juta rupiah) (dua puluh lima persen) di atas Rp500.000.000,00 (lima ratus ju"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-032",
@@ -791,10 +912,10 @@
       "melindungi penghasilan dasar dari pengenaan pajak"
     ],
     "answerIndex": 4,
-    "explanation": "PTKP sebagai batas bebas pajak.",
+    "explanation": "PTKP sebagai batas bebas pajak. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -815,14 +936,25 @@
       "pengusaha kena pajak yang memungut dan menyetor"
     ],
     "answerIndex": 4,
-    "explanation": "PKP memungut dan menyetor PPN.",
+    "explanation": "PKP memungut dan menyetor PPN. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 3A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 3A ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 3A ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pengusaha yang melakukan penyerahan sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf a, huruf c, huruf f, huruf g, dan huruf h, kecuali pengusaha kecil yang batasannya ditetapkan oleh Menteri Keuangan, wajib melaporkan usahanya untuk dikukuhkan sebagai Pengusaha Kena Pajak, dan wajib memungut, menyetor, dan melaporkan Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah yang terutang.***) (1a) Pengusaha Kecil sebagaimana dimaksud pada ayat (1) dapat memilih untuk dikukuhkan sebagai Pengusaha Kena Pajak. *"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-034",
@@ -839,10 +971,10 @@
       "tidak ada"
     ],
     "answerIndex": 3,
-    "explanation": "Penyerahan BKP dalam daerah pabean.",
+    "explanation": "Penyerahan BKP dalam daerah pabean. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -863,14 +995,25 @@
       "30 persen"
     ],
     "answerIndex": 3,
-    "explanation": "Ekspor BKP dikenakan 0%.",
+    "explanation": "Ekspor BKP dikenakan 0%. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Tarif Pajak Pertambahan Nilai sebesar 0% (nol persen) diterapkan atas:"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-036",
@@ -887,10 +1030,10 @@
       "dibuat notaris"
     ],
     "answerIndex": 1,
-    "explanation": "Faktur pajak PPN.",
+    "explanation": "Faktur pajak PPN. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 23.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 23"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1127,14 +1270,25 @@
       "penyidikan tindak pidana pajak"
     ],
     "answerIndex": 4,
-    "explanation": "Bukti permulaan pidana pajak.",
+    "explanation": "Bukti permulaan pidana pajak. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 43A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 43A ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 43A ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Direktur Jenderal Pajak berdasarkan informasi, data, laporan, dan pengaduan berwenang melakukan pemeriksaan bukti permulaan sebelum dilakukan penyidikan tindak pidana di bidang perpajakan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-047",
@@ -1271,10 +1425,10 @@
       "pajak daerah"
     ],
     "answerIndex": 1,
-    "explanation": "Pemotongan final bunga.",
+    "explanation": "Pemotongan final bunga. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf a"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1415,10 +1569,10 @@
       "PBB"
     ],
     "answerIndex": 3,
-    "explanation": "PPh atas hadiah undian.",
+    "explanation": "PPh atas hadiah undian. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf b"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1487,10 +1641,10 @@
       "UU Ketenagakerjaan"
     ],
     "answerIndex": 3,
-    "explanation": "UU PPh mengatur WPLN.",
+    "explanation": "UU PPh mengatur WPLN. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1535,10 +1689,10 @@
       "PPnBM"
     ],
     "answerIndex": 4,
-    "explanation": "PPnBM atas barang mewah.",
+    "explanation": "PPnBM atas barang mewah. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 5 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 5 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1631,10 +1785,10 @@
       "wajib pajak meninggal"
     ],
     "answerIndex": 2,
-    "explanation": "Surat paksa setelah tagihan.",
+    "explanation": "Surat paksa setelah tagihan. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 20 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 20 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1871,10 +2025,10 @@
       "penghargaan"
     ],
     "answerIndex": 2,
-    "explanation": "Sanksi atas laporan tidak benar.",
+    "explanation": "Sanksi atas laporan tidak benar. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 39 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 39 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1919,14 +2073,25 @@
       "KPK"
     ],
     "answerIndex": 3,
-    "explanation": "Pemotongan oleh pemberi kerja.",
+    "explanation": "Pemotongan oleh pemberi kerja. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 21 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 21 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 21 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pemotongan pajak atas penghasilan sehubungan dengan pekerjaan, jasa, atau kegiatan dengan nama dan dalam bentuk apa pun yang diterima atau diperoleh Wajib Pajak orang pribadi dalam negeri wajib dilakukan oleh: a. pemberi kerja yang membayar gaji, upah, honorarium, tunjangan, dan pembayaran lain sebagai imbalan sehubungan dengan pekerjaan"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-080",
@@ -1943,14 +2108,25 @@
       "pernikahan"
     ],
     "answerIndex": 3,
-    "explanation": "SSP bukti setor pajak.",
+    "explanation": "SSP bukti setor pajak. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 14.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 14"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 14 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Surat Setoran Pajak adalah bukti pembayaran atau penyetoran pajak yang telah dilakukan dengan menggunakan formulir atau telah dilakukan dengan cara lain ke kas negara melalui tempat pembayaran yang ditunjuk oleh Menteri Keuangan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-081",
@@ -2087,10 +2263,10 @@
       "untuk media"
     ],
     "answerIndex": 2,
-    "explanation": "Kerahasiaan data pajak.",
+    "explanation": "Kerahasiaan data pajak. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 34 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 34 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",

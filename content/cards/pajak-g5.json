@@ -49,10 +49,10 @@
       "pemungutan acak"
     ],
     "answerIndex": 3,
-    "explanation": "Sistem self assessment (perlu dicek).",
+    "explanation": "Sistem self assessment (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 12 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 12 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -73,14 +73,25 @@
       "pekerjaan rumah tangga"
     ],
     "answerIndex": 1,
-    "explanation": "Objek PPh (perlu dicek UU 36/2008).",
+    "explanation": "Objek PPh (perlu dicek UU 36/2008). Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Yang menjadi objek pajak adalah penghasilan, yaitu setiap tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib Pajak, baik yang berasal dari Indonesia maupun dari luar Indonesia, yang dapat dipakai untuk konsumsi atau untuk menambah kekayaan Wajib Pajak yang bersangkutan, dengan nama dan dalam bentuk apa pun, termasuk:"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-004",
@@ -97,14 +108,25 @@
       "warisan"
     ],
     "answerIndex": 2,
-    "explanation": "Objek PPN (perlu dicek UU 42/2009).",
+    "explanation": "Objek PPN (perlu dicek UU 42/2009). Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Penjelasan Pasal 7 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Penjelasan Pasal 7 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Penjelasan Pasal 7 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pajak Pertambahan Nilai dikenakan atas konsumsi Barang Kena Pajak dan/atau Jasa Kena pajak di dalam Daerah Pabean. Oleh karena itu, atas eks"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-005",
@@ -121,14 +143,25 @@
       "nomor paspor"
     ],
     "answerIndex": 0,
-    "explanation": "Fungsi NPWP (perlu dicek).",
+    "explanation": "Fungsi NPWP (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 6.",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 6"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 6 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Nomor Pokok Wajib Pajak adalah nomor yang diberikan kepada Wajib Pajak sebagai sarana dalam administrasi perpajakan yang dipergunakan sebagai tanda pengenal diri atau identitas Wajib Pajak dalam melaksanakan hak dan kewajiban perpajakannya."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-006",
@@ -241,14 +274,25 @@
       "pembayaran utang kepada pemerintah dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Restitusi (perlu dicek).",
+    "explanation": "Restitusi (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Atas permohonan Wajib Pajak, kelebihan pembayaran pajak sebagaimana dimaksud dalam Pasal 17, Pasal 17B, Pasal 17C, atau Pasal 17D dikembalikan dengan ketentuan bahwa apabila ternyata Wajib Pajak mempunyai utang pajak, langsung diperhitungkan untuk melunasi terlebih dahulu utang pajak tersebut. (1a) Kelebihan pembayaran pajak seb"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-011",
@@ -265,10 +309,10 @@
       "pembayaran denda"
     ],
     "answerIndex": 1,
-    "explanation": "Kompensasi (perlu dicek).",
+    "explanation": "Kompensasi (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -289,10 +333,10 @@
       "petugas kelurahan"
     ],
     "answerIndex": 1,
-    "explanation": "Pemeriksaan (perlu dicek).",
+    "explanation": "Pemeriksaan (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -385,14 +429,25 @@
       "peninjauan kembali semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Keberatan (perlu dicek).",
+    "explanation": "Keberatan (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Wajib Pajak dapat mengajukan keberatan hanya kepada Direktur Jenderal Pajak atas suatu:"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-017",
@@ -503,14 +558,25 @@
       "sepuluh tahun dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai bunyi UU KUP.",
+    "explanation": "Sesuai bunyi UU KUP. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Keberatan harus diajukan dalam jangka waktu 3 (tiga) bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan atau pemungutan pajak sebagaimana dimaksud pada ayat (1) kecuali apabila Wajib Pajak da"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-021",
@@ -551,14 +617,25 @@
       "penghargaan"
     ],
     "answerIndex": 0,
-    "explanation": "Sanksi KUP (perlu dicek).",
+    "explanation": "Sanksi KUP (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 9 ayat (2a).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 9 ayat (2a)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 9 ayat (2a) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pembayaran atau penyetoran pajak sebagaimana dimaksud pada ayat (1), yang dilakukan setelah tanggal jatuh tempo pembayaran atau penyetoran pajak, dikenai sanksi administratif berupa bunga sebesar tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan yang dihitung sejak berakhimya tanggal jatuh tempo pembayaran sampai dengan tanggal"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-023",
@@ -575,14 +652,25 @@
       "pejabat desa"
     ],
     "answerIndex": 0,
-    "explanation": "Penyidik pajak (perlu dicek).",
+    "explanation": "Penyidik pajak (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 44 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 44 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 44 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Penyidikan tindak pidana di bidang perpajakan hanya dapat dilakukan oleh Pejabat Pegawai Negeri Sipil tertentu di lingkungan Direktorat Jenderal Pajak yang diberi wewenang khusus sebagai penyidik tindak pidana di bidang perpajakan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-024",
@@ -671,10 +759,10 @@
       "pembayaran pajak tidak dilakukan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Restitusi (perlu dicek).",
+    "explanation": "Restitusi (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 11 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -695,14 +783,25 @@
       "terdapat indikasi tindak pidana perpajakan"
     ],
     "answerIndex": 4,
-    "explanation": "Bukti permulaan (perlu dicek).",
+    "explanation": "Bukti permulaan (perlu dicek). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 43A ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 43A ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 43A ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Direktur Jenderal Pajak berdasarkan informasi, data, laporan, dan pengaduan berwenang melakukan pemeriksaan bukti permulaan sebelum dilakukan penyidikan tindak pidana di bidang perpajakan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-030",
@@ -719,10 +818,10 @@
       "warna kendaraan"
     ],
     "answerIndex": 0,
-    "explanation": "PTKP dan PPh (perlu dicek).",
+    "explanation": "PTKP dan PPh (perlu dicek). Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 17 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -743,14 +842,25 @@
       "pemerintah daerah"
     ],
     "answerIndex": 3,
-    "explanation": "PTKP (perlu dicek).",
+    "explanation": "PTKP (perlu dicek). Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 7 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Penghasilan Tidak Kena Pajak per tahun diberikan paling sedikit: a. Rp54.000.000,00 (lima puluh empat juta rupiah) untuk diri Wajib Pajak orang pribadi; b. Rp4.500.000,00 (empat juta lima ratus ribu rupiah) tambahan untuk Wajib Pajak yang kawin; c. Rp54.000.000,00 (lima puluh empat juta rupiah) tambahan untuk seorang isteri yang penghasilannya digabung dengan penghasilan suami sebagaimana dimaksud dalam Pasal 8 ayat (1); dan d. Rp4.500.000,00 (empat juta lima ratus ribu rupiah) tambahan untuk setiap anggota keluarga sedarah dan keluarga semenda dalam garis keturunan lurus serta anak angkat, yang menjadi tanggungan sepenuhnya, paling banyak 3 (tiga) orang untuk setiap keluarga."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-032",
@@ -767,13 +877,24 @@
       "pajak hibah semata"
     ],
     "answerIndex": 3,
-    "explanation": "PPnBM (perlu dicek).",
+    "explanation": "PPnBM (perlu dicek). Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 5 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 5 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 5 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Di samping pengenaan Pajak Pertambahan Nilai sebagaimana dimaksud dalam Pasal 4 ayat (1), dikenai juga Pajak Penjualan atas Barang Mewah terhadap:"
+        }
+      ]
+    }
   }
 ]

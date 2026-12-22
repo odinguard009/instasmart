@@ -14,14 +14,25 @@
       "kebiasaan pasar"
     ],
     "answerIndex": 0,
-    "explanation": "Pajak diatur dengan UU (asas legalitas pajak).",
+    "explanation": "Pajak diatur dengan UU (asas legalitas pajak). Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 1.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 1 angka 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pajak adalah kontribusi wajib kepada negara yang terutang oleh orang pribadi atau badan yang bersifat memaksa berdasarkan Undang-Undang, dengan tidak mendapatkan imbalan secara langsung dan digunakan untuk keperluan negara bagi sebesar-besarnya kemakmuran rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-089",
@@ -38,10 +49,10 @@
       "tidak perlu melapor"
     ],
     "answerIndex": 2,
-    "explanation": "Self assessment: wajib pajak menghitung sendiri.",
+    "explanation": "Self assessment: wajib pajak menghitung sendiri. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 12 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 12 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -110,10 +121,10 @@
       "PPN impor"
     ],
     "answerIndex": 1,
-    "explanation": "WPLN dikenai PPh atas penghasilan Indonesia.",
+    "explanation": "WPLN dikenai PPh atas penghasilan Indonesia. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 26 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -158,14 +169,25 @@
       "tanda terima parkir"
     ],
     "answerIndex": 0,
-    "explanation": "Pajak masukan dikreditkan dengan faktur sah.",
+    "explanation": "Pajak masukan dikreditkan dengan faktur sah. Dasar: UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 9 ayat (2b).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 9 ayat (2b)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU PPN (UU 8/1983 s.t.d.t.d. UU 6/2023) Pasal 9 ayat (2b) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-pajak-sdsn-2023-teks-pasal.md",
+          "quote": "Pajak Masukan yang dikreditkan harus menggunakan Faktur Pajak yang memenuhi persyaratan sebagaimana dimaksud dalam Pasal 13 ayat (5) dan ayat (9)."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-095",
@@ -254,10 +276,10 @@
       "panitera pajak"
     ],
     "answerIndex": 1,
-    "explanation": "Pemeriksa pajak.",
+    "explanation": "Pemeriksa pajak. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 29 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -278,10 +300,10 @@
       "bebas pajak sama sekali"
     ],
     "answerIndex": 1,
-    "explanation": "PPh atas sewa properti.",
+    "explanation": "PPh atas sewa properti. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf d"
     },
     "needsVerification": true,
     "status": "draft",
@@ -302,10 +324,10 @@
       "bea materai"
     ],
     "answerIndex": 3,
-    "explanation": "PPh atas bunga obligasi.",
+    "explanation": "PPh atas bunga obligasi. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 4 ayat (2) huruf a"
     },
     "needsVerification": true,
     "status": "draft",
@@ -326,10 +348,10 @@
       "PPh pasal 23"
     ],
     "answerIndex": 1,
-    "explanation": "Angsuran PPh Pasal 25.",
+    "explanation": "Angsuran PPh Pasal 25. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 25 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -350,10 +372,10 @@
       "penjualan rumah"
     ],
     "answerIndex": 0,
-    "explanation": "PPh pasal 21 untuk pegawai.",
+    "explanation": "PPh pasal 21 untuk pegawai. Dasar: UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 21 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (belum dicek ke naskah resmi)"
+      "reference": "UU PPh (UU 7/1983 s.t.d.t.d. UU 6/2023) Pasal 21 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",

@@ -80,3 +80,15 @@
 ## UU 8/2010 Pasal 69
 
 > Pasal 69 Untuk dapat dilakukan penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan terhadap tindak pidana Pencucian Uang tidak wajib dibuktikan terlebih dahulu tindak pidana asalnya. Pasal 70 (1) Penyidik, penun
+
+## UU 8/2010 Pasal 1 angka 5
+
+> Transaksi Keuangan Mencurigakan adalah: Transaksi Keuangan yang menyimpang dari profil, karakteristik, atau kebiasaan pola Transaksi dari Pengguna Jasa yang bersangkutan;
+
+## UU 8/2010 Pasal 18 ayat (3)
+
+> terdapat Transaksi Keuangan dengan mata uang rupiah dan/atau mata uang asing yang nilainya paling sedikit atau setara dengan Rp100.000.000,00 (seratus juta rupiah),
+
+## UU 8/2010 Pasal 18 ayat (5)
+
+> Prinsip mengenali Pengguna Jasa sekurang-kurangnya memuat: identifikasi Pengguna Jasa, verifikasi Pengguna Jasa, dan pemantauan Transaksi Pengguna Jasa.

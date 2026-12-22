@@ -95,3 +95,39 @@
 ## UU 20/2001 Penjelasan Pasal 12B ayat (1)
 
 > Yang dimaksud dengan "gratifikasi" dalam ayat ini adalah pemberian dalam arti luas, yakni meliputi pemberian uang, barang, rabat ( discount ), komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas
+
+## UU 31/1999 Pasal 25
+
+> Penyidikan, penuntutan, dan pemeriksaan di sidang segera menyerahkan salinan berkas berita acara sidang tersebut pengadilan dalam perkara tindak pidana korupsi didahulukan dari perkara lain guna penyelesaian secepatnya.
+
+## UU 31/1999 Pasal 27
+
+> Dalam hal ditemukan tindak pidana korupsi yang sulit pembuktiannya, maka dapat dibentuk tim gabungan di bawah koordinasi Jaksa Agung.
+
+## UU 31/1999 Pasal 28
+
+> Untuk kepentingan penyidikan, tersangka wajib memberikan beri keterangan tentang seluruh harta bendanya dan harta benda istri atau suami, anak, dan harta benda setiap orang atau korporasi yang diketahui dan atau yang diduga mempunyai hubungan dengan tindak pidana korupsi yang dilakukan tersangka.
+
+## UU 31/1999 jo. UU 20/2001 Pasal 26A
+
+> khusus untuk tindak pidana korupsi juga dapat diperoleh dari: a. alat bukti lain yang berupa informasi yang diucapkan, dikirim, diterima, atau disimpan secara elektronik
+
+## UU 31/1999 jo. UU 20/2001 Pasal 37A ayat (3)
+
+> sehingga penuntut umum tetap berkewajiban untuk membuktikan dakwaannya.
+
+## UU 31/1999 jo. UU 20/2001 Pasal 38B ayat (1)
+
+> wajib membuktikan sebaliknya terhadap harta benda miliknya yang belum didakwakan, tetapi juga diduga berasal dari tindak pidana korupsi.
+
+## UU 31/1999 jo. UU 20/2001 Pasal 38B ayat (4)
+
+> (4) Pembuktian bahwa harta benda sebagaimana dimaksud dalam ayat (1) bukan berasal dari tindak pidana korupsi diajukan oleh terdakwa pada saat membacakan pembelaannya dalam perkara pokok dan dapat diulangi pada memori banding dan memori kasasi.
+
+## UU 31/1999 jo. UU 20/2001 Pasal 38B ayat (6)
+
+> (6) Apabila terdakwa dibebaskan atau dinyatakan lepas dari segala tuntutan hukum dari perkara pokok, maka tuntutan perampasan harta benda sebagaimana dimaksud dalam ayat (1) dan ayat (2) harus ditolak oleh hakim.
+
+## UU 31/1999 jo. UU 20/2001 Pasal 38C
+
+> Pasal 38 C Apabila setelah putusan pengadilan telah memperoleh kekuatan hukum tetap, diketahui masih terdapat harta benda milik terpidana yang diduga atau patut diduga juga berasal dari tindak pidana korupsi yang belum dikenakan perampasan untuk negara sebagaimana dimaksud dalam Pasal 38 B ayat (2), maka negara dapat melakukan gugatan perdata terhadap terpidana dan atau ahli warisnya.

@@ -163,3 +163,7 @@
 ## UU 7/2017 Pasal 22
 
 > terdiri atas: a. 3 (riga) orang unsur pemerintah; b. 4 (empat) orang unsur akademisi; dan c. 4 (empat) orErng unsur masyarakat.
+
+## UU 7/2017 Pasal 467 ayat (4)
+
+> Permohonan penyelesaian sengketa proses Pemilu sebagaimana dimaksud pada ayat (2) disampaikan secara tertulis dan paling sedikit memuat: a. nama dan alamat pemohon; b. pihak termohon; dan c. keputusan KPU, keputusan KPU Provinsi, dan/atau keputusan KPU Kabupaten/Kota yang menjadi sebab sengketa. (4) Permohonan (4) PRESIDEN REPUBLIK INOONESIA -27A- Permohonan penyelesaian sengketa proses Pemilu sebagaimana dimaksud pada ayat (2) disampaikan paling lama 3 (figa) hari kerja sejak tanggal penetapan

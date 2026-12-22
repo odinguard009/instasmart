@@ -14,12 +14,12 @@
       "UU 11/2020"
     ],
     "answerIndex": 0,
-    "explanation": "UU 13/2003 tentang Ketenagakerjaan, undang-undang pokok ketenagakerjaan; sebagian pasalnya diubah UU 6/2023.",
+    "explanation": "UU 13/2003 adalah undang-undang pokok ketenagakerjaan sebelum Cipta Kerja; sejak 28 Oktober 2026 dicabut oleh UU 27/2026.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003 (judul undang-undang); UU 6/2023 (perubahan UU 13/2003)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 311"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -33,17 +33,17 @@
     "options": [
       "pedagang dan pembeli",
       "hakim dan jaksa",
-      "RT dan RW",
-      "pekerja dan pengusaha yang memuat hak dan kewajiban",
-      "kepala desa dan warga sesuai ketentuan"
+      "ketua RT dan ketua RW",
+      "pekerja dan pemberi kerja yang memuat hak dan kewajiban",
+      "kepala desa dan warga"
     ],
     "answerIndex": 3,
-    "explanation": "Perjanjian kerja.",
+    "explanation": "Perjanjian kerja mengatur hubungan pekerja dan pemberi kerja beserta hak dan kewajiban.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003 Pasal 1 (definisi perjanjian kerja)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 1 dan Pasal 77"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -58,16 +58,16 @@
       "tertulis",
       "isyarat",
       "lisan saja",
-      "tanpa bentuk",
+      "tanpa bentuk tertentu",
       "undian"
     ],
     "answerIndex": 0,
-    "explanation": "PKWT tertulis.",
+    "explanation": "Pasal 83 ayat (1): PKWT harus tertulis, berbahasa Indonesia dan huruf latin.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 83 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -103,19 +103,19 @@
     "account": "buruh.paham",
     "question": "Upah minimum ditetapkan oleh…",
     "options": [
-      "pedagang pasar dan lainnya",
-      "sopir",
+      "pedagang pasar",
+      "sopir angkutan",
       "kepala desa",
-      "RT",
-      "gubernur atau bupati/walikota sesuai wilayahnya"
+      "ketua RT",
+      "gubernur"
     ],
     "answerIndex": 4,
-    "explanation": "Upah minimum (perlu dicek mekanisme terbaru).",
+    "explanation": "Pasal 137 ayat (2)-(3).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 137"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -128,18 +128,18 @@
     "question": "Upah minimum wajib dibayarkan oleh…",
     "options": [
       "pengusaha kepada pekerja",
-      "RT kepada warga",
+      "ketua RT kepada warga",
       "bank kepada pedagang",
-      "pemerintah kepada RT",
+      "pemerintah desa kepada ketua RT",
       "pekerja kepada pengusaha"
     ],
     "answerIndex": 0,
-    "explanation": "Kewajiban upah minimum.",
+    "explanation": "Pasal 140 ayat (5): pengusaha dilarang membayar di bawah upah minimum.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 140"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -151,19 +151,19 @@
     "account": "buruh.paham",
     "question": "Pekerja berhak mendapat cuti tahunan setelah bekerja selama…",
     "options": [
-      "satu minggu menurut ketentuan lain",
+      "satu minggu",
       "lima tahun",
       "tiga bulan",
       "dua belas bulan terus-menerus",
       "satu hari"
     ],
     "answerIndex": 3,
-    "explanation": "Cuti tahunan paling sedikit 12 hari kerja setelah bekerja 12 bulan terus-menerus (UU 6/2023 Pasal 79 ayat (3)).",
+    "explanation": "Pasal 118 ayat (5).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 6/2023 Pasal 79 ayat (3) (cuti tahunan 12 hari kerja setelah 12 bulan terus-menerus)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 118 ayat (5)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -173,21 +173,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Pekerja perempuan berhak mendapat cuti melahirkan selama…",
+    "question": "Menurut UU 27/2026, cuti melahirkan paling singkat…",
     "options": [
-      "satu tahun",
-      "tiga bulan",
-      "seumur hidup atau sejenisnya",
+      "satu tahun pertama",
+      "tiga bulan pertama",
+      "seumur hidup",
       "satu hari",
       "satu minggu"
     ],
     "answerIndex": 1,
-    "explanation": "Istirahat melahirkan 1,5 bulan sebelum dan 1,5 bulan sesudah melahirkan, jadi total tiga bulan (UU 13/2003 Pasal 82 ayat (1)).",
+    "explanation": "Pasal 121 ayat (2).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003 Pasal 82 ayat (1) (istirahat 1,5 bulan sebelum dan 1,5 bulan sesudah melahirkan)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 121 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -199,19 +199,19 @@
     "account": "buruh.paham",
     "question": "Pekerja berhak mendapat upah lembur jika bekerja melebihi…",
     "options": [
-      "satu tahun",
-      "jam kerja yang ditetapkan",
-      "satu minggu penuh dan lainnya",
-      "satu bulan",
-      "tujuh hari"
+      "satu tahun masa kerja",
+      "waktu kerja yang ditetapkan",
+      "satu minggu penuh cuti",
+      "satu bulan kalender",
+      "tujuh hari libur"
     ],
     "answerIndex": 1,
-    "explanation": "Upah lembur.",
+    "explanation": "Pasal 115-116.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 115-116"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -226,16 +226,16 @@
       "bank",
       "pengusaha",
       "kepolisian",
-      "RT",
+      "ketua RT",
       "pemerintah desa"
     ],
     "answerIndex": 1,
-    "explanation": "THR (perlu dicek peraturan turunan).",
+    "explanation": "Permenaker 6/2016 Pasal 2.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "Permenaker 6/2016 tentang THR Keagamaan",
+      "reference": "Permenaker 6/2016 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -269,21 +269,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Pekerja yang mengikuti mogok kerja yang sah tidak dapat…",
+    "question": "Pekerja yang mengikuti mogok kerja yang sah tidak boleh…",
     "options": [
-      "didenda negara",
-      "dipenjara",
-      "dipecat langsung atau sejenisnya",
-      "di-PHK karena mogok kerja tersebut",
-      "dihukum mati"
+      "diberi sanksi atau tindakan balasan seperti PHK",
+      "diberi upah atas pekerjaan yang sudah dilakukan",
+      "diajak berunding oleh pengusaha",
+      "kembali bekerja setelah mogok selesai",
+      "menyampaikan tuntutannya"
     ],
-    "answerIndex": 3,
-    "explanation": "Mogok kerja sah (perlu dicek).",
+    "answerIndex": 0,
+    "explanation": "Pasal 218 huruf b: dilarang memberi sanksi atau tindakan balasan selama dan sesudah mogok.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 218"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -849,17 +849,17 @@
     "options": [
       "ringan di rumah sendiri",
       "belajar di sekolah",
-      "membantu orang tua di rumah atau sejenisnya",
-      "bermain",
+      "membantu orang tua di rumah",
+      "bermain di taman",
       "yang membahayakan keselamatan dan tumbuh kembangnya"
     ],
     "answerIndex": 4,
-    "explanation": "Pekerja anak (UU 13/2003).",
+    "explanation": "Pasal 106-107 dan 112: anak dilarang dipekerjakan, dengan pengecualian terbatas yang tidak membahayakan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 106, 107, 112"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -869,21 +869,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Menurut Pasal 69 ayat (1) UU 13/2003, anak boleh dikecualikan dari larangan kerja untuk pekerjaan ringan jika berusia…",
+    "question": "Menurut Pasal 107 UU 27/2026, pekerjaan ringan dapat dikecualikan bagi Anak berusia…",
     "options": [
-      "12 tahun dan lainnya",
-      "17 tahun",
-      "10 tahun",
+      "12 sampai 13 tahun",
       "13 sampai 15 tahun",
-      "13 tahun"
+      "10 sampai 12 tahun",
+      "15 tahun sampai di bawah 18 tahun",
+      "di bawah 13 tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 69 ayat (1) UU 13/2003: anak berumur 13 sampai 15 tahun dapat dikecualikan untuk pekerjaan ringan.",
+    "explanation": "Pasal 107 ayat (1), dengan syarat antara lain izin tertulis orang tua dan paling lama 3 jam sehari.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003 Pasal 68 dan Pasal 69 ayat (1) (teks OCR di /tmp/law4/uu13_2003.txt)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 107"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -893,21 +893,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Tenaga kerja asing harus memiliki…",
+    "question": "Pemberi kerja yang akan mempekerjakan Tenaga Kerja Asing wajib memiliki…",
     "options": [
-      "surat undangan",
-      "izin mempekerjakan tenaga kerja asing (IMTA) atau izin sesuai aturan",
-      "surat RT",
-      "surat kepala desa sesuai ketentuan",
-      "kartu pelanggan"
+      "surat undangan makan",
+      "rencana penggunaan TKA yang disahkan dan pengesahan penggunaan TKA dari Menteri",
+      "surat pengantar RT",
+      "surat keterangan kepala desa",
+      "kartu anggota koperasi"
     ],
     "answerIndex": 1,
-    "explanation": "TKA (perlu dicek).",
+    "explanation": "Pasal 62 ayat (1).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 62"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -1063,19 +1063,19 @@
     "account": "buruh.paham",
     "question": "Hubungan kerja antara pekerja dan pengusaha terjadi melalui…",
     "options": [
-      "penunjukan RT",
-      "kebiasaan pasar dan lainnya",
-      "kabar angin",
+      "penunjukan ketua RT",
+      "kebiasaan pasar",
+      "kabar dari mulut ke mulut",
       "perjanjian kerja",
-      "undian"
+      "undian berhadiah"
     ],
     "answerIndex": 3,
-    "explanation": "Hubungan kerja.",
+    "explanation": "Pasal 1: hubungan kerja berdasarkan perjanjian kerja.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 13/2003; UU 2/2004; UU 6/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 1 (definisi Hubungan Kerja)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },

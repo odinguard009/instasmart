@@ -224,18 +224,18 @@
     "question": "Pekerja dengan status PKWT berhak mendapat kompensasi berupa…",
     "options": [
       "pesangon penuh",
-      "uang kompensasi di akhir kontrak",
+      "uang kompensasi",
       "bonus tahunan",
       "pensiun dini",
       "uang lembur tetap"
     ],
     "answerIndex": 1,
-    "explanation": "Kompensasi PKWT (Pasal 61A).",
+    "explanation": "Pasal 88 ayat (1).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI)",
-      "reference": "UU 13/2003 jo. UU 6/2023; UU 2/2004 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 88"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -247,19 +247,19 @@
     "account": "buruh.paham",
     "question": "Pengusaha dilarang mempekerjakan pekerja di luar jam kerja tanpa…",
     "options": [
-      "persetujuan pekerja dan pembayaran lembur",
-      "upah tambahan biasa",
-      "surat dari RT",
+      "persetujuan pekerja dan pembayaran upah lembur",
+      "upah pokok biasa tanpa tambahan",
+      "surat dari pengurus RT",
       "pemberitahuan ke pekerja lain",
-      "izin dari tetangga"
+      "izin tetangga pabrik"
     ],
     "answerIndex": 0,
-    "explanation": "Lembur memerlukan persetujuan.",
+    "explanation": "Pasal 116: ada persetujuan pekerja, perintah tertulis/digital, batas waktu lembur, dan upah lembur.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI)",
-      "reference": "UU 13/2003 jo. UU 6/2023; UU 2/2004 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 116"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -317,21 +317,21 @@
     "topicId": "ketenagakerjaan",
     "subTopicId": "hubungan-kerja",
     "account": "buruh.paham",
-    "question": "Pengusaha yang tidak membayar upah sesuai waktu dikenai…",
+    "question": "Pemberi kerja yang dengan sengaja atau lalai terlambat membayar upah dikenai…",
     "options": [
-      "sanksi administratif",
-      "kenaikan gaji",
+      "denda sesuai persentase tertentu dari upah",
+      "kenaikan pangkat",
       "pujian resmi",
       "penghargaan nasional",
-      "pemberian bonus"
+      "bonus"
     ],
     "answerIndex": 0,
-    "explanation": "Sanksi keterlambatan upah.",
+    "explanation": "Pasal 135 ayat (6).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan, UU 2/2004 tentang PPHI)",
-      "reference": "UU 13/2003 jo. UU 6/2023; UU 2/2004 (belum dicek ke naskah resmi)"
+      "title": "UU 27/2026 tentang Pelindungan Ketenagakerjaan",
+      "reference": "Pasal 135 ayat (6)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   }

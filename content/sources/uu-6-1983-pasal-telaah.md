@@ -87,3 +87,7 @@
 ## UU 6/1983 Pasal 7
 
 > (1) Apabila Surat Pemberitahuan tidak disampaikan dalam jangka waktu sebagaimana dimaksud dalam Pasal 3 ayat (3) atau batas waktu perpanjangan penyampaian Surat Pemberitahuan sebagaimana dimaksud dalam Pasal 3 ayat (4), dikenai sanksi administrasi berupa denda
+
+## UU 6/1983 Pasal 27C
+
+> (1) Direktur Jenderal Pajak berwenang melaksanakan prosedur persetujuan bersama untuk mencegah atau menyelesaikan permasalahan yang timbul dalam penerapan persetujuan penghindaran pajak berganda.

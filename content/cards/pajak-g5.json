@@ -709,14 +709,25 @@
       "kenaikan tarif tanpa dasar dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Perjanjian P3B (perlu dicek).",
+    "explanation": "UU 6/1983 Pasal 27C ayat (1) (naskah konsolidasi 2023) menyebut: \"(1) Direktur Jenderal Pajak berwenang melaksanakan prosedur persetujuan bersama untuk mencegah atau menyelesaikan permasalahan yang timbul dalam penerapan persetujuan penghindaran pajak berganda.\"",
     "source": {
       "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "reference": "UU 6/1983 Pasal 27C ayat (1) (naskah konsolidasi 2023)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 6/1983 Pasal 27C ayat (1) (naskah konsolidasi 2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-1983-pasal-telaah.md",
+          "quote": "(1) Direktur Jenderal Pajak berwenang melaksanakan prosedur persetujuan bersama untuk mencegah atau menyelesaikan permasalahan yang timbul dalam penerapan persetujuan penghindaran pajak berganda."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-025",

@@ -46,3 +46,7 @@
 ## UUD 1945 Pasal 37
 
 > Pasal I Majelis Permusyawa ratan Rakyat ditugasi untuk mela kukan peninjauan terhadap materi dan status hukum Ketetapan Majelis Permusyawaratan Rakyat Sementara dan Ketetapan Majelis Permusyawaratan Rakyat untuk diambil putusan pada sidang Majelis Permusyawaratan Rakyat tahun 2003.
+
+## UUD 1945 Pasal 14
+
+> (1) Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung.

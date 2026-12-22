@@ -19,3 +19,7 @@
 ## UU 7/2017 Pasal 349
 
 > (1) Pemilik kartu tanda penduduk elektronik yang tidak terdaftar pada daftar pemilih tetap dan daftar pemilih tambahan serta. Penduduk yang telatr memiliki hat( pilih sebagaimana dimaksud dalam Pasal 348 ayat (1) hurLf c dan huruf d diberlakr:kan ketentuan sebagai berilnrt: a. memilih di TPS yang ada di nrkr:n tetangga/rukun warga sesuai dengan alamat yang tertera di karfu tanda penduduk elektronik; b. mendaftarkan diri terlebih dahulu pada KppS setempat; dan c. dilakr:kan 1 (satu) jam sebelum pemungutan suara di TPS setempat selesai.
+
+## UU 7/2017 Pasal 13
+
+> d. menetapkan dan m€ngumumkan hasil rekapitulasiperghitungan suara tingkat nasional

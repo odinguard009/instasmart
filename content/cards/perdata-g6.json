@@ -49,14 +49,25 @@
       "perjanjian harus dibuat hari Jumat semata"
     ],
     "answerIndex": 2,
-    "explanation": "Sebab yang halal (perlu dicek Pasal 1337).",
+    "explanation": "Sebab yang halal (perlu dicek Pasal 1337). Dasar: KUHPerdata Pasal 1337.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata: perikatan, perjanjian, perbuatan melawan hukum, pembuktian dan daluwarsa)",
       "reference": "KUHPerdata (BW) Buku III dan IV (perlu dicek naskah resmi dan pasal)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1337 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1337 Suatu sebab adalah terlarang, jika sebab itu dilarang oleh undang-undang atau bila sebab itu bertentangan dengan kesusilaan atau dengan ketertiban umum."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g6-003",
@@ -228,14 +239,25 @@
       "pujian semata"
     ],
     "answerIndex": 2,
-    "explanation": "Ganti rugi (perlu dicek Pasal 1243).",
+    "explanation": "Ganti rugi (perlu dicek Pasal 1243). Dasar: KUHPerdata Pasal 1243.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata: perikatan, perjanjian, perbuatan melawan hukum, pembuktian dan daluwarsa)",
       "reference": "KUHPerdata (BW) Buku III dan IV (perlu dicek naskah resmi dan pasal)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 1243 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1243 Penggantian biaya, kerugian dan bunga karena tak dipenuhinya suatu perikatan mulai diwajibkan, bila debitur, walaupun telah dinyatakan Ialai, tetap Ialai untuk memenuhi perikatan itu, atau jika sesuatu yang harus diberikan atau dilakukannya hanya dapat diberikan atau dilakukannya dalam waktu yang melampaui waktu yang telah ditentukan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g6-010",

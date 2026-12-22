@@ -377,14 +377,25 @@
       "cucu pewaris semata"
     ],
     "answerIndex": 1,
-    "explanation": "Golongan II (perlu dicek Pasal 854).",
+    "explanation": "Golongan II (perlu dicek Pasal 854). Dasar: KUHPerdata Pasal 854.",
     "source": {
       "title": "Latihan buatan sendiri (UU 1/1974 tentang Perkawinan; KUHPerdata Buku II tentang waris; KHI tentang kewarisan Islam)",
       "reference": "UU 1/1974 tentang Perkawinan; KUHPerdata Buku II; Kompilasi Hukum Islam (perlu dicek naskah resmi)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "KUHPerdata Pasal 854 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuh-perdata.md",
+          "quote": "Bila seseorang meninggal dunia tanpa meninggalkan keturunan dan suami atau isteri, maka bapaknya atau ibunya yang masih hidup masing-masing mendapat sepertiga bagian dan harta peninggalannya, bila yang mati itu hanya meninggalkan satu orang saudara laki-laki atau perempuan yang mendapat sisa yang sepertiga bagian. Bapak dan ibunya masing-masing mewarisi seperempat bagian, bila yang mati meninggalkan lebih banyak saudara laki-laki atau perempuan, dan dalam hal itu mereka yang tersebut terakhir mendapat sisanya yang dua perempat bagian."
+        }
+      ]
+    }
   },
   {
     "id": "kw-g7-013",

@@ -1087,14 +1087,25 @@
       "memberi harga wajar"
     ],
     "answerIndex": 0,
-    "explanation": "Posisi dominan (Pasal 25).",
+    "explanation": "Posisi dominan (Pasal 25). Dasar: UU 5/1999 Pasal 25.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
       "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 Pasal 25 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-usaha.md",
+          "quote": "(1) Pelaku usaha dilarang menggunakan posisi dominan baik secara langsung maupun tidak langsung untuk: a. menetapkan syarat-syarat perdagangan dengan tujuan untuk mencegah dan/atau menghalangi konsumen memperoleh barang dan/atau jasa yang bersaing, baik dari segi harga maupun kualitas; atau b. membatasi pasar dan pengembangan teknologi; atau c. menghambat pelaku usaha lain yang berpotensi menjadi pesaing untuk memasuki pasar bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-036",

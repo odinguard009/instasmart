@@ -1866,7 +1866,7 @@
     "topicId": "peradilan-anak",
     "subTopicId": "batas-umur",
     "account": "ruang.anak",
-    "question": "Batas usia anak yang dapat diajukan ke pengadilan tanpa diversi bagi tindak pidana berat adalah…",
+    "question": "Menurut UU SPPA, anak yang belum berusia berapa tahun hanya dapat dikenai tindakan (bukan pidana)?",
     "options": [
       "12 tahun saja",
       "16 tahun",
@@ -1875,14 +1875,25 @@
       "10 tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Ketentuan usia dalam SPPA (Pasal 69 - 14 tahun).",
+    "explanation": "UU 11/2012 Pasal 69 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "reference": "UU 11/2012 Pasal 69 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 11/2012 Pasal 69 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "(2) Anak yang belum berusia 14 (empat belas) tahun hanya dapat dikenai tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-069",

@@ -1732,7 +1732,7 @@
       "Wajib menuruti karena pasien membayar",
       "Boleh asal pasien menandatangani surat pernyataan risiko",
       "Harus meminta izin pengadilan",
-      "Berkewajiban menolak keinginan tersebut"
+      "menolak keinginan Pasien tersebut"
     ],
     "answerIndex": 3,
     "explanation": "Pasal 189 ayat (1) huruf k: RS wajib menolak keinginan pasien yang bertentangan dengan standar profesi, etika, dan peraturan. Dasar: UU 17/2023 Pasal 189 ayat (1) huruf k.",
@@ -1741,9 +1741,20 @@
       "reference": "UU 17/2023 Pasal 189 ayat (1) huruf k",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 189 ayat (1) huruf k (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "k. menolak keinginan Pasien yang bertentangan dengan standar profesi dan etika serta ketentuan peraturan perundang-undangan;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-rs-rs-tanpa-rokok",
@@ -2127,7 +2138,7 @@
     "account": "rekam.medis",
     "question": "Pasal 312 huruf b melarang setiap orang…",
     "options": [
-      "Memakai alat atau cara yang mengesankan ia nakes berizin",
+      "menggunakan alat, metode, atau cara lain yang menimbulkan kesan yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan",
       "Membuka apotek di rumah sendiri tanpa memberi tahu tetangga",
       "Menjual obat bebas",
       "Membeli alat kesehatan"
@@ -2139,9 +2150,20 @@
       "reference": "UU 17/2023 Pasal 312 huruf b",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-17-tahun-2023"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 312 huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "b. menggunakan alat, metode, atau cara lain dalam memberikan pelayanan kepada masyarakat yang menimbulkan kesan yang bersangkutan merupakan Tenaga Medis atau Tenaga Kesehatan yang telah memiliki STR dan/atau SIP;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-rs-praktik-tanpa-izin",

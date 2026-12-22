@@ -85,3 +85,7 @@
 ## UU 13/2016 jo. UU 65/2024 Pasal 26 ayat (1)
 
 > Pasal 26 (1) Jika Invensi berkaitan dengan dan/atau berasal dari Sumber Daya Genetik dan/ atau Pengetahuan Tradisional, harus disebutkan dengan jelas dan benar informasi asal Sumber Daya Genetik dan/atau Pengetahuan Tradisional tersebut. ANOTASI 2026 11 (2) Informasi tentang asal Sumber Daya Genetik dan/atau Pengetahuan
+
+## UU 13/2016 jo. UU 65/2024 Pasal 30 ayat (1)
+
+> Pasal 30 (1) Permohonan dengan Hak Prioritas harus diajukan dalam waktu paling lama 12 (dua belas) bulan terhitung sejak tanggal prioritas.

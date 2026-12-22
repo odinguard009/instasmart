@@ -1727,14 +1727,25 @@
       "tiga tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Hak prioritas Paris Convention (12 bulan).",
+    "explanation": "Hak prioritas Paris Convention (12 bulan). Dasar: UU 13/2016 jo. UU 65/2024 Pasal 30 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 13/2016 jo. UU 65/2024 Pasal 30 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 13/2016 jo. UU 65/2024 Pasal 30 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-teks-pasal.md",
+          "quote": "Pasal 30 (1) Permohonan dengan Hak Prioritas harus diajukan dalam waktu paling lama 12 (dua belas) bulan terhitung sejak tanggal prioritas."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-061",

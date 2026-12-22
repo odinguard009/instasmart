@@ -165,3 +165,11 @@
 > Perusahaan-perusahaan yang telah memiliki izin usaha berdasarkan ketentuan peraturan perundang-undangan yang berlaku sebelum diundangkannya Undang-undang ini, wajib didaftarkan pada kantor-kantor pendaftaran perusahaan menurut ketentuan Undang-undang ini dalam jangka waktu satu tahun setelah Undang-undang ini diundangkan.  
 > (2)  
 > Semua ketentuan peraturan perundang-undangan yang tidak sesuai atau bertentangan dengan Undang-undang ini dicabut dan dinyatakan tidak berlaku.
+
+## UU 3/1982 Pasal 8
+
+> Perusahaan sebagaimana dimaksud dalam Pasal 7 Undang-undang ini berbentuk: Badan Hukum, termasuk di dalamnya Koperasi; Persekutuan; Perorangan; Perusahaan lainnya di luar yang tersebut pada huruf-huruf a, b, dan c pasal ini.
+
+## UU 3/1982 Pasal 26
+
+> (1) Daftar Perusahaan hapus apabila terjadi hal-hal sebagai berikut: - perusahaan yang bersangkutan menghentikan segala kegiatan usahanya; - perusahaan yang bersangkutan berhenti pada waktu akta pendiriannya kadaluwarsa; - perusahaan yang bersangkutan dihentikan segala kegiatan usahanya berdasarkan suatu putusan Pengadilan Negeri yang telah memperoleh kekuatan hukum yang tetap. (2) Hal-hal yang menyebabkan hapusnya Daftar Perusahaan wajib dilaporkan oleh pemilik atau pengurus perusahaan dengan cara sesuai dengan ketentuan-ketentuan dalam Bab IV Undang-undang ini dan dengan menyerahkan salinan dokumen-dokumen yang bersangkutan yang disahkan oleh pejabat yang berwenang untuk itu. (3) Kantor tempat pendaftaran perusahaan melakukan pengumuman atas hapusnya Daftar Perusahaan. (4) Cara-cara peng

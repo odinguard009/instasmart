@@ -410,20 +410,31 @@
     "question": "Perubahan kepemilikan merek harus dicatatkan agar…",
     "options": [
       "merek hilang",
-      "berlaku terhadap pihak ketiga",
+      "berakibat hukum pada pihak ketiga",
       "merek dibatalkan",
       "merek menjadi milik negara dalam ketentuan yang berlaku",
       "merek tidak bisa digunakan"
     ],
     "answerIndex": 1,
-    "explanation": "Pencatatan pengalihan (perlu dicek).",
+    "explanation": "Pencatatan pengalihan (perlu dicek). Dasar: UU 20/2016 Pasal 41 ayat (6).",
     "source": {
       "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "reference": "UU 20/2016 Pasal 41 ayat (6)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 41 ayat (6) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "(6) Pengalihan Hak atas Merek terdaftar yang tidak dicatatkan tidak berakibat hukum pada pihak ketiga."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-016",

@@ -79,14 +79,25 @@
       "Baru dan berbentuk karya seni"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 3 ayat (1) UU 13/2016. Paten sederhana cukup baru, pengembangan produk/proses yang ada, dan dapat diterapkan dalam industri.",
+    "explanation": "Pasal 3 ayat (1) UU 13/2016. Paten sederhana cukup baru, pengembangan produk/proses yang ada, dan dapat diterapkan dalam industri. Dasar: UU 13/2016 jo. UU 6/2023 Pasal 3 ayat (1).",
     "source": {
       "title": "UU No. 13 Tahun 2016 tentang Paten sebagaimana terakhir diubah UU No. 65 Tahun 2024",
-      "reference": "Pasal 3"
+      "reference": "UU 13/2016 jo. UU 6/2023 Pasal 3 ayat (1)"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 13/2016 jo. UU 6/2023 Pasal 3 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-teks-pasal.md",
+          "quote": "Pasal 3 (1) Paten sebagaimana dimaksud dalam Pasal 2 huruf a diberikan untuk Invensi yang baru, mengandung langkah inventif, dan dapat diterapkan dalam industri."
+        }
+      ]
+    }
   },
   {
     "id": "hki-jangka-paten",

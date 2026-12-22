@@ -262,17 +262,28 @@
       "surat kabar",
       "kuitansi belanja menurut ketentuan lain",
       "surat dari RT",
-      "pencatatan pengalihan merek"
+      "pencatatan pengalihan hak kepada Menteri"
     ],
     "answerIndex": 4,
-    "explanation": "Pengalihan merek.",
+    "explanation": "Pengalihan merek. Dasar: UU 20/2016 Pasal 41 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2016 Pasal 41 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 41 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "(3) Pengalihan Hak atas Merek terdaftar sebagaimana dimaksud pada ayat (1) dan ayat (2) dimohonkan pencatatannya kepada Menteri."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-012",
@@ -337,14 +348,25 @@
       "memakai huruf latin"
     ],
     "answerIndex": 3,
-    "explanation": "Larangan merek bertentangan.",
+    "explanation": "Larangan merek bertentangan. Dasar: UU 20/2016 jo. UU 6/2023 Pasal 20.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2016 jo. UU 6/2023 Pasal 20"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 jo. UU 6/2023 Pasal 20 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "Pasal 20 Merek tidak dapat didaftar jika: a. bertentangan dengan ideologi negara, peraturan perundang-undangan, moralitas agama, kesusilaan, atau ketertiban umum; b. sama dengan, berkaitan dengan, atau hanya menyebut barang dan/atau jasa yang dimohonkan pendaftarannya; c. memuat unsur yang dapat menyesatkan masyarakat tentang asal, kualitas, jenis, ukuran, macam, tujuan penggunaan barang dan/ atau jasa yang dimohonkan pendaftarannya atau merupakan nama varietas tanaman yang dilindungi untuk barang dan/atau jasa yang seJems; d. memuat keterangan yang tidak sesuai dengan kualitas, manfaat, atau khasiat dari barang dan/atau jasa yang diproduksi; e. tidak memiliki daya pembeda;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-015",
@@ -428,19 +450,30 @@
     "options": [
       "sudah dikenal umum",
       "menguntungkan negara",
-      "bertentangan dengan agama, moral, dan ketertiban umum",
+      "bertentangan dengan peraturan perundang-undangan, agama, ketertiban umum, atau kesusilaan",
       "menggunakan bahan lokal sesuai ketentuan",
       "menghemat energi"
     ],
     "answerIndex": 2,
-    "explanation": "Pengecualian paten.",
+    "explanation": "Pengecualian paten. Dasar: UU 13/2016 jo. UU 65/2024 Pasal 9 huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "reference": "UU 13/2016 jo. UU 65/2024 Pasal 9 huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 13/2016 jo. UU 65/2024 Pasal 9 huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-teks-pasal.md",
+          "quote": "Pasal 9 lnvensi yang tidak dapat diberi Paten meliputi: a. proses, produk, metode, sistem, dan penggunaan, yang pengumuman, penggunaan, atau pelaksanaannya bertentangan dengan peraturan perundang-undangan, agama, ketertiban umum, atau kesusilaan; b. metode pemeriksaan, perawatan, pengobatan, dan/ atau pembedahan yang diterapkan terhadap manusia dan/ atau hewan; c. dihapus; d. makhluk hidup, kecuali jasad renik;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-019",

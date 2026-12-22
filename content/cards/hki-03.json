@@ -59,10 +59,10 @@
       "Berupa lagu"
     ],
     "answerIndex": 0,
-    "explanation": "Syarat umum paten antara lain baru, mengandung langkah inventif, dan dapat diterapkan dalam industri. Lagu termasuk objek hak cipta, bukan paten.",
+    "explanation": "Syarat umum paten antara lain baru, mengandung langkah inventif, dan dapat diterapkan dalam industri. Lagu termasuk objek hak cipta, bukan paten. Dasar: UU 13/2016 jo. UU 6/2023 Pasal 3 ayat (1).",
     "source": {
       "title": "Materi buatan sendiri: syarat paten",
-      "reference": "Syarat invensi"
+      "reference": "UU 13/2016 jo. UU 6/2023 Pasal 3 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -99,20 +99,31 @@
     "account": "nusantara.pintar",
     "question": "Fungsi utama merek dagang adalah…",
     "options": [
-      "Membedakan barang atau jasa dari satu usaha dengan usaha lain",
+      "Membedakan barang dan/atau jasa yang diproduksi dalam kegiatan perdagangan",
       "Menentukan harga jual",
       "Menggantikan izin usaha",
       "Mengatur upah karyawan"
     ],
     "answerIndex": 0,
-    "explanation": "Merek berfungsi membedakan barang atau jasa dari satu usaha dengan usaha lain, sehingga konsumen dapat mengenali asalnya.",
+    "explanation": "Merek berfungsi membedakan barang atau jasa dari satu usaha dengan usaha lain, sehingga konsumen dapat mengenali asalnya. Dasar: UU 20/2016 Pasal 1 angka 1.",
     "source": {
       "title": "Materi buatan sendiri: fungsi merek",
-      "reference": "Fungsi merek"
+      "reference": "UU 20/2016 Pasal 1 angka 1"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2016 Pasal 1 angka 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-teks-pasal.md",
+          "quote": "1. Merek adalah tanda yang dapat ditampilkan secara grafis berupa gambar, logo, nama, kata, huruf, angka, susunan warna, dalam bentuk 2 (dua) dimensi dan/atau 3 (tiga) dimensi, suara, hologram, atau kombinasi dari 2 (dua) atau lebih unsur tersebut untuk membedakan barang dan/atau jasa yang diproduksi oleh orang atau badan hukum dalam kegiatan perdagangan barang dan/atau jasa. 2. Merek Dagang adalah Merek yang"
+        }
+      ]
+    }
   },
   {
     "id": "hki-03-rahasia-dagang",

@@ -163,3 +163,23 @@
 ## UU 17/2023 Penjelasan Pasal 173 ayat (1) huruf c
 
 > Yang dimaksud dengan “rekam medis” adalah dokumen yang berisikan data identitas Pasien, pemeriksaan, pengobatan, tindakan, dan pelayanan lain yang telah diberikan kepada Pasien
+
+## UU 17/2023 Pasal 454 huruf c
+
+> c. Undang-Undang Nomor 29 Tahun 2004 tentang Praktik Kedokteran (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 4431);
+
+## UU 17/2023 Pasal 454 huruf e
+
+> e. Undang-Undang Nomor 44 Tahun 2009 tentang Rumah Sakit (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 153, Tambahan Lembaran Negara Republik Indonesia Nomor 5072);
+
+## UU 17/2023 Pasal 276 huruf d
+
+> d. menolak atau menyetujui tindakan medis, kecuali untuk tindakan medis yang diperlukan dalam rangka pencegahan penyakit menular dan penanggulangan KLB atau Wabah;
+
+## UU 17/2023 Pasal 296 ayat (3)
+
+> (3) Rekam medis sebagaimana dimaksud pada ayat (1) harus segera dilengkapi setelah Pasien selesai menerima Pelayanan Kesehatan.
+
+## UU 17/2023 Pasal 274 huruf a
+
+> a. memberikan Pelayanan Kesehatan sesuai dengan standar profesi, standar pelayanan profesi, standar prosedur operasional, dan etika profesi serta kebutuhan Kesehatan Pasien;

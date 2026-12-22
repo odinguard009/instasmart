@@ -29,7 +29,7 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Undang-undang tentang praktik kedokteran adalah…",
+    "question": "Sebelum dicabut UU 17/2023, undang-undang tentang praktik kedokteran adalah…",
     "options": [
       "UU 21/2011",
       "UU 44/2009",
@@ -38,14 +38,25 @@
       "UU 17/2023"
     ],
     "answerIndex": 2,
-    "explanation": "UU 29/2004 tentang Praktik Kedokteran.",
+    "explanation": "UU 29/2004 tentang Praktik Kedokteran. Dasar: UU 17/2023 Pasal 454 huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 454 huruf c"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 454 huruf c (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "c. Undang-Undang Nomor 29 Tahun 2004 tentang Praktik Kedokteran (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 4431);"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-003",
@@ -53,7 +64,7 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Undang-undang tentang rumah sakit adalah…",
+    "question": "Sebelum dicabut UU 17/2023, undang-undang tentang rumah sakit adalah…",
     "options": [
       "UU 44/2009",
       "UU 29/2004",
@@ -62,14 +73,25 @@
       "UU 40/2004"
     ],
     "answerIndex": 0,
-    "explanation": "UU 44/2009 tentang Rumah Sakit.",
+    "explanation": "UU 44/2009 tentang Rumah Sakit. Dasar: UU 17/2023 Pasal 454 huruf e.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 454 huruf e"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 454 huruf e (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "e. Undang-Undang Nomor 44 Tahun 2009 tentang Rumah Sakit (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 153, Tambahan Lembaran Negara Republik Indonesia Nomor 5072);"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-004",
@@ -333,20 +355,31 @@
     "question": "Pasien berhak menolak tindakan medis yang tidak diinginkan, kecuali…",
     "options": [
       "semua kondisi",
-      "keadaan gawat darurat tertentu",
+      "tindakan untuk mencegah penyakit menular dan menanggulangi KLB atau wabah",
       "pasien tidak punya uang dan lainnya",
       "pasien sedang tidur",
       "pasien tidak mengerti"
     ],
     "answerIndex": 1,
-    "explanation": "Hak menolak tindakan.",
+    "explanation": "Pasien berhak menolak atau menyetujui tindakan medis, kecuali tindakan untuk mencegah penyakit menular dan menanggulangi KLB atau wabah. Dasar: UU 17/2023 Pasal 276 huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "reference": "UU 17/2023 Pasal 276 huruf d"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 17/2023 Pasal 276 huruf d (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "d. menolak atau menyetujui tindakan medis, kecuali untuk tindakan medis yang diperlukan dalam rangka pencegahan penyakit menular dan penanggulangan KLB atau Wabah;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-014",

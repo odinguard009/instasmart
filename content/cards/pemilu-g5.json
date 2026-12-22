@@ -5,23 +5,34 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Asas pemilu yang menyatakan pemilih memberikan suara secara bebas tanpa tekanan disebut…",
+    "question": "Menurut Pasal 2 UU 7/2017, Pemilu dilaksanakan berdasarkan asas…",
     "options": [
-      "wajib dan terpaksa",
-      "langsung, umum, bebas, rahasia, jujur, dan adil (luber jurdil)",
-      "diwakilkan dan tertunda dalam ketentuan yang berlaku",
-      "tertutup dan terpilih",
-      "berjenjang dan tertutup"
+      "terbuka, cepat, murah, dan sederhana",
+      "langsung, umum, bebas, rahasia, jujur, dan adil",
+      "mufakat, musyawarah, dan gotong royong",
+      "legalitas, proporsional, dan akuntabel",
+      "desentralisasi, dekonsentrasi, dan otonomi"
     ],
     "answerIndex": 1,
-    "explanation": "Asas pemilu (perlu dicek Pasal 22E UUD 1945).",
+    "explanation": "Asas Pemilu dikenal dengan LUBER JURDIL. Dasar: UU 7/2017 Pasal 2.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "reference": "UU 7/2017 Pasal 2"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 2 (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Pemilu dilaksanakan berdasarkan asas Langsung, umum, bebas, rahasia, jujur, dan adil."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-002",

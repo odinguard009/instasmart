@@ -304,23 +304,34 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pendaftaran pemilih dalam daftar pemilih dilakukan melalui…",
+    "question": "Pemutakhiran data Pemilih dilakukan berdasarkan daftar pemilih tetap Pemilu terakhir oleh…",
     "options": [
-      "pesan singkat tanpa data dan lainnya",
-      "pemutakhiran data pemilih oleh KPU",
-      "undian",
-      "surat tetangga",
-      "penunjukan RT saja"
+      "Bawaslu Kabupaten/Kota",
+      "KPU Kabupaten/Kota",
+      "DPRD Kabupaten/Kota",
+      "pengadilan negeri setempat",
+      "kantor kecamatan"
     ],
     "answerIndex": 1,
-    "explanation": "Daftar pemilih.",
+    "explanation": "KPU Kabupaten/Kota memutakhirkan data pemilih. Dasar: UU 7/2017 Pasal 204 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 204 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 204 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "(1) KPU Kabupaten/Kota melakukan pemutakhiran data Pemilih berdasarkan daftar pemilih tetap Pemilu terakhir yang dirnutaktrirkan secara berkelanjutan."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-014",
@@ -710,23 +721,34 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Masa jabatan anggota DPRD adalah…",
+    "question": "Menurut Pasal 167 ayat (1) UU 7/2017, Pemilu dilaksanakan setiap…",
     "options": [
-      "dua tahun",
-      "tiga tahun",
-      "satu tahun",
-      "lima tahun",
-      "sepuluh tahun"
+      "3 (tiga) tahun sekali",
+      "4 (empat) tahun sekali",
+      "6 (enam) tahun sekali",
+      "5 (lima) tahun sekali",
+      "10 (sepuluh) tahun sekali"
     ],
     "answerIndex": 3,
-    "explanation": "Masa jabatan DPRD (perlu dicek).",
+    "explanation": "Pemilu diselenggarakan lima tahun sekali. Dasar: UU 7/2017 Pasal 167 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 167 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 167 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Pemilu dilaksanakan setiap S (lima) tahun sekali."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-031",
@@ -769,23 +791,34 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Kotak suara dan surat suara dalam pemilu disediakan oleh…",
+    "question": "Siapa yang bertanggung jawab merencanakan dan menetapkan standar serta kebutuhan pengadaan dan pendistribusian perlengkapan pemungutan suara?",
     "options": [
-      "pengusaha",
-      "pedagang",
-      "partai politik",
-      "tim sukses",
+      "Bawaslu",
+      "DKPP",
+      "Kementerian Dalam Negeri",
+      "Mahkamah Konstitusi",
       "KPU"
     ],
     "answerIndex": 4,
-    "explanation": "Logistik pemilu.",
+    "explanation": "Perlengkapan pemungutan suara adalah tanggung jawab KPU. Dasar: UU 7/2017 Pasal 340 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 340 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 340 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "(1) KPU bertanggung jawab dalam merencanakan menetapkan standar serta kebuhrhan pengadaan pendistribusian perlengkapan pemungutan suara."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-033",
@@ -1044,23 +1077,34 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Pemilu lanjutan dilakukan apabila…",
+    "question": "Jika kerusuhan, gangguan keamanan, bencana alam, atau gangguan lain membuat sebagian tahapan Pemilu tidak dapat dilaksanakan, dilakukan…",
     "options": [
-      "ada demo kecil menurut ketentuan lain",
-      "ada kabar",
-      "ada pesta",
-      "ada orang kaya",
-      "pemungutan suara tidak dapat dilaksanakan di sebagian wilayah karena keadaan tertentu"
+      "Pemilu susulan",
+      "Pemilu ulang nasional",
+      "Pemilu sela",
+      "referendum daerah",
+      "Pemilu lanjutan"
     ],
     "answerIndex": 4,
-    "explanation": "Pemilu lanjutan.",
+    "explanation": "Gangguan pada sebagian tahapan ditangani dengan Pemilu lanjutan. Dasar: UU 7/2017 Pasal 431 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 431 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 431 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Dalam hat di sebagian atau seluruh wilayah Negara Kesattran Republik Indonesia terjadi kerusuhan, gangguan keamanan; bencana alam, atau gangguan lainnya yang mengakibatkan sebagian tahapan Penyelenggaraan Pemilu tidak dapat dilaksanakan, dilalmkan Pemilu lanjutan."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-044",

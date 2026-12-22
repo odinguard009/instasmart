@@ -304,23 +304,34 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Masa tenang dalam pemilu adalah waktu ketika…",
+    "question": "Menurut Pasal 278 UU 7/2017, Masa Tenang berlangsung selama…",
     "options": [
-      "semua kegiatan politik bebas dalam ketentuan yang berlaku",
-      "penghitungan dilakukan",
-      "kampanye dihentikan sebelum hari pemungutan suara",
-      "kampanye dimulai lagi",
-      "pemilih dilarang tidur"
+      "1 (satu) hari sebelum hari pemungutan suara",
+      "7 (tujuh) hari sebelum hari pemungutan suara",
+      "3 (tiga) hari sebelum hari pemungutan suara",
+      "5 (lima) hari sebelum hari pemungutan suara",
+      "14 (empat belas) hari sebelum hari pemungutan suara"
     ],
     "answerIndex": 2,
-    "explanation": "Masa tenang (perlu dicek).",
+    "explanation": "Masa Tenang berlangsung 3 hari sebelum pemungutan suara. Dasar: UU 7/2017 Pasal 278 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 Pasal 22E dan 24C)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "reference": "UU 7/2017 Pasal 278 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 278 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Masa Tenang sebagaimana dimaksud dalam pasar 276 berlangsung selama 3 (tiga) hari sebelum hari pemungutan suara."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g6-014",

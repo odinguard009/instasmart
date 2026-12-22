@@ -616,23 +616,34 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Putaran kedua pemilihan presiden diikuti oleh…",
+    "question": "Jika tidak ada pasangan calon presiden yang memenuhi syarat terpilih, yang dipilih kembali secara langsung adalah…",
     "options": [
-      "hanya partai pemenang",
-      "tiga pasangan calon",
-      "pasangan yang kalah pertama saja",
-      "dua pasangan calon dengan suara terbanyak pertama dan kedua",
-      "semua calon"
+      "semua pasangan calon yang terdaftar",
+      "tiga pasangan calon dengan suara terbanyak",
+      "satu pasangan calon melawan kotak kosong",
+      "2 (dua) Pasangan Calon yang memperoleh suara terbanyak pertama dan kedua",
+      "pasangan calon pilihan DPR"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 416 ayat (1) dan (2) UU 7/2017.",
+    "explanation": "Putaran kedua diikuti dua pasangan dengan suara terbanyak. Dasar: UU 7/2017 Pasal 416 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 416 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 416 ayat (2) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Dalam hal tidak ada Pasangan Calon terpilih sebagaimana dimaksud pada ayat (1), 2 (dua) Pasangan Calon yang memperoleh suara terbanyak pertama dan kedua dipilih kembali oleh ralryat secara langsung dalam Pemilu Presiden dan Wakil Presiden."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-079",

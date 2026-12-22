@@ -265,23 +265,34 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Ambang batas parlemen (parliamentary threshold) untuk DPR menurut UU 7/2017 sebesar…",
+    "question": "Partai politik harus memenuhi ambang batas perolehan suara paling sedikit … dari jumlah suara sah secara nasional untuk penentuan kursi DPR (teks asli Pasal 414).",
     "options": [
-      "2 persen suara sah nasional",
-      "5 persen suara sah nasional",
-      "1 persen suara sah nasional",
-      "4 persen suara sah nasional",
-      "10 persen suara sah nasional"
+      "2,5% (dua koma lima persen)",
+      "3,5% (tiga koma lima persen)",
+      "7% (tujuh persen)",
+      "4% (empat persen)",
+      "20% (dua puluh persen)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 414 UU 7/2017.",
+    "explanation": "Teks asli Pasal 414 menetapkan ambang 4%; MK memerintahkan perubahan untuk pemilu sesudah 2024. Dasar: UU 7/2017 Pasal 414 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 414 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 414 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Partai Politik Peserta Pemilu harls memenuhi ambang batas perolehan suara paling sedikit 4o/o (empat persen) dari jumlatr suara sah secara nasional"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-011",
@@ -289,23 +300,34 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Pemilihan presiden dan wakil presiden dinyatakan terpilih apabila memperoleh…",
+    "question": "Pasangan calon presiden dan wakil presiden terpilih menurut Pasal 416 ayat (1) harus memperoleh suara…",
     "options": [
-      "2/3 suara DPR",
-      "lebih dari 30 persen suara",
-      "suara terbanyak tanpa syarat",
-      "lebih dari 40 persen suara di satu provinsi",
-      "lebih dari 50 persen suara sah secara nasional dan sebaran minimal 20 persen di lebih dari separuh provinsi"
+      "paling sedikit 25% secara nasional tanpa syarat sebaran",
+      "terbanyak di ibu kota negara saja",
+      "paling sedikit 4% dari suara sah nasional",
+      "paling sedikit 30% di seluruh provinsi tanpa kecuali",
+      "lebih dari 50% dengan sedikitnya 20% suara di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 416 UU 7/2017.",
+    "explanation": "Berlaku syarat lebih dari 50% suara dan sebaran provinsi. Dasar: UU 7/2017 Pasal 416 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 416 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 416 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Pasangan Calon terpilih adalah Pasangan Calon yang memperoleh suara lebih dari 50% (lima puluh persen) dari . jumLah suara dalam Pemilu Presiden dan Wakil Presiden dengan sedikitnya 20% (dua puluh persen) suara di setiap provinsi yang tersebar di lebih dari yz (setengah) jumlah provinsi di Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-012",
@@ -313,23 +335,34 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Usia minimal warga untuk menjadi pemilih menurut UU 7/2017 adalah…",
+    "question": "Menurut Pasal 198 ayat (1) UU 7/2017, selain genap berumur tujuh belas tahun atau lebih, WNI mempunyai hak memilih jika pada hari pemungutan suara…",
     "options": [
-      "15 tahun",
-      "17 tahun atau sudah/pernah kawin",
-      "21 tahun",
-      "18 tahun",
-      "25 tahun"
+      "sudah bekerja atau berpenghasilan",
+      "sudah kawin atau sudah pernah kawin",
+      "sudah berijazah sekolah menengah",
+      "sudah memiliki rumah sendiri",
+      "sudah terdaftar sebagai anggota partai"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 198 UU 7/2017.",
+    "explanation": "Hak memilih dimiliki pula oleh WNI yang sudah atau pernah kawin. Dasar: UU 7/2017 Pasal 198 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "reference": "UU 7/2017 Pasal 198 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 7/2017 Pasal 198 ayat (1) (teks ekstraksi OCR)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "Warga Negara Indonesia yang pada hari pemungutan suara sudah genap berumur L7 (ttrjuh belas) tahun atau lebih, sudah kawin, atau sudah pernah kawin mempunyai hak memilih."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-013",

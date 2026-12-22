@@ -223,3 +223,35 @@
 ## UU 7/2017 Pasal 463 ayat (5)
 
 > (5) Calon anggota DPR, DPD, DPRD provinsi, DPRD kabupaten/kota, dan Pasangan Calon yang dikenai sanksi administratif pembatalan sebagaimana dimaksud pada ayat (4) dapat mengajukan upaya hukr.rm ke Mahkamah Agung dalam waktu paling lambat 3 (tiga) hari kerja terhitung sejak kepuhrsan KPU ditetapkan. (6) Mahkamah Agung memutus upa
+
+## UU 7/2017 Pasal 278 ayat (1)
+
+> Masa Tenang sebagaimana dimaksud dalam pasar 276 berlangsung selama 3 (tiga) hari sebelum hari pemungutan suara.
+
+## UU 7/2017 Pasal 416 ayat (1)
+
+> Pasangan Calon terpilih adalah Pasangan Calon yang memperoleh suara lebih dari 50% (lima puluh persen) dari . jumLah suara dalam Pemilu Presiden dan Wakil Presiden dengan sedikitnya 20% (dua puluh persen) suara di setiap provinsi yang tersebar di lebih dari yz (setengah) jumlah provinsi di Indonesia.
+
+## UU 7/2017 Pasal 416 ayat (2)
+
+> Dalam hal tidak ada Pasangan Calon terpilih sebagaimana dimaksud pada ayat (1), 2 (dua) Pasangan Calon yang memperoleh suara terbanyak pertama dan kedua dipilih kembali oleh ralryat secara langsung dalam Pemilu Presiden dan Wakil Presiden.
+
+## UU 7/2017 Pasal 414 ayat (1)
+
+> Partai Politik Peserta Pemilu harls memenuhi ambang batas perolehan suara paling sedikit 4o/o (empat persen) dari jumlatr suara sah secara nasional
+
+## UU 7/2017 Pasal 431 ayat (1)
+
+> Dalam hat di sebagian atau seluruh wilayah Negara Kesattran Republik Indonesia terjadi kerusuhan, gangguan keamanan; bencana alam, atau gangguan lainnya yang mengakibatkan sebagian tahapan Penyelenggaraan Pemilu tidak dapat dilaksanakan, dilalmkan Pemilu lanjutan.
+
+## UU 7/2017 Pasal 2
+
+> Pemilu dilaksanakan berdasarkan asas Langsung, umum, bebas, rahasia, jujur, dan adil.
+
+## UU 7/2017 Pasal 340 ayat (1)
+
+> (1) KPU bertanggung jawab dalam merencanakan menetapkan standar serta kebuhrhan pengadaan pendistribusian perlengkapan pemungutan suara.
+
+## UU 7/2017 Pasal 204 ayat (1)
+
+> (1) KPU Kabupaten/Kota melakukan pemutakhiran data Pemilih berdasarkan daftar pemilih tetap Pemilu terakhir yang dirnutaktrirkan secara berkelanjutan.

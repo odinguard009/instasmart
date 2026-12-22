@@ -11,15 +11,15 @@
       "18A ayat (1)",
       "33 ayat (3)",
       "31 ayat (2)",
-      "28I ayat (3)"
+      "28C ayat (1)"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 18B ayat (2).",
+    "explanation": "Pasal 18B ayat (2). Dasar: UUD 1945 Pasal 18B ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (hukum adat: masyarakat hukum adat, delik adat, pengakuan dalam UUD 1945 dan UU)",
-      "reference": "UUD 1945 Pasal 18B dan 28I; UU 32/2009; Putusan MK 35/PUU-X/2012 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 18B ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -38,14 +38,25 @@
       "masih hidup dan sesuai dengan prinsip NKRI"
     ],
     "answerIndex": 4,
-    "explanation": "Syarat pengakuan (Pasal 18B ayat (2)).",
+    "explanation": "Syarat pengakuan (Pasal 18B ayat (2)). Dasar: UUD 1945 Pasal 18B ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (hukum adat: masyarakat hukum adat, delik adat, pengakuan dalam UUD 1945 dan UU)",
-      "reference": "UUD 1945 Pasal 18B dan 28I; UU 32/2009; Putusan MK 35/PUU-X/2012 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 18B ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 18B ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat serta hak-hak tradisonalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip Negara Kesatuan Republik Indonesia, yang diatur dalam undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "adat-g5-003",

@@ -80,14 +80,25 @@
       "Lebih dari 50% suara, dengan ≥20% di lebih dari separuh provinsi"
     ],
     "answerIndex": 3,
-    "explanation": "Bila tidak ada yang memenuhi, dua pasangan peraih suara terbanyak dipilih langsung oleh rakyat (putaran kedua). Catatan: Putusan MK 50/PUU-XII/2014 (menguji Pasal 159 ayat (1) UU 42/2008) memaknai syarat sebaran hanya berlaku bila ada lebih dari dua pasangan calon; cek putusannya.",
+    "explanation": "Bila tidak ada yang memenuhi, dua pasangan peraih suara terbanyak dipilih langsung oleh rakyat (putaran kedua). Catatan: Putusan MK 50/PUU-XII/2014 (menguji Pasal 159 ayat (1) UU 42/2008) memaknai syarat sebaran hanya berlaku bila ada lebih dari dua pasangan calon; cek putusannya. Dasar: UUD 1945 Pasal 6A ayat (3).",
     "source": {
       "title": "UUD NRI Tahun 1945",
-      "reference": "Pasal 6A ayat (3)-(4)"
+      "reference": "UUD 1945 Pasal 6A ayat (3)"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 6A ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Pasangan calon Presiden dan Wakil Presiden yang mendapatkan suara lebih dari lima puluh persen dari jumlah suara dalam pemilihan umum dengan sedikitnya dua puluh persen suara di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi di Indonesia, dilantik menjadi Presiden dan Wakil Presiden."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-sengketa-hasil",

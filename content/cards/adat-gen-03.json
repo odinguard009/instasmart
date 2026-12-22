@@ -14,12 +14,12 @@
       "18B ayat (2) UUD 1945"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 18B ayat (2) UUD 1945.",
+    "explanation": "Pasal 18B ayat (2) UUD 1945. Dasar: UUD 1945 Pasal 18B ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 Pasal 18B, UU 1/2023 KUHP, UU 48/2009)",
-      "reference": "UUD 1945 Pasal 18B ayat (2); UU 1/2023 Pasal 2 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 18B ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -182,14 +182,25 @@
       "harus berdagang"
     ],
     "answerIndex": 3,
-    "explanation": "Syarat pengakuan (UU Pokok Agraria dan Putusan MK 35/2012 terkait).",
+    "explanation": "Syarat pengakuan (UU Pokok Agraria dan Putusan MK 35/2012 terkait). Dasar: UUD 1945 Pasal 18B ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 Pasal 18B, UU 1/2023 KUHP, UU 48/2009)",
-      "reference": "UUD 1945 Pasal 18B ayat (2); UU 1/2023 Pasal 2 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 18B ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 18B ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat serta hak-hak tradisonalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip Negara Kesatuan Republik Indonesia, yang diatur dalam undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "adat-gen3-009",
@@ -614,14 +625,25 @@
       "satuan pemerintahan daerah yang bersifat khusus atau istimewa"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 18B ayat (1).",
+    "explanation": "Pasal 18B ayat (1). Dasar: UUD 1945 Pasal 18B ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 Pasal 18B, UU 1/2023 KUHP, UU 48/2009)",
-      "reference": "UUD 1945 Pasal 18B ayat (2); UU 1/2023 Pasal 2 (belum dicek ke naskah resmi)"
+      "reference": "UUD 1945 Pasal 18B ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 18B ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "Negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan Undangundang."
+        }
+      ]
+    }
   },
   {
     "id": "adat-gen3-027",

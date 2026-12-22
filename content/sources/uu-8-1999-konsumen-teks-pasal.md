@@ -177,3 +177,27 @@
 ## UU 8/1999 Pasal 26
 
 > Pelaku usaha yang memperdagangkan jasa wajib memenuhi jaminan dan/atau garansi yang disepakati dan/atau yang diperjanjikan.
+
+## UU 8/1999 Pasal 18 ayat (1)
+
+> Pasal 18 Pelaku usaha dalam menawarkan barang dan/atau jasa yang ditujukan untuk diperdagangkan dilarang membuat atau mencantumkan klausula baku pada setiap dokumen dan/atau perjanjian apabila: menyatakan pengalihan tanggungjawab pelaku usaha;
+
+## UU 8/1999 judul undang-undang
+
+> UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 8 TAHUN 1999 TENTANG PERLINDUNGAN KONSUMEN
+
+## UU 8/1999 Pasal 19 ayat (1)
+
+> Pasal 19 Pelaku usaha bertanggung jawab memberikan ganti rugi atas kerusakan, pencemaran, dan/atau kerugian konsumen akibat mengkonsumsi barang dan/atau jasa yang dihasilkan atau diperdagangkan.
+
+## UU 8/1999 Pasal 44 ayat (3)
+
+> Tugas lembaga perlindungan konsumen swadaya masyarakat meliputi kegiatan: menyebarkan informasi dalam rangka meningkatkan kesadaran atas hak dan kewajiban dan kehati-hatian konsumen dalam mengkonsumsi barang dan/atau jasa; memberikan nasihat kepada konsumen yang memerlukannya;
+
+## UU 8/1999 Pasal 46 ayat (1)
+
+> Gugatan atas pelanggaran pelaku usaha dapat dilakukan oleh: seorang konsumen yang dirugikan atau ahli waris yang bersangkutan; sekelompok konsumen yang mempunyai kepentinyan yang sama; Lembaga perlindungan konsumen swadaya masyarakat yang memenuhi syarat, yaitu berbentuk badan hukum atau yayasan, yang dalam anggaran dasarnya menyebutkan dengan tegas bahwa tujuan didirikannya organisasi tersebut adalah untuk kepentingan perlindungan konsumen dan telah melaksanakan kegiatan sesuai dengan anggaran dasarnya; pemerintah dan/atau instansi terkait apabila barang dan/atau jasa yang dikonsumsi atau dimanfaatkan mengakibatkan kerugian materi yang besar dan/atau korban yang tidak sedikit.
+
+## UU 8/1999 Pasal 44 ayat (3)
+
+> membantu konsumen dalam memperjuangkan haknya, termasuk menerima keluhan atau pengaduan konsumen;

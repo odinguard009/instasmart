@@ -61,14 +61,25 @@
       "Pengadilan Niaga"
     ],
     "answerIndex": 3,
-    "explanation": "Sebelumnya ke Pengadilan Negeri.",
+    "explanation": "Sebelumnya ke Pengadilan Negeri. Dasar: UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2).",
     "source": {
       "title": "UU No. 5 Tahun 1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (sebagaimana diubah UU 6/2023)",
-      "reference": "Pasal 44"
+      "reference": "UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-2023-cipta-kerja-kppu-teks-pasal.md",
+          "quote": "(2) Pelaku Usaha dapat mengajukan keberatan kepada Pengadilan Niaga selambat-lambatnya 14 (empat belas) hari setelah menerima pemberitahuan putusan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-kartel",

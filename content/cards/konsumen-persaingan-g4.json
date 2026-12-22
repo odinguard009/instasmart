@@ -278,14 +278,25 @@
       "menetapkan harga"
     ],
     "answerIndex": 3,
-    "explanation": "LPKSM (Pasal 1 angka 9 UU 8/1999).",
+    "explanation": "LPKSM (Pasal 1 angka 9 UU 8/1999). Dasar: UU 8/1999 Pasal 44 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 44 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 44 ayat (3) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Tugas lembaga perlindungan konsumen swadaya masyarakat meliputi kegiatan: menyebarkan informasi dalam rangka meningkatkan kesadaran atas hak dan kewajiban dan kehati-hatian konsumen dalam mengkonsumsi barang dan/atau jasa; memberikan nasihat kepada konsumen yang memerlukannya;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-013",

@@ -14,14 +14,25 @@
       "UU 36/1999"
     ],
     "answerIndex": 3,
-    "explanation": "UU 8/1999.",
+    "explanation": "UU 8/1999. Dasar: UU 8/1999 judul undang-undang.",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 judul undang-undang"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 judul undang-undang (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 8 TAHUN 1999 TENTANG PERLINDUNGAN KONSUMEN"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-002",
@@ -497,14 +508,25 @@
       "23"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 19 ganti rugi (perlu dicek).",
+    "explanation": "Pasal 19 ganti rugi (perlu dicek). Dasar: UU 8/1999 Pasal 19 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 8/1999 Pasal 19 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 19 ayat (1) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "Pasal 19 Pelaku usaha bertanggung jawab memberikan ganti rugi atas kerusakan, pencemaran, dan/atau kerugian konsumen akibat mengkonsumsi barang dan/atau jasa yang dihasilkan atau diperdagangkan."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-018",
@@ -1181,14 +1203,25 @@
       "Komisi Yudisial"
     ],
     "answerIndex": 1,
-    "explanation": "Keberatan putusan KPPU (perlu dicek).",
+    "explanation": "Keberatan putusan KPPU (perlu dicek). Dasar: UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat)",
-      "reference": "UU 8/1999; UU 5/1999 (belum dicek ke naskah resmi)"
+      "reference": "UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 5/1999 jo. UU 6/2023 Pasal 44 ayat (2) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-2023-cipta-kerja-kppu-teks-pasal.md",
+          "quote": "(2) Pelaku Usaha dapat mengajukan keberatan kepada Pengadilan Niaga selambat-lambatnya 14 (empat belas) hari setelah menerima pemberitahuan putusan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g6-041",

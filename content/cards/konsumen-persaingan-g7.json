@@ -167,10 +167,10 @@
       "gugatan perwakilan kelompok, LPKSM, atau pemerintah"
     ],
     "answerIndex": 4,
-    "explanation": "Hak gugat konsumen (perlu dicek).",
+    "explanation": "Hak gugat konsumen (perlu dicek). Dasar: UU 8/1999 Pasal 46 ayat (1).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 8/1999 Pasal 46 ayat (1)"
     },
     "needsVerification": true,
     "status": "draft",
@@ -191,14 +191,25 @@
       "menyidik korupsi"
     ],
     "answerIndex": 2,
-    "explanation": "LPKSM (perlu dicek).",
+    "explanation": "LPKSM (perlu dicek). Dasar: UU 8/1999 Pasal 44 ayat (3).",
     "source": {
       "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 larangan praktik monopoli dan persaingan usaha tidak sehat)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "reference": "UU 8/1999 Pasal 44 ayat (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 8/1999 Pasal 44 ayat (3) (terjemahan/teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "membantu konsumen dalam memperjuangkan haknya, termasuk menerima keluhan atau pengaduan konsumen;"
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g7-008",

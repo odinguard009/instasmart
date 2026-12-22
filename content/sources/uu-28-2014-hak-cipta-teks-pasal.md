@@ -181,3 +181,43 @@
 ## UU 28/2014 Pasal 36
 
 > Kecuali diperjanjikan lain, Pencipta dan Pemegang Hak Cipta atas Ciptaan yang dibuat dalam hubungan kerja atau berdasarkan pesanan yaitu pihak yang membuat Ciptaan.
+
+## UU 28/2014 Pasal 64 ayat (2)
+
+> Pencatatan Ciptaan dan produk Hak Terkait sebagaimana dimaksud pada ayat (1) bukan merupakan syarat untuk mendapatkan Hak Cipta dan Hak Terkait. Pasal 65 Pencatatan Ciptaan tidak d
+
+## UU 28/2014 Pasal 36
+
+> Pasal 36 Kecuali diperjanjikan lain, Pencipta dan Pemegang Hak Cipta atas Ciptaan yang dibuat dalam hubungan kerja atau berdasarkan pesanan yaitu pihak yang membuat Ciptaan. ​ Pasal 37 Kecuali terbukti sebaliknya, dalam hal badan
+
+## UU 28/2014 Pasal 1 angka 1
+
+> Hak Cipta adalah hak eksklusif pencipta yang timbul secara otomatis berdasarkan prinsip deklaratif setelah suatu ciptaan diwujudkan dalam bentuk nyata tanpa mengurangi pembatasan sesuai dengan ketentuan peraturan perundang-undangan. Pencipta adalah s
+
+## UU 28/2014 Pasal 8 dan Pasal 9
+
+> Pasal 8 Hak ekonomi merupakan hak eksklusif Pencipta atau Pemegang Hak Cipta untuk mendapatkan manfaat ekonomi atas Ciptaan. Pasal 9 Pencipta atau Pemegang Hak Cipta sebagaimana dimaksud dalam Pasal 8 memiliki hak ekonomi untuk melakukan: penerbitan Ciptaan; Penggandaan Ciptaan dalam segala bentuknya; penerjemahan Ciptaan; pengadaptasian, pengaransemenan, atau pentransformasian Ciptaan; ​ Pendistribusian Ciptaan atau salinannya; pertunjukan Ciptaan; Pengumuman Ciptaan; Komunikasi Ciptaan; penyewaan Ciptaan. Setiap Orang yang melaksanakan hak ekonomi sebagaimana dimaksud pada ayat (1) wajib mendapatkan izin Pencipta atau Pemegang Hak Cipta. Setiap Orang yang tanpa izin Pencipta atau Pemegang
+
+## UU 28/2014 Pasal 1 (Lisensi)
+
+> Lisensi adalah izin tertulis yang diberikan oleh Pemegang Hak Cipta atau Pemilik Hak Terkait kepada pihak lain untuk melaksanakan hak ekonomi atas Ciptaannya atau produk Hak Terkait dengan syarat tertentu. Royalti adalah imbalan atas pemanf
+
+## UU 28/2014 Pasal 1 angka 11
+
+> Pengumuman adalah pembacaan, penyiaran, pameran, suatu ciptaan dengan menggunakan alat apapun baik elektronik atau non elektronik atau melakukan dengan cara apapun sehingga suatu ciptaan dapat dibaca, didengar, atau dilihat orang lain. Penggandaan adalah proses, perbuatan, atau cara mengga
+
+## UU 28/2014 Pasal 5 ayat (1)
+
+> Hak moral sebagaimana dimaksud dalam Pasal 4 merupakan hak yang melekat secara abadi pada diri Pencipta untuk: tetap mencantumkan atau tidak mencantumkan namanya pada salinan sehubungan dengan pemakaian Ciptaannya untuk umum; menggunakan nama aliasnya atau samarannya; mengubah Ciptaannya sesuai dengan kepatutan dalam masyarakat; mengubah judul dan anak judul Ciptaan; dan mempertahankan haknya dalam hal terjadi distorsi Ciptaan, mutilasi Ciptaan, modifikasi Ciptaan, atau hal yang bersifat merugikan kehormatan diri atau reputasinya. Hak moral sebagaimana dimaksud pada ayat (1) tidak dapat dialih
+
+## UU 28/2014 Pasal 40 ayat (1)
+
+> Ciptaan yang dilindungi meliputi Ciptaan dalam bidang ilmu pengetahuan, seni, dan sastra, terdiri atas: buku, pamflet, perwajahan karya tulis yang diterbitkan, dan semua hasil karya tulis lainnya; ceramah, kuliah, pidato, dan Ciptaan sejenis lainnya; alat peraga yang dibuat untuk kepentingan pendidikan dan ilmu pengetahuan; lagu dan/atau musik dengan atau tanpa teks; drama, drama musikal, tari, koreografi, pewayangan, dan pantomim; karya seni rupa dalam segala bentuk seperti lukisan, gambar, ukiran, kaligrafi, seni pahat, patung, atau kolase; karya seni terapan; karya arsitektur; peta; karya seni batik atau seni motif lain; karya fotografi; Potret; karya sinematografi; terjemahan, tafsir, saduran, bunga rampai, basis data, adaptasi, aransemen, modifikasi dan karya lain
+
+## UU 28/2014 Pasal 41
+
+> Pasal 41 Hasil karya yang tidak dilindungi Hak Cipta meliputi: hasil karya yang belum diwujudkan dalam bentuk nyata; setiap ide, prosedur, sistem, metode, konsep, prinsip, temuan atau data walaupun telah diungkapkan, dinyatakan, digambarkan, dijelaskan, atau digabungkan dalam sebuah Ciptaan; dan alat, benda, atau produk yang dic
+
+## UU 28/2014 Pasal 1 (Pembajakan)
+
+> Pembajakan adalah Penggandaan Ciptaan dan/atau produk Hak Terkait secara tidak sah dan pendistribusian barang hasil penggandaan dimaksud secara luas untuk memperoleh keuntungan ekonomi. Penggunaan Secara Komersial adalah pemanfaatan Ciptaan dan/atau produk Hak

@@ -35,3 +35,5 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 - 180 kelompok soal duplikat persis (soal dan kunci sama) ada di bank soal dan belum dibersihkan.
 - Banyak kartu yang dibuktikan pada sesi ini soalnya ditulis ulang mengikuti rumusan undang-undang, jadi bukan bukti bahwa soal aslinya benar.
 - UU 7/2017: pasal yang diubah UU 7/2023 (10A, 92, 92A, 117, 173, 179, 186, 243, 276, 568A) diambil dari daftar di hasil pencarian web, bukan dari naskah.
+
+- **UU 1/2026 (penyesuaian pidana)** mengubah ancaman pidana di banyak UU di luar KUHP (Lampiran I), termasuk UU 7/2017, UU 28/2014, UU 13/2016, UU 20/2016, UU 8/1999. Kartu baru tentang ancaman pidana harus dicocokkan dengan lampiran ini, bukan naskah asli UU-nya.

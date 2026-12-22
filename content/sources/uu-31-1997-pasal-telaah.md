@@ -14,3 +14,15 @@
 ## UU 31/1997 Pasal 41
 
 > (3) Pengadilan Militer Tinggi memutus pada tingkat pertama dan terakhir sengketa kewenangan mengadili antara Pengadilan Militer dalam daerah hukumnya.
+
+## UU 31/1997 Pasal 15
+
+> (2) Pengadilan Militer Tinggi bersidang untuk memeriksa dan memutus perkara sengketa Tata Usaha Angkatan Bersenjata pada tingkat pertama dengan 1 (satu) orang Hakim Ketua dan 2 (dua) orang Hakim Anggota yang dibantu 1 (satu) orang Panitera.
+
+## UU 31/1997 Pasal 1
+
+> Oditur Militer dan Oditur Militer Tingg i yang selanjutnya disebut Oditur adalah pejabat yang diberi wewenang untuk bertindak sebagai penuntut umum
+
+## UU 31/1997 Pasal 107
+
+> (2) Saksi diperiksa secara tersendiri, tetapi boleh dipertemukan yang satu dengan yang lain dan mereka waji b memberikan keterangan yang sebenarnya.

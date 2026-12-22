@@ -34,3 +34,7 @@
 ## UU 48/2009 Pasal 13
 
 > (1) Semua sidang pemeriksaan pengadilan adalah terbuka untuk umum, kecuali undang-undang menentukan lain.
+
+## UU 48/2009 Pasal 50
+
+> (1) Putusan pengadilan selain harus memuat alasan dan dasar putusan, juga memuat pasal tertentu dari peraturan perundang-undangan yang bersangkutan atau sumber hukum tak tertulis yang dijadikan dasar untuk mengadili.

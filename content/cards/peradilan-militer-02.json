@@ -165,14 +165,24 @@
       "Pengadilan Militer"
     ],
     "answerIndex": 1,
-    "explanation": "UU Peradilan Militer memberi kewenangan memeriksa sengketa tata usaha angkatan bersenjata kepada Pengadilan Militer Tinggi pada tingkat pertama, lalu banding ke Pengadilan Militer Utama.",
+    "explanation": "UU 31/1997 Pasal 15 ayat (2): (2) Pengadilan Militer Tinggi bersidang untuk memeriksa dan memutus perkara sengketa Tata Usaha Angkatan Bersenjata pada tingkat pertama dengan 1 (satu) orang Hakim Ketua dan 2 (dua) orang Hakim Anggota yang dibantu 1 (satu) orang Panitera.",
     "source": {
       "title": "UU No. 31 Tahun 1997 tentang Peradilan Militer",
-      "reference": "UU 31/1997 Pasal 9 angka 2 dan Pasal 41 ayat (1) huruf b"
+      "reference": "UU 31/1997 Pasal 15 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 31/1997 Pasal 15 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-pasal-telaah.md",
+          "quote": "(2) Pengadilan Militer Tinggi bersidang untuk memeriksa dan memutus perkara sengketa Tata Usaha Angkatan Bersenjata pada tingkat pertama dengan 1 (satu) orang Hakim Ketua dan 2 (dua) orang Hakim Anggota yang dibantu 1 (satu) orang Panitera."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-uu-tni-peradilan-umum",

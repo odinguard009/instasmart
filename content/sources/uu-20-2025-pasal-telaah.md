@@ -30,3 +30,7 @@
 ## UU 20/2025 Pasal 170
 
 > (1) Tindak pidana yang dilakukan bersama-sama oleh mereka yang termasuk lingkungan peradilan umum dan lingkungan peradilan militer, diperiksa dan diadili oleh pengadilan dalam lingkungan peradilan umum.
+
+## UU 20/2025 Pasal 173
+
+> (2) Tuntutan Ganti Rugi oleh Tersangka atau ahli warisnya atas Penangkapan atau Penahanan serta tindakan lain tanpa alasan yang sah berdasarkan Undang-Undang atau karena kekeliruan mengenai orang atau hukum yang diterapkan sebagaimana dimaksud pada ayat (1) diputus di sidang Praperadilan.

@@ -1113,10 +1113,10 @@
       "bea cukai"
     ],
     "answerIndex": 0,
-    "explanation": "PKB pajak daerah provinsi.",
+    "explanation": "PKB (pajak kendaraan bermotor) dipungut pemerintah provinsi. Dasar: UU 1/2022 Pasal 4 ayat (1) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2022 Pasal 4 ayat (1) huruf a"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1128,7 +1128,7 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Pajak hotel dipungut oleh…",
+    "question": "Pajak hotel (kini PBJT atas jasa perhotelan) dipungut oleh…",
     "options": [
       "KPK",
       "DJP",
@@ -1137,10 +1137,10 @@
       "MA"
     ],
     "answerIndex": 3,
-    "explanation": "PHR pajak daerah kab/kota.",
+    "explanation": "Pajak hotel kini PBJT atas jasa perhotelan, dipungut pemerintah kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf c.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf c"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1508,14 +1508,25 @@
       "pemerintah kabupaten/kota"
     ],
     "answerIndex": 4,
-    "explanation": "BPHTB pajak daerah kab/kota.",
+    "explanation": "BPHTB dipungut pemerintah kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf b.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2022 Pasal 4 ayat (2) huruf b"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 4 ayat (2) huruf b (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota terdiri atas: a. PBB-P2; b. BPHTB: c. PBJT; d. Pajak Reklame: e. PAT; f. Pajak MBLB; g. Pajak Sarang Burung Walet; h. Opsen PKB; dan i. Opsen BBNKB. (3) Pajak sebagaimana dimaksud pada ayat (1) dan ayat (2) dipungut oleh Daerah yang setingkat dengan Daerah provinsi yang tidak terbagi dalam Daerah kabupaten/kota otonom."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-056",
@@ -1532,14 +1543,25 @@
       "cukai"
     ],
     "answerIndex": 1,
-    "explanation": "Pajak daerah atas sarang burung walet.",
+    "explanation": "Pajak Sarang Burung Walet dipungut pemerintah kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf g.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2022 Pasal 4 ayat (2) huruf g"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 4 ayat (2) huruf g (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota terdiri atas: a. PBB-P2; b. BPHTB: c. PBJT; d. Pajak Reklame: e. PAT; f. Pajak MBLB; g. Pajak Sarang Burung Walet; h. Opsen PKB; dan i. Opsen BBNKB. (3) Pajak sebagaimana dimaksud pada ayat (1) dan ayat (2) dipungut oleh Daerah yang setingkat dengan Daerah provinsi yang tidak terbagi dalam Daerah kabupaten/kota otonom."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-057",
@@ -1772,14 +1794,25 @@
       "perjanjian perdata"
     ],
     "answerIndex": 1,
-    "explanation": "Penagihan pajak aktif (surat paksa).",
+    "explanation": "Penagihan pajak aktif antara lain memberitahukan Surat Paksa dan melaksanakan penyitaan. Dasar: UU 19/1997 jo. UU 19/2000 Pasal 1 angka 9.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 19/1997 jo. UU 19/2000 Pasal 1 angka 9"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 19/1997 jo. UU 19/2000 Pasal 1 angka 9 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-19-1997-jo-19-2000-ppsp-teks-pasal.md",
+          "quote": "Penagihan Pajak adalah serangkaian tindakan agar Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak dengan menegur atau memperingatkan, melaksanakan penagihan seketika dan sekaligus, memberitahukan Surat Paksa, mengusulkan pencegahan, melaksanakan penyitaan, melaksanakan penyanderaan, menjual barang yang telah disita."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-067",
@@ -1817,17 +1850,28 @@
       "UU Pemilu",
       "UU HAM tanpa batas",
       "UU PTUN",
-      "UU KUP sebagai upaya penagihan"
+      "UU Penagihan Pajak dengan Surat Paksa"
     ],
     "answerIndex": 4,
-    "explanation": "Gijzeling dalam UU KUP.",
+    "explanation": "Penyanderaan diatur dalam UU Penagihan Pajak dengan Surat Paksa, bukan UU KUP. Dasar: UU 19/1997 jo. UU 19/2000 Pasal 5 ayat (1) huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 19/1997 jo. UU 19/2000 Pasal 5 ayat (1) huruf d"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 19/1997 jo. UU 19/2000 Pasal 5 ayat (1) huruf d (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-19-1997-jo-19-2000-ppsp-teks-pasal.md",
+          "quote": "a. melaksanakan Surat Perintah Penagihan Seketika dan Sekaligus; b. memberitahukan Surat Paksa; c. melaksanakan penyitaan atas barang Penangung Pajak berdasarkan Surat Perintah Melaksanakan Penyitaan; dan d. melaksanakan penyanderaan berdasarkan Surat Perintah Penyanderaan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-069",
@@ -1955,7 +1999,7 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Pajak parkir termasuk…",
+    "question": "Pajak parkir (kini PBJT atas jasa parkir) termasuk…",
     "options": [
       "PPN",
       "cukai",
@@ -1964,10 +2008,10 @@
       "bea masuk"
     ],
     "answerIndex": 3,
-    "explanation": "Pajak parkir daerah.",
+    "explanation": "Jasa parkir adalah objek PBJT, yaitu pajak daerah kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf d.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2022 Pasal 4 ayat (2) huruf c jo. Pasal 50 huruf d"
     },
     "needsVerification": true,
     "status": "draft",
@@ -2293,18 +2337,29 @@
     "options": [
       "surat lurah",
       "surat camat",
-      "peraturan daerah",
+      "peraturan daerah (Perda)",
       "surat edaran menteri",
       "surat bupati tanpa perda"
     ],
     "answerIndex": 2,
-    "explanation": "Pajak daerah perlu perda.",
+    "explanation": "Seluruh jenis pajak daerah ditetapkan dalam Perda yang menjadi dasar pemungutan. Dasar: UU 1/2022 Pasal 94.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2022 Pasal 94"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 94 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "untuk seluruh jenis Pajak dan Retribusi ditetapkan dalam 1 (satu) Perda dan menjadi dasar pemungutan Pajak dan Retribusi di Daerah."
+        }
+      ]
+    }
   }
 ]

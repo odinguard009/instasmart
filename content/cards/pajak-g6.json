@@ -169,7 +169,7 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Pajak bumi dan bangunan (PBB) termasuk pajak…",
+    "question": "Pajak bumi dan bangunan perdesaan dan perkotaan (PBB-P2) termasuk pajak…",
     "options": [
       "hibah",
       "tanpa dasar hukum dalam ketentuan yang berlaku",
@@ -178,14 +178,25 @@
       "internasional"
     ],
     "answerIndex": 2,
-    "explanation": "PBB sebagai pajak daerah (perlu dicek UU HKPD).",
+    "explanation": "PBB perdesaan dan perkotaan (PBB-P2) adalah pajak kabupaten/kota. Dasar: UU 1/2022 Pasal 4 ayat (2) huruf a.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP; UU PPh; UU PPN; UU HPP 7/2021)",
-      "reference": "UU 6/1983 jo. UU 16/2009 tentang KUP; UU 7/2021 tentang HPP (perlu dicek naskah resmi)"
+      "reference": "UU 1/2022 Pasal 4 ayat (2) huruf a"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 4 ayat (2) huruf a (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota terdiri atas: a. PBB-P2; b. BPHTB: c. PBJT; d. Pajak Reklame: e. PAT; f. Pajak MBLB; g. Pajak Sarang Burung Walet; h. Opsen PKB; dan i. Opsen BBNKB. (3) Pajak sebagaimana dimaksud pada ayat (1) dan ayat (2) dipungut oleh Daerah yang setingkat dengan Daerah provinsi yang tidak terbagi dalam Daerah kabupaten/kota otonom."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g6-007",
@@ -545,14 +556,25 @@
       "hadiah undian"
     ],
     "answerIndex": 0,
-    "explanation": "Retribusi (perlu dicek UU HKPD).",
+    "explanation": "Retribusi adalah pembayaran atas jasa atau pemberian izin tertentu oleh Pemerintah Daerah. Dasar: UU 1/2022 Pasal 1 angka 22.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP; UU PPh; UU PPN; UU HPP 7/2021)",
-      "reference": "UU 6/1983 jo. UU 16/2009 tentang KUP; UU 7/2021 tentang HPP (perlu dicek naskah resmi)"
+      "reference": "UU 1/2022 Pasal 1 angka 22"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2022 Pasal 1 angka 22 (teks Wikisumber)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "Retribusi Daerah yang selanjutnya disebut Retribusi adalah pungutan Daerah sebagai pembayaran atas jasa atau pemberian izin tertentu yang khusus disediakan dan/atau diberikan oleh Pemerintah Daerah untuk kepentingan orang pribadi atau badan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g6-020",

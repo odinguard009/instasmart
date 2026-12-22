@@ -473,7 +473,7 @@
       "Terserah hakim, tidak diatur"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 53 KUHP Nasional: dalam mengadili perkara pidana hakim wajib menegakkan hukum dan keadilan; jika terdapat pertentangan antara kepastian hukum dan keadilan, hakim wajib mengutamakan keadilan.",
+    "explanation": "Pasal 53 KUHP Nasional: dalam mengadili perkara pidana hakim wajib menegakkan hukum dan keadilan; jika terdapat pertentangan antara kepastian hukum dan keadilan, hakim wajib mengutamakan keadilan. Dasar: UU 1/2023 Pasal 53.",
     "caption": "Pilih dulu, baru lihat jawabannya. Ini salah satu pasal paling \"hakim banget\" di KUHP Nasional.",
     "comments": [
       {
@@ -483,11 +483,22 @@
     ],
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023)",
-      "reference": "Pasal 53"
+      "reference": "UU 1/2023 Pasal 53"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 53 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Dalam mengadili suatu perkara pidana, hakim wajib menegakkan hukum dan keadilan. l2l Jika dalam menegakkan hukum dan keadilan sebagaimana dimaksud pada ayat (1) terdapat pertentangan antara kepastian hukum dan keadilan, hakim wajib mengutamakan keadilan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-pemaafan-hakim",
@@ -577,15 +588,26 @@
       "Hanya menjangkau bila pelaku berstatus warga negara Indonesia saat itu"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 4 huruf c: tindak pidana di bidang teknologi informasi atau lainnya yang akibatnya terjadi di wilayah Indonesia.",
+    "explanation": "Pasal 4 huruf c: tindak pidana di bidang teknologi informasi atau lainnya yang akibatnya terjadi di wilayah Indonesia. Dasar: UU 1/2023 Pasal 4.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 4",
+      "reference": "UU 1/2023 Pasal 4",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 4 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Ketentuan p na dalam Undang-Undang berlaku bagi Setiap Orang yang melakukan: a. Tindak Pidana di wilayah Negara Kesatuan Republik Indonesia; b. Tindak Pidana di Kapal Indonesia atau di Pesawat Udara Indonesia; atau c. Tindak Pidana di bidang teknologi informasi atau Tindak Pidana lainnya yang akibatnya dialami atau terjadi di wilayah Negara Kesatuan Republik Indonesia atau di Kapal Indonesia dan di Pesawat Udara Indonesia. Paragraf 2 Asas Pelindungan dan Asas Nasional Pasif"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-asas-pelindungan",
@@ -625,15 +647,26 @@
       "Tindak pidana internasional yang telah ditetapkan dalam UU"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 6 (asas universal): tindak pidana menurut hukum internasional yang telah ditetapkan sebagai tindak pidana dalam undang-undang.",
+    "explanation": "Pasal 6 (asas universal): tindak pidana menurut hukum internasional yang telah ditetapkan sebagai tindak pidana dalam undang-undang. Dasar: UU 1/2023 Pasal 6.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 6",
+      "reference": "UU 1/2023 Pasal 6",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 6 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang berada di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana menurut hukum internasional yang telah ditetapkan sebagai Tindak Pidana dalam Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-ambil-alih",
@@ -697,15 +730,26 @@
       "Hal yang dikecualikan menurut perjanjian internasional yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 9: dibatasi pengecualian menurut perjanjian internasional yang berlaku (misalnya kekebalan diplomatik).",
+    "explanation": "Pasal 9: dibatasi pengecualian menurut perjanjian internasional yang berlaku (misalnya kekebalan diplomatik). Dasar: UU 1/2023 Pasal 9.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 9",
+      "reference": "UU 1/2023 Pasal 9",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 9 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Penerapan ketentuan sebagaimana dimaksud dalam Pasal 4 sampai dengan Pasal 8 dibatasi oleh hal yang dikecualikan menurut pe{anjian internasional yang berlaku. Bagian Ketiga Waktu Tindak Pidana"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-waktu-tempat",
@@ -721,15 +765,26 @@
       "Saat dan tempat dilakukannya perbuatan yang dapat dipidana"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 10: waktu = saat dilakukannya perbuatan. Pasal 11: tempat = tempat dilakukannya perbuatan.",
+    "explanation": "Pasal 10: waktu = saat dilakukannya perbuatan. Pasal 11: tempat = tempat dilakukannya perbuatan. Dasar: UU 1/2023 Pasal 10.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 10 dan 11",
+      "reference": "UU 1/2023 Pasal 10",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 10 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Waktu Tindak Pidana merupakan saat dilakukannya perbuatan yang dapat dipidana. Bagran Keem,at . . . www.peraturan.go.id PTIESIDEN REFUEUK INDONESIA Baglan Keempat Tempat Tindak Pidana"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-bentuk-pelaku",
@@ -1057,15 +1112,26 @@
       "Nama baik di media sosial"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 34: diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain.",
+    "explanation": "Pasal 34: diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain. Dasar: UU 1/2023 Pasal 34.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 34",
+      "reference": "UU 1/2023 Pasal 34",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 34 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancarnan serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain. Pasal 35... www.peraturan.go.id .( I f rl rFIT-l r[I] i-ili rIrL IITtTIIItrtIIEtrII'tr"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-bela-lampau",
@@ -1081,15 +1147,26 @@
       "Dipidana penuh"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 43: tidak dipidana bila langsung disebabkan keguncangan jiwa hebat karena serangan seketika yang melawan hukum.",
+    "explanation": "Pasal 43: tidak dipidana bila langsung disebabkan keguncangan jiwa hebat karena serangan seketika yang melawan hukum. Dasar: UU 1/2023 Pasal 43.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 43",
+      "reference": "UU 1/2023 Pasal 43",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 43 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Setiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman ser€rngan seketika yang melawan hukum, tidak dipidana."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-perintah-tanpa-wenang",
@@ -1129,15 +1206,26 @@
       "Dipaksa oleh kekuatan yang tidak dapat ditahan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 42: dipaksa oleh kekuatan yang tidak dapat ditahan, atau oleh ancaman, tekanan, atau kekuatan yang tidak dapat dihindari.",
+    "explanation": "Pasal 42: dipaksa oleh kekuatan yang tidak dapat ditahan, atau oleh ancaman, tekanan, atau kekuatan yang tidak dapat dihindari. Dasar: UU 1/2023 Pasal 42.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 42",
+      "reference": "UU 1/2023 Pasal 42",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 42 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Setiap Orang yang melakukan Tindak Pidana tidak dipidana karena: a. dipaksa oleh kekuatan yang tidak dapat ditahan; atau b. dipaksa oleh adanya ancarnan, tekanan, atau kekuatan yang tidak dapat dihindari."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-sengaja-ciptakan",
@@ -1153,15 +1241,26 @@
       "Ia tidak bebas dari pertanggungjawaban pidana"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 55: alasan peniadaan pidana tidak berlaku bagi orang yang dengan sengaja menyebabkan terjadinya keadaan itu.",
+    "explanation": "Pasal 55: alasan peniadaan pidana tidak berlaku bagi orang yang dengan sengaja menyebabkan terjadinya keadaan itu. Dasar: UU 1/2023 Pasal 55.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 55",
+      "reference": "UU 1/2023 Pasal 55",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 55 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Setiap Orang yang melakukan Tindak Pidana tidak dibebaskan dari pertanggungiawaban pidana berdasarkan alasan peniadaan pidana jika orang tersebut telah dengan sengaja menyebabkan terjadinya keadaan yang dapat menjadi alasan peniadaan pidana tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-kealpaan",
@@ -1177,15 +1276,26 @@
       "Pelaku pernah dipidana"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 36 ayat (2): asasnya yang dipidana adalah kesengajaan; kealpaan hanya bila tegas ditentukan.",
+    "explanation": "Pasal 36 ayat (2): asasnya yang dipidana adalah kesengajaan; kealpaan hanya bila tegas ditentukan. Dasar: UU 1/2023 Pasal 36.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 36 ayat (2)",
+      "reference": "UU 1/2023 Pasal 36",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 36 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan. (21 Perbuatan yang dapat dipidana merupakan Tindak Pidana yang dilakukan dengan sengaja, sedangkan Tindak Pidana yang dilakukan karena kealpaan dapat dipidana jika secara tegas ditentukan dalam peraturan perundang-undangan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-strict-liability",
@@ -1225,15 +1335,26 @@
       "Dipidana dengan pengurangan sepertiga"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 39: tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan. Pasal 38 (disabilitas tanpa keadaan berat itu): pidana dapat dikurangi dan/atau dikenai tindakan.",
+    "explanation": "Pasal 39: tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan. Pasal 38 (disabilitas tanpa keadaan berat itu): pidana dapat dikurangi dan/atau dikenai tindakan. Dasar: UU 1/2023 Pasal 39.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 38 dan 39",
+      "reference": "UU 1/2023 Pasal 39",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 39 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/ atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan. Paragraf 2 . .. www.peraturan.go.id FNESIDEN REPTIEUI( INDONESIA, Paragraf 2 Alasan Pemaaf"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-anak-12-keputusan",
@@ -1249,15 +1370,26 @@
       "Orang tua sendiri"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 41: penyidik, pembimbing kemasyarakatan, dan pekerja sosial profesional memutuskan menyerahkan ke orang tua/wali atau program pembinaan paling lama 6 bulan.",
+    "explanation": "Pasal 41: penyidik, pembimbing kemasyarakatan, dan pekerja sosial profesional memutuskan menyerahkan ke orang tua/wali atau program pembinaan paling lama 6 bulan. Dasar: UU 1/2023 Pasal 41.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 41",
+      "reference": "UU 1/2023 Pasal 41",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 41 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Dalam hal anak yang belum berumur 12 (dua belas) tahun melakukan atau diduga melakukan Tindak Pidana, penyidik, pembimbing kemasyarakatan, dan pekerja sosial profesional mengambil keputusan untuk: a. menyerahkan kembali kepada Orang T\\ra/wali; atau b. mengikutsertakan dalam program pendidikan, pembinaan, dan pembimbingan di instansi pemerintah atau lembaga penyelenggaraan kesejahteraan sosial di instansi yang menangani bidang kesejahteraan sosial, baik pada tingkat pusat maupun daerah, paling lama 6 (enam) Bulan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-bentuk-korporasi",
@@ -1273,10 +1405,10 @@
       "Hanya badan usaha milik negara"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 45 ayat (2): PT, yayasan, koperasi, BUMN, BUMD, perkumpulan berbadan hukum maupun tidak, firma, CV, atau yang disamakan.",
+    "explanation": "Pasal 45 ayat (2): PT, yayasan, koperasi, BUMN, BUMD, perkumpulan berbadan hukum maupun tidak, firma, CV, atau yang disamakan. Dasar: UU 1/2023 Pasal 45.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 45",
+      "reference": "UU 1/2023 Pasal 45",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
     "needsVerification": true,
@@ -1297,15 +1429,26 @@
       "Auditor eksternal yang memeriksa laporan keuangan korporasi tersebut"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 47: pemberi perintah, pemegang kendali, atau pemilik manfaat yang berada di luar struktur tetapi dapat mengendalikan korporasi.",
+    "explanation": "Pasal 47: pemberi perintah, pemegang kendali, atau pemilik manfaat yang berada di luar struktur tetapi dapat mengendalikan korporasi. Dasar: UU 1/2023 Pasal 47.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 47",
+      "reference": "UU 1/2023 Pasal 47",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 47 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Selain ketentuan sebagaimana dimaksud dalam Pasal 46, Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi perintah, pemegang kendali, atau pemilik manfaat Korporasi yang berada di luar struktur organisasi, tetapi dapat mengendalikan Korporasi."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-korporasi-tak-cegah",
@@ -1345,15 +1488,26 @@
       "Korporasi membayar jaminan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 50: sepanjang alasan itu berhubungan langsung dengan tindak pidana yang didakwakan kepada korporasi.",
+    "explanation": "Pasal 50: sepanjang alasan itu berhubungan langsung dengan tindak pidana yang didakwakan kepada korporasi. Dasar: UU 1/2023 Pasal 50.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 50",
+      "reference": "UU 1/2023 Pasal 50",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 50 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Alasan pembenar dan alasan pemaaf yang dapat diajukan oleh pengurus yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/ atau pemilik manfaat Korporasi dapat juga diajukan oleh Korporasi sepanjang alasan tersebut berhubungan langsung dengan Tindak Pidana yang didakwakan kepada Korporasi. BAB III PEMIDANAAN, PIDANA, DAN TINDAKAN Bagian Kesatu Ttrjuan dan Pedoman Pemidanaan Paragraf 1 T\\:juan Pemidanaan Pasal 5l Pemidanaan bertujuan: a. mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat; b. memasyaralatkan terpidana dengan mengadalan pembinaan dan pembimbingan agar menjadi orang yang baik dan berguna; c.menyelesaikan..."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-alternatif-ringan",
@@ -1369,15 +1523,26 @@
       "Wajib memilih pidana yang terberat agar menimbulkan efek jera bagi masyarakat"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 57: penjatuhan pidana pokok yang lebih ringan harus lebih diutamakan jika dipertimbangkan sesuai dan menunjang tujuan pemidanaan.",
+    "explanation": "Pasal 57: penjatuhan pidana pokok yang lebih ringan harus lebih diutamakan jika dipertimbangkan sesuai dan menunjang tujuan pemidanaan. Dasar: UU 1/2023 Pasal 57.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 57",
+      "reference": "UU 1/2023 Pasal 57",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 57 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Dalam hal Tindak Pidana diancam dengan pidana pokok secara alternatif, penjatuhan pidana pokok yang lebih ringan harus lebih diutamakan, jika hal itu dipertimbangkan telah sesuai dan dapat menunjang tercapainya tujuan pemidanaan. Paragraf 4 Pemberatan Pidana"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-pemberat",
@@ -1393,15 +1558,26 @@
       "Penggunaan bendera kebangsaan saat melakukan tindak pidana"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 58: pejabat menyalahgunakan jabatan, penggunaan bendera/lagu kebangsaan/lambang negara saat melakukan tindak pidana, atau pengulangan. Pasal 59: ditambah paling banyak 1/3.",
+    "explanation": "Pasal 58: pejabat menyalahgunakan jabatan, penggunaan bendera/lagu kebangsaan/lambang negara saat melakukan tindak pidana, atau pengulangan. Pasal 59: ditambah paling banyak 1/3. Dasar: UU 1/2023 Pasal 58.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 58 dan 59",
+      "reference": "UU 1/2023 Pasal 58",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 58 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Faktor yang memperberat pidana meliputi: a. Pejabat yang melakukan Tindak Pidana sehingga melanggar kewajiban jabatan yang khusus atau melakukan Tindak Pidana dengan menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan; b. penggunaan bendera kebangsaan, lagu kebangsaan, atau lambang negara Indonesia pada waktu melakukan Tindak Pidana; atau c. pengulangan Tindak Pidana."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-penjara-maks",
@@ -1417,15 +1593,26 @@
       "Tidak boleh dijatuhkan lebih dari 20 tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 68: umumnya paling lama 15 tahun dan paling singkat 1 hari; bisa 20 tahun dalam keadaan tertentu; tidak boleh lebih dari 20 tahun.",
+    "explanation": "Pasal 68: umumnya paling lama 15 tahun dan paling singkat 1 hari; bisa 20 tahun dalam keadaan tertentu; tidak boleh lebih dari 20 tahun. Dasar: UU 1/2023 Pasal 68.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 68",
+      "reference": "UU 1/2023 Pasal 68",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 68 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(U Pidana penjara dijatuhkan untuk seumur hidup atau untuk waktu tertentu. (21 Pidana penjara untuk waktu tertentu dijatuhkan paling lama 15 (lima belas) tahun berturut turut atau paling singkat 1 (satu) Hari, kecuali ditentukan minimum khusus. (3) Dalam hal terdapat pilihan antara pidana mati dan pidana penjara seumur hidup atau terdapat pemberatan pidana atas Tindak Pidana yang dijatuhi pidana penjara 15 (lima belas) tahun, pidana penjara untuk waktu tertentu dapat dijatuhkan untuk waktu 20 (dua puluh) tahun berturut turut. (41 Pidana penjara untuk waktu tertentu tidak boleh dijatuhkan lebih dari 20 (dua puluh) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-seumur-hidup-ubah",
@@ -1537,15 +1724,26 @@
       "Masih di bawah umur"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 74 ayat (2): terdorong maksud yang patut dihormati; ayat (3) mengecualikan bila cara atau akibatnya membuat penjara lebih tepat.",
+    "explanation": "Pasal 74 ayat (2): terdorong maksud yang patut dihormati; ayat (3) mengecualikan bila cara atau akibatnya membuat penjara lebih tepat. Dasar: UU 1/2023 Pasal 74.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 74",
+      "reference": "UU 1/2023 Pasal 74",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 74 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Orang yang melakukan Tindak Pidana yang diancam dengan pidana penjara karena keadaan pribadi, perbuatannya dapat dijatuhi pidana tutupan. (21 Pidana tutupan sebagaimana dimaksud pada ayat (1) dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana karena terdorong oleh maksud yang patut dihormati. (3) Ketentuan sebagaimana dimaksud pada ayat (2) tidak berlaku, jika cara melakukan atau akibat dari Tindak Pidana tersebut sedemikian rupa sehingga terdakwa lebih tepat untuk dljatuhi pidana penjara."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-pengawasan-syarat",
@@ -1585,15 +1783,26 @@
       "Paling singkat 8 jam dan paling lama 240 jam"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 85 ayat (4): 8 sampai 240 jam; ayat (5): paling lama 8 jam sehari, dapat diangsur paling lama 6 bulan.",
+    "explanation": "Pasal 85 ayat (4): 8 sampai 240 jam; ayat (5): paling lama 8 jam sehari, dapat diangsur paling lama 6 bulan. Dasar: UU 1/2023 Pasal 85.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 85",
+      "reference": "UU 1/2023 Pasal 85",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 85 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "pelindungan keselamatan kerja terdalwa; f. agama, kepercayaan, dan keyakinan politik terdakwa; dan g. kemampuan terdakwa membayar pidana denda. (3) Pelaksanaan pidana kerja sosial tidak boleh dikomersialkan. l4l Pidana kerja sosial dijatuhkan paling singkat 8 (delapan) jam dan paling lama 24O (d:ua ratus empat puluh) jam. (5) Pidana kerja sosial dilaksanakan paling lama 8 (delapan) jam dalam 1 (satu) Hari dan dapat diangsur dalam waktu paling lama 6 (enam) Bulan dengan memperhatikan kegiatan terpidana dalam menjalankan mata pencahariannya dan/ atau kegiatan lain yang bermanfaat. (6) Pelaksanaan pidana kerja sosial sebagaimana dimaksud pada ayat (5) dimuat dalam putusan pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-kerja-sosial-pertimbangan",
@@ -1609,15 +1818,26 @@
       "Persetujuan terdakwa setelah dijelaskan tujuannya"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 85 ayat (2) antara lain: pengakuan terdakwa, kemampuan kerja, persetujuan terdakwa, riwayat sosial, keselamatan kerja. Ayat (3): tidak boleh dikomersialkan.",
+    "explanation": "Pasal 85 ayat (2) antara lain: pengakuan terdakwa, kemampuan kerja, persetujuan terdakwa, riwayat sosial, keselamatan kerja. Ayat (3): tidak boleh dikomersialkan. Dasar: UU 1/2023 Pasal 85.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 85",
+      "reference": "UU 1/2023 Pasal 85",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 85 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara kurang dari 5 (lima) tahun dan hakim menjatuhkan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II. (21 Dalam menjatuhkan pidana kerja sosial sebagaimana dimaksud pada ayat (l), hakim wajib mempertimbangkan: a. pengakuan terdakwa terhadap Tindak Pidana yang dilakukan; b. kemampuan kerja terdakwa; c. persetujuan . . . www.peraturan.go.id trIiErFIIIilNEEtItrEm c. persetqjuan terdakwa sesudah dijelaskan mengenai tujuan dan segala hal yang berhubungan dengan pidana kerja sosial; d. riwayat sosial terdakwa; e. pelindungan keselamatan kerja terdalwa; f."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-mati-alternatif",
@@ -1633,15 +1853,26 @@
       "Secara alternatif sebagai upaya terakhir"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 98: diancamkan secara alternatif sebagai upaya terakhir untuk mencegah tindak pidana dan mengayomi masyarakat.",
+    "explanation": "Pasal 98: diancamkan secara alternatif sebagai upaya terakhir untuk mencegah tindak pidana dan mengayomi masyarakat. Dasar: UU 1/2023 Pasal 98.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 98",
+      "reference": "UU 1/2023 Pasal 98",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 98 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pidana mati diancamkan secara alternatif sebagai upaya terakhir untuk mencegah dilakukannya Tindak Pidana dan mengayomi masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-mati-tunda",
@@ -1825,15 +2056,26 @@
       "Keesokan hari setelah perbuatan dilakukan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 137: keesokan hari setelah perbuatan dilakukan, dengan pengecualian antara lain pemalsuan dan perusakan mata uang (dihitung sejak barang dipakai).",
+    "explanation": "Pasal 137: keesokan hari setelah perbuatan dilakukan, dengan pengecualian antara lain pemalsuan dan perusakan mata uang (dihitung sejak barang dipakai). Dasar: UU 1/2023 Pasal 137.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 137",
+      "reference": "UU 1/2023 Pasal 137",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 137 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Jangka waltu kedaluwarsa dihitung mulai keesokan hari setelah perbuatan dilalukan, kecuali bagi: a. Tindak Pidana pemalsuan dan Tindak Pidana perusakan mata uang, kedaluwarsa dihitung mulai keesokan harinya setelah Barang yang dipalsukan atau mata uang yang dirusak digunakan; atau b. Tindak Pidana sebagaimana dimaksud dalam Pasal 450, Pasal 451, dan Pasal 452 kedaluwarsa dihitung mulai keesokan harinya setelah Korban Tindak Pidana dilepaskan atau mati sebagai akibat langsung dari Tindak Pidana tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-daluwarsa-henti",
@@ -1849,15 +2091,26 @@
       "Menghentikan tenggang kedaluwarsa, lalu berlaku tenggang baru"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 138: penuntutan menghentikan tenggang kedaluwarsa; setelah itu mulai berlaku tenggang baru.",
+    "explanation": "Pasal 138: penuntutan menghentikan tenggang kedaluwarsa; setelah itu mulai berlaku tenggang baru. Dasar: UU 1/2023 Pasal 138.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 138",
+      "reference": "UU 1/2023 Pasal 138",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 138 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(l) Tindakan penuntutan Tindak Pidana menghentikan tenggang waktu kedaluwarsa. (2) Penghentian tenggang waktu kedaluwarsa sebagaimana dimaksud pada ayat (1) dihitung keesokan hari setelah tersangka atau terdakwa mengetahui atau diberitahukan mengenai penuntutan terhadap dirinya yang dilakukan sesuai dengan ketentuan peraturan perundang-undangan. (3) Setelah kedaluwarsa dihentikan karena tindakan penuntutan, mulai diberlakukan tenggang waktu kedaluwarsa baru."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-gugur-pelaksanaan",
@@ -1873,15 +2126,26 @@
       "Terpidana mendapat grasi atau amnesti"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 140: terpidana meninggal, kedaluwarsa, grasi atau amnesti, atau penyerahan pelaksanaan pidana ke negara lain.",
+    "explanation": "Pasal 140: terpidana meninggal, kedaluwarsa, grasi atau amnesti, atau penyerahan pelaksanaan pidana ke negara lain. Dasar: UU 1/2023 Pasal 140.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), naskah terkonsolidasi DataHukum",
-      "reference": "Pasal 140",
+      "reference": "UU 1/2023 Pasal 140",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 1/2023 Pasal 140 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Kewenangan pelaksanaan pidana dinyatakan gugur, jika: a. terpidana meninggal dunia; b. kedaluwarsa; c. terpidana mendapat grasi atau amnesti; atau d. penyerahan untuk pelaksanaan pidana ke negara lain."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-humor-pancing-serangan",

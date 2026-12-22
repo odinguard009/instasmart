@@ -39,11 +39,22 @@
     "explanation": "Peradilan umum diatur dalam UU 2/1986 yang diubah dengan UU 49/2009. UU 7/1989 peradilan agama, UU 14/1985 Mahkamah Agung.",
     "source": {
       "title": "UU 2/1986 jo. UU 49/2009",
-      "reference": "Pengumuman MA No. 41/SEK/PENG.KP1.1.6/XI/2024 (materi pokok SKB MA TA 2024)"
+      "reference": "Materi SKB CPNS MA"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Materi SKB CPNS MA",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "3. UU 2/1986 jo. 49/2009 (Peradilan Umum), UU 7/1989 jo. 3/2006 (Peradilan Agama), UU 5/1986 jo. 9/2004 jo. 51/2009, UU 30/2014 (Peradilan TUN), UU 31/1997 (Peradilan Militer)"
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-upaya-banding",

@@ -1917,9 +1917,20 @@
       "reference": "Pasal 15",
       "url": "https://www.datahukum.com/peraturan/UU_5_Tahun_1960.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 15",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-asas.md",
+          "quote": "Memelihara tanah, termasuk menambah kesuburannya serta mencegah kerusakannya adalah kewajiban tiap-tiap orang, badan hukum atau instansi yang mempunyai hubungan hukum dengan tanah itu, dengan memperhatikan pihak yang ekonomis lemah."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-as-humor-nasionalitas",

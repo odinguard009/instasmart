@@ -194,9 +194,20 @@
       "title": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991)",
       "reference": "Pasal 7 ayat (2) dan (3)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 7 ayat (2) dan (3)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-teks-pasal.md",
+          "quote": "(2) Dalam hal perkawinan tidak dapat dibuktikan den gan Akata Nikah, dapat diajukan itsbat nikahnya ke Pengadilan Agama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-sumber-hukum-islam",
@@ -459,7 +470,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 49",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-teks-pasal.md",
+          "quote": "Pengadilan agama bertugas dan berwenang memeriksa, memutus, dan menyelesaikan perkara di tingkat pertama antara orang-orang yang beragama Islam di bidang: a. perkawinan; b. waris; c. wasiat; d. hibah; e. wakaf; f. zakat;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-hukum-acara-berlaku",

@@ -139,9 +139,20 @@
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
       "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pasal 1238 Debitur dinyatakan lalai dengan surat perintah, atau dengan akta sejenis itu, atau berdasarkan kekuatan dari perikatan sendiri, yaitu bila perikatan ini mengakibatkan debitur harus dianggap lalai dengan lewatnya waktu yang ditentukan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-085",

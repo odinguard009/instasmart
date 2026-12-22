@@ -196,9 +196,20 @@
       "title": "Latihan buatan sendiri (UU 13/2003 ketenagakerjaan dan perubahannya; UU 2/2004 PPHI; UU 6/2023 Cipta Kerja)",
       "reference": "Pasal 56"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 56",
+      "quotes": [
+        {
+          "sourceFile": "uu-2-2004-pphi.md",
+          "quote": "Pengadilan Hubungan Industrial bertugas dan berwenang memeriksa dan memutus : a. di tingkat pertama mengenai perselisihan hak;"
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g5-009",

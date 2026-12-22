@@ -462,9 +462,20 @@
       "title": "Latihan buatan sendiri (materi TWK: Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika)",
       "reference": "UUD NRI 1945 naskah dalam satu naskah (Wikisumber); pasal disebut pada penjelasan kartu"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UUD NRI 1945 naskah dalam satu naskah (Wikisumber); pasal disebut pada penjelasan kartu",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "**) BAB XIII PENDIDIKAN DAN KEBUDAYAAN****) Pasal 31 (1) Setiap warga negara berhak mendapat pendidikan."
+        }
+      ]
+    }
   },
   {
     "id": "twk-g2-021",

@@ -107,7 +107,18 @@
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "needsVerification": false,
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 64, Pasal 65, dan Pasal 67",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "Pasal 67 Pidana yang bersifat khusus sebagaimana dimaksud dalam Pasal 64 huruf c merupakan pidana mati yang selalu diancamkan secara alternatif."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-masa-percobaan-pidana-mati",
@@ -2104,9 +2115,20 @@
       "reference": "Pasal 132",
       "url": "https://www.datahukum.com/peraturan/UU_1_Tahun_2023.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 132",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
+          "quote": "(1) Kewenangan penuntutan dinyatakan gugur jika: a. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama; b. tersangka atau terdakwa meninggal dunia;"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-b1-korporasi-pailit",

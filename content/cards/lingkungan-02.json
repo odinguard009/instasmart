@@ -389,9 +389,20 @@
       "reference": "Pasal 66 dan Penjelasannya",
       "url": "https://www.datahukum.com/peraturan/UU_32_Tahun_2009.html"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 66 dan Penjelasannya",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-asas-gugat.md",
+          "quote": "Dicatat DataHukum dengan label \"MK1192025\" (nomor perkara lengkap belum dicek pada situs MK): > Penjelasan Pasal 66 Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059) bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat secara bersyarat sepanjang tidak dimaknai: \"ketentuan ini dimaksudkan untuk melindungi setiap orang, termasuk korban, pelapor, saksi, ahli, dan aktivis lingkungan yang berpartisipasi dalam upaya perlindungan dan pengelolaan lingkungan hidup dan/atau menempuh cara hukum akibat adanya pencemaran dan/atau perusakan lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-ag-strict",

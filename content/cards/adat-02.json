@@ -565,9 +565,20 @@
       "reference": "Pasal 103 huruf d",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-6-tahun-2014"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 103 huruf d",
+      "quotes": [
+        {
+          "sourceFile": "uu-6-2014-desa-adat.md",
+          "quote": "penyelesaian sengketa adat berdasarkan hukum adat yang berlaku di Desa Adat dalam wilayah yang selaras dengan prinsip hak asasi manusia dengan mengutamakan penyelesaian secara musyawarah;"
+        }
+      ]
+    }
   },
   {
     "id": "adat-desa-penugasan-biaya",

@@ -399,9 +399,20 @@
       "title": "Latihan buatan sendiri (HAM: UU 39/1999, UU 26/2000 tentang Pengadilan HAM, UUD NRI 1945 Bab XA, DUHAM 1948)",
       "reference": "UUD 1945 Pasal 31 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UUD 1945 Pasal 31 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "**) BAB XIII PENDIDIKAN DAN KEBUDAYAAN****) Pasal 31 (1) Setiap warga negara berhak mendapat pendidikan."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g6-016",

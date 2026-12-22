@@ -1831,9 +1831,20 @@
       "reference": "Pasal 69",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-37-tahun-2004"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: Pasal 69",
+      "quotes": [
+        {
+          "sourceFile": "uu-37-2004-kepailitan-pkpu.md",
+          "quote": "(1) Tugas Kurator adalah melakukan pengurusan dan/atau pemberesan harta pailit (2) Dalam melaksanakan tugasnya, Kurator: a. tidak diharuskan memperoleh persetujuan dari atau menyampaikan pemberitahuan terlebih dahulu kepada Debitor atau salah satu organ Debitor, meskipun dalam keadaan di luar kepailitan persetujuan atau pemberitahuan demikian dipersyaratkan; b. dapat melakukan pinjaman dari pihak ketiga, hanya dalam rangka meningkatkan nilai harta pailit (3) Apabila dalam melakukan pinjaman dari pihak ketiga Kurator perlu membebani harta pailit dengan gadai, jaminan fidusia, hak tanggungan, hipotek, atau hak agunan atas kebendaan lainnya maka pinjaman tersebut harus terlebih dahulu memperoleh persetujuan Hakim Pengawas."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-pailit-perdamaian",

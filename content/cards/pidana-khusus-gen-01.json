@@ -1050,9 +1050,20 @@
       "title": "Latihan buatan sendiri (rujukan umum UU Tipikor, UU TPPU, UU Narkotika, UU Psikotropika, UU Terorisme, UU TPPO)",
       "reference": "UU 31/1999 jo. UU 20/2001 Pasal 37A ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU 31/1999 jo. UU 20/2001 Pasal 37A ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1999-tipikor-acara.md",
+          "quote": "(1) > Terdakwa wajib memberikan keterangan tentang seluruh harta bendanya dan harta benda istri atau suami, anak, dan harta benda setiap orang atau korporasi yang diduga mempunyai hubungan dengan perkara yang didakwakan. > (2) > Dalam hal terdakwa tidak dapat membuktikan tentang kekayaan yang tidak seimbang dengan penghasilannya atau sumber penambahan kekayaannya, maka keterangan sebagaimana dimaksud dalam ayat (1) digunakan untuk memperkuat alat bukti yang sudah ada bahwa terdakwa telah melakukan tindak pidana korupsi."
+        }
+      ]
+    }
   },
   {
     "id": "pk-gen-044",

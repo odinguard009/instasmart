@@ -268,15 +268,26 @@
       "Asas efisiensi anggaran"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 5: (a) asas legalitas, (b) asas pelindungan terhadap hak asasi manusia, (c) AUPB.",
+    "explanation": "Pasal 5: (a) asas legalitas, (b) asas pelindungan terhadap hak asasi manusia, (c) AUPB. Dasar: UU 30/2014 Pasal 5.",
     "source": {
       "title": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan",
-      "reference": "Pasal 5",
+      "reference": "UU 30/2014 Pasal 5",
       "url": "https://bkpsdm.serangkab.go.id/download_produk_hukum/UNDANG-UNDANG_REPUBLIK_INDONESIA_NOMOR_30_TAHUN_2014.PDF"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 30/2014 Pasal 5 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2014-administrasi-pemerintahan-teks-pasal.md",
+          "quote": "Penyelenggaraan Administrasi Pemerintahan berdasarkan: asas legalitas; asas pelindungan terhadap hak asasi manusia; dan AUPB. BAB IV HAK DAN KEWAJIBAN PEJABAT PEMERINTAHAN"
+        }
+      ]
+    }
   },
   {
     "id": "han-ptun-ap-aupb-lain",

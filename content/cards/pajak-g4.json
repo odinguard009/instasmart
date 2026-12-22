@@ -467,9 +467,20 @@
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN dan UU HPP; tarif dan pasal perlu dicek ulang)",
       "reference": "UU Perpajakan (SDSN 2023) UU 7/1983 (PPh) Pasal 22 ayat (1)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "Dasar: UU Perpajakan (SDSN 2023) UU 7/1983 (PPh) Pasal 22 ayat (1) (dikutip dari naskah konsolidasi 2023; pasal yang diubah sudah dalam bentuk terbaru)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1983-pasal-telaah.md",
+          "quote": "Pasal 22 (1) Menteri Keuangan dapat menetapkan: a. bendahara pemerintah untuk memungut pajak sehubungan dengan pembayaran atas penyerahan barang; b. badan-badan tertentu untuk memungut pajak dari Wajib Pajak yang melakukan kegiatan di bidang impor atau kegiatan usaha di bidang lain; dan c. Wajib Pajak badan tertentu untuk memungut pajak dari pembeli atas penjualan barang yang tergolong sangat mewah."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g4-017",

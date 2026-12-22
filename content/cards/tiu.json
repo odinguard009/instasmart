@@ -16,10 +16,11 @@
     "explanation": "Pola n x (n+1): 1x2, 2x3, 3x4, 4x5, 5x6, lalu 6x7 = 42. Selisihnya juga naik 4, 6, 8, 10, 12.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Deret angka"
+      "reference": "Deret angka; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-deret-2x-1",
@@ -38,10 +39,11 @@
     "explanation": "Pola x2 - 1: 33 x 2 - 1 = 65. Selisihnya juga berlipat: 2, 4, 8, 16, 32.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Deret angka"
+      "reference": "Deret angka; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-deret-selang",
@@ -60,10 +62,11 @@
     "explanation": "Pola bergantian +3, -1: 12 - 1 = 11.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Deret angka"
+      "reference": "Deret angka; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-perbandingan-pekerja",
@@ -82,10 +85,11 @@
     "explanation": "Perbandingan berbalik nilai: 3 x 12 = 36 hari-orang; 36 / 4 = 9 hari.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Perbandingan"
+      "reference": "Perbandingan; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-diskon-ganda",
@@ -104,10 +108,11 @@
     "explanation": "200.000 x 0,8 = 160.000; 160.000 x 0,9 = 144.000. Diskon bertingkat tidak sama dengan diskon 30%.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Persentase"
+      "reference": "Persentase; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-jarak",
@@ -126,10 +131,11 @@
     "explanation": "Jarak = kecepatan x waktu = 60 x 2,5 = 150 km.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Kecepatan"
+      "reference": "Kecepatan; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-hitung-campur",
@@ -148,10 +154,11 @@
     "explanation": "0,25 x 48 = 12; 27 / 3 = 9; 12 + 9 = 21.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Aritmetika"
+      "reference": "Aritmetika; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-analogi-1",
@@ -170,10 +177,11 @@
     "explanation": "Hubungan profesi dan alat kerjanya.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Analogi"
+      "reference": "Analogi; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-sinonim-nisbi",
@@ -192,10 +200,11 @@
     "explanation": "Nisbi = relatif, tidak mutlak (KBBI).",
     "source": {
       "title": "Kamus Besar Bahasa Indonesia (KBBI) daring",
-      "reference": "Sinonim"
+      "reference": "Sinonim; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-antonim-konkret",
@@ -214,10 +223,11 @@
     "explanation": "Konkret (nyata, berwujud) berlawanan dengan abstrak.",
     "source": {
       "title": "Kamus Besar Bahasa Indonesia (KBBI) daring",
-      "reference": "Antonim"
+      "reference": "Antonim; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-silogisme-1",
@@ -236,10 +246,11 @@
     "explanation": "Atlet yang juga pegawai pasti disiplin, jadi sebagian atlet disiplin. Tidak bisa disimpulkan tentang atlet yang bukan pegawai.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Silogisme"
+      "reference": "Silogisme; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-modus-tollens",
@@ -258,10 +269,11 @@
     "explanation": "Modus tollens: p -> q, ~q, maka ~p.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Logika proposisi"
+      "reference": "Logika proposisi; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-ingkaran-semua",
@@ -280,10 +292,11 @@
     "explanation": "Ingkaran kuantor universal: \"ada/beberapa ... tidak ...\".",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Logika proposisi"
+      "reference": "Logika proposisi; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-ingkaran-implikasi",
@@ -302,10 +315,11 @@
     "explanation": "~(p -> q) setara p dan ~q.",
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Logika proposisi"
+      "reference": "Logika proposisi; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-mnemonik-ingkaran",
@@ -328,10 +342,11 @@
     ],
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Logika proposisi"
+      "reference": "Logika proposisi; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   },
   {
     "id": "tiu-story-tiu",
@@ -374,9 +389,10 @@
     ],
     "source": {
       "title": "Latihan buatan sendiri (jawaban dihitung ulang dengan skrip)",
-      "reference": "Deret angka"
+      "reference": "Deret angka; hitungan dan penalaran dikerjakan ulang"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "needsVerification": false
   }
 ]

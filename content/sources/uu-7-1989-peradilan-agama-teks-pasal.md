@@ -137,3 +137,7 @@
 ## UU 7/1989 Pasal 4 ayat (2)
 
 > (1) Pengadilan Agama berkedudukan di kotamadya atau di ibu kota kabupaten, dan daerah hukumnya meliputi wilayah kotamadya atau kabupaten. (2) Pengadilan Tinggi Agama berkedudukan di Ibukota propinsi, dan daerah hukumnya meliputi wilayah Propinsi. Bagian Keempat Pembinaan
+
+## UU 7/1989 Pasal 84 ayat (4)
+
+> (4) Panitera berkewajiban memberikan akta cerai sebagai surat bukti cerai kepada para pihak selambat-lambatnya 7 (tujuh) hari terhitung setelah putusan yang memperoleh kekuatan hukum tetap tersebut diberitahukan kepada para pihak.

@@ -35,14 +35,25 @@
       "Tidak boleh; ASN wajib netral dari pengaruh golongan dan partai politik"
     ],
     "answerIndex": 3,
-    "explanation": "ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik.",
+    "explanation": "ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik. Dasar: UU 20/2023 Pasal 9 ayat (2).",
     "source": {
       "title": "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
       "reference": "UU 20/2023 Pasal 9 ayat (2)"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 9 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-pasal.md",
+          "quote": "(1) Pegawai ASN melaksanakan kebijakan yang ditetapkan oleh pimpinan Instansi Pemerintah. (21 Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik."
+        }
+      ]
+    }
   },
   {
     "id": "asn-pppk",

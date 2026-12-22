@@ -182,14 +182,25 @@
       "jadwal olahraga"
     ],
     "answerIndex": 0,
-    "explanation": "Kerahasiaan jabatan.",
+    "explanation": "Kerahasiaan jabatan. Dasar: UU 20/2023 Pasal 4 ayat (2) huruf e.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021 (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2023 Pasal 4 ayat (2) huruf e"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 4 ayat (2) huruf e (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-pasal.md",
+          "quote": "e. loyal, yaitu berdedikasi dan mengutamakan kepentingan bangsa dan negara, meliputi: 1. memegang teguh ideologi Pancasila, Undang- Undang Dasar Negara Republik Indonesia Tahun L945, setia kepada Negara Kesatuan Republik Indonesia, dan pemerintahan yang sah; 2. menjaga nama baik ASN, instansi, dan negara; dan 3. menjaga rahasia jabatan dan negara;"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g9-009",
@@ -223,21 +234,32 @@
     "account": "asn.berakhlak",
     "question": "Jabatan ASN dikelompokkan menjadi…",
     "options": [
-      "jabatan pimpinan tinggi, jabatan administrasi, dan jabatan fungsional",
+      "jabatan manajerial dan jabatan nonmanajerial",
       "jabatan pilihan, jabatan kehormatan",
       "jabatan kontrak, jabatan harian",
       "jabatan adat, jabatan desa, jabatan RT dalam ketentuan yang berlaku",
       "jabatan sekolah, jabatan pasar"
     ],
     "answerIndex": 0,
-    "explanation": "Pengelompokan jabatan.",
+    "explanation": "Pengelompokan jabatan. Dasar: UU 20/2023 Pasal 13.",
     "source": {
       "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021 (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2023 Pasal 13"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2023 Pasal 13 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-pasal.md",
+          "quote": "Jabatan ASN terdiri atas: a. Jabatan Manajerial; dan b. Jabatan Nonmanajerial."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g9-011",

@@ -649,10 +649,10 @@
       "hakim bebas memutus tanpa dasar"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 3 UU 48/2009: independensi kekuasaan kehakiman.",
+    "explanation": "Pasal 3 UU 48/2009: independensi kekuasaan kehakiman. Dasar: UU 48/2009 Pasal 3.",
     "source": {
       "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 48/2009 Pasal 3"
     },
     "needsVerification": true,
     "status": "draft",
@@ -1044,14 +1044,25 @@
       "terdakwa harus membuktikan diri tidak bersalah sejak awal"
     ],
     "answerIndex": 0,
-    "explanation": "Presumption of innocence, UU 48/2009 Pasal 8.",
+    "explanation": "Presumption of innocence, UU 48/2009 Pasal 8. Dasar: UU 48/2009 Pasal 8.",
     "source": {
       "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "reference": "UU 48/2009 Pasal 8"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 8 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kekuasaan-kehakiman-teks-pasal.md",
+          "quote": "(1) Setiap orang yang disangka, ditangkap, ditahan, dituntut, atau dihadapkan di depan pengadilan wajib dianggap tidak bersalah sebelum ada putusan pengadilan yang menyatakan kesalahannya dan telah memperoleh kekuatan hukum tetap. (2) Dalam mempertimbangkan berat ringannya pidana, hakim wajib memperhatikan pula sifat yang baik dan jahat dari terdakwa."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-047",

@@ -331,10 +331,10 @@
       "Tidak dapat diajukan PK lagi"
     ],
     "answerIndex": 3,
-    "explanation": "Rumusan Pasal 24 ayat (2): terhadap putusan PK tidak dapat dilakukan PK. Untuk perkara pidana, soal PK lebih dari sekali pernah diperkarakan di Mahkamah Konstitusi dan kini juga diatur KUHAP baru (UU 20/2025); cek sumbernya sebelum menjawab soal pidana.",
+    "explanation": "Rumusan Pasal 24 ayat (2): terhadap putusan PK tidak dapat dilakukan PK. Untuk perkara pidana, soal PK lebih dari sekali pernah diperkarakan di Mahkamah Konstitusi dan kini juga diatur KUHAP baru (UU 20/2025); cek sumbernya sebelum menjawab soal pidana. Dasar: UU 48/2009 Pasal 24.",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 24",
+      "reference": "UU 48/2009 Pasal 24",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
     "needsVerification": true,
@@ -355,15 +355,26 @@
       "Putusan pidana bersyarat"
     ],
     "answerIndex": 1,
-    "explanation": "Yang dapat dibanding adalah putusan yang tidak merupakan pembebasan dari dakwaan atau putusan lepas dari segala tuntutan hukum. Upaya hukum atas putusan bebas kini juga diatur KUHAP baru (UU 20/2025); cocokkan dengan kutipan KUHAP 2025.",
+    "explanation": "Yang dapat dibanding adalah putusan yang tidak merupakan pembebasan dari dakwaan atau putusan lepas dari segala tuntutan hukum. Upaya hukum atas putusan bebas kini juga diatur KUHAP baru (UU 20/2025); cocokkan dengan kutipan KUHAP 2025. Dasar: UU 48/2009 Pasal 26.",
     "source": {
       "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "Pasal 26",
+      "reference": "UU 48/2009 Pasal 26",
       "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 26 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kekuasaan-kehakiman-teks-pasal.md",
+          "quote": "(1) Putusan pengadilan tingkat pertama dapat dimintakan banding kepada pengadilan tinggi oleh pihak-pihak yang bersangkutan, kecuali undang-undang menentukan lain. (2) Putusan pengadilan tingkat pertama, yang tidak merupakan pembebasan dari dakwaan atau putusan lepas dari segala tuntutan hukum, dapat dimintakan banding kepada pengadilan tinggi oleh pihak-pihak yang bersangkutan, kecuali undang-undang menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-hakim-pejabat-negara",

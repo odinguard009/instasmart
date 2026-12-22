@@ -85,3 +85,15 @@
 > (4) Untuk melaksanakan fungsi Komnas HAM dalam mediasi sebagaimana dimaksud dalam Pasal 76, Komnas HAM bertugas dan berwenang melakukan : a.
 
 > (4) Untuk melaksanakan fungsi Komnas HAM dalam mediasi sebagaimana dimaksud dalam Pasal 76, Komnas HAM bertugas dan berwenang melakukan : a. perdamaian kedua belah pihak; b. penyelesaian perkara melalui cara konsultasi, negosiasi, mediasi, konsiliasi, dan penilaian ahli; --- c. pemberian saran kepada para pihak untuk menyelesaikan sengketa melalui pengadilan; d. penyampaian rekomendasi atas suatu kasus pelanggaran hak asasi manusia kepada Pemerintah untuk ditindaklanjuti penyelesaiannya; dan e. penyampaian rekomendasi atas suatu kasus pelanggaran hak asasi
+
+## UU 39/1999 Pasal 93
+
+> Pemeriksaan pelanggaran hak asasi manusia dilakukan secara tertutup, kecuali ditentukan lain oleh Komnas HAM.
+
+## UU 39/1999 Pasal 71
+
+> Pemerintah wajib dan bertanggung jawab menghormati, melindungi, menegakkan, dan memajukan hak asasi manusia yang diatur dalam Undang-undang ini, peraturan perundang-unangan lain, dan hukum internasional tentang hak asasi manusia yang diterima oleh negara Republik Indonesia.
+
+## UU 39/1999 Pasal 76
+
+> (1) Untuk mencapai tujuannya, Komnas HAM melaksanakan fungsi pengkajian, penelitian, penyuluhan. pemantauan, dan mediasi tentang hak asasi manusia. (2) Komnas HAM beranggotakan tokoh masyarakat yang profesional, berdedikasi dan berintegritas tinggi, menghayati cita-cita negara hukum dan negara kesejahteraan yang berintikan keadilan, menghormati hak asasi manusia dan kewajiban dasar manusia. (3) Komnas HAM berkedudukan di ibukota negara Republik Indonesia. (4) Perwakilan Komnas HAM dapat didirikan di daerah.

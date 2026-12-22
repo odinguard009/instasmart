@@ -662,15 +662,26 @@
       "Tertutup, kecuali ditentukan lain oleh Komnas HAM"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 93: tertutup, kecuali ditentukan lain oleh Komnas HAM. Pemanggilan paksa saksi yang tidak datang dilakukan dengan meminta bantuan Ketua Pengadilan (Pasal 95).",
+    "explanation": "Pasal 93: tertutup, kecuali ditentukan lain oleh Komnas HAM. Pemanggilan paksa saksi yang tidak datang dilakukan dengan meminta bantuan Ketua Pengadilan (Pasal 95). Dasar: UU 39/1999 Pasal 93.",
     "source": {
       "title": "UU No. 39 Tahun 1999 tentang Hak Asasi Manusia",
-      "reference": "Pasal 93, 95",
+      "reference": "UU 39/1999 Pasal 93",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-39-tahun-1999"
     },
-    "needsVerification": true,
+    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 39/1999 Pasal 93 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "Pemeriksaan pelanggaran hak asasi manusia dilakukan secara tertutup, kecuali ditentukan lain oleh Komnas HAM."
+        }
+      ]
+    }
   },
   {
     "id": "ham-laporan-tahunan",

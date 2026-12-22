@@ -637,3 +637,19 @@ Penjelasan ayat (2):
 ## Pasal 250
 
 > Pemberi Kerja pada usaha mikro dan usaha kecil wajib membayar uang pesangon, uang penghargaan masa kerja, uang penggantian hak, dan/atau uang pisah bagi Pekerja/Buruh yang mengalami Pemutusan Hubungan Kerja dengan besaran ditentukan berdasarkan kesepakatan antara Pemberi Kerja pada usaha mikro dan usaha kecil dengan Pekerja/Buruh.  
+
+## Pasal 1 (definisi tambahan, dibaca 22 Desember 2026 dari salinan DataHukum yang sama)
+
+> Tripartit adalah forum komunikasi, konsultasi, dan musyawarah tentang masalah Ketenagakerjaan yang anggotanya terdiri dari unsur organisasi Pengusaha, Serikat Pekerja/Serikat Buruh, dan pemerintah dalam rangka menciptakan tatanan Hubungan Industrial yang bermartabat, harmonis, dinamis, dan berkeadilan.  
+> Peraturan Perusahaan adalah peraturan yang dibuat secara tertulis oleh Pengusaha yang memuat syarat-syarat kerja, tata tertib Perusahaan, serta hak dan kewajiban Pengusaha serta Pekerja/Buruh.  
+> Perjanjian Kerja Bersama adalah perjanjian yang merupakan hasil perundingan antara Serikat Pekerja/Serikat Buruh atau beberapa Serikat Pekerja/Serikat Buruh yang tercatat pada Pemerintah Daerah sesuai dengan kewenangannya dengan Pemberi Kerja yang memuat syarat-syarat kerja, serta hak dan kewajiban kedua belah pihak.  
+> Mogok Kerja adalah tindakan Pekerja/Buruh yang direncanakan dan dilaksanakan secara bersama-sama dan/atau oleh Serikat Pekerja/Serikat Buruh untuk menghentikan atau memperlambat pekerjaan.  
+> Penutupan Perusahaan adalah tindakan Pengusaha untuk menolak Pekerja/Buruh seluruhnya atau sebagian untuk menjalankan pekerjaan.  
+
+## Pasal 177
+
+> Peraturan Perusahaan disusun oleh dan menjadi tanggung jawab dari Pengusaha yang bersangkutan.
+
+## Pasal 178 ayat (1)
+
+> (1) Perusahaan wajib meminta pendapat dan masukan dari perwakilan Pekerja/Buruh dalam pembuatan Peraturan Perusahaan.

@@ -35,3 +35,7 @@
 
 > Pasal 66 Pegawai non-ASN atau nama lainnya wajib diselesaikan penataannya paling lambat Desember 2024 dan sejak Undang-Undang ini mulai berlaku Instansi Pemerintah dilarang mengangkat pegawai non-ASN atau nama lainnya selain Pegawai ASN. Pasal 67 ...
 
+
+## UU 20/2023 Pasal 76
+
+> PasaI 76 Pada saat Undang-Undang m1 muiai berlaku, Undang-Undang Nomor 5 Tahun 2014 tentang Aparatur Sipil Negara (Lembaran Negara Repubiik Indonesia Tahun 2014 Nomor 6, Tambahan Lembaran Negara Repubiik Indonesia Nomor 5494), dicabut dan dinyatakan tidak berlaku.

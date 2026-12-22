@@ -7,14 +7,14 @@
     "account": "saksi.cicak",
     "question": "Manakah daftar yang seluruhnya termasuk alat bukti menurut Pasal 235 ayat (1) KUHAP baru?",
     "options": [
-      "opini publik, desas-desus, dan kabar media",
+      "sumpah, persangkaan, dan pengakuan perdata",
       "barang bukti, bukti elektronik, dan pengamatan hakim",
-      "petunjuk, firasat, dan dugaan",
-      "pendapat pribadi, rumor, dan anggapan",
-      "sumpah pocong, ramalan, dan mimpi"
+      "petunjuk, laporan polisi, dan dakwaan",
+      "eksepsi, pledoi, dan replik",
+      "tuntutan, duplik, dan memori banding"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 235 ayat (1): keterangan saksi, ahli, surat, keterangan terdakwa, barang bukti, bukti elektronik, pengamatan hakim, dan lainnya yang diperoleh tidak melawan hukum.",
+    "explanation": "Pasal 235 ayat (1): keterangan saksi, ahli, surat, keterangan terdakwa, barang bukti, bukti elektronik, pengamatan hakim, dan lainnya yang diperoleh tidak melawan hukum. Dasar: UU 20/2025 (KUHAP) Pasal 235 ayat (1): “a. Keterangan Saksi; b. Keterangan Ahli; c. surat; d. keterangan Terdakwa; e. barang bukti;”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 235 ayat (1) (teks jdih.kemnaker.go.id)"
@@ -134,14 +134,25 @@
       "hakim tunggal"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai Pasal 75 ayat (1) KUHAP (UU 20/2025).",
+    "explanation": "Penuntut umum adalah jaksa. Dasar: UU 20/2025 (KUHAP) Pasal 75 ayat (1): “(1) Penuntut Umum melimpahkan perkara ke pengadilan negeri dengan permintaan agar Mengadili perkara tersebut disertai dengan surat dakwaan dalam jangka waktu paling lama 14 (empat belas) Hari.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 75 ayat (1) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 75 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Penuntut Umum melimpahkan perkara ke pengadilan negeri dengan permintaan agar Mengadili perkara tersebut disertai dengan surat dakwaan dalam jangka waktu paling lama 14 (empat belas) Hari."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-007",
@@ -158,14 +169,25 @@
       "uraian tindak pidana yang didakwakan dengan waktu dan tempat"
     ],
     "answerIndex": 4,
-    "explanation": "Sesuai Pasal 75 ayat (2) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 75 ayat (2): “uraian secara cermat, jelas, dan lengkap mengenai tindak pidana yang didakwakan dengan menyebutkan waktu dan tempat tindak pidana dilakukan;”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 75 ayat (2) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 75 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "uraian secara cermat, jelas, dan lengkap mengenai tindak pidana yang didakwakan dengan menyebutkan waktu dan tempat tindak pidana dilakukan;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-008",
@@ -182,7 +204,7 @@
       "praperadilan"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 206 ayat (1) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 206 ayat (1): “(1) Dalam hal Terdakwa atau Advokat mengajukan perlawanan bahwa pengadilan tidak berwenang”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 206 ayat (1) (teks jdih.kemnaker.go.id)"
@@ -278,14 +300,25 @@
       "Mahkamah Konstitusi"
     ],
     "answerIndex": 1,
-    "explanation": "UUD 1945 Pasal 14 ayat (2): Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan DPR.",
+    "explanation": "Dasar: UUD 1945 Pasal 14 ayat (2): “*) (2) Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UUD 1945 Pasal 14 ayat (2)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UUD 1945 Pasal 14 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-teks-pasal.md",
+          "quote": "*) (2) Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-013",
@@ -326,14 +359,25 @@
       "jaksa tidak datang"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai Pasal 244 ayat (2) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 244 ayat (2): “(2) Dalam hal Hakim berpendapat bahwa hasil pemeriksaan di sidang pengadilan, tindak pidana yang didakwakan tidak terbukti secara sah dan meyakinkan, Terdakwa diputus bebas.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 244 ayat (2) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 244 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Dalam hal Hakim berpendapat bahwa hasil pemeriksaan di sidang pengadilan, tindak pidana yang didakwakan tidak terbukti secara sah dan meyakinkan, Terdakwa diputus bebas."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-015",
@@ -350,14 +394,25 @@
       "terdakwa tidak hadir"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 244 ayat (3) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 244 ayat (3): “(3) Dalam hal Hakim berpendapat bahwa perbuatan yang didakwakan kepada Terdakwa terbukti, tetapi ada dasar peniadaan pidana, Terdakwa diputus lepas dari segala tuntutan hukum.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 244 ayat (3) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 244 ayat (3) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(3) Dalam hal Hakim berpendapat bahwa perbuatan yang didakwakan kepada Terdakwa terbukti, tetapi ada dasar peniadaan pidana, Terdakwa diputus lepas dari segala tuntutan hukum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-016",
@@ -398,14 +453,25 @@
       "tanda pengenal"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 95 ayat (4) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 95 ayat (4): “(4) Dalam hal Tertangkap Tangan, Penangkapan dilakukan tanpa surat perintah Penangkapan.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 95 ayat (4) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 95 ayat (4) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(4) Dalam hal Tertangkap Tangan, Penangkapan dilakukan tanpa surat perintah Penangkapan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-018",
@@ -446,7 +512,7 @@
       "uang saku"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai Pasal 142 huruf c KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 95 ayat (2) huruf b: “alasan Penangkapan;”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf c (teks jdih.kemnaker.go.id)"
@@ -470,7 +536,7 @@
       "kepala desa"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai Pasal 142 huruf b KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 142 huruf b: “memilih, menghubungi, dan mendapat pendampingan Advokat dalam setiap pemeriksaan;”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf b (teks jdih.kemnaker.go.id)"
@@ -494,14 +560,25 @@
       "setiap orang dianggap tidak bersalah sampai ada putusan yang berkekuatan hukum tetap"
     ],
     "answerIndex": 4,
-    "explanation": "Sesuai UU 48/2009 Pasal 8 ayat (1)",
+    "explanation": "Dasar: UU 48/2009 Pasal 8 ayat (1): “Pasal 8 (1) Setiap orang yang disangka, ditangkap, ditahan, dituntut, atau dihadapkan di depan pengadilan wajib dianggap tidak bersalah sebelum ada putusan pengadilan yang menyatakan kesalahannya dan telah memperoleh kekuatan hukum tetap.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 48/2009 Pasal 8 ayat (1)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 48/2009 Pasal 8 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-teks-pasal.md",
+          "quote": "Pasal 8 (1) Setiap orang yang disangka, ditangkap, ditahan, dituntut, atau dihadapkan di depan pengadilan wajib dianggap tidak bersalah sebelum ada putusan pengadilan yang menyatakan kesalahannya dan telah memperoleh kekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-022",
@@ -518,7 +595,7 @@
       "proses peradilan dilakukan tanpa penundaan yang tidak perlu"
     ],
     "answerIndex": 4,
-    "explanation": "Sesuai UU 48/2009 Pasal 2 ayat (4)",
+    "explanation": "Dasar: UU 48/2009 Pasal 2 ayat (4): “(4) Peradilan dilakukan dengan sederhana, cepat, dan biaya ringan.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 48/2009 Pasal 2 ayat (4)"
@@ -542,14 +619,25 @@
       "terbuka untuk umum"
     ],
     "answerIndex": 4,
-    "explanation": "Sesuai Pasal 202 ayat (2) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 202 ayat (2): “(2) Untuk keperluan pemeriksaan, Hakim ketua sidang membuka sidang dan menyatakan terbuka untuk umum, kecuali dalam perkara mengenai kesusilaan atau terdakwanya anak.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 202 ayat (2) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 202 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Untuk keperluan pemeriksaan, Hakim ketua sidang membuka sidang dan menyatakan terbuka untuk umum, kecuali dalam perkara mengenai kesusilaan atau terdakwanya anak."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-024",
@@ -566,14 +654,25 @@
       "terdakwa kaya"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 244 ayat (1) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 244 ayat (1): “(1) Dalam hal Hakim berpendapat bahwa hasil pemeriksaan di sidang pengadilan, tindak pidana yang didakwakan terbukti secara sah dan meyalinkan, Terdakwa dikenai sanksi berupa pidana atau tindakan.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 244 ayat (1) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 244 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Dalam hal Hakim berpendapat bahwa hasil pemeriksaan di sidang pengadilan, tindak pidana yang didakwakan terbukti secara sah dan meyalinkan, Terdakwa dikenai sanksi berupa pidana atau tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-025",
@@ -614,12 +713,12 @@
       "pegawai kantor pos"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai Pasal 119 ayat (1) KUHAP (UU 20/2025).",
+    "explanation": "Penyitaan (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 119 ayat (1) (teks jdih.kemnaker.go.id)"
+      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
     },
-    "needsVerification": false,
+    "needsVerification": true,
     "status": "draft",
     "createdAt": "2026-12-20"
   },
@@ -638,14 +737,25 @@
       "izin tetangga"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 113 ayat (1) dan (4) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 113 ayat (1) dan (4): “(4) Dalam keadaan mendesak, Penyidik dapat melakukan Penggeledahan tanpa izin dari ketua pengadilan negeri.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 113 ayat (1) dan (4) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 113 ayat (1) dan (4) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(4) Dalam keadaan mendesak, Penyidik dapat melakukan Penggeledahan tanpa izin dari ketua pengadilan negeri."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-028",
@@ -686,14 +796,25 @@
       "pemeriksaan tata usaha"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 258 ayat (1)-(2) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 258 ayat (1)-(2): “(l ) Pemeriksaan terhadap tindak pidana ringan sebagaimana dimaksud dalam Kitab Undang-Undang Hukum Pidana dilakukan melalui acara pemeriksaan cepat.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 258 ayat (1)-(2) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 258 ayat (1)-(2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(l ) Pemeriksaan terhadap tindak pidana ringan sebagaimana dimaksud dalam Kitab Undang-Undang Hukum Pidana dilakukan melalui acara pemeriksaan cepat."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-030",
@@ -758,14 +879,25 @@
       "dijatuhi pidana denda"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 176 ayat (1).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 176 ayat (1): “(1) Seorang berhak memperoleh Rehabilitasi apabila oleh pengadilan diputus bebas atau diputus lepas dari segala tuntutan hukum yang putusannya telah memperoleh kekuatan hukum tetap.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 176 ayat (1) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 176 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Seorang berhak memperoleh Rehabilitasi apabila oleh pengadilan diputus bebas atau diputus lepas dari segala tuntutan hukum yang putusannya telah memperoleh kekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-033",
@@ -782,14 +914,25 @@
       "jaksa semata"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 202 ayat (4) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 202 ayat (4): “(4) Hakim ketua sidang memimpin pemeriksaan di sidang pengadilan yang dilakukan secara lisan dalam bahasa Indonesia yang dimengerti oleh Terdakwa dan Saksi.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 202 ayat (4) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 202 ayat (4) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(4) Hakim ketua sidang memimpin pemeriksaan di sidang pengadilan yang dilakukan secara lisan dalam bahasa Indonesia yang dimengerti oleh Terdakwa dan Saksi."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-034",
@@ -830,13 +973,24 @@
       "saksi"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai Pasal 75 ayat (1) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 75 ayat (1): “(1) Penuntut Umum melimpahkan perkara ke pengadilan negeri dengan permintaan agar Mengadili perkara tersebut disertai dengan surat dakwaan dalam jangka waktu paling lama 14 (empat belas) Hari.”",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
       "reference": "UU 20/2025 (KUHAP) Pasal 75 ayat (1) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 75 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Penuntut Umum melimpahkan perkara ke pengadilan negeri dengan permintaan agar Mengadili perkara tersebut disertai dengan surat dakwaan dalam jangka waktu paling lama 14 (empat belas) Hari."
+        }
+      ]
+    }
   }
 ]

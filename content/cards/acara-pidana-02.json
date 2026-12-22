@@ -224,7 +224,7 @@
       "Bisa, bila kerugian negara di bawah Rp1 miliar"
     ],
     "answerIndex": 0,
-    "explanation": "DPA hanya dapat diterapkan pada tindak pidana oleh korporasi (Pasal 328 ayat (2)).",
+    "explanation": "Pasal 1 angka 17 mendefinisikan DPA sebagai mekanisme menunda penuntutan terhadap terdakwa yang pelakunya korporasi. Menurut Hukumonline, Pasal 328 menegaskan DPA tidak berlaku bagi pelaku perorangan. Pengakuan bersalah perorangan adalah mekanisme lain (plea bargain). Dasar: UU 20/2025 (KUHAP) Pasal 1 angka 17 dan 328 ayat (2): “(2) Perjanjian Penundaan Penuntutan hanya dapat diterapkan pada tindak pidana oleh Korporasi.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel ulasan",
       "reference": "UU 20/2025 (KUHAP) Pasal 1 angka 17 dan 328 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -248,7 +248,7 @@
       "Kepatuhan hukum"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 328 ayat (1): kepatuhan hukum, pemulihan kerugian, dan efisiensi peradilan pidana.",
+    "explanation": "Tiga tujuan yang disebut: kepatuhan hukum, pemulihan kerugian, dan efisiensi sistem peradilan. DPA menunda penuntutan korporasi secara bersyarat; ulasan itu tidak menyebut penghapusan pidana pengurus. Dasar: UU 20/2025 (KUHAP) Pasal 328 ayat (1): “(1) Perjanjian Penundaan Penuntutan bertujuan untuk kepatuhan hukum, pemulihan kerugian akibat tindak pidana, serta efisiensi dalam peradilan pidana.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel ulasan",
       "reference": "UU 20/2025 (KUHAP) Pasal 328 ayat (1) (teks jdih.kemnaker.go.id)",
@@ -298,7 +298,7 @@
       "3 hari"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 79 ayat (3).",
+    "explanation": "Paling lama 7 hari. Laporan baru boleh dicabut setelah pelaku memenuhi seluruh kesepakatan; setelah itu perkara wajib dihentikan dan dimintakan penetapan pengadilan. Bila tidak dilaksanakan, penyidik membuat berita acara dan proses berlanjut. Dasar: UU 20/2025 (KUHAP) Pasal 79 ayat (3): “(3) Kesepakatan sebagaimana dimaksud pada ayat (2) wajib dilaksanakan dalam jangka waktu paling lama 7 (tujuh) Hari.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel ulasan",
       "reference": "UU 20/2025 (KUHAP) Pasal 79 ayat (3) (teks jdih.kemnaker.go.id)",
@@ -306,7 +306,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 79 ayat (3) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(3) Kesepakatan sebagaimana dimaksud pada ayat (2) wajib dilaksanakan dalam jangka waktu paling lama 7 (tujuh) Hari."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-rj-dikecualikan",
@@ -322,7 +333,7 @@
       "Penganiayaan ringan pertama kali"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 82 huruf c.",
+    "explanation": "Yang dikecualikan antara lain: keamanan negara, terorisme, korupsi, kekerasan seksual, tindak pidana terhadap nyawa, yang diancam pidana minimum khusus, dan narkotika (kecuali pengguna/penyalahguna). Dasar: UU 20/2025 (KUHAP) Pasal 82 huruf c: “c. tindak pidana korupsi;”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel ulasan",
       "reference": "UU 20/2025 (KUHAP) Pasal 82 huruf c (teks jdih.kemnaker.go.id)",
@@ -330,7 +341,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 82 huruf c (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "c. tindak pidana korupsi;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-rj-narkotika",
@@ -346,7 +368,7 @@
       "Berlaku untuk semua pelaku"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 82 huruf i.",
+    "explanation": "Narkotika masuk daftar pengecualian, dengan pengecualian lagi untuk yang berstatus pengguna atau penyalahguna. Dasar: UU 20/2025 (KUHAP) Pasal 82 huruf i: “tindak pidana narkotika kecuali yang berstatus sebagai pengguna atau penyalahguna.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel ulasan",
       "reference": "UU 20/2025 (KUHAP) Pasal 82 huruf i (teks jdih.kemnaker.go.id)",
@@ -354,7 +376,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 82 huruf i (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "tindak pidana narkotika kecuali yang berstatus sebagai pengguna atau penyalahguna."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-rj-pengecualian",
@@ -400,14 +433,25 @@
       "Kapan saja, sesuka korban"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 79 ayat (4).",
+    "explanation": "Pencabutan laporan atau pengaduan hanya dapat dilakukan setelah pelaku memenuhi seluruh kesepakatan. Damai di atas kertas saja belum cukup. Dasar: UU 20/2025 (KUHAP) Pasal 79 ayat (4): “(4) Pencabutan Laporan atau Pengaduan hanya dapat dilalukan setelah pelaku memenuhi seluruh kesepakatan sebagaimana dimaksud pada ayat (2).”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel ulasan",
       "reference": "UU 20/2025 (KUHAP) Pasal 79 ayat (4) (teks jdih.kemnaker.go.id)"
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 79 ayat (4) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(4) Pencabutan Laporan atau Pengaduan hanya dapat dilalukan setelah pelaku memenuhi seluruh kesepakatan sebagaimana dimaksud pada ayat (2)."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-carousel-rj-dpa",
@@ -951,7 +995,7 @@
       "Putusan tidak dapat diterima (NO)"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 244 ayat (3) KUHAP (UU 20/2025).",
+    "explanation": "Putusan lepas (ontslag van rechtsvervolging): perbuatan terbukti, tetapi bukan tindak pidana (misalnya karena alasan pembenar atau pemaaf). Putusan bebas dijatuhkan bila perbuatan yang didakwakan tidak terbukti secara sah dan meyakinkan. Dasar: UU 20/2025 (KUHAP) Pasal 244 ayat (3): “(3) Dalam hal Hakim berpendapat bahwa perbuatan yang didakwakan kepada Terdakwa terbukti, tetapi ada dasar peniadaan pidana, Terdakwa diputus lepas dari segala tuntutan hukum.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel MARINews (Achmad Setyo Pudjoharsoyo, 2 April 2026)",
       "reference": "UU 20/2025 (KUHAP) Pasal 244 ayat (3) (teks jdih.kemnaker.go.id)",
@@ -975,7 +1019,7 @@
       "Pasal 299 ayat (2) huruf a"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 299 ayat (2) huruf a.",
+    "explanation": "Penulis: Pasal 169 memberi MA wewenang atas \"semua perkara\" kasasi, \"Namun Pasal 299 ayat (2) huruf a secara tegas menutup kasasi atas putusan bebas.\" Nomor pasal berasal dari artikel; cocokkan dengan teks UU 20/2025. Dasar: UU 20/2025 (KUHAP) Pasal 299 ayat (2) huruf a: “(2) Pengajuan pemeriksaan kasasi sebagaimana dimaksud pada ayat (1) tidak dapat diajukan terhadap: a. putusan bebas;”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel MARINews (Achmad Setyo Pudjoharsoyo, 2 April 2026)",
       "reference": "UU 20/2025 (KUHAP) Pasal 299 ayat (2) huruf a (teks jdih.kemnaker.go.id)",
@@ -1311,7 +1355,7 @@
       "Menggantikan kewajiban penuntut umum membuktikan dakwaan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 22 ayat (2).",
+    "explanation": "Penetapan saksi mahkota \"dilakukan untuk membantu mengungkap keterlibatan tersangka lain yang patut dipidana dalam perkara yang sama\". Ayat (3): wajib koordinasi penyidik-penuntut umum dan dicatat dalam berita acara. Dasar: UU 20/2025 (KUHAP) Pasal 22 ayat (2): “(2) Untuk kepentingan Penyidikan, Penyidik dapat menetapkan Tersangka sebagai saksi mahkota untuk membantu mengungkapkan keterlibatan Tersangka lain yang patut dipidana dalam perkara yang sama.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut kolom Hukumonline (Rafi Muhammad Ave, 12 Januari 2026)",
       "reference": "UU 20/2025 (KUHAP) Pasal 22 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -1319,7 +1363,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 22 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Untuk kepentingan Penyidikan, Penyidik dapat menetapkan Tersangka sebagai saksi mahkota untuk membantu mengungkapkan keterlibatan Tersangka lain yang patut dipidana dalam perkara yang sama."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-mahkota-kesepakatan",
@@ -1803,7 +1858,7 @@
       "Tidak, karena terdakwa selalu boleh kasasi"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 299 ayat (2) huruf d memakai ukuran ancaman pidana, bukan pidana yang dijatuhkan.",
+    "explanation": "Kata \"diancam\" menunjuk ancaman pidana menurut rumusan undang-undang, bukan pidana yang dijatuhkan hakim. Jadi kasasi tetap terbuka dalam contoh ini. Dasar: UU 20/2025 (KUHAP) Pasal 299 ayat (2) huruf d: “putusan terhadap tindak pidana yang diancam dengan pidana penjara tidak lebih dari 5 (lima) tahun atau pidana denda kategori V;”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel MARINews (Achmad Setyo Pudjoharsoyo, 8 Oktober 2026)",
       "reference": "UU 20/2025 (KUHAP) Pasal 299 ayat (2) huruf d (teks jdih.kemnaker.go.id)",
@@ -1868,7 +1923,7 @@
       "Bisa dibanding lalu dikasasi seperti biasa"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 299 ayat (2) huruf e: putusan acara pemeriksaan singkat tidak dapat dikasasi.",
+    "explanation": "Pasal 78 ayat (9): bila pengakuan bersalah diterima, sidang dilanjutkan dengan acara pemeriksaan singkat; putusan acara singkat tertutup dari kasasi menurut Pasal 299 ayat (2) huruf e (menurut penulis). Dasar: UU 20/2025 (KUHAP) Pasal 299 ayat (2) huruf e: “putusan yang telah diperiksa dengan acara pemeriksaan singkat.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), menurut artikel MARINews (Achmad Setyo Pudjoharsoyo, 8 Oktober 2026)",
       "reference": "UU 20/2025 (KUHAP) Pasal 299 ayat (2) huruf e (teks jdih.kemnaker.go.id)",
@@ -2237,7 +2292,7 @@
       "1 alat bukti dan keyakinan penyidik"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 90 ayat (1) UU 20/2025.",
+    "explanation": "Pasal 90 ayat (1) UU 20/2025. Dasar: UU 20/2025 (KUHAP) Pasal 90 ayat (1): “(1) Penetapan Tersangka dilakukan Penyidik terhadap seseorang yang diduga melakukan tindak pidana berdasarkan minimal 2 (dua) alat bukti.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 90 ayat (1) (teks jdih.kemnaker.go.id)",
@@ -2245,7 +2300,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 90 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Penetapan Tersangka dilakukan Penyidik terhadap seseorang yang diduga melakukan tindak pidana berdasarkan minimal 2 (dua) alat bukti."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tersangka-pemberitahuan",
@@ -2261,7 +2327,7 @@
       "Saat berkas dilimpahkan ke penuntut umum"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 90 ayat (2). Surat itu memuat identitas tersangka, uraian singkat perkara, dan hak tersangka (ayat (3)). Bila tersangka WNA, surat diberitahukan kepada perwakilan negaranya (ayat (5)).",
+    "explanation": "Pasal 90 ayat (2). Surat itu memuat identitas tersangka, uraian singkat perkara, dan hak tersangka (ayat (3)). Bila tersangka WNA, surat diberitahukan kepada perwakilan negaranya (ayat (5)). Dasar: UU 20/2025 (KUHAP) Pasal 90 ayat (2): “(2) Penetapan Tersangka sebagaimana dimaksud pada ayat (1) dituangkan dalam surat Penetapan Tersangka yang ditandatangani oleh Penyidik dan diberitahukan kepada Tersangka paling lama I (satu) Hari terhitung sejak surat Penetapan Tersangka dikeluarkan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 90 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -2269,7 +2335,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 90 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Penetapan Tersangka sebagaimana dimaksud pada ayat (1) dituangkan dalam surat Penetapan Tersangka yang ditandatangani oleh Penyidik dan diberitahukan kepada Tersangka paling lama I (satu) Hari terhitung sejak surat Penetapan Tersangka dikeluarkan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-praduga",
@@ -2285,7 +2362,7 @@
       "Meminta bantuan media untuk mencari tersangka"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 91. Sebaliknya, Pasal 92 membolehkan penyidik meminta bantuan media dan masyarakat untuk mencari keberadaan tersangka.",
+    "explanation": "Pasal 91. Sebaliknya, Pasal 92 membolehkan penyidik meminta bantuan media dan masyarakat untuk mencari keberadaan tersangka. Dasar: UU 20/2025 (KUHAP) Pasal 91: “Pasal 9 I Dalam melakukan Penetapan Tersangka, Penyidik dilarang melakukan perbuatan yang menimbulkan praduga bersalah.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 91 (teks jdih.kemnaker.go.id)",
@@ -2293,7 +2370,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 91 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Pasal 9 I Dalam melakukan Penetapan Tersangka, Penyidik dilarang melakukan perbuatan yang menimbulkan praduga bersalah."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tangkap-durasi",
@@ -2309,7 +2397,7 @@
       "2x24 jam dan dapat diperpanjang oleh penyidik"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 96 UU 20/2025.",
+    "explanation": "Pasal 96 UU 20/2025. Dasar: UU 20/2025 (KUHAP) Pasal 96: “Penangkapan dilakukan paling lama 1x24 (satu kali dua puluh empat) jam, kecuali ditentukan lain oleh Undang-Undang.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 96 (teks jdih.kemnaker.go.id)",
@@ -2317,7 +2405,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 96 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Penangkapan dilakukan paling lama 1x24 (satu kali dua puluh empat) jam, kecuali ditentukan lain oleh Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tangkap-denda",
@@ -2333,7 +2432,7 @@
       "Tidak boleh sama sekali dalam keadaan apa pun, termasuk mangkir"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 97 ayat (1)-(2).",
+    "explanation": "Pasal 97 ayat (1)-(2). Dasar: UU 20/2025 (KUHAP) Pasal 97: “(1) Penangkapan tidak dapat dilakukan terhadap Tersangka yang disangka melakukan tindak pidana yang ancaman pidananya hanya pidana denda paling banyak kategori II.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 97 (teks jdih.kemnaker.go.id)",
@@ -2357,7 +2456,7 @@
       "1 hari sejak penangkapan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 95 ayat (3). Dalam hal tertangkap tangan, penangkapan dilakukan tanpa surat perintah (ayat (4)).",
+    "explanation": "Pasal 95 ayat (3). Dalam hal tertangkap tangan, penangkapan dilakukan tanpa surat perintah (ayat (4)). Dasar: UU 20/2025 (KUHAP) Pasal 95 ayat (3): “(3) Tembusan surat perintah Penangkapan sebagaimana dimaksud pada ayat (2) harus diberikan kepada Keluarga Tersangka atau orang yang ditunjuk Tersangka atau ketua rukun warga/rukun tetangga tempat Tersangka tinggal dalam waktu paling lama 1 (satu) Hari terhitung sejak Penangkapan dilakukan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 95 ayat (3) (teks jdih.kemnaker.go.id)",
@@ -2365,7 +2464,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 95 ayat (3) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(3) Tembusan surat perintah Penangkapan sebagaimana dimaksud pada ayat (2) harus diberikan kepada Keluarga Tersangka atau orang yang ditunjuk Tersangka atau ketua rukun warga/rukun tetangga tempat Tersangka tinggal dalam waktu paling lama 1 (satu) Hari terhitung sejak Penangkapan dilakukan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-hakim",
@@ -2381,7 +2491,7 @@
       "Izin Presiden"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 98 (penangkapan) dan Pasal 101 (penahanan).",
+    "explanation": "Pasal 98 (penangkapan) dan Pasal 101 (penahanan). Dasar: UU 20/2025 (KUHAP) Pasal 98 dan 101: “Dalam hal Penangkapan dilakukan terhadap seorang Hakim, Penangkapan harus berdasarkan izin Ketua Mahkamah Agung.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 98 dan 101 (teks jdih.kemnaker.go.id)",
@@ -2389,7 +2499,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 98 dan 101 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Dalam hal Penangkapan dilakukan terhadap seorang Hakim, Penangkapan harus berdasarkan izin Ketua Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tahan-penyidik",
@@ -2405,7 +2526,7 @@
       "20; 40"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 102 ayat (1)-(2). Bila 40 hari perpanjangan terlampaui, penyidik wajib mengeluarkan tersangka dari tahanan (ayat (3)).",
+    "explanation": "Pasal 102 ayat (1)-(2). Bila 40 hari perpanjangan terlampaui, penyidik wajib mengeluarkan tersangka dari tahanan (ayat (3)). Dasar: UU 20/2025 (KUHAP) Pasal 102: “(2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (1) telah terlampaui, Penyidik dapat mengajukan permohonan perpanjangan Penahanan kepada Penuntut Umum untuk jangka waktu paling lama 40 (empat puluh) Hari.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 102 (teks jdih.kemnaker.go.id)",
@@ -2413,7 +2534,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 102 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (1) telah terlampaui, Penyidik dapat mengajukan permohonan perpanjangan Penahanan kepada Penuntut Umum untuk jangka waktu paling lama 40 (empat puluh) Hari."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tahan-pu",
@@ -2429,7 +2561,7 @@
       "Ketua pengadilan tinggi"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 103 ayat (1)-(2).",
+    "explanation": "Pasal 103 ayat (1)-(2). Dasar: UU 20/2025 (KUHAP) Pasal 103: “(2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (1) telah terlampaui, Penuntut Umum dapat mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 30 (tiga puluh) Hari.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 103 (teks jdih.kemnaker.go.id)",
@@ -2437,7 +2569,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 103 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (1) telah terlampaui, Penuntut Umum dapat mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 30 (tiga puluh) Hari."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tahan-pn",
@@ -2453,7 +2596,7 @@
       "20; 40"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 104 ayat (1)-(2). Penahanan di tingkat banding (Pasal 105) dan kasasi (Pasal 106) juga dimulai dari paling lama 30 hari.",
+    "explanation": "Pasal 104 ayat (1)-(2). Penahanan di tingkat banding (Pasal 105) dan kasasi (Pasal 106) juga dimulai dari paling lama 30 hari. Dasar: UU 20/2025 (KUHAP) Pasal 104: “(2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (1) telah terlampaui, Hakim pengadilan negeri mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 60 (enam puluh) Hari.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 104 (teks jdih.kemnaker.go.id)",
@@ -2461,7 +2604,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 104 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Apabila jangka waktu Penahanan sebagaimana dimaksud pada ayat (1) telah terlampaui, Hakim pengadilan negeri mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 60 (enam puluh) Hari."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-jenis-tahan",
@@ -2477,7 +2631,7 @@
       "Rutan negara, penahanan rumah, penahanan kota"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 108 ayat (1).",
+    "explanation": "Pasal 108 ayat (1). Dasar: UU 20/2025 (KUHAP) Pasal 108 ayat (1): “penahanan rumah; dan c. penahanan kota.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 108 ayat (1) (teks jdih.kemnaker.go.id)",
@@ -2485,7 +2639,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 108 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "penahanan rumah; dan c. penahanan kota."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-penangguhan",
@@ -2501,7 +2666,7 @@
       "Hanya advokat yang mendampingi tersangka sejak awal penyidikan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 110 ayat (3): termasuk orang lain yang tidak mempunyai hubungan apa pun dengan tersangka/terdakwa, sepanjang bersedia dan bertanggung jawab memikul risiko bila tahanan melarikan diri.",
+    "explanation": "Pasal 110 ayat (3): termasuk orang lain yang tidak mempunyai hubungan apa pun dengan tersangka/terdakwa, sepanjang bersedia dan bertanggung jawab memikul risiko bila tahanan melarikan diri. Dasar: UU 20/2025 (KUHAP) Pasal 110 ayat (3): “(3) Jaminan orang sebagaimana dimalsud pada ayat (2) dapat diberikan oleh Keluarga Tersangka atau Terdakwa, Advokat, atau orang lain yang tidak mempunyai hubungan apapun dengan Tersangka atau Terdakwa sepanjang bersedia dan bertanggung jawab memikul segala …”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 110 ayat (3) (teks jdih.kemnaker.go.id)",
@@ -2509,7 +2674,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 110 ayat (3) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(3) Jaminan orang sebagaimana dimalsud pada ayat (2) dapat diberikan oleh Keluarga Tersangka atau Terdakwa, Advokat, atau orang lain yang tidak mempunyai hubungan apapun dengan Tersangka atau Terdakwa sepanjang bersedia dan bertanggung jawab memikul segala risiko dan akibat yang timbul jika tahanan melarikan diri."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-pembantaran",
@@ -2525,7 +2701,7 @@
       "Dihitung penuh sebagai masa penahanan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 111 ayat (2). Selama pembantaran, tersangka/terdakwa diawasi penyidik, penuntut umum, atau hakim sesuai tahapnya (ayat (3)).",
+    "explanation": "Pasal 111 ayat (2). Selama pembantaran, tersangka/terdakwa diawasi penyidik, penuntut umum, atau hakim sesuai tahapnya (ayat (3)). Dasar: UU 20/2025 (KUHAP) Pasal 111 ayat (2): “(2) Masa pembantaran sebagaimana dimaksud pada ayat (1) tidak dihitung sebagai masa Penahanan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 111 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -2533,7 +2709,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 111 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Masa pembantaran sebagaimana dimaksud pada ayat (1) tidak dihitung sebagai masa Penahanan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-geledah-izin",
@@ -2549,7 +2736,7 @@
       "1x24 jam sebelum penggeledahan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 113 ayat (1), (4), dan (6). Ketua PN mengeluarkan penetapan paling lama 2x24 jam setelah persetujuan diminta (ayat (7)).",
+    "explanation": "Pasal 113 ayat (1), (4), dan (6). Ketua PN mengeluarkan penetapan paling lama 2x24 jam setelah persetujuan diminta (ayat (7)). Dasar: UU 20/2025 (KUHAP) Pasal 113 ayat (6): “PRES!DEN IIEPUBUK INDONESIA (6) Dalam keadaan sebagaimana dimaksud pada ayat (4), Penyidik paling lama 2x24 (dua kali dua puluh empat) jam meminta persetqjuan kepada ketua pengadilan negeri setelah dilakukan Penggeledahan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 113 (teks jdih.kemnaker.go.id)",
@@ -2557,7 +2744,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 113 ayat (6) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "PRES!DEN IIEPUBUK INDONESIA (6) Dalam keadaan sebagaimana dimaksud pada ayat (4), Penyidik paling lama 2x24 (dua kali dua puluh empat) jam meminta persetqjuan kepada ketua pengadilan negeri setelah dilakukan Penggeledahan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-geledah-larang",
@@ -2573,7 +2771,7 @@
       "Rapat direksi perusahaan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 115: juga ruang yang sedang berlangsung sidang MPR, DPR, DPD, DPRD, serta ibadah dan/atau upacara keagamaan.",
+    "explanation": "Pasal 115: juga ruang yang sedang berlangsung sidang MPR, DPR, DPD, DPRD, serta ibadah dan/atau upacara keagamaan. Dasar: UU 20/2025 (KUHAP) Pasal 115: “ruang yang di dalamnya sedang berlangsung sidang pengadilan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 115 (teks jdih.kemnaker.go.id)",
@@ -2581,7 +2779,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 115 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "ruang yang di dalamnya sedang berlangsung sidang pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-sita-mendesak",
@@ -2597,7 +2806,7 @@
       "Benda bergerak; 5 hari kerja"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 120 ayat (1). Ketua PN wajib mengeluarkan penetapan persetujuan atau penolakan dalam 2 hari kerja (ayat (3)).",
+    "explanation": "Pasal 120 ayat (1). Ketua PN wajib mengeluarkan penetapan persetujuan atau penolakan dalam 2 hari kerja (ayat (3)). Dasar: UU 20/2025 (KUHAP) Pasal 120 ayat (1): “(1) Dalam keadaan mendesak, Penyidik dapat melakukan Penyitaan lanpa izin ketua pengadilan negeri hanya atas benda bergerak dan untuk itu dalam jangka waktu paling lama 5 (lima) hari kerja wajib meminta persetujuan kepada ketua pengadilan negeri.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 120 ayat (1) (teks jdih.kemnaker.go.id)",
@@ -2605,7 +2814,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 120 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Dalam keadaan mendesak, Penyidik dapat melakukan Penyitaan lanpa izin ketua pengadilan negeri hanya atas benda bergerak dan untuk itu dalam jangka waktu paling lama 5 (lima) hari kerja wajib meminta persetujuan kepada ketua pengadilan negeri."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-kembali-sita",
@@ -2621,7 +2841,7 @@
       "14 hari kerja setelah permohonan pemilik"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 134 UU 20/2025.",
+    "explanation": "Pasal 134 UU 20/2025. Dasar: UU 20/2025 (KUHAP) Pasal 134: “Pengembalian benda sitaan sebagaimana dimaksud dalam Pasal 133 dilakukan paling lama 7 (tujuh) Hari terhitung sejak benda sitaan tidak lagi diperlukan untuk kepentingan Penyidikan, penghentian Penyidikan, Penuntutan, penghentian Penuntutan, perkara tersebut dikesampingkan untuk kepentingan umum, atau perkara ditutup …”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 134 (teks jdih.kemnaker.go.id)",
@@ -2629,7 +2849,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 134 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Pengembalian benda sitaan sebagaimana dimaksud dalam Pasal 133 dilakukan paling lama 7 (tujuh) Hari terhitung sejak benda sitaan tidak lagi diperlukan untuk kepentingan Penyidikan, penghentian Penyidikan, Penuntutan, penghentian Penuntutan, perkara tersebut dikesampingkan untuk kepentingan umum, atau perkara ditutup demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-blokir",
@@ -2645,7 +2876,7 @@
       "Sampai perkara diputus berkekuatan hukum tetap"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 140 ayat (6). Pemblokiran butuh izin ketua PN (ayat (2)), kecuali keadaan mendesak (ayat (7)).",
+    "explanation": "Pasal 140 ayat (6). Pemblokiran butuh izin ketua PN (ayat (2)), kecuali keadaan mendesak (ayat (7)). Dasar: UU 20/2025 (KUHAP) Pasal 140 ayat (6): “(6) Pemblokiran hanya dapat dilakukan untuk jangka waktu 1 (satu) tahun dan dapat diperpanjang 2 (dua) kali untuk jangka waktu 6 (enam) Bulan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 140 ayat (6) (teks jdih.kemnaker.go.id)",
@@ -2653,7 +2884,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 140 ayat (6) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(6) Pemblokiran hanya dapat dilakukan untuk jangka waktu 1 (satu) tahun dan dapat diperpanjang 2 (dua) kali untuk jangka waktu 6 (enam) Bulan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-cegah",
@@ -2669,7 +2911,7 @@
       "Sampai putusan berkekuatan hukum tetap"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 141 ayat (3); dilaksanakan dengan berkoordinasi dengan kementerian di bidang keimigrasian (ayat (2)).",
+    "explanation": "Pasal 141 ayat (3); dilaksanakan dengan berkoordinasi dengan kementerian di bidang keimigrasian (ayat (2)). Dasar: UU 20/2025 (KUHAP) Pasal 141 ayat (3): “(3) Pencegahan keluar wilayah Indonesia sebagaimana dimaksud pada ayat (1) untuk jangka waktu paling lama 6 (enam) Bulan dan dapat diperpanjang 1 (satu) kali untuk jangka waktu paling lama 6 (enam) Bulan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 141 ayat (3) (teks jdih.kemnaker.go.id)",
@@ -2677,7 +2919,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 141 ayat (3) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(3) Pencegahan keluar wilayah Indonesia sebagaimana dimaksud pada ayat (1) untuk jangka waktu paling lama 6 (enam) Bulan dan dapat diperpanjang 1 (satu) kali untuk jangka waktu paling lama 6 (enam) Bulan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-hakim-tunggal",
@@ -2693,7 +2946,7 @@
       "Ketua pengadilan tinggi dalam daerah hukum PN itu"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 159 ayat (2).",
+    "explanation": "Pasal 159 ayat (2). Dasar: UU 20/2025 (KUHAP) Pasal 159 ayat (2): “(2) Praperadilan dipimpin oleh Hakim tunggal yang ditunjuk oleh ketua pengadilan negeri dan dibantu oleh seorang panitera.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 159 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -2701,7 +2954,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 159 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Praperadilan dipimpin oleh Hakim tunggal yang ditunjuk oleh ketua pengadilan negeri dan dibantu oleh seorang panitera."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-pemohon-stop",
@@ -2717,7 +2981,7 @@
       "Siapa saja tanpa harus berkepentingan"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 161. Upaya paksa digugat tersangka, keluarganya, atau advokatnya (Pasal 160 ayat (1)); penyitaan benda tak terkait tindak pidana oleh pihak ketiga (Pasal 160 ayat (2)).",
+    "explanation": "Pasal 161. Upaya paksa digugat tersangka, keluarganya, atau advokatnya (Pasal 160 ayat (1)); penyitaan benda tak terkait tindak pidana oleh pihak ketiga (Pasal 160 ayat (2)). Dasar: UU 20/2025 (KUHAP) Pasal 161: “Permohonan untuk memeriksa sah atau tidaknya penghentian Penyidikan atau penghentian Penuntutan sebagaimana dimaksud dalam Pasal 158 huruf b dapat diajukan oleh Korban, pelapor, atau kuasa hukumnya kepada ketua pengadilan negeri dengan menyebutkan alasannya.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 161 (teks jdih.kemnaker.go.id)",
@@ -2725,7 +2989,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 161 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Permohonan untuk memeriksa sah atau tidaknya penghentian Penyidikan atau penghentian Penuntutan sebagaimana dimaksud dalam Pasal 158 huruf b dapat diajukan oleh Korban, pelapor, atau kuasa hukumnya kepada ketua pengadilan negeri dengan menyebutkan alasannya."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-dpo",
@@ -2741,7 +3016,7 @@
       "Berkewarganegaraan asing (WNA)"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 160 ayat (4). Permohonan oleh tersangka/keluarga/advokat soal upaya paksa juga hanya dapat diajukan 1 kali untuk hal yang sama (ayat (3)).",
+    "explanation": "Pasal 160 ayat (4). Permohonan oleh tersangka/keluarga/advokat soal upaya paksa juga hanya dapat diajukan 1 kali untuk hal yang sama (ayat (3)). Dasar: UU 20/2025 (KUHAP) Pasal 160 ayat (4): “(4) Permohonan Praperadilan sebagaimana dimaksud dalam Pasal 158 huruf a dan huruf c tidak dapat diajukan jika Tersangka melarikan diri atau dalam status daftar pencarian orang.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 160 ayat (4) (teks jdih.kemnaker.go.id)",
@@ -2749,7 +3024,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 160 ayat (4) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(4) Permohonan Praperadilan sebagaimana dimaksud dalam Pasal 158 huruf a dan huruf c tidak dapat diajukan jika Tersangka melarikan diri atau dalam status daftar pencarian orang."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-tujuh-hari",
@@ -2765,7 +3051,7 @@
       "1; 3"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 163 ayat (1).",
+    "explanation": "Pasal 163 ayat (1). Dasar: UU 20/2025 (KUHAP) Pasal 163 ayat (1) huruf a dan c: “dalam jangka waktu 3 (tiga) Hari terhitung sejak permintaan diterima, Hakim yang ditunjuk menetapkan hari sidang;” Huruf c: “pemeriksaan sebagaimana dimaksud dalam huruf b dilakukan secara cepat dan dalam jangka waktu paling lama 7 (tqiuh) Hari terhitung sejak permohonan dibacakan, Hakim harus sudah menjatuhkan putusannya;”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 163 ayat (1) (teks jdih.kemnaker.go.id)",
@@ -2773,7 +3059,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 163 ayat (1) huruf a dan c (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "dalam jangka waktu 3 (tiga) Hari terhitung sejak permintaan diterima, Hakim yang ditunjuk menetapkan hari sidang;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-termohon-absen",
@@ -2789,7 +3086,7 @@
       "Sidang ditunda sampai termohon benar-benar hadir di ruang sidang"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 163 ayat (1).",
+    "explanation": "Pasal 163 ayat (1). Dasar: UU 20/2025 (KUHAP) Pasal 163 ayat (1) huruf d: “dalam keadaan termohon tidak hadir sebanyak 2 (dua) kali persidangan, pemeriksaan Praperadilan tetap dilanjutkan dan termohon dianggap melepaskan haknya;”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 163 ayat (1) huruf d (teks jdih.kemnaker.go.id)",
@@ -2797,7 +3094,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 163 ayat (1) huruf d (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "dalam keadaan termohon tidak hadir sebanyak 2 (dua) kali persidangan, pemeriksaan Praperadilan tetap dilanjutkan dan termohon dianggap melepaskan haknya;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-bukti-tidak-sah",
@@ -2837,7 +3145,7 @@
       "Ganti rugi atas penyitaan benda milik pihak ketiga"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 164: putusan praperadilan atas Pasal 160-162 tidak dapat dibanding, kecuali yang menetapkan tidak sahnya penghentian penyidikan atau penuntutan.",
+    "explanation": "Pasal 164: putusan praperadilan atas Pasal 160-162 tidak dapat dibanding, kecuali yang menetapkan tidak sahnya penghentian penyidikan atau penuntutan. Dasar: UU 20/2025 (KUHAP) Pasal 164: “(2) Ketentuan sebagaimana dimaksud pada ayat (1) dikecualikan terhadap putusan Praperadilan yang menetapkan tidak sahnya penghentian Penyidikan atau Penuntutan sehingga dapat dimintakan putusan akhir ke pengadilan tinggi dalam daerah hukum yang bersangkutan.”",
     "source": {
       "title": "KUHAP (UU No. 20 Tahun 2025), teks pasal via DataHukum",
       "reference": "UU 20/2025 (KUHAP) Pasal 164 (teks jdih.kemnaker.go.id)",
@@ -2845,7 +3153,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 164 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Ketentuan sebagaimana dimaksud pada ayat (1) dikecualikan terhadap putusan Praperadilan yang menetapkan tidak sahnya penghentian Penyidikan atau Penuntutan sehingga dapat dimintakan putusan akhir ke pengadilan tinggi dalam daerah hukum yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-up-humor-1x24",
@@ -2971,7 +3290,7 @@
       "Berdasarkan kebiasaan setempat bila undang-undang diam"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai Pasal 2 ayat (1) KUHAP (UU 20/2025).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 2 ayat (1): “(1) Acara pidana dilaksanakan hanya berdasarkan tata cara yang diatur dalam Undang-Undang.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 2 ayat (1) (teks jdih.kemnaker.go.id)",
@@ -2979,7 +3298,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 2 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Acara pidana dilaksanakan hanya berdasarkan tata cara yang diatur dalam Undang-Undang."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-diferensiasi",
@@ -2995,7 +3325,7 @@
       "Diferensiasi fungsional"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai Pasal 2 ayat (2) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 2 ayat (2): penyidikan pada Polri, penuntutan pada Jaksa, pemeriksaan pengadilan pada Hakim, Advokat memberi jasa dan bantuan hukum, Pembimbing Kemasyarakatan membina narapidana dan terpidana. Dasar: UU 20/2025 (KUHAP) Pasal 2 ayat (2): “(2) Acara pidana dilaksanakan dengan sistem peradilan pidana terpadu atas dasar prinsip diferensiasi fungsional”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 2 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -3003,7 +3333,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 2 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Acara pidana dilaksanakan dengan sistem peradilan pidana terpadu atas dasar prinsip diferensiasi fungsional"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-ruang-lingkup",
@@ -3019,7 +3360,7 @@
       "Hanya tahap pemeriksaan di sidang pengadilan negeri"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 3 ayat (1) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 3 ayat (2): berlaku untuk seluruh tindak pidana, kecuali diatur lain dalam Undang-Undang. Dasar: UU 20/2025 (KUHAP) Pasal 3 ayat (1): “(1) Ruang lingkup berlakunya Undang-Undang ini dimaksudkan untuk melaksanakan tata cara peradilan pidana dalam lingkungan peradilan umum pada semua tahap peradilan.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 3 ayat (1) (teks jdih.kemnaker.go.id)",
@@ -3027,7 +3368,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 3 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Ruang lingkup berlakunya Undang-Undang ini dimaksudkan untuk melaksanakan tata cara peradilan pidana dalam lingkungan peradilan umum pada semua tahap peradilan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-hakim-aktif",
@@ -3043,7 +3395,7 @@
       "Juri menentukan bersalah, hakim menentukan pidana"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 4 KUHAP (UU 20/2025).",
+    "explanation": "Pasal 4: perpaduan sistem Hakim aktif dengan para pihak berlawanan secara berimbang. Bandingkan DKPP yang wajib 'pasif' menurut UU Pemilu. Dasar: UU 20/2025 (KUHAP) Pasal 4: “Acara pidana yang diatur dalam Undang-Undang ini dilaksanakan dengan perpaduan antara sistem Hakim aktif dengan para pihak berlawanan secara berimbang dalam pemeriksaan di sidang pengadilan.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 4 (teks jdih.kemnaker.go.id)",
@@ -3051,7 +3403,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 4 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Acara pidana yang diatur dalam Undang-Undang ini dilaksanakan dengan perpaduan antara sistem Hakim aktif dengan para pihak berlawanan secara berimbang dalam pemeriksaan di sidang pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-penyidik-utama",
@@ -3067,7 +3430,7 @@
       "Jaksa"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 6 ayat (2) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 6 ayat (1): penyidik terdiri atas Penyidik Polri, PPNS, dan Penyidik Tertentu. Ayat (2): Penyidik Polri penyidik utama. Dasar: UU 20/2025 (KUHAP) Pasal 6 ayat (2): “(2) Penyidik Polri sebagaimana dimaksud pada ayat (1) huruf a merupakan Penyidik utama yang diberi kewenangan untuk melakukan Penyidikan terhadap semua tindak pidana.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 6 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -3075,7 +3438,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 6 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Penyidik Polri sebagaimana dimaksud pada ayat (1) huruf a merupakan Penyidik utama yang diberi kewenangan untuk melakukan Penyidikan terhadap semua tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-pembantu",
@@ -3091,7 +3465,7 @@
       "Menerima laporan atau pengaduan"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai Pasal 10 KUHAP (UU 20/2025).",
+    "explanation": "Pasal 10 KUHAP baru. Dasar: UU 20/2025 (KUHAP) Pasal 10: “Penyidik Pembantu mempunyai wewenang seperti Penyidik sebagaimana dimaksud dalam Pasal 7 ayat (1), kecuali mengenai Penahanan yang wajib diberikan dengan pelimpahan wewenang dari Penyidik.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 10 (teks jdih.kemnaker.go.id)",
@@ -3099,7 +3473,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 10 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Penyidik Pembantu mempunyai wewenang seperti Penyidik sebagaimana dimaksud dalam Pasal 7 ayat (1), kecuali mengenai Penahanan yang wajib diberikan dengan pelimpahan wewenang dari Penyidik."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-hak-bantuan",
@@ -3115,7 +3500,7 @@
       "Memilih sendiri penyidik yang akan memeriksanya nanti"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 31 KUHAP (UU 20/2025).",
+    "explanation": "Pasal 31 KUHAP baru. Dasar: UU 20/2025 (KUHAP) Pasal 31: “Sebelum dimulainya pemeriksaan sebagaimana Pasal 3O, Penyidik wajib memberitahukan kepada Tersangka mengenai haknya untuk mendapatkan Bantuan Hukum atau pendampingan oleh Advokat atau Pemberi Bantuan Hukum.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 31 (teks jdih.kemnaker.go.id)",
@@ -3123,7 +3508,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 31 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Sebelum dimulainya pemeriksaan sebagaimana Pasal 3O, Penyidik wajib memberitahukan kepada Tersangka mengenai haknya untuk mendapatkan Bantuan Hukum atau pendampingan oleh Advokat atau Pemberi Bantuan Hukum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-keberatan",
@@ -3139,7 +3535,7 @@
       "Mengganti penyidik dengan izin ketua pengadilan"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 32 ayat (2)-(3) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 32 ayat (2)-(3): keberatan atas intimidasi atau pertanyaan menjerat dicatat dalam berita acara. Dasar: UU 20/2025 (KUHAP) Pasal 32 ayat (2)-(3): “(2) Dalam hal Penyidik melakukan intimidasi dan/ atau mengajukan pertanyaan yang bersifat menjerat terhadap Tersangka, Advokat atau Pemberi Bantuan Hukum dapat menyatakan keberatan.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 32 ayat (2)-(3) (teks jdih.kemnaker.go.id)",
@@ -3163,7 +3559,7 @@
       "Memberi atau menolak memberi keterangan"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai Pasal 142 huruf e KUHAP (UU 20/2025).",
+    "explanation": "Pasal 142 juga memuat hak didampingi Advokat, diberi tahu sangkaan dalam bahasa yang dimengerti, juru bahasa, ganti rugi dan rehabilitasi, serta bebas dari penyiksaan. Dasar: UU 20/2025 (KUHAP) Pasal 142 huruf e: “memberikan atau menolak untuk memberikan keterangan berkaitan dengan sangkaan atau dakwaan yang dikenakan kepadanya;”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf e (teks jdih.kemnaker.go.id)",
@@ -3171,7 +3567,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 142 huruf e (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "memberikan atau menolak untuk memberikan keterangan berkaitan dengan sangkaan atau dakwaan yang dikenakan kepadanya;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-hak-rj",
@@ -3187,7 +3594,7 @@
       "Dibebaskan bila korban tidak hadir"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 142 huruf n KUHAP (UU 20/2025).",
+    "explanation": "Pasal 142. Korban juga berhak melakukan mekanisme Keadilan Restoratif (Pasal 144). Dasar: UU 20/2025 (KUHAP) Pasal 142 huruf n: “mengajukan permohonan mekanisme Keadilan Restoratif;”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf n (teks jdih.kemnaker.go.id)",
@@ -3195,7 +3602,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 142 huruf n (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "mengajukan permohonan mekanisme Keadilan Restoratif;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-wna",
@@ -3211,7 +3629,7 @@
       "Diperiksa hanya oleh penyidik dari negaranya"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai Pasal 142 huruf h KUHAP (UU 20/2025).",
+    "explanation": "Pasal 142. Ia juga dapat menunjuk perwakilan suatu negara untuk dihubungi. Dasar: UU 20/2025 (KUHAP) Pasal 142 huruf h: “menghubungi, berkomunikasi, dan menerima kunjungan perwakilan negaranya bagi Tersangka atau Terdakwa yang berkewarganegaraan asing;”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf h (teks jdih.kemnaker.go.id)",
@@ -3219,7 +3637,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 142 huruf h (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "menghubungi, berkomunikasi, dan menerima kunjungan perwakilan negaranya bagi Tersangka atau Terdakwa yang berkewarganegaraan asing;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-saksi-imun",
@@ -3235,7 +3664,7 @@
       "Saksi adalah keluarga terdakwa"
     ],
     "answerIndex": 2,
-    "explanation": "Sesuai Pasal 143 huruf a KUHAP (UU 20/2025).",
+    "explanation": "Pasal 143 KUHAP baru. Rumusan serupa berlaku bagi Korban (Pasal 144). Dasar: UU 20/2025 (KUHAP) Pasal 143 huruf a: “tidak dapat dituntut secara hukum, baik pidana maupun perdata atas kesaksian dan/ atau Laporan yang akan, sedang, atau telah diberikannya, kecuali kesaksian atau Laporan tersebut diberikan tidak dengan iktikad baik;”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 143 huruf a (teks jdih.kemnaker.go.id)",
@@ -3243,7 +3672,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 143 huruf a (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "tidak dapat dituntut secara hukum, baik pidana maupun perdata atas kesaksian dan/ atau Laporan yang akan, sedang, atau telah diberikannya, kecuali kesaksian atau Laporan tersebut diberikan tidak dengan iktikad baik;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-saksi-tolak",
@@ -3259,7 +3699,7 @@
       "Bertentangan dengan keterangan saksi lain"
     ],
     "answerIndex": 0,
-    "explanation": "Sesuai Pasal 143 huruf g KUHAP (UU 20/2025).",
+    "explanation": "Pasal 143. Saksi juga berhak bebas dari pertanyaan menjerat dan dapat dirahasiakan identitasnya. Dasar: UU 20/2025 (KUHAP) Pasal 143 huruf g: “menolak memberikan keterangan yang dapat memberatkan dirinya sendiri walaupun Saksi telah mengambil sumpah atau janji;”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 143 huruf g (teks jdih.kemnaker.go.id)",
@@ -3331,7 +3771,7 @@
       "Diperiksa dalam sidang tertutup"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 146 ayat (3) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 146: ditetapkan Hakim dalam sidang terbuka untuk umum, dan bukan putusan pemidanaan. Dasar: UU 20/2025 (KUHAP) Pasal 146 ayat (3): “(3) Penetapan tindakan sebagaimana dimaksud pada ayat (2) bukan merupakan putusan pemidanaan.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 146 ayat (3) (teks jdih.kemnaker.go.id)",
@@ -3339,7 +3779,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 146 ayat (3) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(3) Penetapan tindakan sebagaimana dimaksud pada ayat (2) bukan merupakan putusan pemidanaan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-terbuka",
@@ -3355,7 +3806,7 @@
       "Kesusilaan atau terdakwanya anak"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai Pasal 202 ayat (2) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 202 ayat (2) KUHAP baru. Dasar: UU 20/2025 (KUHAP) Pasal 202 ayat (2): “(2) Untuk keperluan pemeriksaan, Hakim ketua sidang membuka sidang dan menyatakan terbuka untuk umum, kecuali dalam perkara mengenai kesusilaan atau terdakwanya anak.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 202 ayat (2) (teks jdih.kemnaker.go.id)",
@@ -3363,7 +3814,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 202 ayat (2) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Untuk keperluan pemeriksaan, Hakim ketua sidang membuka sidang dan menyatakan terbuka untuk umum, kecuali dalam perkara mengenai kesusilaan atau terdakwanya anak."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-bahasa",
@@ -3379,7 +3841,7 @@
       "Dalam bahasa daerah tempat pengadilan"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 202 ayat (4) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 202 ayat (4). Bila tidak mengerti, ada hak atas penerjemah atau juru bahasa (Pasal 142-143). Dasar: UU 20/2025 (KUHAP) Pasal 202 ayat (4): “(4) Hakim ketua sidang memimpin pemeriksaan di sidang pengadilan yang dilakukan secara lisan dalam bahasa Indonesia yang dimengerti oleh Terdakwa dan Saksi.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 202 ayat (4) (teks jdih.kemnaker.go.id)",
@@ -3387,7 +3849,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 202 ayat (4) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(4) Hakim ketua sidang memimpin pemeriksaan di sidang pengadilan yang dilakukan secara lisan dalam bahasa Indonesia yang dimengerti oleh Terdakwa dan Saksi."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-umur-17",
@@ -3403,7 +3876,7 @@
       "17 tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Sesuai Pasal 202 ayat (6) KUHAP (UU 20/2025).",
+    "explanation": "Pasal 202 ayat (6) KUHAP baru. Dasar: UU 20/2025 (KUHAP) Pasal 202 ayat (6): “(6) Hakim ketua sidang dapat menentukan bahwa anak yang belum mencapai umur 17 (tujuh belas) tahun tidak dibolehkan menghadiri sidang.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 202 ayat (6) (teks jdih.kemnaker.go.id)",
@@ -3411,7 +3884,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 202 ayat (6) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(6) Hakim ketua sidang dapat menentukan bahwa anak yang belum mencapai umur 17 (tujuh belas) tahun tidak dibolehkan menghadiri sidang."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-putusan-terbuka",
@@ -3427,7 +3911,7 @@
       "Ditandatangani ketua pengadilan tinggi"
     ],
     "answerIndex": 1,
-    "explanation": "Sesuai Pasal 248 KUHAP (UU 20/2025).",
+    "explanation": "Pasal 248 KUHAP baru. Berlaku juga untuk perkara yang pemeriksaannya tertutup. Dasar: UU 20/2025 (KUHAP) Pasal 248: “Semua Putusan Pengadilan hanya sah dan mempunyai kekuatan hukum jika diucapkan dalam sidang terbuka untuk umum.”",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang Hukum Acara Pidana",
       "reference": "UU 20/2025 (KUHAP) Pasal 248 (teks jdih.kemnaker.go.id)",
@@ -3435,7 +3919,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 248 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Semua Putusan Pengadilan hanya sah dan mempunyai kekuatan hukum jika diucapkan dalam sidang terbuka untuk umum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-as-humor-diam",

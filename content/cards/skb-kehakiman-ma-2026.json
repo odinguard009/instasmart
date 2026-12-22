@@ -1670,7 +1670,7 @@
       "HIR sebagai hukum acara pidana, mulai berlaku 17 Desember 2025"
     ],
     "answerIndex": 0,
-    "explanation": "UU 20/2025 ditetapkan dan diundangkan 17 Desember 2025, berlaku 2 Januari 2026, dan mencabut UU 8/1981 (sumber: Database Peraturan BPK, lihat content/sources/kuhap-2025.md).",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 362: “Pada saat Undang-Undang ini mulai berlaku Undang- Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 3209) dicabut dan dinyatakan tidak berlaku.” Berlaku 2 Januari 2026 (metadata BPK).",
     "simpleExplanation": "KUHAP lama (tahun 1981) sudah pensiun. Pengganti barunya mulai bekerja 2 Januari 2026, hari yang sama dengan KUHP baru.",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
@@ -1679,7 +1679,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 362 (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Pada saat Undang-Undang ini mulai berlaku Undang- Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 3209) dicabut dan dinyatakan tidak berlaku."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhap-tersangka",
@@ -1804,7 +1815,7 @@
       "hanya pelaku anak"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1 angka 17 dan Pasal 328 UU 20/2025 (menurut Hukumonline di content/sources/kuhap-2025-praperadilan-rj-dpa.md; teks UU belum dicocokkan).",
+    "explanation": "Pasal 1 angka 17 dan Pasal 328 UU 20/2025 (menurut Hukumonline di content/sources/kuhap-2025-praperadilan-rj-dpa.md; teks UU belum dicocokkan). Dasar: UU 20/2025 (KUHAP) Pasal 1 angka 17 dan 328 ayat (2): “(2) Perjanjian Penundaan Penuntutan hanya dapat diterapkan pada tindak pidana oleh Korporasi.”",
     "simpleExplanation": "DPA itu \"tunda dituntut asal perusahaan memperbaiki diri\". Hanya untuk perusahaan. Orang per orang tidak bisa pakai DPA.",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
@@ -2549,7 +2560,7 @@
       "saksi mahkota, saksi korban, dan saksi pelapor"
     ],
     "answerIndex": 2,
-    "explanation": "Menurut ulasan Dandapala (content/sources/kuhap-2025.md bagian B): KUHAP lama (Pasal 184 ayat (1)) mengenal lima alat bukti; KUHAP baru (Pasal 235 ayat (1)) menjadi delapan, dengan tambahan barang bukti, bukti elektronik, pengamatan hakim, dan segala sesuatu yang dapat digunakan untuk pembuktian. Daftar lengkap perlu dicek di teks UU 20/2025.",
+    "explanation": "Dasar: UU 20/2025 (KUHAP) Pasal 235 ayat (1): “f. bukti elektronik; g. pengamatan Hakim;”",
     "simpleExplanation": "Dulu alat buktinya cuma 5 macam. Sekarang bertambah, di antaranya barang bukti, bukti elektronik (misalnya rekaman dan pesan digital), dan pengamatan hakim (yang hakim lihat sendiri di sidang).",
     "source": {
       "title": "UU No. 20 Tahun 2025 tentang KUHAP",
@@ -2557,7 +2568,18 @@
     },
     "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-22",
+      "standard": "UU 20/2025 (KUHAP) Pasal 235 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "f. bukti elektronik; g. pengamatan Hakim;"
+        }
+      ]
+    }
   },
   {
     "id": "skb-etik-hakim-kepph",

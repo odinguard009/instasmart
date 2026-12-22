@@ -1,0 +1,140 @@
+# UU No. 11 Tahun 2012 (SPPA) (kutipan pasal)
+
+> Diambil 22 Desember 2026 dari https://jdih.kemenkeu.go.id/api/download/fulltext/2012/11TAHUN2012UU.htm. Diekstrak otomatis dari PDF/HTML; kepala halaman dibuang dan salah baca nomor ayat seperti "(21" dirapikan menjadi "(2)". Salah baca lain mungkin masih ada. Status perubahan tidak diperiksa.
+
+## UU 11/2012 Pasal 1 angka 1
+
+> Sistem Peradilan Pidana Anak adalah keseluruhan proses penyelesaian perkara Anak yang berhadapan dengan hukum, mulai tahap penyelidikan sampai dengan tahap pembimbingan setelah menjalani pidana.
+
+## UU 11/2012 Pasal 1 angka 2
+
+> Anak yang Berhadapan dengan Hukum adalah anak yang berkonflik dengan hukum, anak yang menjadi korban tindak pidana, dan anak yang menjadi saksi tindak pidana.
+
+## UU 11/2012 Pasal 1 angka 3
+
+> Anak yang Berkonflik dengan Hukum yang selanjutnya disebut Anak adalah anak yang telah berumur 12 (dua belas) tahun, tetapi belum berumur 18 (delapan belas) tahun yang diduga melakukan tindak pidana.
+
+## UU 11/2012 Pasal 1 angka 4
+
+> Anak yang Menjadi Korban Tindak Pidana yang selanjutnya disebut Anak Korban adalah anak yang belum berumur 18 (delapan belas) tahun yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang disebabkan oleh tindak pidana.
+
+## UU 11/2012 Pasal 1 angka 5
+
+> Anak y ang Menjadi Saksi Tindak Pidana yang selanjutnya disebut Anak Saksi adalah anak yang belum berumur 18 (delapan belas) tahun yang dapat memberikan keterangan guna kepentingan penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan tentang suatu perkara pidana yang didengar, dilihat, dan/atau dialaminya sendiri.
+
+## UU 11/2012 Pasal 1 angka 7
+
+> Diversi adalah pengalihan penyelesaian perkara Anak dari proses peradilan pidana ke proses di luar peradilan pidana.
+
+## UU 11/2012 Pasal 11
+
+> perdamaian dengan atau tanpa ganti kerugian;
+
+## UU 11/2012 Pasal 12 ayat (1) dan 29 ayat (3)
+
+> (3) Dalam hal proses Diversi berhasil mencapai kesepakatan, Penyidik me nyampaikan berita acara Diversi beserta Kesepakatan Diversi kepada ketua pengadilan negeri untuk dibuat penetapan.
+
+## UU 11/2012 Pasal 12 ayat (2) dan (3)
+
+> (2) Hasil k esepakatan Diversi sebagaimana dimaksud pada ayat (1) disampaikan oleh atasan langsung pejabat yang bertanggung jawab di setiap tingkat pemeriksaan ke pengadilan negeri sesuai dengan daerah hukumnya dalam waktu p aling lama 3 (tiga) hari sejak kesepakatan dicapai untuk memperoleh penetapan.
+
+## UU 11/2012 Pasal 18
+
+> Pasal 18 Dalam menangani perkara Anak, Anak Korban, dan/atau Anak Saksi , Pembimbing Kemasyarakatan, Pekerja Sosial Profesional dan Tenaga Kesejahteraan Sosial, Penyidik, Penuntut Umum, Hakim, dan Advokat atau pemberi bantuan hukum lainnya wajib memperhatikan kepentingan terbaik bagi Anak dan mengusahakan suasana kekeluargaan tetap terpelihara.
+
+> kepentingan terbaik bagi Anak;
+
+## UU 11/2012 Pasal 19 ayat (1)
+
+> Pasal 19 (1) Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik.
+
+## UU 11/2012 Pasal 19 ayat (2)
+
+> (2) Identitas sebagaimana dimaksud pada ayat (1) meliputi nama Anak, nama Anak Korban, nama Anak Saksi, nama orang tua, alamat, wajah, dan hal lain yang dapat mengungkapkan jati diri Anak, Anak Korban, dan/atau Anak Saksi.
+
+## UU 11/2012 Pasal 21 ayat (1)
+
+> menyerahkannya kembali kepada orang tua/Wali;
+
+## UU 11/2012 Pasal 23 ayat (1)
+
+> Pasal 23 (1) Dalam setiap tingkat pemeriksaan, Anak wajib diberikan bantuan hukum dan didampingi oleh Pembimbing Kemasyarakatan atau pendamping lain sesuai dengan ketentuan peraturan perunda ng- undangan.
+
+## UU 11/2012 Pasal 26 ayat (1)
+
+> - 15 - Bagian Kedua Penyidikan Pasal 26 (1) Penyidikan terhadap perkara Anak dilakukan oleh Penyidik yang ditetapkan berdasarkan Keputusan Kepala Kepolisian Negara Republik Ind onesia atau pejabat lain yang ditunjuk oleh Kepala Kepolisian Negara Republik Indonesia.
+
+## UU 11/2012 Pasal 26 ayat (1) dan (3)
+
+> telah mengikuti pelatihan teknis tentang peradilan Anak.
+
+## UU 11/2012 Pasal 26 ayat (3)
+
+> mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak;
+
+## UU 11/2012 Pasal 3 huruf b
+
+> dipisahkan dari orang dewasa;
+
+## UU 11/2012 Pasal 3 huruf g
+
+> tidak ditangkap, ditahan, atau dipenjara , kecuali sebagai upaya terakhir dan dalam waktu yang paling singkat;
+
+## UU 11/2012 Pasal 3 huruf n-o dan 85 ayat (2)
+
+> memperoleh pendidikan; o. memperoleh pelayananan kesehatan;
+
+## UU 11/2012 Pasal 33 ayat (1)-(2)
+
+> Pasal 33 (1) Penahanan sebagaimana dimak sud dalam Pasal 32 untuk kepentingan penyidikan dilakukan paling lama 7 (tujuh) hari.
+
+## UU 11/2012 Pasal 44 ayat (2)
+
+> (2) Ketua pengadilan negeri dapat menetapkan pemeriksaan perkara Anak dengan hakim majelis dalam hal tindak pidana yang diancam dengan pidana penjara 7 (tujuh) tahun atau lebih atau sulit pembuktiannya.
+
+## UU 11/2012 Pasal 54
+
+> Pasal 54 Hakim memeriksa perkara Anak dalam sidang yang dinyatakan tertutup untuk umum , kecuali pembacaan putusan.
+
+> memperoleh keadilan di muka pengadilan Anak yang objektif, tidak memihak, dan dalam sidang yang tertutup untuk umum;
+
+## UU 11/2012 Pasal 6
+
+> mencapai perdamaian antara korban dan Anak;
+
+> menghindarkan Anak dari perampasan kemerdekaan;
+
+## UU 11/2012 Pasal 60 ayat (3)
+
+> (3) Hakim wajib mempertimbangkan laporan penelitian kemasyarakatan dari Pembimbing Kemasyarakatan sebelum menjatuhkan putusan perkara.
+
+## UU 11/2012 Pasal 7 ayat (1)
+
+> - 8 - Pasal 7 (1) Pada tingkat penyidikan, penuntutan, dan pemeriksaan perkara Anak di pengadilan negeri wajib diupayakan Diversi.
+
+## UU 11/2012 Pasal 7 ayat (2)
+
+> bukan merupakan pengulangan tindak pidana.
+
+> diancam dengan pidana penjara di bawah 7 (tujuh) tahun; dan b. bukan merupakan pengulangan tindak pidana.
+
+## UU 11/2012 Pasal 7 ayat (2) huruf a
+
+> diancam dengan pidana penjara di bawah 7 (tujuh) tahun;
+
+## UU 11/2012 Pasal 8 ayat (1)
+
+> Pasal 8 (1) Proses Diversi dilakukan melalui musyawarah dengan melibatkan Anak dan orang tua/ Walinya, korban dan/atau orang tua/ Walinya, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional berdasarkan pendekatan Keadilan Restoratif.
+
+## UU 11/2012 Pasal 8 ayat (3)
+
+> kepentingan korban;
+
+## UU 11/2012 Pasal 85 ayat (2)
+
+> (2) Anak sebagaimana dimaksud pada ayat (1) berhak memperoleh pembinaan, pembimbingan, pengawasan, pendampingan, pendidikan dan pelatihan, serta hak lain sesuai dengan ketentuan peraturan peru ndang- undangan.
+
+## UU 11/2012 Pasal 9 ayat (2)
+
+> - 9 - (2) Kesepakatan Diversi harus mendapatkan persetujuan korban dan /atau keluarga Anak Korban serta kesediaan Anak dan keluarganya, kecuali untuk: a.
+

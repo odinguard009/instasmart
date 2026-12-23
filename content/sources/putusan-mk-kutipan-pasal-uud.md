@@ -181,3 +181,43 @@ Pasal 22E ayat (1) UUD 1945: “Pemilihan umum dilaksanakan secara langsung, umu
 https://mkri.id/public/content/persidangan/putusan/putusan_mkri_13294_1760600866.pdf
 
 Pasal 28I ayat (3) Undang-Undang Dasar Nega ra Republik Indonesia Tahun 1945, menyatakan “Identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan za man dan peradaban.”
+
+## Pasal 28E ayat (3) (kutipan putusan)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_9709_1711005671.pdf
+
+Pasal 28E ayat (3) Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat.
+
+## Pasal 24C ayat (1) (kutipan putusan)
+https://mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2021-22%20PUU%20V%202007%20Baca%2025%20Maret%202008_ASLI2.pdf
+
+Pasal 24C Ayat (1) Perubahan Ketiga UUD 1945 menyatakan, “Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang- undang terhadap UUD, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD, memutus pembubaran partai politik dan memutus perselisihan tentang hasil pemilu”
+
+## Pasal 27 ayat (2) (kutipan putusan)
+https://mkri.id/public/content/persidangan/putusan/putusan_sidang_PutusanNomor015PUUV07ttgPEMDAtgl27112007.pdf
+
+Pasal 27 Ayat (2) UUD 1945, yang menyatakan bahwa "Tiap-tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan"
+
+## Pasal 28J ayat (2) (kutipan putusan)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_9709_1711005671.pdf
+
+Pasal 28J ayat (2) Dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai dengan pertimbangan Partisipasi.
+
+## Pasal 33 ayat (1) (kutipan putusan)
+https://mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2021-22%20PUU%20V%202007%20Baca%2025%20Maret%202008_ASLI2.pdf
+
+Pasal 33 Ayat (1), (2), (3), (4) dan (5) UUD 1945 berbunyi sebagai berikut: (1) Perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan.
+
+## Pasal 34 ayat (1) (kutipan putusan)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_8062.pdf
+
+Pasal 34 ayat (1): Fakir miskin dan anak-anak telantar dipelihara oleh Negara; Pasal 34 ayat (2): Negara mengembangkan sistim jaminan sosial bagi seluruh rakyat dan memberdayakan masyarakat yang lemah dan tidak mampu sesuai dengan martabat kemanusiaan; 18 Pasal 34 ayat (3): Negara ber tanggungjawab atas penyediaan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak.
+
+## Pasal 28G ayat (2) (kutipan putusan)
+https://mkri.id/public/content/persidangan/putusan/46_PUU-XIV_2016.pdf
+
+Pasal 28G ayat (2) UUD 1945, Setiap orang berhak untuk bebas dari penyiksaan atau perlakuan yang merendahkan derajat martabat manusia dan berhak memperoleh suaka politik dari negara lain.
+
+## Pasal 18 ayat (5) (kutipan putusan)
+https://jdih.kemenkeu.go.id/api/download/279ccb9d-bbf6-4b32-bf28-42071f105c9c/37_PUU-XVIII_2020.pdf
+
+Pasal 18 Ayat (2) dan Ayat (5) (2) Pemerintahan daerah provinsi, daerah kabupaten, dan kota mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan. (5) Pemerintahan daerah menjalankan otonomi seluasluasnya, kecuali urusan pemerintahan yang oleh undangundang ditentukan sebagai urusan Pemerintah Pusat.

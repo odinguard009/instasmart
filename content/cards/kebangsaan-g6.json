@@ -638,7 +638,7 @@
     "topicId": "kebangsaan",
     "subTopicId": "sejarah-konstitusi",
     "account": "nusantara.pintar",
-    "question": "Otonomi daerah diatur dalam UUD …",
+    "question": "Prinsip bahwa pemerintahan daerah menjalankan otonomi seluas-luasnya diatur dalam UUD …",
     "options": [
       "Pasal 18A",
       "Pasal 18B ayat (2)",
@@ -647,14 +647,24 @@
       "Pasal 18 ayat (1)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 18 ayat (5). Dasar: UUD 1945 Pasal 18 ayat (5).",
+    "explanation": "UUD 1945 Pasal 18 ayat (5): Pemerintahan daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat.",
     "source": {
-      "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 18 ayat (5)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 18 ayat (5)",
+      "quotes": [
+        {
+          "sourceFile": "putusan-mk-kutipan-pasal-uud.md",
+          "quote": "Pasal 18 Ayat (2) dan Ayat (5) (2) Pemerintahan daerah provinsi, daerah kabupaten, dan kota mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan. (5) Pemerintahan daerah menjalankan otonomi seluasluasnya, kecuali urusan pemerintahan yang oleh undangundang ditentukan sebagai urusan Pemerintah Pusat."
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g6-025",

@@ -743,23 +743,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Paten sederhana (utility model) memiliki masa perlindungan…",
+    "question": "Menurut UU 13/2016, paten sederhana diberikan untuk…",
     "options": [
       "lebih lama dari paten biasa atau sejenisnya",
       "sama persis",
-      "lebih pendek dari paten biasa",
+      "jangka waktu 10 (sepuluh) tahun",
       "seumur hidup",
       "tidak ada"
     ],
     "answerIndex": 2,
-    "explanation": "Paten sederhana (perlu dicek).",
+    "explanation": "Paten sederhana diberikan untuk jangka waktu 10 tahun sejak Tanggal Penerimaan (Pasal 23 ayat (1) UU 13/2016); paten biasa 20 tahun (Pasal 22).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "title": "UU 13/2016 Pasal 23 ayat (1)",
+      "reference": "UU 13/2016 Pasal 23 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 13/2016 Pasal 23 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-lengkap.md",
+          "quote": "(1) Paten sederhana diberikan untuk jangka waktu 10 (sepuluh) tahun terhitung sejak Tanggal Penerimaan."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-025",
@@ -955,23 +965,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Desain industri memberi perlindungan atas…",
+    "question": "Desain industri menurut UU 31/2000 adalah…",
     "options": [
       "tenaga kerja menurut ketentuan lain",
       "harga barang",
-      "tampilan bentuk, garis, dan warna produk",
+      "kreasi bentuk, konfigurasi, atau komposisi garis atau warna yang memberikan kesan estetis",
       "rasa makanan",
       "tanah"
     ],
     "answerIndex": 2,
-    "explanation": "Desain industri.",
+    "explanation": "Desain Industri adalah kreasi bentuk, konfigurasi, atau komposisi garis atau warna yang memberikan kesan estetis (Pasal 1 angka 1 UU 31/2000).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "title": "UU 31/2000 Pasal 1 angka 1",
+      "reference": "UU 31/2000 Pasal 1 angka 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/2000 Pasal 1 angka 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri-lengkap.md",
+          "quote": "Desain Industri adalah suatu kreasi tentang bentuk, konfigurasi, atau komposisi garis atau warna, atau garis dan warna, atau gabungan daripadanya yang berbentuk tiga dimensi atau dua dimensi yang memberikan kesan estetis"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-032",

@@ -545,23 +545,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Desain industri dapat dibatalkan jika…",
+    "question": "Menurut UU 31/2000, pendaftaran desain industri dapat dibatalkan lewat gugatan jika…",
     "options": [
       "harga naik",
       "tempat diganti",
       "pemilik sedang sakit menurut ketentuan lain",
-      "tidak memenuhi syarat kebaruan",
+      "ada alasan dalam Pasal 2 atau Pasal 4, lewat gugatan ke Pengadilan Niaga",
       "karyawan pindah"
     ],
     "answerIndex": 3,
-    "explanation": "Pembatalan desain.",
+    "explanation": "Pembatalan pendaftaran dapat digugat oleh pihak berkepentingan ke Pengadilan Niaga dengan alasan Pasal 2 (kebaruan) atau Pasal 4 (Pasal 38 ayat (1) UU 31/2000).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 31/2000 Pasal 38 ayat (1)",
+      "reference": "UU 31/2000 Pasal 38 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/2000 Pasal 38 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri-lengkap.md",
+          "quote": "(1) Gugatan pembatalan pendaftaran Desain Industri dapat diajukan oleh pihak yang berkepentingan dengan alasan sebagaimana dimaksud dalam Pasal 2 atau Pasal 4 kepada Pengadilan Niaga."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-020",
@@ -569,23 +579,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Permohonan desain industri diajukan ke…",
+    "question": "Menurut UU 31/2000, permohonan desain industri diajukan ke…",
     "options": [
-      "DJKI",
+      "Direktorat Jenderal",
       "Bawaslu",
       "Ombudsman",
       "BPK",
       "KPK"
     ],
     "answerIndex": 0,
-    "explanation": "DJKI menerima desain industri.",
+    "explanation": "Permohonan desain industri diajukan secara tertulis ke Direktorat Jenderal (Pasal 11 ayat (1) UU 31/2000).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 31/2000 Pasal 11 ayat (1)",
+      "reference": "UU 31/2000 Pasal 11 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/2000 Pasal 11 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri-lengkap.md",
+          "quote": "(1) Permohonan diajukan secara tertulis dalam bahasa Indonesia ke Direktorat Jenderal"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-021",
@@ -617,23 +637,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pengungkapan rahasia dagang oleh karyawan yang diberi amanat dapat dikenai…",
+    "question": "Sengaja mengungkapkan rahasia dagang yang wajib dijaga dapat diancam…",
     "options": [
       "bonus",
       "penghargaan",
       "tunjangan",
       "kenaikan jabatan sesuai ketentuan",
-      "gugatan dan pidana sesuai UU"
+      "pidana penjara dan/atau denda"
     ],
     "answerIndex": 4,
-    "explanation": "Pelanggaran rahasia dagang oleh karyawan.",
+    "explanation": "Sengaja mengungkapkan Rahasia Dagang (Pasal 13) diancam pidana penjara paling lama 2 tahun dan/atau denda paling banyak Rp300.000.000 (Pasal 17 ayat (1) UU 30/2000); gugatan perdata diatur Pasal 11.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 30/2000 Pasal 17 ayat (1)",
+      "reference": "UU 30/2000 Pasal 17 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 30/2000 Pasal 17 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang-lengkap.md",
+          "quote": "Barangsiapa dengan sengaja dan tanpa hak menggunakan Rahasia Dagang pihak lain atau melakukan perbuatan sebagaimana dimaksud dalam Pasal 13 atau Pasal 14 dipidana dengan pidana penjara paling lama 2 (dua) tahun dan/atau denda paling banyak Rp 300.000.000,00"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-023",
@@ -817,23 +847,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pelanggaran desain industri dapat dikenai sanksi berupa…",
+    "question": "Pelanggaran hak desain industri dengan sengaja dan tanpa hak diancam…",
     "options": [
       "penghargaan dan lainnya",
       "gelar",
-      "pidana penjara dan denda",
+      "pidana penjara dan/atau denda",
       "bonus",
       "pujian"
     ],
     "answerIndex": 2,
-    "explanation": "Pidana desain industri.",
+    "explanation": "Pelanggaran Pasal 9 diancam pidana penjara paling lama 4 tahun dan/atau denda paling banyak Rp300.000.000 (Pasal 54 ayat (1) UU 31/2000).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 31/2000 Pasal 54 ayat (1)",
+      "reference": "UU 31/2000 Pasal 54 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/2000 Pasal 54 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri-lengkap.md",
+          "quote": "(1) Barangsiapa dengan sengaja dan tanpa hak melakukan perbuatan sebagaimana dimaksud dalam Pasal 9 dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp 300.000.000,00"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-030",

@@ -497,23 +497,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Rahasia dagang harus dijaga kerahasiaannya dengan…",
+    "question": "Menurut UU 30/2000, kerahasiaan rahasia dagang harus dijaga melalui…",
     "options": [
       "diberikan kepada pesaing dalam ketentuan yang berlaku",
-      "langkah pengamanan yang layak",
+      "upaya sebagaimana mestinya",
       "diumumkan di media",
       "dijual kepada umum",
       "dipasang di baliho"
     ],
     "answerIndex": 1,
-    "explanation": "Rahasia dagang (perlu dicek).",
+    "explanation": "Rahasia Dagang dilindungi jika bersifat rahasia, bernilai ekonomi, dan dijaga kerahasiaannya melalui upaya sebagaimana mestinya (Pasal 3 ayat (1) UU 30/2000).",
     "source": {
-      "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "title": "UU 30/2000 Pasal 3 ayat (1)",
+      "reference": "UU 30/2000 Pasal 3 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 30/2000 Pasal 3 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang-lengkap.md",
+          "quote": "(1) Rahasia Dagang mendapat perlindungan apabila informasi tersebut bersifat rahasia, mempunyai nilai ekonomi, dan dijaga kerahasiaannya melalui upaya sebagaimana mestinya."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-018",
@@ -521,23 +531,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pelanggaran rahasia dagang dapat berupa…",
+    "question": "Menurut Pasal 13 UU 30/2000, pelanggaran rahasia dagang antara lain…",
     "options": [
       "pembuatan iklan",
       "pengumuman harga",
       "penerbitan artikel umum dalam ketentuan yang berlaku",
-      "pengungkapan atau penggunaan informasi tanpa izin",
+      "sengaja mengungkapkan Rahasia Dagang",
       "pemasangan logo"
     ],
     "answerIndex": 3,
-    "explanation": "Pelanggaran rahasia dagang (perlu dicek).",
+    "explanation": "Pelanggaran terjadi antara lain jika seseorang sengaja mengungkapkan Rahasia Dagang atau mengingkari kewajiban menjaganya (Pasal 13 UU 30/2000).",
     "source": {
-      "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "title": "UU 30/2000 Pasal 13",
+      "reference": "UU 30/2000 Pasal 13"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 30/2000 Pasal 13",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang-lengkap.md",
+          "quote": "Pelanggaran Rahasia Dagang juga terjadi apabila seseorang dengan sengaja mengungkapkan Rahasia Dagang, mengingkari kesepakatan atau mengingkari kewajiban tertulis atau tidak tertulis untuk menjaga Rahasia Dagang yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-019",

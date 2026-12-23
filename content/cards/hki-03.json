@@ -197,21 +197,31 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "nusantara.pintar",
-    "question": "Perlindungan paten bersifat…",
+    "question": "Menurut UU 13/2016, pelindungan paten…",
     "options": [
-      "Terbatas dalam jangka waktu tertentu",
+      "Diberikan untuk jangka waktu 20 tahun dan tidak dapat diperpanjang",
       "Selamanya",
       "Berlaku tanpa pendaftaran",
       "Hanya berlaku di satu desa"
     ],
     "answerIndex": 0,
-    "explanation": "Paten dilindungi dalam jangka waktu terbatas. Setelah habis, invensi menjadi milik umum. Angka pasti jangka waktunya perlu dicek ke undang-undang yang berlaku.",
+    "explanation": "Paten diberikan untuk 20 tahun sejak Tanggal Penerimaan dan tidak dapat diperpanjang (Pasal 22 UU 13/2016).",
     "source": {
-      "title": "Materi buatan sendiri: jangka waktu paten",
-      "reference": "Jangka waktu paten"
+      "title": "UU 13/2016 Pasal 22 ayat (1) dan (2)",
+      "reference": "UU 13/2016 Pasal 22 ayat (1) dan (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 13/2016 Pasal 22 ayat (1) dan (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-lengkap.md",
+          "quote": "(1) Paten diberikan untuk jangka waktu 20 (dua puluh) tahun terhitung sejak Tanggal Penerimaan.\n\n* (2) Jangka waktu sebagaimana dimaksud pada ayat (1) tidak dapat diperpanjang."
+        }
+      ]
+    }
   }
 ]

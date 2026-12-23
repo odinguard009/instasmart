@@ -263,23 +263,33 @@
     "topicId": "peradilan-agama",
     "subTopicId": "ekonomi-syariah",
     "account": "serambi.syariah",
-    "question": "Ekonomi syariah sebagai kewenangan Pengadilan Agama diatur dalam UU…",
+    "question": "Bidang perkara yang ditambahkan UU 3/2006 ke dalam kewenangan Pengadilan Agama antara lain…",
     "options": [
-      "UU 40/1999",
-      "UU 36/1999",
-      "UU 1/1974",
-      "UU 5/1960",
-      "UU 3/2006"
+      "pertanahan",
+      "tata usaha negara",
+      "niaga",
+      "pidana militer",
+      "ekonomi syari'ah"
     ],
     "answerIndex": 4,
-    "explanation": "Ekonomi syariah PA (perlu dicek).",
+    "explanation": "UU 3/2006 menambahkan antara lain zakat, infaq, dan ekonomi syariah ke kewenangan Pengadilan Agama (Pasal 49).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 7/1989 jo UU 3/2006 Pasal 49",
+      "reference": "UU 7/1989 jo UU 3/2006 Pasal 49"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/1989 jo UU 3/2006 Pasal 49",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-lengkap.md",
+          "quote": "Pengadilan agama bertugas dan berwenang memeriksa, memutus, dan menyelesaikan perkara di tingkat pertama antara orang-orang yang beragama Islam di bidang :\na. perkawinan;\nb. waris;\nc. wasiat;\nd. hibah;\ne. wakaf;\nf. zakat;\ng. infaq;\nh. shadaqah;   dan\ni. ekonomi syari'ah."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-010",
@@ -624,19 +634,29 @@
     "options": [
       "UU Pemilu",
       "UU Pertanahan dalam ketentuan yang berlaku",
-      "HIR/RBg dan peraturan khusus peradilan agama",
+      "Hukum Acara Perdata yang berlaku pada Peradilan Umum, kecuali yang diatur khusus",
       "UU Desa",
       "UU Pajak"
     ],
     "answerIndex": 2,
-    "explanation": "Hukum acara PA (perlu dicek).",
+    "explanation": "Pasal 54: hukum acara perdata peradilan umum berlaku, kecuali yang diatur khusus dalam UU Peradilan Agama.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 7/1989 Pasal 54",
+      "reference": "UU 7/1989 Pasal 54"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/1989 Pasal 54",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-lengkap.md",
+          "quote": "Hukum Acara yang berlaku pada Pengadilan dalam lingkungan Peradilan Agama\nadalah Hukum Acara Perdata yang berlaku pada Pengadi lan dalam lingkungan\nPeradilan Umum, kecuali yang telah diatur secara khusus dalam Undang-undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-024",
@@ -1203,21 +1223,31 @@
     "account": "serambi.syariah",
     "question": "Kewenangan absolut Peradilan Agama ditentukan oleh…",
     "options": [
-      "undang-undang",
+      "undang-undang, yang menetapkan bidang perkara bagi orang-orang beragama Islam",
       "kebiasaan pasar",
       "keinginan pejabat",
       "undian",
       "kehendak tetangga"
     ],
     "answerIndex": 0,
-    "explanation": "Kewenangan absolut.",
+    "explanation": "Kewenangan absolut Peradilan Agama ditentukan undang-undang: Pasal 49 UU 7/1989 jo UU 3/2006.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 7/1989 jo UU 3/2006 Pasal 49",
+      "reference": "UU 7/1989 jo UU 3/2006 Pasal 49"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/1989 jo UU 3/2006 Pasal 49",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-lengkap.md",
+          "quote": "Pengadilan agama bertugas dan berwenang memeriksa, memutus, dan menyelesaikan perkara di tingkat pertama antara orang-orang yang beragama Islam di bidang :\na. perkawinan;\nb. waris;\nc. wasiat;\nd. hibah;\ne. wakaf;\nf. zakat;\ng. infaq;\nh. shadaqah;   dan\ni. ekonomi syari'ah."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-046",
@@ -1358,21 +1388,31 @@
     "account": "serambi.syariah",
     "question": "Pengadilan Agama mengadili perkara perdata Islam dalam bidang…",
     "options": [
-      "perkawinan, kewarisan, wakaf, zakat, dan ekonomi syariah",
+      "perkawinan, waris, wasiat, hibah, wakaf, zakat, infaq, shadaqah, dan ekonomi syariah",
       "pertahanan",
       "kelautan",
       "perhubungan",
       "pertambangan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Bidang PA (UU 3/2006).",
+    "explanation": "Pasal 49 UU 7/1989 jo UU 3/2006: perkawinan, waris, wasiat, hibah, wakaf, zakat, infaq, shadaqah, dan ekonomi syariah.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 7/1989 jo UU 3/2006 Pasal 49",
+      "reference": "UU 7/1989 jo UU 3/2006 Pasal 49"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/1989 jo UU 3/2006 Pasal 49",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-lengkap.md",
+          "quote": "Pengadilan agama bertugas dan berwenang memeriksa, memutus, dan menyelesaikan perkara di tingkat pertama antara orang-orang yang beragama Islam di bidang :\na. perkawinan;\nb. waris;\nc. wasiat;\nd. hibah;\ne. wakaf;\nf. zakat;\ng. infaq;\nh. shadaqah;   dan\ni. ekonomi syari'ah."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-052",

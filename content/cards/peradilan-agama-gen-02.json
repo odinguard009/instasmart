@@ -232,19 +232,29 @@
     "options": [
       "paman",
       "kakek",
-      "ibu",
+      "ibunya",
       "negara",
       "ayah saja"
     ],
     "answerIndex": 2,
-    "explanation": "Hadhanah anak belum mumayyiz kepada ibu (KHI Pasal 105).",
+    "explanation": "Pemeliharaan anak yang belum mumayyiz (belum 12 tahun) adalah hak ibunya (Pasal 105 huruf a).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 105",
+      "reference": "KHI Pasal 105"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 105",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Pemeliharaan anak yang belum mumayyiz atau belum berumur 12 tahun adalah hak ibunya;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-009",
@@ -315,19 +325,29 @@
     "options": [
       "seluruhnya untuk suami",
       "seluruhnya untuk istri",
-      "masing-masing separuh (1/2) jika bercerai",
+      "masing-masing berhak seperdua dari harta bersama",
       "untuk anak sulung",
       "untuk negara"
     ],
     "answerIndex": 2,
-    "explanation": "Harta bersama dibagi setengah (KHI Pasal 97).",
+    "explanation": "Janda atau duda cerai masing-masing berhak seperdua harta bersama kecuali diperjanjikan lain (Pasal 97).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 97",
+      "reference": "KHI Pasal 97"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 97",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Janda atau duda cerai masing-masing berhak seperdua  dari harta bersama"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-012",
@@ -396,21 +416,31 @@
     "account": "serambi.syariah",
     "question": "Wasiat tidak boleh melebihi…",
     "options": [
-      "sepertiga (1/3) harta peninggalan",
+      "sepertiga dari harta warisan",
       "tiga perempat",
       "dua pertiga",
       "setengah harta",
       "seluruh harta"
     ],
     "answerIndex": 0,
-    "explanation": "Wasiat maksimal 1/3 (KHI Pasal 195).",
+    "explanation": "Wasiat paling banyak sepertiga harta warisan kecuali semua ahli waris menyetujui (Pasal 195 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 195 ayat (2)",
+      "reference": "KHI Pasal 195 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 195 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Wasiat hanya diperbolehkan sebanyak-banyaknya s epertiga dari harta warisan kecuali apabila\nsemua ahli waris menyetujui."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-015",
@@ -665,14 +695,24 @@
       "PP 9/1975"
     ],
     "answerIndex": 3,
-    "explanation": "Inpres 1/1991 tentang KHI.",
+    "explanation": "KHI disebarluaskan melalui Instruksi Presiden Nomor 1 Tahun 1991.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "Inpres 1/1991",
+      "reference": "Inpres 1/1991"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "Inpres 1/1991",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "INSTRUKSI PRESIDEN REPUBLIK INDONESIA\nNOMOR 1 TAHUN 1991"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-025",
@@ -1616,23 +1656,33 @@
     "topicId": "peradilan-agama",
     "subTopicId": "acara-pa",
     "account": "serambi.syariah",
-    "question": "Biaya perkara di PA dibayar oleh…",
+    "question": "Menurut Pasal 89 ayat (1) UU 7/1989, biaya perkara bidang perkawinan dibebankan kepada…",
     "options": [
       "advokat",
       "negara sepenuhnya",
       "panitera",
-      "pihak yang mengajukan atau kalah sesuai putusan",
+      "penggugat atau pemohon (perkara bidang perkawinan)",
       "hakim"
     ],
     "answerIndex": 3,
-    "explanation": "Biaya perkara.",
+    "explanation": "Biaya perkara bidang perkawinan dibebankan kepada penggugat atau pemohon (Pasal 89 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "UU 7/1989 Pasal 89 ayat (1)",
+      "reference": "UU 7/1989 Pasal 89 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/1989 Pasal 89 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-lengkap.md",
+          "quote": "(1) Biaya perkara dalam bidang perkawinan dibebanka n kepada penggugat atau\npemohon."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-062",
@@ -2010,23 +2060,33 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Pemberian wasiat wajibah kepada anak angkat diatur dalam…",
+    "question": "Menurut Pasal 209 KHI, wasiat wajibah bagi anak angkat yang tidak menerima wasiat paling banyak…",
     "options": [
-      "UU 12/2011",
-      "UU 1/1974",
-      "UU 8/1995",
-      "KHI",
-      "PP 9/1975"
+      "1/2 dari harta warisan",
+      "2/3 dari harta warisan",
+      "seluruh harta warisan",
+      "1/3 dari harta warisan orang tua angkatnya",
+      "1/4 dari harta warisan"
     ],
     "answerIndex": 3,
-    "explanation": "Wasiat wajibah dalam KHI Pasal 209.",
+    "explanation": "Wasiat wajibah bagi anak angkat/orang tua angkat diatur KHI Pasal 209, paling banyak sepertiga.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 209",
+      "reference": "KHI Pasal 209"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 209",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Harta peninggalan anak angkat dibagi berdasarka n Pasal 176 sampai dengan Pasal 193 tersebut\ndi atas, sedangkan terhadap orang tua angkat yang t idak menerima wasiat diberi wasiat wajibah\nsebanyak-banyaknya 1/3 dari harta wasiat anak angkatnya.\n(2) Terhadap anak angkat yang tidak menerima wasiat  diberi wasiat wajibah sebanyak-banyaknya 1/3\ndari harta warisan orang tua angkatnya."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-078",

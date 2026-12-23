@@ -447,22 +447,32 @@
     "topicId": "peradilan-agama",
     "subTopicId": "acara-pa",
     "account": "serambi.syariah",
-    "question": "Upaya hukum banding dalam perkara agama diajukan dalam jangka waktu…",
+    "question": "Menurut Pasal 7 ayat (1) UU 20/1947, permintaan pemeriksaan ulangan (banding) disampaikan dalam…",
     "options": [
-      "14 hari sejak putusan",
+      "empat belas hari setelah pengumuman putusan",
       "satu tahun",
       "tidak ada batas",
       "satu bulan saja"
     ],
     "answerIndex": 0,
-    "explanation": "Banding diajukan dalam 14 hari sejak putusan.",
+    "explanation": "Banding diajukan dalam 14 hari mulai hari berikutnya pengumuman putusan (Pasal 7 ayat (1) UU 20/1947, Jawa-Madura).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 7/1989 jo. UU 3/2006 jo. UU 50/2009)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (belum dicek ke naskah)"
+      "title": "UU 20/1947 Pasal 7 ayat (1)",
+      "reference": "UU 20/1947 Pasal 7 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/1947 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-1947-peradilan-ulangan.md",
+          "quote": "Permintaan untuk pemeriksaan ulangan harus disampaikan dengan surat atau dengan lisan oleh peminta atau wakilnya, yang sengaja dikuasakan untuk memajukan permintaan itu, kepada Panitera Pengadilan Negeri, yang menjatuhkan putusan, dalam empat belas hari, terhitung mulai hari berikutnya hari pengumuman putusan kepada yang berkepentingan."
+        }
+      ]
+    }
   },
   {
     "id": "pa-gen-016",
@@ -560,22 +570,32 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Pengadilan agama dibentuk di…",
+    "question": "Menurut Pasal 4 ayat (1) UU 7/1989 jo UU 3/2006, Pengadilan Agama berkedudukan di…",
     "options": [
-      "setiap kabupaten atau kota",
+      "ibu kota kabupaten/kota",
       "setiap desa",
       "tingkat provinsi saja",
       "tingkat pusat saja"
     ],
     "answerIndex": 0,
-    "explanation": "Pengadilan agama berkedudukan di kabupaten atau kota.",
+    "explanation": "Pasal 4 ayat (1): Pengadilan Agama berkedudukan di ibu kota kabupaten/kota.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 7/1989 jo. UU 3/2006 jo. UU 50/2009)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (belum dicek ke naskah)"
+      "title": "UU 7/1989 jo UU 3/2006 Pasal 4 ayat (1)",
+      "reference": "UU 7/1989 jo UU 3/2006 Pasal 4 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/1989 jo UU 3/2006 Pasal 4 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-lengkap.md",
+          "quote": "Pengadilan  agama berkedudukan di  ibu   kota   kabupaten/kota   dan   daerah hukumnya  meliputi wilayah kabupaten/kota."
+        }
+      ]
+    }
   },
   {
     "id": "pa-gen-020",

@@ -119,14 +119,24 @@
       "19 tahun"
     ],
     "answerIndex": 4,
-    "explanation": "Perubahan UU 1/1974 oleh UU 16/2019 (perlu dicek).",
+    "explanation": "UU 16/2019: perkawinan hanya diizinkan apabila pria dan wanita berumur 19 tahun.",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "UU 16/2019 Pasal 7 ayat (1)",
+      "reference": "UU 16/2019 Pasal 7 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 16/2019 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-16-2019-perkawinan-teks-pasal.md",
+          "quote": "Perkawinan hanya diizinkan apabila pria dan wanita sudah mencapai umur 19 (sembilan belas) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-005",
@@ -887,23 +897,33 @@
     "topicId": "peradilan-agama",
     "subTopicId": "acara-pa",
     "account": "serambi.syariah",
-    "question": "Gugatan perkara di peradilan agama diajukan ke…",
+    "question": "Menurut Pasal 73 ayat (1) UU 7/1989, gugatan perceraian oleh istri diajukan ke…",
     "options": [
       "Pengadilan Negeri setempat dalam ketentuan yang berlaku",
       "Kantor KUA mana pun",
-      "Pengadilan Agama tempat tergugat berdomisili",
+      "Pengadilan yang daerah hukumnya meliputi tempat kediaman penggugat (istri), kecuali penggugat meninggalkan kediaman bersama tanpa izin",
       "Mahkamah Agung",
       "Pengadilan Tinggi Agama"
     ],
     "answerIndex": 2,
-    "explanation": "Kompetensi relatif (perlu dicek).",
+    "explanation": "Gugatan cerai diajukan istri ke Pengadilan yang mewilayahi tempat kediaman penggugat (Pasal 73 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "UU 7/1989 Pasal 73 ayat (1)",
+      "reference": "UU 7/1989 Pasal 73 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/1989 Pasal 73 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-1989-peradilan-agama-lengkap.md",
+          "quote": "(1) Gugatan perceraian diajukan oleh istri atau kuasan ya kepada Pengadilan yang\ndaerah hukumnya meliputi tempat kediaman penggugat,  kecuali apabila\npenggugat dengan sengaja meninggalkan tempat kediama n bersama tanpa izin\ntergugat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-031",

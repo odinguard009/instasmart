@@ -730,17 +730,27 @@
       "menghitung suara TPS",
       "menentukan kampanye",
       "menetapkan calon kepala desa sesuai ketentuan",
-      "memutus perselisihan hasil pemilu presiden dan DPR/DPD tertentu"
+      "memutus perselisihan tentang hasil pemilihan umum"
     ],
     "answerIndex": 4,
-    "explanation": "Kewenangan MK pemilu.",
+    "explanation": "UUD 1945 Pasal 24C ayat (1): (1) Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 24C ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-lembaga-negara.md",
+          "quote": "(1) Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-027",

@@ -2153,18 +2153,28 @@
       "Medan",
       "Bandung",
       "Surabaya",
-      "Jakarta",
+      "Ibukota Negara Republik Indonesia",
       "Makassar"
     ],
     "answerIndex": 3,
-    "explanation": "Pengadilan Militer Utama di Jakarta. Dasar: UU 31/1997 Pasal 14 ayat (1): “Tempat kedudukan Pengadilan Militer Utama berada di Ibukota Negara Republik Indonesia yang daerah hukumnya meliputi seluruh wilayah Negara Republik Indonesia.”",
+    "explanation": "UU 31/1997 Pasal 14 ayat (1): Tempat kedudukan Pengadilan Militer Utama berada di Ibukota Negara Republik Indonesia yang daerah hukumnya meliputi seluruh wilayah Negara Republik Indonesia.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
+      "title": "UU 31/1997",
       "reference": "UU 31/1997 Pasal 14 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/1997 Pasal 14 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-teks-pasal.md",
+          "quote": "Tempat kedudukan Pengadilan Militer Utama berada di Ibukota Negara Republik Indonesia yang daerah hukumnya meliputi seluruh wilayah Negara Republik Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-078",

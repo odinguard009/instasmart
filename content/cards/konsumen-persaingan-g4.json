@@ -277,20 +277,30 @@
     "question": "Penyelesaian sengketa konsumen dapat dilakukan melalui…",
     "options": [
       "KPU",
-      "BPSK atau pengadilan umum",
+      "lembaga penyelesaian sengketa konsumen atau peradilan umum",
       "Bawaslu",
       "Komisi Yudisial sesuai ketentuan",
       "MK"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 45 UU 8/1999.",
+    "explanation": "UU 8/1999 Pasal 45 ayat (1): (1) Setiap konsumen yang dirugikan dapat menggugat pelaku usaha melalui lembaga yang bertugas menyelesaikan sengketa antara konsumen dan pelaku usaha atau melalui peradilan yang berada di lingkungan peradilan umum.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen (teks Wikisumber)"
+      "title": "UU 8/1999",
+      "reference": "UU 8/1999 Pasal 45 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 8/1999 Pasal 45 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-teks-pasal.md",
+          "quote": "(1) Setiap konsumen yang dirugikan dapat menggugat pelaku usaha melalui lembaga yang bertugas menyelesaikan sengketa antara konsumen dan pelaku usaha atau melalui peradilan yang berada di lingkungan peradilan umum."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-011",

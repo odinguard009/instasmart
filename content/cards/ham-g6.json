@@ -90,20 +90,30 @@
     "question": "Komisi Nasional Hak Asasi Manusia (Komnas HAM) berfungsi untuk…",
     "options": [
       "menyidik semua kejahatan umum",
-      "mengkaji, memantau, dan mediasi pelanggaran HAM",
+      "pengkajian, pemantauan, dan mediasi hak asasi manusia",
       "menerbitkan izin usaha",
       "mengeluarkan surat izin mengemudi dalam ketentuan yang berlaku",
       "memutus perkara perdata"
     ],
     "answerIndex": 1,
-    "explanation": "Fungsi Komnas HAM. Dasar: UU 39/1999 Pasal 76 ayat (1): “Untuk mencapai tujuannya, Komnas HAM melaksanakan fungsi pengkajian, penelitian, penyuluhan, pemantauan, dan mediasi tantang hak asasi manusia.”",
+    "explanation": "UU 39/1999 Pasal 1 angka 7: Komisi Nasional Hak Asasi Manusia yang selanjutnya disebut Komnas HAM adalah lembaga mandiri yang kedudukannya setingkat dengan lembaga negara lainnya yang berfungsi melaksanakan pengkajian, penelitian, penyuluhan, pemantauan, dan mediasi hak asasi manusia.",
     "source": {
-      "title": "Latihan buatan sendiri (HAM: UU 39/1999, UU 26/2000 tentang Pengadilan HAM, UUD NRI 1945 Bab XA, DUHAM 1948)",
-      "reference": "UU 39/1999 Pasal 76 ayat (1)"
+      "title": "UU 39/1999",
+      "reference": "UU 39/1999 Pasal 1 angka 7"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 39/1999 Pasal 1 angka 7",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "Komisi Nasional Hak Asasi Manusia yang selanjutnya disebut Komnas HAM adalah lembaga mandiri yang kedudukannya setingkat dengan lembaga negara lainnya yang berfungsi melaksanakan pengkajian, penelitian, penyuluhan, pemantauan, dan mediasi hak asasi manusia."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g6-005",

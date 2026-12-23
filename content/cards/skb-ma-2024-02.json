@@ -127,14 +127,24 @@
       "Pengadilan Pajak"
     ],
     "answerIndex": 2,
-    "explanation": "Pengadilan Tipikor diatur dalam UU 46/2009 tentang Pengadilan Tindak Pidana Korupsi.",
+    "explanation": "UU 46/2009 Pasal 2: Pengadilan Tindak Pidana Korupsi merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum.",
     "source": {
-      "title": "UU 46/2009 tentang Pengadilan Tipikor",
-      "reference": "Materi pokok SKB MA kemampuan umum Analis Perkara Peradilan no. 4 (UU 46/2009)"
+      "title": "UU 46/2009",
+      "reference": "UU 46/2009 Pasal 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 46/2009 Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-46-2009-pengadilan-tipikor.md",
+          "quote": "Pengadilan Tindak Pidana Korupsi merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-sppa-uu11",

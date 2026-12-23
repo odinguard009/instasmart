@@ -680,15 +680,25 @@
       "100 orang"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 4 ayat (3) UU 14/1985 sebagaimana diubah UU 5/2004: jumlah hakim agung paling banyak 60 (enam puluh) orang (sumber: peraturan.bpk.go.id, UU 5/2004).",
+    "explanation": "UU 5/2004 Pasal 4 ayat (3): (3) Jumlah hakim agung paling banyak 60 (enam puluh) Orang.",
     "simpleExplanation": "Batas atas jumlah hakim agung = 60 orang, jadi MA tidak boleh punya lebih dari itu.",
     "source": {
-      "title": "UU No. 14 Tahun 1985 tentang Mahkamah Agung (jo. UU 5/2004 dan UU 3/2009)",
-      "reference": "UU 14/1985 sebagaimana diubah UU 5/2004 (salinan DDTC), Pasal 4 ayat (3)"
+      "title": "UU 5/2004",
+      "reference": "UU 5/2004 Pasal 4 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 5/2004 Pasal 4 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-2004-mahkamah-agung.md",
+          "quote": "(3) Jumlah hakim agung paling banyak 60 (enam puluh) Orang."
+        }
+      ]
+    }
   },
   {
     "id": "skb-ma-sengketa-kewenangan",

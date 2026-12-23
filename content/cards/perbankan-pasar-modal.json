@@ -38,14 +38,24 @@
       "Lembaga Penjamin Simpanan"
     ],
     "answerIndex": 2,
-    "explanation": "OJK mengambil alih pengaturan dan pengawasan perbankan dari BI (efektif untuk perbankan sejak 31 Desember 2013). BI tetap menjalankan fungsi makroprudensial.",
+    "explanation": "UU 21/2011 Pasal 55: Pasal 55 (1) Sejak tanggal 31 Desember 2012, fungsi, tugas, dan wewenang pengaturan dan pengawasan kegiatan jasa keuangan di sektor Pasar Modal, Perasuransian, Dana Pensiun, Lembaga Pembiayaan, dan Lembaga Jasa Keuangan Lainnya beralih dari Menteri Keuangan dan Badan Pengawas Pasar Modal dan Lembaga Keuangan ke OJK. (2) Sejak tanggal 31 Desember 2013 , fungsi, tugas, dan wewenang pengaturan dan pengawasan kegiatan jasa keuangan di sektor Perbankan beralih dari Bank Indonesia",
     "source": {
-      "title": "UU No. 21 Tahun 2011 tentang Otoritas Jasa Keuangan",
-      "reference": "Ketentuan peralihan fungsi pengawasan"
+      "title": "UU 21/2011",
+      "reference": "UU 21/2011 Pasal 55"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2011 Pasal 55",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2011-ojk.md",
+          "quote": "Pasal 55 (1) Sejak tanggal 31 Desember 2012, fungsi, tugas, dan wewenang pengaturan dan pengawasan kegiatan jasa keuangan di sektor Pasar Modal, Perasuransian, Dana Pensiun, Lembaga Pembiayaan, dan Lembaga Jasa Keuangan Lainnya beralih dari Menteri Keuangan dan Badan Pengawas Pasar Modal dan Lembaga Keuangan ke OJK. (2) Sejak tanggal 31 Desember 2013 , fungsi, tugas, dan wewenang pengaturan dan pengawasan kegiatan jasa keuangan di sektor Perbankan beralih dari Bank Indonesia ke OJK."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-rahasia-bank",

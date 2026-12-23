@@ -248,14 +248,24 @@
       "Peradilan Militer"
     ],
     "answerIndex": 2,
-    "explanation": "Pengadilan Tipikor.",
+    "explanation": "UU 46/2009 Pasal 2: Pengadilan Tindak Pidana Korupsi merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1999 jo. UU 20/2001 tentang Tipikor; UU 8/2010 tentang TPPU; UU 35/2009 tentang Narkotika)",
-      "reference": "UU 31/1999 jo. UU 20/2001; UU 8/2010; UU 35/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 46/2009",
+      "reference": "UU 46/2009 Pasal 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 46/2009 Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-46-2009-pengadilan-tipikor.md",
+          "quote": "Pengadilan Tindak Pidana Korupsi merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-khusus-g4-010",

@@ -25,3 +25,13 @@
 
 
 <!-- Ditambahkan 2026-12-09 dari salinan PDF UNUD (ppid.unud.ac.id), baris PDF digabung menjadi satu baris per butir. -->
+
+## Pasal 2
+
+> Dari jdih.bkn.go.id, dibaca 23 Desember 2026.
+
+Pengadilan Tindak Pidana Korupsi merupakan pengadilan khusus yang berada di lingkungan Peradilan Umum.
+
+## Pasal 5
+
+Pengadilan Tindak Pidana Korupsi merupakan satu-satunya pengadilan yang berwenang memeriksa, mengadili, dan memutus perkara tindak pidana korupsi.

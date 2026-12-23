@@ -653,3 +653,7 @@ Penjelasan ayat (2):
 ## Pasal 178 ayat (1)
 
 > (1) Perusahaan wajib meminta pendapat dan masukan dari perwakilan Pekerja/Buruh dalam pembuatan Peraturan Perusahaan.
+
+## UU 27/2026 Pasal 81 ayat (2)-(3), disambung dari bagian di atas
+
+> (2) Perjanjian Kerja tidak berakhir karena meninggalnya Pemberi Kerja atau beralihnya hak atas Perusahaan yang disebabkan penjualan, pewarisan, atau hibah. (3) Dalam hal terjadi pengalihan Perusahaan, hak-hak Pekerja/Buruh menjadi tanggung jawab Pengusaha baru, kecuali ditentukan lain dalam perjanjian pengalihan yang tidak mengurangi hak-hak Pekerja/Buruh.

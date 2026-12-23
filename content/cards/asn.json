@@ -138,15 +138,24 @@
       "TWK 70, TIU 70, TKP 170"
     ],
     "answerIndex": 1,
-    "explanation": "TWK 65, TIU 80, TKP 166, ketiganya wajib terpenuhi. Angka sama dengan beberapa seleksi sebelumnya, tetapi ditetapkan ulang tiap seleksi.",
+    "explanation": "KepmenPANRB 674/2026 (Lampiran, ambang batas kebutuhan umum): B. NILAI AMBANG BATAS KEBUTUHAN UMUM 1. 65 (enam puluh lima) untuk TWK; 2. 80 (delapan puluh) untuk TIU; dan 3. 166 (seratus enam puluh enam) untuk TKP.",
     "source": {
-      "title": "PermenPANRB No. 18 Tahun 2026 tentang Pengadaan Pegawai ASN dan KepmenPANRB No. 674 Tahun 2026 (nilai ambang batas SKD)",
-      "reference": "Jumlah soal, bobot, dan nilai ambang batas SKD",
-      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+      "title": "KepmenPANRB 674/2026 (Lampiran, ambang batas kebutuhan umum)",
+      "reference": "KepmenPANRB 674/2026 (Lampiran, ambang batas kebutuhan umum)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KepmenPANRB 674/2026 (Lampiran, ambang batas kebutuhan umum)",
+      "quotes": [
+        {
+          "sourceFile": "kepmenpanrb-674-2026-skd.md",
+          "quote": "B. NILAI AMBANG BATAS KEBUTUHAN UMUM 1. 65 (enam puluh lima) untuk TWK; 2. 80 (delapan puluh) untuk TIU; dan 3. 166 (seratus enam puluh enam) untuk TKP."
+        }
+      ]
+    }
   },
   {
     "id": "asn-skor-maks",
@@ -162,15 +171,24 @@
       "500"
     ],
     "answerIndex": 0,
-    "explanation": "TWK 30 x 5 = 150, TIU 35 x 5 = 175, TKP 45 x 5 = 225; total 550.",
+    "explanation": "KepmenPANRB 674/2026 (Lampiran, nilai kumulatif SKD): 5. Nilai kumulatif paling tinggi untuk SKD adalah 550 (lima ratus lima puluh), dengan rincian: a. 150 (seratus lima puluh) untuk TWK; b. 175 (seratus tujuh puluh lima) untuk TIU; dan c. 225 (dua ratus dua puluh lima) untuk TKP.",
     "source": {
-      "title": "PermenPANRB No. 18 Tahun 2026 tentang Pengadaan Pegawai ASN dan KepmenPANRB No. 674 Tahun 2026 (nilai ambang batas SKD)",
-      "reference": "Jumlah soal, bobot, dan nilai ambang batas SKD",
-      "url": "https://tirto.id/isi-permenpanrb-182026-aturan-seleksi-cpns-terbaru-iefu"
+      "title": "KepmenPANRB 674/2026 (Lampiran, nilai kumulatif SKD)",
+      "reference": "KepmenPANRB 674/2026 (Lampiran, nilai kumulatif SKD)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KepmenPANRB 674/2026 (Lampiran, nilai kumulatif SKD)",
+      "quotes": [
+        {
+          "sourceFile": "kepmenpanrb-674-2026-skd.md",
+          "quote": "5. Nilai kumulatif paling tinggi untuk SKD adalah 550 (lima ratus lima puluh), dengan rincian: a. 150 (seratus lima puluh) untuk TWK; b. 175 (seratus tujuh puluh lima) untuk TIU; dan c. 225 (dua ratus dua puluh lima) untuk TKP."
+        }
+      ]
+    }
   },
   {
     "id": "asn-loyal-bukan-asal",

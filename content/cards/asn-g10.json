@@ -483,14 +483,24 @@
       "TWK, TIU, dan TKP"
     ],
     "answerIndex": 4,
-    "explanation": "Komponen SKD (perlu dicek dengan aturan berlaku).",
+    "explanation": "KepmenPANRB 674/2026 (Lampiran, jumlah soal SKD): 3. Jumlah soal SKD adalah 110 (seratus sepuluh) butir soal, dengan rincian: a. TWK terdiri dari 30 (tiga puluh) butir soal; b. TIU terdiri dari 35 (tiga puluh lima) butir soal; dan c. TKP terdiri dari 45 (empat puluh lima) butir soal.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang nilai BerAKHLAK (perlu dicek dengan peraturan terbaru)"
+      "title": "KepmenPANRB 674/2026 (Lampiran, jumlah soal SKD)",
+      "reference": "KepmenPANRB 674/2026 (Lampiran, jumlah soal SKD)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KepmenPANRB 674/2026 (Lampiran, jumlah soal SKD)",
+      "quotes": [
+        {
+          "sourceFile": "kepmenpanrb-674-2026-skd.md",
+          "quote": "3. Jumlah soal SKD adalah 110 (seratus sepuluh) butir soal, dengan rincian: a. TWK terdiri dari 30 (tiga puluh) butir soal; b. TIU terdiri dari 35 (tiga puluh lima) butir soal; dan c. TKP terdiri dari 45 (empat puluh lima) butir soal."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-017",
@@ -690,23 +700,33 @@
     "topicId": "asn",
     "subTopicId": "seleksi-skd",
     "account": "asn.berakhlak",
-    "question": "Dalam SKD, kemampuan verbal diuji melalui…",
+    "question": "Menurut KepmenPANRB 674/2026, kemampuan verbal pada TIU dalam SKD CPNS 2026 meliputi…",
     "options": [
       "memasak",
       "menghitung luas ruang dalam ketentuan yang berlaku",
       "bermain musik",
       "menyanyi",
-      "sinonim, antonim, dan analogi"
+      "silogisme, penalaran induktif, dan analitis"
     ],
     "answerIndex": 4,
-    "explanation": "Materi verbal (perlu dicek).",
+    "explanation": "KepmenPANRB 674/2026 (diringkas Tirto): TIU: kemampuan verbal (silogisme, penalaran induktif, analitis), numerik (berhitung, deret angka, perbandingan kuantitatif, soal cerita), dan figural (serial, analogi, penalaran matriks).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang nilai BerAKHLAK (perlu dicek dengan peraturan terbaru)"
+      "title": "KepmenPANRB 674/2026 (diringkas Tirto)",
+      "reference": "KepmenPANRB 674/2026 (diringkas Tirto)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KepmenPANRB 674/2026 (diringkas Tirto)",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "TIU: kemampuan verbal (silogisme, penalaran induktif, analitis), numerik (berhitung, deret angka, perbandingan kuantitatif, soal cerita), dan figural (serial, analogi, penalaran matriks)."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-026",
@@ -723,14 +743,24 @@
       "wawancara di media sosial dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "CAT (perlu dicek).",
+    "explanation": "Berita resmi Mahkamah Agung tentang seleksi CPNS 2026: SKD dilaksanakan menggunakan sistem Computer Assisted Test (CAT) dengan bobot 40 persen, sedangkan SKB memiliki bobot 60 persen dalam penentuan nilai akhir.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang nilai BerAKHLAK (perlu dicek dengan peraturan terbaru)"
+      "title": "Berita resmi Mahkamah Agung, 28 November 2026",
+      "reference": "Berita resmi Mahkamah Agung tentang seleksi CPNS 2026"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "Berita resmi Mahkamah Agung tentang seleksi CPNS 2026",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "SKD dilaksanakan menggunakan sistem Computer Assisted Test (CAT) dengan bobot 40 persen, sedangkan SKB memiliki bobot 60 persen dalam penentuan nilai akhir."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-027",

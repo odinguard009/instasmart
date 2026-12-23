@@ -339,23 +339,33 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Pengaduan pasien terhadap tenaga kesehatan dapat disampaikan kepada…",
+    "question": "Menurut UU 17/2023, pasien yang dirugikan oleh tindakan Tenaga Medis dapat mengadu kepada…",
     "options": [
-      "lembaga yang berwenang menangani disiplin profesi",
+      "majelis sebagaimana dimaksud dalam Pasal 304 (majelis disiplin)",
       "kantor pos",
       "pedagang pasar",
       "kantor kelurahan semata dalam ketentuan yang berlaku",
       "bank"
     ],
     "answerIndex": 0,
-    "explanation": "Pengaduan (perlu dicek).",
+    "explanation": "Pasien atau keluarganya yang dirugikan dapat mengadukan kepada majelis disiplin profesi (Pasal 305 ayat (1) jo. Pasal 304).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 36/2009 kesehatan, UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, hak pasien)",
-      "reference": "UU 36/2009 tentang Kesehatan; UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 305 ayat (1)",
+      "reference": "UU 17/2023 Pasal 305 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 305 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(1) Pasien atau keluarganya yang kepentingannya dirugikan atas tindakan Tenaga Medis atau Tenaga Kesehatan dalam memberikan Pelayanan Kesehatan dapat mengadukan kepada majelis sebagaimana dimaksud dalam Pasal 304."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g7-013",
@@ -509,17 +519,27 @@
       "kepada tetangga",
       "dengan undian",
       "oleh pedagang",
-      "tertulis untuk tindakan tertentu"
+      "tertulis sebelum tindakan yang invasif dan/atau berisiko tinggi"
     ],
     "answerIndex": 4,
-    "explanation": "Persetujuan tindakan (perlu dicek).",
+    "explanation": "Persetujuan tertulis harus diperoleh sebelum tindakan yang invasif dan/atau berisiko tinggi (Pasal 293 ayat (5)).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 36/2009 kesehatan, UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, hak pasien)",
-      "reference": "UU 36/2009 tentang Kesehatan; UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 293 ayat (5)",
+      "reference": "UU 17/2023 Pasal 293 ayat (5)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 293 ayat (5)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(5) Persetujuan tertulis sebagaimana dimaksud pada ayat (4) harus diperoleh sebelum dilakukannya tindakan yang invasif dan/atau mengandung risiko tinggi."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g7-019",

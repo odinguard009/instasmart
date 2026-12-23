@@ -54,18 +54,27 @@
       "Hanya rahasia bila pasien pejabat",
       "Boleh dibagikan ke pemberi kerja pasien",
       "Milik umum setelah pasien sembuh",
-      "Wajib dijaga kerahasiaannya"
+      "Wajib disimpan dan dijaga kerahasiaannya"
     ],
     "answerIndex": 3,
-    "explanation": "Rekam medis wajib dijaga kerahasiaannya. Pembukaannya hanya dalam keadaan tertentu, mis. atas persetujuan pasien, untuk kepentingan penegakan hukum, atau perintah undang-undang.",
+    "explanation": "Rekam medis harus disimpan dan dijaga kerahasiaannya oleh Tenaga Medis, Tenaga Kesehatan, dan pimpinan Fasilitas Pelayanan Kesehatan (Pasal 296 ayat (5)).",
     "source": {
-      "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Ketentuan rekam medis dan rahasia kesehatan pasien",
-      "url": "https://peraturan.bpk.go.id/Download/314883/UU%20Nomor%2017%20Tahun%202023.pdf"
+      "title": "UU 17/2023 Pasal 296 ayat (5)",
+      "reference": "UU 17/2023 Pasal 296 ayat (5)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 296 ayat (5)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(5) Rekam medis sebagaimana dimaksud pada ayat (3) harus disimpan dan dijaga kerahasiaannya oleh Tenaga Medis, Tenaga Kesehatan, dan pimpinan Fasilitas Pelayanan Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-inspanning",

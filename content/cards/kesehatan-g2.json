@@ -1257,23 +1257,33 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Aborsi hanya dapat dilakukan dengan syarat tertentu sesuai…",
+    "question": "Menurut Pasal 60 UU 17/2023, aborsi hanya diperbolehkan dengan…",
     "options": [
       "UU 3/2022",
       "UU 12/2011",
       "UU 7/2017",
       "UU 1/2023",
-      "UU 17/2023"
+      "kriteria yang diperbolehkan dalam kitab undang-undang hukum pidana"
     ],
     "answerIndex": 4,
-    "explanation": "Ketentuan aborsi (UU 17/2023).",
+    "explanation": "Aborsi dilarang kecuali dengan kriteria yang diperbolehkan menurut KUHP, dilakukan tenaga berwenang di fasilitas yang memenuhi syarat (Pasal 60 UU 17/2023).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (rekam medis) (belum dicek ke naskah resmi)"
+      "title": "UU 17/2023 Pasal 60 ayat (1)",
+      "reference": "UU 17/2023 Pasal 60 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 60 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(1) Setiap Orang dilarang melakukan aborsi, kecuali dengan kriteria yang diperbolehkan sesuai dengan ketentuan dalam kitab undang-undang hukum pidana."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-044",

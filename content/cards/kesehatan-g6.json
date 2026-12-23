@@ -11,17 +11,27 @@
       "pemilik rumah sakit semata dalam ketentuan yang berlaku",
       "apotek",
       "petugas parkir",
-      "pasien yang kompeten atau keluarganya setelah mendapat penjelasan"
+      "Pasien setelah mendapat penjelasan yang memadai"
     ],
     "answerIndex": 4,
-    "explanation": "Informed consent (perlu dicek UU 29/2004).",
+    "explanation": "Persetujuan diberikan setelah Pasien mendapat penjelasan memadai (Pasal 293 ayat (2)); jika tidak cakap, dapat diberikan oleh yang mewakili (ayat (7)).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 293 ayat (2)",
+      "reference": "UU 17/2023 Pasal 293 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 293 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Persetujuan sebagaimana dimaksud pada ayat (1) diberikan setelah Pasien mendapat penjelasan yang memadai."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-002",
@@ -67,19 +77,29 @@
     "options": [
       "tidak diakui sama sekali",
       "tidak berlaku bagi pasien dewasa dalam ketentuan yang berlaku",
-      "dijamin sepanjang sesuai ketentuan",
+      "dijamin, kecuali tindakan untuk pencegahan penyakit menular dan penanggulangan KLB atau Wabah",
       "hanya berlaku di pasar",
       "dapat dipaksakan dokter"
     ],
     "answerIndex": 2,
-    "explanation": "Hak menolak tindakan (perlu dicek).",
+    "explanation": "Pasien berhak menolak atau menyetujui tindakan medis, kecuali yang diperlukan untuk pencegahan penyakit menular dan penanggulangan KLB/Wabah (Pasal 276 huruf d).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 276 huruf d",
+      "reference": "UU 17/2023 Pasal 276 huruf d"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 276 huruf d",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "d. menolak atau menyetujui tindakan medis, kecuali untuk tindakan medis yang diperlukan dalam rangka pencegahan penyakit menular dan penanggulangan KLB atau Wabah;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-004",
@@ -93,17 +113,27 @@
       "kepala desa semata dalam ketentuan yang berlaku",
       "pengacara semata",
       "pegawai bank",
-      "dokter atau dokter gigi dan tenaga kesehatan"
+      "setiap Tenaga Medis dan Tenaga Kesehatan yang memberikan Pelayanan Kesehatan perseorangan"
     ],
     "answerIndex": 4,
-    "explanation": "Rekam medis (perlu dicek).",
+    "explanation": "Setiap Tenaga Medis dan Tenaga Kesehatan yang memberikan Pelayanan Kesehatan perseorangan wajib membuat rekam medis (Pasal 296 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 296 ayat (1)",
+      "reference": "UU 17/2023 Pasal 296 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 296 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(1) Setiap Tenaga Medis dan Tenaga Kesehatan yang memberikan Pelayanan Kesehatan perseorangan wajib membuat rekam medis."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-005",
@@ -111,23 +141,33 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Rekam medis harus dirahasiakan kecuali…",
+    "question": "Terhadap rahasia Kesehatan pribadi Pasien, Tenaga Medis dan Tenaga Kesehatan…",
     "options": [
       "diminta media sosial dalam ketentuan yang berlaku",
       "diminta pedagang",
-      "diperintahkan undang-undang atau untuk kepentingan kesehatan pasien",
+      "wajib menyimpan rahasia Kesehatan pribadi Pasien, kecuali untuk kepentingan tertentu",
       "diminta tetangga",
       "diminta teman pasien"
     ],
     "answerIndex": 2,
-    "explanation": "Kerahasiaan rekam medis (perlu dicek).",
+    "explanation": "Tenaga Medis dan Tenaga Kesehatan wajib menyimpan rahasia kesehatan pasien; pembukaan hanya untuk kepentingan tertentu menurut Pasal 4 ayat (4) (Pasal 301 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 301 ayat (1)",
+      "reference": "UU 17/2023 Pasal 301 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 301 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(1) Setiap Tenaga Medis dan Tenaga Kesehatan dalam melaksanakan Pelayanan Kesehatan wajib menyimpan rahasia Kesehatan pribadi Pasien."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-006",
@@ -544,23 +584,33 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Dalam keadaan gawat darurat, tindakan medis dapat dilakukan tanpa persetujuan tertulis karena…",
+    "question": "Menurut UU 17/2023, tindakan medis tidak memerlukan persetujuan apabila…",
     "options": [
       "dokter ingin cepat pulang",
-      "nyawa pasien terancam",
+      "Pasien tidak cakap, memerlukan tindakan Gawat Darurat, dan tidak ada pihak yang dapat dimintai persetujuan",
       "keluarga tidak hadir",
       "pasien tidak punya kartu",
       "biaya belum jelas"
     ],
     "answerIndex": 1,
-    "explanation": "Keadaan darurat (perlu dicek).",
+    "explanation": "Jika Pasien tidak cakap, memerlukan tindakan Gawat Darurat, dan tidak ada pihak yang dapat dimintai persetujuan, persetujuan tidak diperlukan (Pasal 293 ayat (9)).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 293 ayat (9)",
+      "reference": "UU 17/2023 Pasal 293 ayat (9)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 293 ayat (9)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(9) Dalam hal keadaan Pasien sebagaimana dimaksud pada ayat (6) tidak cakap dan memerlukan tindakan Gawat Darurat, tetapi tidak ada pihak yang dapat dimintai persetujuan, tidak diperlukan persetujuan tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-022",
@@ -759,21 +809,31 @@
     "account": "rekam.medis",
     "question": "Dokter yang tidak memberikan penjelasan sebelum tindakan dapat melanggar…",
     "options": [
-      "hak pasien atas informasi",
+      "hak Pasien mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan",
       "hak waris keluarga",
       "hak paten rumah sakit dalam ketentuan yang berlaku",
       "hak cipta dokter",
       "hak merek apotek"
     ],
     "answerIndex": 0,
-    "explanation": "Hak informasi (perlu dicek).",
+    "explanation": "Pasien berhak mendapat penjelasan memadai mengenai pelayanan kesehatan yang diterimanya (Pasal 276 huruf b).",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 Pasal 276 huruf b",
+      "reference": "UU 17/2023 Pasal 276 huruf b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 276 huruf b",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-030",

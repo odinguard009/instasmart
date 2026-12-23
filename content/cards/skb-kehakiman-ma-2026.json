@@ -1728,15 +1728,25 @@
       "16"
     ],
     "answerIndex": 2,
-    "explanation": "UU 1/2023 menetapkan batas minimum usia pertanggungjawaban pidana anak 12 tahun, sejalan dengan UU SPPA.",
+    "explanation": "UU 1/2023 Pasal 40: Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun.",
     "simpleExplanation": "Anak di bawah 12 tahun belum dianggap bisa \"dihukum pidana\". Ia dibina, bukan dipenjara.",
     "source": {
-      "title": "UU No. 1 Tahun 2023 tentang KUHP (Nasional)",
-      "reference": "Ketentuan pertanggungjawaban pidana anak"
+      "title": "UU 1/2023",
+      "reference": "UU 1/2023 Pasal 40"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2023 Pasal 40",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-buku-kesatu.md",
+          "quote": "Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhp-korporasi",

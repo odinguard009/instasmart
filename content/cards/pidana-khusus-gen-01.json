@@ -79,14 +79,24 @@
       "UU 5/1997"
     ],
     "answerIndex": 2,
-    "explanation": "Narkotika: UU 35/2009.",
+    "explanation": "UU 35/2009 (judul menurut metadata JDIH BPK): - UU No. 35 Tahun 2009 tentang Narkotika: \"Pasal 111 sampai dengan Pasal 126 Undang-Undang Nomor 35 Tahun 2009",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Tipikor, UU TPPU, UU Narkotika, UU Psikotropika, UU Terorisme, UU TPPO)",
-      "reference": "UU 31/1999 jo. UU 20/2001, UU 8/2010, UU 35/2009, UU 5/1997, UU 15/2003, UU 21/2007 (belum dicek ke naskah)"
+      "title": "UU 35/2009 (judul menurut metadata JDIH BPK)",
+      "reference": "UU 35/2009 (judul menurut metadata JDIH BPK)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 35/2009 (judul menurut metadata JDIH BPK)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-pencabutan.md",
+          "quote": "- UU No. 35 Tahun 2009 tentang Narkotika: \"Pasal 111 sampai dengan Pasal 126 Undang-Undang Nomor 35 Tahun 2009"
+        }
+      ]
+    }
   },
   {
     "id": "pk-gen-004",
@@ -295,14 +305,24 @@
       "digunakan dalam pengobatan umum"
     ],
     "answerIndex": 1,
-    "explanation": "Golongan I dilarang digunakan untuk pengobatan.",
+    "explanation": "UU 35/2009 Penjelasan Pasal 6 ayat (1) huruf a: Ayat (1) Huruf a Dalam ketentuan ini yang dimaksud dengan ”Narkotika Golongan I” adalah Narkotika yang hanya dapat digunakan untuk tujuan pengembangan ilmu pengetahuan dan tidak digunakan dalam terapi, serta mempunyai potensi sangat tinggi mengakibatkan ketergantungan.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Tipikor, UU TPPU, UU Narkotika, UU Psikotropika, UU Terorisme, UU TPPO)",
-      "reference": "UU 31/1999 jo. UU 20/2001, UU 8/2010, UU 35/2009, UU 5/1997, UU 15/2003, UU 21/2007 (belum dicek ke naskah)"
+      "title": "UU 35/2009 Penjelasan",
+      "reference": "UU 35/2009 Penjelasan Pasal 6 ayat (1) huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 35/2009 Penjelasan Pasal 6 ayat (1) huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-35-2009-narkotika-teks-pasal.md",
+          "quote": "Ayat (1) Huruf a Dalam ketentuan ini yang dimaksud dengan ”Narkotika Golongan I” adalah Narkotika yang hanya dapat digunakan untuk tujuan pengembangan ilmu pengetahuan dan tidak digunakan dalam terapi, serta mempunyai potensi sangat tinggi mengakibatkan ketergantungan."
+        }
+      ]
+    }
   },
   {
     "id": "pk-gen-012",

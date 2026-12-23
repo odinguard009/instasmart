@@ -56,3 +56,4 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 Alasan untuk topik siber dikelompokkan otomatis berdasarkan kata kunci, bukan hasil tinjauan satu per satu.
 Alasan untuk topik kesehatan, konsumen-persaingan, dan siber dikelompokkan otomatis berdasarkan kata kunci, bukan hasil tinjauan satu per satu.
 - Etika hakim: alasan ditetapkan per kartu dengan membaca soal dan kuncinya, lalu dikelompokkan menurut jenis alasan; bukan telaah ahli.
+- Peradilan militer: alasan dikelompokkan per kartu; kartu berlabel umum belum dicari menyeluruh di seluruh naskah.

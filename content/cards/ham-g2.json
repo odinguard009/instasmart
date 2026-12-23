@@ -312,23 +312,33 @@
     "topicId": "ham",
     "subTopicId": "konsep-ham",
     "account": "ham.harian",
-    "question": "Komisi Nasional Hak Asasi Manusia (Komnas HAM) dibentuk berdasarkan…",
+    "question": "Sebelum diatur dalam UU 39/1999, Komnas HAM dibentuk berdasarkan…",
     "options": [
-      "UU 39/1999",
-      "UU 26/2000",
-      "UU 16/2004",
-      "UU 13/2006",
-      "UU 2/2002"
+      "Keputusan Presiden Nomor 50 Tahun 1993",
+      "Undang-Undang Nomor 26 Tahun 2000",
+      "Undang-Undang Nomor 16 Tahun 2004",
+      "Undang-Undang Nomor 13 Tahun 2006",
+      "Undang-Undang Nomor 2 Tahun 2002"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 75 UU 39/1999.",
+    "explanation": "Komnas HAM semula dibentuk dengan Keputusan Presiden Nomor 50 Tahun 1993 dan dinyatakan sebagai Komnas HAM menurut UU 39/1999 (Ketentuan Peralihan UU 39/1999).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UUD NRI 1945, UU 39/1999, UU 26/2000 (teks Wikisumber; perubahan pasca-terbit belum dibandingkan)"
+      "title": "UU 39/1999 Ketentuan Peralihan ayat (2) huruf a",
+      "reference": "UU 39/1999 Ketentuan Peralihan ayat (2) huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 39/1999 Ketentuan Peralihan ayat (2) huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-kemenkeu.md",
+          "quote": "Komnas HAM yang dibentuk berdasarkan Keputusan Presiden Nomor 50 Tahun 1993 tentang Komisi NasionaI Hak Asasi Manusia dinyatakan sebagai Komnas HAM menurut Undang-undang ini;"
+        }
+      ]
+    }
   },
   {
     "id": "ham-g2-011",

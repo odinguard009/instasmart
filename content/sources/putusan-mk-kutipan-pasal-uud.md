@@ -91,3 +91,78 @@ Pasal 31 ayat (4) UUD 1945 yang menyatakan , “Negara memprioritaskan anggaran 
 https://s.mkri.id/public/content/persidangan/putusan/51%20PUU%202011-TELAH%20BACA%2014-8-2012.pdf
 
 Pasal 34 ayat (2) UUD 1945 yang berbunyi:" Negara mengembangkan sistem jaminan sosial bagi seluruh rakyat dan memberdayakan masyarakat yang lemah dan tidak mampu sesuai dengan martabat kemanusiaan"
+
+## Pasal 22E ayat (1)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_8570_1657169417.pdf
+
+Pasal 22E ayat (1) UUD 1945 yang menyatakan: “Pemilihan Umum dilaksanakan secara langsung, bebas, rahasia, jujur, dan adil setiap lima tahun sekali”
+
+## Pasal 28B ayat (2)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_5340.pdf
+
+Pasal 28B ayat (2) UUD 1945: “Setiap anak berhak atas kelangsungan hidup, tumbuh, dan berkembang serta berhak atas perlindungan dari kekerasan dan diskriminasi”
+
+## Pasal 28C ayat (1)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_5340.pdf
+
+Pasal 28C ayat (1) UUD 1945: “Setiap orang berhak mengembangkan diri melalui pemenuhan kebutuhan dasarnya , berhak mendapat pendidik an dan memperoleh manfaat dari ilmu pengetahuan dan teknologi, seni dan budaya, demi meningkatkan kualitas hidupnya dan demi kesejahteraan umat manusia”
+
+## Pasal 28G ayat (1)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_8062.pdf
+
+Pasal 28G ayat (1): “Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda yang di bawah kekuasaannya, serta berhak atas rasa aman dan perlindungan dari ancaman ketakutan untuk berbuat atau tidak berbuat sesuatu yang merupakan hak asasi.
+
+## Pasal 28H ayat (1)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_8062.pdf
+
+Pasal 28H ayat (1): “Setiap orang berhak hidup sejahtera lahir batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang bak dan sehat serta berhak memperoleh pelayanan kesehatan”
+
+## Pasal 28H ayat (3)
+https://s.mkri.id/public/content/persidangan/putusan/51%20PUU%202011-TELAH%20BACA%2014-8-2012.pdf
+
+Pasal 28H ayat (3) UUD 1945 berbunyi, "Setiap orang berhak atas jaminan sosial yang memungkinkan pengembangan dirinya secara utuh sebagai manusia yang bermartabat"
+
+## Pasal 28I ayat (2)
+https://s.mkri.id/public/content/persidangan/putusan/76_PUU-XII_2014.pdf
+
+Pasal 28I ayat (2) Setiap orang berhak bebas dari perlakuan yang bersifat diskriminatif atas dasar apa pun dan berhak mendapatkan perlindungan terhadap perlakuan yang bersifat diskriminatif itu.
+
+## Pasal 28I ayat (3)
+https://mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%20No%2024-PUU-VIII-2010.pdf
+
+Pasal 28I ayat (3): “Identitas budaya dan hak masyarakat dihormati selaras dengan perkembangan zaman dan peradaban.
+
+## Pasal 28I ayat (4)
+https://s.mkri.id/public/content/persidangan/putusan/32_PUU-XIV_2016.pdf
+
+Pasal 28I ayat (4) dan ayat (5) UUD 1945 berbunyi: “(4) Perlindungan, pemajuan, penegakan, dan pemenuhan hak asasi manusia adalah tanggung jawab negara, terutama pemerintah.
+
+## Pasal 28J ayat (1)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_8690_1664462306.pdf
+
+Pasal 28J ayat (1) UUD 1945, yang menyatakan: “Setiap orang wajib menghormati hak asasi manusia orang lain dalam tertib kehidupan bermasyarakat, berbangsa, dan bernegara.
+
+## Pasal 29 ayat (2)
+https://mkri.id/public/content/persidangan/putusan/97_PUU-XIV_2016.pdf
+
+Pasal 29 ayat (2) UUD 1945 menegaskan, “Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu”
+
+## Pasal 31 ayat (2)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_5340.pdf
+
+Pasal 31 ayat (2) UUD 1945 setiap warga negara wajib mengikuti pendidikan dasar.
+
+## Pasal 32 ayat (2)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_8062.pdf
+
+Pasal 32 ayat (2): Negara menghormati dan memelihara Bahasa Daerah sebagai kekayaan budaya nasional.
+
+## Pasal 33 ayat (2)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_8062.pdf
+
+Pasal 33 ayat (2): Cabang-cabang produksi yang penting bagi Negara dan menguasai hajat hidup orang banyak dikuasai oleh Negara; Pasal 33 ayat (3): Bumi, air dan kekayaan alam yang terkandung di dalamnya dikuasai Negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat.
+
+## Pasal 33 ayat (3)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13340_1761798513.pdf
+
+Pasal 33 ayat (3) UUD NRI 1945 “Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat”

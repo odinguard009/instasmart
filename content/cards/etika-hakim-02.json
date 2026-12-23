@@ -1343,21 +1343,30 @@
     "account": "pakhoot.bijak",
     "question": "Butir 3.3 (3) KEPPH tentang partai politik melarang hakim…",
     "options": [
-      "Menjadi pengurus/anggota parpol atau terbuka mendukung parpol",
+      "Menjadi pengurus/anggota partai politik atau terbuka menyatakan dukungan pada partai politik",
       "Membaca berita tentang partai politik",
       "Memiliki anggota keluarga yang menjadi anggota atau simpatisan parpol",
       "Memberikan suara dalam pemilihan umum"
     ],
     "answerIndex": 0,
-    "explanation": "Butir 3.3 (3), juga melarang keterlibatan dalam kegiatan yang dapat menimbulkan persangkaan beralasan bahwa hakim mendukung parpol.",
+    "explanation": "KEPPH butir 3.3 (3): Hakim tidak boleh menjadi pengurus atau anggota dari partai politik atau secara terbuka menyatakan dukungan terhadap salah satu partai politik",
     "source": {
-      "title": "Keputusan Bersama Ketua MA dan Ketua KY No. 047/KMA/SKB/IV/2009 dan No. 02/SKB/P.KY/IV/2009 tentang Kode Etik dan Pedoman Perilaku Hakim",
-      "reference": "Butir 3.3 (3)",
-      "url": "https://kepaniteraan.mahkamahagung.go.id/images/artikel/kode%20etik%20dan%20pedoman%20perilaku%20hakim%20ma%20ky.pdf"
+      "title": "KEPPH 2009",
+      "reference": "KEPPH butir 3.3 (3)"
     },
     "status": "draft",
     "createdAt": "2026-11-12",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH butir 3.3 (3)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009.md",
+          "quote": "Hakim tidak boleh menjadi pengurus atau anggota dari partai politik atau secara terbuka menyatakan dukungan terhadap salah satu partai politik"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-kp-mandiri-eksekutif",

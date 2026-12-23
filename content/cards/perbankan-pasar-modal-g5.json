@@ -409,23 +409,33 @@
     "topicId": "perbankan-pasar-modal",
     "subTopicId": "pasar-modal",
     "account": "saldo.aman",
-    "question": "Manipulasi pasar dilarang karena…",
+    "question": "Menurut Pasal 91 UU Pasar Modal, setiap pihak dilarang melakukan tindakan dengan tujuan…",
     "options": [
       "meningkatkan transparansi",
       "menaikkan pendapatan pajak",
       "memberi hadiah",
-      "menciptakan harga semu atau menyesatkan investor",
+      "menciptakan gambaran semu atau menyesatkan mengenai perdagangan atau harga Efek",
       "membuat bursa lebih ramai secara wajar dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Manipulasi pasar (perlu dicek).",
+    "explanation": "Pasal 91 UU 8/1995 (sebagaimana diubah UU 4/2023): Setiap Pihak dilarang melakukan tindakan baik langsung maupun tidak langsung dengan tujuan untuk menciptakan gambaran semu atau menyesatkan mengenai kegiatan perdagangan, keadaan pasar, atau harga Efek",
     "source": {
-      "title": "Latihan buatan sendiri (UU 10/1998 perbankan, UU 21/2011 OJK, UU 23/1999 Bank Indonesia, UU 8/1995 pasar modal, UU 24/2004 LPS)",
-      "reference": "UU 10/1998; UU 21/2011; UU 23/1999 jo. UU 3/2004; UU 8/1995; UU 24/2004 (perlu dicek naskah resmi)"
+      "title": "UU 8/1995",
+      "reference": "Pasal 91 UU 8/1995 (sebagaimana diubah UU 4/2023)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "Pasal 91 UU 8/1995 (sebagaimana diubah UU 4/2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1995-pasar-modal.md",
+          "quote": "Setiap Pihak dilarang melakukan tindakan baik langsung maupun tidak langsung dengan tujuan untuk menciptakan gambaran semu atau menyesatkan mengenai kegiatan perdagangan, keadaan pasar, atau harga Efek"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g5-017",

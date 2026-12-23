@@ -545,23 +545,33 @@
     "topicId": "perbankan-pasar-modal",
     "subTopicId": "pasar-modal",
     "account": "saldo.aman",
-    "question": "Dividen adalah…",
+    "question": "Menurut UU 40/2007, laba bersih setelah penyisihan cadangan yang dibagikan kepada pemegang saham disebut…",
     "options": [
       "pajak kendaraan",
       "bunga pinjaman bank",
       "biaya administrasi rekening dalam ketentuan yang berlaku",
-      "bagian laba yang dibagikan kepada pemegang saham",
+      "dividen",
       "hadiah undian"
     ],
     "answerIndex": 3,
-    "explanation": "Dividen (perlu dicek).",
+    "explanation": "UU 40/2007 Pasal 71 ayat (2): Seluruh laba bersih setelah dikurangi penyisihan untuk cadangan sebagaimana dimaksud dalam Pasal 70 ayat (1) dibagikan kepada pemegang saham sebagai dividen, kecuali ditentukan lain dalam RUPS.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK (perlu dicek naskah resmi)"
+      "title": "UU 40/2007",
+      "reference": "UU 40/2007 Pasal 71 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 40/2007 Pasal 71 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Seluruh laba bersih setelah dikurangi penyisihan untuk cadangan sebagaimana dimaksud dalam Pasal 70 ayat (1) dibagikan kepada pemegang saham sebagai dividen, kecuali ditentukan lain dalam RUPS."
+        }
+      ]
+    }
   },
   {
     "id": "pbpm-g6-020",

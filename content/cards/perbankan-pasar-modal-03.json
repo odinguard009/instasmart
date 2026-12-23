@@ -525,14 +525,24 @@
       "pajak penghasilan karyawan"
     ],
     "answerIndex": 0,
-    "explanation": "Dividen adalah pembagian laba kepada pemegang saham.",
+    "explanation": "UU 40/2007 Pasal 71 ayat (2): Seluruh laba bersih setelah dikurangi penyisihan untuk cadangan sebagaimana dimaksud dalam Pasal 70 ayat (1) dibagikan kepada pemegang saham sebagai dividen, kecuali ditentukan lain dalam RUPS.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "title": "UU 40/2007",
+      "reference": "UU 40/2007 Pasal 71 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 40/2007 Pasal 71 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "Seluruh laba bersih setelah dikurangi penyisihan untuk cadangan sebagaimana dimaksud dalam Pasal 70 ayat (1) dibagikan kepada pemegang saham sebagai dividen, kecuali ditentukan lain dalam RUPS."
+        }
+      ]
+    }
   },
   {
     "id": "bank-gen-021",

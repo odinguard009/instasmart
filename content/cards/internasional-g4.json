@@ -218,7 +218,7 @@
     "topicId": "internasional",
     "subTopicId": "yurisdiksi-negara",
     "account": "lintas.negara",
-    "question": "Zona ekonomi eksklusif menurut UNCLOS 1982 memiliki lebar maksimal…",
+    "question": "Menurut UU 43/2008, batas terluar Zona Ekonomi Eksklusif Indonesia sejauh…",
     "options": [
       "500 mil laut dalam ketentuan yang berlaku",
       "24 mil laut",
@@ -227,14 +227,24 @@
       "12 mil laut"
     ],
     "answerIndex": 3,
-    "explanation": "UNCLOS 1982 Pasal 57 (perlu dicek).",
+    "explanation": "UU 43/2008 Pasal 1 angka 8: Zona Ekonomi Eksklusif Indonesia adalah suatu area di luar dan berdampingan dengan laut teritorial Indonesia sebagaimana dimaksud dalam Undang-Undang yang mengatur mengenai perairan Indonesia dengan batas terluar 200 (dua ratus) mil laut dari garis pangkal",
     "source": {
-      "title": "Latihan buatan sendiri (hukum internasional: sumber hukum, perjanjian, yurisdiksi, dan Mahkamah Internasional)",
-      "reference": "Statuta Mahkamah Internasional Pasal 38; Konvensi Wina 1969; UNCLOS 1982 (perlu dicek naskah resmi)"
+      "title": "UU 43/2008",
+      "reference": "UU 43/2008 Pasal 1 angka 8"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 43/2008 Pasal 1 angka 8",
+      "quotes": [
+        {
+          "sourceFile": "uu-43-2008-wilayah-negara.md",
+          "quote": "Zona Ekonomi Eksklusif Indonesia adalah suatu area di luar dan berdampingan dengan laut teritorial Indonesia sebagaimana dimaksud dalam Undang-Undang yang mengatur mengenai perairan Indonesia dengan batas terluar 200 (dua ratus) mil laut dari garis pangkal"
+        }
+      ]
+    }
   },
   {
     "id": "internasional-g4-010",

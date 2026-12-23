@@ -274,14 +274,24 @@
       "surat lurah"
     ],
     "answerIndex": 0,
-    "explanation": "Pengesahan perjanjian (UU 24/2000).",
+    "explanation": "UU 24/2000 Pasal 9 ayat (2): (2) Pengesahan perjanjian internasional sebagaimana dimaksud dalam ayat (1) dilakukan dengan undang-undang atau keputusan presiden.",
     "source": {
-      "title": "Latihan buatan sendiri (hukum internasional: Statuta ICJ, Konvensi Wina 1969, UNCLOS 1982, hukum laut dan yurisdiksi)",
-      "reference": "Statuta ICJ; Konvensi Wina 1969; UNCLOS 1982 (belum dicek ke naskah resmi)"
+      "title": "UU 24/2000",
+      "reference": "UU 24/2000 Pasal 9 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 24/2000 Pasal 9 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2000-perjanjian-internasional.md",
+          "quote": "(2) Pengesahan perjanjian internasional sebagaimana dimaksud dalam ayat (1) dilakukan dengan undang-undang atau keputusan presiden."
+        }
+      ]
+    }
   },
   {
     "id": "internasional-g3-012",
@@ -515,7 +525,7 @@
     "topicId": "internasional",
     "subTopicId": "yurisdiksi-negara",
     "account": "lintas.negara",
-    "question": "Zona tambahan (contiguous zone) diukur sejauh…",
+    "question": "Menurut UU 43/2008, Zona Tambahan Indonesia diukur sejauh…",
     "options": [
       "24 mil laut dari garis pangkal",
       "3 mil laut",
@@ -524,14 +534,24 @@
       "50 mil laut"
     ],
     "answerIndex": 0,
-    "explanation": "Zona tambahan.",
+    "explanation": "UU 43/2008 Pasal 1 angka 7: Zona Tambahan Indonesia adalah zona yang lebarnya tidak melebihi 24 (dua puluh empat) mil laut yang diukur dari garis pangkal",
     "source": {
-      "title": "Latihan buatan sendiri (hukum internasional: Statuta ICJ, Konvensi Wina 1969, UNCLOS 1982, hukum laut dan yurisdiksi)",
-      "reference": "Statuta ICJ; Konvensi Wina 1969; UNCLOS 1982 (belum dicek ke naskah resmi)"
+      "title": "UU 43/2008",
+      "reference": "UU 43/2008 Pasal 1 angka 7"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 43/2008 Pasal 1 angka 7",
+      "quotes": [
+        {
+          "sourceFile": "uu-43-2008-wilayah-negara.md",
+          "quote": "Zona Tambahan Indonesia adalah zona yang lebarnya tidak melebihi 24 (dua puluh empat) mil laut yang diukur dari garis pangkal"
+        }
+      ]
+    }
   },
   {
     "id": "internasional-g3-022",

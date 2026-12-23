@@ -245,7 +245,7 @@
     "topicId": "internasional",
     "subTopicId": "yurisdiksi-negara",
     "account": "teori.hukum.santai",
-    "question": "Landas kontinen menurut UNCLOS adalah…",
+    "question": "Menurut UU 43/2008, Landas Kontinen Indonesia meliputi…",
     "options": [
       "dasar laut dan tanah di bawahnya yang merupakan kelanjutan alamiah wilayah daratan",
       "pulau buatan",
@@ -254,14 +254,24 @@
       "kapal tenggelam"
     ],
     "answerIndex": 0,
-    "explanation": "Landas kontinen.",
+    "explanation": "UU 43/2008 Pasal 1 angka 9: Landas Kontinen Indonesia adalah meliputi dasar laut dan tanah di bawahnya dari area di bawah permukaan laut yang terletak di luar laut teritorial, sepanjang kelanjutan alamiah wilayah daratan",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum hukum internasional)",
-      "reference": "Pengetahuan umum hukum internasional (belum dicek ke naskah)"
+      "title": "UU 43/2008",
+      "reference": "UU 43/2008 Pasal 1 angka 9"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 43/2008 Pasal 1 angka 9",
+      "quotes": [
+        {
+          "sourceFile": "uu-43-2008-wilayah-negara.md",
+          "quote": "Landas Kontinen Indonesia adalah meliputi dasar laut dan tanah di bawahnya dari area di bawah permukaan laut yang terletak di luar laut teritorial, sepanjang kelanjutan alamiah wilayah daratan"
+        }
+      ]
+    }
   },
   {
     "id": "intl-gen-055",
@@ -374,14 +384,24 @@
       "persetujuan penuh"
     ],
     "answerIndex": 2,
-    "explanation": "Reservasi.",
+    "explanation": "UU 24/2000 Pasal 1 angka 5: Pensyaratan (Reservation) adalah pernyataan sepihak suatu negara untuk tidak menerima berlakunya ketentuan tertentu",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum hukum internasional)",
-      "reference": "Pengetahuan umum hukum internasional (belum dicek ke naskah)"
+      "title": "UU 24/2000",
+      "reference": "UU 24/2000 Pasal 1 angka 5"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 24/2000 Pasal 1 angka 5",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2000-perjanjian-internasional.md",
+          "quote": "Pensyaratan (Reservation) adalah pernyataan sepihak suatu negara untuk tidak menerima berlakunya ketentuan tertentu"
+        }
+      ]
+    }
   },
   {
     "id": "intl-gen-060",

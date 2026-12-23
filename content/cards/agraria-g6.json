@@ -145,23 +145,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak milik tanah dapat beralih melalui…",
+    "question": "Menurut Pasal 37 ayat (1) PP 24/1997, peralihan hak atas tanah melalui pemindahan hak antara lain berupa…",
     "options": [
       "undian semata",
       "penyerahan kepada kepala desa semata",
       "pembakaran sertifikat semata",
       "penjualan kepada warga asing semata",
-      "pewarisan, jual beli, atau hibah"
+      "jual beli, tukar menukar, atau hibah"
     ],
     "answerIndex": 4,
-    "explanation": "Peralihan hak milik. Dasar: UU 5/1960 Pasal 20 ayat (2) dan 26.",
+    "explanation": "PP 24/1997 Pasal 37 ayat (1): Peralihan hak atas tanah dan hak milik atas satuan rumah susun melalui jual beli, tukar menukar, hibah, pemasukan dalam peusahaan dan perbuatan hukum pemindahan hak lainnya",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/1960 tentang UUPA; PP 24/1997 tentang Pendaftaran Tanah; UUD NRI 1945 Pasal 33)",
-      "reference": "UU 5/1960 Pasal 20 ayat (2) dan 26"
+      "title": "PP 24/1997",
+      "reference": "PP 24/1997 Pasal 37 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PP 24/1997 Pasal 37 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "pp-24-1997-pendaftaran-tanah-teks-pasal.md",
+          "quote": "Peralihan hak atas tanah dan hak milik atas satuan rumah susun melalui jual beli, tukar menukar, hibah, pemasukan dalam peusahaan dan perbuatan hukum pemindahan hak lainnya"
+        }
+      ]
+    }
   },
   {
     "id": "agr-g6-006",

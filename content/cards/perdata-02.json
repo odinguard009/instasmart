@@ -2222,19 +2222,28 @@
     "options": [
       "Tercatat sebagai ahli waris dalam wasiat",
       "Hadir di tempat kejadian saat korban wafat",
-      "Lazim dapat nafkah dari pekerjaan korban",
+      "Suami/istri, anak, atau orang tua korban yang lazimnya mendapat nafkah dari pekerjaan korban",
       "Tinggal serumah dengan korban saat kejadian"
     ],
     "answerIndex": 2,
-    "explanation": "Ganti ruginya dinilai menurut kedudukan dan kekayaan kedua belah pihak serta menurut keadaan. Dasar: Pasal 1370: “Dalam hal pembunuhan dengan sengaja atau kematian seseorang karena kurang hati-hatinya orang lain, suami atau istri yang ditinggalkan, anak atau orangtua korban yang lazimnya mendapat nafkah dan pekerjaan korban, berhak menuntut ganti rugi yang harus dinilai menurut kedudukan dan kekayaan kedua …”",
+    "explanation": "KUH Perdata Pasal 1370: Dalam hal pembunuhan dengan sengaja atau kematian seseorang karena kurang hati-hatinya orang lain, suami atau istri yang ditinggalkan, anak atau orangtua korban yang lazimnya mendapat nafkah dan pekerjaan korban, berhak",
     "source": {
-      "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "KUHPerdata Pasal 1370",
-      "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
+      "title": "KUH Perdata",
+      "reference": "KUH Perdata Pasal 1370"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUH Perdata Pasal 1370",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Dalam hal pembunuhan dengan sengaja atau kematian seseorang karena kurang hati-hatinya orang lain, suami atau istri yang ditinggalkan, anak atau orangtua korban yang lazimnya mendapat nafkah dan pekerjaan korban, berhak"
+        }
+      ]
+    }
   },
   {
     "id": "perdata-bw4-luka-cacat",

@@ -892,23 +892,33 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Kewajiban pembukuan bagi wajib pajak tertentu bertujuan untuk…",
+    "question": "Menurut UU KUP, pembukuan adalah proses pencatatan yang dilakukan secara teratur untuk mengumpulkan data yang antara lain meliputi…",
     "options": [
       "menutup usaha",
       "membuat kertas kosong",
-      "mencatat penghasilan dan biaya secara teratur",
+      "harta, kewajiban, modal, penghasilan dan biaya",
       "memperbanyak surat",
       "menaikkan pajak tanpa dasar atau sejenisnya"
     ],
     "answerIndex": 2,
-    "explanation": "Pembukuan. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 28 ayat (7).",
+    "explanation": "UU KUP Pasal 1 angka 29: Pembukuan adalah suatu proses pencatatan yang dilakukan secara teratur untuk mengumpulkan data dan informasi keuangan yang meliputi harta, kewajiban, modal, penghasilan dan biaya",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN dan UU HPP)",
-      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 28 ayat (7)"
+      "title": "UU KUP",
+      "reference": "UU KUP Pasal 1 angka 29"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU KUP Pasal 1 angka 29",
+      "quotes": [
+        {
+          "sourceFile": "uu-kup-konsolidasi.md",
+          "quote": "Pembukuan adalah suatu proses pencatatan yang dilakukan secara teratur untuk mengumpulkan data dan informasi keuangan yang meliputi harta, kewajiban, modal, penghasilan dan biaya"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g4-033",

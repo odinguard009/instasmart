@@ -660,23 +660,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak tanggungan dibuat dengan akta…",
+    "question": "Menurut UU 4/1996, pejabat umum yang berwenang membuat akta pembebanan hak atas tanah adalah…",
     "options": [
       "kepala desa",
       "notaris saja",
-      "pejabat pembuat akta tanggungan (PPAT)",
+      "PPAT (Pejabat Pembuat Akta Tanah)",
       "hakim",
       "camat"
     ],
     "answerIndex": 2,
-    "explanation": "APHT dibuat PPAT.",
+    "explanation": "UU 4/1996 Pasal 1 angka 4: Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, adalah pejabat umum yang diberi wewenang untuk membuat akta pemindahan hak atas tanah, akta pembebanan hak atas tanah",
     "source": {
-      "title": "Latihan buatan sendiri (UUPA UU 5/1960, PP 24/1997, PP 18/2021)",
-      "reference": "UU 5/1960 (UUPA); PP 24/1997; PP 18/2021 (belum dicek ke naskah resmi)"
+      "title": "UU 4/1996",
+      "reference": "UU 4/1996 Pasal 1 angka 4"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 4/1996 Pasal 1 angka 4",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-1996-hak-tanggungan-teks-pasal.md",
+          "quote": "Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, adalah pejabat umum yang diberi wewenang untuk membuat akta pemindahan hak atas tanah, akta pembebanan hak atas tanah"
+        }
+      ]
+    }
   },
   {
     "id": "agraria-gen-022",

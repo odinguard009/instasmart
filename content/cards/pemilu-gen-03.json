@@ -145,14 +145,24 @@
       "KPU"
     ],
     "answerIndex": 4,
-    "explanation": "KPU menetapkan DCT.",
+    "explanation": "UU 7/2017 Pasal 256 ayat (1): KPU menetapkan daftar calon tetap anggota DPR.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017",
+      "reference": "UU 7/2017 Pasal 256 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 256 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-teks-pasal.md",
+          "quote": "KPU menetapkan daftar calon tetap anggota DPR."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-106",

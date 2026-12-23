@@ -468,14 +468,24 @@
       "notaris"
     ],
     "answerIndex": 0,
-    "explanation": "Pewaris: orang yang meninggal dunia.",
+    "explanation": "KHI Pasal 171 huruf b: Pewaris adalah orang yang pada saat meninggalnya atau yang dinyatakan meninggal berdasarkan putusan Pengadilan beragama Islam, meninggalkan ahli waris dan harta peninggalan.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
-      "reference": "UU 1/1974, KHI Inpres 1/1991, KUH Perdata Buku II (belum dicek ke naskah)"
+      "title": "KHI",
+      "reference": "KHI Pasal 171 huruf b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 171 huruf b",
+      "quotes": [
+        {
+          "sourceFile": "khi-kewarisan-hibah.md",
+          "quote": "Pewaris adalah orang yang pada saat meninggalnya atau yang dinyatakan meninggal berdasarkan putusan Pengadilan beragama Islam, meninggalkan ahli waris dan harta peninggalan."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-017",

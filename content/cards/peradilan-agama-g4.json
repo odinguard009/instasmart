@@ -348,21 +348,31 @@
     "account": "serambi.syariah",
     "question": "Akad mudharabah adalah kerja sama antara…",
     "options": [
-      "pemilik modal dan pengelola usaha dengan bagi hasil",
+      "pemilik modal dan pengelola dana dengan pembagian keuntungan",
       "RT dan RW",
       "pejabat dan pedagang",
       "pemerintah dan rakyat",
       "dua pedagang kaki lima dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Mudharabah.",
+    "explanation": "UU 21/2008 Penjelasan Pasal 19: lam Pembiayaan adalah Akad kerja sama suatu usaha antara pihak pertama ( malik, shahibul mal , atau Bank Syariah) yang menyediakan seluruh modal dan pihak kedua ( 'amil, mudharib , atau Nasabah) yang bertindak selaku pengelola dana dengan membagi keuntungan usaha sesuai dengan kesepakatan yang dituangkan dalam Akad",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Penjelasan",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "lam Pembiayaan adalah Akad kerja sama suatu usaha antara pihak pertama ( malik, shahibul mal , atau Bank Syariah) yang menyediakan seluruh modal dan pihak kedua ( 'amil, mudharib , atau Nasabah) yang bertindak selaku pengelola dana dengan membagi keuntungan usaha sesuai dengan kesepakatan yang dituangkan dalam Akad"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-013",

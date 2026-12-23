@@ -413,21 +413,31 @@
     "account": "ham.harian",
     "question": "Pengadilan HAM ad hoc dibentuk berdasarkan…",
     "options": [
-      "rekomendasi DPR",
+      "usul Dewan Perwakilan Rakyat",
       "putusan MK",
       "perintah presiden tanpa DPR",
       "keputusan KPK",
       "surat MA"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 43 ayat (2) UU 26/2000: Pengadilan HAM ad hoc dibentuk atas usul DPR dengan Keputusan Presiden.",
+    "explanation": "UU 26/2000 Pasal 43 ayat (2): (2) Pengadilan HAM ad hoc sebagaimana dimaksud dalam ayat (1) dibentuk atas usul Dewan Perwakilan Rakyat Republik Indonesia berdasarkan peristiwa tertentu dengan Keputusan Presiden.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UU 26/2000 (teks asli, Wikisumber)"
+      "title": "UU 26/2000",
+      "reference": "UU 26/2000 Pasal 43 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 26/2000 Pasal 43 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham-teks-pasal.md",
+          "quote": "(2) Pengadilan HAM ad hoc sebagaimana dimaksud dalam ayat (1) dibentuk atas usul Dewan Perwakilan Rakyat Republik Indonesia berdasarkan peristiwa tertentu dengan Keputusan Presiden."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g2-015",

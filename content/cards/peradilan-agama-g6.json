@@ -365,19 +365,29 @@
     "options": [
       "pemberi pinjaman dan peminjam dengan bunga tetap dalam ketentuan yang berlaku",
       "dua pegawai bank semata",
-      "pemilik modal dan pengelola usaha dengan bagi hasil",
+      "pemilik modal dan pengelola dana dengan pembagian keuntungan",
       "dua pedagang yang saling membayar bunga",
       "pemerintah dan rakyat tanpa perjanjian"
     ],
     "answerIndex": 2,
-    "explanation": "Akad mudharabah (perlu dicek).",
+    "explanation": "UU 21/2008 Penjelasan Pasal 19: lam Pembiayaan adalah Akad kerja sama suatu usaha antara pihak pertama ( malik, shahibul mal , atau Bank Syariah) yang menyediakan seluruh modal dan pihak kedua ( 'amil, mudharib , atau Nasabah) yang bertindak selaku pengelola dana dengan membagi keuntungan usaha sesuai dengan kesepakatan yang dituangkan dalam Akad",
     "source": {
-      "title": "Latihan buatan sendiri (UU 3/2006 jo. UU 50/2009 jo. UU 21/2008 tentang Peradilan Agama; KHI; UU 3/2006 tentang PA)",
-      "reference": "UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHI Inpres 1/1991 (perlu dicek naskah resmi)"
+      "title": "UU 21/2008 Penjelasan",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "lam Pembiayaan adalah Akad kerja sama suatu usaha antara pihak pertama ( malik, shahibul mal , atau Bank Syariah) yang menyediakan seluruh modal dan pihak kedua ( 'amil, mudharib , atau Nasabah) yang bertindak selaku pengelola dana dengan membagi keuntungan usaha sesuai dengan kesepakatan yang dituangkan dalam Akad"
+        }
+      ]
+    }
   },
   {
     "id": "pa-g6-015",

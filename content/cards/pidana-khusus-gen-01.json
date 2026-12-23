@@ -450,17 +450,27 @@
       "Ombudsman",
       "Komisi Yudisial",
       "Mahkamah Agung",
-      "KPK"
+      "Komisi Pemberantasan Tindak Pidana Korupsi (KPK)"
     ],
     "answerIndex": 3,
-    "explanation": "Laporan gratifikasi ke KPK.",
+    "explanation": "UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (1): (1) Ketentuan sebagaimana dimaksud dalam Pasal 12 B ayat (1) tidak berlaku, jika penerima melaporkan gratifikasi yang diterimanya kepada Komisi Pemberantasan Tindak Pidana Korupsi.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Tipikor, UU TPPU, UU Narkotika, UU Psikotropika, UU Terorisme, UU TPPO)",
-      "reference": "UU 31/1999 jo. UU 20/2001, UU 8/2010, UU 35/2009, UU 5/1997, UU 15/2003, UU 21/2007 (belum dicek ke naskah)"
+      "title": "UU 31/1999 jo. UU 20/2001",
+      "reference": "UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1999-tipikor-teks-pasal.md",
+          "quote": "(1) Ketentuan sebagaimana dimaksud dalam Pasal 12 B ayat (1) tidak berlaku, jika penerima melaporkan gratifikasi yang diterimanya kepada Komisi Pemberantasan Tindak Pidana Korupsi."
+        }
+      ]
+    }
   },
   {
     "id": "pk-gen-018",

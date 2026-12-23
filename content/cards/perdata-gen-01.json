@@ -885,20 +885,30 @@
     "account": "bw.receh",
     "question": "Kuasa adalah pemberian wewenang oleh…",
     "options": [
-      "pemberi kuasa kepada penerima kuasa",
+      "seseorang kepada orang lain yang menerimanya",
       "hakim kepada jaksa",
       "presiden kepada menteri",
       "notaris kepada klien"
     ],
     "answerIndex": 0,
-    "explanation": "Kuasa adalah pemberian wewenang bertindak atas nama pemberi.",
+    "explanation": "KUHPerdata Pasal 1792: Pemberian kuasa ialah suatu persetujuan yang berisikan pemberian kekuasaan kepada orang lain yang menerimanya untuk melaksanakan sesuatu atas nama orang yang memberikan kuasa.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum KUHPerdata)",
-      "reference": "KUH Perdata (belum dicek ke naskah)"
+      "title": "KUHPerdata",
+      "reference": "KUHPerdata Pasal 1792"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPerdata Pasal 1792",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-teks-pasal.md",
+          "quote": "Pemberian kuasa ialah suatu persetujuan yang berisikan pemberian kekuasaan kepada orang lain yang menerimanya untuk melaksanakan sesuatu atas nama orang yang memberikan kuasa."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-gen-033",

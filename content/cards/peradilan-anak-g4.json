@@ -1177,23 +1177,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "batas-umur",
     "account": "ruang.anak",
-    "question": "Batas usia anak yang dapat menjalani diversi dikaitkan dengan…",
+    "question": "Anak melakukan tindak pidana sebelum genap 18 tahun dan diajukan ke sidang setelah umur 18 tetapi belum 21 tahun. Menurut Pasal 20 UU 11/2012…",
     "options": [
       "usia saat bebas",
       "usia saat diadili sesuai ketentuan",
       "usia saat bekerja",
-      "usia saat tindak pidana dilakukan",
+      "Anak tetap diajukan ke sidang Anak",
       "usia saat menikah"
     ],
     "answerIndex": 3,
-    "explanation": "Usia saat kejadian.",
+    "explanation": "UU 11/2012 Pasal 20: Dalam hal tindak pidana dilakukan oleh Anak sebelum genap berumur 18 (delapan belas) tahun dan diajukan ke sidang pengadilan setelah Anak yang bersangkutan melampaui batas umur 18 (delapan belas) tahun, tetapi belum mencapai umur 21 (dua puluh satu) tahun, Anak tetap diajukan ke sidang Anak.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 20"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 20",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "Dalam hal tindak pidana dilakukan oleh Anak sebelum genap berumur 18 (delapan belas) tahun dan diajukan ke sidang pengadilan setelah Anak yang bersangkutan melampaui batas umur 18 (delapan belas) tahun, tetapi belum mencapai umur 21 (dua puluh satu) tahun, Anak tetap diajukan ke sidang Anak."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-039",

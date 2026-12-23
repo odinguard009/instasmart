@@ -833,23 +833,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Peran orang tua dalam diversi adalah…",
+    "question": "Menurut Pasal 8 ayat (1) UU 11/2012, musyawarah Diversi melibatkan Anak bersama…",
     "options": [
       "menjadi saksi palsu",
       "menjadi hakim",
-      "turut hadir dan mendukung kesepakatan",
+      "orang tua/Walinya, korban, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional",
       "menolak semua kesepakatan dalam ketentuan yang berlaku",
       "menjadi penuntut"
     ],
     "answerIndex": 2,
-    "explanation": "Peran orang tua (perlu dicek).",
+    "explanation": "UU 11/2012 Pasal 8 ayat (1): (1) Proses Diversi dilakukan melalui musyawarah dengan melibatkan Anak dan orang tua/Walinya, korban dan/atau orang tua/Walinya, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional berdasarkan pendekatan Keadilan Restoratif.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan pidana anak: UU 11/2012 tentang SPPA; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak (perlu dicek naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 8 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 8 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(1) Proses Diversi dilakukan melalui musyawarah dengan melibatkan Anak dan orang tua/Walinya, korban dan/atau orang tua/Walinya, Pembimbing Kemasyarakatan, dan Pekerja Sosial Profesional berdasarkan pendekatan Keadilan Restoratif."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g5-028",

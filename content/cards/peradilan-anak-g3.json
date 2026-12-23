@@ -480,7 +480,7 @@
     "topicId": "peradilan-anak",
     "subTopicId": "batas-umur",
     "account": "ruang.anak",
-    "question": "Batas umur anak menurut UU Perlindungan Anak dihitung sejak…",
+    "question": "Menurut UU Perlindungan Anak, pengertian Anak juga mencakup anak yang masih…",
     "options": [
       "usia 10 tahun dan lainnya",
       "usia 1 tahun",
@@ -489,14 +489,24 @@
       "usia 5 tahun"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 1 angka 1 UU 35/2014 (termasuk anak dalam kandungan).",
+    "explanation": "UU 23/2002 Pasal 1 angka 1: Anak adalah seseorang yang belum berusia 18 (delapan belas) tahun, termasuk anak yang masih dalam kandungan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 23/2002",
+      "reference": "UU 23/2002 Pasal 1 angka 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 23/2002 Pasal 1 angka 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-23-2002-kpai.md",
+          "quote": "Anak adalah seseorang yang belum berusia 18 (delapan belas) tahun, termasuk anak yang masih dalam kandungan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-017",

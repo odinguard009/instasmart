@@ -35,7 +35,7 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 - Kartu dari berkas sumber bercatatan "tetap needsVerification": 46 diperiksa; 8 yang kutipannya cocok dengan teks resmi hasil ekstraksi diberi bukti, 38 diberi tanda. Pemeriksaan ini hanya mencakup kartu yang lolos pencocokan kandidat, jadi kartu lain dari berkas yang sama belum tentu sudah diperiksa.
 - UU 27/2026: isi kutipan dicocokkan dengan teks JDIH Kemnaker, nomor pasalnya belum (teks di laman itu tidak memuat nomor pasal).
 - UU 1/2024 Pasal II angka 1 (teks jdih.komdigi.go.id): Pasal 27 ayat (1), 27A, 28 ayat (2)-(3), 36, 45 ayat (1), (2), (4)-(7), dan 45A ayat (2)-(3) UU ITE berlaku hanya sampai KUHP Nasional diberlakukan (2 Januari 2026). Kartu terkait yang ditemukan lewat pencarian kata kunci sudah dialihkan ke KUHP; kartu dengan rumusan lain bisa terlewat.
-- Cek ketat (kata kunci yang tidak ada di soal harus muncul di kutipan): 186 kartu berbukti gagal, sebagian besar parafrase; daftar di `cek-ketat.csv`, belum ditinjau satu per satu.
+- Cek ketat (kata kunci yang tidak ada di soal harus muncul di kutipan): 186 kartu berbukti tidak lolos pada daftar `cek-ketat.csv`. Daftar itu sudah ditinjau satu per satu (kunci dibaca terhadap kutipan yang tersimpan); sekitar selusin kartu diperbaiki (kutipan, kunci, atau soal) dan satu (`hki-pm-program-komputer`) kembali bertanda. Sisanya dinilai parafrase yang didukung kutipan atau pasalnya; penilaian ini oleh AI, bukan ahli.
 - 180 kelompok soal duplikat persis (soal dan kunci sama) ada di bank soal dan belum dibersihkan.
 - Banyak kartu yang dibuktikan pada sesi ini soalnya ditulis ulang mengikuti rumusan undang-undang, jadi bukan bukti bahwa soal aslinya benar.
 - UU 7/2017: pasal yang diubah UU 7/2023 (10A, 92, 92A, 117, 173, 179, 186, 243, 276, 568A) diambil dari daftar di hasil pencarian web, bukan dari naskah.
@@ -48,6 +48,6 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 - TKP (423 kartu `needsVerification`): kunci adalah penilaian sikap, tidak ada naskah hukum yang membuktikan satu pilihan.
 - Kartu konsep/doktrin/sejarah (terbanyak di pengantar hukum, internasional, adat, etika hakim, pasar modal): kuncinya pendapat ahli atau ringkasan yang tidak ditemukan verbatim di sumber yang dibaca.
 - Kartu berkunci samar ("sesuai ketentuan", "mekanisme tertentu") atau parafrase yang tidak lolos pengecek kata: tidak dibuktikan, batas 0,6 tidak diturunkan.
-- Sebagian kartu pasal yang menurut pembacaan sudah benar tetap bertanda atau tanpa tanda karena pengecek kata tidak bisa mengonfirmasinya (kunci seperti "27 ayat (3)", "4 huruf a", "Komnas HAM"); memerlukan pemeriksaan manusia.
+- Sebagian kartu pasal sudah dibaca dan kuncinya cocok dengan naskah, tetapi tetap tanpa tanda bukti karena pengecek kata tidak bisa mengonfirmasi kunci yang hanya berupa nomor pasal (mis. "27 ayat (3)", "4 huruf a"). Notasi kunci tidak diubah hanya demi lolos pengecek.
 - Kartu yang merujuk pasal yang sudah diubah dan naskah konsolidasinya tidak tersedia (mis. sebagian UU 30/2014, UU 11/2008, UU 12/2011): dibiarkan bertanda.
-- Pengelompokan ini berdasarkan pengamatan selama pemeriksaan, bukan klasifikasi satu per satu atas 5.575 kartu.
+- Pengelompokan ini berdasarkan pengamatan selama pemeriksaan, bukan klasifikasi satu per satu atas seluruh kartu yang masih bertanda.

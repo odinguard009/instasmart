@@ -294,16 +294,25 @@
       "3,00 pada skala 4,00; tanpa syarat sertifikat bahasa Inggris"
     ],
     "answerIndex": 2,
-    "explanation": "Berita resmi MA 28 November 2026: sertifikat diterbitkan paling lama dua tahun sebelum tanggal pendaftaran. Menurut Dandapala, sertifikat dilengkapi setelah lulus SKD.",
+    "explanation": "Pengumuman CPNS Mahkamah Agung 2026: Pelamar calon hakim wajib memiliki IPK paling rendah 3,00 pada skala 4,00 dan sertifikat kemampuan bahasa Inggris dengan skor minimal TOEFL PBT/ITP 475, TOEFL iBT 50, atau IELTS 5,0.",
     "simpleExplanation": "Calon hakim butuh nilai kuliah minimal 3,00 dan bukti bahasa Inggris. Pelamar jabatan lain skornya sedikit lebih rendah (IPK 2,75, TOEFL 450).",
     "source": {
-      "title": "Pengumuman Sekretaris MA No. 34/SEK/PENG.KP1.1.2/XI/2026 tentang Seleksi Pengadaan PNS di Lingkungan MA TA 2026",
-      "reference": "Persyaratan khusus calon hakim",
-      "url": "https://www.mahkamahagung.go.id/media/15383"
+      "title": "Pengumuman CPNS MA 2026",
+      "reference": "Pengumuman CPNS Mahkamah Agung 2026"
     },
     "status": "draft",
     "createdAt": "2026-12-07",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "Pengumuman CPNS Mahkamah Agung 2026",
+      "quotes": [
+        {
+          "sourceFile": "cpns-2026-skd-dan-skb-ma.md",
+          "quote": "Pelamar calon hakim wajib memiliki IPK paling rendah 3,00 pada skala 4,00 dan sertifikat kemampuan bahasa Inggris dengan skor minimal TOEFL PBT/ITP 475, TOEFL iBT 50, atau IELTS 5,0."
+        }
+      ]
+    }
   },
   {
     "id": "asn26-formasi-hakim",

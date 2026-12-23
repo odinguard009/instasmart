@@ -54,3 +54,4 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 - Rincian kartu belum terverifikasi: soal TKP tidak punya kunci yang bisa dibuktikan dari naskah hukum. `alasan-belum-terverifikasi.csv` mencatat alasan per kartu; hanya peradilan anak, pemilu, ASN, dan HKI yang alasannya ditetapkan dengan membaca soal dan kunci satu per satu (untuk pemilu, ASN, dan HKI dengan pengelompokan per jenis alasan). Untuk lingkungan dan HAM, sebagian besar alasan diisi otomatis sebagai catatan sementara dan belum boleh dianggap hasil tinjauan.
 
 Alasan untuk topik siber dikelompokkan otomatis berdasarkan kata kunci, bukan hasil tinjauan satu per satu.
+Alasan untuk topik kesehatan, konsumen-persaingan, dan siber dikelompokkan otomatis berdasarkan kata kunci, bukan hasil tinjauan satu per satu.

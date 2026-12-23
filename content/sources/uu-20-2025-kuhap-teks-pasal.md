@@ -72,7 +72,7 @@
 
 ## UU 20/2025 (KUHAP) Pasal 108 ayat (1)
 
-> penahanan rumah; dan c. penahanan kota.
+> (1) Jenis Penahanan terdiri atas: a. penahanan rumah tahanan negara; b. penahanan rumah; dan c. penahanan kota.
 
 ## UU 20/2025 (KUHAP) Pasal 109 ayat (1)
 

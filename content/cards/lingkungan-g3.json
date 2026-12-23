@@ -367,10 +367,10 @@
     "account": "bumi.hijau",
     "question": "Menurut Pasal 26 ayat (2) UU 32/2009, penyusunan dokumen Amdal dilakukan dengan melibatkan…",
     "options": [
-      "menutup informasi",
-      "mengurangi biaya",
-      "mempercepat izin",
-      "menghindari pengawasan atau sejenisnya",
+      "penanam modal yang membiayai proyek",
+      "kontraktor pelaksana konstruksi",
+      "perusahaan pesaing usaha sejenis",
+      "lembaga keuangan pemberi kredit",
       "masyarakat yang terkena dampak langsung"
     ],
     "answerIndex": 4,
@@ -1362,7 +1362,7 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Perjanjian internasional tentang perubahan iklim dikenal sebagai…",
+    "question": "Persetujuan internasional tentang perubahan iklim yang disahkan Indonesia dengan UU 16/2016 adalah…",
     "options": [
       "Basel Convention saja",
       "Kyoto Protocol saja",
@@ -1600,21 +1600,31 @@
     "account": "bumi.hijau",
     "question": "Laporan lingkungan wajib disampaikan oleh pelaku usaha berkala setiap…",
     "options": [
-      "tahun",
-      "hari",
-      "jam",
-      "minggu",
-      "menit"
+      "6 (enam) bulan",
+      "1 (satu) bulan",
+      "3 (tiga) bulan",
+      "12 (dua belas) bulan",
+      "24 (dua puluh empat) bulan"
     ],
     "answerIndex": 0,
-    "explanation": "Pelaporan lingkungan berkala.",
+    "explanation": "PP 22/2021 (kewajiban penanggung jawab usaha): atau Persetujuan Pemerintah terkait Persetujuan Lingkungan secara berkala setiap 6 (enam) bulan sekali;",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "title": "PP 22/2021 (kewajiban penanggung jawab usaha)",
+      "reference": "PP 22/2021 (kewajiban penanggung jawab usaha)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PP 22/2021 (kewajiban penanggung jawab usaha)",
+      "quotes": [
+        {
+          "sourceFile": "pp-22-2021-kutipan.md",
+          "quote": "atau Persetujuan Pemerintah terkait Persetujuan Lingkungan secara berkala setiap 6 (enam) bulan sekali;"
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-055",
@@ -1883,23 +1893,33 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Kegiatan industri yang membuang limbah ke sungai wajib memiliki…",
+    "question": "Menurut PP 22/2021, usaha wajib Amdal atau UKL-UPL yang membuang air limbah memerlukan…",
     "options": [
-      "surat kematian",
-      "surat undangan",
-      "surat tanah",
-      "surat kelahiran dan lainnya",
-      "izin pembuangan limbah"
+      "Surat Keterangan Domisili Usaha",
+      "Sertifikat Laik Fungsi bangunan",
+      "Persetujuan Bangunan Gedung",
+      "Surat Izin Tempat Usaha",
+      "Persetujuan Teknis pemenuhan Baku Mutu Air Limbah"
     ],
     "answerIndex": 4,
-    "explanation": "Izin pembuangan limbah.",
+    "explanation": "PP 22/2021 Pasal 133 ayat (1): Penanggung jawab Usaha dan/atau Kegiatan yang wajib AMDAL atau UKL-UPL yang melakukan kegiatan pembuangan dan/atau pemanfaatan Air Limbah sebagaimana dimaksud dalam Pasal 131 ayat (2) wajib: membuat kajian; atau menggunakan standar teknis yang disediakan oleh Pemerintah, sebagai dasar pertimbangan dalam penetapan Persetujuan Teknis pemenuhan Baku Mutu Air Limbah.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "title": "PP 22/2021 Pasal 133 ayat (1)",
+      "reference": "PP 22/2021 Pasal 133 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PP 22/2021 Pasal 133 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "pp-22-2021-kutipan.md",
+          "quote": "Penanggung jawab Usaha dan/atau Kegiatan yang wajib AMDAL atau UKL-UPL yang melakukan kegiatan pembuangan dan/atau pemanfaatan Air Limbah sebagaimana dimaksud dalam Pasal 131 ayat (2) wajib: membuat kajian; atau menggunakan standar teknis yang disediakan oleh Pemerintah, sebagai dasar pertimbangan dalam penetapan Persetujuan Teknis pemenuhan Baku Mutu Air Limbah."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-066",

@@ -1140,10 +1140,10 @@
     "question": "Konvensi PBB tentang perubahan iklim adalah…",
     "options": [
       "United Nations Framework Convention on Climate Change (UNFCCC)",
-      "UNICEF",
-      "UNCLOS",
-      "UNESCO",
-      "UNHCR"
+      "United Nations Children's Fund (UNICEF)",
+      "United Nations Convention on the Law of the Sea (UNCLOS)",
+      "United Nations Educational, Scientific and Cultural Organization (UNESCO)",
+      "United Nations High Commissioner for Refugees (UNHCR)"
     ],
     "answerIndex": 0,
     "explanation": "UNFCCC = United Nations Framework Convention on Climate Change (Konvensi Kerangka Kerja PBB mengenai Perubahan Iklim).",
@@ -1335,23 +1335,33 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Pencemaran air sungai dapat dikendalikan melalui…",
+    "question": "Pengendalian pembuangan air limbah menurut PP 22/2021 dilakukan antara lain melalui…",
     "options": [
-      "pembakaran sampah",
-      "pembuangan limbah bebas dan lainnya",
-      "baku mutu air dan izin pembuangan limbah",
-      "penjualan air",
-      "pembiaran"
+      "pembuangan bebas tanpa pengolahan",
+      "penghapusan seluruh baku mutu",
+      "Persetujuan Teknis pemenuhan Baku Mutu Air Limbah",
+      "pemberian sertifikat halal",
+      "penetapan tarif bea masuk"
     ],
     "answerIndex": 2,
-    "explanation": "Pengendalian air.",
+    "explanation": "PP 22/2021 Pasal 133 ayat (1): Penanggung jawab Usaha dan/atau Kegiatan yang wajib AMDAL atau UKL-UPL yang melakukan kegiatan pembuangan dan/atau pemanfaatan Air Limbah sebagaimana dimaksud dalam Pasal 131 ayat (2) wajib: membuat kajian; atau menggunakan standar teknis yang disediakan oleh Pemerintah, sebagai dasar pertimbangan dalam penetapan Persetujuan Teknis pemenuhan Baku Mutu Air Limbah.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH; UU 18/2008 tentang Pengelolaan Sampah; UU 41/1999 tentang Kehutanan)",
-      "reference": "UU 32/2009; UU 18/2008; UU 41/1999 (belum dicek ke naskah resmi)"
+      "title": "PP 22/2021 Pasal 133 ayat (1)",
+      "reference": "PP 22/2021 Pasal 133 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PP 22/2021 Pasal 133 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "pp-22-2021-kutipan.md",
+          "quote": "Penanggung jawab Usaha dan/atau Kegiatan yang wajib AMDAL atau UKL-UPL yang melakukan kegiatan pembuangan dan/atau pemanfaatan Air Limbah sebagaimana dimaksud dalam Pasal 131 ayat (2) wajib: membuat kajian; atau menggunakan standar teknis yang disediakan oleh Pemerintah, sebagai dasar pertimbangan dalam penetapan Persetujuan Teknis pemenuhan Baku Mutu Air Limbah."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g5-046",

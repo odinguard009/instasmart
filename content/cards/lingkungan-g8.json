@@ -673,23 +673,33 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Dokumen evaluasi lingkungan hidup yang wajib bagi usaha menengah disebut…",
+    "question": "Standar pengelolaan yang wajib dipenuhi usaha yang tidak berdampak penting terhadap lingkungan hidup disebut…",
     "options": [
-      "SKCK semata",
-      "NPWP semata",
-      "KTP semata",
+      "SKCK",
+      "NPWP",
+      "Amdal",
       "UKL-UPL",
-      "SIM semata"
+      "SIUP"
     ],
     "answerIndex": 3,
-    "explanation": "UKL-UPL (perlu dicek Pasal 34).",
+    "explanation": "UU 32/2009 Pasal 34 ayat (1) (diubah UU 6/2023): Setiap usaha dan/atau kegiatan yang tidak berdampak penting terhadap Lingkungan Hidup wajib memenuhi standar UKL-UPL.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; UU 18/2013 tentang P3H)",
-      "reference": "UU 32/2009 tentang PPLH; UU 18/2013 tentang P3H; UU 6/2023 (perlu dicek naskah resmi)"
+      "title": "UU 32/2009 Pasal 34 ayat (1) (diubah UU 6/2023)",
+      "reference": "UU 32/2009 Pasal 34 ayat (1) (diubah UU 6/2023)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 32/2009 Pasal 34 ayat (1) (diubah UU 6/2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-perencanaan-amdal-sanksi.md",
+          "quote": "Setiap usaha dan/atau kegiatan yang tidak berdampak penting terhadap Lingkungan Hidup wajib memenuhi standar UKL-UPL."
+        }
+      ]
+    }
   },
   {
     "id": "ling-g8-023",

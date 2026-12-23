@@ -433,14 +433,24 @@
       "tidak ada yang boleh"
     ],
     "answerIndex": 0,
-    "explanation": "Perorangan yang hak konstitusionalnya dirugikan dapat mengajukan.",
+    "explanation": "Pemohon pengujian UU adalah pihak yang menganggap hak/kewenangan konstitusionalnya dirugikan, antara lain perorangan WNI (Pasal 51 ayat (1) UU 24/2003).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 24/2003 Pasal 51 ayat (1) huruf a",
+      "reference": "UU 24/2003 Pasal 51 ayat (1) huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 24/2003 Pasal 51 ayat (1) huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2003-mk.md",
+          "quote": "Pemohon adalah pihak yang menganggap hak dan/atau kewenangan konstitusionalnya dirugikan oleh berlakunya undang-undang, yaitu : a. perorangan warga negara Indonesia;"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-017",
@@ -489,14 +499,24 @@
       "UU dicabut DPR"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal atau UU yang bertentangan dinyatakan tidak berkekuatan hukum mengikat.",
+    "explanation": "Materi muatan yang diputus bertentangan dengan UUD 1945 tidak mempunyai kekuatan hukum mengikat (Pasal 57 ayat (1) UU MK sebagaimana diubah UU 8/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 8/2011 Pasal 57 ayat (1)",
+      "reference": "UU 8/2011 Pasal 57 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 8/2011 Pasal 57 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-2011-mk.md",
+          "quote": "materi muatan ayat, pasal, dan/atau bagian undang-undang bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, materi muatan ayat, pasal, dan/atau bagian undang-undang tersebut tidak mempunyai kekuatan hukum mengikat."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-019",

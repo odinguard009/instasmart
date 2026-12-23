@@ -604,23 +604,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Undang-undang yang tidak ditandatangani Presiden dalam waktu tertentu tetap sah dengan…",
+    "question": "RUU yang telah disetujui bersama tetapi tidak disahkan Presiden dalam tiga puluh hari akan…",
     "options": [
       "dianggap batal",
       "diganti Perpres menurut ketentuan lain",
-      "kewajiban pengesahan oleh Presiden atau ketentuan UUD",
+      "sah menjadi undang-undang dan wajib diundangkan",
       "diganti Perda",
       "dihapus MA"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 20 ayat (5) UUD 1945 (perlu dicek).",
+    "explanation": "RUU yang disetujui bersama tetapi tidak disahkan Presiden dalam 30 hari sah menjadi UU dan wajib diundangkan (Pasal 20 ayat (5) UUD 1945).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 13/2022 (belum dicek ke naskah resmi)"
+      "title": "UUD 1945 Pasal 20 ayat (5)",
+      "reference": "UUD 1945 Pasal 20 ayat (5)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 20 ayat (5)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "sah menjadi undang-undang dan wajib diundangkan."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g5-020",

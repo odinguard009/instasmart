@@ -109,7 +109,7 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Peraturan Pemerintah ditandatangani oleh…",
+    "question": "Peraturan Pemerintah ditetapkan oleh…",
     "options": [
       "Ketua DPR",
       "Jaksa Agung",
@@ -118,14 +118,24 @@
       "Menteri Hukum semata"
     ],
     "answerIndex": 3,
-    "explanation": "PP (perlu dicek).",
+    "explanation": "Presiden menetapkan peraturan pemerintah untuk menjalankan UU (Pasal 5 ayat (2) UUD 1945).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 pembentukan peraturan; UUD NRI 1945; UU MK dan UU MA)",
-      "reference": "UU 12/2011 jo. UU 15/2019; UUD NRI 1945 Pasal 24A dan 24C; UU 24/2003 jo. UU 8/2011 (MK) (perlu dicek naskah resmi)"
+      "title": "UUD 1945 Pasal 5 ayat (2)",
+      "reference": "UUD 1945 Pasal 5 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 5 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Presiden menetapkan peraturan pemerintah untuk menjalankan undang-undang sebagaimana mestinya."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g7-005",
@@ -326,18 +336,28 @@
       "nama penulis",
       "isi materi semata",
       "tanggal pengumuman semata",
-      "proses pembentukannya",
+      "pembentukan undang-undang",
       "warna kertas"
     ],
     "answerIndex": 3,
-    "explanation": "Pengujian formil (perlu dicek).",
+    "explanation": "Pengujian formil menyangkut apakah pembentukan UU memenuhi ketentuan UUD 1945; pengujian materiil menyangkut materi muatannya (Pasal 51 ayat (3) UU 24/2003).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 pembentukan peraturan; UUD NRI 1945; UU MK dan UU MA)",
-      "reference": "UU 12/2011 jo. UU 15/2019; UUD NRI 1945 Pasal 24A dan 24C; UU 24/2003 jo. UU 8/2011 (MK) (perlu dicek naskah resmi)"
+      "title": "UU 24/2003 Pasal 51 ayat (3)",
+      "reference": "UU 24/2003 Pasal 51 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 24/2003 Pasal 51 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2003-mk.md",
+          "quote": "pembentukan undang-undang tidak memenuhi ketentuan berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan/atau b. materi muatan dalam ayat, pasal, dan/atau bagian undang-undang dianggap bertentangan"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g7-012",

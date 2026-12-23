@@ -1508,21 +1508,31 @@
     "account": "hierarki.uu",
     "question": "Uji formil dalam pengujian UU mempersoalkan…",
     "options": [
-      "proses pembentukan UU",
+      "pembentukan undang-undang",
       "isi norma",
       "pasal tertentu saja",
       "pajak",
       "hukuman pidana"
     ],
     "answerIndex": 0,
-    "explanation": "Uji formil: prosedur pembentukan.",
+    "explanation": "Pengujian formil menyangkut apakah pembentukan UU memenuhi ketentuan UUD 1945; pengujian materiil menyangkut materi muatannya (Pasal 51 ayat (3) UU 24/2003).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 24/2003 Pasal 51 ayat (3)",
+      "reference": "UU 24/2003 Pasal 51 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 24/2003 Pasal 51 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2003-mk.md",
+          "quote": "pembentukan undang-undang tidak memenuhi ketentuan berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan/atau b. materi muatan dalam ayat, pasal, dan/atau bagian undang-undang dianggap bertentangan"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-054",
@@ -1535,18 +1545,28 @@
       "pengucapan sumpah",
       "nomor UU",
       "proses pembentukan",
-      "isi atau materi muatan norma",
+      "materi muatan dalam ayat, pasal, dan/atau bagian undang-undang",
       "tanggal pengundangan"
     ],
     "answerIndex": 3,
-    "explanation": "Uji materiil: isi norma.",
+    "explanation": "Pengujian materiil mempersoalkan materi muatan ayat, pasal, dan/atau bagian UU (Pasal 51 ayat (3) huruf b UU 24/2003).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 24/2003 Pasal 51 ayat (3)",
+      "reference": "UU 24/2003 Pasal 51 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 24/2003 Pasal 51 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-24-2003-mk.md",
+          "quote": "pembentukan undang-undang tidak memenuhi ketentuan berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan/atau b. materi muatan dalam ayat, pasal, dan/atau bagian undang-undang dianggap bertentangan"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-055",

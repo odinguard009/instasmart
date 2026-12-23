@@ -62,22 +62,32 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak guna bangunan (HGB) dapat berdiri di atas…",
+    "question": "Menurut Pasal 37 UUPA, hak guna bangunan dapat terjadi atas…",
     "options": [
-      "tanah milik orang lain atau tanah negara",
+      "tanah yang dikuasai langsung oleh Negara atau tanah milik",
       "laut lepas",
       "udara bebas",
       "tanah asing"
     ],
     "answerIndex": 0,
-    "explanation": "HGB dapat berdiri di atas tanah hak milik atau tanah negara. Dasar: UU 5/1960 Pasal 35 ayat (1).",
+    "explanation": "UUPA Pasal 37: Hak guna bangunan terjadi : mengenai tanah yang dikuasai langsung oleh Negara: karena penetapan Pemerintah; mengenai tanah milik : karena perjanjian yang berbentuk otentik antara pemilik tanah yang bersangkutan dengan pihak yang akan memperoleh hak guna bangunan itu, yang bermaksud menimbulkan hak tersebut.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 Pasal 35 ayat (1)"
+      "title": "UUPA",
+      "reference": "UUPA Pasal 37"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUPA Pasal 37",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak guna bangunan terjadi : mengenai tanah yang dikuasai langsung oleh Negara: karena penetapan Pemerintah; mengenai tanah milik : karena perjanjian yang berbentuk otentik antara pemilik tanah yang bersangkutan dengan pihak yang akan memperoleh hak guna bangunan itu, yang bermaksud menimbulkan hak tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "agr2-gen-004",

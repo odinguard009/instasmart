@@ -1206,23 +1206,33 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak atas tanah dapat hapus karena…",
+    "question": "Menurut Pasal 34 UUPA, hak guna-usaha hapus antara lain karena…",
     "options": [
-      "jangka waktu habis atau dicabut",
+      "jangka waktunya berakhir",
       "pemilik pindah rumah",
       "pemilik sedang sakit",
       "tanah berubah warna",
       "harga tanah naik"
     ],
     "answerIndex": 0,
-    "explanation": "Hapusnya hak atas tanah. Dasar: UU 5/1960 Pasal 34.",
+    "explanation": "UUPA Pasal 34: Hak guna usaha hapus karena : jangka waktunya berakhir; dihentikan sebelum jangka waktunya berakhir karena sesuatu syarat tidak dipenuhi; dilepaskan oleh pemegang haknya sebelum jangka waktunya berakhir; dicabut untuk kepentingan umum; diterlantarkan; tanahnya musnah; ketentuan dalam pasal 30 ayat (2). Bagian Bagian V Hak guna bangunan",
     "source": {
-      "title": "Latihan buatan sendiri (UUPA UU 5/1960, PP 24/1997, PP 18/2021)",
-      "reference": "UU 5/1960 Pasal 34"
+      "title": "UUPA",
+      "reference": "UUPA Pasal 34"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUPA Pasal 34",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak guna usaha hapus karena : jangka waktunya berakhir; dihentikan sebelum jangka waktunya berakhir karena sesuatu syarat tidak dipenuhi; dilepaskan oleh pemegang haknya sebelum jangka waktunya berakhir; dicabut untuk kepentingan umum; diterlantarkan; tanahnya musnah; ketentuan dalam pasal 30 ayat (2). Bagian Bagian V Hak guna bangunan"
+        }
+      ]
+    }
   },
   {
     "id": "agraria-gen-043",

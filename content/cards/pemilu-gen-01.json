@@ -990,23 +990,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Anggota KPU diangkat dan diberhentikan oleh…",
+    "question": "Calon anggota KPU terpilih disahkan oleh…",
     "options": [
       "MA",
       "KPK",
-      "Presiden setelah melalui seleksi DPR",
+      "Presiden, atas calon terpilih yang disampaikan oleh DPR",
       "DPD sendirian",
       "MK"
     ],
     "answerIndex": 2,
-    "explanation": "Pengangkatan anggota KPU.",
+    "explanation": "Presiden mengesahkan calon anggota KPU terpilih yang disampaikan oleh DPR (Pasal 26 ayat (1) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 26 ayat (1)",
+      "reference": "UU 7/2017 Pasal 26 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 26 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Presiden mengesahkan calon anggota KpU terpilih yangdisampaikan oleh DPR"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-035",
@@ -1327,7 +1337,7 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Kelompok petugas di TPS disebut…",
+    "question": "Kelompok yang bertugas mengumumkan daftar pemilih tetap di TPS adalah…",
     "options": [
       "KPPS",
       "PPS",
@@ -1336,14 +1346,24 @@
       "PPK"
     ],
     "answerIndex": 0,
-    "explanation": "KPPS: kelompok penyelenggara pemungutan suara.",
+    "explanation": "KPPS bertugas antara lain mengumumkan daftar pemilih tetap di TPS (Pasal 60 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 60",
+      "reference": "UU 7/2017 Pasal 60"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 60",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "KPPS bertugas: a. mengumumkan daftar pemilih tetap di TpS;"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-050",

@@ -618,23 +618,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemilih dalam pemilu ditandai dengan…",
+    "question": "Pemilih yang telah memberikan suara diberi tanda khusus berupa…",
     "options": [
       "cap jempol",
-      "tinta pada jari",
+      "tinta",
       "tanda tangan wakil",
       "stempel instansi",
       "foto keluarga"
     ],
     "answerIndex": 1,
-    "explanation": "Tanda pemilih sudah memilih: tinta.",
+    "explanation": "Pemilih yang telah memberikan suara diberi tanda khusus dengan tinta yang jelas, mudah terlihat, dan tidak terhapus sampai penghitungan suara (Penjelasan Pasal 366 ayat (1) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Penjelasan Pasal 366 ayat (1)",
+      "reference": "UU 7/2017 Penjelasan Pasal 366 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Penjelasan Pasal 366 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Yang dimaksud dengan otanda khusus' adalah tanda yang menandai Pemilih dengan tinta sehingga tanda itu jelas dan mudah terlihat, tidak terhapus sampai penghitungan suara dilaksanakan."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-076",
@@ -840,23 +850,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Sengketa proses pemilu diselesaikan oleh Bawaslu melalui…",
+    "question": "Dalam menyelesaikan sengketa proses pemilu, Bawaslu melakukan…",
     "options": [
-      "mediasi, adjudikasi, atau putusan",
+      "mediasi dan adjudikasi",
       "putusan DKPP",
       "putusan MA",
       "putusan MK",
       "tanpa mekanisme"
     ],
     "answerIndex": 0,
-    "explanation": "Penyelesaian sengketa proses pemilu.",
+    "explanation": "Bawaslu melakukan mediasi antarpihak dan adjudikasi sengketa proses pemilu (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 94 ayat (3)",
+      "reference": "UU 7/2017 Pasal 94 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 94 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "c. melalmkan mediasi antarpihak yang bersengketa; d. melakukan proses adjudikasi sengketa proses Pemilu;"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-083",

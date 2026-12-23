@@ -88,23 +88,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Kepala TPS disebut…",
+    "question": "Anggota KPPS yang memimpin susunan keanggotaan di TPS disebut…",
     "options": [
       "ketua PPS",
       "ketua DKPP",
-      "ketua KPPS",
+      "ketua KPPS yang merangkap anggota",
       "ketua Panwaslu",
       "ketua PPK"
     ],
     "answerIndex": 2,
-    "explanation": "KPPS dipimpin ketua KPPS.",
+    "explanation": "Susunan keanggotaan KPPS terdiri atas seorang ketua merangkap anggota dan anggota (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 59",
+      "reference": "UU 7/2017 Pasal 59"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 59",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "susunan keanggotaan KPPS terdiri atas seorang ketua merangkap anggota dan anggota."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-104",
@@ -370,23 +380,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Seleksi penyelenggara pemilu dilakukan oleh…",
+    "question": "Seleksi calon anggota KPU dibantu oleh…",
     "options": [
       "presiden tanpa tim",
       "DPR sendiri",
-      "tim seleksi yang dibentuk sesuai UU",
+      "tim seleksi yang dibentuk Presiden",
       "partai politik",
       "MA tanpa tim"
     ],
     "answerIndex": 2,
-    "explanation": "Seleksi dengan tim seleksi.",
+    "explanation": "Presiden membentuk keanggotaan tim seleksi berjumlah paling banyak 11 orang untuk menyeleksi calon anggota KPU (Pasal 22 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 22 ayat (1)",
+      "reference": "UU 7/2017 Pasal 22 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 22 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Presiden membentuk keanggotaan tim seleksi yang berjumlah paling banyak l l (sebelas) orang anggota"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-114",

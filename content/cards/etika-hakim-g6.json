@@ -8,20 +8,30 @@
     "question": "Hakim wajib menjaga independensi dalam memutus perkara, yang berarti…",
     "options": [
       "memutus sesuai pendapat media semata",
-      "tidak dipengaruhi pihak mana pun dalam mengambil putusan",
+      "mandiri, bebas dari pengaruh atau tekanan dari pihak mana pun",
       "memutus sesuai keinginan keluarga semata",
       "mengikuti kehendak pihak yang kuat semata",
       "menerima hadiah dari pihak berperkara semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Independensi hakim (perlu dicek KEPPH).",
+    "explanation": "Hakim menjalankan fungsi peradilan secara mandiri, bebas dari pengaruh, tekanan, ancaman, atau bujukan.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim; asas peradilan)",
-      "reference": "Kode Etik dan Pedoman Perilaku Hakim (KEPPH, SK Bersama MA dan KY); UU 48/2009 tentang Kekuasaan Kehakiman (perlu dicek naskah resmi)"
+      "title": "KEPPH 2009 prinsip 4 butir (1)",
+      "reference": "KEPPH 2009 prinsip 4 butir (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 4 butir (1)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(1) Hakim harus menjalankan fungsi peradilan secara mandiri dan bebas dari \npengaruh, tekanan, ancaman atau bujukan, baik yang bersifat langsung \nmaupun tidak langsung dari pihak manapun."
+        }
+      ]
+    }
   },
   {
     "id": "etika-g6-002",
@@ -426,23 +436,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim dilarang menjadi advokat atau pengacara selama menjabat, karena…",
+    "question": "Menurut butir 7.3 KEPPH, selama menjabat hakim dilarang…",
     "options": [
       "hakim tidak punya waktu semata",
       "hakim perlu tambahan gaji semata",
       "hakim lebih pintar semata",
-      "dapat menimbulkan konflik kepentingan",
+      "menjadi advokat atau pekerjaan lain yang berhubungan dengan perkara",
       "hakim boleh mendapat keuntungan semata"
     ],
     "answerIndex": 3,
-    "explanation": "Larangan rangkap profesi (perlu dicek).",
+    "explanation": "Butir 7.3 melarang hakim menjadi advokat atau pekerjaan lain yang berhubungan dengan perkara.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim; asas peradilan)",
-      "reference": "Kode Etik dan Pedoman Perilaku Hakim (KEPPH, SK Bersama MA dan KY); UU 48/2009 tentang Kekuasaan Kehakiman (perlu dicek naskah resmi)"
+      "title": "KEPPH 2009 butir 7.3",
+      "reference": "KEPPH 2009 butir 7.3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 7.3",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Hakim dilarang menjadi Advokat, atau Pekerjaan lain yang berhubungan \ndengan perkara."
+        }
+      ]
+    }
   },
   {
     "id": "etika-g6-017",
@@ -582,20 +602,30 @@
     "account": "pakhoot.bijak",
     "question": "Dalam persidangan, hakim wajib memastikan bahwa…",
     "options": [
-      "para pihak memperoleh kesempatan yang sama untuk membela diri",
+      "pencari keadilan atau kuasanya mendapat kesempatan yang sama",
       "hanya penggugat yang boleh membela semata dalam ketentuan yang berlaku",
       "hanya tergugat yang boleh membela semata",
       "hanya pengacara yang boleh bicara semata",
       "tidak ada yang boleh membela semata"
     ],
     "answerIndex": 0,
-    "explanation": "Kesempatan membela diri (perlu dicek).",
+    "explanation": "Butir 1.2 (1): kesempatan yang sama kepada setiap orang, khususnya pencari keadilan atau kuasanya.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim; asas peradilan)",
-      "reference": "Kode Etik dan Pedoman Perilaku Hakim (KEPPH, SK Bersama MA dan KY); UU 48/2009 tentang Kekuasaan Kehakiman (perlu dicek naskah resmi)"
+      "title": "KEPPH 2009 butir 1.2 (1)",
+      "reference": "KEPPH 2009 butir 1.2 (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 1.2 (1)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(1)  Hakim harus memberikan kesempa tan yang sama kepada setiap orang \nkhususnya pencari keadilan atau kuasanya yang mempunyai kepentingan \ndalam suatu proses hukum di Pengadilan."
+        }
+      ]
+    }
   }
 ]

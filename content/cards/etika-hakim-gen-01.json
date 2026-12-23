@@ -75,21 +75,31 @@
     "account": "pakhoot.bijak",
     "question": "Prinsip perilaku hakim 'Berperilaku Adil' berarti…",
     "options": [
-      "hakim memperlakukan semua pihak sama tanpa membeda-bedakan",
+      "memberikan perlakuan dan kesempatan yang sama terhadap setiap orang",
       "hakim menghindari sidang",
       "hakim menunda perkara",
       "hakim memihak yang kaya",
       "hakim boleh memilih pihak"
     ],
     "answerIndex": 0,
-    "explanation": "Prinsip adil dalam KEPPH.",
+    "explanation": "Tuntutan paling mendasar dari keadilan adalah perlakuan dan kesempatan yang sama terhadap setiap orang.",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 prinsip 1",
+      "reference": "KEPPH 2009 prinsip 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 1",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Adil bermakna menempatkan  sesuatu pada tempatnya dan memberikan yang \nmenjadi haknya, yang didasarkan pada suatu prinsip bahwa semua orang sama \nkedudukannya di depan hukum. Dengan demikian, tuntutan yang paling \nmendasar dari keadilan adalah memberikan perlakuan dan memberi kesempat an \nyang sama (equality and fairness) terhadap setiap orang."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-004",
@@ -332,21 +342,31 @@
     "account": "pakhoot.bijak",
     "question": "Prinsip 'Bersikap Profesional' berarti hakim…",
     "options": [
-      "menguasai hukum dan menjalankan tugas dengan keahlian",
+      "melaksanakan pekerjaan dengan kesungguhan yang didukung keahlian",
       "mengurus bisnis keluarga",
       "bekerja sambilan tanpa batas",
       "mengikuti hobi di sidang",
       "menerima pekerjaan di luar tugas"
     ],
     "answerIndex": 0,
-    "explanation": "Profesionalitas hakim.",
+    "explanation": "Profesional: tekad melaksanakan pekerjaan dengan kesungguhan, didukung keahlian atas dasar pengetahuan, keterampilan, dan wawasan.",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 prinsip 10",
+      "reference": "KEPPH 2009 prinsip 10"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 10",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Profesional bermakna suatu sikap mo ral yang dilandasi oleh tekad untuk \nmelaksanakan pekerjaan yang dipilihnya dengan kesungguhan, yang didukung \noleh keahlian atas dasar pengetahuan, keterampilan dan wawasan luas."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-013",
@@ -508,23 +528,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim wajib menjaga sikap di luar persidangan agar tidak menimbulkan…",
+    "question": "Menurut KEPPH, dalam hubungan pribadi dengan anggota profesi hukum yang teratur beracara, hakim wajib menghindari situasi yang dapat menimbulkan…",
     "options": [
       "kesan kesederhanaan",
-      "kesan keberpihakan",
+      "kecurigaan atau sikap keberpihakan",
       "kesan kedermawanan",
       "kesan kedisiplinan",
       "kesan rendah hati"
     ],
     "answerIndex": 1,
-    "explanation": "Menjaga citra imparsialitas.",
+    "explanation": "Butir 3.1 (2): hindari situasi yang menimbulkan kecurigaan atau sikap keberpihakan.",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 3.1 (2)",
+      "reference": "KEPPH 2009 butir 3.1 (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 3.1 (2)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2) Hakim, dalam hubungan pribadinya dengan anggota profesi hukum lain \nyang secara teratur beracara di pengadilan, wajib menghindari situasi \nyang dapat menimbulkan kecurigaan atau sikap keberpihakan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-020",
@@ -991,21 +1021,31 @@
     "account": "pakhoot.bijak",
     "question": "Asas 'hakim tidak boleh memihak' berarti…",
     "options": [
-      "hakim bersikap netral terhadap para pihak",
+      "hakim tidak memihak, baik di dalam maupun di luar pengadilan",
       "hakim memihak media",
       "hakim membela penggugat",
       "hakim membela tergugat",
       "hakim memihak negara"
     ],
     "answerIndex": 0,
-    "explanation": "Imparsialitas hakim.",
+    "explanation": "Butir 1.1 (2): hakim wajib tidak memihak di dalam maupun di luar pengadilan.",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 1.1 (2)",
+      "reference": "KEPPH 2009 butir 1.1 (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 1.1 (2)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2) Hakim wajib tidak memihak, baik di dalam maupun di luar pengadilan, \ndan tetap menjaga serta menumbuhkan kepercayaan masyarakat pencari \nkeadilan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-040",

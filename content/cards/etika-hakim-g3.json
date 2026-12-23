@@ -44,18 +44,28 @@
       "sesuai selera pribadi",
       "sesuai keinginan pejabat",
       "sesuai pendapat media",
-      "independen, jujur, adil, dan profesional",
+      "memiliki integritas, jujur, adil, dan profesional",
       "sesuai kehendak pihak berperkara sesuai ketentuan"
     ],
     "answerIndex": 3,
-    "explanation": "Nilai dasar hakim.",
+    "explanation": "Hakim harus memiliki integritas dan kepribadian tidak tercela, jujur, adil, profesional, dan berpengalaman di bidang hukum (Pasal 5 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 5 ayat (2)",
+      "reference": "UU 48/2009 Pasal 5 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 5 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(2) Hakim dan hakim konstitusi harus memiliki integritas dan kepribadian yang tidak tercela, jujur, adil, profesional, dan berpengalaman di bidang hukum."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-003",
@@ -208,18 +218,28 @@
       "pemeriksaan teliti atau sejenisnya",
       "putusan yang tepat",
       "surat resmi",
-      "sikap, ucapan, dan tindakan",
+      "sikap, perkataan, atau tindakan",
       "sikap netral"
     ],
     "answerIndex": 3,
-    "explanation": "Larangan keberpihakan.",
+    "explanation": "Butir 1.1 (7) melarang sikap, perkataan, atau tindakan yang menimbulkan kesan memihak.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 1.1 (7)",
+      "reference": "KEPPH 2009 butir 1.1 (7)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 1.1 (7)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(7) Hakim dilarang bersikap, mengeluarkan perkataan atau melakukan \ntindakan lain yang dapat menimbulkan kesan memihak, ber prasangka, \nmengancam, atau menyudutkan para pihak"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-009",
@@ -411,23 +431,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim dilarang menjadi anggota partai politik karena…",
+    "question": "Menurut butir 3.3 (3) KEPPH, terkait partai politik hakim…",
     "options": [
       "partai tidak penting",
-      "menjaga netralitas peradilan",
+      "tidak boleh menjadi pengurus atau anggota dari partai politik",
       "partai sudah bubar",
       "hakim tidak punya hak menurut ketentuan lain",
       "agar lebih kaya"
     ],
     "answerIndex": 1,
-    "explanation": "Netralitas hakim.",
+    "explanation": "Butir 3.3 (3): hakim tidak boleh menjadi pengurus/anggota partai politik atau menyatakan dukungan terbuka.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 3.3 (3)",
+      "reference": "KEPPH 2009 butir 3.3 (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 3.3 (3)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(3) Hakim tidak boleh menjadi pengurus atau anggota dari partai politik atau \nsecara terbuka menyatakan dukungan terhadap salah satu partai politik \natau terlibat dalam kegiatan yang dapat menimbulkan persangkaan \nberalasan bahwa Hakim tersebut mendukung suatu partai politik."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-016",
@@ -435,23 +465,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim dilarang berbisnis yang dapat mengganggu…",
+    "question": "Menurut butir 7.2 (1) KEPPH, hakim dilarang terlibat dalam transaksi keuangan dan usaha yang berpotensi…",
     "options": [
       "kegiatan pendidikan",
       "kegiatan sosial sesuai aturan atau sejenisnya",
-      "independensi dan martabat jabatan",
+      "memanfaatkan posisi sebagai Hakim",
       "kegiatan olahraga",
       "kegiatan keagamaan"
     ],
     "answerIndex": 2,
-    "explanation": "Larangan bisnis (perlu dicek).",
+    "explanation": "Butir 7.2 (1) melarang transaksi keuangan dan usaha yang berpotensi memanfaatkan posisi sebagai hakim.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 7.2 (1)",
+      "reference": "KEPPH 2009 butir 7.2 (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 7.2 (1)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(1) Hakim dilarang terlibat dalam transaksi keuangan dan transaksi usaha \nyang berpotensi memanfaatkan posisi sebagai Hakim."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-017",
@@ -468,14 +508,24 @@
       "tunduk kepada pedagang"
     ],
     "answerIndex": 2,
-    "explanation": "Independensi peradilan.",
+    "explanation": "Kemandirian peradilan berarti bebas dari campur tangan pihak luar dan tekanan fisik maupun psikis (Penjelasan Pasal 3 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 3",
+      "reference": "UU 48/2009 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 3",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "Yang dimaksud dengan “kemandirian peradilan” adalah bebas dari campur tangan pihak luar dan bebas dari segala bentuk tekanan, baik fisik maupun psikis."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-018",
@@ -492,14 +542,24 @@
       "memihak penggugat sesuai ketentuan"
     ],
     "answerIndex": 0,
-    "explanation": "Imparsialitas.",
+    "explanation": "Hakim wajib tidak memihak, di dalam maupun di luar pengadilan (butir 1.1 (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 1.1 (2)",
+      "reference": "KEPPH 2009 butir 1.1 (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 1.1 (2)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2) Hakim wajib tidak memihak, baik di dalam maupun di luar pengadilan, \ndan tetap menjaga serta menumbuhkan kepercayaan masyarakat pencari \nkeadilan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-019",
@@ -564,14 +624,24 @@
       "pejabat kebal hukum"
     ],
     "answerIndex": 1,
-    "explanation": "Persamaan di hadapan hukum.",
+    "explanation": "Adil didasarkan pada prinsip bahwa semua orang sama kedudukannya di depan hukum.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 prinsip 1",
+      "reference": "KEPPH 2009 prinsip 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 1",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Adil bermakna menempatkan  sesuatu pada tempatnya dan memberikan yang \nmenjadi haknya, yang didasarkan pada suatu prinsip bahwa semua orang sama \nkedudukannya di depan hukum."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-022",
@@ -835,14 +905,24 @@
       "kepentingan pribadi dan keluarga"
     ],
     "answerIndex": 4,
-    "explanation": "Penyalahgunaan jabatan.",
+    "explanation": "Butir 6.1: dilarang menyalahgunakan jabatan untuk kepentingan pribadi, keluarga, atau pihak lain.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 6.1",
+      "reference": "KEPPH 2009 butir 6.1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 6.1",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Hakim dilarang menyalahgunakan jabatan untuk kepentingan pribadi , \nkeluarga atau pihak lain."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-032",
@@ -1144,23 +1224,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim dilarang menerima penugasan di luar tugas yudisial yang dapat…",
+    "question": "Menurut butir 3.1 (9) KEPPH, hakim berhak melakukan kegiatan ekstra yudisial sepanjang tidak…",
     "options": [
       "menambah wawasan",
       "memperluas pergaulan",
       "menambah pengalaman",
       "meningkatkan kompetensi menurut ketentuan lain",
-      "mengganggu pelaksanaan tugas peradilan"
+      "mengganggu pelaksanaan tugas yudisial"
     ],
     "answerIndex": 4,
-    "explanation": "Penugasan tambahan (perlu dicek).",
+    "explanation": "Kegiatan ekstra yudisial diperbolehkan sepanjang tidak mengganggu pelaksanaan tugas yudisial.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 3.1 (9)",
+      "reference": "KEPPH 2009 butir 3.1 (9)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 3.1 (9)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(9) Hakim berhak melakukan kegiatan ekstra yudisial, sepanjang tidak \nmenggangu pelaksanaan tugas yudisial, antara lain : menulis, memberi \nkuliah, mengajar dan turut serta dalam kegiatan -kegiatan yang \nberkenaan dengan hukum, sistem hukum, ketatalaksanaan, keadilan atau \nhal-hal yang terkait dengannya."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-044",
@@ -1232,17 +1322,27 @@
       "menganggap diri paling benar sesuai ketentuan",
       "menutup diri dari masyarakat",
       "menghindari pengawasan",
-      "terbuka terhadap masukan yang sah"
+      "mau membuka diri untuk terus belajar dan menghargai pendapat orang lain"
     ],
     "answerIndex": 4,
-    "explanation": "Keterbukaan hakim.",
+    "explanation": "Rendah hati mendorong sikap realistis, mau terus belajar, dan menghargai pendapat orang lain.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 prinsip 9",
+      "reference": "KEPPH 2009 prinsip 9"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 9",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Rendah hati akan mendorong terbentuknya sikap realistis, mau membuka diri \nuntuk terus belajar, menghargai pendapat orang lain, menumbuh kembangkan \nsikap tenggang rasa, serta mewujudkan kesederhanaan, penuh rasa syukur dan \nikhlas di dalam mengemban tugas."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-047",
@@ -1250,23 +1350,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim dilarang melakukan hubungan pribadi dengan pihak berperkara yang dapat menimbulkan…",
+    "question": "Menurut butir 3.1 (2) KEPPH, hakim wajib menghindari situasi dalam hubungan pribadi yang dapat menimbulkan…",
     "options": [
       "kerjasama sosial",
-      "kecurigaan ketidaknetralan",
+      "kecurigaan atau sikap keberpihakan",
       "salam hormat",
       "persahabatan biasa menurut ketentuan lain",
       "pertemuan kantor"
     ],
     "answerIndex": 1,
-    "explanation": "Hubungan pribadi.",
+    "explanation": "Butir 3.1 (2): hindari situasi yang menimbulkan kecurigaan atau sikap keberpihakan.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 3.1 (2)",
+      "reference": "KEPPH 2009 butir 3.1 (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 3.1 (2)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2) Hakim, dalam hubungan pribadinya dengan anggota profesi hukum lain \nyang secara teratur beracara di pengadilan, wajib menghindari situasi \nyang dapat menimbulkan kecurigaan atau sikap keberpihakan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-048",
@@ -1328,17 +1438,27 @@
       "sikap berbeda sesuai selera",
       "sikap berbeda sesuai uang",
       "sikap berbeda sesuai status",
-      "sikap sama tanpa diskriminasi"
+      "perlakuan dan kesempatan yang sama terhadap setiap orang"
     ],
     "answerIndex": 4,
-    "explanation": "Tanpa diskriminasi.",
+    "explanation": "Keadilan menuntut perlakuan dan kesempatan yang sama terhadap setiap orang.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 prinsip 1",
+      "reference": "KEPPH 2009 prinsip 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 1",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Dengan demikian, tuntutan yang paling \nmendasar dari keadilan adalah memberikan perlakuan dan memberi kesempat an \nyang sama (equality and fairness) terhadap setiap orang."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-051",

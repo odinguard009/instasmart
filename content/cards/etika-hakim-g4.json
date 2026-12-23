@@ -90,21 +90,31 @@
     "account": "pakhoot.bijak",
     "question": "Prinsip independensi hakim berarti hakim…",
     "options": [
-      "bebas dari pengaruh pihak mana pun dalam memutus perkara",
+      "bebas dari pengaruh, tekanan, ancaman atau bujukan dari pihak manapun",
       "wajib tunduk kepada pihak yang berperkara dalam ketentuan yang berlaku",
       "memutus tanpa membaca berkas",
       "memutus sesuai permintaan pejabat",
       "memutus sesuai selera publik"
     ],
     "answerIndex": 0,
-    "explanation": "Asas independensi (perlu dicek).",
+    "explanation": "Hakim menjalankan fungsi peradilan secara mandiri, bebas dari pengaruh dan tekanan dari pihak mana pun.",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "KEPPH 2009 prinsip 4 butir (1)",
+      "reference": "KEPPH 2009 prinsip 4 butir (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 4 butir (1)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(1) Hakim harus menjalankan fungsi peradilan secara mandiri dan bebas dari \npengaruh, tekanan, ancaman atau bujukan, baik yang bersifat langsung \nmaupun tidak langsung dari pihak manapun."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-005",
@@ -121,14 +131,24 @@
       "memihak pihak yang lebih dikenal dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Asas imparsialitas (perlu dicek).",
+    "explanation": "Hakim wajib tidak memihak di dalam maupun di luar pengadilan dan tidak memberi kesan salah satu pihak istimewa (butir 1.1).",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "KEPPH 2009 butir 1.1",
+      "reference": "KEPPH 2009 butir 1.1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 1.1",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2) Hakim wajib tidak memihak, baik di dalam maupun di luar pengadilan, \ndan tetap menjaga serta menumbuhkan kepercayaan masyarakat pencari \nkeadilan.  \n(3) Hakim wajib menghindari hal-hal yang dapat mengakibatkan pencabutan \nhaknya untuk mengadili perkara yang bersangkutan. \n(4) Hakim dilarang memberikan kesan bahwa salah satu piha k yang tengah \nberperkara atau kuasanya termasuk penutut dan saksi berada dalam \nposisi yang istimewa"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-006",
@@ -628,19 +648,29 @@
     "options": [
       "perkara orang miskin diabaikan",
       "pihak tertentu mendapat putusan lebih ringan dalam ketentuan yang berlaku",
-      "semua pihak diperlakukan sama di hadapan pengadilan",
+      "semua orang sama kedudukannya di depan hukum",
       "pihak pejabat didahulukan",
       "pihak kaya mendapat perlakuan khusus"
     ],
     "answerIndex": 2,
-    "explanation": "Equality before the law (perlu dicek).",
+    "explanation": "Kesetaraan: semua orang sama kedudukannya di depan hukum.",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "KEPPH 2009 prinsip 1",
+      "reference": "KEPPH 2009 prinsip 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 prinsip 1",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "Adil bermakna menempatkan  sesuatu pada tempatnya dan memberikan yang \nmenjadi haknya, yang didasarkan pada suatu prinsip bahwa semua orang sama \nkedudukannya di depan hukum."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-026",

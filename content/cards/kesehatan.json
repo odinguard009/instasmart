@@ -152,14 +152,24 @@
       "Dilarang menolak dan meminta uang muka"
     ],
     "answerIndex": 3,
-    "explanation": "Dalam keadaan gawat darurat, fasilitas pelayanan kesehatan wajib memberikan pelayanan untuk penyelamatan nyawa dan dilarang menolak pasien atau meminta uang muka.",
+    "explanation": "UU 17/2023 Pasal 174 ayat (2): (2) Dalam kondisi Gawat Darurat sebagaimana dimaksud pada ayat (1), Fasilitas Pelayanan Kesehatan milik Pemerintah Pusat, Pemerintah Daerah, dan/atau masyarakat dilarang menolak Pasien dan/atau meminta uang muka serta dilarang mendahulukan segala urusan administratif sehingga menyebabkan tertundanya Pelayanan Kesehatan.",
     "source": {
-      "title": "UU No. 17 Tahun 2023 tentang Kesehatan",
-      "reference": "Ketentuan pelayanan gawat darurat"
+      "title": "UU 17/2023",
+      "reference": "UU 17/2023 Pasal 174 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 174 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "(2) Dalam kondisi Gawat Darurat sebagaimana dimaksud pada ayat (1), Fasilitas Pelayanan Kesehatan milik Pemerintah Pusat, Pemerintah Daerah, dan/atau masyarakat dilarang menolak Pasien dan/atau meminta uang muka serta dilarang mendahulukan segala urusan administratif sehingga menyebabkan tertundanya Pelayanan Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-hak-pasien",

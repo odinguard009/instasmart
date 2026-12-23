@@ -33,19 +33,29 @@
     "options": [
       "hakim tidak suka makanan tertentu dalam ketentuan yang berlaku",
       "perkaranya kecil",
-      "memiliki hubungan keluarga dengan salah satu pihak",
+      "memiliki hubungan keluarga dengan pihak yang diadili",
       "hakim sedang libur",
       "perkara sedang ramai dibicarakan"
     ],
     "answerIndex": 2,
-    "explanation": "Konflik kepentingan (perlu dicek).",
+    "explanation": "Hakim wajib mengundurkan diri bila terikat hubungan keluarga dengan pihak yang diadili atau advokat (Pasal 17 ayat (4) UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan perilaku hakim: KEPPH, Komisi Yudisial, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "UU 48/2009 Pasal 17 ayat (4)",
+      "reference": "UU 48/2009 Pasal 17 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 17 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(4) Ketua majelis, hakim anggota, jaksa, atau panitera wajib mengundurkan diri dari persidangan apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga, atau hubungan suami atau istri meskipun telah bercerai dengan pihak yang diadili atau advokat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g5-003",
@@ -358,17 +368,27 @@
       "kepala desa semata dalam ketentuan yang berlaku",
       "polisi semata",
       "pengacara semata",
-      "Majelis Kehormatan Hakim atau lembaga pengawas yang berwenang"
+      "Mahkamah Agung dan/atau Komisi Yudisial"
     ],
     "answerIndex": 4,
-    "explanation": "Pemeriksaan etik (perlu dicek).",
+    "explanation": "Menurut Pasal 43 UU 48/2009, pemeriksaan dilakukan Mahkamah Agung dan/atau Komisi Yudisial. Majelis Kehormatan Hakim adalah forum pembelaan diri.",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan perilaku hakim: KEPPH, Komisi Yudisial, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "UU 48/2009 Pasal 43",
+      "reference": "UU 48/2009 Pasal 43"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 43",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "Hakim yang diduga telah melakukan pelanggaran terhadap Kode Etik dan Pedoman Perilaku Hakim diperiksa oleh Mahkamah Agung dan/atau Komisi Yudisial."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g5-016",
@@ -703,19 +723,29 @@
     "options": [
       "kepolisian semata dalam ketentuan yang berlaku",
       "panitera",
-      "Mahkamah Agung melalui badan pengawasan",
+      "Mahkamah Agung",
       "pengacara",
       "kepala desa"
     ],
     "answerIndex": 2,
-    "explanation": "Pengawasan internal (perlu dicek).",
+    "explanation": "Pengawasan internal atas tingkah laku hakim dilakukan oleh Mahkamah Agung (Pasal 39 ayat (3) UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan perilaku hakim: KEPPH, Komisi Yudisial, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "UU 48/2009 Pasal 39 ayat (3)",
+      "reference": "UU 48/2009 Pasal 39 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 39 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(3) Pengawasan internal atas tingkah laku hakim dilakukan oleh Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g5-030",

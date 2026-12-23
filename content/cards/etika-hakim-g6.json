@@ -180,23 +180,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim wajib menjaga kerahasiaan musyawarah majelis, yang berarti…",
+    "question": "Menurut UU 48/2009, putusan diambil berdasarkan sidang permusyawaratan hakim yang bersifat…",
     "options": [
       "musyawarah dibuka untuk umum semata",
       "pendapat hakim diumumkan di media semata",
-      "pendapat masing-masing hakim dalam musyawarah tidak diumumkan kepada publik",
+      "rahasia",
       "hasil musyawarah dibagikan ke pengunjung semata dalam ketentuan yang berlaku",
       "musyawarah disiarkan langsung semata"
     ],
     "answerIndex": 2,
-    "explanation": "Kerahasiaan musyawarah (perlu dicek).",
+    "explanation": "Sidang permusyawaratan hakim bersifat rahasia (Pasal 14 ayat (1)); namun pendapat berbeda wajib dimuat dalam putusan (ayat (3)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim; asas peradilan)",
-      "reference": "Kode Etik dan Pedoman Perilaku Hakim (KEPPH, SK Bersama MA dan KY); UU 48/2009 tentang Kekuasaan Kehakiman (perlu dicek naskah resmi)"
+      "title": "UU 48/2009 Pasal 14 ayat (1)",
+      "reference": "UU 48/2009 Pasal 14 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 14 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(1) Putusan diambil berdasarkan sidang permusyawaratan hakim yang bersifat rahasia."
+        }
+      ]
+    }
   },
   {
     "id": "etika-g6-008",
@@ -362,19 +372,29 @@
     "options": [
       "gambar ilustrasi semata dalam ketentuan yang berlaku",
       "nama tetangga semata",
-      "pertimbangan hukum dan amar putusan",
+      "alasan dan dasar putusan",
       "daftar belanjaan semata",
       "komentar media semata"
     ],
     "answerIndex": 2,
-    "explanation": "Syarat putusan (perlu dicek Pasal 178 HIR).",
+    "explanation": "Putusan harus memuat alasan dan dasar putusan serta pasal peraturan atau sumber hukum tak tertulis yang dijadikan dasar (Pasal 50 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim; asas peradilan)",
-      "reference": "Kode Etik dan Pedoman Perilaku Hakim (KEPPH, SK Bersama MA dan KY); UU 48/2009 tentang Kekuasaan Kehakiman (perlu dicek naskah resmi)"
+      "title": "UU 48/2009 Pasal 50 ayat (1)",
+      "reference": "UU 48/2009 Pasal 50 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 50 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(1) Putusan pengadilan selain harus memuat alasan dan dasar putusan, juga memuat pasal tertentu dari peraturan perundang-undangan yang bersangkutan atau sumber hukum tak tertulis yang dijadikan dasar untuk mengadili."
+        }
+      ]
+    }
   },
   {
     "id": "etika-g6-015",

@@ -677,19 +677,29 @@
     "options": [
       "hanya hakim lain",
       "tidak boleh oleh masyarakat",
-      "masyarakat melalui KY",
+      "masyarakat, kepada Komisi Yudisial",
       "hanya Presiden",
       "hanya polisi"
     ],
     "answerIndex": 2,
-    "explanation": "Masyarakat dapat melaporkan ke KY.",
+    "explanation": "Laporan masyarakat mengenai dugaan pelanggaran dapat diterima Komisi Yudisial (Pasal 17 PB MA-KY 2012).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "PB MA-KY 2012 Pasal 17 ayat (2)",
+      "reference": "PB MA-KY 2012 Pasal 17 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PB MA-KY 2012 Pasal 17 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "pb-2012-panduan-penegakan-kepph.md",
+          "quote": "(2) Dalam hal Mahkamah Agung menilai hasil penelaahan atas laporan masyarakat yang diusulkan oleh Komisi Yudisial sebagaimana dimaksud ayat (1) tidak layak ditindaklanjuti, Mahkamah Agung memberitahukan hal tersebut kepada Komisi Yudisial paling lama 30 (tiga puluh) hari"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-026",
@@ -887,23 +897,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Asas peradilan 'bebas dari intervensi' tercantum dalam…",
+    "question": "Menurut UU 48/2009, segala campur tangan dalam urusan peradilan oleh pihak lain di luar kekuasaan kehakiman…",
     "options": [
-      "UU 48/2009 Pasal 6",
-      "UU 48/2009 Pasal 4",
-      "UU 48/2009 Pasal 2",
-      "UU 48/2009 Pasal 8",
-      "UU 48/2009 Pasal 3"
+      "diperbolehkan bila diminta pemerintah",
+      "diperbolehkan bila disetujui para pihak",
+      "dilarang hanya dalam perkara pidana",
+      "diserahkan pada kebijakan ketua pengadilan",
+      "dilarang, kecuali dalam hal yang diatur UUD 1945"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 3 UU 48/2009.",
+    "explanation": "Segala campur tangan dalam urusan peradilan oleh pihak lain di luar kekuasaan kehakiman dilarang, kecuali dalam hal yang diatur UUD 1945 (Pasal 3 ayat (2) UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 3",
+      "reference": "UU 48/2009 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 3 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(2) Segala campur tangan dalam urusan peradilan oleh pihak lain di luar kekuasaan kehakiman dilarang, kecuali dalam hal-hal sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-036",
@@ -911,23 +931,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Pengadilan mengadili menurut hukum dengan tidak membeda-bedakan orang, sesuai…",
+    "question": "Menurut UU 48/2009, pengadilan mengadili menurut hukum dengan…",
     "options": [
-      "UU 48/2009 Pasal 20",
-      "UU 48/2009 Pasal 4",
-      "UU 48/2009 Pasal 10",
-      "UU 48/2009 Pasal 2",
-      "UU 48/2009 Pasal 5"
+      "mengutamakan pihak yang lebih dahulu mengajukan perkara",
+      "tidak membeda-bedakan orang",
+      "mengutamakan pendapat masyarakat",
+      "membedakan menurut status sosial",
+      "mengikuti keinginan pemerintah"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 4 ayat (1) UU 48/2009 mengatur tidak membeda-bedakan orang.",
+    "explanation": "Pengadilan mengadili menurut hukum dengan tidak membeda-bedakan orang (Pasal 4 ayat (1) UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 4 ayat (1)",
+      "reference": "UU 48/2009 Pasal 4 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 4 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(1) Pengadilan mengadili menurut hukum dengan tidak membeda-bedakan orang."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-038",
@@ -1210,23 +1240,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Akuntabilitas peradilan berarti…",
+    "question": "Akuntabilitas: menurut UU 48/2009, dalam memeriksa dan memutus perkara hakim bertanggung jawab atas…",
     "options": [
       "hakim kebal hukum",
       "putusan kebal kritik",
       "hakim tidak diawasi",
-      "hakim dapat mempertanggungjawabkan putusannya",
+      "penetapan dan putusan yang dibuatnya",
       "putusan rahasia tanpa dasar"
     ],
     "answerIndex": 3,
-    "explanation": "Akuntabilitas hakim.",
+    "explanation": "Hakim bertanggung jawab atas penetapan dan putusan yang dibuatnya (Pasal 53 ayat (1) UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 53 ayat (1)",
+      "reference": "UU 48/2009 Pasal 53 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 53 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(1) Dalam memeriksa dan memutus perkara, hakim bertanggung jawab atas penetapan dan putusan yang dibuatnya."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-050",
@@ -1316,23 +1356,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Hakim dapat berpendapat berbeda (dissenting opinion) di dalam majelis, yang diatur sebagai…",
+    "question": "Jika musyawarah majelis tidak mencapai mufakat bulat, menurut UU 48/2009 pendapat hakim yang berbeda…",
     "options": [
       "tindak pidana",
       "larangan keras",
-      "hak yang dicatat dalam putusan",
+      "wajib dimuat dalam putusan",
       "kewajiban panitera",
       "pelanggaran etik"
     ],
     "answerIndex": 2,
-    "explanation": "Dissenting opinion dicatat dalam putusan.",
+    "explanation": "Pasal 14 ayat (3) UU 48/2009 mewajibkan pendapat hakim yang berbeda dimuat dalam putusan.",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 14 ayat (3)",
+      "reference": "UU 48/2009 Pasal 14 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 14 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(3) Dalam hal sidang permusyawaratan tidak dapat dicapai mufakat bulat, pendapat hakim yang berbeda wajib dimuat dalam putusan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-054",

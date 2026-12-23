@@ -87,23 +87,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim dilarang menghadiri pertemuan dengan pihak yang berperkara di luar persidangan tanpa…",
+    "question": "Menurut KEPPH, komunikasi hakim dengan pihak berperkara di luar persidangan hanya dibolehkan di gedung pengadilan, secara terbuka, dan…",
     "options": [
-      "sepengetahuan para pihak",
+      "diketahui pihak-pihak yang berperkara",
       "undangan resmi kantor atau sejenisnya",
       "alasan apa pun",
       "izin tetangga",
       "kehadiran keluarga"
     ],
     "answerIndex": 0,
-    "explanation": "Komunikasi di luar sidang (perlu dicek).",
+    "explanation": "Komunikasi di luar persidangan dilarang, kecuali di gedung pengadilan demi kelancaran sidang, terbuka, diketahui para pihak, dan tidak berpihak (butir 1.2 (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 1.2 (2)",
+      "reference": "KEPPH 2009 butir 1.2 (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 1.2 (2)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2)  Hakim tidak boleh berkomunikasi dengan pihak yang berperkara di luar \npersidangan, kecuali dilakukan di dalam lingkungan gedung pengadilan \ndemi kepentingan kelancaran persidangan yang dilakukan secara terbuka, \ndiketahui pihak -pihak yang berperkara, tidak melanggar prinsip \npersamaan perlakuan dan ketidak berpihakan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-005",
@@ -223,17 +233,27 @@
       "BPK",
       "Komisi Pemilihan Umum dan lainnya",
       "Bawaslu",
-      "Komisi Yudisial dan Majelis Kehormatan Hakim"
+      "Mahkamah Agung dan/atau Komisi Yudisial"
     ],
     "answerIndex": 4,
-    "explanation": "Pengawasan hakim.",
+    "explanation": "Dugaan pelanggaran KEPPH diperiksa oleh Mahkamah Agung dan/atau Komisi Yudisial (Pasal 43 UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 43",
+      "reference": "UU 48/2009 Pasal 43"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 43",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "Hakim yang diduga telah melakukan pelanggaran terhadap Kode Etik dan Pedoman Perilaku Hakim diperiksa oleh Mahkamah Agung dan/atau Komisi Yudisial."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-010",
@@ -247,17 +267,27 @@
       "mengangkat hakim",
       "menentukan gaji hakim",
       "menyeleksi calon presiden sesuai ketentuan",
-      "memeriksa dugaan pelanggaran kode etik hakim"
+      "menjadi forum pembelaan diri bagi hakim yang diusulkan dijatuhi sanksi berat berupa pemberhentian"
     ],
     "answerIndex": 4,
-    "explanation": "MKH.",
+    "explanation": "Majelis Kehormatan Hakim adalah forum pembelaan diri bagi hakim yang terbukti melanggar dan diusulkan dijatuhi pemberhentian.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "PB MA-KY 2012 Pasal 1 angka 14",
+      "reference": "PB MA-KY 2012 Pasal 1 angka 14"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PB MA-KY 2012 Pasal 1 angka 14",
+      "quotes": [
+        {
+          "sourceFile": "pb-2012-panduan-penegakan-kepph.md",
+          "quote": "14. Majelis Kehormatan Hakim adalah forum pembelaan diri bagi hakim yang berdasarkan hasil pemeriksaan dinyatakan terbukti melanggar ketentuan sebagaimana diatur dalam peraturan perundang-undangan, serta diusulkan untuk dijatuhi sanksi berat berupa pemberhentian."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-011",
@@ -301,21 +331,31 @@
     "account": "pakhoot.bijak",
     "question": "Sanksi berat terhadap hakim yang melanggar kode etik dapat berupa…",
     "options": [
-      "pemberhentian sementara atau tetap",
+      "pemberhentian tidak dengan hormat",
       "kenaikan pangkat",
       "tunjangan tambahan atau sejenisnya",
       "gelar kehormatan",
       "penghargaan"
     ],
     "answerIndex": 0,
-    "explanation": "Sanksi etik berat.",
+    "explanation": "Sanksi berat antara lain pembebasan dari jabatan, nonpalu lebih dari 6 bulan, penurunan pangkat, atau pemberhentian (Pasal 19 ayat (4)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "PB MA-KY 2012 Pasal 19 ayat (4)",
+      "reference": "PB MA-KY 2012 Pasal 19 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PB MA-KY 2012 Pasal 19 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "pb-2012-panduan-penegakan-kepph.md",
+          "quote": "(4) Sanksi berat terdiri dari: a. pembebasan dari jabatan; b. Hakim nonpalu lebih dari 6 (enam) bulan dan paling lama 2 (dua) tahun; c. penurunan pangkat pada pangkat yang setingkat lebih rendah untuk paling lama 3 (tiga) tahun; d. pemberhentian tetap dengan hak pensiun; e. pemberhentian tidak dengan hormat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-013",
@@ -644,14 +684,24 @@
       "puisi"
     ],
     "answerIndex": 1,
-    "explanation": "Pertimbangan putusan.",
+    "explanation": "Penetapan dan putusan harus memuat pertimbangan hukum yang didasarkan pada alasan dan dasar hukum yang tepat dan benar (Pasal 53 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 53 ayat (2)",
+      "reference": "UU 48/2009 Pasal 53 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 53 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(2) Penetapan dan putusan sebagaimana dimaksud pada ayat (1) harus memuat pertimbangan hukum hakim yang didasarkan pada alasan dan dasar hukum yang tepat dan benar."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-027",
@@ -727,14 +777,24 @@
       "memiliki hobi serupa"
     ],
     "answerIndex": 0,
-    "explanation": "Hubungan keluarga.",
+    "explanation": "Hakim wajib mengundurkan diri bila terikat hubungan keluarga sampai derajat ketiga, atau hubungan suami/istri, dengan pihak yang diadili (Pasal 17 ayat (4)).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 17 ayat (4)",
+      "reference": "UU 48/2009 Pasal 17 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 17 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(4) Ketua majelis, hakim anggota, jaksa, atau panitera wajib mengundurkan diri dari persidangan apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga, atau hubungan suami atau istri meskipun telah bercerai dengan pihak yang diadili atau advokat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-030",
@@ -910,23 +970,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim wajib mengungkapkan harta kekayaannya melalui…",
+    "question": "Menurut KEPPH, kapan hakim wajib menyerahkan laporan kekayaan?",
     "options": [
       "pengumuman pasar dan lainnya",
-      "laporan kekayaan sesuai ketentuan",
+      "sebelum, selama, dan setelah menjabat",
       "media sosial",
       "surat kabar",
       "pesan singkat"
     ],
     "answerIndex": 1,
-    "explanation": "LHKPN hakim.",
+    "explanation": "Butir 2.4 (2) KEPPH: laporan kekayaan diserahkan kepada KPK sebelum, selama, dan setelah menjabat.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 2.4 (2)",
+      "reference": "KEPPH 2009 butir 2.4 (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 2.4 (2)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2) Hakim wajib menyerahkan lap oran kekayaan kepada Komisi \nPemberantasan Korupsi s ebelum, selama, dan setelah menjabat, serta \nbersedia diperiksa kekayaannya sebelum, selama dan setelah menjabat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-038",
@@ -961,20 +1031,30 @@
     "question": "Asas peradilan sederhana menuntut hakim untuk…",
     "options": [
       "menunda putusan",
-      "memeriksa perkara dengan proses yang tidak berbelit",
+      "melakukan pemeriksaan dan penyelesaian perkara dengan cara efisien dan efektif",
       "mempersulit pihak",
       "menambah biaya",
       "memperpanjang sidang menurut ketentuan lain"
     ],
     "answerIndex": 1,
-    "explanation": "Peradilan sederhana.",
+    "explanation": "Penjelasan Pasal 2 ayat (4) UU 48/2009: sederhana berarti pemeriksaan dan penyelesaian perkara dilakukan secara efisien dan efektif.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 2",
+      "reference": "UU 48/2009 Pasal 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "Yang dimaksud dengan “sederhana” adalah pemeriksaan dan penyelesaian perkara dilakukan dengan cara efesien dan efektif."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-040",
@@ -988,17 +1068,27 @@
       "biaya sesuai selera hakim",
       "biaya acak",
       "biaya tinggi bagi semua pihak atau sejenisnya",
-      "pengadilan memberi akses keadilan dengan biaya terjangkau"
+      "biaya perkara yang dapat dijangkau oleh masyarakat"
     ],
     "answerIndex": 4,
-    "explanation": "Biaya ringan.",
+    "explanation": "Penjelasan Pasal 2 ayat (4) UU 48/2009: biaya ringan adalah biaya perkara yang dapat dijangkau masyarakat.",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 2",
+      "reference": "UU 48/2009 Pasal 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "Yang dimaksud dengan “biaya ringan” adalah biaya perkara yang dapat dijangkau oleh masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-041",
@@ -1280,23 +1370,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Hakim anggota majelis wajib menyampaikan pendapat berbeda (dissenting opinion) jika…",
+    "question": "Menurut UU 48/2009, pendapat hakim yang berbeda wajib dimuat dalam putusan apabila…",
     "options": [
-      "tidak setuju dengan putusan mayoritas",
+      "sidang permusyawaratan tidak dapat mencapai mufakat bulat",
       "tidak ada tempat duduk atau sejenisnya",
       "ada tamu",
       "ingin cepat pulang",
       "lapar"
     ],
     "answerIndex": 0,
-    "explanation": "Dissenting opinion.",
+    "explanation": "Jika mufakat bulat tidak tercapai, pendapat hakim yang berbeda wajib dimuat dalam putusan (Pasal 14 ayat (3) UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (Kode Etik dan Pedoman Perilaku Hakim, asas peradilan)",
-      "reference": "KEPPH / Peraturan Bersama KY dan MA (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 14 ayat (3)",
+      "reference": "UU 48/2009 Pasal 14 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 14 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(3) Dalam hal sidang permusyawaratan tidak dapat dicapai mufakat bulat, pendapat hakim yang berbeda wajib dimuat dalam putusan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g3-053",

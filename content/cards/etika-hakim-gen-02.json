@@ -77,23 +77,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim wajib menyampaikan laporan harta kekayaan sebagai bentuk…",
+    "question": "Menurut KEPPH, hakim wajib menyerahkan laporan kekayaan kepada…",
     "options": [
       "izin praktik",
       "hukuman",
       "kewajiban pajak saja",
       "tanda kenaikan pangkat",
-      "transparansi dan akuntabilitas"
+      "Komisi Pemberantasan Korupsi"
     ],
     "answerIndex": 4,
-    "explanation": "Pelaporan LHKPN sebagai akuntabilitas.",
+    "explanation": "Laporan kekayaan diserahkan kepada Komisi Pemberantasan Korupsi sebelum, selama, dan setelah menjabat (butir 2.4 (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 2.4 (2)",
+      "reference": "KEPPH 2009 butir 2.4 (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 2.4 (2)",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "(2) Hakim wajib menyerahkan lap oran kekayaan kepada Komisi \nPemberantasan Korupsi s ebelum, selama, dan setelah menjabat, serta \nbersedia diperiksa kekayaannya sebelum, selama dan setelah menjabat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-063",
@@ -455,21 +465,31 @@
     "account": "pakhoot.bijak",
     "question": "Asas 'biaya ringan' bertujuan agar…",
     "options": [
-      "masyarakat mampu mengakses peradilan",
+      "biaya perkara dapat dijangkau oleh masyarakat",
       "peradilan mahal",
       "advokat diuntungkan",
       "hakim mendapat tambahan",
       "panitera diuntungkan"
     ],
     "answerIndex": 0,
-    "explanation": "Asas biaya ringan menjamin akses keadilan.",
+    "explanation": "Menurut Penjelasan Pasal 2 ayat (4) UU 48/2009, biaya ringan berarti biaya perkara yang dapat dijangkau masyarakat.",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 2",
+      "reference": "UU 48/2009 Pasal 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "Yang dimaksud dengan “biaya ringan” adalah biaya perkara yang dapat dijangkau oleh masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-077",
@@ -703,23 +723,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim wajib melaporkan keberadaan konflik kepentingan kepada…",
+    "question": "Menurut KEPPH, hakim yang ragu mengenai kewajibannya mengundurkan diri dari suatu perkara wajib meminta pertimbangan…",
     "options": [
       "media",
       "pihak lawan",
       "advokat",
-      "ketua pengadilan atau majelis",
+      "Ketua",
       "jaksa"
     ],
     "answerIndex": 3,
-    "explanation": "Pelaporan konflik kepentingan.",
+    "explanation": "Bila ragu mengenai kewajiban mengundurkan diri, hakim wajib meminta pertimbangan Ketua (butir 5.3.2).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "KEPPH 2009 butir 5.3.2",
+      "reference": "KEPPH 2009 butir 5.3.2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KEPPH 2009 butir 5.3.2",
+      "quotes": [
+        {
+          "sourceFile": "kepph-2009-lengkap.md",
+          "quote": "5.3.2. Apabila muncul keragu -raguan bagi Hakim mengenai kewajiban \nmengundurkan diri , memeriksa dan mengadili suatu perkara , wajib \nmeminta pertimbangan Ketua."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-087",

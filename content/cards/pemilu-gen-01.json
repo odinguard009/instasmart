@@ -779,11 +779,11 @@
     "account": "kotak.suara",
     "question": "Menurut UU 7/2017, periode sebelum hari pemungutan suara yang disebut Masa Tenang adalah…",
     "options": [
-      "menambah kampanye",
-      "membuka tempat pemungutan",
-      "menunda pencoblosan",
+      "masa penyampaian visi dan misi peserta pemilu secara terbuka",
+      "masa debat terbuka antarpasangan calon",
+      "masa pemasangan alat peraga tambahan",
       "masa yang tidak dapat digunakan untuk melakukan aktivitas kampanye pemilu",
-      "mengumumkan hasil"
+      "masa rapat umum peserta pemilu"
     ],
     "answerIndex": 3,
     "explanation": "Masa tenang adalah masa yang tidak dapat digunakan untuk melakukan aktivitas kampanye pemilu (UU 7/2017).",
@@ -811,23 +811,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Hasil penghitungan suara di TPS diumumkan di…",
+    "question": "KPPS mengumumkan hasil penghitungan suara di…",
     "options": [
       "kantor DKPP",
       "kantor Bawaslu pusat saja",
-      "tempat pemungutan suara",
+      "TPS",
       "kantor MK",
       "rumah pejabat"
     ],
     "answerIndex": 2,
-    "explanation": "Penghitungan dan pengumuman di TPS.",
+    "explanation": "KPPS/KPPSLN mengumumkan hasil penghitungan suara di TPS/TPSLN (Pasal 390 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 390",
+      "reference": "UU 7/2017 Pasal 390"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 390",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "KPPS/KPPSLN mengumumkan hasil penghitungan suara di TPS/TPSLN"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-027",

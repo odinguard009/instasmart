@@ -558,3 +558,7 @@
 ## UU 20/2025 (KUHAP) Pasal 144 huruf v
 
 > v. mendapatkan Restitusi melalui penetapan pengadilan yang diajukan setelah Putusan Pengadilan berkekuatan hukum tetap;
+
+## UU 20/2025 (KUHAP) Pasal 300 ayat (1), kalimat utuh dari salinan JDIH Kemnaker
+
+> (1) Permohonan kasasi disampaikan oleh pemohon dalam jangka waktu paling lama 14 (empat belas) Hari terhitung sejak Putusan Pengadilan yang dimintakan kasasi itu dibacakan dalam sidang yang terbuka untuk umum

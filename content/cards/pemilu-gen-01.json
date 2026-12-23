@@ -994,23 +994,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "DKPP beranggotakan…",
+    "question": "Keanggotaan DKPP (7 orang) terdiri atas…",
     "options": [
       "advokat saja",
       "jaksa saja",
-      "unsur penyelenggara pemilu, tokoh masyarakat, dan wakil pemerintah",
+      "1 unsur KPU, 1 unsur Bawaslu, dan 5 tokoh masyarakat",
       "petugas TPS saja",
       "hakim saja"
     ],
     "answerIndex": 2,
-    "explanation": "Susunan DKPP sesuai UU.",
+    "explanation": "DKPP berjumlah 7 orang: 1 unsur KPU, 1 unsur Bawaslu, dan 5 tokoh masyarakat (Pasal 155 ayat (4) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 155 ayat (4)",
+      "reference": "UU 7/2017 Pasal 155 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 155 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "DKPP sebagaimana dimaksud pada ayat (1) berjumlah7 (tu.iuh) orang yang terdiri atas: a. 1 (satu) orang ex offtciodari unsur KpU; i b. 1 (satu) . n E p u Jr-TxE t,',?otf; * .., o - Lt2 b. I (sahr) orang ex offiodari unsur Bawaslu; dan (5) Anggota DKPP yang berasal dari tokoh masyaral<at"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-036",
@@ -1021,20 +1031,30 @@
     "question": "Pemungutan suara ulang dilakukan jika terjadi…",
     "options": [
       "terlambat satu menit",
-      "pelanggaran yang memengaruhi hasil di TPS",
+      "bencana alam dan/atau kerusuhan, atau pelanggaran tata cara yang terbukti dari pemeriksaan pengawas TPS",
       "hujan deras",
       "hari libur",
       "pemilih kurang"
     ],
     "answerIndex": 1,
-    "explanation": "PSU sesuai ketentuan.",
+    "explanation": "PSU: bencana alam/kerusuhan yang membuat hasil tidak dapat digunakan, atau keadaan (mis. pembukaan kotak suara tidak sesuai tata cara) yang terbukti dari pemeriksaan Pengawas TPS (Pasal 372 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 372",
+      "reference": "UU 7/2017 Pasal 372"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 372",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pemungutan suara di rPS dapat diulang apabila terjadi, bencana alam dan/atau kerusuhan yang mengakibattanhasil pemungutan suara tidak dapat digunalmn ataupenghitung€rn suErra tidak dapat dilaklrkan (2) Pemungutan . j, PRESIDEN REPUBLIK INDONESIA -228- (21 Pemungutan suara di Tps wajib diulang apabila dari hasil penelitian dan pemeriksaan pengawas tps terbukti terdapat keadaan sebagai berikut a. pembukaan kotak suara dan/atau berkas pemungutan dan penghihrngan suara tidak dilakukan rnenurut tata cara yang ditetapkan dalam ketentrran"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-037",
@@ -1042,23 +1062,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemilu susulan dilakukan apabila…",
+    "question": "Seluruh tahapan pemilu tidak dapat dilaksanakan sehingga digelar Pemilu susulan. Keadaan yang menjadi penyebabnya adalah…",
     "options": [
-      "terjadi bencana atau kerusuhan yang mengganggu pemungutan",
+      "kerusuhan, gangguan keamanan, bencana alam, atau gangguan lainnya sehingga seluruh tahapan tidak dapat dilaksanakan",
       "KPU terlambat rapat",
       "pemilih lupa membawa KTP",
       "petugas sakit ringan",
       "petugas tidur"
     ],
     "answerIndex": 0,
-    "explanation": "Pemungutan susulan diatur UU 7/2017.",
+    "explanation": "Pemilu susulan dilakukan bila kerusuhan, gangguan keamanan, bencana alam, atau gangguan lainnya mengakibatkan seluruh tahapan tidak dapat dilaksanakan (Pasal 432 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 432 ayat (1)",
+      "reference": "UU 7/2017 Pasal 432 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 432 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "terjadi kenrsuhan, gangguan keamanan, bencana alam, atau gangguan lainnya yang mengakibatkan seluruh tahapan Penyelenggaraan Pemilu tidak dapat dilaksanakan, dilakukan Pemilu susulan."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-038",

@@ -891,14 +891,24 @@
       "Bawaslu"
     ],
     "answerIndex": 4,
-    "explanation": "Pelanggaran administrasi oleh Bawaslu.",
+    "explanation": "Bawaslu menerima, memeriksa, mengkaji, dan memutus pelanggaran administratif Pemilu (Pasal 461 ayat (1) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 461 ayat (1)",
+      "reference": "UU 7/2017 Pasal 461 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 461 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota menerima, memeriksa, mengkaji, dan memutus pelanggaran administratif Pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-086",

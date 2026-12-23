@@ -209,14 +209,24 @@
       "MK, MA, KY"
     ],
     "answerIndex": 2,
-    "explanation": "Gakkumdu menyatukan pemahaman penanganan tindak pidana pemilu.",
+    "explanation": "Gakkumdu terdiri atas unsur Bawaslu, Kepolisian, dan Kejaksaan (UU 7/2017).",
     "source": {
-      "title": "UU No. 7 Tahun 2017 tentang Pemilihan Umum",
-      "reference": "UU 7/2017"
+      "title": "UU 7/2017 Pasal 1 (definisi Gakkumdu)",
+      "reference": "UU 7/2017 Pasal 1 (definisi Gakkumdu)"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi Gakkumdu)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Gakkumdu adalah pusat aktivitas penegakan trut ir* tindak gidala Pemilu yang terdiri atas unsui Bawaslu, Bawaslu Provinsi, dan/atau Bawaslu Kabupaten/Kota, Kepolisian Negara Republik Indonesia, Kepolisian Daerah, aanTatau Kepolisian Resor, dan Kejaksaan Agung Republik Indonesia"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-pilkada-mk",

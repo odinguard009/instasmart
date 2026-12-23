@@ -5,23 +5,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemilu di Indonesia dilaksanakan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil yang disingkat…",
+    "question": "Pemilu di Indonesia dilaksanakan berdasarkan asas…",
     "options": [
       "RAHASIA SAJA",
       "LUBER saja",
       "JUJUR ADIL",
-      "LUBER JURDIL",
+      "langsung, umum, bebas, rahasia, jujur, dan adil",
       "LANGSUNG JUJUR"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 2: Pemilu dilaksanakan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil (LUBER JURDIL).",
+    "explanation": "Pemilu dilaksanakan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil (Pasal 2 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 Pasal 2 (salinan teks bersih regulasiair.com; belum dicek terhadap JDIH resmi)"
+      "title": "UU 7/2017 Pasal 2",
+      "reference": "UU 7/2017 Pasal 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pemilu dilaksanakan berdasarkan asas Langsung, umum, bebas, rahasia, jujur, dan adil."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-002",
@@ -1039,23 +1049,33 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Syarat pemilih dalam pemilu adalah…",
+    "question": "Selain berstatus warga negara Indonesia, syarat menjadi Pemilih antara lain…",
     "options": [
       "hanya pengusaha",
       "hanya pejabat",
       "hanya anggota partai atau sejenisnya",
       "hanya ketua RT",
-      "warga negara Indonesia yang sudah berusia tertentu atau sudah menikah"
+      "berumur 17 tahun atau lebih, sudah kawin, atau sudah pernah kawin"
     ],
     "answerIndex": 4,
-    "explanation": "Syarat pemilih (perlu dicek usia).",
+    "explanation": "Pemilih adalah WNI yang genap berumur 17 tahun atau lebih, sudah kawin, atau sudah pernah kawin (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 1 (definisi Pemilih)",
+      "reference": "UU 7/2017 Pasal 1 (definisi Pemilih)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi Pemilih)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "berumur 17 (tqjuh belas) tahun atau leLih, sudah tawd, atau sudah pemah kawin."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-037",
@@ -1196,21 +1216,31 @@
     "account": "kotak.suara",
     "question": "Pemungutan suara ulang dapat dilakukan jika…",
     "options": [
-      "terjadi pelanggaran yang memengaruhi hasil dan diputus berwenang",
+      "bencana alam dan/atau kerusuhan, atau pelanggaran tata cara yang terbukti dari pemeriksaan pengawas TPS",
       "ada hujan",
       "ada kabar miring",
       "ada hari libur",
       "ada warga tidak senang sesuai ketentuan"
     ],
     "answerIndex": 0,
-    "explanation": "PSU.",
+    "explanation": "PSU: bencana alam/kerusuhan yang membuat hasil tidak dapat digunakan, atau keadaan (mis. pembukaan kotak suara tidak sesuai tata cara) yang terbukti dari pemeriksaan Pengawas TPS (Pasal 372 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 372",
+      "reference": "UU 7/2017 Pasal 372"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 372",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pemungutan suara di rPS dapat diulang apabila terjadi, bencana alam dan/atau kerusuhan yang mengakibattanhasil pemungutan suara tidak dapat digunalmn ataupenghitung€rn suErra tidak dapat dilaklrkan (2) Pemungutan . j, PRESIDEN REPUBLIK INDONESIA -228- (21 Pemungutan suara di Tps wajib diulang apabila dari hasil penelitian dan pemeriksaan pengawas tps terbukti terdapat keadaan sebagai berikut a. pembukaan kotak suara dan/atau berkas pemungutan dan penghihrngan suara tidak dilakukan rnenurut tata cara yang ditetapkan dalam ketentrran"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-043",
@@ -1257,19 +1287,29 @@
     "options": [
       "surat tertinggal",
       "hujan ringan",
-      "pemungutan suara tidak dapat dilaksanakan karena bencana alam atau kerusuhan",
+      "kerusuhan, gangguan keamanan, bencana alam, atau gangguan lainnya sehingga seluruh tahapan tidak dapat dilaksanakan",
       "tim sukses terlambat atau sejenisnya",
       "peserta kurang puas"
     ],
     "answerIndex": 2,
-    "explanation": "Pemilu susulan.",
+    "explanation": "Pemilu susulan dilakukan bila kerusuhan, gangguan keamanan, bencana alam, atau gangguan lainnya mengakibatkan seluruh tahapan tidak dapat dilaksanakan (Pasal 432 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 432 ayat (1)",
+      "reference": "UU 7/2017 Pasal 432 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 432 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "terjadi kenrsuhan, gangguan keamanan, bencana alam, atau gangguan lainnya yang mengakibatkan seluruh tahapan Penyelenggaraan Pemilu tidak dapat dilaksanakan, dilakukan Pemilu susulan."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-045",

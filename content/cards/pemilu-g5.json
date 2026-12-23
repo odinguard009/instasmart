@@ -779,23 +779,33 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Syarat warga negara untuk memiliki hak pilih antara lain…",
+    "question": "Menurut definisi Pemilih dalam UU 7/2017, WNI dapat memiliki hak pilih apabila genap…",
     "options": [
-      "telah berusia tertentu atau sudah menikah",
+      "berumur 17 tahun atau lebih, sudah kawin, atau sudah pernah kawin",
       "memiliki banyak tabungan dalam ketentuan yang berlaku",
       "memiliki gelar sarjana",
       "memiliki kendaraan",
       "memiliki rumah mewah"
     ],
     "answerIndex": 0,
-    "explanation": "Syarat hak pilih (perlu dicek).",
+    "explanation": "Pemilih adalah WNI yang genap berumur 17 tahun atau lebih, sudah kawin, atau sudah pernah kawin (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "title": "UU 7/2017 Pasal 1 (definisi Pemilih)",
+      "reference": "UU 7/2017 Pasal 1 (definisi Pemilih)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi Pemilih)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "berumur 17 (tqjuh belas) tahun atau leLih, sudah tawd, atau sudah pemah kawin."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-028",
@@ -803,23 +813,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Pemungutan suara ulang dapat dilakukan jika…",
+    "question": "Menurut Pasal 372 UU 7/2017, pencoblosan di TPS harus diulang dalam keadaan…",
     "options": [
       "panitia lapar",
-      "terjadi pelanggaran yang memengaruhi hasil",
+      "bencana alam dan/atau kerusuhan, atau pelanggaran tata cara yang terbukti dari pemeriksaan pengawas TPS",
       "pemilih lebih banyak",
       "cuaca cerah",
       "kertas suara berlebih tanpa pelanggaran dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Pemungutan suara ulang (perlu dicek).",
+    "explanation": "PSU: bencana alam/kerusuhan yang membuat hasil tidak dapat digunakan, atau keadaan (mis. pembukaan kotak suara tidak sesuai tata cara) yang terbukti dari pemeriksaan Pengawas TPS (Pasal 372 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "title": "UU 7/2017 Pasal 372",
+      "reference": "UU 7/2017 Pasal 372"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 372",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pemungutan suara di rPS dapat diulang apabila terjadi, bencana alam dan/atau kerusuhan yang mengakibattanhasil pemungutan suara tidak dapat digunalmn ataupenghitung€rn suErra tidak dapat dilaklrkan (2) Pemungutan . j, PRESIDEN REPUBLIK INDONESIA -228- (21 Pemungutan suara di Tps wajib diulang apabila dari hasil penelitian dan pemeriksaan pengawas tps terbukti terdapat keadaan sebagai berikut a. pembukaan kotak suara dan/atau berkas pemungutan dan penghihrngan suara tidak dilakukan rnenurut tata cara yang ditetapkan dalam ketentrran"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-029",

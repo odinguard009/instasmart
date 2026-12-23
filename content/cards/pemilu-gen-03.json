@@ -121,14 +121,24 @@
       "Pengawas TPS"
     ],
     "answerIndex": 4,
-    "explanation": "Pengawas TPS bagian Bawaslu.",
+    "explanation": "Pengawas TPS adalah petugas yang dibentuk oleh Panwaslu Kecamatan untuk membantu Panwaslu Kelurahan/Desa (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 1 (definisi Pengawas TPS)",
+      "reference": "UU 7/2017 Pasal 1 (definisi Pengawas TPS)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi Pengawas TPS)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pengawas TPS adalah petugas yang dibentuk oleh Panwaslu Kecamatan untuk membantu panwaslu Kelurahan/Desa."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-105",
@@ -419,23 +429,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Peserta pemilu dilarang menggunakan…",
+    "question": "Peserta pemilu dalam kampanye dilarang…",
     "options": [
       "debat publik",
       "visi dan misi",
-      "isu SARA dalam kampanye",
+      "menghina seseorang, agama, suku, ras, golongan, calon, atau peserta pemilu lain",
       "program kerja",
       "dialog warga"
     ],
     "answerIndex": 2,
-    "explanation": "Larangan kampanye SARA.",
+    "explanation": "Pelaksana, peserta, dan tim kampanye dilarang menghina seseorang, agama, suku, ras, golongan, calon, dan/atau peserta pemilu lain (Pasal 280 ayat (1) huruf c UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 280 ayat (1) huruf c",
+      "reference": "UU 7/2017 Pasal 280 ayat (1) huruf c"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 280 ayat (1) huruf c",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "c. menghina seseorang, agana, sulnl, ras, golongan, calon, dan/atau Peserta Pemilu yang lain;"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-116",
@@ -548,14 +568,24 @@
       "pemilihan di luar negeri saja"
     ],
     "answerIndex": 0,
-    "explanation": "Asas LUBER JURDIL.",
+    "explanation": "Asas pemilu: langsung, umum, bebas, rahasia, jujur, dan adil (Pasal 2 UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 2",
+      "reference": "UU 7/2017 Pasal 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pemilu dilaksanakan berdasarkan asas Langsung, umum, bebas, rahasia, jujur, dan adil."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-121",

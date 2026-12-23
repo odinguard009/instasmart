@@ -594,20 +594,30 @@
     "account": "hierarki.uu",
     "question": "Materi muatan undang-undang mengatur tentang…",
     "options": [
-      "hal yang diperintahkan UUD dan hal yang perlu diatur dalam UU",
+      "pengaturan lebih lanjut ketentuan UUD 1945 dan perintah suatu Undang-Undang untuk diatur dengan Undang-Undang",
       "semua hal tanpa batas",
       "hanya urusan daerah",
       "hanya urusan TNI"
     ],
     "answerIndex": 0,
-    "explanation": "Materi muatan UU dibatasi pada yang diperintahkan UUD dan hal yang perlu diatur dengan UU.",
+    "explanation": "Materi muatan UU antara lain pengaturan lebih lanjut ketentuan UUD 1945 dan perintah suatu UU untuk diatur dengan UU (Pasal 10 ayat (1) UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
-      "reference": "UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan"
+      "title": "UU 12/2011 Pasal 10 ayat (1)",
+      "reference": "UU 12/2011 Pasal 10 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 10 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Materi muatan yang harus diatur dengan Undang- Undang berisi: a. pengaturan lebih lanjut mengenai ketentuan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. perintah suatu Undang-Undang untuk diatur dengan Undang-Undang; c. pengesahan perjanjian internasional tertentu; d. tindak lanjut atas putusan Mahkamah Konstitusi; dan/atau e. pemenuhan kebutuhan hukum dalam masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-021",

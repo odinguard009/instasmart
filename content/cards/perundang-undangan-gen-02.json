@@ -178,20 +178,30 @@
     "account": "hierarki.uu",
     "question": "Asas kedayagunaan dalam peraturan perundang-undangan menekankan…",
     "options": [
-      "manfaat yang nyata bagi masyarakat",
+      "dibuat karena benar-benar dibutuhkan dan bermanfaat",
       "keuntungan bagi pembuat",
       "pembentukan peraturan tanpa biaya",
       "peraturan tanpa pelaksanaan"
     ],
     "answerIndex": 0,
-    "explanation": "Kedayagunaan menekankan manfaat nyata.",
+    "explanation": "Asas kedayagunaan dan kehasilgunaan: peraturan dibuat karena benar-benar dibutuhkan dan bermanfaat (Penjelasan Pasal 5 huruf e UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 12/2011 Penjelasan Pasal 5 huruf e",
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf e"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf e",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "asas kedayagunaan dan kehasilgunaan” adalah bahwa setiap Peraturan Perundang- undangan dibuat karena memang benar-benar dibutuhkan dan bermanfaat dalam mengatur kehidupan bermasyarakat, berbangsa, dan bernegara."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-008",
@@ -199,22 +209,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Naskah akademik dibuat untuk…",
+    "question": "Sebelum suatu masalah diatur dalam rancangan undang-undang, Naskah Akademik menyajikan…",
     "options": [
-      "dasar penyusunan rancangan peraturan",
+      "hasil penelitian atau pengkajian hukum yang dapat dipertanggungjawabkan secara ilmiah",
       "menetapkan APBN",
       "menggantikan putusan MK",
       "mengganti KTP"
     ],
     "answerIndex": 0,
-    "explanation": "Naskah akademik menjadi dasar penyusunan rancangan peraturan. Dasar: UU 12/2011 Pasal 1 angka 11.",
+    "explanation": "Naskah Akademik adalah naskah hasil penelitian atau pengkajian hukum yang dapat dipertanggungjawabkan secara ilmiah mengenai pengaturan masalah dalam suatu rancangan (Pasal 1 angka 11 UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 Pasal 1 angka 11 (pasal pernah diubah UU 13/2022 atau UU 15/2019; kunci dicocokkan)"
+      "title": "UU 15/2019 Pasal 1 angka 11 (perubahan UU Pembentukan Peraturan)",
+      "reference": "UU 15/2019 Pasal 1 angka 11 (perubahan UU Pembentukan Peraturan)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 15/2019 Pasal 1 angka 11 (perubahan UU Pembentukan Peraturan)",
+      "quotes": [
+        {
+          "sourceFile": "uu-15-2019-ppp-lengkap.md",
+          "quote": "Naskah Akademik adalah naskah hasil penelitian atau pengkajian hukum dan hasil penelitian lainnya terhadap suatu masalah tertentu yang dapat dipertanggungjawabkan secara ilmiah mengenai pengaturan masalah tersebut dalam suatu Rancangan Undang-Undang, Rancangan Peraturan Daerah Provinsi, atau Rancangan Peraturan Daerah KabupatenlKota sebagai solusi terhadap permasalahan dan kebutuhan hukum masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-009",

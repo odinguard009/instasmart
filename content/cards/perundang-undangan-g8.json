@@ -238,23 +238,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Asas keterbukaan dalam pembentukan peraturan berarti…",
+    "question": "Masyarakat diberi ruang memberi masukan atas suatu rancangan peraturan; hal ini merupakan wujud asas keterbukaan, yang berarti…",
     "options": [
       "rancangan dirahasiakan dari publik semata dalam ketentuan yang berlaku",
-      "masyarakat diberi kesempatan memberi masukan",
+      "memberikan akses kepada publik untuk mendapatkan informasi dan/atau memberikan masukan",
       "peraturan hanya dibaca pejabat semata",
       "rancangan diumumkan tanpa dibaca semata",
       "peraturan disembunyikan semata"
     ],
     "answerIndex": 1,
-    "explanation": "Asas keterbukaan (perlu dicek).",
+    "explanation": "Asas keterbukaan: memberikan akses kepada publik yang berkepentingan dan terdampak langsung untuk mendapatkan informasi dan/atau memberikan masukan pada setiap tahapan (Penjelasan Pasal 5 huruf g, diubah UU 13/2022).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 15/2019 dan UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan (perlu dicek naskah resmi)"
+      "title": "UU 13/2022 Penjelasan Pasal 5 huruf g",
+      "reference": "UU 13/2022 Penjelasan Pasal 5 huruf g"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 13/2022 Penjelasan Pasal 5 huruf g",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2022-ppp-lengkap.md",
+          "quote": "\"asas keterbukaan\" adalah bahwa Pembentukan Peraturan Perundang-undangan mulai dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan, termasuk Pemanthuan dan Peninjauan memberikan akses kepada publik yang mempunyai kepentingan dan terdampak langsung untuk mendapatkan informasi dan/atau memberikan masukan"
+        }
+      ]
+    }
   },
   {
     "id": "pu-g8-009",
@@ -448,23 +458,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Naskah akademik dalam pembentukan peraturan berfungsi untuk…",
+    "question": "Menurut UU 12/2011, Naskah Akademik adalah naskah yang memuat…",
     "options": [
       "menjadi tiket masuk semata",
-      "memberi dasar pemikiran dan kajian ilmiah atas rancangan",
+      "hasil penelitian atau pengkajian hukum yang dapat dipertanggungjawabkan secara ilmiah",
       "menjadi lembaran iklan semata dalam ketentuan yang berlaku",
       "menjadi buku harian semata",
       "menjadi lirik lagu semata"
     ],
     "answerIndex": 1,
-    "explanation": "Naskah akademik. Dasar: UU 12/2011 Pasal 1 angka 11.",
+    "explanation": "Naskah Akademik adalah naskah hasil penelitian atau pengkajian hukum yang dapat dipertanggungjawabkan secara ilmiah mengenai pengaturan masalah dalam suatu rancangan (Pasal 1 angka 11 UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 Pasal 1 angka 11"
+      "title": "UU 15/2019 Pasal 1 angka 11 (perubahan UU Pembentukan Peraturan)",
+      "reference": "UU 15/2019 Pasal 1 angka 11 (perubahan UU Pembentukan Peraturan)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 15/2019 Pasal 1 angka 11 (perubahan UU Pembentukan Peraturan)",
+      "quotes": [
+        {
+          "sourceFile": "uu-15-2019-ppp-lengkap.md",
+          "quote": "Naskah Akademik adalah naskah hasil penelitian atau pengkajian hukum dan hasil penelitian lainnya terhadap suatu masalah tertentu yang dapat dipertanggungjawabkan secara ilmiah mengenai pengaturan masalah tersebut dalam suatu Rancangan Undang-Undang, Rancangan Peraturan Daerah Provinsi, atau Rancangan Peraturan Daerah KabupatenlKota sebagai solusi terhadap permasalahan dan kebutuhan hukum masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "pu-g8-016",

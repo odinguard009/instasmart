@@ -966,23 +966,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Pelanggaran kode etik penyelenggara dapat berakhir dengan…",
+    "question": "Sanksi yang dapat dijatuhkan DKPP kepada penyelenggara pemilu adalah…",
     "options": [
       "penghargaan",
       "tunjangan tambahan",
       "kenaikan jabatan",
-      "pemberhentian dari jabatan",
+      "teguran tertulis, pemberhentian sementara, atau pemberhentian tetap",
       "pindah tugas tanpa sebab"
     ],
     "answerIndex": 3,
-    "explanation": "Sanksi etik DKPP (peringatan hingga pemberhentian).",
+    "explanation": "Sanksi DKPP berupa teguran tertulis, pemberhentian sementara, atau pemberhentian tetap (Pasal 458 ayat (12) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 458 ayat (12)",
+      "reference": "UU 7/2017 Pasal 458 ayat (12)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 458 ayat (12)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Sanksi sebagaimana dimaksud pada ayat (11) dapat berupa teguran tertulis, pemberhentian sementara, atau pemberhentian tetap untuk Penyelenggara Pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-087",

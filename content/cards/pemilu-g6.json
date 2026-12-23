@@ -298,23 +298,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemilih yang sudah terdaftar dalam DPT berhak…",
+    "question": "Pemilih yang sudah terdaftar dalam daftar pemilih tetap berhak…",
     "options": [
-      "memilih di TPS sesuai daftar",
+      "mengikuti pemungutan suara di TPS tempat ia terdaftar pada daftar pemilih tetap",
       "memilih di mana saja tanpa daftar",
       "memilih dua kali",
       "tidak memilih",
       "memilih lewat pesan singkat"
     ],
     "answerIndex": 0,
-    "explanation": "DPT (perlu dicek).",
+    "explanation": "Pemilik KTP elektronik yang terdaftar pada DPT di TPS bersangkutan berhak mengikuti pemungutan suara di TPS itu (Pasal 348 ayat (1) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 Pasal 22E dan 24C)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "title": "UU 7/2017 Pasal 348 ayat (1) huruf a",
+      "reference": "UU 7/2017 Pasal 348 ayat (1) huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 348 ayat (1) huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pemilih yang berhak mengikuti pemungutan suara di TPS meliputi: a. pemilik kartu tanda penduduk elektronik yang terdaftar pada daftar pemilih tetap di TPS yang bersangk:utan"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g6-012",
@@ -429,23 +439,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Hasil pemilu yang telah ditetapkan KPU dapat digugat ke MK dalam jangka waktu…",
+    "question": "Permohonan perselisihan hasil pemilu legislatif diajukan ke Mahkamah Konstitusi…",
     "options": [
       "satu minggu sejak pemilu dalam ketentuan yang berlaku",
       "tanpa batas",
-      "sesuai batas waktu yang ditetapkan UU",
+      "paling lama 3 x 24 jam sejak diumumkan penetapan perolehan suara secara nasional oleh KPU",
       "satu hari",
       "sepuluh tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Tenggat sengketa hasil (perlu dicek).",
+    "explanation": "Permohonan perselisihan hasil pemilu anggota DPR, DPD, dan DPRD diajukan ke MK paling lama 3 x 24 jam sejak pengumuman penetapan perolehan suara nasional oleh KPU (Pasal 474 ayat (2) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 Pasal 22E dan 24C)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "title": "UU 7/2017 Pasal 474 ayat (2)",
+      "reference": "UU 7/2017 Pasal 474 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 474 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Peserta Pemilu anggota DPR, DPD, dan DPRD meng4jukan permohonan kepada Mahkamah Konstitusi sebagaimana dimaksud pada ayat (1) paling lama 3 x 24 (tiga kali dua puluh empat) jam sejak diumumkan penetapan perolehan suara hasil Pemilu anggota DPR, DPD, dan DPRD secara nasional oleh KPU."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g6-017",

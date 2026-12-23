@@ -1677,23 +1677,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Penyelenggara pemilu yang melanggar kode etik dapat diberi sanksi berupa…",
+    "question": "Penyelenggara pemilu yang melanggar kode etik dapat diberi sanksi DKPP berupa…",
     "options": [
       "bonus",
-      "peringatan hingga pemberhentian",
+      "teguran tertulis, pemberhentian sementara, atau pemberhentian tetap",
       "kenaikan pangkat dan lainnya",
       "tunjangan",
       "hadiah"
     ],
     "answerIndex": 1,
-    "explanation": "Sanksi kode etik (perlu dicek).",
+    "explanation": "Sanksi DKPP berupa teguran tertulis, pemberhentian sementara, atau pemberhentian tetap (Pasal 458 ayat (12) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 458 ayat (12)",
+      "reference": "UU 7/2017 Pasal 458 ayat (12)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 458 ayat (12)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Sanksi sebagaimana dimaksud pada ayat (11) dapat berupa teguran tertulis, pemberhentian sementara, atau pemberhentian tetap untuk Penyelenggara Pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-058",
@@ -1725,23 +1735,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemilu di luar negeri diselenggarakan oleh…",
+    "question": "Pemilu di luar negeri dilaksanakan oleh…",
     "options": [
       "BPK",
-      "KPU melalui perwakilan (PPLN)",
+      "panitia yang dibentuk KPU, yaitu Panitia Pemilihan Luar Negeri (PPLN)",
       "kepala desa menurut ketentuan lain",
       "MA",
       "DPR"
     ],
     "answerIndex": 1,
-    "explanation": "PPLN.",
+    "explanation": "PPLN adalah panitia yang dibentuk oleh KPU untuk melaksanakan pemilu di luar negeri (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 1 (definisi PPLN)",
+      "reference": "UU 7/2017 Pasal 1 (definisi PPLN)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi PPLN)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Panitia Pemilihan Luar Negeri yang selanjutnya disingkat PPLN adalah panitia yang dibentuk oteh KpU untuk melaksanakan Pemilu di tuar negeri,"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-060",

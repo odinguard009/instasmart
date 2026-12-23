@@ -883,23 +883,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemilu di luar negeri diselenggarakan oleh…",
+    "question": "Panitia yang dibentuk untuk melaksanakan pemilu di luar negeri adalah…",
     "options": [
       "MK saja",
       "Bawaslu saja",
       "BIN",
-      "KPU melalui perwakilan RI",
+      "PPLN, panitia yang dibentuk oleh KPU",
       "DKPP saja"
     ],
     "answerIndex": 3,
-    "explanation": "Pemilu WNI di luar negeri diselenggarakan KPU.",
+    "explanation": "PPLN adalah panitia yang dibentuk oleh KPU untuk melaksanakan pemilu di luar negeri (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 Pasal 22E, 24C (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 1 (definisi PPLN)",
+      "reference": "UU 7/2017 Pasal 1 (definisi PPLN)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi PPLN)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Panitia Pemilihan Luar Negeri yang selanjutnya disingkat PPLN adalah panitia yang dibentuk oteh KpU untuk melaksanakan Pemilu di tuar negeri,"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-030",

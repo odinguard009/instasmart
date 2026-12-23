@@ -481,23 +481,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Pengaduan atas pelanggaran pemilu harus disampaikan dalam jangka waktu tertentu sejak…",
+    "question": "Laporan dugaan pelanggaran pemilu disampaikan paling lama 7 hari kerja terhitung…",
     "options": [
       "pengumuman pemenang lima tahun dalam ketentuan yang berlaku",
-      "peristiwa diketahui atau dialami",
+      "sejak diketahui terjadinya dugaan pelanggaran",
       "pemilu selesai lima tahun",
       "peristiwa berlalu satu tahun",
       "hari pertama masa kampanye"
     ],
     "answerIndex": 1,
-    "explanation": "Tenggat pengaduan (perlu dicek).",
+    "explanation": "Laporan pelanggaran pemilu disampaikan paling lama 7 hari kerja sejak diketahui terjadinya dugaan pelanggaran (Pasal 454 ayat (6) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "title": "UU 7/2017 Pasal 454 ayat (6)",
+      "reference": "UU 7/2017 Pasal 454 ayat (6)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 454 ayat (6)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "disampaikan paling lama 7 (tujuh) hari kerja sejak diketahui terjadinya dugaan pelanggaran Pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-017",

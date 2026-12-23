@@ -123,23 +123,33 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Hak eksklusif pencipta mencakup hak untuk…",
+    "question": "Hak ekonomi pencipta antara lain mencakup…",
     "options": [
       "membakar ciptaan",
-      "memperbanyak dan mengumumkan ciptaan",
+      "penerbitan dan penggandaan ciptaan",
       "memberi izin tanpa batas kepada orang lain",
       "mengganti nama pemerintah",
       "menghapus ciptaan orang lain"
     ],
     "answerIndex": 1,
-    "explanation": "Hak eksklusif (perlu dicek).",
+    "explanation": "Pasal 9 ayat (1) UU 28/2014: hak ekonomi mencakup antara lain penerbitan dan penggandaan Ciptaan dalam segala bentuknya.",
     "source": {
-      "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014 Pasal 1 angka 1"
+      "title": "UU 28/2014 Pasal 9 ayat (1)",
+      "reference": "UU 28/2014 Pasal 9 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2014 Pasal 9 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-lengkap.md",
+          "quote": "Pencipta atau Pemegang Hak Cipta sebagaimana\ndimaksud dalam Pasal 8 memiliki hak ekonomi untuk\nmeiakukan:\na. penerbitan Ciptaan;\nb. Penggandaan Ciptaan dalam segala bentuknya;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g8-006",

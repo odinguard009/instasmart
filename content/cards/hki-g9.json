@@ -152,18 +152,28 @@
       "mengubah pencipta semata",
       "menghapus hak cipta semata",
       "menjual pencipta semata",
-      "menggunakan ciptaan dengan syarat tertentu dan imbalan",
+      "melaksanakan hak ekonomi atas ciptaan dengan syarat tertentu",
       "memiliki ciptaan selamanya tanpa imbalan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Lisensi. Dasar: UU 28/2014 Pasal 1 (Lisensi).",
+    "explanation": "Lisensi hak cipta adalah izin tertulis dari Pemegang Hak Cipta atau Pemilik Hak Terkait kepada pihak lain untuk melaksanakan hak ekonomi dengan syarat tertentu (UU 28/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014 Pasal 1 (Lisensi)"
+      "title": "UU 28/2014 Pasal 1 (definisi Lisensi)",
+      "reference": "UU 28/2014 Pasal 1 (definisi Lisensi)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2014 Pasal 1 (definisi Lisensi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-lengkap.md",
+          "quote": "Lisensi adalah izin tertulis yang diberikan oleh Pemegang\nHak Cipta atau Pemilik Hak Terkait kepada pihak lain\nuntuk melaksanakan hak ekonomi atas Ciptaannya atau\nproduk Hak Terkait dengan syarat tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g9-007",
@@ -324,23 +334,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Merek yang sama atau serupa pada pokoknya dengan merek terdaftar milik orang lain…",
+    "question": "Permohonan merek yang sama pada pokoknya dengan merek terdaftar milik pihak lain untuk barang sejenis akan…",
     "options": [
       "dapat didaftarkan jika pemiliknya setuju semata",
       "dapat didaftarkan jika lebih murah semata",
       "dapat didaftarkan jika berasal dari kota semata",
       "dapat didaftarkan jika lebih cantik semata",
-      "tidak dapat didaftarkan"
+      "permohonan ditolak"
     ],
     "answerIndex": 4,
-    "explanation": "Penolakan merek serupa (perlu dicek).",
+    "explanation": "Permohonan ditolak jika Merek mempunyai persamaan pada pokoknya atau keseluruhannya dengan Merek terdaftar milik pihak lain untuk barang/jasa sejenis (Pasal 21 ayat (1) huruf a UU 20/2016).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis (perlu dicek naskah resmi)"
+      "title": "UU 20/2016 Pasal 21 ayat (1) huruf a",
+      "reference": "UU 20/2016 Pasal 21 ayat (1) huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2016 Pasal 21 ayat (1) huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-lengkap.md",
+          "quote": "(1)\nPermohonan ditolak jika Merek tersebut mempunyai persamaan pada pokoknya atau keseluruhannya \ndengan:\na.\nMerek terdaftar milik pihak lain atau dimohonkan lebih dahulu oleh pihak lain"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g9-013",

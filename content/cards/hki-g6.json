@@ -1086,23 +1086,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Lisensi merek adalah perjanjian pemberian hak…",
+    "question": "Lisensi merek adalah perjanjian yang memberikan…",
     "options": [
       "penghapusan merek",
       "penjualan merek selamanya atau sejenisnya",
-      "penggunaan merek kepada pihak lain dengan imbalan",
+      "izin menggunakan Merek terdaftar kepada pihak lain berdasarkan perjanjian secara tertulis",
       "pembatalan merek",
       "penutupan usaha"
     ],
     "answerIndex": 2,
-    "explanation": "Lisensi.",
+    "explanation": "Lisensi merek adalah izin dari pemilik Merek terdaftar kepada pihak lain berdasarkan perjanjian tertulis untuk menggunakan Merek terdaftar (Pasal 1 angka 18 UU 20/2016).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2016 Pasal 1 angka 18",
+      "reference": "UU 20/2016 Pasal 1 angka 18"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2016 Pasal 1 angka 18",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-lengkap.md",
+          "quote": "Lisensi adalah izin yang diberikan oleh pemilik Merek terdaftar kepada pihak lain berdasarkan perjanjian \nsecara tertulis sesuai peraturan perundang-undangan untuk menggunakan Merek terdaftar."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-037",

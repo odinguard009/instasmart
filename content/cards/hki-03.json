@@ -28,22 +28,32 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "nusantara.pintar",
-    "question": "Perlindungan merek dagang umumnya dimulai setelah…",
+    "question": "Hak atas Merek diperoleh setelah…",
     "options": [
-      "Merek didaftarkan",
+      "Merek tersebut terdaftar",
       "Merek dipakai sekali saja",
       "Merek difoto",
       "Merek dibuat di atas kertas"
     ],
     "answerIndex": 0,
-    "explanation": "Pada umumnya merek dilindungi setelah didaftarkan. Pendaftaran menjadi dasar hak eksklusif atas merek itu.",
+    "explanation": "Hak atas Merek diperoleh setelah Merek terdaftar (Pasal 3 UU 20/2016).",
     "source": {
-      "title": "Materi buatan sendiri: perlindungan merek",
-      "reference": "Pendaftaran merek"
+      "title": "UU 20/2016 Pasal 3",
+      "reference": "UU 20/2016 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2016 Pasal 3",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-lengkap.md",
+          "quote": "Hak atas Merek diperoleh setelah Merek tersebut terdaftar."
+        }
+      ]
+    }
   },
   {
     "id": "hki-03-paten-baru",

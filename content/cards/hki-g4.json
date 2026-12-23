@@ -5,23 +5,33 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Pencipta lagu berhak atas royalti saat lagunya…",
+    "question": "Bagi pencipta lagu, royalti adalah…",
     "options": [
       "ditulis tangan saja",
       "dinyanyikan di kamar",
       "dicetak di kertas biasa dan lainnya",
       "disimpan di laci",
-      "diumumkan atau digunakan secara komersial"
+      "imbalan atas pemanfaatan hak ekonomi ciptaannya"
     ],
     "answerIndex": 4,
-    "explanation": "Hak ekonomi lagu.",
+    "explanation": "Royalti adalah imbalan atas pemanfaatan Hak Ekonomi suatu Ciptaan atau produk Hak Terkait yang diterima oleh pencipta atau pemilik hak terkait (UU 28/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 28/2014 Pasal 1 (definisi Royalti)",
+      "reference": "UU 28/2014 Pasal 1 (definisi Royalti)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2014 Pasal 1 (definisi Royalti)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-lengkap.md",
+          "quote": "Royalti adalah imbalan atas pemanfaatan Hak Ekonomi\nsuatu Ciptaan atau Produk Hak Terkait yang diterima\noleh pencipta atau pemilik hak terkait."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-002",
@@ -147,23 +157,33 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Kutipan karya untuk kepentingan pendidikan dapat dilakukan dengan syarat…",
+    "question": "Kutipan karya untuk keperluan pendidikan tidak dianggap melanggar Hak Cipta dengan syarat…",
     "options": [
       "mengubah judul",
-      "mencantumkan sumber",
+      "sumbernya disebutkan atau dicantumkan secara lengkap",
       "memasang tanda komersial",
       "menghapus nama pencipta",
       "menjual hasil kutipan"
     ],
     "answerIndex": 1,
-    "explanation": "Syarat kutipan wajar.",
+    "explanation": "Penggunaan untuk pendidikan dan keperluan tertentu tidak dianggap pelanggaran jika sumbernya disebutkan atau dicantumkan secara lengkap (Pasal 44 ayat (1) UU 28/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 28/2014 Pasal 44 ayat (1)",
+      "reference": "UU 28/2014 Pasal 44 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2014 Pasal 44 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-lengkap.md",
+          "quote": "tidak\ndianggap sebagai pelanggaran Hak Cipta jika sumbernya\ndisebutkan atau dicantumkan secara lengkap untuk\nkeperluan:"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-007",

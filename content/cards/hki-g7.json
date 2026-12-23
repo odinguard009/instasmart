@@ -217,23 +217,33 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Penggunaan wajar karya cipta untuk kepentingan pendidikan dapat dilakukan…",
+    "question": "Penggunaan wajar Ciptaan untuk kepentingan pendidikan tidak dianggap pelanggaran…",
     "options": [
       "dengan mengubah isi karya secara bebas",
       "dengan menyebarkan di luar sekolah",
       "dengan menghapus nama pencipta",
-      "tanpa izin dengan menyebutkan sumber",
+      "jika sumbernya disebutkan atau dicantumkan secara lengkap",
       "dengan menjual hasil karya"
     ],
     "answerIndex": 3,
-    "explanation": "Pembatasan hak cipta (perlu dicek).",
+    "explanation": "Penggunaan untuk pendidikan dan keperluan tertentu tidak dianggap pelanggaran jika sumbernya disebutkan atau dicantumkan secara lengkap (Pasal 44 ayat (1) UU 28/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek dan indikasi geografis, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "title": "UU 28/2014 Pasal 44 ayat (1)",
+      "reference": "UU 28/2014 Pasal 44 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2014 Pasal 44 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-lengkap.md",
+          "quote": "tidak\ndianggap sebagai pelanggaran Hak Cipta jika sumbernya\ndisebutkan atau dicantumkan secara lengkap untuk\nkeperluan:"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g7-009",

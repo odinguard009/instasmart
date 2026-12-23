@@ -248,14 +248,24 @@
       "pegawai desa dan RT"
     ],
     "answerIndex": 0,
-    "explanation": "Pegawai ASN terdiri atas PNS dan PPPK (UU 20/2023 Pasal 5).",
+    "explanation": "UU 20/2023 Pasal 1: 1. Aparatur Sipil Negara yang selanjutnya disingkat ASN adalah profesi bagi pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja yang bekerja pada instansi pemerintah.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 20/2023 Pasal 5 (PNS dan PPPK)"
+      "title": "UU 20/2023",
+      "reference": "UU 20/2023 Pasal 1"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-pasal.md",
+          "quote": "1. Aparatur Sipil Negara yang selanjutnya disingkat ASN adalah profesi bagi pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja yang bekerja pada instansi pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-009",

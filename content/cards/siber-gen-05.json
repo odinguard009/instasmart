@@ -53,23 +53,33 @@
     "topicId": "siber",
     "subTopicId": "pdp",
     "account": "data.pribadi",
-    "question": "Data pribadi yang dikumpulkan tanpa dasar hukum harus…",
+    "question": "Menurut UU 27/2022, jika data pribadi diperoleh dengan cara melawan hukum, Pengendali wajib…",
     "options": [
       "dibagi ke iklan",
       "disebarkan",
-      "dihapus atau dimusnahkan",
+      "menghapus Data Pribadi tersebut",
       "dijual",
       "disimpan selamanya"
     ],
     "answerIndex": 2,
-    "explanation": "Penghapusan data tanpa dasar. Dasar: UU 27/2022 Pasal 43 dan 44.",
+    "explanation": "Pengendali wajib menghapus Data Pribadi antara lain jika diperoleh dan/atau diproses dengan cara melawan hukum (Pasal 43 ayat (1) UU 27/2022).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024, UU 27/2022)",
-      "reference": "UU 27/2022 Pasal 43 dan 44"
+      "title": "UU 27/2022 Pasal 43 ayat (1)",
+      "reference": "UU 27/2022 Pasal 43 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 27/2022 Pasal 43 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-lengkap.md",
+          "quote": "Pengendali Data Pribadi wajib menghapus Data Pribadi dalam hal:    1. Data Pribadi tidak lagi diperlukan untuk pencapaian tujuan pemrosesan Data Pribadi;    2. Subjek Data Pribadi telah melakukan penarikan kembali persetujuan pemrosesan Data Pribadi;    3. terdapat permintaan dari Subjek Data Pribadi; atau    4. Data Pribadi diperoleh dan/atau diproses dengan cara melawan hukum."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen5-004",

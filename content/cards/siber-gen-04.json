@@ -577,7 +577,7 @@
     "topicId": "siber",
     "subTopicId": "ite",
     "account": "data.pribadi",
-    "question": "Pemanfaatan teknologi untuk kepentingan umum dilindungi oleh…",
+    "question": "Pemanfaatan teknologi informasi menurut Pasal 3 UU ITE antara lain berdasarkan…",
     "options": [
       "asas kebohongan",
       "asas kekerasan",
@@ -586,14 +586,24 @@
       "asas dominasi"
     ],
     "answerIndex": 3,
-    "explanation": "Asas manfaat.",
+    "explanation": "Pasal 3 UU ITE: pemanfaatan TI dan transaksi elektronik berasaskan kepastian hukum, manfaat, kehati-hatian, iktikad baik, dan netral teknologi.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024; UU 27/2022; UU 44/2008 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2008 Pasal 3",
+      "reference": "UU 11/2008 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2008 Pasal 3",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-terkonsolidasi.md",
+          "quote": "Pemanfaatan Teknologi Informasi dan Transaksi Elektronik dilaksanakan berdasarkan asas kepastian hukum, manfaat, kehati-hatian, iktikad baik, dan kebebasan memilih teknologi atau netral teknologi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-020",

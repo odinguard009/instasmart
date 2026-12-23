@@ -14,14 +14,24 @@
       "UU 27/2022"
     ],
     "answerIndex": 0,
-    "explanation": "UU ITE sebagaimana diubah UU 19/2016 dan UU 1/2024 (perubahan kedua).",
+    "explanation": "UU ITE adalah UU 11/2008, diubah oleh UU 19/2016 dan diubah kedua kali oleh UU 1/2024.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024"
+      "title": "UU 1/2024 (judul)",
+      "reference": "UU 1/2024 (judul)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2024 (judul)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2024-ite-lengkap.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA  \nNOMOR 1 TAHUN 2024  \nTENTANG   \n PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR 11 TAHUN 2008 TENTANG INFORMASI DAN TRANSAKSI ELEKTRONIK"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-002",
@@ -38,14 +48,24 @@
       "UU 27/2022"
     ],
     "answerIndex": 4,
-    "explanation": "UU PDP.",
+    "explanation": "Pelindungan Data Pribadi diatur dalam UU Nomor 27 Tahun 2022.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 27/2022 (teks Wikisumber)"
+      "title": "UU 27/2022 (judul)",
+      "reference": "UU 27/2022 (judul)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 27/2022 (judul)",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-lengkap.md",
+          "quote": "NOMOR 27 TAHUN 2022  \nTENTANG   \n PELINDUNGAN DATA PRIBADI"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-003",
@@ -223,17 +243,27 @@
       "menjual data orang lain",
       "menyebarkan data pejabat atau sejenisnya",
       "menghapus data bank",
-      "mengakses dan memperbarui datanya"
+      "melengkapi, memperbarui, dan/atau memperbaiki data pribadinya"
     ],
     "answerIndex": 4,
-    "explanation": "Hak subjek data.",
+    "explanation": "Subjek Data Pribadi berhak melengkapi, memperbarui, dan/atau memperbaiki kesalahan data pribadinya (Pasal 6 UU 27/2022).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 27/2022 (teks Wikisumber)"
+      "title": "UU 27/2022 Pasal 6",
+      "reference": "UU 27/2022 Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 27/2022 Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-lengkap.md",
+          "quote": "Subjek Data Pribadi berhak melengkapi, memperbarui, dan/atau memperbaiki kesalahan dan/atau ketidakakuratan Data Pribadi tentang dirinya sesuai dengan tujuan pemrosesan Data Pribadi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-009",
@@ -275,23 +305,33 @@
     "topicId": "siber",
     "subTopicId": "pdp",
     "account": "data.pribadi",
-    "question": "Prosesor data pribadi adalah…",
+    "question": "Menurut UU 27/2022, Prosesor Data Pribadi adalah…",
     "options": [
       "penerima hadiah",
-      "pihak yang memproses data atas nama pengendali",
+      "pihak yang melakukan pemrosesan data pribadi atas nama Pengendali Data Pribadi",
       "pemilik data",
       "pembeli data",
       "pengawas pemerintah sesuai ketentuan"
     ],
     "answerIndex": 1,
-    "explanation": "Prosesor data.",
+    "explanation": "Prosesor Data Pribadi melakukan pemrosesan Data Pribadi atas nama Pengendali Data Pribadi (Pasal 1 angka 5 UU 27/2022).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 27/2022 (teks Wikisumber)"
+      "title": "UU 27/2022 Pasal 1 angka 5",
+      "reference": "UU 27/2022 Pasal 1 angka 5"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 27/2022 Pasal 1 angka 5",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-lengkap.md",
+          "quote": "Prosesor Data Pribadi adalah setiap orang, badan publik, dan organisasi internasional yang bertindak sendiri-sendiri atau bersama-sama dalam melakukan pemrosesan Data Pribadi atas nama Pengendali Data Pribadi."
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-011",
@@ -847,7 +887,7 @@
     "topicId": "siber",
     "subTopicId": "pdp",
     "account": "data.pribadi",
-    "question": "Perlindungan data pribadi bertujuan untuk menjamin…",
+    "question": "Menurut konsiderans UU 27/2022, pelindungan data pribadi ditujukan untuk menjamin…",
     "options": [
       "penyebaran informasi",
       "kepentingan iklan",
@@ -856,14 +896,24 @@
       "keuntungan penyedia layanan atau sejenisnya"
     ],
     "answerIndex": 3,
-    "explanation": "Tujuan UU PDP. Dasar: UU 27/2022 Pasal 1 angka 2.",
+    "explanation": "Pelindungan data pribadi ditujukan untuk menjamin hak warga negara atas pelindungan diri pribadi (konsiderans UU 27/2022).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 tentang ITE; UU 27/2022 tentang Pelindungan Data Pribadi)",
-      "reference": "UU 27/2022 Pasal 1 angka 2"
+      "title": "UU 27/2022 konsiderans Menimbang huruf b",
+      "reference": "UU 27/2022 konsiderans Menimbang huruf b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 27/2022 konsiderans Menimbang huruf b",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2022-pdp-lengkap.md",
+          "quote": "bahwa pelindungan data pribadi ditujukan untuk menjamin hak warga negara atas pelindungan diri pribadi"
+        }
+      ]
+    }
   },
   {
     "id": "siber-g6-033",

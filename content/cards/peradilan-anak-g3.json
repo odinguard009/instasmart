@@ -402,17 +402,27 @@
       "di atas 18 tahun",
       "di bawah 21 tahun",
       "di bawah 15 tahun",
-      "di bawah 18 tahun"
+      "belum berumur 18 (delapan belas) tahun"
     ],
     "answerIndex": 4,
-    "explanation": "Anak saksi di bawah 18 tahun. Dasar: UU 11/2012 Pasal 1 angka 5: “Anak y ang Menjadi Saksi Tindak Pidana yang selanjutnya disebut Anak Saksi adalah anak yang belum berumur 18 (delapan belas) tahun yang dapat memberikan keterangan guna kepentingan penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan tentang suatu perkara pidana yang didengar, dilihat, dan/atau dialaminya …”",
+    "explanation": "UU 11/2012 Pasal 1: Anak yang Menjadi Saksi Tindak Pidana yang selanjutnya disebut Anak Saksi adalah anak yang belum berumur 18 (delapan belas) tahun",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 1 angka 5"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 1"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-diversi.md",
+          "quote": "Anak yang Menjadi Saksi Tindak Pidana yang selanjutnya disebut Anak Saksi adalah anak yang belum berumur 18 (delapan belas) tahun"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-016",

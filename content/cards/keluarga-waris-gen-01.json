@@ -245,20 +245,30 @@
     "account": "nikah.waris.notes",
     "question": "Perceraian bagi selain Islam diajukan ke…",
     "options": [
-      "Pengadilan Negeri",
+      "Pengadilan Umum",
       "Pengadilan Agama",
       "Mahkamah Syariah",
       "Pengadilan Pajak"
     ],
     "answerIndex": 0,
-    "explanation": "Perceraian non-Muslim di Pengadilan Negeri. Dasar: UU 1/1974 Pasal 63 ayat (1).",
+    "explanation": "UU 1/1974 Pasal 63 ayat (1): Yang dimaksud dengan Pengadilan dalam Undang undang ini ialah Pengadilan Agama bagi mereka yang beragama Islam Pengadilan Umum bagi lainnya.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 1/1974 tentang Perkawinan, KHI, KUH Perdata waris)",
+      "title": "UU 1/1974",
       "reference": "UU 1/1974 Pasal 63 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/1974 Pasal 63 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-1974-perkawinan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan Pengadilan dalam Undang undang ini ialah Pengadilan Agama bagi mereka yang beragama Islam Pengadilan Umum bagi lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "kw-gen-009",

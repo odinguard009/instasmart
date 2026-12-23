@@ -634,23 +634,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Sidang perkara anak dilakukan dalam…",
+    "question": "Menurut UU 11/2012, Hakim memeriksa perkara anak dalam…",
     "options": [
       "lapangan terbuka dan lainnya",
-      "ruang sidang khusus dan tertutup untuk umum",
+      "sidang yang dinyatakan tertutup untuk umum",
       "pasar",
       "alun-alun",
       "stadion"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 3 huruf h: sidang untuk anak dilakukan dalam sidang yang tertutup untuk umum; Pasal 53 ayat (1): anak disidangkan dalam ruang sidang khusus Anak.",
+    "explanation": "UU 11/2012 Pasal 54: Hakim memeriksa perkara Anak dalam sidang yang dinyatakan tertutup untuk umum , kecuali pembacaan putusan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 3 huruf h dan Pasal 53 ayat (1) (asal salinan belum tercatat)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 54"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 54",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Hakim memeriksa perkara Anak dalam sidang yang dinyatakan tertutup untuk umum , kecuali pembacaan putusan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-020",
@@ -1951,23 +1961,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Pengumuman identitas anak pelaku oleh media…",
+    "question": "Identitas anak pelaku dalam pemberitaan media massa menurut UU 11/2012…",
     "options": [
-      "dilarang",
+      "wajib dirahasiakan",
       "dianjurkan",
       "wajib dilakukan",
       "dibolehkan bila ingin",
       "bebas"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 19 ayat (1): identitas Anak, Anak Korban, dan Anak Saksi wajib dirahasiakan dalam pemberitaan media; pengumuman identitas anak pelaku dilarang.",
+    "explanation": "UU 11/2012 Pasal 19 ayat (1): Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 19 ayat (1) (asal salinan belum tercatat)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 19 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 19 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-064",

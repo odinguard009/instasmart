@@ -618,22 +618,32 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Hak milik dapat hapus karena…",
+    "question": "Salah satu sebab hapusnya hak milik atas tanah menurut Pasal 27 UUPA adalah…",
     "options": [
-      "tanah musnah atau dilepaskan atau dicabut untuk kepentingan umum",
+      "tanahnya musnah",
       "pemilik pindah kota",
       "harga tanah turun",
       "pemilik meninggal tanpa ahli waris"
     ],
     "answerIndex": 0,
-    "explanation": "Hak milik hapus karena musnah, dilepaskan, dicabut, atau ditelantarkan sesuai UUPA. Dasar: UU 5/1960 Pasal 27.",
+    "explanation": "UUPA Pasal 27: Hak milik hapus bila : tanahnya jatuh kepada Negara : karena pencabutan hak berdasarkan pasal 18; karena penyerahan dengan sukarela oleh pemiliknya ; karena diterlantarkan; karena ketentuan pasal 21 ayat (3) dan pasal 26 ayat (2). tanahnya musnah.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UUPA, PP 24/1997, UU 4/1996)",
-      "reference": "UU 5/1960 Pasal 27"
+      "title": "UUPA",
+      "reference": "UUPA Pasal 27"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUPA Pasal 27",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Hak milik hapus bila : tanahnya jatuh kepada Negara : karena pencabutan hak berdasarkan pasal 18; karena penyerahan dengan sukarela oleh pemiliknya ; karena diterlantarkan; karena ketentuan pasal 21 ayat (3) dan pasal 26 ayat (2). tanahnya musnah."
+        }
+      ]
+    }
   },
   {
     "id": "agr-gen-022",

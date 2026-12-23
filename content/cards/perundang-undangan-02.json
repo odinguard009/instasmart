@@ -199,20 +199,30 @@
     "account": "hierarki.uu",
     "question": "Perppu harus diajukan ke DPR dalam persidangan berikutnya untuk…",
     "options": [
-      "mendapat persetujuan atau penolakan",
+      "mendapat persetujuan",
       "dipilih ulang oleh rakyat",
       "diberi nomor baru",
       "diuji di MA"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 22 ayat (2) dan (3) UUD 1945: Perppu wajib mendapat persetujuan DPR. Dasar: UUD 1945 Pasal 22 ayat (2).",
+    "explanation": "UUD 1945 Pasal 22 ayat (2): harus mendapat persetujuan Dewan Perwakilan Rakyat dalam persidangan yang berikut.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 22 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 22 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "harus mendapat persetujuan Dewan Perwakilan Rakyat dalam persidangan yang berikut."
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-008",

@@ -9,19 +9,29 @@
     "options": [
       "Perda kabupaten",
       "TAP MPR",
-      "UUD 1945",
+      "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
       "Perpres",
       "UU"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 7 ayat (1) huruf a: UUD 1945 berada di urutan pertama dalam hierarki.",
+    "explanation": "UU 12/2011 Pasal 7 ayat (1): Pasal 7 (1) Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 Pasal 7 ayat (1) huruf a (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
+      "title": "UU 12/2011",
+      "reference": "UU 12/2011 Pasal 7 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "Pasal 7 (1) Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-002",
@@ -409,21 +419,31 @@
     "account": "hierarki.uu",
     "question": "Perppu harus diajukan ke DPR dalam persidangan berikutnya untuk…",
     "options": [
-      "mendapat persetujuan atau penolakan",
+      "mendapat persetujuan",
       "diberi nomor baru",
       "diumumkan di media",
       "dicabut otomatis",
       "dijadikan PP"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 22 ayat (2) dan (3) UUD 1945. Dasar: UUD 1945 Pasal 22 ayat (2).",
+    "explanation": "UUD 1945 Pasal 22 ayat (2): harus mendapat persetujuan Dewan Perwakilan Rakyat dalam persidangan yang berikut.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 22 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 22 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "harus mendapat persetujuan Dewan Perwakilan Rakyat dalam persidangan yang berikut."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-016",

@@ -760,19 +760,29 @@
     "options": [
       "setiap provinsi tanpa koordinasi",
       "setiap kabupaten",
-      "ibu kota negara",
+      "ibukota negara Republik Indonesia",
       "setiap desa",
       "setiap kecamatan"
     ],
     "answerIndex": 2,
-    "explanation": "Kedudukan Komnas HAM. Dasar: UU 39/1999 Pasal 76 ayat (3): “Komnas HAM berkedudukan di ibukota negara Republik Indonesia.”",
+    "explanation": "UU 39/1999 Pasal 76: Komnas HAM berkedudukan di ibukota negara Republik Indonesia.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UU 39/1999 Pasal 76 ayat (3)"
+      "title": "UU 39/1999",
+      "reference": "UU 39/1999 Pasal 76"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 39/1999 Pasal 76",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-teks-pasal.md",
+          "quote": "Komnas HAM berkedudukan di ibukota negara Republik Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g3-028",

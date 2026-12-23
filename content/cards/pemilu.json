@@ -626,18 +626,28 @@
     "options": [
       "Sebanding penduduk tiap provinsi",
       "Sama dengan jumlah anggota DPR",
-      "Paling banyak 1/3 jumlah DPR",
+      "Tidak lebih dari sepertiga jumlah anggota DPR",
       "Separuh jumlah anggota DPR"
     ],
     "answerIndex": 2,
-    "explanation": "Tidak lebih dari sepertiga jumlah anggota DPR, dan anggota DPD dari setiap provinsi jumlahnya sama.",
+    "explanation": "UUD 1945 Pasal 22C ayat (2): jumlah seluruh anggota Dewan Perwakilan Daerah itu tidak lebih dari sepertiga jumlah anggota Dewan Perwakilan Rakyat.",
     "source": {
-      "title": "UUD NRI Tahun 1945",
-      "reference": "Pasal 22C ayat (2)",
-      "url": "https://www.mpr.go.id/uploads/jdih/UUD_1945_DALAM_SATU_NASKAH.pdf"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 Pasal 22C ayat (2)"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 22C ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "jumlah seluruh anggota Dewan Perwakilan Daerah itu tidak lebih dari sepertiga jumlah anggota Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-pengusul-capres",

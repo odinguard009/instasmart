@@ -703,23 +703,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Penyidikan perkara anak dilakukan oleh…",
+    "question": "Menurut Pasal 26 UU 11/2012, penyidikan terhadap perkara Anak dilakukan oleh…",
     "options": [
       "penyidik militer dan lainnya",
-      "penyidik anak yang memiliki kualifikasi khusus",
+      "Penyidik yang ditetapkan berdasarkan Keputusan Kepala Kepolisian Negara",
       "jaksa saja",
       "hakim MK",
       "panitera"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 26 UU SPPA. Dasar: UU 11/2012 Pasal 26 ayat (1) dan (3): “telah mengikuti pelatihan teknis tentang peradilan Anak.”",
+    "explanation": "UU 11/2012 Pasal 26 ayat (1): (1) Penyidikan terhadap perkara Anak dilakukan oleh Penyidik yang ditetapkan berdasarkan Keputusan Kepala Kepolisian Negara Republik Ind onesia atau pejabat lain",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 26 ayat (1) dan (3)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 26 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 26 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(1) Penyidikan terhadap perkara Anak dilakukan oleh Penyidik yang ditetapkan berdasarkan Keputusan Kepala Kepolisian Negara Republik Ind onesia atau pejabat lain"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-022",
@@ -762,23 +772,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Anak wajib didampingi oleh…",
+    "question": "Dalam setiap tingkat pemeriksaan, selain diberi bantuan hukum, Anak wajib didampingi oleh…",
     "options": [
       "hanya guru",
       "hanya polisi",
       "tidak perlu pendamping dan lainnya",
-      "pembimbing kemasyarakatan dan advokat sejak tahap penyidikan",
+      "Pembimbing Kemasyarakatan atau pendamping lain",
       "hanya orang tua"
     ],
     "answerIndex": 3,
-    "explanation": "Pendampingan (Pasal 23, 55). Dasar: UU 11/2012 Pasal 23 ayat (1): “Pasal 23 (1) Dalam setiap tingkat pemeriksaan, Anak wajib diberikan bantuan hukum dan didampingi oleh Pembimbing Kemasyarakatan atau pendamping lain sesuai dengan ketentuan peraturan perunda ng- undangan.”",
+    "explanation": "UU 11/2012 Pasal 23 ayat (1): (1) Dalam setiap tingkat pemeriksaan, Anak wajib diberikan bantuan hukum dan didampingi oleh Pembimbing Kemasyarakatan atau pendamping lain sesuai dengan",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 23 ayat (1)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 23 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 23 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(1) Dalam setiap tingkat pemeriksaan, Anak wajib diberikan bantuan hukum dan didampingi oleh Pembimbing Kemasyarakatan atau pendamping lain sesuai dengan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-024",
@@ -1066,23 +1086,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Diversi tidak berlaku untuk tindak pidana…",
+    "question": "Selain ancaman pidana di bawah 7 tahun, syarat pelaksanaan Diversi menurut Pasal 7 ayat (2) adalah tindak pidana tersebut…",
     "options": [
-      "penipuan kecil",
-      "penganiayaan ringan dan lainnya",
-      "pencurian kecil",
-      "ketertiban umum",
-      "yang diancam pidana mati atau seumur hidup"
+      "merupakan tindak pidana tanpa korban",
+      "dilakukan oleh Anak yang masih bersekolah",
+      "dilakukan pada siang hari",
+      "dilaporkan sendiri oleh orang tua Anak",
+      "bukan merupakan pengulangan tindak pidana"
     ],
     "answerIndex": 4,
-    "explanation": "Diversi hanya untuk tindak pidana diancam pidana penjara di bawah 7 tahun, sehingga tidak berlaku untuk pidana mati atau seumur hidup.",
+    "explanation": "UU 11/2012 Pasal 7 ayat (2): (2) Diversi sebagaimana dimaksud pada ayat (1) dilaksanakan dalam hal tindak pidana yang dilakukan: a. diancam dengan pidana penjara di bawah 7 (tujuh) tahun; dan b. bukan merupakan pengulangan tindak pidana.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 7 ayat (2) huruf a (asal salinan belum tercatat)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 7 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 7 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(2) Diversi sebagaimana dimaksud pada ayat (1) dilaksanakan dalam hal tindak pidana yang dilakukan: a. diancam dengan pidana penjara di bawah 7 (tujuh) tahun; dan b. bukan merupakan pengulangan tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-033",
@@ -1149,23 +1179,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Anak yang ditangkap berhak untuk…",
+    "question": "Pejabat yang menangkap Anak wajib memberitahukan kepada Anak dan orang tua/Wali mengenai…",
     "options": [
       "dibawa ke desa",
       "tidak diberi tahu",
       "diserahkan ke swasta",
-      "diberitahukan kepada orang tua atau wali",
+      "hak memperoleh bantuan hukum",
       "diam tanpa pemberitahuan dan lainnya"
     ],
     "answerIndex": 3,
-    "explanation": "Hak anak ditangkap.",
+    "explanation": "UU 11/2012 Pasal 40 ayat (1): (1) Pejabat yang melakukan penangkapan atau penahanan wajib memberitahukan kepada Anak dan orang tua/Wali mengenai hak memperoleh bantuan hukum.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 40 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 40 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(1) Pejabat yang melakukan penangkapan atau penahanan wajib memberitahukan kepada Anak dan orang tua/Wali mengenai hak memperoleh bantuan hukum."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-036",
@@ -2089,23 +2129,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "batas-umur",
     "account": "ruang.anak",
-    "question": "Anak yang belum berusia 14 tahun tidak boleh dijatuhi pidana…",
+    "question": "Menurut Pasal 69 ayat (2) UU 11/2012, Anak yang belum berusia 14 tahun…",
     "options": [
-      "pembinaan",
-      "pengembalian ke orang tua dan lainnya",
-      "pendampingan",
-      "pelatihan kerja",
-      "penjara sebagai pidana pokok"
+      "dapat dijatuhi pidana penjara",
+      "dapat dijatuhi pidana pelatihan kerja",
+      "dapat dijatuhi pidana pengawasan",
+      "tidak dapat diproses maupun dikenai apa pun",
+      "hanya dapat dikenai tindakan"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 69 ayat (2): Anak yang belum berusia 14 tahun hanya dapat dikenai tindakan, bukan pidana penjara.",
+    "explanation": "UU 11/2012 Pasal 69 ayat (2): (2) Anak yang belum berusia 14 (empat belas) tahun hanya dapat dikenai tindakan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 69 ayat (2) (asal salinan belum tercatat)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 69 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 69 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(2) Anak yang belum berusia 14 (empat belas) tahun hanya dapat dikenai tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-068",

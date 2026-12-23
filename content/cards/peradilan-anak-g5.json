@@ -145,23 +145,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Diversi tidak berlaku wajib bagi tindak pidana yang diancam pidana…",
+    "question": "Menurut Pasal 7 ayat (2) UU 11/2012, Diversi dilaksanakan bila tindak pidana diancam dengan pidana penjara…",
     "options": [
-      "pelanggaran lalu lintas ringan",
-      "pelanggaran ketertiban umum",
-      "tujuh tahun atau lebih",
-      "di bawah satu tahun",
-      "ringan atau denda kecil"
+      "di atas 7 (tujuh) tahun",
+      "di atas 9 (sembilan) tahun",
+      "di bawah 7 (tujuh) tahun",
+      "paling singkat 12 (dua belas) tahun",
+      "paling singkat 15 (lima belas) tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Diversi wajib diupayakan bila ancaman pidana di bawah 7 tahun dan bukan pengulangan. Dasar: UU 11/2012 Pasal 7 ayat (2) huruf a: “diancam dengan pidana penjara di bawah 7 (tujuh) tahun;”",
+    "explanation": "UU 11/2012 Pasal 7 ayat (2): (2) Diversi sebagaimana dimaksud pada ayat (1) dilaksanakan dalam hal tindak pidana yang dilakukan: a. diancam dengan pidana penjara di bawah 7 (tujuh) tahun; dan b. bukan merupakan pengulangan tindak pidana.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan pidana anak: UU 11/2012 tentang SPPA; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 7 ayat (2) huruf a"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 7 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 7 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(2) Diversi sebagaimana dimaksud pada ayat (1) dilaksanakan dalam hal tindak pidana yang dilakukan: a. diancam dengan pidana penjara di bawah 7 (tujuh) tahun; dan b. bukan merupakan pengulangan tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g5-006",
@@ -169,23 +179,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Dalam diversi, kesepakatan yang tercapai dapat berupa…",
+    "question": "Menurut Pasal 11 UU 11/2012, hasil kesepakatan Diversi antara lain dapat berbentuk…",
     "options": [
-      "perdamaian dengan korban, ganti rugi, atau kerja sosial",
+      "perdamaian dengan atau tanpa ganti kerugian",
       "pemenjaraan anak",
       "pengusiran dari sekolah",
       "pemecatan orang tua",
       "penyitaan rumah keluarga dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Kesepakatan diversi dapat berupa perdamaian dengan atau tanpa ganti kerugian, pelatihan, atau pelayanan masyarakat. Dasar: UU 11/2012 Pasal 11: “perdamaian dengan atau tanpa ganti kerugian;”",
+    "explanation": "UU 11/2012 Pasal 11: Hasil kesepakatan Diversi dapat berbentuk, antara lain: a. perdamaian dengan atau tanpa ganti kerugian; b. penyerahan kembali kepada orang tua/Wali; c. keikutsertaan dalam pendidikan atau pelatihan di lembaga pendidikan atau LPKS paling lama 3 (tiga) bulan; atau d. pelayanan masyarakat.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan pidana anak: UU 11/2012 tentang SPPA; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 11"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 11"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 11",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "Hasil kesepakatan Diversi dapat berbentuk, antara lain: a. perdamaian dengan atau tanpa ganti kerugian; b. penyerahan kembali kepada orang tua/Wali; c. keikutsertaan dalam pendidikan atau pelatihan di lembaga pendidikan atau LPKS paling lama 3 (tiga) bulan; atau d. pelayanan masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g5-007",

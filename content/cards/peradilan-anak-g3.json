@@ -64,23 +64,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Persetujuan korban dan keluarga korban diperlukan dalam diversi untuk…",
+    "question": "Menurut Pasal 9 ayat (2) UU 11/2012, persetujuan korban dan/atau keluarga Anak Korban diperlukan untuk…",
     "options": [
       "menambah hukuman",
-      "mencapai kesepakatan perdamaian",
+      "Kesepakatan Diversi",
       "menghapus perkara dan lainnya",
       "menentukan pajak",
       "menunda sidang"
     ],
     "answerIndex": 1,
-    "explanation": "Peran korban dalam diversi. Dasar: UU 11/2012 Pasal 9 ayat (2): “- 9 - (2) Kesepakatan Diversi harus mendapatkan persetujuan korban dan /atau keluarga Anak Korban serta kesediaan Anak dan keluarganya, kecuali untuk: a.”",
+    "explanation": "UU 11/2012 Pasal 9 ayat (2): (2) Kesepakatan Diversi harus mendapatkan persetujuan korban dan/atau keluarga Anak Korban serta kesediaan Anak dan keluarganya, kecuali untuk:",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 9 ayat (2)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 9 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 9 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(2) Kesepakatan Diversi harus mendapatkan persetujuan korban dan/atau keluarga Anak Korban serta kesediaan Anak dan keluarganya, kecuali untuk:"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-004",
@@ -88,23 +98,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Jika anak tidak mematuhi kesepakatan diversi, perkara akan…",
+    "question": "Jika kesepakatan Diversi tidak dilaksanakan, maka…",
     "options": [
       "dianggap selesai",
       "dihapus begitu saja dan lainnya",
-      "dilanjutkan ke pemeriksaan",
+      "proses peradilan pidana Anak dilanjutkan",
       "dibiarkan saja",
       "ditutup selamanya"
     ],
     "answerIndex": 2,
-    "explanation": "Kegagalan kesepakatan (Pasal 13: peradilan dilanjutkan bila kesepakatan Diversi tidak dilaksanakan). Dasar: UU 11/2012 Pasal 13 dan 52 ayat (6).",
+    "explanation": "UU 11/2012 Pasal 13: Proses peradilan pidana Anak dilanjutkan dalam hal: a. proses Diversi tidak menghasilkan kesepakatan; atau b. kesepakatan Diversi tidak dilaksanakan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 52 ayat (6)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 13"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 13",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "Proses peradilan pidana Anak dilanjutkan dalam hal: a. proses Diversi tidak menghasilkan kesepakatan; atau b. kesepakatan Diversi tidak dilaksanakan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-005",
@@ -147,23 +167,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Pembimbing kemasyarakatan mendampingi anak sejak…",
+    "question": "Pembimbing Kemasyarakatan atau pendamping lain wajib mendampingi Anak pada…",
     "options": [
-      "tahap penyidikan",
+      "setiap tingkat pemeriksaan",
       "kasasi",
       "PK",
       "putusan MA",
       "eksekusi pidana dan lainnya"
     ],
     "answerIndex": 0,
-    "explanation": "Pendampingan Bapas.",
+    "explanation": "UU 11/2012 Pasal 23 ayat (1): (1) Dalam setiap tingkat pemeriksaan, Anak wajib diberikan bantuan hukum dan didampingi oleh Pembimbing Kemasyarakatan atau pendamping lain sesuai dengan",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 23 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 23 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(1) Dalam setiap tingkat pemeriksaan, Anak wajib diberikan bantuan hukum dan didampingi oleh Pembimbing Kemasyarakatan atau pendamping lain sesuai dengan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-007",
@@ -171,23 +201,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "diversi",
     "account": "ruang.anak",
-    "question": "Pidana pengawasan bagi anak berarti anak…",
+    "question": "Anak yang dijatuhi pidana pengawasan menurut Pasal 77 ayat (2) UU 11/2012…",
     "options": [
       "dikurung seumur hidup",
       "diserahkan ke polisi",
       "dibuang ke pulau",
-      "diawasi tanpa ditahan di lembaga",
+      "ditempatkan di bawah pengawasan Penuntut Umum dan dibimbing oleh Pembimbing Kemasyarakatan",
       "dijual kepada keluarga dan lainnya"
     ],
     "answerIndex": 3,
-    "explanation": "Pidana pengawasan.",
+    "explanation": "UU 11/2012 Pasal 77 ayat (2): (2) Dalam ha l Anak dijatuh i pidana pengawasan sebagaimana dimaksud pada ayat (1), Anak ditempatkan di bawah pengawasan Penuntut Umum dan dibimbing oleh Pembimbing Kemasyarakatan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 77 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 77 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(2) Dalam ha l Anak dijatuh i pidana pengawasan sebagaimana dimaksud pada ayat (1), Anak ditempatkan di bawah pengawasan Penuntut Umum dan dibimbing oleh Pembimbing Kemasyarakatan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-008",
@@ -374,21 +414,31 @@
     "account": "ruang.anak",
     "question": "Batas usia anak yang menjadi korban tindak pidana menurut UU SPPA adalah…",
     "options": [
-      "di bawah 18 tahun",
+      "belum berumur 18 (delapan belas) tahun",
       "di bawah 16 tahun",
       "di bawah 21 tahun",
       "di bawah 15 tahun",
       "di atas 18 tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Anak korban di bawah 18 tahun. Dasar: UU 11/2012 Pasal 1 angka 4: “Anak yang Menjadi Korban Tindak Pidana yang selanjutnya disebut Anak Korban adalah anak yang belum berumur 18 (delapan belas) tahun yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang disebabkan oleh tindak pidana.”",
+    "explanation": "UU 11/2012 Pasal 1 angka 4: 4. Anak yang Menjadi Korban Tindak Pidana yang selanjutnya disebut Anak Korban adalah anak yang belum berumur 18 (delapan belas) tahun yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang disebabkan oleh tindak pidana.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 1 angka 4"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 1 angka 4"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 1 angka 4",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "4. Anak yang Menjadi Korban Tindak Pidana yang selanjutnya disebut Anak Korban adalah anak yang belum berumur 18 (delapan belas) tahun yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang disebabkan oleh tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-015",
@@ -454,23 +504,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Penyidikan anak harus dilakukan oleh penyidik yang…",
+    "question": "Penyidik perkara Anak menurut Pasal 26 ayat (3) UU 11/2012 disyaratkan…",
     "options": [
       "berusia 60 tahun",
-      "memiliki keahlian tentang anak",
+      "mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak",
       "bukan pegawai negara",
       "tidak punya pelatihan",
       "tidak pernah mengenal anak dan lainnya"
     ],
     "answerIndex": 1,
-    "explanation": "Penyidik anak berkualifikasi (Pasal 26). Dasar: UU 11/2012 Pasal 26 ayat (3): “mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak;”",
+    "explanation": "UU 11/2012 Pasal 26 ayat (3): (3) Syarat untuk dapat ditetapkan sebagai Penyidik sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpengalaman sebagai penyidik; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradila",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 26 ayat (3)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 26 ayat (3)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 26 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(3) Syarat untuk dapat ditetapkan sebagai Penyidik sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpengalaman sebagai penyidik; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradila"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-018",
@@ -513,23 +573,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Penahanan anak dilakukan di LPAS atau…",
+    "question": "Penahanan Anak dilaksanakan di LPAS; jika tidak terdapat LPAS, penahanan dapat dilakukan di…",
     "options": [
       "rumah pribadi",
       "LP dewasa",
-      "rumah tahanan khusus anak",
+      "LPKS setempat",
       "kantor kepolisian biasa dan lainnya",
       "rumah sakit umum"
     ],
     "answerIndex": 2,
-    "explanation": "Penempatan anak tahanan.",
+    "explanation": "UU 11/2012 Pasal 33 ayat (4) dan (5): (4) Penahanan terhadap Anak dilaksanakan di LPAS. (5) Dalam hal tidak terdapat LPAS, penahanan dapat dilakukan di LPKS setempat.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 33 ayat (4) dan (5)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 33 ayat (4) dan (5)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(4) Penahanan terhadap Anak dilaksanakan di LPAS. (5) Dalam hal tidak terdapat LPAS, penahanan dapat dilakukan di LPKS setempat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-020",
@@ -728,20 +798,30 @@
     "question": "Anak yang dihukum dan menjalani pembinaan di LPKA berhak mendapatkan…",
     "options": [
       "penjara sepanjang hidup dan lainnya",
-      "pelayanan pendidikan dan kesehatan",
+      "pembinaan, pembimbingan, pengawasan, pendampingan, pendidikan dan pelatihan",
       "kerja tanpa upah",
       "isolasi total",
       "pemaksaan kepercayaan"
     ],
     "answerIndex": 1,
-    "explanation": "Hak anak binaan LPKA. Dasar: UU 11/2012 Pasal 3 huruf n-o dan 85 ayat (2): “memperoleh pendidikan; o. memperoleh pelayananan kesehatan;”",
+    "explanation": "UU 11/2012 Pasal 85 ayat (2): (2) Anak sebagaimana dimaksud pada ayat (1) berhak memperoleh pembinaan, pembimbingan, pengawasan, pendampingan, pendidikan dan pelatihan, serta hak lain",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 85 ayat (2)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 85 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 85 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(2) Anak sebagaimana dimaksud pada ayat (1) berhak memperoleh pembinaan, pembimbingan, pengawasan, pendampingan, pendidikan dan pelatihan, serta hak lain"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g3-027",

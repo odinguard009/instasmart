@@ -75,23 +75,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Dalam perkara anak, orang tua atau wali wajib…",
+    "question": "Dalam sidang Anak, Hakim wajib memerintahkan orang tua/Wali atau pendamping untuk…",
     "options": [
-      "hadir dalam setiap tahap pemeriksaan",
+      "mendampingi Anak",
       "hanya hadir pada hari terakhir semata",
       "digantikan tetangga",
       "hanya hadir jika dipanggil jaksa semata",
       "tidak boleh hadir sama sekali"
     ],
     "answerIndex": 0,
-    "explanation": "Keterlibatan orang tua (perlu dicek).",
+    "explanation": "UU 11/2012 Pasal 55 ayat (1): (1) Dalam sidang Anak, Hakim wajib memerintahkan orang tua/Wali atau pendamping, Advokat atau pemberi bantuan hukum lainnya, dan Pembimbing Kemasyarakatan untuk mendampingi Anak.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 tentang SPPA; UU 35/2014 tentang Perlindungan Anak (perlu dicek naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 55 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 55 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(1) Dalam sidang Anak, Hakim wajib memerintahkan orang tua/Wali atau pendamping, Advokat atau pemberi bantuan hukum lainnya, dan Pembimbing Kemasyarakatan untuk mendampingi Anak."
+        }
+      ]
+    }
   },
   {
     "id": "pa-anak-g7-004",

@@ -648,23 +648,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Penyidik anak harus berasal dari…",
+    "question": "Salah satu syarat menjadi Penyidik perkara Anak menurut Pasal 26 ayat (3) UU 11/2012 adalah…",
     "options": [
       "siapa saja atau sejenisnya",
       "pedagang",
-      "penyidik yang memiliki kemampuan khusus tentang anak",
+      "telah mengikuti pelatihan teknis tentang peradilan Anak",
       "tetangga",
       "sopir"
     ],
     "answerIndex": 2,
-    "explanation": "Penyidik anak. Dasar: UU 11/2012 Pasal 26 ayat (3): “mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak;”",
+    "explanation": "UU 11/2012 Pasal 26 ayat (3): (3) Syarat untuk dapat ditetapkan sebagai Penyidik sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpengalaman sebagai penyidik; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradilan",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 26 ayat (3)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 26 ayat (3)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 26 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(3) Syarat untuk dapat ditetapkan sebagai Penyidik sebagaimana dimaksud pada ayat (1) meliputi: a. telah berpengalaman sebagai penyidik; b. mempunyai minat, perhatian, dedikasi, dan memahami masalah Anak; dan c. telah mengikuti pelatihan teknis tentang peradilan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-021",
@@ -935,18 +945,28 @@
       "disiarkan radio",
       "diumumkan ke media",
       "dipajang di papan",
-      "dirahasiakan identitasnya",
+      "identitasnya dirahasiakan dalam pemberitaan",
       "dijadikan bahan iklan dan lainnya"
     ],
     "answerIndex": 3,
-    "explanation": "Kerahasiaan identitas anak. Dasar: UU 11/2012 Pasal 19 ayat (1): “Pasal 19 (1) Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik.”",
+    "explanation": "UU 11/2012 Pasal 19 ayat (1): (1) Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 (SPPA) Pasal 19 ayat (1)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 19 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 19 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(1) Identitas Anak, Anak Korban , dan/atau Anak Saksi wajib dirahasiakan dalam pemberitaan di media cetak ataupun elektronik."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-030",
@@ -1509,23 +1529,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Pembebasan bersyarat bagi anak dilakukan setelah…",
+    "question": "Anak berhak mendapatkan pembebasan bersyarat menurut Pasal 81 ayat (4) setelah…",
     "options": [
       "seminggu",
-      "menjalani sebagian masa pidana dengan berkelakuan baik",
+      "menjalani 1/2 (satu per dua) lama pembinaan di LPKA dan berkelakuan baik",
       "tanpa masa pidana dan lainnya",
       "diputus bersalah",
       "satu hari"
     ],
     "answerIndex": 1,
-    "explanation": "Pembebasan bersyarat anak (perlu dicek).",
+    "explanation": "UU 11/2012 Pasal 81 ayat (4): (4) Anak yan g telah menjalani 1/2 (satu per dua) dari lamanya pembinaan di LPKA dan berkelakuan baik berhak mendapatkan pembebasan bersyarat.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 81 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 81 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "(4) Anak yan g telah menjalani 1/2 (satu per dua) dari lamanya pembinaan di LPKA dan berkelakuan baik berhak mendapatkan pembebasan bersyarat."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-050",
@@ -1852,23 +1882,33 @@
     "topicId": "peradilan-anak",
     "subTopicId": "acara-anak",
     "account": "ruang.anak",
-    "question": "Peran masyarakat dalam perlindungan anak termasuk…",
+    "question": "Peran serta masyarakat dalam pelindungan Anak menurut Pasal 93 antara lain…",
     "options": [
       "menyebarkan rahasia anak dan lainnya",
-      "melaporkan kekerasan terhadap anak",
+      "menyampaikan laporan terjadinya pelanggaran hak Anak kepada pihak yang berwenang",
       "mempekerjakan anak",
       "menjual anak",
       "menakut-nakuti anak"
     ],
     "answerIndex": 1,
-    "explanation": "Peran masyarakat.",
+    "explanation": "UU 11/2012 Pasal 93 huruf a: Masyarakat dapat berperan serta dalam pelindungan Anak mulai dari pencegahan sampai dengan reintegrasi sosial Anak dengan cara: a. menyampaikan laporan terjadinya pelanggaran hak Anak kepada pihak yang berwenang;",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2012 tentang Sistem Peradilan Pidana Anak; UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012; UU 35/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 11/2012",
+      "reference": "UU 11/2012 Pasal 93 huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 93 huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-lengkap.md",
+          "quote": "Masyarakat dapat berperan serta dalam pelindungan Anak mulai dari pencegahan sampai dengan reintegrasi sosial Anak dengan cara: a. menyampaikan laporan terjadinya pelanggaran hak Anak kepada pihak yang berwenang;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g4-062",

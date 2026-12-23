@@ -1055,23 +1055,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Perpres dibentuk oleh Presiden untuk…",
+    "question": "Menurut Pasal 13 UU 12/2011, materi muatan Peraturan Presiden berisi…",
     "options": [
-      "melaksanakan PP atau kewenangan atributif presiden",
+      "materi yang diperintahkan UU, materi untuk melaksanakan PP, atau materi untuk melaksanakan kekuasaan pemerintahan",
       "mengganti UU",
       "membatalkan MK",
       "mengatur peradilan",
       "menggantikan UUD"
     ],
     "answerIndex": 0,
-    "explanation": "Perpres menjalankan PP atau atribusi.",
+    "explanation": "Pasal 13 UU 12/2011: materi muatan Perpres berisi materi yang diperintahkan UU, materi untuk melaksanakan PP, atau materi untuk melaksanakan penyelenggaraan kekuasaan pemerintahan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 12/2011 Pasal 13",
+      "reference": "UU 12/2011 Pasal 13"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 13",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Materi muatan Peraturan Presiden berisi materi yang diperintahkan oleh Undang-Undang, materi untuk melaksanakan Peraturan Pemerintah, atau materi untu k melaksanakan penyelenggaraan kekuasaan pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-037",
@@ -1646,23 +1656,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Rancangan peraturan daerah dibahas bersama antara…",
+    "question": "Pembahasan Rancangan Peraturan Daerah Provinsi dilakukan oleh…",
     "options": [
       "MA dan MK",
       "KY dan DPD",
-      "DPRD dan kepala daerah",
+      "DPRD Provinsi bersama Gubernur",
       "KPK dan Jaksa",
       "BPK dan BPKP"
     ],
     "answerIndex": 2,
-    "explanation": "Pembahasan Raperda.",
+    "explanation": "Pembahasan Rancangan Perda Provinsi dilakukan oleh DPRD Provinsi bersama Gubernur (Pasal 75 ayat (1) UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 12/2011 Pasal 75 ayat (1)",
+      "reference": "UU 12/2011 Pasal 75 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 75 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Pembahasan Rancangan Peraturan Daerah Provinsi dilakukan oleh DPRD Provinsi bersama Gubernur."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-059",
@@ -1729,23 +1749,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Pengesahan perjanjian internasional menjadi UU dilakukan bila perjanjian…",
+    "question": "Presiden harus mendapat persetujuan DPR untuk membuat perjanjian internasional lainnya apabila perjanjian tersebut…",
     "options": [
       "bersifat rahasia",
       "bersifat sementara",
-      "menimbulkan akibat luas pada kehidupan rakyat",
+      "menimbulkan akibat yang luas dan mendasar bagi kehidupan rakyat terkait beban keuangan negara",
       "bersifat pribadi",
       "bersifat teknis kecil"
     ],
     "answerIndex": 2,
-    "explanation": "UU 24/2000 tentang Perjanjian Internasional.",
+    "explanation": "Perjanjian internasional yang menimbulkan akibat luas dan mendasar bagi kehidupan rakyat terkait beban keuangan negara, dan/atau mengharuskan perubahan/pembentukan UU, harus dengan persetujuan DPR (Pasal 11 ayat (2) UUD 1945).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 15/2019 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UUD 1945 Pasal 11 ayat (2)",
+      "reference": "UUD 1945 Pasal 11 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 11 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Presiden dalam membuat perjanjian internasional lainnya yang menimbulkan akibat yang luas dan mendasar bagi kehidupan rakyat yang terkait dengan beban keuangan negara, dan/atau mengharuskan perubahan atau pembentukan undang-undang harus dengan persetujuan Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-062",

@@ -302,23 +302,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemutakhiran data pemilih dilakukan oleh…",
+    "question": "Pemutakhiran data Pemilih berdasarkan daftar pemilih tetap Pemilu terakhir dilakukan oleh…",
     "options": [
       "Bawaslu saja",
       "DKPP saja",
-      "PPDP dan PPS di bawah KPU",
+      "KPU Kabupaten/Kota",
       "Kemendagri saja",
       "MK saja"
     ],
     "answerIndex": 2,
-    "explanation": "Pemutakhiran data pemilih.",
+    "explanation": "Pemutakhiran data pemilih dilakukan oleh KPU Kabupaten/Kota (Pasal 204 ayat (1) UU 7/2017), dibantu Pantarlih, PPS, dan PPK.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 204 ayat (1)",
+      "reference": "UU 7/2017 Pasal 204 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 204 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "KPU Kabupaten/Kota melakukan pemutakhiran data Pemilih berdasarkan daftar pemilih tetap Pemilu terakhir yang dirnutaktrirkan secara berkelanjutan."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-065",

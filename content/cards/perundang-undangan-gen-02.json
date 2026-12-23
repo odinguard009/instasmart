@@ -311,22 +311,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Perpres dapat dibentuk untuk…",
+    "question": "Materi muatan yang dapat diatur dalam Peraturan Presiden adalah…",
     "options": [
-      "melaksanakan UU atau PP sesuai kewenangan",
+      "materi yang diperintahkan UU, materi untuk melaksanakan PP, atau materi untuk melaksanakan kekuasaan pemerintahan",
       "membubarkan DPR",
       "mengganti putusan MA",
       "menghapus UUD"
     ],
     "answerIndex": 0,
-    "explanation": "Perpres berisi pengaturan lanjutan dari UU atau PP.",
+    "explanation": "Pasal 13 UU 12/2011: materi muatan Perpres berisi materi yang diperintahkan UU, materi untuk melaksanakan PP, atau materi untuk melaksanakan penyelenggaraan kekuasaan pemerintahan.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 12/2011 Pasal 13",
+      "reference": "UU 12/2011 Pasal 13"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 13",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Materi muatan Peraturan Presiden berisi materi yang diperintahkan oleh Undang-Undang, materi untuk melaksanakan Peraturan Pemerintah, atau materi untu k melaksanakan penyelenggaraan kekuasaan pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-012",
@@ -357,22 +367,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Pembentukan peraturan daerah harus melibatkan…",
+    "question": "Rancangan Peraturan Daerah Provinsi dibahas oleh…",
     "options": [
-      "DPRD dan kepala daerah",
+      "DPRD Provinsi bersama Gubernur",
       "Komisi Yudisial saja",
       "BPK saja",
       "KPK"
     ],
     "answerIndex": 0,
-    "explanation": "Perda dibentuk bersama DPRD dan kepala daerah.",
+    "explanation": "Pembahasan Rancangan Perda Provinsi dilakukan oleh DPRD Provinsi bersama Gubernur (Pasal 75 ayat (1) UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 12/2011 Pasal 75 ayat (1)",
+      "reference": "UU 12/2011 Pasal 75 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 75 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Pembahasan Rancangan Peraturan Daerah Provinsi dilakukan oleh DPRD Provinsi bersama Gubernur."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-014",
@@ -845,7 +865,7 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Peraturan yang bersifat mengatur ke publik dan wajib ditaati disebut…",
+    "question": "Peraturan tertulis yang memuat norma hukum yang mengikat secara umum dan dibentuk oleh lembaga atau pejabat berwenang disebut…",
     "options": [
       "peraturan perundang-undangan",
       "memorandum internal",
@@ -853,14 +873,24 @@
       "undangan"
     ],
     "answerIndex": 0,
-    "explanation": "Peraturan perundang-undangan bersifat mengikat umum.",
+    "explanation": "Peraturan perundang-undangan adalah peraturan tertulis yang memuat norma hukum yang mengikat secara umum, dibentuk atau ditetapkan lembaga negara atau pejabat berwenang.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 15/2019 Pasal 1 angka 2 (perubahan UU Pembentukan Peraturan)",
+      "reference": "UU 15/2019 Pasal 1 angka 2 (perubahan UU Pembentukan Peraturan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 15/2019 Pasal 1 angka 2 (perubahan UU Pembentukan Peraturan)",
+      "quotes": [
+        {
+          "sourceFile": "uu-15-2019-ppp-lengkap.md",
+          "quote": "Peraturan Perundang-undangan adalah peraturan tertulis yang memuat norrna hukum yang mengikat secara umum dan dibentuk atau ditetapkan oleh lembaga negara atau pejabat yang berwenang"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-032",

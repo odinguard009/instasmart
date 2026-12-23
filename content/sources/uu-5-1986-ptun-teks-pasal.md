@@ -57,3 +57,7 @@
 ## UU 5/1986 Pasal 122
 
 > Terhadap putusan Pengadilan Tata Usaha Negara dapat dimintakan pemeriksaan banding oleh penggugat atau tergugat kepada Pengadilan Tinggi Tata Usaha Negara.
+
+## UU 5/1986 Pasal 123
+
+> (1) Permohonan pemeriksaan banding diajukan secara tertulis oleh pemohon atau kuasanya yang khusus dikuasakan untuk itu kepada Pengadilan Tata Usaha Negara yang menjatuhkan putusan tersebut dalam tenggang waktu empat belas hari setelah putusan Pengadilan itu diberitahukan kepadanya secara sah.

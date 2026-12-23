@@ -149,18 +149,28 @@
       "pemberian gelar",
       "perceraian semua pihak",
       "pembagian harta bersama dagang dalam ketentuan yang berlaku",
-      "perkawinan yang sah menurut hukum Islam namun belum dicatat",
+      "perkawinan yang tidak dapat dibuktikan dengan Akta Nikah",
       "kepemilikan tanah"
     ],
     "answerIndex": 3,
-    "explanation": "Isbat nikah (perlu dicek dasar hukumnya).",
+    "explanation": "Itsbat nikah diajukan ke Pengadilan Agama bila perkawinan tidak dapat dibuktikan dengan Akta Nikah (Pasal 7 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "KHI Pasal 7 ayat (2)",
+      "reference": "KHI Pasal 7 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 7 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Dalam hal perkawinan tidak dapat dibuktikan den gan Akata Nikah, dapat diajukan itsbat nikahnya\nke Pengadilan Agama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-006",
@@ -762,14 +772,24 @@
       "pengelola usaha dengan bagi hasil"
     ],
     "answerIndex": 4,
-    "explanation": "Mudharabah sistem bagi hasil.",
+    "explanation": "Akad mudharabah: kerja sama antara penyedia modal dan pengelola dana dengan bagi hasil (Penjelasan Pasal 19).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad mudharabah \" dalam Pembiayaan adalah Akad kerja sama suatu usaha antara pihak pertama ( malik, shahibul mal , atau Bank Syariah) yang menyediakan seluruh modal dan pihak kedua ( 'amil, mudharib , atau Nasabah) yang bertindak selaku pengelola dana dengan membagi keuntungan usaha sesuai dengan kesepakatan yang dituangkan dalam Akad, sedangkan kerugian ditanggung sepenuhnya oleh Bank Syariah kecuali jika pihak kedua melakukan kesalahan yang disengaja, lalai atau menyalahi perjanjian."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-025",
@@ -782,18 +802,28 @@
       "harga bebas tanpa pemberitahuan",
       "bunga tetap tanpa pengumuman",
       "hadiah bagi nasabah",
-      "harga pokok ditambah margin keuntungan yang disepakati",
+      "harga beli ditambah keuntungan yang disepakati",
       "harga pasar saat itu tanpa tambahan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Murabahah adalah jual beli dengan margin (perlu dicek).",
+    "explanation": "Murabahah: penjual menegaskan harga beli dan pembeli membayar lebih sebagai keuntungan yang disepakati.",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad murabahah\" adalah Akad Pembiayaan suatu barang dengan menegaskan harga belinya kepada pembeli dan pembeli membayarnya dengan harga yang lebih sebagai keuntungan yang disepakati."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-026",
@@ -828,20 +858,30 @@
     "question": "Akad wadiah pada perbankan syariah berarti…",
     "options": [
       "pinjaman berbunga",
-      "titipan",
+      "penitipan barang atau uang",
       "penyertaan modal",
       "hibah",
       "sewa aset"
     ],
     "answerIndex": 1,
-    "explanation": "Wadiah berarti titipan (perlu dicek).",
+    "explanation": "Wadiah: penitipan barang atau uang dengan tujuan menjaga keselamatan, keamanan, dan keutuhannya.",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad wadi'ah\" adalah Akad penitipan barang atau uang antara pihak yang mempunyai barang atau uang dan pihak yang diberi kepercayaan dengan tujuan untuk menjaga keselamatan, keamanan, serta keutuhan barang atau uang."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-028",
@@ -854,18 +894,28 @@
       "pinjaman tanpa jaminan",
       "jual beli tunai",
       "titipan barang",
-      "sewa-menyewa",
+      "pemindahan hak guna atau manfaat dari suatu barang atau jasa",
       "bagi hasil usaha"
     ],
     "answerIndex": 3,
-    "explanation": "Ijarah berarti sewa-menyewa (perlu dicek).",
+    "explanation": "Ijarah: penyediaan dana untuk memindahkan hak guna atau manfaat suatu barang atau jasa berdasarkan transaksi sewa.",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad ijarah\" adalah Akad penyediaan dana dalam rangka memindahkan hak guna atau manfaat dari suatu barang atau jasa berdasarkan transaksi"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-029",
@@ -882,14 +932,24 @@
       "asuransi jiwa konvensional"
     ],
     "answerIndex": 2,
-    "explanation": "Sukuk sebagai instrumen syariah.",
+    "explanation": "Sukuk Negara (SBSN) adalah surat berharga negara yang diterbitkan berdasarkan prinsip syariah (Pasal 1 angka 1 UU 19/2008).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "UU 19/2008 Pasal 1 angka 1",
+      "reference": "UU 19/2008 Pasal 1 angka 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 19/2008 Pasal 1 angka 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-19-2008-sbsn-lengkap.md",
+          "quote": "Surat Berharga Syariah Negara selanjutnya disingkat SBSN, atau dapat disebut Sukuk Negara, adalah surat berharga negara yang diterbitkan berdasarkan prinsip syariah, sebagai bukti atas bagian penyertaan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-030",
@@ -940,14 +1000,24 @@
       "banding"
     ],
     "answerIndex": 3,
-    "explanation": "Verstek ketidakhadiran tergugat (perlu dicek).",
+    "explanation": "Tergugat yang dipanggil sah tetapi tidak datang dan tidak mewakilkan dapat diputus verstek (Pasal 125 HIR).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "HIR Pasal 125 ayat (1)",
+      "reference": "HIR Pasal 125 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "HIR Pasal 125 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "hir-1926.md",
+          "quote": "(1) Jika tergugat, meskipun dipanggil dengan sah, tidak datang pada hari yang ditentukan, dan tidak menyuruh orang lain menghadap sebagai wakilnya, maka tuntutan itu diterima dengan keputusan tanpa kehadiran (verstek), kecuali kalau nyata bagi pengadilan negeri bahwa tuntutan itu melawan hak atau tiada beralasan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-032",
@@ -959,19 +1029,29 @@
     "options": [
       "hakim kepada para pihak",
       "penggugat kepada tergugat",
-      "tergugat kepada penggugat",
+      "tergugat",
       "saksi kepada tergugat",
       "panitera kepada hakim"
     ],
     "answerIndex": 2,
-    "explanation": "Rekonvensi (perlu dicek).",
+    "explanation": "Rekonvensi adalah tuntutan balik yang berhak diajukan tergugat (Pasal 132a HIR).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "HIR Pasal 132a ayat (1)",
+      "reference": "HIR Pasal 132a ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "HIR Pasal 132a ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "(1) Dalam tiap-tiap perkara, tergugat berhak mengajukan tuntutan balik (REKONVENSI)"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-033",
@@ -1384,20 +1464,30 @@
     "question": "Nafkah iddah adalah kewajiban suami kepada istri yang…",
     "options": [
       "menjadi pegawai",
-      "sedang menjalani masa iddah talak tertentu",
+      "dalam iddah, kecuali talak ba'in atau nusyur dan tidak hamil",
       "ditinggal anak",
       "belum menikah",
       "sudah cerai secara adat saja dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Nafkah iddah dalam KHI (perlu dicek).",
+    "explanation": "Bekas suami wajib memberi nafkah, maskan, dan kiswah selama iddah, kecuali talak bain atau nusyur dan tidak hamil (Pasal 149 huruf b).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "KHI Pasal 149 huruf b",
+      "reference": "KHI Pasal 149 huruf b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 149 huruf b",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "b. memberi nafkah, maskan dan kiswah kepada bekas i steri selama dalam iddah, kecuali bekas\nisteri telahdi jatuhi talak ba1in atau nusyur dan dalam keadaan tidak hamil;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g5-049",
@@ -1405,22 +1495,32 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Mut'ah adalah pemberian dari suami kepada istri yang…",
+    "question": "Mut`ah menurut Pasal 149 KHI adalah pemberian bekas suami kepada bekas istri yang…",
     "options": [
       "tidak pernah menikah",
       "meminta harta bersama",
-      "diceraikan sebagai penghibur",
+      "dijatuhi talak, berupa uang atau benda yang layak",
       "ingin menikah lagi",
       "ditinggal dalam pernikahan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Mut'ah (perlu dicek).",
+    "explanation": "Mut`ah diberikan bekas suami kepada bekas isteri yang ditalak, berupa uang atau benda yang layak (Pasal 149 huruf a).",
     "source": {
-      "title": "Latihan buatan sendiri (Peradilan Agama: UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI, dan UU 21/2008 tentang Perbankan Syariah)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; Kompilasi Hukum Islam (Inpres 1/1991); UU 21/2008 (perlu dicek naskah resmi)"
+      "title": "KHI Pasal 149 huruf a",
+      "reference": "KHI Pasal 149 huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 149 huruf a",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "a. memberikan mut`ah yang layak kepada bekas isteri nya, baik berupa uang atau benda, kecuali\nbekas isteri tersebut qobla al dukhul;"
+        }
+      ]
+    }
   }
 ]

@@ -341,14 +341,24 @@
       "hadiah untuk pejabat"
     ],
     "answerIndex": 2,
-    "explanation": "Murabahah.",
+    "explanation": "Akad murabahah: pembiayaan barang dengan menegaskan harga beli dan pembeli membayar lebih sebagai keuntungan yang disepakati.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf d",
+      "reference": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf d"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf d",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad murabahah\" adalah Akad Pembiayaan suatu barang dengan menegaskan harga belinya kepada pembeli dan pembeli membayarnya dengan harga yang lebih sebagai keuntungan yang disepakati."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-012",
@@ -395,18 +405,28 @@
       "pinjaman tanpa jaminan dalam ketentuan yang berlaku",
       "hibah barang",
       "sewa barang",
-      "penyertaan modal bersama",
+      "porsi dana masing-masing pihak",
       "titipan barang"
     ],
     "answerIndex": 3,
-    "explanation": "Musyarakah.",
+    "explanation": "Akad musyarakah: tiap pihak memberi porsi dana; keuntungan dibagi sesuai kesepakatan, kerugian sesuai porsi dana.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad musyarakah\" adalah Akad kerja sama di antara dua pihak atau lebih untuk suatu usaha tertentu yang masing-masing pihak memberikan porsi dana dengan ketentuan bahwa keuntungan akan dibagi sesuai dengan kesepakatan, sedangkan kerugian ditanggung sesuai dengan porsi dana masing-masing."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-014",
@@ -417,20 +437,30 @@
     "question": "Akad ijarah adalah…",
     "options": [
       "jual beli saham",
-      "sewa menyewa atas barang atau jasa",
+      "pemindahan hak guna atau manfaat dari suatu barang atau jasa",
       "warisan tanah",
       "hadiah kepada pejabat dalam ketentuan yang berlaku",
       "pinjaman tanpa syarat"
     ],
     "answerIndex": 1,
-    "explanation": "Ijarah.",
+    "explanation": "Ijarah: penyediaan dana untuk memindahkan hak guna atau manfaat suatu barang atau jasa berdasarkan transaksi sewa.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad ijarah\" adalah Akad penyediaan dana dalam rangka memindahkan hak guna atau manfaat dari suatu barang atau jasa berdasarkan transaksi"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-015",
@@ -444,17 +474,27 @@
       "hilang selamanya",
       "dibagi kepada tetangga dalam ketentuan yang berlaku",
       "disimpan tanpa catatan",
-      "dapat diambil kembali oleh pemilik"
+      "penitipan untuk menjaga keselamatan, keamanan, serta keutuhan"
     ],
     "answerIndex": 4,
-    "explanation": "Wadiah.",
+    "explanation": "Wadiah: penitipan barang atau uang dengan tujuan menjaga keselamatan, keamanan, dan keutuhannya.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad wadi'ah\" adalah Akad penitipan barang atau uang antara pihak yang mempunyai barang atau uang dan pihak yang diberi kepercayaan dengan tujuan untuk menjaga keselamatan, keamanan, serta keutuhan barang atau uang."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-016",
@@ -567,14 +607,24 @@
       "mengatur iklan"
     ],
     "answerIndex": 0,
-    "explanation": "DPS.",
+    "explanation": "Dewan Pengawas Syariah memberi nasihat dan mengawasi kegiatan bank agar sesuai Prinsip Syariah (Pasal 32 ayat (3)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Pasal 32 ayat (3)",
+      "reference": "UU 21/2008 Pasal 32 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Pasal 32 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-lengkap.md",
+          "quote": "Dewan Pengawas Syariah sebagaimana dimaksud pada ayat (1) bertugas memberikan nasihat dan saran kepada direksi serta mengawasi kegiatan Bank agar sesuai dengan Prinsip Syariah."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-021",

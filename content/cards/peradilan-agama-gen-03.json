@@ -43,19 +43,29 @@
     "options": [
       "kakak laki-laki",
       "hakim",
-      "ayah kandung",
+      "ayah",
       "paman",
       "kakek"
     ],
     "answerIndex": 2,
-    "explanation": "Urutan wali nasab (KHI Pasal 21).",
+    "explanation": "Wali nasab urutan pertama adalah kerabat laki-laki garis lurus ke atas, yaitu ayah, lalu kakek dari pihak ayah (Pasal 21).",
     "source": {
-      "title": "Latihan buatan sendiri (KHI Inpres 1/1991, UU 1/1974, UU 7/1989)",
-      "reference": "Kompilasi Hukum Islam (Inpres 1/1991); UU 1/1974 (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 21 ayat (1)",
+      "reference": "KHI Pasal 21 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 21 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Pertama, kelompok  kerabat laki-laki  garis  lurus  keatas  yakni  ayah, kakek dari  pihak  ayah\ndan seterusnya."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen3-003",
@@ -91,19 +101,29 @@
     "options": [
       "pajak nikah",
       "rukun nikah",
-      "pemberian wajib dari calon suami kepada calon istri, bukan rukun",
+      "pemberian dari calon mempelai pria kepada calon mempelai wanita berupa barang, uang, atau jasa",
       "biaya KUA",
       "syarat sah nikah"
     ],
     "answerIndex": 2,
-    "explanation": "Mahar (KHI Pasal 30).",
+    "explanation": "Mahar adalah pemberian calon mempelai pria kepada calon mempelai wanita berupa barang, uang, atau jasa (Pasal 1 huruf d).",
     "source": {
-      "title": "Latihan buatan sendiri (KHI Inpres 1/1991, UU 1/1974, UU 7/1989)",
-      "reference": "Kompilasi Hukum Islam (Inpres 1/1991); UU 1/1974 (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 1 huruf d",
+      "reference": "KHI Pasal 1 huruf d"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 1 huruf d",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "d. Mahar adalah pemberiandari calon mempelai pria k epada calon mempelai wanita, baik berbentuk\nbarang, uang atau jasa yang tidak bertentangan dengan hukum Islam;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen3-005",
@@ -146,23 +166,33 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Taklik talak adalah…",
+    "question": "Taklik talak menurut Pasal 1 huruf e KHI adalah…",
     "options": [
       "perjanjian dagang",
       "wasiat",
       "hibah",
       "kontrak kerja",
-      "perjanjian yang dibuat saat akad nikah tentang sebab jatuhnya talak"
+      "perjanjian yang diucapkan mempelai pria setelah akad nikah, berupa janji talak yang digantungkan pada keadaan tertentu"
     ],
     "answerIndex": 4,
-    "explanation": "Taklik talak.",
+    "explanation": "Taklik talak: perjanjian yang diucapkan mempelai pria setelah akad nikah, dicantumkan dalam Akta Nikah, berupa janji talak bersyarat (Pasal 1 huruf e).",
     "source": {
-      "title": "Latihan buatan sendiri (KHI Inpres 1/1991, UU 1/1974, UU 7/1989)",
-      "reference": "Kompilasi Hukum Islam (Inpres 1/1991); UU 1/1974 (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 1 huruf e",
+      "reference": "KHI Pasal 1 huruf e"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 1 huruf e",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "e. Taklil-talak ialah perjanjian yang diucapkan cal on mempelai pria setelah akad nikah yang\ndicantumkan dalam Akta Nikah berupa Janji talak yan g digantungkan kepada suatu keadaan\ntertentu yang mungkin terjadi dimasa yang akan datang;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen3-007",

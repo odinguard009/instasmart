@@ -99,23 +99,33 @@
     "topicId": "peradilan-agama",
     "subTopicId": "kewenangan-pa",
     "account": "serambi.syariah",
-    "question": "Isbat nikah adalah penetapan pengadilan atas…",
+    "question": "Itsbat nikah dapat diajukan ke Pengadilan Agama menurut Pasal 7 ayat (2) KHI apabila yang dimohonkan adalah…",
     "options": [
       "wakaf",
       "hibah",
       "perceraian",
-      "sahnya perkawinan yang belum dicatat",
+      "perkawinan yang tidak dapat dibuktikan dengan Akta Nikah",
       "warisan"
     ],
     "answerIndex": 3,
-    "explanation": "Isbat nikah untuk perkawinan tidak tercatat.",
+    "explanation": "Itsbat nikah diajukan ke Pengadilan Agama bila perkawinan tidak dapat dibuktikan dengan Akta Nikah (Pasal 7 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 7 ayat (2)",
+      "reference": "KHI Pasal 7 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 7 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Dalam hal perkawinan tidak dapat dibuktikan den gan Akata Nikah, dapat diajukan itsbat nikahnya\nke Pengadilan Agama."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-005",
@@ -361,17 +371,27 @@
       "hanya negara",
       "hanya anak laki-laki",
       "hanya kerabat jauh tanpa hubungan",
-      "suami/istri, anak, orang tua, dan lainnya sesuai syarat"
+      "kerabat menurut hubungan darah dan hubungan perkawinan (duda atau janda)"
     ],
     "answerIndex": 4,
-    "explanation": "Ahli waris menurut KHI Pasal 174.",
+    "explanation": "Ahli waris: menurut hubungan darah dan menurut hubungan perkawinan, yaitu duda atau janda (Pasal 174).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 174 ayat (1)",
+      "reference": "KHI Pasal 174 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 174 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "(1) Kelompok-kelompok ahli waris terdiri dari:\na. Menurut hubungan darah:\n- golongan laki-laki terdiri dari : ayah, anak laki -laki, saudara laki-laki, paman dan kakek.\n- Golongan perempuan terdiri dari : ibu, anak perem puan, saudara perempuan dari nenek.\nb. Menurut hubungan perkawinan terdiri dari : duda atau janda."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-013",
@@ -845,14 +865,24 @@
       "mudharabah"
     ],
     "answerIndex": 3,
-    "explanation": "Qardh pinjaman tanpa bunga.",
+    "explanation": "Qardh: pinjaman dana yang wajib dikembalikan pada waktu yang disepakati.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf e",
+      "reference": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf e"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf e",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad qardh\" adalah Akad pinjaman dana kepada Nasabah dengan ketentuan bahwa Nasabah wajib mengembalikan dana yang diterimanya pada waktu yang telah disepakati."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-030",
@@ -863,20 +893,30 @@
     "question": "Akad titipan dalam bank syariah disebut…",
     "options": [
       "mudharabah",
-      "wadiah",
+      "wadi'ah",
       "murabahah",
       "salam",
       "ijarah"
     ],
     "answerIndex": 1,
-    "explanation": "Wadiah titipan.",
+    "explanation": "Titipan dalam perbankan syariah disebut wadiah.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad wadi'ah\" adalah Akad penitipan barang atau uang antara pihak yang mempunyai barang atau uang dan pihak yang diberi kepercayaan dengan tujuan untuk menjaga keselamatan, keamanan, serta keutuhan barang atau uang."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-031",
@@ -941,14 +981,24 @@
       "saham konvensional"
     ],
     "answerIndex": 3,
-    "explanation": "Sukuk sebagai surat berharga syariah.",
+    "explanation": "Sukuk Negara (SBSN) adalah surat berharga negara yang diterbitkan berdasarkan prinsip syariah (Pasal 1 angka 1 UU 19/2008).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "UU 19/2008 Pasal 1 angka 1",
+      "reference": "UU 19/2008 Pasal 1 angka 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 19/2008 Pasal 1 angka 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-19-2008-sbsn-lengkap.md",
+          "quote": "Surat Berharga Syariah Negara selanjutnya disingkat SBSN, atau dapat disebut Sukuk Negara, adalah surat berharga negara yang diterbitkan berdasarkan prinsip syariah, sebagai bukti atas bagian penyertaan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-034",
@@ -1085,14 +1135,24 @@
       "MK"
     ],
     "answerIndex": 3,
-    "explanation": "DPS pada bank syariah.",
+    "explanation": "Dewan Pengawas Syariah memberi nasihat dan mengawasi kegiatan bank agar sesuai Prinsip Syariah (Pasal 32 ayat (3)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "UU 21/2008 Pasal 32 ayat (3)",
+      "reference": "UU 21/2008 Pasal 32 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Pasal 32 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-lengkap.md",
+          "quote": "Dewan Pengawas Syariah sebagaimana dimaksud pada ayat (1) bertugas memberikan nasihat dan saran kepada direksi serta mengawasi kegiatan Bank agar sesuai dengan Prinsip Syariah."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-040",
@@ -1558,14 +1618,24 @@
       "nafkah hibah"
     ],
     "answerIndex": 1,
-    "explanation": "Nafkah iddah (KHI Pasal 149).",
+    "explanation": "Bekas isteri berhak atas nafkah iddah dari bekas suaminya kecuali nusyuz (Pasal 152).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 152",
+      "reference": "KHI Pasal 152"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 152",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Bekas isteri berhak mendapatkan nafkah iddah dari bekas suaminya kecuali ia nusyuz."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-057",

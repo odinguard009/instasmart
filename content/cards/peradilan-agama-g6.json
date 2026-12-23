@@ -318,14 +318,24 @@
       "kepentingan ibadah atau kesejahteraan umum sesuai syariah"
     ],
     "answerIndex": 4,
-    "explanation": "Definisi wakaf (perlu dicek UU 41/2004 tentang Wakaf).",
+    "explanation": "Wakaf: perbuatan hukum wakif memisahkan/menyerahkan harta untuk ibadah dan/atau kesejahteraan umum menurut syariah.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 3/2006 jo. UU 50/2009 jo. UU 21/2008 tentang Peradilan Agama; KHI; UU 3/2006 tentang PA)",
-      "reference": "UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHI Inpres 1/1991 (perlu dicek naskah resmi)"
+      "title": "UU 41/2004 Pasal 1 angka 1",
+      "reference": "UU 41/2004 Pasal 1 angka 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 41/2004 Pasal 1 angka 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-41-2004-wakaf-lengkap.md",
+          "quote": "1. Wakaf adalah perbuatan hukum wakif untuk memisahkan dan/atau menyerahkan sebagian harta benda miliknya untuk dimanfaatkan selamanya atau untuk jangka waktu tertentu sesuai dengan kepentingannya guna keperluan ibadah dan/atau kesejahteraan umum menurut syariah."
+        }
+      ]
+    }
   },
   {
     "id": "pa-g6-012",
@@ -419,19 +429,29 @@
     "options": [
       "bunga tetap bagi pemodal",
       "modal dari satu pihak saja dengan bunga dalam ketentuan yang berlaku",
-      "modal yang disertakan oleh para pihak dan dibagi sesuai kesepakatan",
+      "porsi dana masing-masing, keuntungan dibagi sesuai kesepakatan",
       "tanpa modal sama sekali",
       "pembayaran di muka semata"
     ],
     "answerIndex": 2,
-    "explanation": "Akad musyarakah (perlu dicek).",
+    "explanation": "Akad musyarakah: tiap pihak memberi porsi dana; keuntungan dibagi sesuai kesepakatan, kerugian sesuai porsi dana.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 3/2006 jo. UU 50/2009 jo. UU 21/2008 tentang Peradilan Agama; KHI; UU 3/2006 tentang PA)",
-      "reference": "UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHI Inpres 1/1991 (perlu dicek naskah resmi)"
+      "title": "UU 21/2008 Penjelasan Pasal 19",
+      "reference": "UU 21/2008 Penjelasan Pasal 19"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2008 Penjelasan Pasal 19",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad musyarakah\" adalah Akad kerja sama di antara dua pihak atau lebih untuk suatu usaha tertentu yang masing-masing pihak memberikan porsi dana dengan ketentuan bahwa keuntungan akan dibagi sesuai dengan kesepakatan, sedangkan kerugian ditanggung sesuai dengan porsi dana masing-masing."
+        }
+      ]
+    }
   },
   {
     "id": "pa-g6-016",

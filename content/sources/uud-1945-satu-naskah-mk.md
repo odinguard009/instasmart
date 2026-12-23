@@ -357,3 +357,27 @@
 ## UUD 1945 Pasal 37 (bagian 2)
 
 > (4) Putusan untuk mengubah pasal-pasal Undang-Undang Dasar dilakukan dengan persetujuan sekurang-kurangnya lima puluh persen ditambah satu anggota dari seluruh anggota Majelis Permusyawaratan Rakyat. (5) Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.
+
+## Perubahan Keempat butir (a): tanggal UUD 1945 dan Dekrit
+
+> yang ditetapkan pada tanggal 18 Agustus 1945 dan diberlakukan kembali dengan Dekrit Presiden pada tanggal 5 Juli 1959
+
+## Penutup Perubahan Pertama
+
+> Perubahan tersebut diputuskan dalam Rapat Paripurna Majelis Permusyawaratan Rakyat Republik Indonesia ke-12 tanggal 19 Oktober 1999
+
+## Penutup Perubahan Kedua
+
+> Ditetapkan di Jakarta pada tanggal 18 Agustus 2000
+
+## Penutup Perubahan Ketiga
+
+> Ditetapkan di Jakarta pada tanggal 9 November 2001
+
+## Penutup Perubahan Keempat
+
+> Ditetapkan di Jakarta Pada tanggal 10 Agustus 2002
+
+## Kata Pengantar penerbit (MK): rentang perubahan
+
+> UUD 1945 juga telah mengalami perubahan sepanjang tahun 1999 hingga 2002

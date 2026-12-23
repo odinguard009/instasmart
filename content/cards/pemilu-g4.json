@@ -428,23 +428,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Kampanye pemilu bertujuan untuk…",
+    "question": "Dalam definisi UU 7/2017, kampanye pemilu dilakukan untuk…",
     "options": [
       "membagi uang",
       "menutup informasi menurut ketentuan lain",
       "memaksa pemilih",
-      "meyakinkan pemilih melalui visi dan misi peserta",
+      "menawarkan visi, misi, program, dan/atau citra diri peserta pemilu untuk meyakinkan pemilih",
       "menyebar fitnah"
     ],
     "answerIndex": 3,
-    "explanation": "Tujuan kampanye.",
+    "explanation": "Kampanye pemilu adalah kegiatan peserta pemilu untuk meyakinkan pemilih dengan menawarkan visi, misi, program, dan/atau citra diri (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 1 (definisi Kampanye Pemilu)",
+      "reference": "UU 7/2017 Pasal 1 (definisi Kampanye Pemilu)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi Kampanye Pemilu)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Kampanye Pemilu adalah kegiatan peserta pemilu atau pihak S\".fq dihrnjuk oleh pesirta pemilu untuk meyakinkanPgmili]r.dengan menawarkan visi, misi, program dan/ataucitra diri Peserta Pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-016",
@@ -452,23 +462,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Masa tenang dalam pemilu adalah masa…",
+    "question": "Masa tenang dalam pemilu adalah…",
     "options": [
-      "tidak diperbolehkan kampanye",
+      "masa yang tidak dapat digunakan untuk melakukan aktivitas kampanye pemilu",
       "iklan televisi besar-besaran",
       "debat terbuka",
       "pesta rakyat",
       "kampanye besar-besaran"
     ],
     "answerIndex": 0,
-    "explanation": "Masa tenang.",
+    "explanation": "Masa tenang adalah masa yang tidak dapat digunakan untuk melakukan aktivitas kampanye pemilu (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 1 (definisi Masa Tenang)",
+      "reference": "UU 7/2017 Pasal 1 (definisi Masa Tenang)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi Masa Tenang)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Masa Tenang adalah masa yang tidak dapat digunakanuntuk melakukan aktivitas ltampanye pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-017",

@@ -248,23 +248,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Kampanye pemilu dilakukan oleh peserta pemilu dengan tujuan…",
+    "question": "Menurut UU 7/2017, peserta pemilu meyakinkan pemilih dalam kampanye dengan…",
     "options": [
       "menutup TPS",
       "menyogok penyelenggara",
-      "meyakinkan pemilih melalui penyampaian visi dan misi",
+      "menawarkan visi, misi, program, dan/atau citra diri peserta pemilu",
       "menekan pemilih",
       "menghapus daftar pemilih dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Pengertian kampanye (perlu dicek).",
+    "explanation": "Kampanye pemilu adalah kegiatan peserta pemilu untuk meyakinkan pemilih dengan menawarkan visi, misi, program, dan/atau citra diri (UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "title": "UU 7/2017 Pasal 1 (definisi Kampanye Pemilu)",
+      "reference": "UU 7/2017 Pasal 1 (definisi Kampanye Pemilu)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 (definisi Kampanye Pemilu)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Kampanye Pemilu adalah kegiatan peserta pemilu atau pihak S\".fq dihrnjuk oleh pesirta pemilu untuk meyakinkanPgmili]r.dengan menawarkan visi, misi, program dan/ataucitra diri Peserta Pemilu."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-010",

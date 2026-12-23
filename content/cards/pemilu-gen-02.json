@@ -469,21 +469,31 @@
     "account": "kotak.suara",
     "question": "Lembaga pemantau pemilu dapat berasal dari…",
     "options": [
-      "masyarakat dan lembaga terdaftar",
+      "organisasi kemasyarakatan berbadan hukum yang terdaftar dan lembaga pemantau, termasuk dari luar negeri",
       "hanya asing tanpa izin",
       "hanya kepolisian",
       "hanya partai",
       "hanya pejabat"
     ],
     "answerIndex": 0,
-    "explanation": "Pemantau pemilu UU 7/2017.",
+    "explanation": "Pemantau pemilu meliputi organisasi kemasyarakatan berbadan hukum yang terdaftar pada pemerintah/pemda dan lembaga pemantau dari luar negeri (Pasal 435 ayat (2) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 435 ayat (2)",
+      "reference": "UU 7/2017 Pasal 435 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 435 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Pemantau Pemilu sebagaimana dimaksud pada ayat (U meliputi: a. organisasi kemasyarakatan berbadan hukum yayasan atau berbadan hukum perkumpulan yang terdaftar pada: Pemerintah atau pemerintatr daerah; b. lembaga pemantau pemilihan dari luar negeri"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-071",
@@ -656,23 +666,33 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Calon presiden yang memperoleh suara terbanyak tetapi belum memenuhi syarat sebaran, maka…",
+    "question": "Jika tidak ada pasangan calon Presiden dan Wakil Presiden yang memenuhi syarat keterpilihan, maka…",
     "options": [
       "langsung terpilih",
       "digantikan wakil",
-      "tidak otomatis terpilih, dilakukan putaran kedua",
+      "dua pasangan calon dengan suara terbanyak pertama dan kedua dipilih kembali oleh rakyat",
       "pemilihan diulang di MA",
       "ditunjuk DPR"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 416 UU 7/2017.",
+    "explanation": "Bila tidak ada pasangan calon terpilih, dua pasangan calon dengan suara terbanyak pertama dan kedua dipilih kembali oleh rakyat (Pasal 416 ayat (3) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 416 ayat (3)",
+      "reference": "UU 7/2017 Pasal 416 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 416 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Dalam hal tidak ada Pasangan Calon terpilih sebagaimana dimaksud pada ayat (1), 2 (dua) Pasangan Calon yang memperoleh suara terbanyak pertama dan kedua dipilih kembali oleh ralryat secara langsung dalam Pemilu Presiden dan Wakil Presiden."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-078",

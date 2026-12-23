@@ -504,14 +504,24 @@
       "kantor polisi"
     ],
     "answerIndex": 0,
-    "explanation": "Anak yang dijatuhi pidana penjara ditempatkan di LPKA. Dasar: UU 11/2012 Pasal 85 ayat (1).",
+    "explanation": "LPKA adalah tempat Anak menjalani masa pidananya; Pasal 85 ayat (1): Anak yang dijatuhi pidana penjara ditempatkan di LPKA. Dasar: UU 11/2012.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2012 tentang SPPA, UU 35/2014 tentang Perlindungan Anak)",
-      "reference": "UU 11/2012 Pasal 85 ayat (1)"
+      "reference": "UU 11/2012 Pasal 1 angka 20"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 11/2012 Pasal 1 angka 20",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-teks-pasal.md",
+          "quote": "Lembaga Pembinaan Khusus Anak yang selanjutnya disingkat LPKA adalah lembaga atau tempat Anak menjalani masa pidananya."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-anak-g2-016",

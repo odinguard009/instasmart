@@ -1093,23 +1093,33 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Kesehatan dalam UUD 1945 dijamin dalam Pasal…",
+    "question": "Kesehatan dalam UUD 1945 dijamin dalam …",
     "options": [
-      "28B dan lainnya",
-      "28H ayat (1)",
-      "28C",
-      "28A",
-      "28D"
+      "Pasal 28B dan lainnya",
+      "Pasal 28H ayat (1)",
+      "Pasal 28C",
+      "Pasal 28A",
+      "Pasal 28D"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 28H ayat (1). Dasar: UUD 1945 Pasal 28H ayat (1).",
+    "explanation": "UUD 1945 Pasal 28H ayat (1): Pasal 28H (1) Setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang baik dan sehat serta berhak memperoleh pelayanan kesehatan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 28H ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 28H ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 28H (1) Setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang baik dan sehat serta berhak memperoleh pelayanan kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g2-038",

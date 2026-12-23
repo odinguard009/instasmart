@@ -5,13 +5,13 @@
     "topicId": "htn",
     "subTopicId": "lembaga-negara",
     "account": "konstitusi.kece",
-    "question": "Presiden memegang kekuasaan pemerintahan menurut UUD NRI 1945 Pasal…",
+    "question": "Presiden memegang kekuasaan pemerintahan menurut UUD NRI 1945 …",
     "options": [
-      "22E dalam ketentuan yang berlaku",
-      "17",
-      "20",
-      "4 ayat (1)",
-      "24C"
+      "Pasal 22E dalam ketentuan yang berlaku",
+      "Pasal 17",
+      "Pasal 20",
+      "Pasal 4 ayat (1)",
+      "Pasal 24C"
     ],
     "answerIndex": 3,
     "explanation": "Pasal 4 ayat (1).",
@@ -168,23 +168,33 @@
     "topicId": "htn",
     "subTopicId": "kekuasaan-kehakiman",
     "account": "konstitusi.kece",
-    "question": "Mahkamah Konstitusi memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan UUD, menurut Pasal…",
+    "question": "Mahkamah Konstitusi memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan UUD, menurut …",
     "options": [
-      "23E",
-      "24A ayat (1)",
-      "22E",
-      "24B ayat (1)",
-      "24C ayat (1)"
+      "Pasal 23E",
+      "Pasal 24A ayat (1)",
+      "Pasal 22E",
+      "Pasal 24B ayat (1)",
+      "Pasal 24C ayat (1)"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 24C ayat (1).",
+    "explanation": "UUD 1945 Pasal 24C ayat (1): Pasal 24C (1) Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang- undang terhadap Undang-Undang Dasar, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum.",
     "source": {
-      "title": "Latihan buatan sendiri (HTN: UUD NRI 1945 hasil amandemen; lembaga negara; kekuasaan kehakiman; perundang-undangan)",
-      "reference": "UUD NRI 1945 (teks Wikisumber)"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 Pasal 24C ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 24C ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 24C (1) Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang- undang terhadap Undang-Undang Dasar, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum."
+        }
+      ]
+    }
   },
   {
     "id": "htn-g6-007",
@@ -459,14 +469,24 @@
       "persetujuan BPK semata"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 20 UUD NRI 1945.",
+    "explanation": "UUD 1945 Pasal 20 ayat (2): Pasal 20 (1) Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang. (2) Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama.",
     "source": {
-      "title": "Latihan buatan sendiri (HTN: UUD NRI 1945 hasil amandemen; lembaga negara; kekuasaan kehakiman; perundang-undangan)",
-      "reference": "UUD NRI 1945 (teks dicek di id.wikisource.org)"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 Pasal 20 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 20 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 20 (1) Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang. (2) Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama."
+        }
+      ]
+    }
   },
   {
     "id": "htn-g6-016",
@@ -721,22 +741,32 @@
     "topicId": "htn",
     "subTopicId": "kekuasaan-kehakiman",
     "account": "konstitusi.kece",
-    "question": "Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang, sesuai Pasal…",
+    "question": "Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang, sesuai …",
     "options": [
-      "24B ayat (1)",
-      "22E",
-      "23E",
-      "24A ayat (1)",
-      "24C ayat (1)"
+      "Pasal 24B ayat (1)",
+      "Pasal 22E",
+      "Pasal 23E",
+      "Pasal 24A ayat (1)",
+      "Pasal 24C ayat (1)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 24A ayat (1) UUD NRI 1945.",
+    "explanation": "UUD 1945 Pasal 24A ayat (1): Pasal 24A (1) Mahkamah Agung berwenang mengadili pada tingkat kasasi, menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lainnya yang : Perubahan Pertama : Perubahan Kedua : Perubahan Ketiga : Perubahan Keempat diberikan oleh undang-undang.",
     "source": {
-      "title": "Latihan buatan sendiri (HTN: UUD NRI 1945 hasil amandemen; lembaga negara; kekuasaan kehakiman; perundang-undangan)",
-      "reference": "UUD NRI 1945 (teks dicek di id.wikisource.org)"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 Pasal 24A ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 24A ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 24A (1) Mahkamah Agung berwenang mengadili pada tingkat kasasi, menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lainnya yang : Perubahan Pertama : Perubahan Kedua : Perubahan Ketiga : Perubahan Keempat diberikan oleh undang-undang."
+        }
+      ]
+    }
   }
 ]

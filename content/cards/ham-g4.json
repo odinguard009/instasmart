@@ -75,23 +75,33 @@
     "topicId": "ham",
     "subTopicId": "konsep-ham",
     "account": "ham.harian",
-    "question": "Hak untuk menyampaikan pendapat di muka umum dijamin dalam UUD Pasal…",
+    "question": "Hak untuk menyampaikan pendapat di muka umum dijamin dalam UUD …",
     "options": [
-      "28C ayat (2)",
-      "28E ayat (3)",
-      "28D ayat (4)",
-      "28A ayat (1)",
-      "28B ayat (3)"
+      "Pasal 28C ayat (2)",
+      "Pasal 28E ayat (3)",
+      "Pasal 28D ayat (4)",
+      "Pasal 28A ayat (1)",
+      "Pasal 28B ayat (3)"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 28E ayat (3). Dasar: UUD 1945 Pasal 28E ayat (3).",
+    "explanation": "UUD 1945 Pasal 28E ayat (3): Pasal 28E (1) Setiap orang bebas memeluk agama dan beribadat menurut agamanya, memilih pendidikan dan pengajaran, memilih pekerjaan, memilih kewarga negaraan, memilih tempat tinggal di wilayah negara dan meninggalkannya, serta berhak kembali. (2) Setiap orang berhak atas kebebasan meyakini kepercayaan, menyatakan pikiran dan sikap, sesuai dengan hati nuraninya. (3) Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 28E ayat (3)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 28E ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 28E (1) Setiap orang bebas memeluk agama dan beribadat menurut agamanya, memilih pendidikan dan pengajaran, memilih pekerjaan, memilih kewarga negaraan, memilih tempat tinggal di wilayah negara dan meninggalkannya, serta berhak kembali. (2) Setiap orang berhak atas kebebasan meyakini kepercayaan, menyatakan pikiran dan sikap, sesuai dengan hati nuraninya. (3) Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g4-004",

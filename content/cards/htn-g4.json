@@ -40,23 +40,33 @@
     "topicId": "htn",
     "subTopicId": "lembaga-negara",
     "account": "konstitusi.kece",
-    "question": "Jumlah anggota DPD dari setiap provinsi harus sama dan jumlah seluruhnya tidak lebih dari sepertiga anggota DPR; ketentuan ini ada di Pasal…",
+    "question": "Jumlah anggota DPD dari setiap provinsi harus sama dan jumlah seluruhnya tidak lebih dari sepertiga anggota DPR; ketentuan ini ada di …",
     "options": [
-      "22C ayat (2)",
-      "22C ayat (1)",
-      "22D ayat (1)",
-      "22E ayat (1)",
-      "22A"
+      "Pasal 22C ayat (2)",
+      "Pasal 22C ayat (1)",
+      "Pasal 22D ayat (1)",
+      "Pasal 22E ayat (1)",
+      "Pasal 22A"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 22C ayat (2) UUD 1945. Jumlah DPD per provinsi (empat) diatur undang-undang, bukan UUD.",
+    "explanation": "UUD 1945 Pasal 22C ayat (2): Pasal 22C (1) Anggota Dewan Perwakilan Daerah dipilih dari setiap provinsi melalui pemilihan umum. (2) Anggota Dewan Perwakilan Daerah dari setiap provinsi jumlahnya sama dan jumlah seluruh anggota Dewan Perwakilan Daerah itu tidak lebih dari sepertiga jumlah anggota Dewan Perwakilan Rakyat.",
     "source": {
-      "title": "Latihan buatan sendiri (HTN: UUD NRI 1945 dan amandemen 1999-2002, lembaga negara, kekuasaan kehakiman)",
-      "reference": "UUD NRI 1945 (teks Wikisumber)"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 Pasal 22C ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 22C ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 22C (1) Anggota Dewan Perwakilan Daerah dipilih dari setiap provinsi melalui pemilihan umum. (2) Anggota Dewan Perwakilan Daerah dari setiap provinsi jumlahnya sama dan jumlah seluruh anggota Dewan Perwakilan Daerah itu tidak lebih dari sepertiga jumlah anggota Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "htn-g4-003",

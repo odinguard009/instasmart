@@ -1150,23 +1150,33 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Hak masyarakat atas lingkungan hidup yang baik dijamin dalam UUD Pasal…",
+    "question": "Hak masyarakat atas lingkungan hidup yang baik dijamin dalam UUD …",
     "options": [
-      "28B atau sejenisnya",
-      "28D",
-      "28H ayat (1)",
-      "28A",
-      "28C"
+      "Pasal 28B atau sejenisnya",
+      "Pasal 28D",
+      "Pasal 28H ayat (1)",
+      "Pasal 28A",
+      "Pasal 28C"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 28H ayat (1) UUD 1945. Dasar: UUD 1945 Pasal 28H ayat (1).",
+    "explanation": "UUD 1945 Pasal 28H ayat (1): Pasal 28H (1) Setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang baik dan sehat serta berhak memperoleh pelayanan kesehatan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 28H ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 28H ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 28H (1) Setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang baik dan sehat serta berhak memperoleh pelayanan kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-041",

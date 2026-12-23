@@ -1536,23 +1536,33 @@
     "topicId": "siber",
     "subTopicId": "pdp",
     "account": "data.pribadi",
-    "question": "Setiap orang berhak atas perlindungan diri pribadi sesuai Pasal…",
+    "question": "Setiap orang berhak atas perlindungan diri pribadi sesuai …",
     "options": [
-      "28A",
-      "28B",
-      "28G ayat (1) UUD 1945",
-      "28C",
-      "28D"
+      "Pasal 28A",
+      "Pasal 28B",
+      "Pasal 28G ayat (1)",
+      "Pasal 28C",
+      "Pasal 28D"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 28G ayat (1) UUD 1945. Dasar: UUD 1945 Pasal 28G ayat (1).",
+    "explanation": "UUD 1945 Pasal 28G ayat (1): Pasal 28G (1) Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda yang di bawah kekuasaannya, serta berhak atas rasa aman dan perlindungan dari ancaman ketakutan untuk berbuat atau tidak berbuat sesuatu yang merupakan hak asasi. : Perubahan Pertama : Perubahan Kedua : Perubahan Ketiga : Perubahan Keempat",
     "source": {
-      "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 28G ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 28G ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 28G (1) Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda yang di bawah kekuasaannya, serta berhak atas rasa aman dan perlindungan dari ancaman ketakutan untuk berbuat atau tidak berbuat sesuatu yang merupakan hak asasi. : Perubahan Pertama : Perubahan Kedua : Perubahan Ketiga : Perubahan Keempat"
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-054",

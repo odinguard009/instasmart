@@ -39,22 +39,32 @@
     "topicId": "adat",
     "subTopicId": "masyarakat-adat",
     "account": "adat.nusantara",
-    "question": "Identitas budaya dan hak masyarakat tradisional dijamin dalam Pasal…",
+    "question": "Identitas budaya dan hak masyarakat tradisional dijamin dalam …",
     "options": [
-      "28I ayat (3) UUD 1945",
-      "28A UUD 1945",
-      "29 UUD 1945",
-      "30 UUD 1945"
+      "Pasal 28I ayat (3)",
+      "Pasal 28A",
+      "Pasal 29",
+      "Pasal 30"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 28I ayat (3) menjamin identitas budaya dan hak masyarakat tradisional. Dasar: UUD 1945 Pasal 28I ayat (3).",
+    "explanation": "UUD 1945 Pasal 28I ayat (3): Pasal 28I (1) Hak untuk hidup, hak untuk tidak disiksa, hak kemerdekaan pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun. (2) Setiap orang berhak bebas dari perlakuan yang bersifat diskriminatif atas dasar apa pun dan berhak mendapatkan perlindungan terhadap perl",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UUD 1945 Pasal 18B dan 28I, UUPA, pengetahuan hukum adat)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 28I ayat (3)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 28I ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 28I (1) Hak untuk hidup, hak untuk tidak disiksa, hak kemerdekaan pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun. (2) Setiap orang berhak bebas dari perlakuan yang bersifat diskriminatif atas dasar apa pun dan berhak mendapatkan perlindungan terhadap perlakuan yang bersifat diskriminatif itu. (3) Identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman dan peradaban."
+        }
+      ]
+    }
   },
   {
     "id": "adat-gen-003",

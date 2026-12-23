@@ -652,23 +652,33 @@
     "topicId": "pemilu",
     "subTopicId": "konstitusi-pemilu",
     "account": "kotak.suara",
-    "question": "Surat suara untuk pemilihan presiden dicoblos atau dicontreng di…",
+    "question": "Pemberian suara untuk Pemilu Presiden dilakukan dengan mencoblos satu kali pada…",
     "options": [
-      "kolom DPR saja",
-      "kolom kosong",
-      "kolom partai saja",
-      "satu nomor pasangan calon",
-      "beberapa nomor sekaligus"
+      "kolom di luar surat suara",
+      "dua kotak pasangan calon",
+      "bagian belakang surat suara",
+      "nomor, nama, atau foto Pasangan Calon dalam satu kotak",
+      "daftar calon anggota DPR"
     ],
     "answerIndex": 3,
-    "explanation": "Surat suara pilpres.",
+    "explanation": "Pemilu Presiden: mencoblos satu kali pada nomor, nama, foto Pasangan Calon, atau tanda gambar partai pengusul dalam satu kotak (Pasal 353 ayat (1) huruf a UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 353 ayat (1) huruf a",
+      "reference": "UU 7/2017 Pasal 353 ayat (1) huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 353 ayat (1) huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "mencoblos sahr kali pada nomor, nama, foto pasangan Calon, atau tanda gambar partai politik pengusul dalam sahr kotak pada surat suara untuk Pemilu Presiden dan Wakil Presiden;"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-077",
@@ -1000,23 +1010,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Pengajuan keberatan atas keputusan Bawaslu dapat dilakukan ke…",
+    "question": "Putusan Bawaslu atas sengketa proses terkait penetapan daftar calon tetap yang tidak diterima para pihak dapat diajukan upaya hukum ke…",
     "options": [
       "DKPP",
       "MK",
       "Komisi Yudisial",
-      "PTUN atau pengadilan negeri sesuai objek",
+      "pengadilan tata usaha negara",
       "MA kasasi langsung"
     ],
     "answerIndex": 3,
-    "explanation": "Keberatan atas putusan Bawaslu dapat diajukan ke pengadilan.",
+    "explanation": "Putusan Bawaslu atas sengketa proses terkait verifikasi parpol, DCT, dan pasangan calon yang tidak diterima para pihak dapat diajukan upaya hukum ke PTUN (Pasal 469 ayat (2) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu, UU 10/2016, UUD 1945)",
-      "reference": "UU 7/2017 tentang Pemilu; UUD 1945 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 469 ayat (2)",
+      "reference": "UU 7/2017 Pasal 469 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 469 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "para pihak dapat mengajukan upaya hukum kepada pengadilan tata usaha negara."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-gen-088",

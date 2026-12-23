@@ -1793,23 +1793,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Kertas suara yang rusak dalam pemilu dianggap…",
+    "question": "KPPS wajib memberikan surat suara pengganti untuk surat suara yang ternyata rusak sebanyak…",
     "options": [
-      "suara milik panitia",
-      "suara sah",
-      "suara tidak sah",
-      "suara batal demi hukum otomatis",
-      "suara ganda"
+      "2 kali",
+      "3 kali",
+      "1 kali",
+      "5 kali",
+      "tanpa batas"
     ],
     "answerIndex": 2,
-    "explanation": "Suara tidak sah.",
+    "explanation": "Pemilih yang menerima surat suara rusak dapat meminta surat suara pengganti kepada KPPS; penggantian hanya 1 kali (Pasal 355 ayat (2) UU 7/2017).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 355 ayat (2)",
+      "reference": "UU 7/2017 Pasal 355 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 355 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-lengkap.md",
+          "quote": "Apabila Pemilih menerima surat suara yang ternyata rusak, Pemilih dapat meminta surat suara pengganti kepada KppS dan KPPS wajib memberikan surat suara pengganti hanya 1 (satu) kali dan mencatat surat suara yang rusak dalam berita acara."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-062",

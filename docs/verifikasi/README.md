@@ -1,11 +1,11 @@
 # Daftar kartu yang masih bertanda perlu diverifikasi
 
-`kartu-bertanda.csv`: 5633 kartu (diperbarui otomatis oleh skrip). Status ditentukan OTOMATIS dari teks kartu (nomor UU yang disebut), bukan hasil membaca kartu satu per satu.
+`kartu-bertanda.csv`: 5626 kartu (diperbarui otomatis oleh skrip). Status ditentukan OTOMATIS dari teks kartu (nomor UU yang disebut), bukan hasil membaca kartu satu per satu.
 
 | status | jumlah | arti |
 |---|---|---|
-| sumber_ada_belum_terbukti | 3298 | kartu menyebut peraturan yang teksnya pernah dipakai, tetapi kuncinya belum terbukti |
-| sumber_belum_ada | 606 | menyebut peraturan yang teksnya belum diambil |
+| sumber_ada_belum_terbukti | 3296 | kartu menyebut peraturan yang teksnya pernah dipakai, tetapi kuncinya belum terbukti |
+| sumber_belum_ada | 603 | menyebut peraturan yang teksnya belum diambil |
 | belum_dipilah | 1297 | tidak menyebut dasar hukum |
 | tidak_ada_kunci_hukum | 423 | soal TKP: tidak ada pasal yang bisa membuktikan kunci |
 

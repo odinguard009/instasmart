@@ -129,18 +129,28 @@
     "options": [
       "Pajak pusat",
       "Retribusi",
-      "Pajak daerah",
+      "Pajak kabupaten/kota",
       "Bea cukai"
     ],
     "answerIndex": 2,
-    "explanation": "BPHTB dan PBB perdesaan-perkotaan adalah pajak daerah (kini diatur UU 1/2022 tentang Hubungan Keuangan Pusat dan Daerah). PPh dan PPN adalah pajak pusat.",
+    "explanation": "BPHTB termasuk pajak yang dipungut pemerintah kabupaten/kota (Pasal 4 ayat (2)).",
     "source": {
-      "title": "UU No. 1 Tahun 2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah",
-      "reference": "UU 1/2022"
+      "title": "UU 1/2022 Pasal 4 ayat (2)",
+      "reference": "UU 1/2022 Pasal 4 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2022 Pasal 4 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-lengkap.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota\nterdiri atas:\na. PBB-P2;\nb. BPHTB;"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-alur-sengketa",
@@ -1871,18 +1881,27 @@
       "Tanpa batas waktu, selama WP masih ada",
       "10 tahun setelah berakhirnya Tahun Pajak terakhir WP",
       "1 tahun setelah SPT disampaikan",
-      "5 tahun sejak terutang atau akhir Masa/Tahun Pajak"
+      "5 tahun setelah saat terutangnya pajak atau berakhirnya Masa/Tahun Pajak"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 13 ayat (1) UU KUP, setelah dilakukan pemeriksaan dalam hal-hal tertentu (misalnya pajak tidak atau kurang dibayar).",
+    "explanation": "SKPKB dapat diterbitkan dalam 5 tahun setelah saat terutang pajak atau berakhirnya Masa/Tahun Pajak (Pasal 13 ayat (1)).",
     "source": {
-      "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 13 ayat (1)",
-      "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
+      "title": "UU 28/2007 Pasal 13 ayat (1)",
+      "reference": "UU 28/2007 Pasal 13 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 13 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(1) Dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak atau berakhirnya Masa Pajak, bagian Tahun Pajak, atau Tahun Pajak, Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak Kurang Bayar"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-keberatan-ke",
@@ -2003,15 +2022,24 @@
       "30 hari sejak keputusan keberatan diterbitkan"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 27 ayat (1) dan (3). Putusan Pengadilan Pajak adalah putusan pengadilan khusus di lingkungan peradilan TUN (ayat (2)).",
+    "explanation": "Banding diajukan paling lama 3 bulan sejak Surat Keputusan Keberatan diterima (Pasal 27 ayat (3)).",
     "source": {
-      "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 27",
-      "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
+      "title": "UU 28/2007 Pasal 27 ayat (3)",
+      "reference": "UU 28/2007 Pasal 27 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 27 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(3) Permohonan sebagaimana dimaksud pada ayat (1) diajukan secara tertulis dalam bahasa Indonesia dengan alasan yang jelas paling lama 3 (tiga) bulan sejak Surat Keputusan Keberatan diterima dan dilampiri dengan salinan Surat Keputusan Keberatan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-rahasia",
@@ -2027,15 +2055,24 @@
       "Pejabat jadi saksi atau saksi ahli di sidang"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 34 ayat (2a). Untuk perkara pidana/perdata, atas permintaan hakim, Menteri Keuangan dapat memberi izin tertulis (ayat (4)).",
+    "explanation": "Larangan rahasia jabatan dikecualikan bagi pejabat/tenaga ahli yang menjadi saksi atau saksi ahli di sidang pengadilan (Pasal 34 ayat (2a)).",
     "source": {
-      "title": "UU No. 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (terkonsolidasi)",
-      "reference": "Pasal 34",
-      "url": "https://www.datahukum.com/peraturan/UU_6_Tahun_1983.html"
+      "title": "UU 28/2007 Pasal 34 ayat (2a)",
+      "reference": "UU 28/2007 Pasal 34 ayat (2a)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 34 ayat (2a)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(2a) Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) adalah:\na. pejabat dan tenaga ahli yang bertindak sebagai saksi atau saksi ahli dalam sidang pengadilan;"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-kup-humor-spt",

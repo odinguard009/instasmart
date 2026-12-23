@@ -88,23 +88,33 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Sistem pemungutan pajak yang membebankan kepada wajib pajak untuk menghitung sendiri pajaknya disebut…",
+    "question": "Menurut Pasal 12 UU KUP, Wajib Pajak pada dasarnya…",
     "options": [
       "withholding saja",
-      "self assessment",
+      "membayar pajak terutang tanpa menggantungkan pada adanya surat ketetapan pajak",
       "pemungutan oleh RT",
       "pembayaran tunai saja",
       "official assessment"
     ],
     "answerIndex": 1,
-    "explanation": "Self assessment. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 12 ayat (1).",
+    "explanation": "Pasal 12 ayat (1): pajak terutang dibayar tanpa menggantungkan pada surat ketetapan pajak (self assessment).",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN dan UU HPP; tarif dan pasal perlu dicek ulang)",
-      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 12 ayat (1)"
+      "title": "UU 28/2007 Pasal 12 ayat (1)",
+      "reference": "UU 28/2007 Pasal 12 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 12 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(1) Setiap Wajib Pajak wajib membayar pajak yang terutang sesuai dengan ketentuan peraturan perundang-undangan perpajakan, dengan tidak menggantungkan pada adanya surat ketetapan pajak."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g4-005",
@@ -241,23 +251,33 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Pajak bumi dan bangunan (PBB) merupakan pajak…",
+    "question": "Pajak Bumi dan Bangunan Perdesaan dan Perkotaan (PBB-P2) merupakan…",
     "options": [
       "desa tanpa dasar",
       "RT",
       "pusat semata",
       "internasional",
-      "daerah"
+      "pajak yang dipungut pemerintah kabupaten/kota"
     ],
     "answerIndex": 4,
-    "explanation": "PBB pajak daerah (perlu dicek UU HKPD).",
+    "explanation": "PBB-P2 dipungut oleh pemerintah kabupaten/kota (Pasal 4 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN dan UU HPP; tarif dan pasal perlu dicek ulang)",
-      "reference": "UU 6/1983 jo. UU 7/2021 (HPP) dan UU terkait (belum dicek ke naskah resmi)"
+      "title": "UU 1/2022 Pasal 4 ayat (2)",
+      "reference": "UU 1/2022 Pasal 4 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2022 Pasal 4 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-lengkap.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota\nterdiri atas:\na. PBB-P2;"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g4-010",
@@ -790,18 +810,28 @@
       "pajak RT",
       "bea masuk",
       "pajak pusat atau sejenisnya",
-      "pajak daerah provinsi",
+      "pajak yang dipungut pemerintah provinsi",
       "pajak desa"
     ],
     "answerIndex": 3,
-    "explanation": "PKB pajak provinsi (perlu dicek).",
+    "explanation": "PKB dipungut oleh pemerintah provinsi (Pasal 4 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN dan UU HPP; tarif dan pasal perlu dicek ulang)",
-      "reference": "UU 6/1983 jo. UU 7/2021 (HPP) dan UU terkait (belum dicek ke naskah resmi)"
+      "title": "UU 1/2022 Pasal 4 ayat (1)",
+      "reference": "UU 1/2022 Pasal 4 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2022 Pasal 4 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-lengkap.md",
+          "quote": "(1) Pajak yang dipungut oleh pemerintah provinsi terdiri\natas:\na. PKB;"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g4-029",
@@ -1757,18 +1787,28 @@
       "penggunaan air hujan",
       "pemakaian air sumur tetangga sesuai ketentuan",
       "penjualan minuman",
-      "pengambilan dan pemanfaatan air tanah",
+      "pengambilan dan/atau pemanfaatan air tanah",
       "penjualan air kemasan"
     ],
     "answerIndex": 3,
-    "explanation": "Pajak air tanah (perlu dicek).",
+    "explanation": "PAT adalah pajak atas pengambilan dan/atau pemanfaatan air tanah (Pasal 1 angka 55).",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN dan UU HPP; tarif dan pasal perlu dicek ulang)",
-      "reference": "UU 6/1983 jo. UU 7/2021 (HPP) dan UU terkait (belum dicek ke naskah resmi)"
+      "title": "UU 1/2022 Pasal 1 angka 55",
+      "reference": "UU 1/2022 Pasal 1 angka 55"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2022 Pasal 1 angka 55",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-lengkap.md",
+          "quote": "55. Pajak Air Tanah yang selanjutnya disingkat PAT adalah\nPajak atas pengambilan dan/atau pemanfaatan air\ntanah."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g4-063",
@@ -1817,17 +1857,27 @@
       "internasional atau sejenisnya",
       "pusat",
       "RT",
-      "daerah kabupaten/kota"
+      "pajak yang dipungut pemerintah kabupaten/kota"
     ],
     "answerIndex": 4,
-    "explanation": "Pajak MBLB (perlu dicek).",
+    "explanation": "Pajak MBLB dipungut oleh pemerintah kabupaten/kota (Pasal 4 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN dan UU HPP; tarif dan pasal perlu dicek ulang)",
-      "reference": "UU 6/1983 jo. UU 7/2021 (HPP) dan UU terkait (belum dicek ke naskah resmi)"
+      "title": "UU 1/2022 Pasal 4 ayat (2)",
+      "reference": "UU 1/2022 Pasal 4 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2022 Pasal 4 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-lengkap.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota\nterdiri atas:\na. PBB-P2;\nb. BPHTB;\nc. PBJT;\nd. Pajak. . .\nSK No 104030A\n\nPRESIDEN\nREPUELIK INDONESIA\n-13-\nd. Pajak Reklame;\nC. PAT;\nf. Pajak MBLB;"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g4-065",

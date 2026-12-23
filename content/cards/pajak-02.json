@@ -5,22 +5,32 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Sistem pemungutan pajak yang dianut Indonesia adalah…",
+    "question": "Sistem pemungutan pajak di Indonesia menuntut Wajib Pajak untuk…",
     "options": [
-      "self assessment",
+      "membayar pajak terutang tanpa menggantungkan pada adanya surat ketetapan pajak",
       "official assessment",
       "withholding saja",
       "tanpa pemungutan"
     ],
     "answerIndex": 0,
-    "explanation": "Self assessment: wajib pajak menghitung, memperhitungkan, membayar, dan melaporkan sendiri pajaknya.",
+    "explanation": "Pasal 12 ayat (1): pajak terutang dibayar tanpa menggantungkan pada surat ketetapan pajak (self assessment).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
-      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+      "title": "UU 28/2007 Pasal 12 ayat (1)",
+      "reference": "UU 28/2007 Pasal 12 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 12 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(1) Setiap Wajib Pajak wajib membayar pajak yang terutang sesuai dengan ketentuan peraturan perundang-undangan perpajakan, dengan tidak menggantungkan pada adanya surat ketetapan pajak."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen-002",
@@ -689,20 +699,30 @@
     "account": "npwp.santai",
     "question": "Bea Masuk dikenakan atas…",
     "options": [
-      "barang yang diimpor ke dalam daerah pabean",
+      "barang yang diimpor",
       "barang yang diekspor saja",
       "penghasilan karyawan",
       "tanah dan bangunan"
     ],
     "answerIndex": 0,
-    "explanation": "Bea masuk dipungut atas barang impor.",
+    "explanation": "Bea masuk dikenakan terhadap barang yang diimpor.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
-      "reference": "UU KUP, UU PPh, UU PPN, UU 14/2002 (belum dicek ke naskah)"
+      "title": "UU 17/2006 Pasal 1",
+      "reference": "UU 17/2006 Pasal 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2006 Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2006-kepabeanan-lengkap.md",
+          "quote": "Bea masuk adalah pungutan negara berdasarkan Undang-Undang ini yang dikenakan terhadap barang yang diimpor."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen-025",
@@ -850,20 +870,30 @@
     "account": "npwp.santai",
     "question": "Pemeriksaan pajak dilakukan oleh…",
     "options": [
-      "pejabat yang berwenang dari DJP",
+      "Direktur Jenderal Pajak",
       "notaris",
       "pengacara wajib pajak",
       "penyidik KPK saja"
     ],
     "answerIndex": 0,
-    "explanation": "UU 6/1983 Pasal 29 ayat (1): (1) Direktur Jenderal Pajak berwenang melakukan pemeriksaan untuk menguji kepatuhan pemenuhan kewajiban perpajakan Wajib Pajak dan untuk tujuan lain dalam rangka melaksanakan ketentuan peraturan perundang-undangan perpajakan.",
+    "explanation": "Direktur Jenderal Pajak berwenang melakukan pemeriksaan untuk menguji kepatuhan (Pasal 29 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
-      "reference": "UU 6/1983 Pasal 29 ayat (1)"
+      "title": "UU 28/2007 Pasal 29 ayat (1)",
+      "reference": "UU 28/2007 Pasal 29 ayat (1)"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 29 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(1) Direktur Jenderal Pajak berwenang melakukan pemeriksaan untuk menguji kepatuhan pemenuhan kewajiban perpajakan Wajib Pajak dan untuk tujuan lain dalam rangka melaksanakan ketentuan peraturan perundang-undangan perpajakan."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen-032",
@@ -873,20 +903,30 @@
     "account": "npwp.santai",
     "question": "Wajib pajak berhak mengajukan…",
     "options": [
-      "keberatan dan banding sesuai ketentuan",
+      "keberatan dan banding",
       "gugatan di MK terhadap SKP",
       "izin ke Presiden",
       "laporan ke KPK saja"
     ],
     "answerIndex": 0,
-    "explanation": "Hak keberatan dan banding diatur dalam UU KUP dan UU Pengadilan Pajak. Dasar: UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (1) dan Pasal 27 ayat (1).",
+    "explanation": "Wajib Pajak dapat mengajukan keberatan, lalu banding atas Surat Keputusan Keberatan (Pasal 25-27).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak)",
-      "reference": "UU Perpajakan (SDSN 2023) UU 6/1983 (KUP) Pasal 25 ayat (1)"
+      "title": "UU 28/2007 Pasal 27 ayat (3)",
+      "reference": "UU 28/2007 Pasal 27 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 27 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(3) Permohonan sebagaimana dimaksud pada ayat (1) diajukan secara tertulis dalam bahasa Indonesia dengan alasan yang jelas paling lama 3 (tiga) bulan sejak Surat Keputusan Keberatan diterima dan dilampiri dengan salinan Surat Keputusan Keberatan tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen-033",

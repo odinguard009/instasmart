@@ -2145,20 +2145,30 @@
     "question": "Pajak air tanah termasuk…",
     "options": [
       "bea cukai",
-      "pajak daerah provinsi atau kab/kota sesuai UU",
+      "pajak yang dipungut pemerintah kabupaten/kota",
       "PPN",
       "pajak pusat",
       "PPh"
     ],
     "answerIndex": 1,
-    "explanation": "Pajak air tanah daerah.",
+    "explanation": "Pajak Air Tanah (PAT) dipungut oleh pemerintah kabupaten/kota (Pasal 4 ayat (2)); kunci lama menyebut provinsi atau kab/kota, sehingga diperbaiki.",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"
+      "title": "UU 1/2022 Pasal 4 ayat (2)",
+      "reference": "UU 1/2022 Pasal 4 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2022 Pasal 4 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-lengkap.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota\nterdiri atas:\na. PBB-P2;\nb. BPHTB;\nc. PBJT;\nd. Pajak. . .\nSK No 104030A\n\nPRESIDEN\nREPUELIK INDONESIA\n-13-\nd. Pajak Reklame;\nC. PAT;"
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-076",
@@ -2443,19 +2453,29 @@
     "options": [
       "untuk tetangga",
       "untuk pedagang",
-      "untuk kepentingan yang diatur undang-undang",
+      "untuk menjadi saksi di sidang atau keterangan kepada pejabat pemeriksa keuangan negara",
       "untuk umum tanpa dasar",
       "untuk media"
     ],
     "answerIndex": 2,
-    "explanation": "Kerahasiaan data pajak. Dasar: UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 34 ayat (1).",
+    "explanation": "Pejabat pajak wajib merahasiakan data, kecuali antara lain sebagai saksi di sidang atau memberi keterangan kepada pejabat pemeriksa keuangan negara (Pasal 34 ayat (2a)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
-      "reference": "UU KUP (UU 6/1983 s.t.d.t.d. UU 6/2023) Pasal 34 ayat (1)"
+      "title": "UU 28/2007 Pasal 34 ayat (2a)",
+      "reference": "UU 28/2007 Pasal 34 ayat (2a)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 34 ayat (2a)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(2a) Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) adalah:\na. pejabat dan tenaga ahli yang bertindak sebagai saksi atau saksi ahli dalam sidang pengadilan; atau\nb. pejabat dan/atau tenaga ahli yang ditetapkan Menteri Keuangan untuk memberikan keterangan kepada pejabat lembaga negara atau instansi Pemerintah yang berwenang melakukan pemeriksaan dalam bidang keuangan negara."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-gen2-087",

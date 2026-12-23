@@ -204,23 +204,33 @@
     "topicId": "pajak",
     "subTopicId": "dasar-pajak",
     "account": "npwp.santai",
-    "question": "Kewajiban wajib pajak untuk mendaftarkan diri disebut…",
+    "question": "Kewajiban Wajib Pajak yang telah memenuhi persyaratan subjektif dan objektif antara lain…",
     "options": [
       "pembebasan pajak",
       "restitusi tanpa permohonan",
       "penghapusan pajak",
       "pengampunan pajak tanpa dasar",
-      "pendaftaran NPWP"
+      "mendaftarkan diri dan memperoleh Nomor Pokok Wajib Pajak"
     ],
     "answerIndex": 4,
-    "explanation": "Pendaftaran NPWP (perlu dicek).",
+    "explanation": "Wajib Pajak yang memenuhi syarat wajib mendaftarkan diri dan diberikan NPWP (Pasal 2 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "title": "UU 28/2007 Pasal 2 ayat (1)",
+      "reference": "UU 28/2007 Pasal 2 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2007 Pasal 2 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2007-kup-lengkap.md",
+          "quote": "(1) Setiap Wajib Pajak yang telah memenuhi persyaratan subjektif dan objektif sesuai dengan ketentuan peraturan perundang-undangan perpajakan wajib mendaftarkan diri pada kantor Direktorat Jenderal Pajak yang wilayah kerjanya meliputi tempat tinggal atau tempat kedudukan Wajib Pajak dan kepadanya diberikan Nomor Pokok Wajib Pajak."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-008",
@@ -396,21 +406,31 @@
     "account": "npwp.santai",
     "question": "Bea masuk adalah pungutan negara yang dikenakan atas…",
     "options": [
-      "barang yang masuk ke daerah pabean",
+      "barang yang diimpor",
       "hadiah pernikahan",
       "hasil panen warga",
       "barang yang keluar dari kebun dalam ketentuan yang berlaku",
       "warisan keluarga"
     ],
     "answerIndex": 0,
-    "explanation": "Bea masuk (perlu dicek).",
+    "explanation": "Bea masuk adalah pungutan negara yang dikenakan terhadap barang yang diimpor.",
     "source": {
-      "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "title": "UU 17/2006 Pasal 1",
+      "reference": "UU 17/2006 Pasal 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2006 Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2006-kepabeanan-lengkap.md",
+          "quote": "Bea masuk adalah pungutan negara berdasarkan Undang-Undang ini yang dikenakan terhadap barang yang diimpor."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-015",
@@ -549,21 +569,31 @@
     "account": "npwp.santai",
     "question": "Pengadilan Pajak berkedudukan di…",
     "options": [
-      "Jakarta",
+      "ibukota negara",
       "Makassar",
       "Medan",
       "Bandung",
       "Surabaya"
     ],
     "answerIndex": 0,
-    "explanation": "Pengadilan Pajak di Jakarta (perlu dicek).",
+    "explanation": "Pengadilan Pajak berkedudukan di ibukota negara.",
     "source": {
-      "title": "Latihan buatan sendiri (perpajakan: UU KUP, UU PPh, UU PPN, UU Pengadilan Pajak, UU HPP)",
-      "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 36/2008 (PPh); UU 42/2009 (PPN); UU 14/2002 (Pengadilan Pajak); UU 7/2021 (HPP) (perlu dicek)"
+      "title": "UU 14/2002 Pasal 3",
+      "reference": "UU 14/2002 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 14/2002 (pembentukan Pengadilan Pajak)",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-2002-pengadilan-pajak-lengkap.md",
+          "quote": "Dengan Undang-undang ini dibentuk Pengadilan Pajak yang berkedudukan di Ibukota Negara."
+        }
+      ]
+    }
   },
   {
     "id": "pajak-g5-020",

@@ -1082,23 +1082,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pemegang paten memiliki hak untuk melarang pihak lain…",
+    "question": "Pemegang paten produk berhak melarang pihak lain…",
     "options": [
       "memberi hadiah",
-      "membuat, menjual, atau menggunakan invensi tanpa izin",
+      "membuat, menggunakan, atau menjual produk yang diberi Paten tanpa persetujuannya",
       "melihat barang",
       "membeli barang",
       "menyimpan barang menurut ketentuan lain"
     ],
     "answerIndex": 1,
-    "explanation": "Hak eksklusif paten.",
+    "explanation": "Pasal 160 UU 13/2016 melarang pihak lain tanpa persetujuan Pemegang Paten membuat, menggunakan, menjual, atau menyediakan produk yang diberi Paten.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "title": "UU 13/2016 Pasal 160 huruf a",
+      "reference": "UU 13/2016 Pasal 160 huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 13/2016 Pasal 160 huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-lengkap.md",
+          "quote": "Setiap Orang tanpa persetujuan Pemegang Paten dilarang:\n\n* a. dalam hal Paten-produk: membuat, menggunakan, menjual, mengimpor, menyewakan, menyerahkan, atau menyediakan untuk dijual atau disewakan atau diserahkan produk yang diberi Paten"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-036",
@@ -1461,23 +1471,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pelanggaran paten dapat berupa…",
+    "question": "Menurut Pasal 160 UU 13/2016, yang dilarang antara lain…",
     "options": [
-      "pembuatan atau penjualan produk patenan tanpa izin",
+      "membuat atau menjual produk yang diberi Paten tanpa persetujuan Pemegang Paten",
       "menyimpan produk resmi",
       "memberi hadiah produk resmi dan lainnya",
       "melihat produk resmi",
       "pembelian produk resmi"
     ],
     "answerIndex": 0,
-    "explanation": "Pelanggaran paten.",
+    "explanation": "Tanpa persetujuan Pemegang Paten, dilarang membuat, menggunakan, menjual, mengimpor, dan seterusnya atas produk yang diberi Paten (Pasal 160 UU 13/2016).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016 (belum dicek ke naskah resmi)"
+      "title": "UU 13/2016 Pasal 160 huruf a",
+      "reference": "UU 13/2016 Pasal 160 huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 13/2016 Pasal 160 huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-lengkap.md",
+          "quote": "Setiap Orang tanpa persetujuan Pemegang Paten dilarang:\n\n* a. dalam hal Paten-produk: membuat, menggunakan, menjual, mengimpor, menyewakan, menyerahkan, atau menyediakan untuk dijual atau disewakan atau diserahkan produk yang diberi Paten"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g6-050",

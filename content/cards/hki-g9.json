@@ -485,23 +485,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pelanggaran paten dapat dikenai…",
+    "question": "Menurut UU 13/2016, pelanggaran paten dengan sengaja dan tanpa hak diancam…",
     "options": [
-      "sanksi pidana dan atau gugatan perdata",
+      "pidana penjara dan/atau denda",
       "undangan rapat semata",
       "teguran tertulis semata dalam ketentuan yang berlaku",
       "hadiah semata",
       "pemberian tanah semata"
     ],
     "answerIndex": 0,
-    "explanation": "Sanksi paten (perlu dicek).",
+    "explanation": "Pelanggaran Pasal 160 atas Paten diancam pidana penjara paling lama 4 tahun dan/atau denda paling banyak Rp1 miliar (Pasal 161 UU 13/2016).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis (perlu dicek naskah resmi)"
+      "title": "UU 13/2016 Pasal 161",
+      "reference": "UU 13/2016 Pasal 161"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 13/2016 Pasal 161",
+      "quotes": [
+        {
+          "sourceFile": "uu-13-2016-paten-lengkap.md",
+          "quote": "Setiap Orang yang dengan sengaja dan tanpa hak melakukan perbuatan sebagaimana dimaksud dalam Pasal 160 untuk Paten, dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah)."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g9-018",

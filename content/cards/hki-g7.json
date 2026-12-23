@@ -982,7 +982,7 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Pemalsuan merek dapat dikenai sanksi…",
+    "question": "Tanpa hak memakai merek yang sama pada keseluruhannya dengan merek terdaftar pihak lain dapat dikenai sanksi…",
     "options": [
       "hadiah dari pemerintah",
       "tambahan kredit",
@@ -991,14 +991,24 @@
       "penghargaan negara"
     ],
     "answerIndex": 2,
-    "explanation": "Sanksi pidana merek (perlu dicek).",
+    "explanation": "Pelanggaran Pasal 100 UU 20/2016 (memakai merek terdaftar milik pihak lain tanpa hak) diancam pidana penjara dan/atau denda.",
     "source": {
-      "title": "Latihan buatan sendiri (HKI: UU 28/2014 hak cipta, UU 13/2016 paten, UU 20/2016 merek dan indikasi geografis, UU 31/2000 desain industri, UU 30/2000 rahasia dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (perlu dicek naskah resmi)"
+      "title": "UU 20/2016 Pasal 100 ayat (1)",
+      "reference": "UU 20/2016 Pasal 100 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2016 Pasal 100 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-lengkap.md",
+          "quote": "(1)\nSetiap Orang yang dengan tanpa hak menggunakan Merek yang sama pada keseluruhannya dengan \nMerek terdaftar milik pihak lain untuk barang dan/atau jasa sejenis yang diproduksi dan/atau \ndiperdagangkan, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/atau pidana denda \npaling banyak Rp2.000.000.000,00 (dua miliar rupiah)."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g7-035",

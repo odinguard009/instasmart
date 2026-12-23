@@ -119,14 +119,24 @@
       "UU 30/2000"
     ],
     "answerIndex": 3,
-    "explanation": "UU 31/2000.",
+    "explanation": "Desain Industri diatur dalam UU Nomor 31 Tahun 2000.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 31/2000 (judul)",
+      "reference": "UU 31/2000 (judul)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/2000 (judul)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-2000-desain-industri-lengkap.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 31 TAHUN 2000\n\nTENTANG\n\nDESAIN INDUSTRI"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-005",
@@ -143,14 +153,24 @@
       "UU 31/2000"
     ],
     "answerIndex": 2,
-    "explanation": "UU 30/2000.",
+    "explanation": "Rahasia Dagang diatur dalam UU Nomor 30 Tahun 2000.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 30/2000 (judul)",
+      "reference": "UU 30/2000 (judul)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 30/2000 (judul)",
+      "quotes": [
+        {
+          "sourceFile": "uu-30-2000-rahasia-dagang-lengkap.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 30 TAHUN 2000\n\nTENTANG\n\nRAHASIA DAGANG"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-006",
@@ -193,23 +213,33 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Pencatatan ciptaan dalam hak cipta bersifat…",
+    "question": "Menurut UU 28/2014, pencatatan ciptaan…",
     "options": [
       "hanya untuk perusahaan",
       "wajib dilakukan setiap tahun menurut ketentuan lain",
       "dilarang keras",
-      "tidak wajib tetapi dianjurkan sebagai bukti",
+      "bukan merupakan syarat untuk mendapatkan Hak Cipta",
       "melarang pencipta"
     ],
     "answerIndex": 3,
-    "explanation": "Pencatatan sukarela. Dasar: UU 28/2014 Pasal 64 ayat (2).",
+    "explanation": "Pencatatan Ciptaan dan produk Hak Terkait bukan merupakan syarat untuk mendapatkan Hak Cipta dan Hak Terkait (Pasal 64 ayat (2) UU 28/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
+      "title": "UU 28/2014 Pasal 64 ayat (2)",
       "reference": "UU 28/2014 Pasal 64 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2014 Pasal 64 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-lengkap.md",
+          "quote": "Pencatatan Ciptaan dan produk Hak Terkait\ndimaksud pada ayat (1) bukan merupakan\nmendapatkan Hak Cipta dan Hak Terkait.\n(lima puluh)\n(dua puluh)\ndisiarkan.\nPenghapusan\nsebagaimana\nsyarat untuk"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-008",
@@ -1412,23 +1442,33 @@
     "topicId": "hki",
     "subTopicId": "paten-merek",
     "account": "karya.cipta",
-    "question": "Merek yang dipakai tanpa izin pemilik dapat dikenai…",
+    "question": "Menggunakan tanpa hak merek yang sama dengan merek terdaftar untuk barang sejenis diancam…",
     "options": [
       "penghargaan",
-      "pidana penjara dan denda",
+      "pidana penjara dan/atau denda",
       "hibah",
       "bonus",
       "gelar kehormatan dan lainnya"
     ],
     "answerIndex": 1,
-    "explanation": "Pidana merek.",
+    "explanation": "Tanpa hak menggunakan Merek yang sama pada keseluruhannya dengan Merek terdaftar diancam pidana penjara paling lama 5 tahun dan/atau denda paling banyak Rp2 miliar (Pasal 100 ayat (1) UU 20/2016).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2016 Pasal 100 ayat (1)",
+      "reference": "UU 20/2016 Pasal 100 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2016 Pasal 100 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2016-merek-lengkap.md",
+          "quote": "(1)\nSetiap Orang yang dengan tanpa hak menggunakan Merek yang sama pada keseluruhannya dengan \nMerek terdaftar milik pihak lain untuk barang dan/atau jasa sejenis yang diproduksi dan/atau \ndiperdagangkan, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/atau pidana denda \npaling banyak Rp2.000.000.000,00 (dua miliar rupiah)."
+        }
+      ]
+    }
   },
   {
     "id": "hki-g3-046",

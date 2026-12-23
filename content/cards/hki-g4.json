@@ -98,23 +98,33 @@
     "topicId": "hki",
     "subTopicId": "hak-cipta",
     "account": "karya.cipta",
-    "question": "Penyanyi rekaman memiliki hak terkait atas…",
+    "question": "Penyanyi sebagai pelaku pertunjukan atas penampilannya memiliki…",
     "options": [
-      "pertunjukan yang direkam",
+      "hak ekonomi sebagai Pelaku Pertunjukan",
       "hak paten lagu",
       "hak desain sampul",
       "hak merek album",
       "hak rahasia studio atau sejenisnya"
     ],
     "answerIndex": 0,
-    "explanation": "Hak terkait pelaku pertunjukan.",
+    "explanation": "Pelaku Pertunjukan memiliki hak ekonomi, meliputi melaksanakan sendiri, memberi izin, atau melarang penyiaran, fiksasi, dan seterusnya (Pasal 23 UU 28/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 28/2014 Hak Cipta, UU 13/2016 Paten, UU 20/2016 Merek, UU 31/2000 Desain Industri, UU 30/2000 Rahasia Dagang)",
-      "reference": "UU 28/2014; UU 13/2016; UU 20/2016; UU 31/2000; UU 30/2000 (belum dicek ke naskah resmi)"
+      "title": "UU 28/2014 Pasal 23 ayat (1) dan (2)",
+      "reference": "UU 28/2014 Pasal 23 ayat (1) dan (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 28/2014 Pasal 23 ayat (1) dan (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-lengkap.md",
+          "quote": "(1) Pelaku Pertunjukan memiliki hak ekonomi.\n(2) Hak ekonomi Pelaku Pertunjukan sebagaimana dimaksud\npada ayat ( 1) meliputi hak melaksanakan sendiri,\nmemberikan izin, atau melarang pihak lain untuk\nmelakukan:"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g4-005",

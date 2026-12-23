@@ -5,23 +5,33 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Upaya kesehatan menurut UU 36/2009 dilakukan secara…",
+    "question": "Menurut Pasal 1 UU 17/2023, Upaya Kesehatan dilakukan secara…",
     "options": [
       "hanya di kota besar",
       "sepotong-sepotong",
       "hanya saat sakit",
-      "sesuai kehendak pejabat dalam ketentuan yang berlaku",
-      "menyeluruh, terpadu, dan berkesinambungan"
+      "sesuai kehendak pejabat",
+      "terpadu dan berkesinambungan"
     ],
     "answerIndex": 4,
-    "explanation": "Upaya kesehatan (perlu dicek).",
+    "explanation": "UU 17/2023 Pasal 1 angka 2: Upaya Kesehatan adalah segala bentuk kegiatan dan/atau serangkaian kegiatan yang dilakukan secara terpadu dan berkesinambungan untuk memelihara dan meningkatkan derajat Kesehatan masyarakat dalam bentuk promotif, preventif, kuratif, rehabilitatif, dan/atau paliatif oleh Pemerintah Pusat, Pemerintah Daerah, dan/atau masyarakat.",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 36/2009 kesehatan, UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, hak pasien)",
-      "reference": "UU 36/2009 tentang Kesehatan; UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023",
+      "reference": "UU 17/2023 Pasal 1 angka 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 1 angka 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-upaya-pengawasan.md",
+          "quote": "Upaya Kesehatan adalah segala bentuk kegiatan dan/atau serangkaian kegiatan yang dilakukan secara terpadu dan berkesinambungan untuk memelihara dan meningkatkan derajat Kesehatan masyarakat dalam bentuk promotif, preventif, kuratif, rehabilitatif, dan/atau paliatif oleh Pemerintah Pusat, Pemerintah Daerah, dan/atau masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g7-002",

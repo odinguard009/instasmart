@@ -501,23 +501,33 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Pengawasan praktik kedokteran dilakukan oleh…",
+    "question": "Menurut Pasal 421 UU 17/2023, pengawasan terhadap setiap penyelenggaraan Kesehatan dilakukan oleh…",
     "options": [
-      "Konsil Kedokteran Indonesia dan pemerintah",
+      "Pemerintah Pusat dan Pemerintah Daerah",
       "pedagang",
       "RT setempat",
       "petugas parkir dalam ketentuan yang berlaku",
       "kepala dusun"
     ],
     "answerIndex": 0,
-    "explanation": "Pengawasan praktik (perlu dicek).",
+    "explanation": "UU 17/2023 Pasal 421 ayat (1): (1) Pemerintah Pusat dan Pemerintah Daerah melakukan pengawasan terhadap setiap penyelenggaraan Kesehatan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "title": "UU 17/2023",
+      "reference": "UU 17/2023 Pasal 421 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 421 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-upaya-pengawasan.md",
+          "quote": "(1) Pemerintah Pusat dan Pemerintah Daerah melakukan pengawasan terhadap setiap penyelenggaraan Kesehatan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-019",

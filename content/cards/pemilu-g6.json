@@ -5,23 +5,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Pemilu untuk memilih presiden dan wakil presiden dilaksanakan bersamaan dengan pemilu anggota…",
+    "question": "Setelah Putusan MK 135/PUU-XXII/2024, mulai Pemilu 2029 pemilihan presiden dan wakil presiden diselenggarakan bersamaan dengan pemilihan anggota…",
     "options": [
       "KPK semata dalam ketentuan yang berlaku",
       "MK semata",
       "MA semata",
-      "DPR, DPD, dan DPRD",
+      "DPR dan DPD",
       "MPR semata"
     ],
     "answerIndex": 3,
-    "explanation": "Pemilu serentak (perlu dicek UU 7/2017).",
+    "explanation": "Putusan MK 135/PUU-XXII/2024 (menurut berita resmi MK): Lebih jelas disebutkan Mahkamah dalam pertimbangan hukum ini bahwa penegasan ihwal penyelenggaraan pemilihan umum presiden/wakil presiden, anggota DPR, dan anggota DPD yang terpisah dari penyelenggaraan pemilihan kepala daerah dan anggota DPRD dilaksanakan sejak Pemilihan Umum 2029",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 Pasal 22E dan 24C)",
-      "reference": "UUD NRI 1945 Pasal 22E ayat (2)"
+      "title": "Putusan MK 135/PUU-XXII/2024 (menurut berita resmi MK)",
+      "reference": "Putusan MK 135/PUU-XXII/2024 (menurut berita resmi MK)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "Putusan MK 135/PUU-XXII/2024 (menurut berita resmi MK)",
+      "quotes": [
+        {
+          "sourceFile": "mk-135-2024-pemilu-terpisah.md",
+          "quote": "Lebih jelas disebutkan Mahkamah dalam pertimbangan hukum ini bahwa penegasan ihwal penyelenggaraan pemilihan umum presiden/wakil presiden, anggota DPR, dan anggota DPD yang terpisah dari penyelenggaraan pemilihan kepala daerah dan anggota DPRD dilaksanakan sejak Pemilihan Umum 2029"
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g6-002",

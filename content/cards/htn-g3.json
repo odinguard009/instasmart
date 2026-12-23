@@ -1845,23 +1845,33 @@
     "topicId": "htn",
     "subTopicId": "lembaga-negara",
     "account": "konstitusi.kece",
-    "question": "Kewenangan presiden untuk mengangkat duta dan konsul memerlukan…",
+    "question": "Menurut Pasal 13 ayat (2) UUD 1945, dalam hal mengangkat duta, Presiden memperhatikan…",
     "options": [
-      "pertimbangan DPR",
+      "pertimbangan Dewan Perwakilan Rakyat",
       "pertimbangan RT",
       "tanpa pertimbangan",
       "pertimbangan pedagang",
       "pertimbangan kepala desa"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 13.",
+    "explanation": "UUD 1945 Pasal 13 ayat (2): (2) Dalam hal mengangkat duta, Presiden memperhatikan pertimbangan Dewan Perwakilan Rakyat.",
     "source": {
-      "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD NRI 1945 (teks Wikisumber)"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 Pasal 13 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 13 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-lembaga-negara.md",
+          "quote": "(2) Dalam hal mengangkat duta, Presiden memperhatikan pertimbangan Dewan Perwakilan Rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "htn-g3-062",

@@ -1756,7 +1756,7 @@
     "topicId": "kebangsaan",
     "subTopicId": "pancasila",
     "account": "nusantara.pintar",
-    "question": "Hak asasi manusia dan Pancasila dalam UUD 1945 tercantum dalam bab…",
+    "question": "Judul \"Hak Asasi Manusia\" dalam UUD 1945 adalah judul bab…",
     "options": [
       "IX",
       "VII",
@@ -1765,14 +1765,24 @@
       "III"
     ],
     "answerIndex": 3,
-    "explanation": "Bab XA HAM.",
+    "explanation": "UUD 1945 Bab XA: BAB XA HAK ASASI MANUSIA Pasal 28A Setiap orang berhak untuk hidup serta berhak mempertahankan hidup dan kehidupannya.",
     "source": {
-      "title": "Latihan buatan sendiri (Pancasila, UUD 1945, Lambang dan Lagu Kebangsaan, sejarah konstitusi)",
-      "reference": "UUD 1945; UU 24/2009; Tap MPR; sejarah (belum dicek ke naskah resmi)"
+      "title": "UUD 1945 Bab XA",
+      "reference": "UUD 1945 Bab XA"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Bab XA",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-pasal-telaah.md",
+          "quote": "BAB XA HAK ASASI MANUSIA Pasal 28A Setiap orang berhak untuk hidup serta berhak mempertahankan hidup dan kehidupannya."
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g8-064",

@@ -29,23 +29,33 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Hak pasien untuk mendapatkan penjelasan tentang tindakan medis diatur dalam…",
+    "question": "Menurut Pasal 276 UU 17/2023, Pasien mempunyai hak mendapatkan…",
     "options": [
-      "UU pemilu",
-      "UU 29/2004 tentang Praktik Kedokteran",
-      "UU perkebunan dalam ketentuan yang berlaku",
-      "UU pajak",
-      "UU kehutanan"
+      "potongan biaya pengobatan",
+      "penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya",
+      "izin praktik kedokteran",
+      "jabatan di rumah sakit",
+      "hasil penjualan obat"
     ],
     "answerIndex": 1,
-    "explanation": "Hak pasien (perlu dicek).",
+    "explanation": "UU 17/2023 Pasal 276 huruf a-b: a. mendapatkan informasi mengenai Kesehatan dirinya; b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya;",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023",
+      "reference": "UU 17/2023 Pasal 276 huruf a-b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 276 huruf a-b",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "a. mendapatkan informasi mengenai Kesehatan dirinya; b. mendapatkan penjelasan yang memadai mengenai Pelayanan Kesehatan yang diterimanya;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-003",
@@ -125,23 +135,33 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Surat tanda registrasi (STR) diterbitkan oleh…",
+    "question": "Menurut Pasal 260 UU 17/2023, surat tanda registrasi (STR) Tenaga Medis dan Tenaga Kesehatan diterbitkan oleh…",
     "options": [
-      "konsil kedokteran",
+      "Konsil atas nama Menteri",
       "Kementerian Pertanian",
       "kepolisian",
       "kantor pajak",
       "pemerintah desa"
     ],
     "answerIndex": 0,
-    "explanation": "STR (perlu dicek).",
+    "explanation": "UU 17/2023 Pasal 260 ayat (2): (2) STR sebagaimana dimaksud pada ayat (1) diterbitkan oleh Konsil atas nama Menteri setelah memenuhi persyaratan.",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, persetujuan tindakan kedokteran)",
-      "reference": "UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit; UU 36/2009 tentang Kesehatan (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023",
+      "reference": "UU 17/2023 Pasal 260 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 260 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(2) STR sebagaimana dimaksud pada ayat (1) diterbitkan oleh Konsil atas nama Menteri setelah memenuhi persyaratan."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g6-007",

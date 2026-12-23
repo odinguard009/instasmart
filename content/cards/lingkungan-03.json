@@ -199,21 +199,31 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "nusantara.pintar",
-    "question": "Prinsip pencemar membayar (polluter pays) berarti…",
+    "question": "Asas pencemar membayar (polluter pays) menurut UU 32/2009 berarti…",
     "options": [
-      "Pihak yang mencemari wajib menanggung biaya pencegahan dan pemulihannya",
+      "penanggung jawab usaha yang menimbulkan pencemaran wajib menanggung biaya pemulihan lingkungan",
       "Pemerintah membayar semua kerusakan",
       "Masyarakat umum membayar pencemaran",
       "Pencemaran tidak perlu dibayar"
     ],
     "answerIndex": 0,
-    "explanation": "Prinsip pencemar membayar membebankan biaya pencegahan, pengendalian, dan pemulihan kepada pihak yang mencemari.",
+    "explanation": "UU 32/2009 Penjelasan Pasal 2 huruf j: Yang dimaksud dengan “asas pencemar membayar” adalah bahwa setiap penanggung jawab yang usaha dan/atau kegiatannya menimbulkan pencemaran dan/atau kerusakan lingkungan hidup wajib menanggung biaya pemulihan lingkungan.",
     "source": {
-      "title": "Materi buatan sendiri: prinsip pencemar membayar",
-      "reference": "Polluter pays"
+      "title": "UU 32/2009",
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf j"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf j",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-asas-gugat.md",
+          "quote": "Yang dimaksud dengan “asas pencemar membayar” adalah bahwa setiap penanggung jawab yang usaha dan/atau kegiatannya menimbulkan pencemaran dan/atau kerusakan lingkungan hidup wajib menanggung biaya pemulihan lingkungan."
+        }
+      ]
+    }
   }
 ]

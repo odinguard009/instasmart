@@ -73,23 +73,33 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Asas kehati-hatian dalam pengelolaan lingkungan berarti…",
+    "question": "Menurut asas kehati-hatian dalam UU 32/2009, keterbatasan ilmu pengetahuan dan teknologi…",
     "options": [
       "pencemaran diperbolehkan jika kecil",
       "semua kegiatan wajib ditunda selamanya dalam ketentuan yang berlaku",
       "keputusan dibuat tanpa data",
-      "ketidakpastian ilmiah tidak boleh dijadikan alasan menunda tindakan pencegahan kerusakan",
+      "bukan merupakan alasan untuk menunda langkah menghindari ancaman pencemaran",
       "izin cukup diberikan di tempat"
     ],
     "answerIndex": 3,
-    "explanation": "Asas kehati-hatian (perlu dicek).",
+    "explanation": "UU 32/2009 Penjelasan Pasal 2 huruf f: Yang dimaksud dengan “asas kehati-hatian” adalah bahwa ketidakpastian mengenai dampak suatu usaha dan/atau kegiatan karena keterbatasan penguasaan ilmu pengetahuan dan teknologi bukan merupakan alasan untuk menunda langkah-langkah meminimalisasi atau menghindari ancaman terhadap pencemaran dan/atau kerusakan lingkungan hidup.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; Pasal 28H UUD 1945)",
-      "reference": "UU 32/2009 tentang PPLH; UUD NRI 1945 Pasal 28H ayat (1) (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 32/2009",
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf f"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf f",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-asas-gugat.md",
+          "quote": "Yang dimaksud dengan “asas kehati-hatian” adalah bahwa ketidakpastian mengenai dampak suatu usaha dan/atau kegiatan karena keterbatasan penguasaan ilmu pengetahuan dan teknologi bukan merupakan alasan untuk menunda langkah-langkah meminimalisasi atau menghindari ancaman terhadap pencemaran dan/atau kerusakan lingkungan hidup."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g6-004",
@@ -101,19 +111,29 @@
     "options": [
       "negara membayar semua pencemaran",
       "warga miskin wajib membayar",
-      "pihak yang mencemari wajib menanggung biaya pemulihan",
+      "penanggung jawab usaha yang menimbulkan pencemaran wajib menanggung biaya pemulihan",
       "pihak lain yang dirugikan membayar dalam ketentuan yang berlaku",
       "pencemaran tidak perlu dipulihkan"
     ],
     "answerIndex": 2,
-    "explanation": "Asas pencemar membayar (perlu dicek).",
+    "explanation": "UU 32/2009 Penjelasan Pasal 2 huruf j: Yang dimaksud dengan “asas pencemar membayar” adalah bahwa setiap penanggung jawab yang usaha dan/atau kegiatannya menimbulkan pencemaran dan/atau kerusakan lingkungan hidup wajib menanggung biaya pemulihan lingkungan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; Pasal 28H UUD 1945)",
-      "reference": "UU 32/2009 tentang PPLH; UUD NRI 1945 Pasal 28H ayat (1) (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 32/2009",
+      "reference": "UU 32/2009 Penjelasan Pasal 2 huruf j"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 32/2009 Penjelasan Pasal 2 huruf j",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-asas-gugat.md",
+          "quote": "Yang dimaksud dengan “asas pencemar membayar” adalah bahwa setiap penanggung jawab yang usaha dan/atau kegiatannya menimbulkan pencemaran dan/atau kerusakan lingkungan hidup wajib menanggung biaya pemulihan lingkungan."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g6-005",
@@ -204,7 +224,7 @@
     "topicId": "lingkungan",
     "subTopicId": "penegakan-lingkungan",
     "account": "bumi.hijau",
-    "question": "Usaha yang dampaknya kecil dapat menggunakan dokumen…",
+    "question": "Usaha yang tidak berdampak penting terhadap lingkungan hidup wajib memenuhi standar…",
     "options": [
       "UKL-UPL",
       "surat domisili",
@@ -213,14 +233,24 @@
       "Amdal semata"
     ],
     "answerIndex": 0,
-    "explanation": "UKL-UPL (perlu dicek).",
+    "explanation": "UU 32/2009 Pasal 34 ayat (1) (diubah UU 6/2023): Setiap usaha dan/atau kegiatan yang tidak berdampak penting terhadap Lingkungan Hidup wajib memenuhi standar UKL-UPL.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; Pasal 28H UUD 1945)",
-      "reference": "UU 32/2009 tentang PPLH; UUD NRI 1945 Pasal 28H ayat (1) (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 32/2009",
+      "reference": "UU 32/2009 Pasal 34 ayat (1) (diubah UU 6/2023)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 32/2009 Pasal 34 ayat (1) (diubah UU 6/2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-perencanaan-amdal-sanksi.md",
+          "quote": "Setiap usaha dan/atau kegiatan yang tidak berdampak penting terhadap Lingkungan Hidup wajib memenuhi standar UKL-UPL."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g6-009",

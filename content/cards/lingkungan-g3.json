@@ -365,23 +365,33 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Pemrakarsa wajib melakukan konsultasi publik dalam penyusunan Amdal untuk…",
+    "question": "Menurut Pasal 26 ayat (2) UU 32/2009, penyusunan dokumen Amdal dilakukan dengan melibatkan…",
     "options": [
       "menutup informasi",
       "mengurangi biaya",
       "mempercepat izin",
       "menghindari pengawasan atau sejenisnya",
-      "memastikan partisipasi masyarakat terdampak"
+      "masyarakat yang terkena dampak langsung"
     ],
     "answerIndex": 4,
-    "explanation": "Konsultasi publik Amdal.",
+    "explanation": "UU 32/2009 Pasal 26 ayat (2) (diubah UU 6/2023): Penyusunan dokumen Amdal dilakukan dengan melibatkan masyarakat yang terkena dampak langsung terhadap rencana usaha dan/atau kegiatan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "title": "UU 32/2009",
+      "reference": "UU 32/2009 Pasal 26 ayat (2) (diubah UU 6/2023)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 32/2009 Pasal 26 ayat (2) (diubah UU 6/2023)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-perencanaan-amdal-sanksi.md",
+          "quote": "Penyusunan dokumen Amdal dilakukan dengan melibatkan masyarakat yang terkena dampak langsung terhadap rencana usaha dan/atau kegiatan."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-013",

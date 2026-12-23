@@ -746,23 +746,33 @@
     "topicId": "ham",
     "subTopicId": "pengadilan-ham",
     "account": "ham.harian",
-    "question": "Pengadilan HAM berkedudukan di…",
+    "question": "Menurut Pasal 3 ayat (1) UU 26/2000, Pengadilan HAM berkedudukan di…",
     "options": [
-      "setiap pengadilan negeri tertentu",
+      "daerah kabupaten atau kota yang daerah hukumnya meliputi daerah hukum Pengadilan Negeri yang bersangkutan",
       "KPK",
       "MK",
       "Bawaslu",
       "Komnas HAM atau sejenisnya"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 3 ayat (1) UU 26/2000: Pengadilan HAM berkedudukan di kabupaten/kota, dengan daerah hukum sesuai Pengadilan Negeri yang bersangkutan.",
+    "explanation": "UU 26/2000 Pasal 3 ayat (1): Pengadilan HAM berkedudukan di daerah kabupaten atau daerah kota yang daerah hukumnya meliputi daerah hukum Pengadilan Negeri yang bersangkutan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM, UU 26/2000 tentang Pengadilan HAM, UUD 1945 Bab XA)",
-      "reference": "UU 26/2000 (teks asli, Wikisumber)"
+      "title": "UU 26/2000",
+      "reference": "UU 26/2000 Pasal 3 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 26/2000 Pasal 3 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham.md",
+          "quote": "Pengadilan HAM berkedudukan di daerah kabupaten atau daerah kota yang daerah hukumnya meliputi daerah hukum Pengadilan Negeri yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g2-025",

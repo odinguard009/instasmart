@@ -4200,15 +4200,24 @@
       "Menulis singkatan nama lembaga"
     ],
     "answerIndex": 2,
-    "explanation": "Bab I H.1-2: huruf tebal menegaskan bagian tulisan yang sudah ditulis miring dan bagian karangan seperti bab atau subbab.",
+    "explanation": "EYD V, Huruf Tebal angka 1: Huruf tebal digunakan untuk menegaskan bagian tulisan yang sudah ditulis miring.",
     "source": {
-      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
-      "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
+      "title": "EYD Edisi V",
+      "reference": "EYD V, Huruf Tebal angka 1"
     },
     "status": "draft",
     "createdAt": "2026-11-12",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "EYD V, Huruf Tebal angka 1",
+      "quotes": [
+        {
+          "sourceFile": "eyd-edisi-v.md",
+          "quote": "Huruf tebal digunakan untuk menegaskan bagian tulisan yang sudah ditulis miring."
+        }
+      ]
+    }
   },
   {
     "id": "twk-eyd2-hubung-ke2",
@@ -4327,15 +4336,24 @@
       "Kita memerlukan kursi, meja, dan lemari."
     ],
     "answerIndex": 3,
-    "explanation": "Bab III D.2: titik dua tidak dipakai bila perincian merupakan bagian dari kalimat lengkap. Titik dua dipakai pada akhir pernyataan LENGKAP yang langsung diikuti perincian (D.1).",
+    "explanation": "EYD V, Tanda Titik Dua angka 2: Tanda titik dua tidak digunakan jika perincian atau penjelasan itu merupakan bagian dari kalimat lengkap. Misalnya: Kita memerlukan kursi, meja, dan lemari.",
     "source": {
-      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022",
-      "reference": "EYD Edisi V (kutipan di content/sources/eyd-edisi-v.md; salam pembuka: ejaan.kemendikdasmen.go.id, Bab III B.10)",
-      "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf"
+      "title": "EYD Edisi V",
+      "reference": "EYD V, Tanda Titik Dua angka 2"
     },
     "status": "draft",
     "createdAt": "2026-11-12",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "EYD V, Tanda Titik Dua angka 2",
+      "quotes": [
+        {
+          "sourceFile": "eyd-edisi-v.md",
+          "quote": "Tanda titik dua tidak digunakan jika perincian atau penjelasan itu merupakan bagian dari kalimat lengkap. Misalnya: Kita memerlukan kursi, meja, dan lemari."
+        }
+      ]
+    }
   },
   {
     "id": "twk-eyd2-pisah",

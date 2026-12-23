@@ -1145,14 +1145,24 @@
       "UUDS 1950"
     ],
     "answerIndex": 1,
-    "explanation": "Amandemen.",
+    "explanation": "UUD 1945 naskah MK, kata pengantar: UUD 1945 juga telah mengalami perubahan sepanjang tahun 1999 hingga 2002",
     "source": {
-      "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
-      "reference": "UUD 1945; UU 24/2009; UU 17/2014 (belum dicek ke naskah resmi)"
+      "title": "UUD 1945",
+      "reference": "UUD 1945 naskah MK, kata pengantar"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 naskah MK, kata pengantar",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "UUD 1945 juga telah mengalami perubahan sepanjang tahun 1999 hingga 2002"
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g6-040",

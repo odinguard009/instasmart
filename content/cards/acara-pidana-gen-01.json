@@ -199,22 +199,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Sidang pengadilan pada dasarnya terbuka untuk umum sesuai…",
+    "question": "Menurut Pasal 13 ayat (1) UU 48/2009, semua sidang pemeriksaan pengadilan terbuka untuk umum, kecuali…",
     "options": [
-      "KUHAP, kecuali undang-undang menentukan lain",
+      "undang-undang menentukan lain",
       "keinginan hakim",
       "keinginan jaksa",
       "kesepakatan pengacara"
     ],
     "answerIndex": 0,
-    "explanation": "Sidang terbuka untuk umum kecuali UU menentukan lain.",
+    "explanation": "UU 48/2009 Pasal 13 ayat (1): Semua sidang pemeriksaan pengadilan adalah terbuka untuk umum, kecuali undang-undang menentukan lain.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "title": "UU No. 48 Tahun 2009",
+      "reference": "UU 48/2009 Pasal 13 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 13 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-pasal-telaah.md",
+          "quote": "Semua sidang pemeriksaan pengadilan adalah terbuka untuk umum, kecuali undang-undang menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-008",

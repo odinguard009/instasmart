@@ -715,22 +715,32 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Tindak pidana ringan (tipiring) pada umumnya diancam dengan…",
+    "question": "Menurut Penjelasan Pasal 9 UU SPPA, tindak pidana ringan adalah tindak pidana yang diancam dengan…",
     "options": [
-      "pidana penjara paling lama tiga bulan atau denda ringan",
+      "pidana penjara atau pidana kurungan paling lama 3 (tiga) bulan",
       "pidana seumur hidup",
       "pidana mati",
       "pidana penjara lima belas tahun dalam ketentuan yang berlaku",
       "pidana kerja paksa tanpa batas"
     ],
     "answerIndex": 0,
-    "explanation": "Tipiring (perlu dicek).",
+    "explanation": "Penjelasan Pasal 9 ayat (2) huruf b UU 11/2012: Yang dimaksud dengan “tindak pidana ringan” adalah tindak pidana yang diancam dengan pidana penjara atau pidana kurungan paling lama 3 (tiga) bulan.",
     "source": {
-      "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
+      "title": "UU 11/2012",
+      "reference": "Penjelasan Pasal 9 ayat (2) huruf b UU 11/2012"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "Penjelasan Pasal 9 ayat (2) huruf b UU 11/2012",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2012-sppa-diversi.md",
+          "quote": "Yang dimaksud dengan “tindak pidana ringan” adalah tindak pidana yang diancam dengan pidana penjara atau pidana kurungan paling lama 3 (tiga) bulan."
+        }
+      ]
+    }
   }
 ]

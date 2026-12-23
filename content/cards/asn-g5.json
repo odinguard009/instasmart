@@ -445,23 +445,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Jabatan administrasi dalam ASN dijabat oleh…",
+    "question": "Menurut UU 20/2023, Jabatan ASN terdiri atas…",
     "options": [
-      "pedagang",
-      "PNS",
-      "pensiunan tanpa seleksi",
-      "pegawai swasta",
-      "relawan tanpa kontrak"
+      "jabatan struktural dan jabatan politik",
+      "Jabatan Manajerial dan Jabatan Nonmanajerial",
+      "jabatan pusat dan jabatan daerah",
+      "jabatan tetap dan jabatan honorer",
+      "jabatan sipil dan jabatan militer"
     ],
     "answerIndex": 1,
-    "explanation": "Jabatan administrasi.",
+    "explanation": "Pasal 13 UU 20/2023: Jabatan ASN terdiri atas Jabatan Manajerial dan Jabatan Nonmanajerial.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2023 Pasal 13",
+      "reference": "UU 20/2023 Pasal 13"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 13",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Jabatan ASN terdiri atas: a. Jabatan Manajerial; dan b. Jabatan Nonmanajerial."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-015",
@@ -1093,23 +1103,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Penghargaan bagi ASN berprestasi dapat berupa…",
+    "question": "Menurut UU 20/2023, Pegawai ASN berhak memperoleh…",
     "options": [
-      "hukuman",
-      "pemecatan",
-      "denda",
-      "penurunan pangkat dan lainnya",
-      "tanda kehormatan atau penghargaan lain"
+      "hak istimewa politik",
+      "kekebalan hukum",
+      "saham perusahaan negara",
+      "pembebasan dari kewajiban",
+      "penghargaan dan pengakuan berupa materiel dan/atau nonmateriel"
     ],
     "answerIndex": 4,
-    "explanation": "Penghargaan ASN.",
+    "explanation": "Pasal 21 ayat (1) UU 20/2023: Pegawai ASN berhak memperoleh penghargaan dan pengakuan berupa materiel dan/atau nonmateriel.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2023 Pasal 21 ayat (1)",
+      "reference": "UU 20/2023 Pasal 21 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 21 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Pegawai ASN berhak memperoleh penghargaan dan pengakuan berupa materiel dan/ atau nonmateriel."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-038",
@@ -1141,23 +1161,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Pegawai ASN yang bersalah dapat dijatuhi hukuman disiplin ringan berupa…",
+    "question": "Menurut PP 94/2021, jenis hukuman disiplin ringan bagi PNS antara lain…",
     "options": [
-      "pengasingan menurut ketentuan lain",
-      "denda besar",
-      "pidana mati",
-      "pemecatan",
-      "teguran lisan atau tertulis"
+      "penurunan jabatan setingkat lebih rendah",
+      "pembebasan dari jabatan",
+      "pemberhentian sebagai PNS",
+      "pemotongan seluruh penghasilan",
+      "teguran lisan atau teguran tertulis"
     ],
     "answerIndex": 4,
-    "explanation": "Hukuman disiplin ringan.",
+    "explanation": "Hukuman disiplin ringan: teguran lisan, teguran tertulis, atau pernyataan tidak puas secara tertulis (Pasal 8 ayat (2) PP 94/2021).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "title": "PP 94/2021 Pasal 8 ayat (2)",
+      "reference": "PP 94/2021 Pasal 8 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PP 94/2021 Pasal 8 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "pp-94-2021-disiplin-pns.md",
+          "quote": "Jenis Hukuman Disiplin ringan sebagaimana dimaksud pada ayat (1) huruf a terdiri atas: a. teguran lisan; b. teguran tertulis; atau c. pernyataan tidak puas secara tertulis."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-040",

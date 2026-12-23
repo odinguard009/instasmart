@@ -475,23 +475,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Pejabat Pimpinan Tinggi Utama adalah jabatan…",
+    "question": "Menurut UU 20/2023, jabatan pimpinan tinggi utama termasuk kelompok…",
     "options": [
-      "eselon I",
-      "jabatan desa",
-      "jabatan RT",
-      "staf biasa",
-      "eselon IV"
+      "Jabatan Manajerial",
+      "Jabatan Nonmanajerial",
+      "jabatan fungsional",
+      "jabatan pelaksana",
+      "jabatan honorer"
     ],
     "answerIndex": 0,
-    "explanation": "Eselon I.",
+    "explanation": "Pasal 14 UU 20/2023: Jabatan Manajerial terdiri atas jabatan pimpinan tinggi utama, madya, pratama, administrator, dan pengawas.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2023 Pasal 14",
+      "reference": "UU 20/2023 Pasal 14"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 14",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Jabatan Manajerial sebagaimana dimaksud dalam Pasal 13 huruf a terdiri atas: a. jabatan pimpinan tinggi utama; b. jabatan pimpinan tinggi madya; c. jabatan pimpinan tinggi pratama; d. jabatan administrator; dan e. jabatan pengawas."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g7-018",
@@ -547,23 +557,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Pegawai ASN yang mencapai batas usia pensiun akan…",
+    "question": "Menurut UU 20/2023, Pegawai ASN yang mencapai batas usia pensiun jabatan akan…",
     "options": [
-      "dicabut kewarganegaraannya atau sejenisnya",
-      "dilarang bekerja",
-      "diberhentikan dengan hormat",
-      "diasingkan",
-      "dipecat tidak hormat"
+      "diberhentikan atas permintaan sendiri",
+      "diaktifkan kembali",
+      "diberhentikan tidak atas permintaan sendiri",
+      "dipindahkan ke instansi lain",
+      "dikenai hukuman disiplin"
     ],
     "answerIndex": 2,
-    "explanation": "Pensiun.",
+    "explanation": "Pasal 52 UU 20/2023: mencapai batas usia pensiun jabatan termasuk alasan pemberhentian tidak atas permintaan sendiri.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2023 Pasal 52",
+      "reference": "UU 20/2023 Pasal 52"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 52",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Pemberhentian tidak atas permintaan sendiri bagi Pegawai ASN dilakukan apabila: a. melakukan penyelewengan dan Undang-Undang Dasar Indonesia Tahun 1945; terhadap Negara Pancasila Republik b. meninggal dunia; c. mencapai batas usia pensiun jabatan dan/atau berakhirnya masa perjanjian kerja;"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g7-021",

@@ -1655,7 +1655,7 @@
     "topicId": "perbankan-pasar-modal",
     "subTopicId": "perbankan",
     "account": "saldo.aman",
-    "question": "Penggabungan bank (merger) wajib mendapat persetujuan dari…",
+    "question": "Pengaturan dan pengawasan mengenai merger (penggabungan) bank merupakan wewenang…",
     "options": [
       "RT",
       "KPU",
@@ -1664,14 +1664,24 @@
       "DKPP"
     ],
     "answerIndex": 3,
-    "explanation": "Merger bank (perlu dicek).",
+    "explanation": "UU 21/2011 Pasal 7: Pasal 7 Untuk melaksanakan tugas pengaturan dan pengawasan di sektor Perbankan sebagaimana dimaksud dalam P asal 6 huruf a, OJK mempunyai wewenang: a. pengaturan dan pengawasan mengenai k elembagaan bank yang meliputi: 1. perizinan untuk pendirian bank, pembukaan kantor bank, anggaran dasar, rencana kerja, kepemilikan, kepengurusan dan sumber daya manusia, merger, konsolidasi dan akuisisi bank , serta pencabutan izin usaha bank",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "title": "UU 21/2011",
+      "reference": "UU 21/2011 Pasal 7"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 21/2011 Pasal 7",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2011-ojk.md",
+          "quote": "Pasal 7 Untuk melaksanakan tugas pengaturan dan pengawasan di sektor Perbankan sebagaimana dimaksud dalam P asal 6 huruf a, OJK mempunyai wewenang: a. pengaturan dan pengawasan mengenai k elembagaan bank yang meliputi: 1. perizinan untuk pendirian bank, pembukaan kantor bank, anggaran dasar, rencana kerja, kepemilikan, kepengurusan dan sumber daya manusia, merger, konsolidasi dan akuisisi bank , serta pencabutan izin usaha bank"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g4-062",

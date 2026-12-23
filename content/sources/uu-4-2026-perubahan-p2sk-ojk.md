@@ -4,4 +4,4 @@
 
 ## Pasal 6
 
-Pasal 6 (1) Otoritas Jasa Keuangan melaksanakan tugas pengaturan dan pengawasan terhadap: a. kegiatan jasa keuangan di sektor Perbankan; b. kegiatan jasa keuangan di sektor Pasar Modal, keuangan Derivatif, dan bursa karbon; c. kegiatan jasa keuangan di sektor Perasuransian, Penjaminan, dan Dana Pensiun;
+Pasal 6 (1) Otoritas Jasa Keuangan melaksanakan tugas pengaturan dan pengawasan terhadap: a. kegiatan jasa keuangan di sektor Perbankan; b. kegiatan jasa keuangan di sektor Pasar Modal, keuangan Derivatif, dan bursa karbon; c. kegiatan jasa keuangan di sektor Perasuransian, Penjaminan, dan Dana Pensiun; d. kegiatan jasa keuangan di sektor Iembaga Pembiayaan, perusahaan modal ventura, lembaga keuangan mikro, dan LJK Lainnya;

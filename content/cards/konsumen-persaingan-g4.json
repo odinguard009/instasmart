@@ -1315,23 +1315,33 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "pasar.adil",
-    "question": "Perjanjian tertutup (exclusive dealing) dilarang jika…",
+    "question": "Perjanjian tertutup yang dilarang Pasal 15 ayat (1) UU 5/1999 mensyaratkan penerima barang atau jasa…",
     "options": [
-      "harga naik sedikit",
-      "tidak ada kompetitor",
-      "barang laku keras",
-      "menghambat pelaku usaha lain",
-      "pembeli tidak keberatan atau sejenisnya"
+      "membayar tunai setiap pembelian",
+      "menyimpan barang di gudang miliknya",
+      "memberi garansi kepada konsumen",
+      "hanya akan memasok atau tidak memasok kembali barang atau jasa kepada pihak tertentu dan atau tempat tertentu",
+      "mencantumkan label berbahasa Indonesia"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 15 UU 5/1999.",
+    "explanation": "Pasal 15 ayat (1) UU 5/1999 melarang perjanjian yang mensyaratkan penerima barang/jasa hanya memasok atau tidak memasok kembali kepada pihak dan/atau tempat tertentu.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 8/1999 tentang Perlindungan Konsumen, UU 5/1999 tentang Larangan Praktik Monopoli)",
-      "reference": "UU 5/1999 (teks asli) dengan anotasi perubahan KPPU (UU Cipta Kerja)"
+      "title": "UU 5/1999 Pasal 15 ayat (1)",
+      "reference": "UU 5/1999 Pasal 15 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 5/1999 Pasal 15 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-lengkap.md",
+          "quote": "(1) Pelaku usaha dilarang membuat perjanjian dengan pelaku usaha lain yang memuat persyaratan bahwa pihak yang menerima barang dan atau jasa hanya akan memasok atau tidak memasok kembali barang dan atau jasa tersebut kepada pihak tertentu dan atau pada tempat tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g4-049",

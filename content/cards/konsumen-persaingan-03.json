@@ -86,20 +86,30 @@
     "account": "nusantara.pintar",
     "question": "Penyelesaian sengketa konsumen dapat ditempuh lewat…",
     "options": [
-      "Jalur di luar pengadilan (mediasi atau arbitrase) atau melalui pengadilan",
+      "Melalui pengadilan atau di luar pengadilan berdasarkan pilihan sukarela para pihak",
       "Hanya lewat polisi",
       "Hanya lewat media sosial",
       "Tidak ada cara penyelesaian"
     ],
     "answerIndex": 0,
-    "explanation": "Sengketa konsumen bisa diselesaikan di luar pengadilan, misalnya lewat mediasi atau arbitrase, atau lewat jalur pengadilan.",
+    "explanation": "Pasal 45 ayat (2) UU 8/1999: sengketa konsumen dapat ditempuh melalui pengadilan atau di luar pengadilan berdasarkan pilihan sukarela para pihak.",
     "source": {
-      "title": "Materi buatan sendiri: penyelesaian sengketa konsumen",
-      "reference": "Jalur sengketa"
+      "title": "UU 8/1999 Pasal 45 ayat (2)",
+      "reference": "UU 8/1999 Pasal 45 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 8/1999 Pasal 45 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-lengkap.md",
+          "quote": "2. Penyelesaian sengketa konsumen dapat ditempuh melalui pengadilan atau di luar pengadilan berdasarkan pilihan sukarela para pihak yang bersengketa."
+        }
+      ]
+    }
   },
   {
     "id": "kp-03-monopoli",
@@ -107,22 +117,32 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "persaingan",
     "account": "nusantara.pintar",
-    "question": "Praktik monopoli dalam hukum persaingan usaha pada umumnya berarti…",
+    "question": "Monopoli menurut UU 5/1999 adalah…",
     "options": [
-      "Penguasaan produksi atau pemasaran barang atau jasa oleh satu pelaku usaha yang merugikan persaingan",
+      "Penguasaan atas produksi dan atau pemasaran barang atau jasa oleh satu pelaku usaha atau satu kelompok pelaku usaha",
       "Banyak pelaku usaha bersaing bebas",
       "Pemerintah membuka seluruh pasar",
       "Harga ditentukan konsumen sendiri"
     ],
     "answerIndex": 0,
-    "explanation": "Monopoli menggambarkan satu pelaku usaha yang menguasai pasar sehingga pesaing dan konsumen dirugikan.",
+    "explanation": "Monopoli adalah penguasaan atas produksi dan/atau pemasaran barang dan/atau jasa oleh satu pelaku usaha atau satu kelompok pelaku usaha (Pasal 1 UU 5/1999).",
     "source": {
-      "title": "Materi buatan sendiri: konsep monopoli",
-      "reference": "Monopoli"
+      "title": "UU 5/1999 Pasal 1 huruf a",
+      "reference": "UU 5/1999 Pasal 1 huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 5/1999 Pasal 1 huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1999-persaingan-lengkap.md",
+          "quote": "a. Monopoli adalah penguasaan atas produksi dan atau pemasaran barang dan atau atas penggunaan jasa tertentu oleh satu pelaku usaha atau satu kelompok pelaku usaha."
+        }
+      ]
+    }
   },
   {
     "id": "kp-03-kartel",

@@ -158,23 +158,33 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Lembaga yang berperan dalam mendampingi konsumen di tingkat daerah adalah…",
+    "question": "Menurut Pasal 44 UU 8/1999, lembaga swadaya yang berperan aktif membantu konsumen memperjuangkan haknya adalah…",
     "options": [
-      "Ombudsman semata",
+      "Komisi Pengawas Persaingan Usaha",
       "Komnas HAM",
-      "KPU",
-      "Komisi Penyiaran",
-      "BPSK"
+      "Komisi Pemilihan Umum",
+      "Komisi Penyiaran Indonesia",
+      "Lembaga Perlindungan Konsumen Swadaya Masyarakat"
     ],
     "answerIndex": 4,
-    "explanation": "BPSK (perlu dicek).",
+    "explanation": "LPKSM yang memenuhi syarat diakui pemerintah, berperan aktif dalam perlindungan konsumen, dan membantu konsumen memperjuangkan haknya (Pasal 44 UU 8/1999).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "title": "UU 8/1999 Pasal 44 ayat (2)",
+      "reference": "UU 8/1999 Pasal 44 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 8/1999 Pasal 44 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-lengkap.md",
+          "quote": "Lernbaga perlindungan konsumen swadaya masyarakat memiliki kesempatan untuk berperan aktif dalam mewujudkan perlindungan konsumen."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-007",
@@ -313,23 +323,33 @@
     "topicId": "konsumen-persaingan",
     "subTopicId": "konsumen",
     "account": "pasar.adil",
-    "question": "Klausula baku yang sulit dipahami konsumen dapat dinyatakan…",
+    "question": "Klausula baku yang pengungkapannya sulit dimengerti, yang dilarang Pasal 18 ayat (2) UU 8/1999, dinyatakan…",
     "options": [
       "diberi hadiah dalam ketentuan yang berlaku",
       "berlaku penuh",
       "diwajibkan",
-      "batal atau tidak berlaku sebagian",
+      "batal demi hukum",
       "dipromosikan"
     ],
     "answerIndex": 3,
-    "explanation": "Klausula baku (perlu dicek).",
+    "explanation": "Klausula baku yang pengungkapannya sulit dimengerti dilarang (Pasal 18 ayat (2)) dan dinyatakan batal demi hukum (ayat (3)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 8/1999 perlindungan konsumen; UU 5/1999 persaingan usaha)",
-      "reference": "UU 8/1999 tentang Perlindungan Konsumen; UU 5/1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat (perlu dicek naskah resmi)"
+      "title": "UU 8/1999 Pasal 18 ayat (3)",
+      "reference": "UU 8/1999 Pasal 18 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 8/1999 Pasal 18 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-8-1999-konsumen-lengkap.md",
+          "quote": "3. Setiap klausula baku yang telah ditetapkan oleh pelaku usaha pada dokumen atau perjanjian yang memenuhi ketentuan sebagaimana dimaksud pada ayat 1 dan ayat 2 dinyatakan batal demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "konsumen-persaingan-g8-013",

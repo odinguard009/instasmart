@@ -77,21 +77,31 @@
     "account": "asn.berakhlak",
     "question": "Akuntabel dalam BerAKHLAK berarti…",
     "options": [
-      "bertanggung jawab atas tindakan dan hasil kerja",
+      "bertanggung jawab atas kepercayaan yang diberikan",
       "menyembunyikan kesalahan",
       "menghindari pengawasan",
       "bekerja sesuai keinginan sendiri",
       "menyerahkan tanggung jawab kepada atasan dalam ketentuan yang berlaku"
     ],
     "answerIndex": 0,
-    "explanation": "Penjelasan nilai Akuntabel. Dasar: UU 20/2023 Pasal 4 ayat (2) huruf b.",
+    "explanation": "Akuntabel: bertanggung jawab atas kepercayaan yang diberikan (Pasal 4 huruf b UU 20/2023).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 20/2023 Pasal 4 ayat (2) huruf b"
+      "title": "UU 20/2023 Pasal 4 huruf b",
+      "reference": "UU 20/2023 Pasal 4 huruf b"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 4 huruf b",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "b. akuntabel, yaitu bertanggung jawab atas kepercayaan yang diberikan, meliputi: 1. melaksanakan tugas dengan JUJur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi; 2. menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien; dan 3. tidak menyalahgunakan kewenangan jabatan;"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-004",
@@ -438,21 +448,31 @@
     "account": "asn.berakhlak",
     "question": "Asas netralitas ASN berarti pegawai…",
     "options": [
-      "tidak memihak kepentingan politik tertentu",
+      "bebas dari pengaruh dan intervensi semua golongan dan partai politik",
       "bebas memihak partai politik",
       "mengutamakan partai tertentu",
       "boleh menjadi calon tanpa cuti dalam ketentuan yang berlaku",
       "wajib menjadi anggota partai"
     ],
     "answerIndex": 0,
-    "explanation": "Asas netralitas. Dasar: UU 20/2023 Pasal 9 ayat (2).",
+    "explanation": "Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik (Pasal 9 ayat (2) UU 20/2023).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
+      "title": "UU 20/2023 Pasal 9 ayat (2)",
       "reference": "UU 20/2023 Pasal 9 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 9 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-015",
@@ -970,17 +990,27 @@
       "berdasarkan tanggal lahir",
       "berdasarkan kedekatan pribadi dalam ketentuan yang berlaku",
       "berdasarkan usia semata",
-      "pengangkatan dan promosi berdasarkan kualifikasi dan kompetensi"
+      "kualifikasi, kompetensi, potensi, dan kinerja"
     ],
     "answerIndex": 4,
-    "explanation": "Asas merit (perlu dicek).",
+    "explanation": "Prinsip meritokrasi: pengelolaan SDM didasarkan pada kualifikasi, kompetensi, potensi, dan kinerja, serta integritas dan moralitas (Penjelasan UU 20/2023).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; tahapan seleksi CPNS)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang nilai BerAKHLAK (perlu dicek dengan peraturan terbaru)"
+      "title": "UU 20/2023 (penjelasan prinsip meritokrasi)",
+      "reference": "UU 20/2023 (penjelasan prinsip meritokrasi)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 (penjelasan prinsip meritokrasi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Yang dimaksud dengan \"prinsip meritokrasi\" adalah prinsip pengelolaan sumber daya manusia yang didasarkan pada kualifikasi, kompetensi, potensi, dan kinerja, serta integritas dan moralitas"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g10-034",

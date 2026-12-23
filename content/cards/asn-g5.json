@@ -214,23 +214,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Netralitas ASN berarti ASN tidak berpihak kepada…",
+    "question": "Netralitas ASN menuntut Pegawai ASN untuk…",
     "options": [
       "pegawai lain",
       "masyarakat umum menurut ketentuan lain",
       "semua warga",
-      "partai politik atau calon tertentu dalam pemilu",
+      "bebas dari pengaruh dan intervensi semua golongan dan partai politik",
       "pelanggan pasar"
     ],
     "answerIndex": 3,
-    "explanation": "Netralitas ASN. Dasar: UU 20/2023 Pasal 9 ayat (2).",
+    "explanation": "Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik (Pasal 9 ayat (2) UU 20/2023).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
+      "title": "UU 20/2023 Pasal 9 ayat (2)",
       "reference": "UU 20/2023 Pasal 9 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 9 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-008",
@@ -276,20 +286,30 @@
     "question": "Asas merit dalam ASN berarti pengangkatan dan promosi berdasar…",
     "options": [
       "kesukuan",
-      "kualifikasi, kompetensi, dan kinerja",
+      "kualifikasi, kompetensi, potensi, dan kinerja",
       "warna kulit",
       "status keluarga",
       "kedekatan dengan pimpinan dan lainnya"
     ],
     "answerIndex": 1,
-    "explanation": "Asas merit.",
+    "explanation": "Prinsip meritokrasi: pengelolaan SDM didasarkan pada kualifikasi, kompetensi, potensi, dan kinerja, serta integritas dan moralitas (Penjelasan UU 20/2023).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2023 (penjelasan prinsip meritokrasi)",
+      "reference": "UU 20/2023 (penjelasan prinsip meritokrasi)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 (penjelasan prinsip meritokrasi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Yang dimaksud dengan \"prinsip meritokrasi\" adalah prinsip pengelolaan sumber daya manusia yang didasarkan pada kualifikasi, kompetensi, potensi, dan kinerja, serta integritas dan moralitas"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-010",
@@ -449,23 +469,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Jabatan fungsional dalam ASN dijabat oleh…",
+    "question": "Jabatan fungsional dalam ASN melaksanakan pekerjaan sesuai dengan…",
     "options": [
       "pensiunan",
-      "pejabat fungsional dengan keahlian tertentu",
+      "keahlian dan/atau keterampilan tertentu",
       "pedagang",
       "pejabat politik",
       "siapa saja tanpa keahlian menurut ketentuan lain"
     ],
     "answerIndex": 1,
-    "explanation": "Jabatan fungsional.",
+    "explanation": "Jabatan fungsional melaksanakan pekerjaan sesuai keahlian dan/atau keterampilan tertentu (Pasal 18 ayat (2) UU 20/2023).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021; UU 17/2023 (belum dicek ke naskah resmi)"
+      "title": "UU 20/2023 Pasal 18 ayat (2)",
+      "reference": "UU 20/2023 Pasal 18 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 18 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "(2) Jabatan fungsional sebagaimana dimaksud pada ayat (1) huruf a bertanggung jawab memberikan pelayanan dan melaksanakan pekerjaan sesuai dengan keahlian dan/atau keterampilan tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g5-016",

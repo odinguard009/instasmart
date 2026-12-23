@@ -5,22 +5,32 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Kebijakan dan manajemen ASN berdasarkan kualifikasi, kompetensi, dan kinerja tanpa membedakan latar belakang disebut…",
+    "question": "Menurut UU 20/2023, penyelenggaraan sistem Manajemen ASN sesuai dengan prinsip meritokrasi disebut…",
     "options": [
       "Sistem patronase",
-      "Sistem merit",
+      "Sistem Merit",
       "Sistem senioritas",
       "Sistem karier tertutup"
     ],
     "answerIndex": 1,
-    "explanation": "UU 20/2023 Pasal 1 (Sistem Merit): Sistem Merit adalah penyelenggaraan sistem Manajemen ASN sesuai dengan prinsip meritokrasi.",
+    "explanation": "Sistem Merit adalah penyelenggaraan sistem Manajemen ASN sesuai dengan prinsip meritokrasi (UU 20/2023).",
     "source": {
-      "title": "UU 20/2023",
-      "reference": "UU 20/2023 Pasal 1 (Sistem Merit)"
+      "title": "UU 20/2023 Pasal 1 (definisi Sistem Merit)",
+      "reference": "UU 20/2023 Pasal 1 (definisi Sistem Merit)"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 1 (definisi Sistem Merit)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Sistem Merit adalah penyelenggaraan sistem Manajemen ASN sesuai dengan prinsip meritokrasi."
+        }
+      ]
+    }
   },
   {
     "id": "asn-netralitas",
@@ -260,18 +270,27 @@
       "Selalu 60 tahun, sama dengan JPT",
       "Sama dengan pejabat pengawas",
       "Selalu 58 tahun, sama dengan pelaksana",
-      "Mengikuti peraturan jabatannya"
+      "sesuai dengan ketentuan peraturan perundang-undangan"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 55 huruf b angka 1: bagi pejabat fungsional, batas usia pensiun sesuai dengan ketentuan peraturan perundang-undangan. Angka pastinya tidak disebut di UU ASN.",
+    "explanation": "Batas usia pensiun pejabat fungsional sesuai dengan ketentuan peraturan perundang-undangan (Pasal 55 huruf b UU 20/2023).",
     "source": {
-      "title": "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
-      "reference": "Pasal 55",
-      "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-20-tahun-2023"
+      "title": "UU 20/2023 Pasal 55 huruf b",
+      "reference": "UU 20/2023 Pasal 55 huruf b"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 55 huruf b",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "1. sesuai dengan ketentuan peraturan perundang-undangan bagi pejabat fungsional"
+        }
+      ]
+    }
   },
   {
     "id": "asn-ptdh",
@@ -532,21 +551,30 @@
     "account": "asn.berakhlak",
     "question": "Bolehkah jabatan manajerial diisi PPPK menurut UU 20/2023?",
     "options": [
-      "Boleh, terbatas JPT tertentu",
+      "Boleh, hanya jabatan pimpinan tinggi tertentu",
       "Boleh, asal sudah 5 tahun bekerja",
       "Boleh untuk semua jabatan administrator",
       "Tidak pernah boleh"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 34: jabatan diutamakan diisi PNS; jabatan tertentu dapat diisi PPPK. Penjelasan ayat (2): pengisian jabatan manajerial dari PPPK hanya untuk jabatan pimpinan tinggi tertentu, prioritas di Instansi Pusat tertentu. Dasar: UU 20/2023 Pasal 34 ayat (2) dan penjelasannya.",
+    "explanation": "Jabatan Manajerial dari PPPK hanya untuk jabatan pimpinan tinggi tertentu dengan prioritas Instansi Pusat tertentu (Pasal 34 ayat (2) dan penjelasannya, UU 20/2023).",
     "source": {
-      "title": "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
-      "reference": "UU 20/2023 Pasal 34 ayat (2) dan penjelasannya",
-      "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-20-tahun-2023"
+      "title": "UU 20/2023 Penjelasan Pasal 34 ayat (2)",
+      "reference": "UU 20/2023 Penjelasan Pasal 34 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Penjelasan Pasal 34 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Pengisian Jabatan Manajerial dari PPPK hanya diperuntukkan bagi jabatan pimpinan tinggi tertentu dengan prioritas untuk Instansi Pusat tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "asn-uu-lama",

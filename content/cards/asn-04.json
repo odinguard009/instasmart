@@ -75,20 +75,30 @@
     "account": "nusantara.pintar",
     "question": "Pegawai ASN wajib menjaga netralitas politik. Maksud netralitas ini adalah…",
     "options": [
-      "Tidak memihak kepentingan politik tertentu dalam pelaksanaan tugas",
+      "bebas dari pengaruh dan intervensi semua golongan dan partai politik",
       "Tidak boleh memiliki pendapat pribadi",
       "Wajib menjadi anggota partai",
       "Boleh memakai fasilitas kantor untuk kampanye"
     ],
     "answerIndex": 0,
-    "explanation": "Netralitas berarti pegawai ASN tidak memihak kepentingan politik tertentu dalam melaksanakan tugas pelayanan publik. Dasar: UU 20/2023 Penjelasan Pasal 2 huruf f.",
+    "explanation": "Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik (Pasal 9 ayat (2) UU 20/2023).",
     "source": {
-      "title": "Materi buatan sendiri: kode etik ASN",
-      "reference": "UU 20/2023 Penjelasan Pasal 2 huruf f"
+      "title": "UU 20/2023 Pasal 9 ayat (2)",
+      "reference": "UU 20/2023 Pasal 9 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 9 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "Pegawai ASN harus bebas dari pengaruh dan intervensi semua golongan dan partai politik."
+        }
+      ]
+    }
   },
   {
     "id": "asn-04-pelayanan-publik",
@@ -132,20 +142,30 @@
     "account": "nusantara.pintar",
     "question": "Akuntabel dalam nilai dasar ASN berarti…",
     "options": [
-      "Bertanggung jawab atas kinerja dan tindakan kepada pihak yang berwenang",
+      "bertanggung jawab atas kepercayaan yang diberikan",
       "Selalu menurut atasan tanpa bertanya",
       "Menyimpan informasi untuk diri sendiri",
       "Bekerja tanpa target"
     ],
     "answerIndex": 0,
-    "explanation": "Akuntabel berarti bertanggung jawab atas kinerja dan tindakan kepada pihak yang berwenang, bukan sekadar patuh tanpa pertimbangan. Dasar: UU 20/2023 Pasal 4.",
+    "explanation": "Akuntabel: bertanggung jawab atas kepercayaan yang diberikan (Pasal 4 huruf b UU 20/2023).",
     "source": {
-      "title": "Materi buatan sendiri: nilai dasar ASN",
-      "reference": "UU 20/2023 Pasal 4"
+      "title": "UU 20/2023 Pasal 4 huruf b",
+      "reference": "UU 20/2023 Pasal 4 huruf b"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 4 huruf b",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-lengkap.md",
+          "quote": "b. akuntabel, yaitu bertanggung jawab atas kepercayaan yang diberikan, meliputi: 1. melaksanakan tugas dengan JUJur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi; 2. menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien; dan 3. tidak menyalahgunakan kewenangan jabatan;"
+        }
+      ]
+    }
   },
   {
     "id": "asn-04-kompeten",

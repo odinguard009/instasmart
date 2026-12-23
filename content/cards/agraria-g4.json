@@ -1421,7 +1421,7 @@
     "topicId": "agraria",
     "subTopicId": "hak-atas-tanah",
     "account": "tanah.kita",
-    "question": "Pajak bumi dan bangunan merupakan…",
+    "question": "Menurut UU 1/2022, Pajak Bumi dan Bangunan Perdesaan dan Perkotaan (PBB-P2) merupakan…",
     "options": [
       "pajak penghasilan",
       "pajak internasional sesuai ketentuan",
@@ -1430,14 +1430,24 @@
       "pajak daerah atas tanah dan bangunan"
     ],
     "answerIndex": 4,
-    "explanation": "PBB.",
+    "explanation": "UU 1/2022 Pasal 4: (2) Pajak yang dipungut oleh pemerintah kabupaten/kota terdiri atas: a. PBB-P2; b. BPHTB: c. PBJT; d. Pajak Reklame: e. PAT; f. Pajak MBLB; g. Pajak Sarang Burung Walet; h. Opsen PKB; dan i. Opsen BBNKB. (3) Pajak sebagaimana dimaksud pada ayat (1) dan ayat (2) dipungut oleh Daerah yang setingkat dengan Daerah provinsi yang tidak terbagi dalam Daerah kabupaten/kota otonom.",
     "source": {
-      "title": "Latihan buatan sendiri (UUPA UU 5/1960; PP 24/1997 tentang pendaftaran tanah; hak atas tanah)",
-      "reference": "UU 5/1960; PP 24/1997 (belum dicek ke naskah resmi)"
+      "title": "UU 1/2022",
+      "reference": "UU 1/2022 Pasal 4"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 1/2022 Pasal 4",
+      "quotes": [
+        {
+          "sourceFile": "uu-1-2022-hkpd-teks-pasal.md",
+          "quote": "(2) Pajak yang dipungut oleh pemerintah kabupaten/kota terdiri atas: a. PBB-P2; b. BPHTB: c. PBJT; d. Pajak Reklame: e. PAT; f. Pajak MBLB; g. Pajak Sarang Burung Walet; h. Opsen PKB; dan i. Opsen BBNKB. (3) Pajak sebagaimana dimaksud pada ayat (1) dan ayat (2) dipungut oleh Daerah yang setingkat dengan Daerah provinsi yang tidak terbagi dalam Daerah kabupaten/kota otonom."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-g4-051",

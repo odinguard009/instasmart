@@ -40,23 +40,33 @@
     "topicId": "dagang-bisnis",
     "subTopicId": "perseroan",
     "account": "pasal.dagang",
-    "question": "Organ perseroan yang memegang kekuasaan tertinggi adalah…",
+    "question": "Organ perseroan terbatas yang mempunyai wewenang yang tidak diberikan kepada Direksi maupun Dewan Komisaris disebut…",
     "options": [
       "direksi",
-      "Rapat Umum Pemegang Saham (RUPS)",
+      "RUPS",
       "komisaris",
       "notaris",
       "pengadilan"
     ],
     "answerIndex": 1,
-    "explanation": "RUPS organ tertinggi.",
+    "explanation": "UU 40/2007 Pasal 75 ayat (1): (1) RUPS mempunyai wewenang yang tidak diberikan kepada Direksi atau Dewan Komisaris, dalam batas yang ditentukan dalam Undang-Undang ini dan/atau anggaran dasar.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 40/2007 tentang PT, UU 37/2004 tentang Kepailitan dan PKPU, KUHD)",
-      "reference": "UU 40/2007 jo. UU 6/2023 (Cipta Kerja); UU 37/2004; KUHD (belum dicek ke naskah resmi)"
+      "title": "UU 40/2007",
+      "reference": "UU 40/2007 Pasal 75 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 40/2007 Pasal 75 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-40-2007-pt-teks-pasal.md",
+          "quote": "(1) RUPS mempunyai wewenang yang tidak diberikan kepada Direksi atau Dewan Komisaris, dalam batas yang ditentukan dalam Undang-Undang ini dan/atau anggaran dasar."
+        }
+      ]
+    }
   },
   {
     "id": "dagang-bisnis-g2-003",

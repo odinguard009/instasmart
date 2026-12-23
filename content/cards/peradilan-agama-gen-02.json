@@ -1424,18 +1424,28 @@
       "jaksa",
       "kepala desa",
       "camat",
-      "wali hakim bila wali nasab tidak ada",
+      "wali hakim bila wali nasab tidak ada atau tidak mungkin dihadirkan",
       "hakim MA"
     ],
     "answerIndex": 3,
-    "explanation": "Wali hakim (PA/KUA).",
+    "explanation": "Penetapan wali hakim dilakukan bila wali nasab tidak ada atau tidak mungkin dihadirkan (Pasal 23 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009, KHI Inpres 1/1991, UU 16/2019)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 (Pasal 49); Kompilasi Hukum Islam (Inpres 1/1991) (belum dicek ke naskah resmi)"
+      "title": "KHI Pasal 23 ayat (1)",
+      "reference": "KHI Pasal 23 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KHI Pasal 23 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "khi-inpres-1-1991-lengkap.md",
+          "quote": "Wali hakim baru dapat bertindak sebagai wali ni kah apabila wali nasab tidak ada atau tidak\nmungkin menghadirkannya atau tidak diketahui tempat  tinggalnya atau gaib atau adlal atau\nenggan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-gen2-050",

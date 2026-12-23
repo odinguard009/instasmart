@@ -99,3 +99,7 @@
 
 
 > Rendah hati bermakna kesadaran akan keterbatasan kemampuan diri, jauh dari kesempurnaan dan terhindar dari setiap bentuk keangkuhan. Rendah hati akan mendorong terbentuknya sikap realistis, mau membuka diri untuk terus belajar, menghargai pendapat orang lain, menumbuh kembangkan sikap tenggang rasa, serta mewujudkan kesederhanaan, penuh rasa syukur dan ikhlas di dalam mengemban tugas.
+
+## Judul keputusan (halaman sampul PDF, dibaca 23 Desember 2026)
+
+> KEPUTUSAN BERSAMA KETUA MAHKAMAH AGUNG RI DAN KETUA KOMISI YUDISIAL RI NOMOR : 047/KMA/SKB/IV/2009 02/SKB/P.KY/IV/2009 TENTANG KODE ETIK DAN PEDOMAN PERILAKU HAKIM

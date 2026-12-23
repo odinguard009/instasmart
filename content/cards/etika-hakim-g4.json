@@ -276,23 +276,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Hakim yang melanggar kode etik dapat dikenai sanksi berupa…",
+    "question": "Menurut Peraturan Bersama MA dan KY 2012, sanksi berat bagi hakim antara lain…",
     "options": [
       "kenaikan jabatan",
-      "teguran lisan atau tertulis hingga pemberhentian",
+      "pemberhentian tetap dengan hak pensiun",
       "hadiah",
       "penghargaan negara dalam ketentuan yang berlaku",
       "tambahan cuti"
     ],
     "answerIndex": 1,
-    "explanation": "Sanksi etik (perlu dicek).",
+    "explanation": "Sanksi berat antara lain pemberhentian tetap dengan hak pensiun dan pemberhentian tidak dengan hormat (Pasal 19 ayat (4)).",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "PB MA-KY 2012 Pasal 19 ayat (4)",
+      "reference": "PB MA-KY 2012 Pasal 19 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PB MA-KY 2012 Pasal 19 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "pb-2012-panduan-penegakan-kepph.md",
+          "quote": "(4) Sanksi berat terdiri dari: a. pembebasan dari jabatan; b. Hakim nonpalu lebih dari 6 (enam) bulan dan paling lama 2 (dua) tahun; c. penurunan pangkat pada pangkat yang setingkat lebih rendah untuk paling lama 3 (tiga) tahun; d. pemberhentian tetap dengan hak pensiun; e. pemberhentian tidak dengan hormat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-012",
@@ -546,14 +556,24 @@
       "Kepolisian semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Pengawasan hakim (perlu dicek).",
+    "explanation": "Pengawasan hakim dilakukan Komisi Yudisial dan Mahkamah Agung (Pasal 39 sampai 41 UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (etika dan pedoman perilaku hakim: KEPPH, UUD NRI 1945 Pasal 24B, asas peradilan)",
-      "reference": "Keputusan Bersama KY dan MA tentang KEPPH; UUD NRI 1945 Pasal 24B; UU 18/2011 (perlu dicek naskah resmi)"
+      "title": "UU 48/2009 Pasal 41 ayat (1)",
+      "reference": "UU 48/2009 Pasal 41 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 41 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "Dalam melaksanakan pengawasan sebagaimana dimaksud dalam Pasal 39 dan Pasal 40, Komisi Yudisial dan/atau Mahkamah Agung wajib:"
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-g4-022",

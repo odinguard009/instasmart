@@ -621,23 +621,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "kepph",
     "account": "pakhoot.bijak",
-    "question": "Sanksi pelanggaran KEPPH dapat berupa…",
+    "question": "Menurut Peraturan Bersama MA dan KY 2012, sanksi ringan bagi hakim antara lain…",
     "options": [
       "hadiah",
       "hukuman mati",
       "kenaikan pangkat",
       "penyerahan kepada jaksa saja",
-      "teguran lisan, tertulis, hingga pemberhentian"
+      "teguran lisan dan teguran tertulis"
     ],
     "answerIndex": 4,
-    "explanation": "Sanksi etik diatur dalam KEPPH dan UU KY.",
+    "explanation": "Sanksi ringan: teguran lisan, teguran tertulis, dan pernyataan tidak puas secara tertulis (Pasal 19 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "PB MA-KY 2012 Pasal 19 ayat (2)",
+      "reference": "PB MA-KY 2012 Pasal 19 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PB MA-KY 2012 Pasal 19 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "pb-2012-panduan-penegakan-kepph.md",
+          "quote": "(2) Sanksi ringan terdiri dari: a. teguran lisan; b. teguran tertulis; c. pernyataan tidak puas secara tertulis."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-023",
@@ -737,23 +747,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Asas sederhana, cepat, dan biaya ringan dalam peradilan tercantum dalam…",
+    "question": "Menurut Pasal 2 ayat (4) UU 48/2009, peradilan dilakukan dengan…",
     "options": [
       "UU Pajak Pasal 2",
       "KUHP Pasal 2",
-      "UU 48/2009 Pasal 2",
+      "sederhana, cepat, dan biaya ringan",
       "UUD Pasal 2A",
       "KUHAP Pasal 2"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 2 UU 48/2009: peradilan sederhana, cepat, biaya ringan.",
+    "explanation": "Peradilan dilakukan dengan sederhana, cepat, dan biaya ringan (Pasal 2 ayat (4) UU 48/2009).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 2 ayat (4)",
+      "reference": "UU 48/2009 Pasal 2 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 2 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(4) Peradilan dilakukan dengan sederhana, cepat, dan biaya ringan."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-027",
@@ -785,23 +805,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Sidang pengadilan pada prinsipnya terbuka untuk umum sesuai…",
+    "question": "Menurut Pasal 13 ayat (1) UU 48/2009, semua sidang pemeriksaan pengadilan pada prinsipnya…",
     "options": [
       "UU 48/2009 Pasal 14",
       "UU 48/2009 Pasal 25",
-      "UU 48/2009 Pasal 13",
+      "terbuka untuk umum, kecuali undang-undang menentukan lain",
       "UU 48/2009 Pasal 1",
       "UU 48/2009 Pasal 20"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 13 UU 48/2009: sidang terbuka untuk umum.",
+    "explanation": "Semua sidang pemeriksaan pengadilan terbuka untuk umum, kecuali undang-undang menentukan lain (Pasal 13 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 13 ayat (1)",
+      "reference": "UU 48/2009 Pasal 13 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 13 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(1) Semua sidang pemeriksaan pengadilan adalah terbuka untuk umum, kecuali undang-undang menentukan lain."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-030",
@@ -879,23 +909,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Asas hakim wajib menggali nilai hukum dan rasa keadilan yang hidup di masyarakat tercantum dalam…",
+    "question": "Menurut Pasal 5 ayat (1) UU 48/2009, hakim wajib menggali, mengikuti, dan memahami…",
     "options": [
-      "UU 48/2009 Pasal 5 ayat (1)",
+      "nilai-nilai hukum dan rasa keadilan yang hidup dalam masyarakat",
       "UU 48/2009 Pasal 25",
       "KUHAP Pasal 1",
       "UUD Pasal 28",
       "UU 48/2009 Pasal 1"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 5 ayat (1) UU 48/2009: hakim menggali nilai dan rasa keadilan.",
+    "explanation": "Hakim wajib menggali, mengikuti, dan memahami nilai hukum dan rasa keadilan yang hidup dalam masyarakat (Pasal 5 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 5 ayat (1)",
+      "reference": "UU 48/2009 Pasal 5 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 5 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(1) Hakim dan hakim konstitusi wajib menggali, mengikuti, dan memahami nilai-nilai hukum dan rasa keadilan yang hidup dalam masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-034",
@@ -903,23 +943,33 @@
     "topicId": "etika-hakim",
     "subTopicId": "asas-peradilan",
     "account": "pakhoot.bijak",
-    "question": "Hakim tidak boleh menolak perkara dengan alasan hukum tidak ada, sesuai…",
+    "question": "Menurut Pasal 10 ayat (1) UU 48/2009, pengadilan dilarang menolak memeriksa perkara dengan dalih…",
     "options": [
-      "UU 48/2009 Pasal 10",
+      "bahwa hukum tidak ada atau kurang jelas",
       "UU 48/2009 Pasal 12",
       "UU 48/2009 Pasal 14",
       "UU 48/2009 Pasal 9",
       "UU 48/2009 Pasal 11"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 10 UU 48/2009: hakim tidak boleh menolak perkara.",
+    "explanation": "Pengadilan dilarang menolak perkara dengan dalih hukum tidak ada atau kurang jelas (Pasal 10 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (KEPPH/SKB MA-KY 2009, UU 48/2009)",
-      "reference": "Keputusan Bersama MA dan KY tentang KEPPH; UU 48/2009 (belum dicek ke naskah resmi)"
+      "title": "UU 48/2009 Pasal 10 ayat (1)",
+      "reference": "UU 48/2009 Pasal 10 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 10 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kehakiman-lengkap.md",
+          "quote": "(1) Pengadilan dilarang menolak untuk memeriksa, mengadili, dan memutus suatu perkara yang diajukan dengan dalih bahwa hukum tidak ada atau kurang jelas, melainkan wajib untuk memeriksa dan mengadilinya."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-gen-035",

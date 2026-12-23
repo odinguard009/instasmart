@@ -1577,7 +1577,7 @@
       "Bank Indonesia menurut ketentuan lain",
       "BPK",
       "KPU",
-      "KLHK atau kementerian yang berwenang",
+      "kementerian yang menyelenggarakan urusan lingkungan hidup",
       "Komnas HAM"
     ],
     "answerIndex": 3,
@@ -1596,23 +1596,33 @@
     "topicId": "lingkungan",
     "subTopicId": "asas-lingkungan",
     "account": "bumi.hijau",
-    "question": "Lembaga pemerintah yang menangani lingkungan hidup di tingkat nasional adalah…",
+    "question": "Setelah pemisahan KLHK tahun 2024, urusan lingkungan hidup di tingkat nasional ditangani oleh…",
     "options": [
-      "Kementerian Lingkungan Hidup dan Kehutanan",
+      "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
       "Kementerian Agama",
       "Kementerian Perdagangan atau sejenisnya",
       "Kementerian Pendidikan",
       "Kementerian Pertanian"
     ],
     "answerIndex": 0,
-    "explanation": "Kementerian lingkungan hidup.",
+    "explanation": "Sejak 2024 KLHK dipisah. Kementerian Lingkungan Hidup dan Kehutanan (KLHK) resmi dipisah menjadi dua entitas baru: Kementerian Kehutanan dan Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 32/2009 tentang PPLH, UU 18/2008 tentang Pengelolaan Sampah)",
-      "reference": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (belum dicek ke naskah resmi)"
+      "title": "Perpres 139/2024",
+      "reference": "Perpres 139/2024 (dikutip naskah Kementerian Kehutanan, 1.1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "Perpres 139/2024 (dikutip naskah Kementerian Kehutanan, 1.1)",
+      "quotes": [
+        {
+          "sourceFile": "pemisahan-klhk-2024.md",
+          "quote": "Kementerian Lingkungan Hidup dan Kehutanan (KLHK) resmi dipisah menjadi dua entitas baru: Kementerian Kehutanan dan Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup."
+        }
+      ]
+    }
   },
   {
     "id": "lingkungan-g3-057",

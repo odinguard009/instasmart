@@ -458,14 +458,24 @@
       "sidang pemilu"
     ],
     "answerIndex": 0,
-    "explanation": "Hukuman disiplin militer (perlu dicek UU 25/2014).",
+    "explanation": "Pelanggaran disiplin diselesaikan dengan Hukuman Disiplin Militer; jenisnya diatur Pasal 9 UU 25/2014.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "UU 25/2014 Pasal 9",
+      "reference": "UU 25/2014 Pasal 9"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 9",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "Jenis Hukuman Disiplin Militer terdiri atas:\na. teguran;\nb. penahanan disiplin ringan paling lama 14 (empat belas) hari; atau\nc. penahanan disiplin berat paling lama 21 (dua puluh satu) hari."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-016",
@@ -478,18 +488,28 @@
       "polisi lalu lintas atau sejenisnya",
       "hakim sipil",
       "jaksa sipil",
-      "atasan yang berwenang",
+      "atasan yang berhak menghukum",
       "RT setempat"
     ],
     "answerIndex": 3,
-    "explanation": "Hukuman disiplin.",
+    "explanation": "Hukuman Disiplin Militer dijatuhkan oleh atasan yang berhak menghukum (Pasal 1 angka 4 UU 25/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "UU 25/2014 Pasal 1 angka 4",
+      "reference": "UU 25/2014 Pasal 1 angka 4"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 1 angka 4",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "4. Hukuman Disiplin Militer adalah hukuman yang dijatuhkan oleh atasan yang berhak menghukum kepada bawahan yang berada di bawah wewenang komandonya karena melakukan pelanggaran Hukum Disiplin Militer."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-017",
@@ -506,14 +526,24 @@
       "tilang"
     ],
     "answerIndex": 0,
-    "explanation": "Pidana tambahan militer (perlu dicek).",
+    "explanation": "Pemecatan dari dinas militer adalah salah satu pidana tambahan menurut Pasal 6 KUHPM.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "b. Pidana-pidana tambahan: ke-1 Pemecatan dari dinas militer dengan atau tanpa pencabutan haknya untuk memasuki Angkatan Bersenjata;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-018",
@@ -525,19 +555,29 @@
     "options": [
       "denda administratif saja sesuai ketentuan",
       "penyitaan rumah",
-      "pidana mati, penjara, kurungan, dan denda",
+      "pidana mati, penjara, kurungan, dan tutupan",
       "pencabutan SIM saja",
       "teguran lisan saja"
     ],
     "answerIndex": 2,
-    "explanation": "Pidana pokok militer (perlu dicek).",
+    "explanation": "Pidana utama menurut Pasal 6 KUHPM: mati, penjara, kurungan, dan tutupan. Denda tidak termasuk daftar tersebut.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "a. Pidana-pidana utama: ke-1 Pidana mati; ke-2 Pidana penjara; ke-3 Pidana kurungan; ke-4 Pidana tutupan (UU No 20 Tahun 1946)."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-019",
@@ -547,21 +587,31 @@
     "account": "mahmil.notes",
     "question": "Desersi adalah tindak pidana militer berupa…",
     "options": [
-      "meninggalkan dinas tanpa izin dalam waktu tertentu dengan maksud tidak kembali",
+      "tidak hadir tanpa izin lebih dari tiga puluh hari (damai), atau pergi dengan maksud menarik diri selamanya dari kewajiban dinas",
       "cuti yang disetujui",
       "mengikuti pelatihan",
       "bekerja di kantor sipil",
       "pulang ke rumah saat libur menurut ketentuan lain"
     ],
     "answerIndex": 0,
-    "explanation": "Desersi (perlu dicek pasal).",
+    "explanation": "Pasal 87 KUHPM: desersi mencakup pergi dengan maksud menarik diri selamanya, atau ketidakhadiran tanpa izin lebih lama dari batas (30 hari waktu damai).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 87",
+      "reference": "KUHPM Pasal 87"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 87",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Diancam karena desersi, militer : Ke-1: Yang pergi dengan maksud menarik diri untuk selamanya dari kewajiban-kewajiban dinasnya, menghindari bahaya perang, menyeberang ke musuh, atau memasuki dinas militer pada suatu negara atau kekuasaan lain tanpa dibenarkan untuk itu; Ke-2: Yang karena salahnya atau dengan sengaja melakukan ketidakhadiran tanpa izin dalam waktu damai lebih lama dari tiga puluh hari, dalam waktu perang lebih lama dari empat hari;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-020",
@@ -569,23 +619,33 @@
     "topicId": "peradilan-militer",
     "subTopicId": "peradilan-militer-umum",
     "account": "mahmil.notes",
-    "question": "Insubordinasi dalam militer berarti…",
+    "question": "Menurut Pasal 106 KUHPM, perbuatan yang diancam sebagai insubordinasi dengan tindakan nyata antara lain…",
     "options": [
       "melaporkan kesalahan atasan",
       "menolak perintah yang melanggar hukum atau sejenisnya",
-      "tidak mematuhi perintah atasan yang sah",
+      "menyerang atau melawan atasan dengan kekerasan atau ancaman kekerasan",
       "menjawab atasan dengan sopan",
       "mengajukan pendapat"
     ],
     "answerIndex": 2,
-    "explanation": "Insubordinasi (perlu dicek).",
+    "explanation": "Pasal 106 KUHPM: insubordinasi dengan tindakan nyata antara lain menyerang atau melawan atasan dengan kekerasan atau ancamannya.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 106",
+      "reference": "KUHPM Pasal 106"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 106",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Militer, yang sengaja dengan tindakan nyata, menyerang seseorang atasan, melawannya dengan kekerasan atau ancaman kekerasan, merampas kemerdekaannya untuk bertindak, ataupun memaksanya dengan kekerasan atau ancaman kekerasan untuk melaksanakan atau mengabaikan suatu pekerjaan dinas, diancam karena insubordinasi dengan tindakan nyata dengan pidana penjara maksimum sembilan tahun."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-021",
@@ -1157,23 +1217,33 @@
     "topicId": "peradilan-militer",
     "subTopicId": "peradilan-militer-umum",
     "account": "mahmil.notes",
-    "question": "Pengadilan militer berkedudukan di…",
+    "question": "Menurut Pasal 14 ayat (2) UU 31/1997, tempat kedudukan pengadilan militer selain Pengadilan Militer Utama ditetapkan dengan…",
     "options": [
       "setiap pasar",
       "setiap RT",
-      "kota-kota tertentu sesuai wilayah TNI",
+      "Keputusan Panglima",
       "setiap sekolah menurut ketentuan lain",
       "setiap desa"
     ],
     "answerIndex": 2,
-    "explanation": "Kedudukan pengadilan militer (perlu dicek).",
+    "explanation": "Tempat kedudukan pengadilan selain Pengadilan Militer Utama ditetapkan dengan Keputusan Panglima (Pasal 14 ayat (2)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "UU 31/1997 Pasal 14 ayat (2)",
+      "reference": "UU 31/1997 Pasal 14 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/1997 Pasal 14 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer-lengkap.md",
+          "quote": "(2) Nama, tempat kedudukan, dan daerah hukum pengadilan lainnya\nditetapkan dengan Keputusan Panglima."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-040",
@@ -1190,14 +1260,24 @@
       "gelar kehormatan"
     ],
     "answerIndex": 2,
-    "explanation": "Pemberhentian (perlu dicek).",
+    "explanation": "Pemecatan dari dinas militer adalah pidana tambahan menurut Pasal 6 KUHPM.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "b. Pidana-pidana tambahan: ke-1 Pemecatan dari dinas militer dengan atau tanpa pencabutan haknya untuk memasuki Angkatan Bersenjata;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-041",
@@ -1245,18 +1325,28 @@
       "menjatuhkan pidana mati",
       "menjual senjata",
       "menutup pengadilan",
-      "menjatuhkan hukuman disiplin sesuai batas kewenangan",
+      "menjatuhkan Hukuman Disiplin Militer sesuai wewenang",
       "menjatuhkan denda negara sesuai ketentuan"
     ],
     "answerIndex": 3,
-    "explanation": "Komandan satuan (perlu dicek).",
+    "explanation": "Ankum berwenang menjatuhkan hukuman disiplin kepada Militer di bawah komandonya sesuai jenjang wewenangnya (Pasal 21).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; UU 2/2002 tentang Polri)",
-      "reference": "UU 31/1997; UU 34/2004; UU 2/2002 (belum dicek ke naskah resmi)"
+      "title": "UU 25/2014 Pasal 21 ayat (1)",
+      "reference": "UU 25/2014 Pasal 21 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 21 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "Ankum berwenang penuh sebagaimana dimaksud dalam Pasal 20 huruf a, mempunyai wewenang menjatuhkan semua jenis Hukuman Disiplin Militer kepada Militer yang berada di bawah wewenang komandonya."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g5-043",

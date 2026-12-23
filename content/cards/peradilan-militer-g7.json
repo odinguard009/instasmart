@@ -110,23 +110,33 @@
     "topicId": "peradilan-militer",
     "subTopicId": "peradilan-militer-umum",
     "account": "mahmil.notes",
-    "question": "Hakim militer dalam majelis biasanya terdiri dari…",
+    "question": "Menurut Pasal 15 ayat (1) UU 31/1997, Pengadilan Militer bersidang pada tingkat pertama dengan susunan hakim…",
     "options": [
       "pedagang",
-      "hakim ketua dan hakim anggota yang berpangkat militer atau sarjana hukum",
+      "1 (satu) orang Hakim Ketua dan 2 (dua) orang Hakim Anggota",
       "pegawai bank dalam ketentuan yang berlaku",
       "pejabat desa",
       "guru sekolah"
     ],
     "answerIndex": 1,
-    "explanation": "Susunan majelis (perlu dicek).",
+    "explanation": "Pasal 15 ayat (1): 1 Hakim Ketua dan 2 Hakim Anggota, dihadiri Oditur, dibantu Panitera.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara dan disiplin militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM (perlu dicek naskah resmi)"
+      "title": "UU 31/1997 Pasal 15 ayat (1)",
+      "reference": "UU 31/1997 Pasal 15 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/1997 Pasal 15 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer-lengkap.md",
+          "quote": "(1) Pengadilan Militer dan Pengadilan Militer Tinggi bersidang untuk\nmemeriksa dan memutuskan perkara pidana pada tingkat pertama\ndengan 1 (satu) orang Hakim Ketua dan 2 (dua) orang Hakim\nAnggota yang dihadiri 1 (satu) orang Oditur Militer/Oditur Militer\nTinggi dan dibantu 1 (satu) orang Panitera."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g7-005",
@@ -292,19 +302,29 @@
     "options": [
       "pengadilan agama",
       "pengadilan pajak",
-      "hukuman disiplin oleh atasan yang berwenang",
+      "hukuman disiplin oleh atasan yang berhak menghukum",
       "pengadilan niaga",
       "pengadilan perdata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Hukuman disiplin (perlu dicek).",
+    "explanation": "Pelanggaran Hukum Disiplin Militer dijatuhi hukuman disiplin oleh atasan yang berhak menghukum.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara dan disiplin militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM (perlu dicek naskah resmi)"
+      "title": "UU 25/2014 Pasal 1 angka 4",
+      "reference": "UU 25/2014 Pasal 1 angka 4"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 1 angka 4",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "4. Hukuman Disiplin Militer adalah hukuman yang dijatuhkan oleh atasan yang berhak menghukum kepada bawahan yang berada di bawah wewenang komandonya karena melakukan pelanggaran Hukum Disiplin Militer."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g7-012",
@@ -314,21 +334,31 @@
     "account": "mahmil.notes",
     "question": "Pidana disiplin militer bersifat…",
     "options": [
-      "administratif internal dalam lingkungan militer",
+      "pembinaan dan penertiban secara internal",
       "pidana penjara seumur hidup dalam ketentuan yang berlaku",
       "pidana kerja sosial semata",
       "pidana mati",
       "pidana denda negara"
     ],
     "answerIndex": 0,
-    "explanation": "Disiplin militer (perlu dicek).",
+    "explanation": "Hakikat Hukum Disiplin Militer adalah pembinaan dan penertiban secara internal (Pasal 3).",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara dan disiplin militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM (perlu dicek naskah resmi)"
+      "title": "UU 25/2014 Pasal 3",
+      "reference": "UU 25/2014 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 3",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "Hakikat Hukum Disiplin Militer merupakan pembinaan dan penertiban secara internal yang berkaitan dengan Hukum Disiplin Militer."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g7-013",
@@ -393,14 +423,24 @@
       "cuti"
     ],
     "answerIndex": 1,
-    "explanation": "Pidana tambahan (perlu dicek).",
+    "explanation": "Pemecatan dari dinas militer adalah pidana tambahan menurut Pasal 6 KUHPM.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara dan disiplin militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM (perlu dicek naskah resmi)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "b. Pidana-pidana tambahan: ke-1 Pemecatan dari dinas militer dengan atau tanpa pencabutan haknya untuk memasuki Angkatan Bersenjata;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g7-016",

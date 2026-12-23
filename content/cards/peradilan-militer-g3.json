@@ -435,14 +435,24 @@
       "pemecatan dari dinas militer"
     ],
     "answerIndex": 4,
-    "explanation": "KUHPM Pasal 6 ayat pidana tambahan ke-1: pemecatan dari dinas militer dengan atau tanpa pencabutan hak untuk memasuki Angkatan Bersenjata.",
+    "explanation": "Pemecatan dari dinas militer adalah salah satu pidana tambahan menurut Pasal 6 KUHPM.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "KUHPM Pasal 6 (teks Wikisource; perubahan terbaru belum dicek ke sumber resmi)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "b. Pidana-pidana tambahan: ke-1 Pemecatan dari dinas militer dengan atau tanpa pencabutan haknya untuk memasuki Angkatan Bersenjata;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-016",
@@ -454,19 +464,29 @@
     "options": [
       "bonus",
       "cuti",
-      "pidana mati, penjara, kurungan, atau denda",
+      "pidana mati, penjara, kurungan, dan tutupan",
       "kenaikan pangkat atau sejenisnya",
       "bebas tugas"
     ],
     "answerIndex": 2,
-    "explanation": "Pidana pokok militer.",
+    "explanation": "Pidana utama menurut Pasal 6 KUHPM: mati, penjara, kurungan, dan tutupan. Denda tidak termasuk daftar tersebut.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997; UU 34/2004; UU 25/2014 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "a. Pidana-pidana utama: ke-1 Pidana mati; ke-2 Pidana penjara; ke-3 Pidana kurungan; ke-4 Pidana tutupan (UU No 20 Tahun 1946)."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-017",
@@ -655,19 +675,29 @@
     "options": [
       "pengacara umum",
       "hakim MA",
-      "atasan yang berwenang sesuai UU 25/2014",
+      "atasan yang berhak menghukum",
       "jaksa KPK",
       "panitera pengadilan negeri menurut ketentuan lain"
     ],
     "answerIndex": 2,
-    "explanation": "Hukum disiplin militer.",
+    "explanation": "Hukuman Disiplin Militer dijatuhkan oleh atasan yang berhak menghukum (Pasal 1 angka 4 UU 25/2014).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 25/2014 Pasal 21 sampai Pasal 23 (Ankum)"
+      "title": "UU 25/2014 Pasal 1 angka 4",
+      "reference": "UU 25/2014 Pasal 1 angka 4"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 1 angka 4",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "4. Hukuman Disiplin Militer adalah hukuman yang dijatuhkan oleh atasan yang berhak menghukum kepada bawahan yang berada di bawah wewenang komandonya karena melakukan pelanggaran Hukum Disiplin Militer."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-024",
@@ -675,23 +705,33 @@
     "topicId": "peradilan-militer",
     "subTopicId": "acara-militer",
     "account": "mahmil.notes",
-    "question": "Prajurit yang melakukan desersi (meninggalkan kesatuan) dapat dijatuhi…",
+    "question": "Menurut Pasal 87 KUHPM, ketidakhadiran tanpa izin dalam waktu damai diancam sebagai desersi jika lebih lama dari…",
     "options": [
       "penghargaan",
       "kenaikan pangkat atau sejenisnya",
       "bonus",
       "pujian",
-      "pidana sesuai KUHPM"
+      "tiga puluh hari"
     ],
     "answerIndex": 4,
-    "explanation": "KUHPM Pasal 87 ayat (1): desersi diancam dengan pidana sesuai ketentuan pasal tersebut.",
+    "explanation": "Dalam waktu damai, ketidakhadiran tanpa izin yang sengaja atau karena salahnya lebih lama dari tiga puluh hari diancam sebagai desersi (Pasal 87).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "KUHPM (teks Wikisource; perubahan terbaru belum dicek ke sumber resmi)"
+      "title": "KUHPM Pasal 87",
+      "reference": "KUHPM Pasal 87"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 87",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Diancam karena desersi, militer : Ke-1: Yang pergi dengan maksud menarik diri untuk selamanya dari kewajiban-kewajiban dinasnya, menghindari bahaya perang, menyeberang ke musuh, atau memasuki dinas militer pada suatu negara atau kekuasaan lain tanpa dibenarkan untuk itu; Ke-2: Yang karena salahnya atau dengan sengaja melakukan ketidakhadiran tanpa izin dalam waktu damai lebih lama dari tiga puluh hari, dalam waktu perang lebih lama dari empat hari;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-025",
@@ -1531,18 +1571,28 @@
       "pejabat negara lain",
       "pemilih",
       "warga sipil di sekitar atau sejenisnya",
-      "bawahannya sesuai aturan",
+      "Militer yang berada di bawah wewenang komandonya",
       "anggota DPR"
     ],
     "answerIndex": 3,
-    "explanation": "Kewenangan komandan.",
+    "explanation": "Ankum berwenang atas Militer yang berada di bawah wewenang komandonya (Pasal 23 ayat (1)).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997; UU 34/2004; UU 25/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 25/2014 Pasal 23 ayat (1)",
+      "reference": "UU 25/2014 Pasal 23 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 23 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "melakukan atau memerintahkan untuk melakukan pemeriksaan terhadap Militer yang berada di bawah wewenang komandonya;\nb. menjatuhkan"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-055",
@@ -1631,14 +1681,24 @@
       "gelar"
     ],
     "answerIndex": 2,
-    "explanation": "Pembangkangan.",
+    "explanation": "Ketidaktaatan yang disengaja terhadap perintah dinas diancam pidana penjara (Pasal 103 KUHPM).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997; UU 34/2004; UU 25/2014 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 103",
+      "reference": "KUHPM Pasal 103"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 103",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "Militer, yang menolak atau dengan sengaja tidak mentaati suatu perintah dinas, atau dengan semaunya melampaui perintah sedemikian itu, diancam karena ketidak- taatan yang disengaja, dengan pidana penjara maksimum dua tahun empat bulan."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-059",
@@ -1655,14 +1715,24 @@
       "cuti"
     ],
     "answerIndex": 1,
-    "explanation": "Desersi.",
+    "explanation": "Ketidakhadiran tanpa izin lebih lama dari batas Pasal 87 KUHPM diancam sebagai desersi.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997; UU 34/2004; UU 25/2014 (belum dicek ke naskah resmi)"
+      "title": "KUHPM Pasal 87",
+      "reference": "KUHPM Pasal 87"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 87",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Diancam karena desersi, militer : Ke-1: Yang pergi dengan maksud menarik diri untuk selamanya dari kewajiban-kewajiban dinasnya, menghindari bahaya perang, menyeberang ke musuh, atau memasuki dinas militer pada suatu negara atau kekuasaan lain tanpa dibenarkan untuk itu; Ke-2: Yang karena salahnya atau dengan sengaja melakukan ketidakhadiran tanpa izin dalam waktu damai lebih lama dari tiga puluh hari, dalam waktu perang lebih lama dari empat hari;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-060",
@@ -1786,14 +1856,24 @@
       "hadiah"
     ],
     "answerIndex": 3,
-    "explanation": "Hukuman disiplin berat.",
+    "explanation": "Jenis hukuman disiplin: teguran, penahanan disiplin ringan, atau penahanan disiplin berat (Pasal 9).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997; UU 34/2004; UU 25/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 25/2014 Pasal 9",
+      "reference": "UU 25/2014 Pasal 9"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 9",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "Jenis Hukuman Disiplin Militer terdiri atas:\na. teguran;\nb. penahanan disiplin ringan paling lama 14 (empat belas) hari; atau\nc. penahanan disiplin berat paling lama 21 (dua puluh satu) hari."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-065",
@@ -1806,18 +1886,28 @@
       "hukuman mati menurut ketentuan lain",
       "denda besar",
       "penjara",
-      "teguran tertulis",
+      "teguran",
       "pemecatan"
     ],
     "answerIndex": 3,
-    "explanation": "Hukuman disiplin ringan.",
+    "explanation": "Jenis hukuman disiplin paling ringan dalam Pasal 9 UU 25/2014 adalah teguran.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer, UU 34/2004 tentang TNI, UU 25/2014 tentang Hukum Disiplin Militer)",
-      "reference": "UU 31/1997; UU 34/2004; UU 25/2014 (belum dicek ke naskah resmi)"
+      "title": "UU 25/2014 Pasal 9",
+      "reference": "UU 25/2014 Pasal 9"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 9",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "Jenis Hukuman Disiplin Militer terdiri atas:\na. teguran;\nb. penahanan disiplin ringan paling lama 14 (empat belas) hari; atau\nc. penahanan disiplin berat paling lama 21 (dua puluh satu) hari."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g3-066",

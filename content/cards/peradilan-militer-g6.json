@@ -264,21 +264,31 @@
     "account": "mahmil.notes",
     "question": "Tindak pidana desersi adalah…",
     "options": [
-      "meninggalkan dinas tanpa izin dengan maksud tidak kembali",
+      "tidak hadir tanpa izin lebih dari tiga puluh hari (damai), atau pergi dengan maksud menarik diri selamanya dari kewajiban dinas",
       "mengikuti pendidikan",
       "bekerja di kantor sipil",
       "menjalankan cuti tahunan dalam ketentuan yang berlaku",
       "pindah tempat tinggal"
     ],
     "answerIndex": 0,
-    "explanation": "Desersi (perlu dicek).",
+    "explanation": "Pasal 87 KUHPM: desersi mencakup pergi dengan maksud menarik diri selamanya, atau ketidakhadiran tanpa izin lebih lama dari batas (30 hari waktu damai).",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "title": "KUHPM Pasal 87",
+      "reference": "KUHPM Pasal 87"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 87",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Diancam karena desersi, militer : Ke-1: Yang pergi dengan maksud menarik diri untuk selamanya dari kewajiban-kewajiban dinasnya, menghindari bahaya perang, menyeberang ke musuh, atau memasuki dinas militer pada suatu negara atau kekuasaan lain tanpa dibenarkan untuk itu; Ke-2: Yang karena salahnya atau dengan sengaja melakukan ketidakhadiran tanpa izin dalam waktu damai lebih lama dari tiga puluh hari, dalam waktu perang lebih lama dari empat hari;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g6-011",
@@ -286,23 +296,33 @@
     "topicId": "peradilan-militer",
     "subTopicId": "peradilan-militer-umum",
     "account": "mahmil.notes",
-    "question": "Insubordinasi dalam hukum militer berarti…",
+    "question": "Insubordinasi dengan tindakan nyata (Pasal 106 KUHPM) terjadi apabila militer dengan sengaja…",
     "options": [
       "pemilihan ketua",
       "kenaikan pangkat",
-      "pembangkangan terhadap atasan",
+      "menyerang atasan atau melawannya dengan kekerasan",
       "cuti melahirkan",
       "penghargaan negara dalam ketentuan yang berlaku"
     ],
     "answerIndex": 2,
-    "explanation": "Pembangkangan (perlu dicek).",
+    "explanation": "Pasal 106 KUHPM: insubordinasi dengan tindakan nyata antara lain menyerang atau melawan atasan dengan kekerasan atau ancamannya.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "title": "KUHPM Pasal 106",
+      "reference": "KUHPM Pasal 106"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 106",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Militer, yang sengaja dengan tindakan nyata, menyerang seseorang atasan, melawannya dengan kekerasan atau ancaman kekerasan, merampas kemerdekaannya untuk bertindak, ataupun memaksanya dengan kekerasan atau ancaman kekerasan untuk melaksanakan atau mengabaikan suatu pekerjaan dinas, diancam karena insubordinasi dengan tindakan nyata dengan pidana penjara maksimum sembilan tahun."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g6-012",
@@ -402,14 +422,24 @@
       "hak memilih"
     ],
     "answerIndex": 1,
-    "explanation": "Pidana tambahan (perlu dicek).",
+    "explanation": "Pemecatan dari dinas militer adalah salah satu pidana tambahan menurut Pasal 6 KUHPM.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "b. Pidana-pidana tambahan: ke-1 Pemecatan dari dinas militer dengan atau tanpa pencabutan haknya untuk memasuki Angkatan Bersenjata;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g6-017",
@@ -782,14 +812,24 @@
       "penghargaan negara"
     ],
     "answerIndex": 2,
-    "explanation": "Pidana tambahan (perlu dicek).",
+    "explanation": "Pemecatan dari dinas militer adalah pidana tambahan menurut Pasal 6 KUHPM.",
     "source": {
-      "title": "Latihan buatan sendiri (peradilan militer: UU 31/1997, UU 34/2004 tentang TNI, hukum acara militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi dan perubahannya)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "b. Pidana-pidana tambahan: ke-1 Pemecatan dari dinas militer dengan atau tanpa pencabutan haknya untuk memasuki Angkatan Bersenjata;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-militer-g6-035",

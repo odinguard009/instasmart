@@ -1326,14 +1326,24 @@
       "ada sita jaminan"
     ],
     "answerIndex": 2,
-    "explanation": "PK diajukan atas dasar tertentu terhadap putusan inkrah (Pasal 67 UU MA).",
+    "explanation": "UU 14/1985 Pasal 67: Permohonan peninjauan kembali putusan perkara perdata yang telah memperoleh kekuatan hukum tetap dapat diajukan hanya berdasarkan alasan-alasan sebagai berikut: a. apabila putusan didasarkan pada suatu kebohongan atau tipu muslihat pihak lawan yang diketahui setelah perkaranya diputus atau didasarkan pada bukti-bukti yang kemudian oleh hakim pidana dinyatakan palsu; b. apabila setelah perkara diputus, ditemukan surat-surat bukti",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
+      "title": "UU 14/1985",
       "reference": "UU 14/1985 Pasal 67"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 14/1985 Pasal 67",
+      "quotes": [
+        {
+          "sourceFile": "uu-14-1985-mahkamah-agung-kasasi-pk.md",
+          "quote": "Permohonan peninjauan kembali putusan perkara perdata yang telah memperoleh kekuatan hukum tetap dapat diajukan hanya berdasarkan alasan-alasan sebagai berikut: a. apabila putusan didasarkan pada suatu kebohongan atau tipu muslihat pihak lawan yang diketahui setelah perkaranya diputus atau didasarkan pada bukti-bukti yang kemudian oleh hakim pidana dinyatakan palsu; b. apabila setelah perkara diputus, ditemukan surat-surat bukti"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-053",
@@ -1850,14 +1860,24 @@
       "ditolak"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 124 HIR: gugatan gugur bila penggugat tidak hadir dan tidak mengutus.",
+    "explanation": "HIR Pasal 124: Jika penggugat tidak datang menghadap pengadilan negeri pada hari yang ditentukan itu, meskipun ia dipanggil secara sah, pula tidak menyuruh orang lain menghadap sebagai wakil wakilnya, maka tuntutannya dianggap gugur",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
+      "title": "HIR",
       "reference": "HIR Pasal 124"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "HIR Pasal 124",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "Jika penggugat tidak datang menghadap pengadilan negeri pada hari yang ditentukan itu, meskipun ia dipanggil secara sah, pula tidak menyuruh orang lain menghadap sebagai wakil wakilnya, maka tuntutannya dianggap gugur"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-075",

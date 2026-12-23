@@ -172,14 +172,24 @@
       "30 hari"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 196 HIR: 8 hari.",
+    "explanation": "HIR Pasal 196: Jika pihak yang dikalahkan tidak mau atau lalai untuk memenuhi isi keputusan itu dengan damai, maka fihak yang menang memasukkan permintaan, baik dengan lisan, maupun dengan surat, kepada ketua, pengadilan negeri yang tersebut pada ayat pertama pasal 195, buat menjalankan keputusan itu Ketua menyuruh memanggil fihak yang dikalahkan itu serta memperingatkan, supaya ia memenuhi keputusan itu di dalam tempo yang ditentukan oleh ketua, yang selama-lamanya delapan hari.",
     "source": {
-      "title": "HIR (Herzien Inlandsch Reglement)",
-      "reference": "Pasal 196"
+      "title": "HIR",
+      "reference": "HIR Pasal 196"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": false
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "HIR Pasal 196",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "Jika pihak yang dikalahkan tidak mau atau lalai untuk memenuhi isi keputusan itu dengan damai, maka fihak yang menang memasukkan permintaan, baik dengan lisan, maupun dengan surat, kepada ketua, pengadilan negeri yang tersebut pada ayat pertama pasal 195, buat menjalankan keputusan itu Ketua menyuruh memanggil fihak yang dikalahkan itu serta memperingatkan, supaya ia memenuhi keputusan itu di dalam tempo yang ditentukan oleh ketua, yang selama-lamanya delapan hari."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-tenggang-banding",

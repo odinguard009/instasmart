@@ -42,3 +42,12 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 
 - **UU 1/2026 (penyesuaian pidana)** mengubah ancaman pidana di banyak UU di luar KUHP (Lampiran I), termasuk UU 7/2017, UU 28/2014, UU 13/2016, UU 20/2016, UU 8/1999. Kartu baru tentang ancaman pidana harus dicocokkan dengan lampiran ini, bukan naskah asli UU-nya.
 - Koreksi 22 Desember 2026: empat kartu TPPU sempat ditandai berbukti memakai UU 8/2010 Pasal 2 (1) dan 3 yang sudah dicabut; kini dikutip dari KUHP Pasal 607. Penjaga pengutip kini menolak pasal yang tercatat dicabut di tabel ini.
+
+## Mengapa sisanya masih bertanda (23 Desember 2026)
+
+- TKP (423 kartu `needsVerification`): kunci adalah penilaian sikap, tidak ada naskah hukum yang membuktikan satu pilihan.
+- Kartu konsep/doktrin/sejarah (terbanyak di pengantar hukum, internasional, adat, etika hakim, pasar modal): kuncinya pendapat ahli atau ringkasan yang tidak ditemukan verbatim di sumber yang dibaca.
+- Kartu berkunci samar ("sesuai ketentuan", "mekanisme tertentu") atau parafrase yang tidak lolos pengecek kata: tidak dibuktikan, batas 0,6 tidak diturunkan.
+- Sebagian kartu pasal yang menurut pembacaan sudah benar tetap bertanda atau tanpa tanda karena pengecek kata tidak bisa mengonfirmasinya (kunci seperti "27 ayat (3)", "4 huruf a", "Komnas HAM"); memerlukan pemeriksaan manusia.
+- Kartu yang merujuk pasal yang sudah diubah dan naskah konsolidasinya tidak tersedia (mis. sebagian UU 30/2014, UU 11/2008, UU 12/2011): dibiarkan bertanda.
+- Pengelompokan ini berdasarkan pengamatan selama pemeriksaan, bukan klasifikasi satu per satu atas 5.575 kartu.

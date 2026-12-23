@@ -58,3 +58,4 @@ Alasan untuk topik kesehatan, konsumen-persaingan, dan siber dikelompokkan otoma
 - Etika hakim: alasan ditetapkan per kartu dengan membaca soal dan kuncinya, lalu dikelompokkan menurut jenis alasan; bukan telaah ahli.
 - Peradilan militer: alasan dikelompokkan per kartu; kartu berlabel umum belum dicari menyeluruh di seluruh naskah.
 - Peradilan agama: alasan dikelompokkan per kartu; kartu berlabel umum belum dicari menyeluruh.
+- Pajak: alasan dikelompokkan per kartu; kartu berlabel umum belum dicari menyeluruh.

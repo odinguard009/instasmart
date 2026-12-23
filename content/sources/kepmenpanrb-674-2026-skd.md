@@ -54,3 +54,11 @@
 ## Materi TIU: verbal
 
 > 1) kemampuan verbal, yang meliputi: a) silogisme, dengan tujuan mengukur kemampuan bernalar secara deduktif dengan menghubungkan premis-premis yang diberikan, untuk menarik satu kesimpulan logis yang pasti benar
+
+## TIU: verbal dan numerik
+
+> 1) kemampuan verbal, yang meliputi: a) silogisme, dengan tujuan mengukur kemampuan bernalar secara deduktif dengan menghubungkan premis-premis yang diberikan, untuk menarik satu kesimpulan logis yang pasti benar tanpa menambahkan asumsi di luar batas informasi; b) penalaran induktif, dengan tujuan untuk mengukur kemampuan mengidentifikasi pola hubungan, tren, atau prinsip umum dari serangkaian informasi yang terpisah untuk merumuskan generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar; c) analitis, dengan tujuan mengukur kemampuan mengurai informasi kompleks, memetakan struktur hubungan antar variabel, serta menyusun atau mengevaluasi kombinasi keputusan yang valid berdasarkan seperangkat syarat dan batasan ; 2) kemampuan numerik, yang meliputi:
+
+## TIU: numerik dan figural
+
+> 2) kemampuan numerik, yang meliputi: a) berhitung, dengan tujuan mengukur kemampuan hitung sederhana; b) deret angka, dengan tujuan mengukur kemampuan individu dalam melihat pola hubungan angka; c) perbandingan kuantitatif, dengan tujuan mengukur kemampuan individu untuk menarik kesimpulan berdasarkan dua atau tiga data kuantitatif; d) soal cerita, dengan tujuan mengukur kemampuan individu untuk melakukan analisis kuantitatif dari informasi yang diberikan; dan 3) kemampuan figural, yang meliputi:

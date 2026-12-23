@@ -632,20 +632,29 @@
     "question": "Perempuan WNI menikah dengan pria warga negara asing. Menurut Pasal 47 UU HAM, kewarganegaraannya…",
     "options": [
       "Otomatis hilang setelah 1 tahun",
-      "Tidak otomatis ikut suami",
+      "tidak secara otomatis mengikuti status kewarganegaraan suaminya",
       "Ditentukan pengadilan negeri",
       "Otomatis ikut suami"
     ],
     "answerIndex": 1,
-    "explanation": "Ia tidak otomatis mengikuti status kewarganegaraan suami, dan berhak mempertahankan, mengganti, atau memperoleh kembali status kewarganegaraannya. Prosedurnya diatur UU Kewarganegaraan.",
+    "explanation": "UU 39/1999 Pasal 47: tidak secara otomatis mengikuti status kewarganegaraan suaminya",
     "source": {
-      "title": "UU No. 39 Tahun 1999 tentang Hak Asasi Manusia",
-      "reference": "Pasal 47",
-      "url": "https://www.komnasham.go.id/files/1475231474-uu-nomor-39-tahun-1999-tentang-$H9FVDS.pdf"
+      "title": "UU 39/1999 Pasal 47",
+      "reference": "UU 39/1999 Pasal 47"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 39/1999 Pasal 47",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-lengkap.md",
+          "quote": "tidak secara otomatis mengikuti status kewarganegaraan suaminya"
+        }
+      ]
+    }
   },
   {
     "id": "ham-suaka",
@@ -1542,19 +1551,28 @@
     "options": [
       "40 sampai 60 tahun",
       "35 sampai 67 tahun",
-      "45 sampai 65 tahun",
+      "sekurang-kurangnya 45 tahun dan paling tinggi 65 tahun",
       "Minimal 50 tahun"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 29 angka 3: sekurang-kurangnya 45 tahun dan paling tinggi 65 tahun. Untuk hakim ad hoc di MA: sekurang-kurangnya 50 tahun (Pasal 33 ayat (6) huruf c).",
+    "explanation": "UU 26/2000 Pasal 29 angka 3: Berumur sekurang-kurangnya 45 (empat puluh lima) tahun dan paling tinggi 65 (enam puluh lima) tahun",
     "source": {
-      "title": "UU No. 26 Tahun 2000 tentang Pengadilan HAM",
-      "reference": "Pasal 29 dan 33 ayat (6)",
-      "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-26-tahun-2000"
+      "title": "UU 26/2000 Pasal 29 angka 3",
+      "reference": "UU 26/2000 Pasal 29 angka 3"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 26/2000 Pasal 29 angka 3",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham.md",
+          "quote": "Berumur sekurang-kurangnya 45 (empat puluh lima) tahun dan paling tinggi 65 (enam puluh lima) tahun"
+        }
+      ]
+    }
   },
   {
     "id": "ham-26-adhoc-ma",

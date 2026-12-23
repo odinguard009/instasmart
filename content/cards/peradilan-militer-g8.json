@@ -306,14 +306,24 @@
       "undian semata"
     ],
     "answerIndex": 2,
-    "explanation": "Hukuman disiplin militer (perlu dicek).",
+    "explanation": "Pelanggaran disiplin diselesaikan dengan Hukuman Disiplin Militer; jenisnya diatur Pasal 9 UU 25/2014.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi)"
+      "title": "UU 25/2014 Pasal 9",
+      "reference": "UU 25/2014 Pasal 9"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 9",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "Jenis Hukuman Disiplin Militer terdiri atas:\na. teguran;\nb. penahanan disiplin ringan paling lama 14 (empat belas) hari; atau\nc. penahanan disiplin berat paling lama 21 (dua puluh satu) hari."
+        }
+      ]
+    }
   },
   {
     "id": "pm-g8-011",
@@ -383,20 +393,30 @@
     "question": "Tindak pidana desersi dalam peradilan militer berarti…",
     "options": [
       "mengganti seragam semata",
-      "meninggalkan kesatuan atau dinas tanpa izin dalam jangka tertentu",
+      "tidak hadir tanpa izin lebih dari tiga puluh hari (damai), atau pergi dengan maksud menarik diri selamanya dari kewajiban dinas",
       "mengajukan cuti semata",
       "menghadiri pesta semata",
       "bekerja di dua kantor semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Desersi (perlu dicek KUHPM).",
+    "explanation": "Pasal 87 KUHPM: desersi mencakup pergi dengan maksud menarik diri selamanya, atau ketidakhadiran tanpa izin lebih lama dari batas (30 hari waktu damai).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi)"
+      "title": "KUHPM Pasal 87",
+      "reference": "KUHPM Pasal 87"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 87",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Diancam karena desersi, militer : Ke-1: Yang pergi dengan maksud menarik diri untuk selamanya dari kewajiban-kewajiban dinasnya, menghindari bahaya perang, menyeberang ke musuh, atau memasuki dinas militer pada suatu negara atau kekuasaan lain tanpa dibenarkan untuk itu; Ke-2: Yang karena salahnya atau dengan sengaja melakukan ketidakhadiran tanpa izin dalam waktu damai lebih lama dari tiga puluh hari, dalam waktu perang lebih lama dari empat hari;"
+        }
+      ]
+    }
   },
   {
     "id": "pm-g8-014",
@@ -520,13 +540,23 @@
       "pemberian hadiah semata"
     ],
     "answerIndex": 1,
-    "explanation": "Pidana tambahan militer (perlu dicek KUHPM).",
+    "explanation": "Pemecatan dari dinas militer adalah salah satu pidana tambahan menurut Pasal 6 KUHPM.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI; KUHPM)",
-      "reference": "UU 31/1997 tentang Peradilan Militer; UU 34/2004 tentang TNI (perlu dicek naskah resmi)"
+      "title": "KUHPM Pasal 6",
+      "reference": "KUHPM Pasal 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 6",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "b. Pidana-pidana tambahan: ke-1 Pemecatan dari dinas militer dengan atau tanpa pencabutan haknya untuk memasuki Angkatan Bersenjata;"
+        }
+      ]
+    }
   }
 ]

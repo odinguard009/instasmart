@@ -261,14 +261,24 @@
       "2/2004"
     ],
     "answerIndex": 0,
-    "explanation": "Hukum disiplin militer diatur dalam UU 25/2014.",
+    "explanation": "Disiplin militer diatur dalam UU Nomor 25 Tahun 2014 tentang Hukum Disiplin Militer.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Peradilan Militer, KUHPM, Hukum Disiplin Militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer, UU 25/2014 tentang Hukum Disiplin Militer (belum dicek ke naskah)"
+      "title": "UU 25/2014",
+      "reference": "UU 25/2014"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "UNDANG-UNDANG REPUBLIK INDONESIA\n\nNOMOR 25 TAHUN 2014\n\nTENTANG  \n  \nHUKUM DISIPLIN MILITER"
+        }
+      ]
+    }
   },
   {
     "id": "mil-gen-010",
@@ -605,22 +615,32 @@
     "topicId": "peradilan-militer",
     "subTopicId": "peradilan-militer-umum",
     "account": "pakhoot.bijak",
-    "question": "Tindak pidana desersi adalah…",
+    "question": "Menurut Pasal 87 KUHPM, seorang militer diancam karena desersi antara lain apabila…",
     "options": [
-      "meninggalkan kesatuan tanpa izin dalam jangka waktu tertentu",
+      "tidak hadir tanpa izin lebih dari tiga puluh hari (damai), atau pergi dengan maksud menarik diri selamanya dari kewajiban dinas",
       "menjual senjata negara",
       "menyebarkan rahasia pribadi",
       "menipu warga sipil"
     ],
     "answerIndex": 0,
-    "explanation": "Desersi adalah meninggalkan kesatuan atau tugas tanpa izin.",
+    "explanation": "Pasal 87 KUHPM: desersi mencakup pergi dengan maksud menarik diri selamanya, atau ketidakhadiran tanpa izin lebih lama dari batas (30 hari waktu damai).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Peradilan Militer, KUHPM, Hukum Disiplin Militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer, UU 25/2014 tentang Hukum Disiplin Militer (belum dicek ke naskah)"
+      "title": "KUHPM Pasal 87",
+      "reference": "KUHPM Pasal 87"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KUHPM Pasal 87",
+      "quotes": [
+        {
+          "sourceFile": "kuhpm-lengkap.md",
+          "quote": "1. Diancam karena desersi, militer : Ke-1: Yang pergi dengan maksud menarik diri untuk selamanya dari kewajiban-kewajiban dinasnya, menghindari bahaya perang, menyeberang ke musuh, atau memasuki dinas militer pada suatu negara atau kekuasaan lain tanpa dibenarkan untuk itu; Ke-2: Yang karena salahnya atau dengan sengaja melakukan ketidakhadiran tanpa izin dalam waktu damai lebih lama dari tiga puluh hari, dalam waktu perang lebih lama dari empat hari;"
+        }
+      ]
+    }
   },
   {
     "id": "mil-gen-022",
@@ -865,14 +885,24 @@
       "laporan tanpa bukti"
     ],
     "answerIndex": 0,
-    "explanation": "Putusan didasarkan pada alat bukti yang sah.",
+    "explanation": "Hakim memidana hanya dengan sekurang-kurangnya 2 alat bukti yang sah disertai keyakinan (Pasal 171).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Peradilan Militer, KUHPM, Hukum Disiplin Militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer, UU 25/2014 tentang Hukum Disiplin Militer (belum dicek ke naskah)"
+      "title": "UU 31/1997 Pasal 171",
+      "reference": "UU 31/1997 Pasal 171"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/1997 Pasal 171",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1997-peradilan-militer-lengkap.md",
+          "quote": "Hakim tidak boleh menjatuhkan pidana kepada seseorang kecuali apab ila\ndengan sekurang -kurangnya 2 (dua) alat bukti yang sah ia memperoleh\nkeyakinan bahwa suatu tindak pidana benar -benar terjadi dan bahwa\nTerdakwalah yang bersalah melakukannya."
+        }
+      ]
+    }
   },
   {
     "id": "mil-gen-032",
@@ -905,19 +935,29 @@
     "account": "pakhoot.bijak",
     "question": "Sanksi disiplin bagi prajurit dapat berupa…",
     "options": [
-      "teguran hingga hukuman disiplin berat sesuai aturan",
+      "teguran, penahanan disiplin ringan, atau penahanan disiplin berat",
       "hukuman mati langsung",
       "penahanan tanpa proses",
       "pencopotan jabatan negara"
     ],
     "answerIndex": 0,
-    "explanation": "Hukuman disiplin bertingkat sesuai UU 25/2014.",
+    "explanation": "Pasal 9 UU 25/2014: teguran, penahanan disiplin ringan paling lama 14 hari, atau penahanan disiplin berat paling lama 21 hari.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Peradilan Militer, KUHPM, Hukum Disiplin Militer)",
-      "reference": "UU 31/1997 tentang Peradilan Militer, UU 25/2014 tentang Hukum Disiplin Militer (belum dicek ke naskah)"
+      "title": "UU 25/2014 Pasal 9",
+      "reference": "UU 25/2014 Pasal 9"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 25/2014 Pasal 9",
+      "quotes": [
+        {
+          "sourceFile": "uu-25-2014-disiplin-militer-lengkap.md",
+          "quote": "Jenis Hukuman Disiplin Militer terdiri atas:\na. teguran;\nb. penahanan disiplin ringan paling lama 14 (empat belas) hari; atau\nc. penahanan disiplin berat paling lama 21 (dua puluh satu) hari."
+        }
+      ]
+    }
   }
 ]

@@ -30,3 +30,7 @@
 ## Pasal 29 ayat (2)-(3)
 
 > (2) SKB sebagaimana dimaksud pada ayat (1) dilaksanakan untuk menilai kesesuaian antara Kompetensi bidang yang dimiliki oleh pelamar dan standar Kompetensi bidang sesuai dengan kebutuhan Jabatan. (3) Pelamar yang dinyatakan lulus SKD sebagaimana dimaksud dalam Pasal 28 ayat (3) mengikuti SKB.
+
+## Pasal 28 ayat (5)
+
+> (5) Pengumuman hasil SKD sebagaimana dimaksud pada ayat (4) ditentukan paling banyak 3 (tiga) kali jumlah kebutuhan Jabatan berdasarkan peringkat tertinggi yang memenuhi Nilai Ambang Batas.

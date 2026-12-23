@@ -236,14 +236,24 @@
       "identitas pasien dan riwayat pelayanan"
     ],
     "answerIndex": 4,
-    "explanation": "Isi rekam medis (perlu dicek).",
+    "explanation": "UU 17/2023 (Penjelasan: rekam medis): Yang dimaksud dengan “rekam medis” adalah dokumen yang berisikan data identitas Pasien, pemeriksaan, pengobatan, tindakan, dan pelayanan lain yang telah diberikan kepada Pasien",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 36/2009 kesehatan, UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, hak pasien)",
-      "reference": "UU 36/2009 tentang Kesehatan; UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023 (Penjelasan: rekam medis)",
+      "reference": "UU 17/2023 (Penjelasan: rekam medis)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 (Penjelasan: rekam medis)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-teks-pasal.md",
+          "quote": "Yang dimaksud dengan “rekam medis” adalah dokumen yang berisikan data identitas Pasien, pemeriksaan, pengobatan, tindakan, dan pelayanan lain yang telah diberikan kepada Pasien"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g7-010",

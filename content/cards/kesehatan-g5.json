@@ -665,14 +665,24 @@
       "pasar malam"
     ],
     "answerIndex": 0,
-    "explanation": "Keselamatan pasien.",
+    "explanation": "UU 17/2023 Pasal 176 ayat (1): (1) Fasilitas Pelayanan Kesehatan wajib menerapkan standar keselamatan Pasien.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran, UU 44/2009 tentang Rumah Sakit, Permenkes rekam medis)",
-      "reference": "UU 17/2023; UU 29/2004; UU 44/2009; Permenkes 269/2008 (belum dicek ke naskah resmi)"
+      "title": "UU 17/2023",
+      "reference": "UU 17/2023 Pasal 176 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 176 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "(1) Fasilitas Pelayanan Kesehatan wajib menerapkan standar keselamatan Pasien."
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g5-025",

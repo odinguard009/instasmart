@@ -13,14 +13,24 @@
       "Sistem karier tertutup"
     ],
     "answerIndex": 1,
-    "explanation": "Sistem merit adalah dasar manajemen ASN.",
+    "explanation": "UU 20/2023 Pasal 1 (Sistem Merit): Sistem Merit adalah penyelenggaraan sistem Manajemen ASN sesuai dengan prinsip meritokrasi.",
     "source": {
-      "title": "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
-      "reference": "UU 20/2023"
+      "title": "UU 20/2023",
+      "reference": "UU 20/2023 Pasal 1 (Sistem Merit)"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 20/2023 Pasal 1 (Sistem Merit)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2023-asn-teks-pasal.md",
+          "quote": "Sistem Merit adalah penyelenggaraan sistem Manajemen ASN sesuai dengan prinsip meritokrasi."
+        }
+      ]
+    }
   },
   {
     "id": "asn-netralitas",

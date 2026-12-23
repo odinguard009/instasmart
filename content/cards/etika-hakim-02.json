@@ -355,18 +355,27 @@
       "Dapat diajukan PK sekali lagi oleh ahli waris",
       "Dapat diajukan banding",
       "Dapat diajukan kasasi",
-      "Tidak dapat diajukan PK lagi"
+      "Tidak dapat dilakukan peninjauan kembali"
     ],
     "answerIndex": 3,
-    "explanation": "Rumusan Pasal 24 ayat (2): terhadap putusan PK tidak dapat dilakukan PK. Untuk perkara pidana, soal PK lebih dari sekali pernah diperkarakan di Mahkamah Konstitusi dan kini juga diatur KUHAP baru (UU 20/2025); cek sumbernya sebelum menjawab soal pidana. Dasar: UU 48/2009 Pasal 24.",
+    "explanation": "UU 48/2009 Pasal 24 ayat (2): (1) Terhadap putusan pengadilan yang telah memperoleh kekuatan hukum tetap, pihak-pihak yang bersangkutan dapat mengajukan peninjauan kembali kepada Mahkamah Agung, apabila terdapat hal atau keadaan tertentu yang ditentukan dalam undang-undang. (2) Terhadap putusan peninjauan kembali tidak dapat dilakukan peninjauan kembali.",
     "source": {
-      "title": "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman",
-      "reference": "UU 48/2009 Pasal 24",
-      "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm"
+      "title": "UU 48/2009",
+      "reference": "UU 48/2009 Pasal 24 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 48/2009 Pasal 24 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-kekuasaan-kehakiman-teks-pasal.md",
+          "quote": "(1) Terhadap putusan pengadilan yang telah memperoleh kekuatan hukum tetap, pihak-pihak yang bersangkutan dapat mengajukan peninjauan kembali kepada Mahkamah Agung, apabila terdapat hal atau keadaan tertentu yang ditentukan dalam undang-undang. (2) Terhadap putusan peninjauan kembali tidak dapat dilakukan peninjauan kembali."
+        }
+      ]
+    }
   },
   {
     "id": "etika-hakim-banding-bebas",

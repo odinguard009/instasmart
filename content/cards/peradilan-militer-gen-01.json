@@ -258,20 +258,30 @@
     "account": "pakhoot.bijak",
     "question": "UU 34/2004 Pasal 65 ayat (2) mengatur bahwa anggota TNI yang melakukan tindak pidana umum tunduk pada…",
     "options": [
-      "peradilan umum sesuai ketentuan UU",
+      "kekuasaan peradilan umum",
       "peradilan militer selalu",
       "peradilan agama",
       "peradilan TUN"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 65 ayat (2) UU 34/2004 menyebut peradilan umum, tetapi Pasal 74 menunda berlakunya sampai ada UU Peradilan Militer baru; selama itu berlaku UU 31/1997.",
+    "explanation": "UU 34/2004 Pasal 65 ayat (2): (2) Prajurit tunduk kepada kekuasaan peradilan militer dalam hal pelanggaran hukum pidana militer dan tunduk pada kekuasaan peradilan umum dalam hal pelanggaran hukum pidana umum yang diatur dengan undang-undang.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Peradilan Militer, KUHPM, Hukum Disiplin Militer)",
-      "reference": "UU 34/2004 Pasal 65 ayat (2) dan Pasal 74"
+      "title": "UU 34/2004",
+      "reference": "UU 34/2004 Pasal 65 ayat (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 34/2004 Pasal 65 ayat (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-34-2004-pasal-telaah.md",
+          "quote": "(2) Prajurit tunduk kepada kekuasaan peradilan militer dalam hal pelanggaran hukum pidana militer dan tunduk pada kekuasaan peradilan umum dalam hal pelanggaran hukum pidana umum yang diatur dengan undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "mil-gen-011",

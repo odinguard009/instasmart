@@ -631,17 +631,27 @@
       "hak guna usaha tanpa batas dalam ketentuan yang berlaku",
       "hak milik penuh",
       "hak ulayat",
-      "hak pakai atau hak sewa tertentu"
+      "hak pakai"
     ],
     "answerIndex": 4,
-    "explanation": "Tanah untuk WNA. Dasar: UU 5/1960 Pasal 42 dan Pasal 45.",
+    "explanation": "UU 5/1960 Pasal 42: Yang dapat mempunyai hak pakai ialah : warga negara Indonesia; orang asing yang berkedudukan di Indonesia; badan hukum yang didirikan menurut hukum Indonesia dan berkedudukan di Indonesia; badan hukum asing yang mempunyai perwakilan di Indonesia.",
     "source": {
-      "title": "Latihan buatan sendiri (UUPA UU 5/1960, PP 24/1997 pendaftaran tanah, UU 4/1996 hak tanggungan)",
-      "reference": "UU 5/1960 Pasal 42 dan Pasal 45"
+      "title": "UU 5/1960",
+      "reference": "UU 5/1960 Pasal 42"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 5/1960 Pasal 42",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-1960-uupa-teks-pasal.md",
+          "quote": "Yang dapat mempunyai hak pakai ialah : warga negara Indonesia; orang asing yang berkedudukan di Indonesia; badan hukum yang didirikan menurut hukum Indonesia dan berkedudukan di Indonesia; badan hukum asing yang mempunyai perwakilan di Indonesia."
+        }
+      ]
+    }
   },
   {
     "id": "agraria-g5-021",

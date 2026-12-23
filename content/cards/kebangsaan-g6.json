@@ -67,20 +67,30 @@
     "question": "Calon presiden wajib warga negara Indonesia sejak…",
     "options": [
       "menikah",
-      "kelahiran",
+      "kelahirannya",
       "menjadi PNS",
       "menjadi pengusaha",
       "menjadi anggota DPR"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 6 ayat (1) UUD 1945. Dasar: UUD 1945 Pasal 6 ayat (1).",
+    "explanation": "UUD 1945 Pasal 6 ayat (1): Pasal 6 (1) Calon Presiden dan calon Wakil Presiden harus seorang warga negara Indonesia sejak kelahirannya dan tidak pernah menerima kewarganegaraan lain karena kehendaknya sendiri, tidak pernah mengkhianati negara, serta mampu secara rohani dan jasmani untuk melaksanakan tugas dan kewajiban sebagai Presiden dan Wakil Presiden. (2) Syarat-syarat untuk menjadi Presiden dan Wakil Presiden diatur lebih lanjut dengan undang-undang.",
     "source": {
-      "title": "Latihan buatan sendiri (Pancasila, UUD 1945, UU 24/2009, UU 17/2014)",
+      "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 6 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 6 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pasal 6 (1) Calon Presiden dan calon Wakil Presiden harus seorang warga negara Indonesia sejak kelahirannya dan tidak pernah menerima kewarganegaraan lain karena kehendaknya sendiri, tidak pernah mengkhianati negara, serta mampu secara rohani dan jasmani untuk melaksanakan tugas dan kewajiban sebagai Presiden dan Wakil Presiden. (2) Syarat-syarat untuk menjadi Presiden dan Wakil Presiden diatur lebih lanjut dengan undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "kebangsaan-g6-004",

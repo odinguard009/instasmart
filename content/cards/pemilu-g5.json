@@ -43,20 +43,30 @@
     "question": "Penyelenggara pemilu di Indonesia terdiri atas…",
     "options": [
       "MA, MK, dan KY",
-      "KPU, Bawaslu, dan DKPP",
+      "Komisi Pemilihan Umum, Badan Pengawas Pemilu, dan Dewan Kehormatan Penyelenggara Pemilu",
       "BPK, BPKP, dan Ombudsman",
       "Polri, TNI, dan Kejaksaan",
       "MPR, DPR, dan DPD"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1 angka 7: penyelenggara Pemilu adalah KPU, Bawaslu, dan DKPP.",
+    "explanation": "UU 7/2017 Pasal 1 angka 7: 7. Penyelenggara Pemilu adalah lembaga yang menyelenggarakan Pemilu yang terdiri atas Komisi Pemilihan Umum, Badan Pengawas Pemilu, dan Dewan Kehormatan Penyelenggara Pemilu sebagai satu kesatuan fungsi Penyelenggaraan Pemilu untuk memilih anggota Dewan Perwakilan Rakyat, anggota Dewan Perwakilan Daerah, Presiden dan Wakil Presiden, dan untuk memilih anggota Dewan Perwakilan Rakyat Daerah secara langsung oleh rakyat.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 Pasal 1 angka 7 (definisi penyelenggara pemilu)"
+      "title": "UU 7/2017",
+      "reference": "UU 7/2017 Pasal 1 angka 7"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 1 angka 7",
+      "quotes": [
+        {
+          "sourceFile": "uu-7-2017-pemilu-anotasi-mk.md",
+          "quote": "7. Penyelenggara Pemilu adalah lembaga yang menyelenggarakan Pemilu yang terdiri atas Komisi Pemilihan Umum, Badan Pengawas Pemilu, dan Dewan Kehormatan Penyelenggara Pemilu sebagai satu kesatuan fungsi Penyelenggaraan Pemilu untuk memilih anggota Dewan Perwakilan Rakyat, anggota Dewan Perwakilan Daerah, Presiden dan Wakil Presiden, dan untuk memilih anggota Dewan Perwakilan Rakyat Daerah secara langsung oleh rakyat."
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-003",

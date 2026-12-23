@@ -29,23 +29,33 @@
     "topicId": "ham",
     "subTopicId": "konsep-ham",
     "account": "ham.harian",
-    "question": "Hak asasi manusia bersifat tidak dapat dicabut, yang berarti…",
+    "question": "Menurut UU 39/1999, hak asasi manusia tidak dapat dicabut karena…",
     "options": [
       "hak dapat dijual oleh pemiliknya semata",
       "hak hanya diberikan sementara semata",
-      "hak itu melekat pada diri manusia dan tidak boleh dihapus begitu saja",
+      "hak itu secara kodrati melekat pada diri manusia dan tidak boleh diabaikan, dikurangi, atau dirampas oleh siapapun",
       "hak bergantung pada keputusan kepala desa semata dalam ketentuan yang berlaku",
       "hak dapat dihapus oleh pejabat semata"
     ],
     "answerIndex": 2,
-    "explanation": "Sifat tidak dapat dicabut (perlu dicek).",
+    "explanation": "UU 39/1999 Menimbang huruf b: hak asasi manusia merupakan hak dasar yang secara kodrati melekat pada diri manusia, bersif at universal da n langgeng, oleh karena itu harus dilindungi, dihorma ti, dipertahankan, dan tidak boleh diabaikan, dikurangi, atau dirampas oleh siapapun",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 Bab XA)",
-      "reference": "UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 (perlu dicek naskah resmi)"
+      "title": "UU 39/1999 Menimbang huruf b",
+      "reference": "UU 39/1999 Menimbang huruf b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 39/1999 Menimbang huruf b",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-lengkap.md",
+          "quote": "hak asasi manusia merupakan hak dasar yang secara kodrati melekat pada diri manusia, bersif at universal da n langgeng, oleh karena itu harus dilindungi, dihorma ti, dipertahankan, dan tidak boleh diabaikan, dikurangi, atau dirampas oleh siapapun"
+        }
+      ]
+    }
   },
   {
     "id": "ham-g8-003",

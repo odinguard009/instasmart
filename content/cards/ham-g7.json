@@ -116,17 +116,27 @@
       "kewajiban untuk memilih partai",
       "kewajiban untuk bekerja di kantor pemerintah dalam ketentuan yang berlaku",
       "kewajiban untuk membayar pajak semata",
-      "seperangkat kewajiban yang wajib dihormati agar hak orang lain terlindungi"
+      "seperangkat kewajiban yang apabila tidak dilaksanakan, tidak memungkinkan terlaksana dan tegaknya hak asasi manusia"
     ],
     "answerIndex": 4,
-    "explanation": "Definisi kewajiban asasi (perlu dicek Pasal 1 angka 2).",
+    "explanation": "UU 39/1999 Pasal 1 angka 2: Kewajiban dasar manusia ad alah seperangkat kewajiban yang apabila tidak dilaks anakan, tidak memungkinkan terlaksana dan tegaknya hak asasi manusia.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang Hak Asasi Manusia; UUD NRI 1945 Bab XA; UU 26/2000 tentang Pengadilan HAM)",
+      "title": "UU 39/1999 Pasal 1 angka 2",
       "reference": "UU 39/1999 Pasal 1 angka 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 39/1999 Pasal 1 angka 2",
+      "quotes": [
+        {
+          "sourceFile": "uu-39-1999-ham-lengkap.md",
+          "quote": "Kewajiban dasar manusia ad alah seperangkat kewajiban yang apabila tidak dilaks anakan, tidak memungkinkan terlaksana dan tegaknya hak asasi manusia."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g7-005",
@@ -391,23 +401,33 @@
     "topicId": "ham",
     "subTopicId": "pengadilan-ham",
     "account": "ham.harian",
-    "question": "Pada prinsipnya, pelanggaran HAM berat tidak berlaku asas…",
+    "question": "Menurut Pasal 46 UU 26/2000, pelanggaran HAM berat tidak berlaku ketentuan mengenai…",
     "options": [
       "non-retroaktif semata",
       "legalitas",
-      "daluwarsa",
+      "kadaluarsa",
       "praduga tak bersalah",
       "kepastian hukum"
     ],
     "answerIndex": 2,
-    "explanation": "Ketiadaan daluwarsa. Dasar: UU 26/2000 Pasal 46.",
+    "explanation": "UU 26/2000 Pasal 46: Untuk pelanggaran hak asasi manusia yang berat sebagaimana dimaksud dalam Undang-undang ini tidak berlaku ketentuan mengenai kadaluarsa.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 39/1999 tentang Hak Asasi Manusia; UUD NRI 1945 Bab XA; UU 26/2000 tentang Pengadilan HAM)",
+      "title": "UU 26/2000 Pasal 46",
       "reference": "UU 26/2000 Pasal 46"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 26/2000 Pasal 46",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham-teks-pasal.md",
+          "quote": "Untuk pelanggaran hak asasi manusia yang berat sebagaimana dimaksud dalam Undang-undang ini tidak berlaku ketentuan mengenai kadaluarsa."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g7-014",

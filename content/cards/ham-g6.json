@@ -14,14 +14,24 @@
       "1948"
     ],
     "answerIndex": 4,
-    "explanation": "DUHAM 10 Desember 1948 (perlu dicek).",
+    "explanation": "UU 12/2005 Penjelasan Umum: Pada tanggal 10 Desember 1948, Majelis Umum (MU) Perserikatan Bangsa-Bangsa (PBB) memproklamasikan Universal Declaration of Human Rights (Deklarasi Universal Hak Asasi Manusia, untuk selanjutnya disingkat DUHAM), yang memuat pokok-pokok hak asasi manusia dan kebebasan dasar, dan yang dimaksudkan sebagai acuan umum hasil pencapaian untuk semua rakyat dan bangsa bagi terjaminnya pengakuan dan penghormatan hak-hak dan kebebasan dasar secara universal dan efektif, baik di",
     "source": {
-      "title": "Latihan buatan sendiri (HAM: UU 39/1999, UU 26/2000 tentang Pengadilan HAM, UUD NRI 1945 Bab XA, DUHAM 1948)",
-      "reference": "UU 39/1999 tentang HAM; UU 26/2000 tentang Pengadilan HAM; UUD NRI 1945 Pasal 28A-28J (perlu dicek naskah resmi)"
+      "title": "UU 12/2005 Penjelasan Umum",
+      "reference": "UU 12/2005 Penjelasan Umum"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2005 Penjelasan Umum",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2005-iccpr.md",
+          "quote": "Pada tanggal 10 Desember 1948, Majelis Umum (MU) Perserikatan Bangsa-Bangsa (PBB) memproklamasikan Universal Declaration of Human Rights (Deklarasi Universal Hak Asasi Manusia, untuk selanjutnya disingkat DUHAM), yang memuat pokok-pokok hak asasi manusia dan kebebasan dasar, dan yang dimaksudkan sebagai acuan umum hasil pencapaian untuk semua rakyat dan bangsa bagi terjaminnya pengakuan dan penghormatan hak-hak dan kebebasan dasar secara universal dan efektif, baik di kalangan rakyat negara-negara anggota PBB sendiri maupun di kalangan rakyat di wilayah-wilayah yang berada di bawah yurisdiksi mereka."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g6-002",
@@ -271,23 +281,33 @@
     "topicId": "ham",
     "subTopicId": "pengadilan-ham",
     "account": "ham.harian",
-    "question": "Pelanggaran HAM berat tidak mengenal…",
+    "question": "Menurut Pasal 46 UU 26/2000, pelanggaran HAM berat tidak mengenal ketentuan mengenai…",
     "options": [
       "pelaku",
       "unsur kesengajaan",
       "unsur akibat",
       "alat bukti",
-      "daluwarsa"
+      "kadaluarsa"
     ],
     "answerIndex": 4,
-    "explanation": "Tidak ada daluwarsa pelanggaran HAM berat. Dasar: UU 26/2000 Pasal 46.",
+    "explanation": "UU 26/2000 Pasal 46: Untuk pelanggaran hak asasi manusia yang berat sebagaimana dimaksud dalam Undang-undang ini tidak berlaku ketentuan mengenai kadaluarsa.",
     "source": {
-      "title": "Latihan buatan sendiri (HAM: UU 39/1999, UU 26/2000 tentang Pengadilan HAM, UUD NRI 1945 Bab XA, DUHAM 1948)",
+      "title": "UU 26/2000 Pasal 46",
       "reference": "UU 26/2000 Pasal 46"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 26/2000 Pasal 46",
+      "quotes": [
+        {
+          "sourceFile": "uu-26-2000-pengadilan-ham-teks-pasal.md",
+          "quote": "Untuk pelanggaran hak asasi manusia yang berat sebagaimana dimaksud dalam Undang-undang ini tidak berlaku ketentuan mengenai kadaluarsa."
+        }
+      ]
+    }
   },
   {
     "id": "ham-g6-010",

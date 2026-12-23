@@ -166,3 +166,18 @@ Pasal 33 ayat (2): Cabang-cabang produksi yang penting bagi Negara dan menguasai
 https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13340_1761798513.pdf
 
 Pasal 33 ayat (3) UUD NRI 1945 “Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat”
+
+## Pasal 31 ayat (2) (teks lengkap)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_5340.pdf
+
+Pasal 31 UUD 1945 harus dipahami secara utuh, yaitu: (1) Setiap warga negara berhak mendapat pendidikan. (2) Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya
+
+## Pasal 22E ayat (1) (teks lengkap)
+https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_11248_1731561635.pdf
+
+Pasal 22E ayat (1) UUD 1945: “Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali.”
+
+## Pasal 28I ayat (3) (teks lengkap)
+https://mkri.id/public/content/persidangan/putusan/putusan_mkri_13294_1760600866.pdf
+
+Pasal 28I ayat (3) Undang-Undang Dasar Nega ra Republik Indonesia Tahun 1945, menyatakan “Identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan za man dan peradaban.”

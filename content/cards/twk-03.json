@@ -506,17 +506,27 @@
       "Atasan langsung penerima",
       "Inspektorat instansi",
       "Pengadilan negeri",
-      "KPK"
+      "Komisi Pemberantasan Tindak Pidana Korupsi (KPK)"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 12C ayat (3) UU Tipikor: KPK menetapkan status kepemilikan gratifikasi dalam waktu paling lambat 30 hari kerja sejak laporan diterima.",
+    "explanation": "UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (3): Komisi Pemberantasan Tindak Pidana Korupsi dalam waktu paling lambat 30 (tiga puluh) hari kerja sejak tanggal menerima laporan wajib menetapkan gratifikasi dapat menjadi milik penerima atau milik negara.",
     "source": {
-      "title": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi",
-      "reference": "UU 31/1999 jo. UU 20/2001 Pasal 12B-12C (naskah Wikisumber)"
+      "title": "UU 31/1999 jo. UU 20/2001",
+      "reference": "UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (3)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "uu-31-1999-tipikor-acara.md",
+          "quote": "Komisi Pemberantasan Tindak Pidana Korupsi dalam waktu paling lambat 30 (tiga puluh) hari kerja sejak tanggal menerima laporan wajib menetapkan gratifikasi dapat menjadi milik penerima atau milik negara."
+        }
+      ]
+    }
   },
   {
     "id": "twk-konflik-hibah",

@@ -1574,20 +1574,30 @@
     "question": "Peraturan perusahaan dibuat oleh…",
     "options": [
       "polisi",
-      "pengusaha setelah berkonsultasi dengan pekerja",
+      "pengusaha yang bersangkutan",
       "kepala desa",
       "pedagang pasar",
       "RT"
     ],
     "answerIndex": 1,
-    "explanation": "Peraturan perusahaan adalah peraturan tertulis yang dibuat oleh pengusaha (UU 27/2026 Pasal 1).",
+    "explanation": "UU 27/2026 Pasal 177: Peraturan Perusahaan disusun oleh dan menjadi tanggung jawab dari Pengusaha yang bersangkutan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 13/2003 tentang Ketenagakerjaan; UU 2/2004 tentang PPHI; UU 11/2020 dan UU 6/2023 bila relevan)",
-      "reference": "UU 27/2026 Pasal 1"
+      "title": "UU 27/2026",
+      "reference": "UU 27/2026 Pasal 177"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 27/2026 Pasal 177",
+      "quotes": [
+        {
+          "sourceFile": "uu-27-2026-pasal-tambahan.md",
+          "quote": "Peraturan Perusahaan disusun oleh dan menjadi tanggung jawab dari Pengusaha yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "ketenagakerjaan-g4-052",

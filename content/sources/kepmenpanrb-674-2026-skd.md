@@ -42,3 +42,15 @@
 ## Ambang batas cum laude dan diaspora
 
 > C. NILAI AMBANG BATAS KEBUTUHAN KHUSUS 1. Kebutuhan khusus putra/putri lulusan terbaik berpredikat ”dengan pujian” (cum laude) dan diaspora: a. nilai kumulatif SKD paling rendah 311 (tiga ratus sebelas); dan b. nilai TIU paling rendah 85 (delapan puluh lima)
+
+## Penetapan ambang batas
+
+> Dalam pengadaan PNS Tahun Anggaran 2026, Nilai Ambang Batas SKD ditetapkan dengan mempertimbangkan jenis penetapan kebutuhan, yang terdiri atas kebutuhan umum dan kebutuhan khusus.
+
+## Materi TKP
+
+> c. Tes Karakteristik Pribadi ( TKP) bertujuan untuk menilai penguasaan pengetahuan dan kemampuan mengimplementasikan: 1) pelayanan publik, dengan tujuan mampu menampilkan kemampuan dalam memberikan pelayanan terbaik kepada publik sesuai dengan tugasnya
+
+## Materi TIU: verbal
+
+> 1) kemampuan verbal, yang meliputi: a) silogisme, dengan tujuan mengukur kemampuan bernalar secara deduktif dengan menghubungkan premis-premis yang diberikan, untuk menarik satu kesimpulan logis yang pasti benar

@@ -414,23 +414,33 @@
     "topicId": "asn",
     "subTopicId": "seleksi-skd",
     "account": "asn.berakhlak",
-    "question": "Passing grade SKD ditetapkan berdasarkan…",
+    "question": "Menurut PermenPANRB 18/2026, Nilai Ambang Batas seleksi ditetapkan dengan…",
     "options": [
       "jumlah peserta semata dalam ketentuan yang berlaku",
       "urutan nama semata",
       "undian semata",
       "warna formulir semata",
-      "ketentuan instansi dan peraturan seleksi yang berlaku"
+      "Keputusan Menteri"
     ],
     "answerIndex": 4,
-    "explanation": "Passing grade (perlu dicek peraturan seleksi).",
+    "explanation": "PermenPANRB 18/2026 Pasal 45 ayat (4): (4) Nilai Ambang Batas sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Menteri.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 20/2023 tentang ASN; nilai dasar ASN BerAKHLAK; seleksi CPNS dan SKD)",
-      "reference": "UU 20/2023 tentang Aparatur Sipil Negara; Keputusan MenPANRB tentang nilai dasar BerAKHLAK (perlu dicek naskah resmi)"
+      "title": "PermenPANRB 18/2026",
+      "reference": "PermenPANRB 18/2026 Pasal 45 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PermenPANRB 18/2026 Pasal 45 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "permenpanrb-18-2026-pengadaan-asn.md",
+          "quote": "(4) Nilai Ambang Batas sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Menteri."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g12-015",
@@ -441,20 +451,30 @@
     "question": "Peserta seleksi CPNS yang tidak lulus SKD…",
     "options": [
       "tetap lulus semata",
-      "tidak dapat mengikuti tahap seleksi berikutnya",
+      "tidak mengikuti SKB, karena SKB diikuti pelamar yang lulus SKD",
       "diberi jabatan semata",
       "dapat langsung diangkat semata dalam ketentuan yang berlaku",
       "diberi hadiah semata"
     ],
     "answerIndex": 1,
-    "explanation": "Syarat seleksi (perlu dicek).",
+    "explanation": "PermenPANRB 18/2026 Pasal 29 ayat (3): (2) SKB sebagaimana dimaksud pada ayat (1) dilaksanakan untuk menilai kesesuaian antara Kompetensi bidang yang dimiliki oleh pelamar dan standar Kompetensi bidang sesuai dengan kebutuhan Jabatan. (3) Pelamar yang dinyatakan lulus SKD sebagaimana dimaksud dalam Pasal 28 ayat (3) mengikuti SKB.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 20/2023 tentang ASN; nilai dasar ASN BerAKHLAK; seleksi CPNS dan SKD)",
-      "reference": "UU 20/2023 tentang Aparatur Sipil Negara; Keputusan MenPANRB tentang nilai dasar BerAKHLAK (perlu dicek naskah resmi)"
+      "title": "PermenPANRB 18/2026",
+      "reference": "PermenPANRB 18/2026 Pasal 29 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PermenPANRB 18/2026 Pasal 29 ayat (3)",
+      "quotes": [
+        {
+          "sourceFile": "permenpanrb-18-2026-pengadaan-asn.md",
+          "quote": "(2) SKB sebagaimana dimaksud pada ayat (1) dilaksanakan untuk menilai kesesuaian antara Kompetensi bidang yang dimiliki oleh pelamar dan standar Kompetensi bidang sesuai dengan kebutuhan Jabatan. (3) Pelamar yang dinyatakan lulus SKD sebagaimana dimaksud dalam Pasal 28 ayat (3) mengikuti SKB."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g12-016",

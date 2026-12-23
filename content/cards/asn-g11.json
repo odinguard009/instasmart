@@ -241,7 +241,7 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Komisi ASN berperan dalam…",
+    "question": "Sebelum dicabut UU 20/2023 (menurut UU 5/2014), Komisi ASN berperan dalam…",
     "options": [
       "pengaturan tarif listrik dalam ketentuan yang berlaku",
       "pengelolaan hutan",
@@ -250,14 +250,24 @@
       "pengawasan penerapan sistem merit"
     ],
     "answerIndex": 4,
-    "explanation": "Komisi ASN (perlu dicek).",
+    "explanation": "UU 5/2014 Pasal 30 (sudah dicabut): KASN berfungsi mengawasi pelaksanaan norma dasar, kode etik dan kode perilaku ASN, serta penerapan Sistem Merit dalam kebijakan dan Manajemen ASN pada Instansi Pemerintah.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN; nilai dasar BerAKHLAK; seleksi CASN dan SKD/SKB)",
-      "reference": "UU 5/2014 tentang ASN; Peraturan MenPANRB tentang BerAKHLAK dan seleksi CASN (perlu dicek peraturan terbaru)"
+      "title": "UU 5/2014",
+      "reference": "UU 5/2014 Pasal 30 (sudah dicabut)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 5/2014 Pasal 30 (sudah dicabut)",
+      "quotes": [
+        {
+          "sourceFile": "uu-5-2014-asn-kasn.md",
+          "quote": "KASN berfungsi mengawasi pelaksanaan norma dasar, kode etik dan kode perilaku ASN, serta penerapan Sistem Merit dalam kebijakan dan Manajemen ASN pada Instansi Pemerintah."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g11-010",
@@ -439,7 +449,7 @@
     "topicId": "asn",
     "subTopicId": "seleksi-skd",
     "account": "asn.berakhlak",
-    "question": "Nilai ambang batas TWK, TIU, dan TKP harus…",
+    "question": "Untuk kebutuhan umum: Nilai ambang batas TWK, TIU, dan TKP harus…",
     "options": [
       "diabaikan",
       "dipenuhi masing-masing",
@@ -555,7 +565,7 @@
     "topicId": "asn",
     "subTopicId": "seleksi-skd",
     "account": "asn.berakhlak",
-    "question": "Peserta dinyatakan gugur apabila…",
+    "question": "Untuk kebutuhan umum: Peserta dinyatakan gugur apabila…",
     "options": [
       "tidak punya kacamata",
       "tidak membawa pensil",

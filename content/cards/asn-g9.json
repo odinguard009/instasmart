@@ -325,23 +325,33 @@
     "topicId": "asn",
     "subTopicId": "nilai-asn",
     "account": "asn.berakhlak",
-    "question": "Pegawai ASN yang dihukum disiplin sedang dapat berupa…",
+    "question": "Menurut PP 94/2021, salah satu jenis hukuman disiplin berat bagi PNS adalah…",
     "options": [
-      "penghargaan",
-      "gelar",
-      "kenaikan gaji dalam ketentuan yang berlaku",
-      "penurunan pangkat satu tingkat",
-      "bonus"
+      "teguran lisan",
+      "teguran tertulis",
+      "pernyataan tidak puas secara tertulis",
+      "penurunan jabatan setingkat lebih rendah selama 12 bulan",
+      "ucapan selamat tertulis"
     ],
     "answerIndex": 3,
-    "explanation": "Hukuman disiplin sedang (perlu dicek).",
+    "explanation": "PP 94/2021 Pasal 8 ayat (4): (4) Jenis Hukuman Disiplin berat sebagaimana dimaksud pada ayat (1) huruf c terdiri atas: a. penurunanjabatan setingkat lebih rendah selama 12 (dua belas) bulan; b. pembebasan dari jabatannya menjadi jabatan pelaksana selama 12 (dua belas) bulan; dan c. pemberhentian dengan hormat tidak atas permintaan sendiri sebagai PNS.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021 (belum dicek ke naskah resmi)"
+      "title": "PP 94/2021",
+      "reference": "PP 94/2021 Pasal 8 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PP 94/2021 Pasal 8 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "pp-94-2021-disiplin-pns.md",
+          "quote": "(4) Jenis Hukuman Disiplin berat sebagaimana dimaksud pada ayat (1) huruf c terdiri atas: a. penurunanjabatan setingkat lebih rendah selama 12 (dua belas) bulan; b. pembebasan dari jabatannya menjadi jabatan pelaksana selama 12 (dua belas) bulan; dan c. pemberhentian dengan hormat tidak atas permintaan sendiri sebagai PNS."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g9-014",
@@ -495,18 +505,28 @@
       "dipindah ke formasi lain tanpa dasar",
       "diberi bonus",
       "diberi gelar",
-      "digugurkan dari seleksi",
+      "dinyatakan tidak lulus seleksi administrasi",
       "diangkat langsung"
     ],
     "answerIndex": 3,
-    "explanation": "Syarat administrasi.",
+    "explanation": "PermenPANRB 18/2026 Pasal 25 ayat (4): (4) Dalam hal dokumen pelamaran sebagaimana dimaksud pada ayat (1) tidak memenuhi persyaratan administrasi dan kualifikasi, pelamar dinyatakan tidak lulus seleksi administrasi.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021 (belum dicek ke naskah resmi)"
+      "title": "PermenPANRB 18/2026",
+      "reference": "PermenPANRB 18/2026 Pasal 25 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "PermenPANRB 18/2026 Pasal 25 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "permenpanrb-18-2026-pengadaan-asn.md",
+          "quote": "(4) Dalam hal dokumen pelamaran sebagaimana dimaksud pada ayat (1) tidak memenuhi persyaratan administrasi dan kualifikasi, pelamar dinyatakan tidak lulus seleksi administrasi."
+        }
+      ]
+    }
   },
   {
     "id": "asn-g9-020",

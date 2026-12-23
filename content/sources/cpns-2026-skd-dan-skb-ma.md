@@ -2,7 +2,7 @@
 
 > Berkas ini mencatat dari mana angka dan aturan pada kartu `asn` dan Tryout berasal.
 > Bagian A diambil dari situs resmi Mahkamah Agung (sumber primer). Bagian B dan C adalah ringkasan media
-> (sumber sekunder) atas PermenPANRB 18/2026 dan KepmenPANRB 674/2026; teks peraturannya sendiri BELUM dibaca langsung.
+> (sumber sekunder) atas PermenPANRB 18/2026 dan KepmenPANRB 674/2026; teks resmi PermenPANRB 18/2026 dan KepmenPANRB 674/2026 sudah dibaca 23 Desember 2026 (lihat berkas permenpanrb-18-2026-pengadaan-asn.md dan kepmenpanrb-674-2026-skd.md).
 > Bagian D adalah materi pokok SKB 2024, satu-satunya daftar materi pokok resmi yang tersedia; materi pokok SKB 2026
 > belum terbit saat berkas ini ditulis (SKB dijadwalkan 30 Maret - 6 April 2027).
 

@@ -39,23 +39,33 @@
     "topicId": "kesehatan",
     "subTopicId": "hak-pasien",
     "account": "rekam.medis",
-    "question": "Hak setiap orang atas kesehatan dijamin dalam UU 36/2009 sebagai…",
+    "question": "Menurut Pasal 4 ayat (1) huruf a UU 17/2023, setiap orang berhak…",
     "options": [
-      "hadiah negara",
-      "hak istimewa",
-      "hak pejabat",
-      "kewajiban pedagang",
-      "hak asasi manusia"
+      "hidup tanpa membayar pajak",
+      "memilih jabatan sesukanya",
+      "bebas dari semua aturan kesehatan",
+      "mendapat gaji dari rumah sakit",
+      "hidup sehat secara fisik, jiwa, dan sosial"
     ],
     "answerIndex": 4,
-    "explanation": "Hak atas kesehatan (perlu dicek).",
+    "explanation": "UU 17/2023 Pasal 4 ayat (1) huruf a: a. hidup sehat secara fisik, jiwa, dan sosial;",
     "source": {
-      "title": "Latihan buatan sendiri (hukum kesehatan: UU 36/2009 kesehatan, UU 29/2004 praktik kedokteran, UU 44/2009 rumah sakit, hak pasien)",
-      "reference": "UU 36/2009 tentang Kesehatan; UU 29/2004 tentang Praktik Kedokteran; UU 44/2009 tentang Rumah Sakit (perlu dicek naskah resmi dan perubahannya)"
+      "title": "UU 17/2023",
+      "reference": "UU 17/2023 Pasal 4 ayat (1) huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 17/2023 Pasal 4 ayat (1) huruf a",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan.md",
+          "quote": "a. hidup sehat secara fisik, jiwa, dan sosial;"
+        }
+      ]
+    }
   },
   {
     "id": "kesehatan-g7-003",

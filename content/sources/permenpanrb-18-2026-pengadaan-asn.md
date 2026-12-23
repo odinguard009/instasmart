@@ -34,3 +34,15 @@
 ## Pasal 28 ayat (5)
 
 > (5) Pengumuman hasil SKD sebagaimana dimaksud pada ayat (4) ditentukan paling banyak 3 (tiga) kali jumlah kebutuhan Jabatan berdasarkan peringkat tertinggi yang memenuhi Nilai Ambang Batas.
+
+## Pasal 45 ayat (4)
+
+> (4) Nilai Ambang Batas sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Menteri.
+
+## Pasal 25 ayat (4)
+
+> (4) Dalam hal dokumen pelamaran sebagaimana dimaksud pada ayat (1) tidak memenuhi persyaratan administrasi dan kualifikasi, pelamar dinyatakan tidak lulus seleksi administrasi.
+
+## Pasal 1 angka 25-26
+
+> 25. Seleksi Kompetensi Dasar yang selanjutnya disingkat SKD adalah seleksi yang mengukur kemampuan dan karakteristik dalam diri seseorang berupa pengetahuan, keterampilan, dan perilaku yang menjadi ciri-ciri seorang PNS. 26. Seleksi Kompetensi Bidang yang selanjutnya disingkat SKB adalah seleksi yang mengukur kemampuan dan karakteristik dalam diri seseorang berupa pengetahuan, keterampilan, dan perilaku yang diperlukan dalam pelaksanaan tugas jabatannya sehingga individu mampu menampilkan unjuk kerja yang tinggi dalam suatu Jabatan tertentu.

@@ -111,7 +111,7 @@
     "topicId": "asn",
     "subTopicId": "seleksi-skd",
     "account": "asn.berakhlak",
-    "question": "Soal TIU yang menguji hubungan kata termasuk dalam kemampuan…",
+    "question": "Menurut KepmenPANRB 674/2026, soal silogisme pada TIU termasuk dalam kemampuan…",
     "options": [
       "verbal",
       "numerik",
@@ -120,14 +120,24 @@
       "fisik"
     ],
     "answerIndex": 0,
-    "explanation": "Kemampuan verbal.",
+    "explanation": "KepmenPANRB 674/2026 (materi TIU): 1) kemampuan verbal, yang meliputi: a) silogisme, dengan tujuan mengukur kemampuan bernalar secara deduktif dengan menghubungkan premis-premis yang diberikan, untuk menarik satu kesimpulan logis yang pasti benar",
     "source": {
-      "title": "Latihan buatan sendiri (UU 5/2014 tentang ASN, PP 11/2017 tentang Manajemen PNS, Permenpan RB 20/2021 tentang BerAKHLAK)",
-      "reference": "UU 5/2014; PP 11/2017; Permenpan RB 20/2021 (belum dicek ke naskah resmi)"
+      "title": "KepmenPANRB 674/2026 (materi TIU)",
+      "reference": "KepmenPANRB 674/2026 (materi TIU)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "KepmenPANRB 674/2026 (materi TIU)",
+      "quotes": [
+        {
+          "sourceFile": "kepmenpanrb-674-2026-skd.md",
+          "quote": "1) kemampuan verbal, yang meliputi: a) silogisme, dengan tujuan mengukur kemampuan bernalar secara deduktif dengan menghubungkan premis-premis yang diberikan, untuk menarik satu kesimpulan logis yang pasti benar"
+        }
+      ]
+    }
   },
   {
     "id": "asn-g8-006",

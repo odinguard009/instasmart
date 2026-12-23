@@ -1376,23 +1376,33 @@
     "topicId": "pemilu",
     "subTopicId": "sengketa-pemilu",
     "account": "kotak.suara",
-    "question": "Kampanye di lembaga pendidikan dilarang kecuali…",
+    "question": "Menurut Putusan MK 65/PUU-XXI/2023, kampanye di tempat pendidikan dilarang, kecuali…",
     "options": [
       "bebas kapan saja menurut ketentuan lain",
       "ada tamu",
       "ada guru",
-      "dengan izin dan sesuai ketentuan",
+      "ada izin penanggung jawab tempat dan peserta hadir tanpa atribut kampanye",
       "ada uang"
     ],
     "answerIndex": 3,
-    "explanation": "Kampanye di pendidikan (perlu dicek).",
+    "explanation": "Fasilitas pemerintah dan tempat pendidikan boleh digunakan untuk kampanye sepanjang mendapat izin penanggung jawab dan hadir tanpa atribut kampanye (MK 65/PUU-XXI/2023). Tempat ibadah tetap dilarang.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu dan UU terkait penyelenggara)",
-      "reference": "UU 7/2017 (belum dicek ke naskah resmi)"
+      "title": "UU 7/2017 Pasal 280 ayat (1) huruf h jo. Putusan MK 65/PUU-XXI/2023",
+      "reference": "UU 7/2017 Pasal 280 ayat (1) huruf h jo. Putusan MK 65/PUU-XXI/2023"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 280 ayat (1) huruf h jo. Putusan MK 65/PUU-XXI/2023",
+      "quotes": [
+        {
+          "sourceFile": "mk-65-puu-xxi-2023-kampanye.md",
+          "quote": "Pasal 280 ayat (1) huruf h Undang-Undang Republik Indonesia Nomor 7 Tahun 2017 tentang Pemilihan Umum selengkapnya berbunyi, \"menggunakan fasilitas pemerintah, tempat ibadah, dan tempat pendidikan, kecuali untuk fasilitas pemerintah dan tempat pendidikan sepanjang mendapat izin dari penanggung jawab tempat dimaksud dan hadir tanpa atribut kampanye pemilu\""
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g4-048",

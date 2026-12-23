@@ -871,23 +871,33 @@
     "topicId": "pemilu",
     "subTopicId": "penyelenggara-asas",
     "account": "kotak.suara",
-    "question": "Kampanye di tempat pendidikan pada umumnya…",
+    "question": "Setelah Putusan MK 65/PUU-XXI/2023, penggunaan tempat pendidikan untuk kampanye pemilu…",
     "options": [
-      "dilarang kecuali ada ketentuan khusus",
+      "dilarang, kecuali mendapat izin penanggung jawab dan hadir tanpa atribut kampanye",
       "dianjurkan semua dalam ketentuan yang berlaku",
       "dibebaskan",
       "diwajibkan",
       "tanpa batas"
     ],
     "answerIndex": 0,
-    "explanation": "Larangan kampanye di pendidikan (perlu dicek).",
+    "explanation": "Fasilitas pemerintah dan tempat pendidikan boleh digunakan untuk kampanye sepanjang mendapat izin penanggung jawab dan hadir tanpa atribut kampanye (MK 65/PUU-XXI/2023). Tempat ibadah tetap dilarang.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/2017 tentang Pemilu; Pasal 22E dan 24C UUD NRI 1945; UU 10/2016 tentang Pilkada)",
-      "reference": "UU 7/2017 tentang Pemilu; UU 10/2016 tentang Pilkada; UUD NRI 1945 (perlu dicek naskah resmi dan putusan MK terbaru)"
+      "title": "UU 7/2017 Pasal 280 ayat (1) huruf h jo. Putusan MK 65/PUU-XXI/2023",
+      "reference": "UU 7/2017 Pasal 280 ayat (1) huruf h jo. Putusan MK 65/PUU-XXI/2023"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 7/2017 Pasal 280 ayat (1) huruf h jo. Putusan MK 65/PUU-XXI/2023",
+      "quotes": [
+        {
+          "sourceFile": "mk-65-puu-xxi-2023-kampanye.md",
+          "quote": "Pasal 280 ayat (1) huruf h Undang-Undang Republik Indonesia Nomor 7 Tahun 2017 tentang Pemilihan Umum selengkapnya berbunyi, \"menggunakan fasilitas pemerintah, tempat ibadah, dan tempat pendidikan, kecuali untuk fasilitas pemerintah dan tempat pendidikan sepanjang mendapat izin dari penanggung jawab tempat dimaksud dan hadir tanpa atribut kampanye pemilu\""
+        }
+      ]
+    }
   },
   {
     "id": "pemilu-g5-031",

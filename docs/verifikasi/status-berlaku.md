@@ -57,3 +57,4 @@ Alasan untuk topik siber dikelompokkan otomatis berdasarkan kata kunci, bukan ha
 Alasan untuk topik kesehatan, konsumen-persaingan, dan siber dikelompokkan otomatis berdasarkan kata kunci, bukan hasil tinjauan satu per satu.
 - Etika hakim: alasan ditetapkan per kartu dengan membaca soal dan kuncinya, lalu dikelompokkan menurut jenis alasan; bukan telaah ahli.
 - Peradilan militer: alasan dikelompokkan per kartu; kartu berlabel umum belum dicari menyeluruh di seluruh naskah.
+- Peradilan agama: alasan dikelompokkan per kartu; kartu berlabel umum belum dicari menyeluruh.

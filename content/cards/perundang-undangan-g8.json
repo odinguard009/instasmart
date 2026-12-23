@@ -10,7 +10,7 @@
       "Perda semata",
       "Perpres semata",
       "UU semata",
-      "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+      "Undang-Undang Dasar 1945",
       "Tap MPR semata"
     ],
     "answerIndex": 3,
@@ -43,20 +43,30 @@
     "question": "Ketetapan MPR dalam hierarki peraturan perundang-undangan saat ini berada di bawah…",
     "options": [
       "Permen semata",
-      "UUD NRI 1945",
+      "Undang-Undang Dasar 1945",
       "UU semata",
       "Perpres semata",
       "Perda semata"
     ],
     "answerIndex": 1,
-    "explanation": "Tap MPR (perlu dicek Pasal 7 ayat 1).",
+    "explanation": "Pasal 7 ayat (1) UU 12/2011: UUD 1945; Ketetapan MPR; UU/Perppu; Peraturan Pemerintah; Peraturan Presiden; Perda Provinsi; Perda Kabupaten/Kota.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
-      "reference": "UU 12/2011 jo. UU 15/2019 dan UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan (perlu dicek naskah resmi)"
+      "title": "UU 12/2011 Pasal 7 ayat (1)",
+      "reference": "UU 12/2011 Pasal 7 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang -Undang . . . - 7 - /g1627 c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "pu-g8-003",
@@ -406,21 +416,31 @@
     "account": "hierarki.uu",
     "question": "Dalam pembentukan UU, rancangan undang-undang dapat diajukan oleh…",
     "options": [
-      "presiden, DPR, atau DPD dalam hal tertentu",
+      "DPR atau Presiden; rancangan dari DPR dapat berasal dari DPD",
       "pegawai bank semata dalam ketentuan yang berlaku",
       "pengusaha semata",
       "kepala desa semata",
       "wartawan semata"
     ],
     "answerIndex": 0,
-    "explanation": "Inisiatif RUU. Dasar: UU 12/2011 Pasal 43 ayat (1) dan (2).",
+    "explanation": "RUU dapat berasal dari DPR atau Presiden; RUU yang berasal dari DPR dapat berasal dari DPD (Pasal 43 ayat (1)-(2) UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang Pembentukan Peraturan Perundang-undangan)",
+      "title": "UU 12/2011 Pasal 43 ayat (1) dan (2)",
       "reference": "UU 12/2011 Pasal 43 ayat (1) dan (2)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 43 ayat (1) dan (2)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Rancangan Undang-Undang dapat berasal dari DPR atau Presiden. (2) Rancangan Undang-Undang yang berasal dari DPR sebagaimana dimaksud pada ayat (1) dapat berasal dari DPD."
+        }
+      ]
+    }
   },
   {
     "id": "pu-g8-015",

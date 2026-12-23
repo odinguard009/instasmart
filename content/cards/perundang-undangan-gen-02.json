@@ -428,22 +428,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Putusan MK bersifat…",
+    "question": "Menurut Pasal 24C ayat (1) UUD 1945, putusan Mahkamah Konstitusi dalam menguji undang-undang…",
     "options": [
-      "final dan mengikat",
+      "bersifat final",
       "sementara",
       "dapat diajukan banding",
       "hanya saran"
     ],
     "answerIndex": 0,
-    "explanation": "Putusan MK final dan mengikat.",
+    "explanation": "Putusan MK pada tingkat pertama dan terakhir bersifat final (Pasal 24C ayat (1) UUD 1945).",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UUD 1945 Pasal 24C ayat (1)",
+      "reference": "UUD 1945 Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UUD 1945 Pasal 24C ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "bersifat final untuk menguji undang- undang terhadap Undang-Undang Dasar"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-018",
@@ -819,20 +829,30 @@
     "account": "hierarki.uu",
     "question": "Sumber hukum tertulis tertinggi di Indonesia adalah…",
     "options": [
-      "UUD 1945",
+      "Undang-Undang Dasar 1945",
       "UU",
       "Perda",
       "Perpres"
     ],
     "answerIndex": 0,
-    "explanation": "UUD 1945 sumber hukum tertulis tertinggi.",
+    "explanation": "Pasal 7 ayat (1) UU 12/2011: UUD 1945; Ketetapan MPR; UU/Perppu; Peraturan Pemerintah; Peraturan Presiden; Perda Provinsi; Perda Kabupaten/Kota.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 12/2011 Pasal 7 ayat (1)",
+      "reference": "UU 12/2011 Pasal 7 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang -Undang . . . - 7 - /g1627 c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-033",
@@ -928,14 +948,24 @@
       "tanda tangan saja"
     ],
     "answerIndex": 0,
-    "explanation": "Sistematika standar: judul, pembukaan, batang tubuh, penutup.",
+    "explanation": "Kerangka: Judul, Pembukaan, Batang Tubuh, Penutup, Penjelasan (jika diperlukan), Lampiran (jika diperlukan) — Lampiran II UU 12/2011.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "title": "UU 12/2011 Lampiran II",
+      "reference": "UU 12/2011 Lampiran II"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Lampiran II",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Kerangka Peraturan Perundang–undangan terdiri atas: A. Judul; B. Pembukaan; C. Batang Tubuh; D. Penutup; E. Penjelasan (jika diperlukan); F. Lampiran (jika diperlukan)."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-037",

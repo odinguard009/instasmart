@@ -33,19 +33,30 @@
     "account": "hierarki.uu",
     "question": "Urutan yang benar menurut Pasal 7 ayat (1) UU 12/2011 adalah…",
     "options": [
-      "UUD, Tap MPR, UU/Perppu, PP, Perpres",
-      "UUD, UU/Perppu, Perpres, PP, Tap MPR",
-      "UUD, UU/Perppu, Tap MPR, PP, Perpres",
-      "UUD, Tap MPR, PP, UU"
+      "Undang-Undang Dasar, Ketetapan Majelis Permusyawaratan Rakyat, Undang-Undang/Perppu, Peraturan Pemerintah, Peraturan Presiden",
+      "Undang-Undang Dasar, Undang-Undang/Perppu, Peraturan Presiden, Peraturan Pemerintah, Ketetapan Majelis Permusyawaratan Rakyat",
+      "Undang-Undang Dasar, Undang-Undang/Perppu, Ketetapan Majelis Permusyawaratan Rakyat, Peraturan Pemerintah, Peraturan Presiden",
+      "Undang-Undang Dasar, Ketetapan Majelis Permusyawaratan Rakyat, Peraturan Pemerintah, Undang-Undang/Perppu, Peraturan Presiden"
     ],
     "answerIndex": 0,
-    "explanation": "UUD 1945, Tap MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota.",
+    "explanation": "Pasal 7 ayat (1) UU 12/2011: UUD 1945; Ketetapan MPR; UU/Perppu; Peraturan Pemerintah; Peraturan Presiden; Perda Provinsi; Perda Kabupaten/Kota.",
     "source": {
-      "title": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan (sebagaimana diubah UU 15/2019 dan UU 13/2022)",
-      "reference": "Pasal 7"
+      "title": "UU 12/2011 Pasal 7 ayat (1)",
+      "reference": "UU 12/2011 Pasal 7 ayat (1)"
     },
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang -Undang . . . - 7 - /g1627 c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-pasal8",
@@ -714,20 +725,29 @@
     "question": "RUU mana yang TIDAK wajib disertai Naskah Akademik?",
     "options": [
       "RUU tentang perlindungan data",
-      "RUU tentang APBN",
+      "RUU tentang Anggaran Pendapatan dan Belanja Negara",
       "RUU tentang pemilihan umum",
       "RUU tentang hukum acara pidana"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 43 ayat (4): RUU APBN, penetapan Perppu menjadi UU, dan pencabutan UU atau Perppu. RUU itu cukup disertai keterangan yang memuat pokok pikiran dan materi muatan (ayat (5)).",
+    "explanation": "Naskah Akademik tidak diwajibkan bagi RUU APBN, penetapan Perppu menjadi UU, dan pencabutan UU/Perppu (Pasal 43 ayat (4) UU 12/2011).",
     "source": {
-      "title": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan",
-      "reference": "Pasal 43 ayat (3)-(5)",
-      "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-12-tahun-2011"
+      "title": "UU 12/2011 Pasal 43 ayat (4)",
+      "reference": "UU 12/2011 Pasal 43 ayat (4)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 43 ayat (4)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "tidak berlaku bagi Rancangan Undang-Undang mengenai: a. Anggaran Pendapatan dan Belanja Negara; b. penetapan Peraturan Pemerintah Pengganti Undang-Undang menjadi Undang-Undang"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-dpr-60-hari",

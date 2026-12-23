@@ -9,7 +9,7 @@
     "options": [
       "Perda kabupaten",
       "TAP MPR",
-      "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+      "Undang-Undang Dasar 1945",
       "Perpres",
       "UU"
     ],
@@ -41,21 +41,31 @@
     "account": "hierarki.uu",
     "question": "Urutan setelah UUD 1945 dan TAP MPR menurut Pasal 7 UU 12/2011 adalah…",
     "options": [
-      "Perda provinsi",
-      "PP",
-      "UU/Perppu",
-      "Peraturan menteri",
-      "Perpres"
+      "Peraturan Daerah Provinsi",
+      "Peraturan Pemerintah",
+      "Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang",
+      "Peraturan Menteri",
+      "Peraturan Presiden"
     ],
     "answerIndex": 2,
-    "explanation": "Pasal 7 ayat (1): Tap MPR (huruf b) berada di atas UU/Perppu (huruf c).",
+    "explanation": "Pasal 7 ayat (1) UU 12/2011: UUD 1945; Ketetapan MPR; UU/Perppu; Peraturan Pemerintah; Peraturan Presiden; Perda Provinsi; Perda Kabupaten/Kota.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 Pasal 7 ayat (1) huruf b dan c (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
+      "title": "UU 12/2011 Pasal 7 ayat (1)",
+      "reference": "UU 12/2011 Pasal 7 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang -Undang . . . - 7 - /g1627 c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-003",
@@ -104,17 +114,27 @@
       "UUD",
       "UU",
       "PP",
-      "Perda provinsi"
+      "di bawah Peraturan Daerah Provinsi"
     ],
     "answerIndex": 4,
-    "explanation": "Pasal 7 ayat (1): Perda kabupaten/kota (huruf g) berada di bawah Perda provinsi (huruf f).",
+    "explanation": "Pasal 7 ayat (1) UU 12/2011: UUD 1945; Ketetapan MPR; UU/Perppu; Peraturan Pemerintah; Peraturan Presiden; Perda Provinsi; Perda Kabupaten/Kota.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 Pasal 7 ayat (1) huruf f dan g (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
+      "title": "UU 12/2011 Pasal 7 ayat (1)",
+      "reference": "UU 12/2011 Pasal 7 ayat (1)"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 Pasal 7 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. Ketetapan Majelis Permusyawaratan Rakyat; c. Undang -Undang . . . - 7 - /g1627 c. Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang; d. Peraturan Pemerintah; e. Peraturan Presiden; f. Peraturan Daerah Provinsi; dan g. Peraturan Daerah Kabupaten/Kota."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-005",
@@ -1420,21 +1440,31 @@
     "account": "hierarki.uu",
     "question": "Peraturan yang tidak diundangkan dalam LN dinyatakan…",
     "options": [
-      "belum berlaku dan tidak mengikat umum",
+      "belum berlaku dan belum mempunyai kekuatan mengikat sebelum diundangkan",
       "berlaku sementara",
       "sah dan berlaku",
       "sah untuk pejabat saja",
       "sah untuk desa"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 87: peraturan mulai berlaku dan mengikat pada tanggal diundangkan; peraturan yang belum diundangkan belum berlaku.",
+    "explanation": "Peraturan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentukan lain (UU 12/2011).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 15/2019 jo. UU 13/2022, UUD 1945)",
-      "reference": "UU 12/2011 Pasal 87 (teks asli 2011; belum memuat perubahan UU 15/2019 dan UU 13/2022)"
+      "title": "UU 12/2011 (mulai berlaku dan daya ikat)",
+      "reference": "UU 12/2011 (mulai berlaku dan daya ikat)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU 12/2011 (mulai berlaku dan daya ikat)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentukan lain di dalam Perat uran Perundang-undangan yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-gen-052",

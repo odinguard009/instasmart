@@ -27,6 +27,16 @@ def norm(t):
 
 DELETED = {'615', '616'}  # dihapus oleh UU 1/2026
 STRUCK = {'240', '241'}  # dibatalkan MK 282/PUU-XXIII/2025: tidak boleh jadi pokok atau soal
+# rumusan yang dibatalkan sebagian: kutipan yang memuat penggalan ini ditolak
+STRUCK_PART = {'220': 'hanya dapat dituntut berdasarkan aduan', '237': 'menggunakan lambang negara untuk keperluan'}
+MK_NOTE = {'220': 'Pasal 220 ayat (1) dimaknai lain oleh MK 275/PUU-XXIII/2025', '237': 'Pasal 237 huruf c dibatalkan MK 27/PUU-XXIV/2026',
+           '240': 'Pasal 240 dibatalkan MK 282/PUU-XXIII/2025', '241': 'Pasal 241 dibatalkan MK 282/PUU-XXIII/2025'}
+
+
+def numbers(t):
+    t = re.sub(r'(?<=[0-9OlI.])O|O(?=[0-9O])', '0', t)
+    t = re.sub(r'(?<![A-Za-z])[lI](?=\s*/\s*[3l])', '1', t)
+    return set(re.findall(r'\d+', t))
 
 
 def cite(source, pasal, anchor, limit=520):
@@ -59,6 +69,8 @@ def cite(source, pasal, anchor, limit=520):
     quote = re.sub(r'(?:[ ;,]+(?:dan|atau|dan/atau)?)? [a-z0-9]{1,2}\.$', '', quote) if re.search(r'[;:] [a-z0-9]{1,2}\.$', quote) else quote
     if len(quote) > 790 or len(quote) < 25:
         raise ValueError(f'panjang kutipan {len(quote)}: {name} Pasal {pasal} {anchor!r} :: {quote[:200]}')
+    if source.startswith('kuhp') and pasal in STRUCK_PART and STRUCK_PART[pasal] in quote:
+        raise ValueError(f'kutipan Pasal {pasal} memuat rumusan yang dibatalkan MK')
     return name, quote
 
 
@@ -157,12 +169,15 @@ def main():
                 elif tag == 'D':
                     chap['pokok'].append({'teks': f[0], 'rujukan': f[1]})
                 elif tag == 'P':
-                    source = book.get('sumber') or f[3]
+                    source = f[3] if len(f) > 3 else book['sumber']
                     name, quote = cite(source, f[0], f[2] if len(f) > 2 else '')
                     point = {'pasal': f[0], 'teks': f[1], 'kutipan': quote}
                     if name != book.get('sumber'):
                         point['sumber'] = name
                     chap['pokok'].append(point)
+                    hilang = numbers(re.sub(r'(Pasal|ayat|UU)\s*\(?[\d/]+\)?', '', f[1])) - numbers(quote)
+                    if book['id'].startswith('kuhp-') and hilang:
+                        errors.append(f'{path}:{n}: angka {sorted(hilang)} tidak ada di kutipan Pasal {f[0]}')
                     if len(f[1]) < 35 or f[1].startswith('Pengertian'):
                         raise ValueError(f'pokok hanya label, jelaskan isinya: {f[1]!r}')
                 elif tag == 'Q' and book['id'] not in TOPIC:
@@ -226,6 +241,8 @@ def main():
             explain = [p for p in PENJELASAN if inside(p)]
             if explain:
                 notes.append(f"Hanya penjelasan yang diubah: Pasal {', '.join(explain)}.")
+            if book['id'] != 'kuhp-1':
+                notes += [f'{t}.' for p, t in MK_NOTE.items() if inside(p)]
             chap['status'] = ' '.join([chap.get('status', '')] + notes).strip()
     keys = [c for items in cards.values() for c in items]
     conf = open('src/config/tryout.ts').read()

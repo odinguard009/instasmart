@@ -65,4 +65,5 @@ Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok 
 - Status keberlakuan per bab hanya seluas sumber yang dibaca (UU 1/1974, UU 23/2006, SEMA 3/1963, putusan MK yang tercatat di bab). Bab yang tidak ditemukan aturan penggantinya ditandai "belum dipastikan".
 - **Koreksi atas kesalahan sendiri:** penggantian "dan" menjadi "dari" yang dilakukan sebelumnya (lihat bagian tahap 5 di atas) sebagian salah, misalnya "keuntungan dan kerugian" menjadi "keuntungan dari kerugian", dan sempat tayang. Seluruh penggantian diperiksa ulang baris per baris; yang salah sudah dikembalikan.
 - Berkas Buku I tidak memuat bunyi Pasal 330; dipakai salinan di `content/sources/kuhperdata-330.md` (sumber pihak ketiga yang sama).
-- Kutipan pokok dibaca ulang terhadap ringkasannya; beberapa yang tidak menopang penuh ringkasannya diperbaiki. Belum ada pembacaan oleh ahli.
+- Kutipan pokok dibaca ulang terhadap ringkasannya. Pembacaan pertama melewatkan beberapa (ditemukan tinjauan advisor: Pasal 186, 233, 300, 329b, 331a, 355 dan salah pindai "dan" di Pasal 200 dan 320); sudah diperbaiki. Belum ada pembacaan oleh ahli.
+- Buku lain (KUHP, KUHPerdata II-IV) disaring dengan skrip (kata ringkasan yang tidak ada di kutipan); yang tertandai dibaca, dan beberapa kutipan diperpanjang. Saringan kata tidak menangkap semua ketidaksesuaian.

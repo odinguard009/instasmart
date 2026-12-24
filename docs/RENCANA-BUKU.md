@@ -6,7 +6,7 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 - [x] kuhp-1-1: Bab I (Pasal 1-11) — Ruang lingkup berlakunya ketentuan pidana, 10 pokok, 34 soal
 - [x] kuhp-1-2: Bab II (Pasal 12-50) — Tindak pidana dan pertanggungjawaban pidana, 23 pokok, 53 soal
-- [x] kuhp-1-3: Bab III (Pasal 51-131) — Pemidanaan, pidana, dan tindakan, 25 pokok, 38 soal
+- [x] kuhp-1-3: Bab III (Pasal 51-131) — Pemidanaan, pidana, dan tindakan, 26 pokok, 38 soal
 - [x] kuhp-1-4: Bab IV (Pasal 132-143) — Gugurnya kewenangan penuntutan dan pelaksanaan pidana, 6 pokok, 9 soal
 - [x] kuhp-1-5: Bab V (Pasal 144-186) — Pengertian istilah, 8 pokok, 5 soal
 - [x] kuhp-1-6: Bab VI (Pasal 187-187) — Aturan penutup Buku Kesatu, 1 pokok, 1 soal
@@ -75,7 +75,7 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## kuhper-2
 
-- [x] kuhper-2-1: Bab I (Pasal 499-528) — Barang dan pembagiannya, 16 pokok, 17 soal
+- [x] kuhper-2-1: Bab I (Pasal 499-528) — Barang dan pembagiannya, 17 pokok, 17 soal
 - [x] kuhper-2-2: Bab II (Pasal 529-569) — Besit (bezit) dan hak yang timbul karenanya, 22 pokok, 12 soal
 - [x] kuhper-2-3: Bab III (Pasal 570-624) — Hak milik (eigendom), 23 pokok, 13 soal
 - [x] kuhper-2-4: Bab IV (Pasal 625-672) — Hak dan kewajiban pemilik pekarangan bertetangga, 14 pokok, 3 soal
@@ -83,7 +83,7 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [x] kuhper-2-6: Bab VI (Pasal 674-710) — Pengabdian pekarangan (servituut), 12 pokok, 3 soal
 - [x] kuhper-2-7: Bab VII (Pasal 711-719) — Hak numpang karang (opstal), 7 pokok, 3 soal
 - [x] kuhper-2-8: Bab VIII (Pasal 720-736) — Hak guna usaha (erfpacht), 8 pokok, 3 soal
-- [x] kuhper-2-9: Bab IX (Pasal 737-755) — Bunga tanah dan sepersepuluhan, 6 pokok, 3 soal
+- [x] kuhper-2-9: Bab IX (Pasal 737-755) — Bunga tanah dan sepersepuluhan, 7 pokok, 3 soal
 - [x] kuhper-2-10: Bab X (Pasal 756-817) — Hak pakai hasil, 11 pokok, 3 soal
 - [x] kuhper-2-11: Bab XI (Pasal 818-829) — Hak pakai dan hak mendiami, 6 pokok, 3 soal
 - [x] kuhper-2-12: Bab XII (Pasal 830-873) — Pewarisan karena kematian, 26 pokok, 36 soal

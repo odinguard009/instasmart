@@ -204,7 +204,7 @@ Alasan pembenar dan alasan pemaaf yang dapat diajukan oleh pengurus yang mempuny
 
 ## Pasal 51
 
-Pemidanaan bertujuan: a. mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat; b. memasyarakatkan terpidana dengan mengadakan pembinaan dan pembimbingan agar menjadi orang yang baik dan berguna; c d menyelesaikan konflik yang ditimbulkan akibat Tindak Pidana, memulihkan keseimbangan, serta mendatangkan rasa aman dan damai dalam masyarakat; dan menumbuhkan rasa penyesalan dan membebaskan rasa bersalah pada terpidana.
+Pemidanaan bertujuan: a. mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat; b. memasyarakatkan terpidana dengan mengadakan pembinaan dan pembimbingan agar menjadi orang yang baik dan berguna; c. menyelesaikan konflik yang ditimbulkan akibat Tindak Pidana, memulihkan keseimbangan, serta mendatangkan rasa aman dan damai dalam masyarakat; dan d. menumbuhkan rasa penyesalan dan membebaskan rasa bersalah pada terpidana.
 
 ## Pasal 52
 

@@ -191,7 +191,17 @@
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf e (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Yang dimaksud dengan “asas kedayagunaan dan kehasilgunaan” adalah bahwa setiap Peraturan Perundang- undangan dibuat karena memang benar-benar dibutuhkan dan bermanfaat dalam mengatur kehidupan bermasyarakat, berbangsa, dan bernegara."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-008",

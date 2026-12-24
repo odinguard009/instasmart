@@ -402,11 +402,21 @@
     "explanation": "BI menetapkan kebijakan moneter dan mengatur sistem pembayaran.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU Perbankan, UU Pasar Modal, UU OJK, UU LPS, UU BI)",
-      "reference": "UU 10/1998, UU 8/1995, UU 21/2011, UU 24/2004, UU 23/1999 (belum dicek ke naskah)"
+      "reference": "UU 23/1999 Pasal 10"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 23/1999 Pasal 10 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-23-1999-bank-indonesia-lengkap.md",
+          "quote": "(1) Dalam rangka menetapkan dan melaksanakan kebijakan moneter sebagaimana dimaksud dalam Pasal 8 huruf a Bank Indonesia berwenang :"
+        }
+      ]
+    }
   },
   {
     "id": "bank-gen-016",

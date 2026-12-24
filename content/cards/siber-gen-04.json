@@ -89,9 +89,19 @@
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP), UU 44/2008 (Pornografi))",
       "reference": "UU 11/2008 Pasal 1 angka 2"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 11/2008 Pasal 1 angka 2 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-11-2008-ite-teks-pasal.md",
+          "quote": "Transaksi Elektronik adalah perbuatan hukum yang dilakukan dengan menggunakan Komputer, jaringan Komputer, dan/atau media elektronik lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "siber-gen4-004",

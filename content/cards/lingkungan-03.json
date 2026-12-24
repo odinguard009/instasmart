@@ -39,11 +39,21 @@
     "explanation": "Pencemaran terjadi ketika zat atau energi masuk ke lingkungan dan menurunkan kualitasnya sampai melampaui baku mutu.",
     "source": {
       "title": "Materi buatan sendiri: konsep pencemaran",
-      "reference": "Pencemaran"
+      "reference": "UU 32/2009 Pasal 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-19"
+    "createdAt": "2026-12-19",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 32/2009 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-32-2009-pplh-perencanaan-amdal-sanksi.md",
+          "quote": "Pencemaran Lingkungan Hidup adalah masuk atau dimasukkannya makhluk hidup, zat, energi, dan/ atau komponen lain ke dalam Lingkungan Hidup oleh kegiatan manusia sehingga melampaui Baku Mutu Lingkungan Hidup yang telah ditetapkan."
+        }
+      ]
+    }
   },
   {
     "id": "ling-03-keanekaragaman",

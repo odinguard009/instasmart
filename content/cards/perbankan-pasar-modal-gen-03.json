@@ -1179,11 +1179,21 @@
     "explanation": "SBSN/sukuk negara.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 (Perbankan), UU 8/1995 (Pasar Modal), UU 21/2011 (OJK))",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "reference": "UU 19/2008 Pasal 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 19/2008 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-19-2008-sbsn-lengkap.md",
+          "quote": "1. Surat Berharga Syariah Negara selanjutnya disingkat SBSN, atau dapat disebut Sukuk Negara, adalah surat berharga negara yang diterbitkan berdasarkan prinsip syariah, sebagai bukti atas bagian penyertaan terhadap Aset SBSN, baik dalam mata uang rupiah maupun valuta asing."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-gen-045",

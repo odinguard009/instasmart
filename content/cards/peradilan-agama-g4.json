@@ -17,11 +17,21 @@
     "explanation": "UU 7/1989.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1989 jo. UU 3/2006 jo. UU 50/2009 tentang Peradilan Agama; UU 21/2008 tentang Perbankan Syariah; KHES)",
-      "reference": "UU 7/1989 jo. UU 3/2006 jo. UU 50/2009; UU 21/2008; KHES (belum dicek ke naskah resmi)"
+      "reference": "UU 3/2006 konsiderans (UU 7/1989)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 3/2006 konsiderans (UU 7/1989) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-3-2006-peradilan-agama-lengkap.md",
+          "quote": "c. bahwa Peradilan Agama sebagaimana diatur dalam Undang�Undang Nomor 7 Tahun  1989  tentang Peradilan Agama sudah tidak sesuai lagi dengan perkembangan kebutuhan hukum masyarakat dan kehidupan ketatanegaraan menurut  Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-002",
@@ -402,11 +412,21 @@
     "explanation": "Akad musyarakah: tiap pihak memberi porsi dana; keuntungan dibagi sesuai kesepakatan, kerugian sesuai porsi dana.",
     "source": {
       "title": "UU 21/2008 Penjelasan Pasal 19",
-      "reference": "UU 21/2008 Penjelasan Pasal 19"
+      "reference": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf c"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf c (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad musyarakah\" adalah Akad kerja sama di antara dua pihak atau lebih untuk suatu usaha tertentu yang masing-masing pihak memberikan porsi dana dengan ketentuan bahwa keuntungan akan dibagi sesuai dengan kesepakatan, sedangkan kerugian ditanggung sesuai dengan porsi dana masing-masing."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-014",
@@ -426,11 +446,21 @@
     "explanation": "Ijarah: penyediaan dana untuk memindahkan hak guna atau manfaat suatu barang atau jasa berdasarkan transaksi sewa.",
     "source": {
       "title": "UU 21/2008 Penjelasan Pasal 19",
-      "reference": "UU 21/2008 Penjelasan Pasal 19"
+      "reference": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf f"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 21/2008 Penjelasan Pasal 19 ayat (1) huruf f (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad ijarah\" adalah Akad penyediaan dana dalam rangka memindahkan hak guna atau manfaat dari suatu barang atau jasa berdasarkan transaksi sewa, tanpa diikuti dengan pemindahan kepemilikan barang itu sendiri. Yang dimaksud dengan \"Akad ijarah muntahiya bittamlik\" adalah Akad penyediaan dana dalam rangka memindahkan hak guna atau manfaat dari suatu barang atau jasa berdasarkan transaksi sewa dengan opsi pemindahan kepemilikan barang."
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-g4-015",

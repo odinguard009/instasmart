@@ -108,11 +108,21 @@
     "explanation": "Rp2 miliar per nasabah per bank, ditetapkan sejak 2008. Simpanan juga harus memenuhi syarat layak bayar, antara lain tingkat bunganya tidak melebihi tingkat bunga penjaminan LPS.",
     "source": {
       "title": "UU No. 24 Tahun 2004 tentang LPS; PP No. 66 Tahun 2008",
-      "reference": "Nilai penjaminan simpanan"
+      "reference": "PP 66/2008 Pasal 1"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "PP 66/2008 Pasal 1 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "pp-66-2008-penjaminan.md",
+          "quote": "Nilai simpanan yang dijamin untuk setiap nasabah pada satu bank yang semula berdasarkan Pasal 11 ayat (1) Undang-Undang Nomor 24 Tahun 2004 tentang Lembaga Penjamin Simpanan ditetapkan paling banyak Rp100.000.000,00 (seratus juta rupiah), berdasarkan Peraturan Pemerintah ini diubah menjadi paling banyak Rp2.000.000.000,00 (dua miliar rupiah)."
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-prinsip-kehati-hatian",

@@ -1,6 +1,6 @@
 # UU 31/1997: pasal yang dikutip buku
 
-> Disalin dari berkas sumber UU 31/1997 di repo (KUHAP: dari PDF jdih.kemnaker.go.id/asset/data_puu/2025uu20.PDF, diketik rapi; lampiran lembaran negara dipangkas). Perubahan sesudahnya tidak diperiksa.
+> Disalin dari berkas sumber UU 31/1997 di repo (KUHAP: dari PDF jdih.kemnaker.go.id/asset/data_puu/2025uu20.PDF, diketik rapi; lampiran lembaran negara dipangkas). Putusan MK 260/PUU-XXIII/2025 (15 Oktober 2026): UU ini inkonstitusional bersyarat bila tidak diubah dalam 2 tahun.
 
 ## Pasal 9
 

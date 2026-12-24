@@ -71,10 +71,10 @@
       "Alasan pembenar"
     ],
     "answerIndex": 1,
-    "explanation": "Perbuatannya tetap melawan hukum, tetapi pelaku tidak dapat dicela. Dalam KUHP lama Pasal 49 ayat (2); dalam KUHP Nasional dirumuskan tersendiri (cek nomor pasalnya).",
+    "explanation": "Perbuatannya tetap melawan hukum, tetapi pelaku tidak dapat dicela. KUHP Nasional Pasal 43: pembelaan terpaksa yang melampaui batas karena keguncangan jiwa yang hebat tidak dipidana. (Istilah \"alasan pemaaf\" adalah doktrin.)",
     "source": {
       "title": "Doktrin hukum pidana",
-      "reference": "Doktrin; Pasal 49 KUHP lama"
+      "reference": "UU 1/2023 Pasal 43; doktrin"
     },
     "needsVerification": true,
     "status": "draft",
@@ -141,10 +141,10 @@
         "Tidak selesai bukan karena kehendak sendiri"
       ]
     },
-    "caption": "Tiga unsur ini rumusan doktrin dari Pasal 53 KUHP lama (versi lama). Di KUHP Nasional, percobaan diatur Pasal 17-19; menurut artikel MARINews (15 Oktober 2026), Pasal 17 ayat (1) memuat unsur negatif yang sama dan ayat (2) memerinci permulaan pelaksanaan. Lihat kartu iter criminis.",
+    "caption": "Tiga unsur ini ada dalam Pasal 17 ayat (1) KUHP Nasional: niat nyata dari permulaan pelaksanaan, dan tidak selesai/tidak mencapai hasil bukan semata-mata karena kehendak sendiri. Permulaan pelaksanaan dirinci di ayat (2).",
     "source": {
       "title": "Doktrin hukum pidana",
-      "reference": "Pasal 53 KUHP lama; Pasal 17 KUHP Nasional (menurut artikel MARINews); doktrin"
+      "reference": "UU 1/2023 Pasal 17"
     },
     "needsVerification": true,
     "status": "draft",
@@ -167,10 +167,10 @@
         "Medeplichtige: membantu"
       ]
     },
-    "caption": "Istilah doktrin dari Pasal 55-56 KUHP lama. Pembantuan diancam pidana lebih ringan daripada pelaku.",
+    "caption": "Istilah Latin/Belanda adalah doktrin. KUHP Nasional: Pasal 20 (pelaku: melakukan sendiri, dengan perantaraan/menyuruh, turut serta, menggerakkan) dan Pasal 21 (pembantu).",
     "source": {
       "title": "Doktrin hukum pidana",
-      "reference": "Pasal 55-56 KUHP lama; doktrin"
+      "reference": "UU 1/2023 Pasal 20-21; doktrin"
     },
     "needsVerification": true,
     "status": "draft",
@@ -619,15 +619,25 @@
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
     "front": "KUHP Nasional tidak lagi membedakan kejahatan dan pelanggaran. Lalu apa pengganti Pasal 54 KUHP lama (percobaan pelanggaran tidak dipidana)?",
-    "back": "Pasal 19 KUHP Nasional (menurut artikel MARINews): percobaan tindak pidana yang hanya diancam pidana denda paling banyak kategori II tidak dipidana. Kriterianya bergeser dari klasifikasi delik ke bobot ancaman pidana.",
+    "back": "Pasal 19 KUHP Nasional: percobaan melakukan tindak pidana yang hanya diancam dengan pidana denda paling banyak kategori II tidak dipidana. Kriterianya bergeser dari klasifikasi delik ke bobot ancaman pidana.",
     "source": {
       "title": "KUHP Nasional (UU No. 1 Tahun 2023), menurut artikel MARINews (Achmad Setyo Pudjoharsoyo, 15 Oktober 2026)",
-      "reference": "Pasal 19 KUHP Nasional; Pasal 54 KUHP lama (menurut artikel MARINews)",
+      "reference": "UU 1/2023 Pasal 19",
       "url": "https://marinews.mahkamahagung.go.id/artikel/penafsiran-perbuatan-dalam-tindak-pidana-menurut-kuhp-0b1D"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-11"
+    "createdAt": "2026-11-11",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 19 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Percobaan melakukan Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II, tidak dipidana."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-permufakatan-sepihak",

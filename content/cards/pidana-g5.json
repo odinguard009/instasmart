@@ -420,21 +420,31 @@
     "account": "ngopi.kuhp",
     "question": "Tujuan pemidanaan dalam KUHP baru antara lain…",
     "options": [
-      "pencegahan dan pemasyarakatan",
-      "kepuasan korban semata",
-      "balas dendam semata",
-      "penambahan kas negara semata dalam ketentuan yang berlaku",
-      "hiburan publik semata"
+      "memasyarakatkan terpidana dengan mengadakan pembinaan dan pembimbingan",
+      "memberi kepuasan kepada korban",
+      "balas dendam",
+      "menambah kas negara",
+      "memberi hiburan publik"
     ],
     "answerIndex": 0,
-    "explanation": "Tujuan pemidanaan (perlu dicek).",
+    "explanation": "Pasal 51 KUHP Nasional: antara lain mencegah tindak pidana, memasyarakatkan terpidana, menyelesaikan konflik, dan menumbuhkan rasa penyesalan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 1/2023 Pasal 51 huruf b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 51 huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "b. memasyarakatkan terpidana dengan mengadakan pembinaan dan pembimbingan agar menjadi orang yang baik dan berguna"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g5-016",
@@ -475,14 +485,24 @@
       "pelaku tinggal di kota"
     ],
     "answerIndex": 1,
-    "explanation": "Pemberatan pidana (perlu dicek).",
+    "explanation": "Pasal 58 KUHP Nasional: faktor pemberat meliputi penyalahgunaan jabatan, penggunaan bendera/lagu/lambang negara, dan pengulangan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 1/2023 Pasal 58 huruf a"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 58 huruf a (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Faktor yang memperberat pidana meliputi: a. Pejabat yang melakukan Tindak Pidana sehingga melanggar kewajiban jabatan yang khusus atau melakukan Tindak Pidana dengan menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan;"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g5-018",

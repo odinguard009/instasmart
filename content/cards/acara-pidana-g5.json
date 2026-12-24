@@ -145,23 +145,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "[KUHAP lama, UU 8/1981] Penahanan dilakukan terhadap tersangka atau terdakwa yang…",
+    "question": "Penahanan dilakukan terhadap Tersangka atau Terdakwa yang diduga melakukan tindak pidana berdasarkan…",
     "options": [
       "tidak punya pekerjaan semata dalam ketentuan yang berlaku",
-      "diduga keras melakukan tindak pidana dan dikhawatirkan melarikan diri atau mengulangi perbuatan",
+      "minimal 2 (dua) alat bukti yang sah, disertai alasan penahanan menurut undang-undang",
       "bekerja di luar kota",
       "tidak punya mobil",
       "tidak punya rumah"
     ],
     "answerIndex": 1,
-    "explanation": "Alasan penahanan menurut Pasal 21 KUHAP lama. Sejak 2 Januari 2026 berlaku KUHAP baru (UU 20/2025). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 100 ayat (5): Penahanan sebagaimana dimaksud dalam Pasal 99, dilakukan terhadap Tersangka atau Terdakwa yang diduga melakukan tindak pidana berdasarkan minimal 2 (dua) alat bukti yang sah",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981: penyelidikan, penyidikan, penuntutan, pemeriksaan sidang, putusan, upaya hukum) [UU 8/1981 sudah diganti UU 20/2025]",
-      "reference": "KUHAP (UU 8/1981) Pasal 1, 17, 21, 77, 184, 193, 197 (perlu dicek naskah resmi yang berlaku)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 100 ayat (5)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 100 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Penahanan sebagaimana dimaksud dalam Pasal 99, dilakukan terhadap Tersangka atau Terdakwa yang diduga melakukan tindak pidana berdasarkan minimal 2 (dua) alat bukti yang sah"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g5-006",
@@ -227,23 +237,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Berita acara pemeriksaan dibuat oleh…",
+    "question": "Berita acara pemeriksaan yang mencatat keterangan Tersangka/Saksi ditandatangani antara lain oleh…",
     "options": [
       "saksi semata",
-      "penyidik atau penyidik pembantu",
+      "Penyidik, Tersangka, dan/atau Saksi (berita acara pemeriksaan)",
       "tersangka semata",
       "keluarga tersangka",
       "hakim tunggal semata dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 36 ayat (1) (teks hasil ekstraksi, dicocokkan otomatis) menyebut: \"(1) Keterangan Tersangka dan/atau Saksi dicatat dalam berita acara pemeriksaan yang ditandatangani oleh Penyidik, Tersangka, dan/ atau Saksi setelah membaca dan mengerti isinya.\"",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 36 ayat (1): Keterangan Tersangka dan/atau Saksi dicatat dalam berita acara pemeriksaan yang ditandatangani oleh Penyidik",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981: penyelidikan, penyidikan, penuntutan, pemeriksaan sidang, putusan, upaya hukum) [UU 8/1981 sudah diganti UU 20/2025]",
-      "reference": "UU 20/2025 (KUHAP) Pasal 36 ayat (1) (teks jdih.kemnaker.go.id)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 36 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 36 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Keterangan Tersangka dan/atau Saksi dicatat dalam berita acara pemeriksaan yang ditandatangani oleh Penyidik"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g5-009",

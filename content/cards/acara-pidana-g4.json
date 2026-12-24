@@ -97,23 +97,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "[KUHAP lama, UU 8/1981] Praperadilan dapat menguji sah atau tidaknya…",
+    "question": "Menurut KUHAP 2025, praperadilan berwenang memeriksa antara lain sah atau tidaknya…",
     "options": [
       "putusan kasasi semata",
       "pemilihan kepala daerah dalam ketentuan yang berlaku",
-      "penangkapan, penahanan, dan penghentian penyidikan atau penuntutan",
+      "pelaksanaan Upaya Paksa serta penghentian Penyidikan atau penghentian Penuntutan",
       "gaji pegawai",
       "izin usaha"
     ],
     "answerIndex": 2,
-    "explanation": "Rumusan lingkup praperadilan Pasal 77 KUHAP lama. Sejak 2 Januari 2026 berlaku KUHAP baru (UU 20/2025). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 158 huruf a-b: sah atau tidaknya pelaksanaan Upaya Paksa; > sah atau tidaknya penghentian Penyidikan atau penghentian Penuntutan",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 158 huruf a-b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 158 huruf a-b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "sah atau tidaknya pelaksanaan Upaya Paksa;\n\n> sah atau tidaknya penghentian Penyidikan atau penghentian Penuntutan"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-005",

@@ -122,23 +122,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Hak tersangka untuk mendapatkan bantuan hukum merupakan…",
+    "question": "Hak tersangka untuk mendapat Jasa Hukum dan/atau Bantuan Hukum merupakan…",
     "options": [
       "hak yang dihapus",
       "kewajiban tersangka membayar pengacara",
-      "hak yang dijamin dalam KUHAP",
+      "hak mendapat Jasa Hukum dan/atau Bantuan Hukum",
       "hak khusus pejabat",
       "pemberian hukuman tambahan"
     ],
     "answerIndex": 2,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 142: Pasal 142 Tersangka atau Terdakwa berhak: a. segera menjalankan pemeriksaan; b. memilih, menghubungi, dan mendapat pendampingan Advokat dalam setiap pemeriksaan;",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 142 huruf g: mendapat Jasa Hukum dan/atau Bantuan Hukum;",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 142"
+      "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf g"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 142 huruf g (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "mendapat Jasa Hukum dan/atau Bantuan Hukum;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-006",
@@ -146,23 +156,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Penyidik wajib memberitahukan hak tersangka untuk didampingi penasihat hukum sejak…",
+    "question": "Penyidik wajib memberitahukan hak tersangka atas Bantuan Hukum atau pendampingan Advokat…",
     "options": [
       "saat eksekusi",
       "saat putusan dibacakan",
       "setelah berkas lengkap",
       "saat bebas",
-      "pemeriksaan pertama"
+      "sebelum dimulainya pemeriksaan"
     ],
     "answerIndex": 4,
-    "explanation": "Hak didampingi penasihat hukum.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 31: Sebelum dimulainya pemeriksaan sebagaimana Pasal 3O, Penyidik wajib memberitahukan kepada Tersangka mengenai haknya untuk mendapatkan Bantuan Hukum atau pendampingan oleh Advokat",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "KUHAP (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 31"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 31 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Sebelum dimulainya pemeriksaan sebagaimana Pasal 3O, Penyidik wajib memberitahukan kepada Tersangka mengenai haknya untuk mendapatkan Bantuan Hukum atau pendampingan oleh Advokat"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-007",
@@ -275,23 +295,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "praperadilan-upaya-paksa",
     "account": "saksi.cicak",
-    "question": "Penangkapan dilakukan berdasarkan…",
+    "question": "Selain surat tugas, saat menangkap Penyidik harus memberikan kepada Tersangka…",
     "options": [
-      "surat perintah penangkapan dari pejabat berwenang",
+      "surat perintah Penangkapan",
       "telepon anonim",
       "permintaan pedagang sesuai ketentuan",
       "undian",
       "kabar dari tetangga"
     ],
     "answerIndex": 0,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 95 ayat (2): Selain surat tugas sebagaimana dimaksud pada ayat (1), Penyidik harus memberikan surat perintah Penangkapan kepada Tersangka yang berisi:",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 95 ayat (2): Penyidik harus memberikan surat perintah Penangkapan kepada Tersangka",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
       "reference": "UU 20/2025 (KUHAP) Pasal 95 ayat (2)"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 95 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Penyidik harus memberikan surat perintah Penangkapan kepada Tersangka"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-011",
@@ -299,23 +329,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "praperadilan-upaya-paksa",
     "account": "saksi.cicak",
-    "question": "Penahanan lanjutan hanya dapat dilakukan oleh…",
+    "question": "Perpanjangan penahanan pada tingkat pemeriksaan pengadilan negeri diajukan Hakim kepada ketua pengadilan negeri untuk paling lama…",
     "options": [
       "kepala desa",
       "tetangga",
       "petugas parkir menurut ketentuan lain",
-      "penyidik atau penuntut umum sesuai kewenangan dan batas waktu",
+      "60 (enam puluh) Hari",
       "RT setempat"
     ],
     "answerIndex": 3,
-    "explanation": "Penahanan lanjutan.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 104: Hakim pengadilan negeri mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 60 (enam puluh) Hari.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "KUHAP (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 104"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 104 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Hakim pengadilan negeri mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 60 (enam puluh) Hari."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-012",
@@ -787,19 +827,29 @@
     "options": [
       "panitera",
       "hakim ketua",
-      "penuntut umum",
+      "Penuntut Umum",
       "saksi",
       "penasihat hukum"
     ],
     "answerIndex": 2,
-    "explanation": "Tuntutan pidana.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 231 ayat (3): Setelah Penuntut Umum mengajukan tuntutan pidana",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "KUHAP (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 231 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 231 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Setelah Penuntut Umum mengajukan tuntutan pidana"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-027",
@@ -807,23 +857,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Pembelaan (pledoi) disampaikan oleh…",
+    "question": "Setelah tuntutan pidana, pembelaan diajukan oleh…",
     "options": [
       "jaksa",
       "saksi ahli menurut ketentuan lain",
       "polisi",
       "panitera",
-      "terdakwa atau penasihat hukumnya"
+      "Terdakwa dan/atau Advokat"
     ],
     "answerIndex": 4,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 231 ayat (3): (3) Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum dengan ketentuan bahwa Terdakwa atau Advokatnya selalu mendapat giliran terakhir.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 231 ayat (3): Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
       "reference": "UU 20/2025 (KUHAP) Pasal 231 ayat (3)"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 231 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-028",
@@ -831,23 +891,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Replik adalah tanggapan penuntut umum atas…",
+    "question": "Menurut Pasal 231 ayat (3) KUHAP 2025, replik Penuntut Umum menjawab apa yang terjadi ketika…",
     "options": [
       "dakwaan panitera atau sejenisnya",
-      "pembelaan terdakwa",
+      "Terdakwa dan/atau Advokat mengajukan pembelaannya",
       "putusan hakim",
       "saksi ahli",
       "pengakuan saksi"
     ],
     "answerIndex": 1,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 231 ayat (3): (3) Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum dengan ketentuan bahwa Terdakwa atau Advokatnya selalu mendapat giliran terakhir.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 231 ayat (3): mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
       "reference": "UU 20/2025 (KUHAP) Pasal 231 ayat (3)"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 231 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-029",
@@ -960,23 +1030,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Upaya hukum luar biasa terdiri dari…",
+    "question": "Menurut KUHAP 2025, terhadap putusan yang berkekuatan hukum tetap, terpidana dapat mengajukan…",
     "options": [
       "praperadilan saja",
       "pembebasan bersyarat atau sejenisnya",
       "banding dan kasasi",
-      "kasasi demi kepentingan hukum dan peninjauan kembali",
+      "permintaan peninjauan kembali kepada Mahkamah Agung",
       "grasi"
     ],
     "answerIndex": 3,
-    "explanation": "Upaya hukum luar biasa. Dasar: UU 20/2025 (KUHAP) Pasal 314-318: “(1) Putusan yang telah memperoleh kekuatan hukum tetap dari pengadilan lain selain Mahkamah Agung dapat diajukan I (satu) kali permohonan kasasi demi kepentingan hukum oleh Jaksa Agung.”",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 318 ayat (1): Terhadap Putusan Pengadilan yang telah memperoleh kekuatan hukum tetap, Terpidana dapat mengajukan permintaan peninjauan kembali kepada Mahkamah Agung.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 314-318 (teks jdih.kemnaker.go.id)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 318 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 318 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Terhadap Putusan Pengadilan yang telah memperoleh kekuatan hukum tetap, Terpidana dapat mengajukan permintaan peninjauan kembali kepada Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-033",
@@ -1115,23 +1195,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Keterangan saksi sebagai alat bukti harus…",
+    "question": "Menurut KUHAP 2025, keterangan Saksi mengenai peristiwa pidana berasal dari apa yang…",
     "options": [
       "tafsiran pribadi",
       "hasil rekaan",
       "hasil undian",
       "kabar dari orang lain sesuai ketentuan",
-      "berasal dari apa yang dilihat, didengar, atau dialami sendiri"
+      "ia dengar sendiri, ia lihat sendiri, dan ia alami sendiri"
     ],
     "answerIndex": 4,
-    "explanation": "Keterangan saksi. Dasar: UU 20/2025 (KUHAP) Pasal 1 angka 47: “Saksi adalah seseorang yang memberikan keterangan mengenai peristiwa pidana yang ia dengar sendiri, ia lihat sendiri, dan ia alami sendiri, atau orang yang memiliki dan/ atau menguasai data dan/ atau informasi yang berkaitan dengan perkara yang sedang diperiksa gu.na kepentingan Penyelidikan, Penyidikan, Penuntutan, …”",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 1 angka 47: Saksi adalah seseorang yang memberikan keterangan mengenai peristiwa pidana yang ia dengar sendiri, ia lihat sendiri, dan ia alami sendiri",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 1 angka 47 (teks jdih.kemnaker.go.id)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 1 angka 47"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 1 angka 47 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Saksi adalah seseorang yang memberikan keterangan mengenai peristiwa pidana yang ia dengar sendiri, ia lihat sendiri, dan ia alami sendiri"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-039",
@@ -1139,23 +1229,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Keterangan seorang saksi saja tidak cukup untuk membuktikan terdakwa bersalah, kecuali…",
+    "question": "Keterangan satu orang Saksi tidak cukup untuk membuktikan Terdakwa bersalah. Ketentuan ini berarti Saksi tunggal perlu…",
     "options": [
       "saksinya pejabat",
-      "diperkuat dengan alat bukti lain",
+      "didukung alat bukti lain; satu orang Saksi tidak cukup untuk membuktikan Terdakwa bersalah",
       "terdakwa tidak membantah",
       "saksinya korban sendiri saja",
       "perkaranya ringan"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 237 ayat (1)-(2). Dasar: UU 20/2025 (KUHAP) Pasal 237 ayat (1)-(2): “(1) Keterangan I (satu) orang Saksi tidak cukup untuk membuktikan bahwa Terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya.”",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 237 ayat (1): Keterangan I (satu) orang Saksi tidak cukup untuk membuktikan bahwa Terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 237 ayat (1)-(2) (teks jdih.kemnaker.go.id)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 237 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 237 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Keterangan I (satu) orang Saksi tidak cukup untuk membuktikan bahwa Terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-040",
@@ -1187,23 +1287,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Sidang acara pemeriksaan cepat diterapkan untuk perkara…",
+    "question": "Perkara yang diperiksa dengan acara pemeriksaan cepat karena tindak pidana ringan adalah yang diancam…",
     "options": [
-      "tindak pidana ringan dan perkara tertentu",
+      "pidana penjara paling lama 6 bulan dan/atau denda paling banyak kategori II",
       "terorisme",
       "pembunuhan berencana dan lainnya",
       "korupsi besar",
       "pembajakan"
     ],
     "answerIndex": 0,
-    "explanation": "Acara cepat.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 258 ayat (2): Perkara yang diperiksa menurut acara pemeriksaan cepat sebagaimana dimaksud pada ayat (1) merupakan perkara yang diancam dengan pidana penjara paling lama 6 (enam) bulan dan/atau pidana denda paling banyak kategori II.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "KUHAP (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 258 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 258 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Perkara yang diperiksa menurut acara pemeriksaan cepat sebagaimana dimaksud pada ayat (1) merupakan perkara yang diancam dengan pidana penjara paling lama 6 (enam) bulan dan/atau pidana denda paling banyak kategori II."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-042",
@@ -1364,23 +1474,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Pengadilan negeri berwenang mengadili perkara pidana pada…",
+    "question": "Dalam acara pemeriksaan cepat, pengadilan mengadili dengan…",
     "options": [
       "tingkat peninjauan kembali",
       "tingkat kasasi",
       "tingkat amnesti",
       "tingkat grasi",
-      "tingkat pertama"
+      "Hakim tunggal pada tingkat pertama dan terakhir"
     ],
     "answerIndex": 4,
-    "explanation": "Kewenangan PN.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 258 ayat (4): pengadilan Mengadili dengan Hakim tunggal pada tingkat pertama dan terakhir.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "KUHAP (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 258 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 258 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "pengadilan Mengadili dengan Hakim tunggal pada tingkat pertama dan terakhir."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-048",
@@ -1482,23 +1602,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Biaya perkara dalam perkara pidana dibebankan kepada…",
+    "question": "Menurut KUHAP 2025, biaya perkara wajib dibayar oleh…",
     "options": [
       "saksi yang hadir",
       "hakim",
-      "terdakwa yang dinyatakan bersalah",
+      "Terdakwa yang diputus pidana",
       "korban yang tidak hadir menurut ketentuan lain",
       "jaksa"
     ],
     "answerIndex": 2,
-    "explanation": "Biaya perkara pidana. Dasar: UU 20/2025 (KUHAP) Pasal 272 ayat (1): “Pasal273 (1) Setiap Terdakwa yang diputus pidana wajib membayar biaya perkara.”",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 273 ayat (1): Setiap Terdakwa yang diputus pidana wajib membayar biaya perkara.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 272 ayat (1) (teks jdih.kemnaker.go.id)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 273 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 273 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Setiap Terdakwa yang diputus pidana wajib membayar biaya perkara."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-052",
@@ -1554,23 +1684,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Pemberitahuan dimulainya penyidikan kepada penuntut umum disebut…",
+    "question": "Koordinasi Penyidik dan Penuntut Umum dimulai dari pengiriman…",
     "options": [
       "KTP",
       "BPKB",
-      "SPDP",
+      "surat pemberitahuan dimulainya Penyidikan",
       "STNK",
       "SIM"
     ],
     "answerIndex": 2,
-    "explanation": "SPDP surat pemberitahuan dimulainya penyidikan.",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 59 ayat (2): pengiriman surat pemberitahuan dimulainya Penyidikan yang dikirim oleh Penyidik kepada Penuntut Umum.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "KUHAP (belum dicek ke naskah resmi)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 59 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 59 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "pengiriman surat pemberitahuan dimulainya Penyidikan yang dikirim oleh Penyidik kepada Penuntut Umum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g3-055",

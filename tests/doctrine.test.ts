@@ -4,7 +4,7 @@ import { checkQuotes } from '../src/content/verification';
 import { eligibleCards, proofLevel } from '../src/domain/moderation';
 import { buildTryout } from '../src/domain/tryout';
 import { TRYOUT_CONFIG } from '../src/config/tryout';
-import { butirKartu } from '../src/config/kisiSkb';
+import { bolehDoktrin, butirKartu } from '../src/config/kisiSkb';
 import { library } from '../src/content';
 import { createRng } from '../src/lib/rng';
 
@@ -27,9 +27,9 @@ describe('kartu doktrin', () => {
     expect(checkQuotes([palsu], readSource)).toHaveLength(1);
   });
 
-  it('hanya boleh masuk tryout SKB untuk butir pembagian hukum, yang jawabannya memang ajaran', () => {
+  it('hanya boleh masuk tryout SKB untuk butir yang jawabannya memang ajaran', () => {
     const skbTopicIds = new Set(library.topics.filter((t) => t.group === TRYOUT_CONFIG.skbGroup).map((t) => t.id));
-    const boleh = new Set(doctrineOnly.flatMap((c) => (c.type === 'quiz' && butirKartu(c).includes('pembagian-hukum') ? [c.id] : [])));
+    const boleh = new Set(doctrineOnly.flatMap((c) => (c.type === 'quiz' && bolehDoktrin(c) ? [c.id] : [])));
     expect(boleh.size).toBeGreaterThan(0);
     const dilarang = new Set(doctrineOnly.filter((c) => !boleh.has(c.id)).map((c) => c.id));
     expect(dilarang.size).toBeGreaterThan(0);

@@ -1,6 +1,6 @@
 /** Perakitan dan penilaian Tryout. Fungsi murni: seluruh keacakan datang dari `rng`. */
 import { SECTION_LABEL, TRYOUT_CONFIG, type TryoutMode, type TryoutSection } from '@/config/tryout';
-import { butirKartu, jatahButir } from '@/config/kisiSkb';
+import { bolehDoktrin, butirKartu, jatahButir } from '@/config/kisiSkb';
 import type { Card, CardOf } from '@/content/schema';
 import { proofLevel, type ProofLevel } from './moderation';
 import { shuffle, type Rng } from '@/lib/rng';
@@ -129,9 +129,9 @@ function uniqueStems(pool: QuizCard[]): QuizCard[] {
   });
 }
 
-/** Doktrin hanya untuk butir pembagian hukum: pada butir itu jawabannya memang ajaran, bukan pasal. */
+/** Doktrin hanya untuk butir yang jawabannya memang ajaran, bukan pasal (lihat `doktrin` di kisiSkb). */
 function isProvenUsable(card: QuizCard): boolean {
-  const terbukti = card.verification !== undefined || (card.doctrine !== undefined && butirKartu(card).includes('pembagian-hukum'));
+  const terbukti = card.verification !== undefined || (card.doctrine !== undefined && bolehDoktrin(card));
   return terbukti && !card.options.some((o, i) => i !== card.answerIndex && TRYOUT_CONFIG.fillerTail.test(o));
 }
 

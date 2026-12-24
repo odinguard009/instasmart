@@ -20,6 +20,8 @@ export interface ButirSkb {
   /** Batas tambahan: topik kartu, atau teks rujukan, soal, dan kunci. */
   topik?: readonly string[];
   teks?: RegExp;
+  /** Jawabannya memang ajaran (buku ajar), bukan pasal, jadi kartu doktrin boleh masuk tryout. */
+  doktrin?: true;
 }
 
 export const KISI_SKB: readonly ButirSkb[] = [
@@ -35,11 +37,12 @@ export const KISI_SKB: readonly ButirSkb[] = [
   { id: 'niaga', label: 'Pengadilan Niaga, kepailitan, dan PKPU (UU 37/2004)', asal: 'U4, K2, K3', peluang: 'tinggi', bobot: 3, sumber: ['uu-37-2004'] },
   { id: 'ham', label: 'HAM dan Pengadilan HAM (UU 39/1999, 26/2000)', asal: 'U4, K3', peluang: 'sedang', bobot: 2, sumber: ['uu-26-2000', 'uu-39-1999'] },
   { id: 'pengadilan-pajak', label: 'Pengadilan Pajak (UU 14/2002)', asal: 'U4', peluang: 'sedang', bobot: 2, sumber: ['uu-14-2002'] },
-  { id: 'pembagian-hukum', label: 'Pembagian hukum dan sumber hukum', asal: 'U5, K5', peluang: 'tinggi', bobot: 4, sumber: ['doktrin-pih', 'doktrin-phi', 'doktrin-formil', 'uu-12-2011', 'uu-13-2022', 'uu-24-2000'], topik: ['pengantar-hukum'] },
+  { id: 'pembagian-hukum', label: 'Pembagian hukum dan sumber hukum', asal: 'U5, K5', peluang: 'tinggi', bobot: 4, sumber: ['doktrin-pih', 'doktrin-phi', 'doktrin-formil', 'uu-12-2011', 'uu-13-2022', 'uu-24-2000'], topik: ['pengantar-hukum'], doktrin: true },
   { id: 'asas-berlaku', label: 'Asas berlakunya undang-undang (waktu dan tempat)', asal: 'K4', peluang: 'tinggi', bobot: 3, sumber: ['kuhp-2023', 'uu-1-2023', 'uu-1-2026', 'kuhperdata', 'kuh-perdata', 'uu-1-1847'], teks: /(KUHP|1\/2023)\D{0,40}Pasal ([1-9]|10|11)\b/ },
   { id: 'kuhap', label: 'Hukum acara pidana (KUHAP, UU 20/2025)', asal: 'K1', peluang: 'tinggi', bobot: 10, sumber: ['kuhap-2025', 'uu-20-2025', 'tahap6-kuhap', 'sema-1-2026'] },
   { id: 'bukti-pidana', label: 'Pembuktian perkara pidana', asal: 'K6', peluang: 'tinggi', bobot: 4, sumber: ['kuhap-2025', 'uu-20-2025', 'tahap6-kuhap'], teks: /alat bukti|pembuktian|Keterangan (Saksi|Ahli|Terdakwa)|Pasal 23[5-9]|Pasal 24[0-3]/i },
   { id: 'hir', label: 'Hukum acara perdata (HIR/RBg)', asal: 'K1', peluang: 'tinggi', bobot: 7, sumber: ['hir-', 'rbg-', 'uu-20-1947', 'perma-4-2019', 'perma-2-2015'] },
+  { id: 'konsep-perdata', label: 'Istilah acara perdata (eksepsi, replik, jenis putusan, sita)', asal: 'K1, K4', peluang: 'tinggi', bobot: 3, sumber: ['doktrin-acara-perdata'], doktrin: true },
   { id: 'bukti-perdata', label: 'Pembuktian perkara perdata', asal: 'K7', peluang: 'tinggi', bobot: 4, sumber: ['kuhperdata-buku-4', 'kuhperdata', 'kuh-perdata', 'hir-'], teks: /Pasal (18[6-9]\d|19[0-4]\d)\b|HIR Pasal 1(6[2-9]|7\d)|Pasal 1(6[2-9]|7\d) HIR/ },
   { id: 'mediasi', label: 'Mediasi di pengadilan (Perma 1/2016)', asal: 'K1', peluang: 'tinggi', bobot: 4, sumber: ['perma-1-2016', 'perma-3-2022'] },
   { id: 'sppa', label: 'Sistem peradilan pidana anak (UU 11/2012)', asal: 'U4, K1', peluang: 'tinggi', bobot: 4, sumber: ['uu-11-2012'] },
@@ -82,6 +85,11 @@ export function butirKartu(card: CardOf<'quiz'>): string[] {
       (!b.teks || b.teks.test(teks)),
   ).map((b) => b.id);
 }
+
+const BUTIR_DOKTRIN = new Set(KISI_SKB.filter((b) => b.doktrin).map((b) => b.id));
+
+/** Kartu bersumber buku ajar hanya boleh masuk tryout untuk butir yang jawabannya memang ajaran. */
+export const bolehDoktrin = (card: CardOf<'quiz'>): boolean => butirKartu(card).some((id) => BUTIR_DOKTRIN.has(id));
 
 /** Membagi `total` soal menurut bobot (sisa terbesar), sehingga jumlahnya selalu tepat. */
 export function jatahButir(total: number): Map<string, number> {

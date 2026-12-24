@@ -308,14 +308,26 @@
       "permohonan banding"
     ],
     "answerIndex": 1,
-    "explanation": "Eksepsi adalah tangkisan atas syarat formil, bukan pokok perkara.",
+    "explanation": "Menurut buku ajar: Jawaban yang tidak langsung mengenai pokok perkara, disebut eksepsi atau tangkisan. Sasaran dari eksepsi adalah tidak diterimanya gugatan penggugat.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "url": "http://repository.ubharajaya.ac.id/23505/2/Hukum%20Acara%20Perdata%20di%20Indonesia_Watermark_20_Endang%20Hadrian.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "Jawaban yang tidak langsung mengenai pokok perkara, disebut eksepsi atau tangkisan. Sasaran dari eksepsi adalah tidak diterimanya gugatan penggugat."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-013",
@@ -356,14 +368,24 @@
       "tergugat meminta tunda"
     ],
     "answerIndex": 1,
-    "explanation": "Verstek: tergugat tidak datang setelah dipanggil patut.",
+    "explanation": "HIR Pasal 125 ayat (1): Jika tergugat tidak datang pada hari perkara itu akan diperiksa, atau tidak pula menyuruh orang lain menghadap mewakilinya, meskipun ia dipanggil dengan patut, maka gugatan itu diterima dengan tak hadir (verstek)",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "reference": "HIR Pasal 125 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "HIR Pasal 125 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "hir-stb-44-1941.md",
+          "quote": "Jika tergugat tidak datang pada hari perkara itu akan diperiksa, atau tidak pula menyuruh orang lain menghadap mewakilinya, meskipun ia dipanggil dengan patut, maka gugatan itu diterima dengan tak hadir (verstek)"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-015",
@@ -414,14 +436,24 @@
       "pengadilan yang memutus perkara itu"
     ],
     "answerIndex": 4,
-    "explanation": "Verzet diajukan kepada pengadilan yang memutus perkara.",
+    "explanation": "HIR Pasal 125 ayat (3): bahwa ia berhak memajukan perlawanan (verzet) di dalam tempo dan dengan cara yang ditentukan pada pasal 129 tentang keputusan itu di muka pengadilan itu juga.",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "reference": "HIR Pasal 125 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "HIR Pasal 125 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "hir-stb-44-1941.md",
+          "quote": "bahwa ia berhak memajukan perlawanan (verzet) di dalam tempo dan dengan cara yang ditentukan pada pasal 129 tentang keputusan itu di muka pengadilan itu juga."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-017",
@@ -462,14 +494,24 @@
       "tidak ada batas waktu"
     ],
     "answerIndex": 1,
-    "explanation": "PERMA 1/2016 Pasal 13: 30 hari kerja, diperpanjang 30 hari kerja.",
+    "explanation": "Perma 1/2016 Pasal 24 ayat (2)–(3): (2) Proses Mediasi berlangsung paling lama 30 (tiga puluh) hari terhitung sejak penetapan perintah melakukan Mediasi. (3) Atas dasar kesepakatan Para Pihak, jangka waktu Mediasi dapat diperpanjang paling lama 30 (tiga puluh) hari terhitung sejak berakhir jangka waktu sebagaimana dimaksud pada ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "reference": "Perma 1/2016 Pasal 24 ayat (2)–(3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Perma 1/2016 Pasal 24 ayat (2)–(3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "perma-1-2016-mediasi-lengkap.md",
+          "quote": "(2) Proses Mediasi berlangsung paling lama 30 (tiga puluh) hari terhitung sejak penetapan perintah melakukan Mediasi. (3) Atas dasar kesepakatan Para Pihak, jangka waktu Mediasi dapat diperpanjang paling lama 30 (tiga puluh) hari terhitung sejak berakhir jangka waktu sebagaimana dimaksud pada ayat (2)."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-019",
@@ -486,14 +528,24 @@
       "HIR Pasal 130 / RBg Pasal 154"
     ],
     "answerIndex": 4,
-    "explanation": "HIR Pasal 130 dan RBg Pasal 154 mengatur upaya perdamaian.",
+    "explanation": "HIR Pasal 130 ayat (1): ## HIR Pasal 130 > Pasal 130 (1) Jika ada hari yang ditentukan itu kedua belah pihak menghadap, maka pengadilan negeri, dengan perantaraan ketuanya, akan mencoba memperdamaikan mereka itu.",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "reference": "HIR Pasal 130 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "HIR Pasal 130 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "hir-pasal-telaah.md",
+          "quote": "## HIR Pasal 130 > Pasal 130 (1) Jika ada hari yang ditentukan itu kedua belah pihak menghadap, maka pengadilan negeri, dengan perantaraan ketuanya, akan mencoba memperdamaikan mereka itu."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-020",
@@ -534,14 +586,26 @@
       "mediasi gagal"
     ],
     "answerIndex": 2,
-    "explanation": "Sita eksekusi dilakukan atas putusan yang sudah inkrah.",
+    "explanation": "Menurut buku ajar: eksekusi merupakan pelaksanaan putusan pengadilan yang telah mempunyai kekuatan hukum tetap (in kracht van gewijsde) yang dijalankan secara paksa oleh karena pihak yang kalah dalam perkara tidak mau mematuhi pelaksanaan acara putusan pengadilan.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "url": "http://repository.ubharajaya.ac.id/23505/2/Hukum%20Acara%20Perdata%20di%20Indonesia_Watermark_20_Endang%20Hadrian.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "eksekusi merupakan pelaksanaan putusan pengadilan yang telah mempunyai kekuatan hukum tetap (in kracht van gewijsde) yang dijalankan secara paksa oleh karena pihak yang kalah dalam perkara tidak mau mematuhi pelaksanaan acara putusan pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-022",
@@ -675,14 +739,26 @@
       "saksi tidak perlu didengar"
     ],
     "answerIndex": 3,
-    "explanation": "Asas audi et alteram partem: kedua pihak didengar.",
+    "explanation": "Menurut buku ajar: Mendengar kedua belah pihak juga disebut “prinsip kesetaraan” atau “audi et alteram parte”. Prinsip kedua pihak berhak atas proses atas proses pemeriksaan di pengadilan (audi et alteram partem) bila prinsip tersebut tidak ditunjang oleh proses pemeriksaan yang memadai, dapat menimbulkan keputusan yang tidak fair. Dengan aturan yang mengatur hak kedua belah pihak untuk didengar oleh Hakim, harus ada keseimbangan kepentingan tergugat dan penggugat",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "url": "http://repository.ubharajaya.ac.id/23505/2/Hukum%20Acara%20Perdata%20di%20Indonesia_Watermark_20_Endang%20Hadrian.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "Mendengar kedua belah pihak juga disebut “prinsip kesetaraan” atau “audi et alteram parte”. Prinsip kedua pihak berhak atas proses atas proses pemeriksaan di pengadilan (audi et alteram partem) bila prinsip tersebut tidak ditunjang oleh proses pemeriksaan yang memadai, dapat menimbulkan keputusan yang tidak fair. Dengan aturan yang mengatur hak kedua belah pihak untuk didengar oleh Hakim, harus ada keseimbangan kepentingan tergugat dan penggugat"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-027",
@@ -1219,14 +1295,26 @@
       "replik"
     ],
     "answerIndex": 0,
-    "explanation": "Eksekusi adalah pelaksanaan putusan.",
+    "explanation": "Menurut buku ajar: eksekusi merupakan pelaksanaan putusan pengadilan yang telah mempunyai kekuatan hukum tetap (in kracht van gewijsde) yang dijalankan secara paksa oleh karena pihak yang kalah dalam perkara tidak mau mematuhi pelaksanaan acara putusan pengadilan.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "url": "http://repository.ubharajaya.ac.id/23505/2/Hukum%20Acara%20Perdata%20di%20Indonesia_Watermark_20_Endang%20Hadrian.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "eksekusi merupakan pelaksanaan putusan pengadilan yang telah mempunyai kekuatan hukum tetap (in kracht van gewijsde) yang dijalankan secara paksa oleh karena pihak yang kalah dalam perkara tidak mau mematuhi pelaksanaan acara putusan pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-048",
@@ -1267,14 +1355,24 @@
       "grasi ke Presiden"
     ],
     "answerIndex": 3,
-    "explanation": "Banding adalah upaya hukum biasa tingkat kedua.",
+    "explanation": "UU 2/1986 Pasal 51 ayat (1): (1) Pengadilan Tinggi bertugas dan berwenang mengadili perkara pidana dan perkara perdata di tingkat banding.",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "reference": "UU 2/1986 Pasal 51 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 2/1986 Pasal 51 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-2-1986-peradilan-umum.md",
+          "quote": "(1) Pengadilan Tinggi bertugas dan berwenang mengadili perkara pidana dan perkara perdata di tingkat banding."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-051",
@@ -1466,14 +1564,26 @@
       "sita jaminan"
     ],
     "answerIndex": 0,
-    "explanation": "Replik: tanggapan penggugat atas jawaban.",
+    "explanation": "Menurut buku ajar: Penggugat yang telah menerima penyampaian surat Eksepsi dan Jawaban Tergugat, maka berkesempatan untuk menjawab Eksepsi dan Jawan Tergugat berupa Replik atau surat jawan balik dari Penggugat atas Eksepsi dan Jawaban Tergugat.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "url": "http://repository.umi.ac.id/2677/1/9786025522390.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "Penggugat yang telah menerima penyampaian surat Eksepsi dan Jawaban Tergugat, maka berkesempatan untuk menjawab Eksepsi dan Jawan Tergugat berupa Replik atau surat jawan balik dari Penggugat atas Eksepsi dan Jawaban Tergugat."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-058",
@@ -1490,14 +1600,26 @@
       "eksekusi riil"
     ],
     "answerIndex": 0,
-    "explanation": "Duplik: tanggapan tergugat atas replik.",
+    "explanation": "Menurut buku ajar: Tergugat setelah menerima surat Replik dari Penggugat, maka Tergugat berkesempatan pula selanjutnya mengajukan Duplik sebagai tanggapan Tergugat atas Replik Penggugat.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "url": "http://repository.umi.ac.id/2677/1/9786025522390.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "Tergugat setelah menerima surat Replik dari Penggugat, maka Tergugat berkesempatan pula selanjutnya mengajukan Duplik sebagai tanggapan Tergugat atas Replik Penggugat."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-059",
@@ -1716,14 +1838,26 @@
       "kantor negara"
     ],
     "answerIndex": 3,
-    "explanation": "Sita marital: sita harta bersama saat perceraian.",
+    "explanation": "Menurut buku ajar: memohon sita marital terhadap harta bersamanya dalam perkawinan dengan Tergugat (suaminya)",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "url": "http://repository.umi.ac.id/2677/1/9786025522390.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "memohon sita marital terhadap harta bersamanya dalam perkawinan dengan Tergugat (suaminya)"
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-068",
@@ -1764,14 +1898,26 @@
       "ada pihak yang terlalu banyak"
     ],
     "answerIndex": 3,
-    "explanation": "Kurang pihak: pihak yang wajib ikut belum digugat.",
+    "explanation": "Menurut buku ajar: Gugatan yang tidak lengkap para pihaknya, misalnya masih ada pihak yang seharusnya digugat oleh Penggugat dengan gugatannya itu akan tetapi tidak digugatnya, maka gugatan yang demikian juga akan dinyatakan tidak dapat diterima (niet Ontvankelijk Verklaard).",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "url": "http://repository.umi.ac.id/2677/1/9786025522390.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Nurul Qamar, Praktik Hukum dalam Perkara Perdata, 2020 (repositori Universitas Muslim Indonesia)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "Gugatan yang tidak lengkap para pihaknya, misalnya masih ada pihak yang seharusnya digugat oleh Penggugat dengan gugatannya itu akan tetapi tidak digugatnya, maka gugatan yang demikian juga akan dinyatakan tidak dapat diterima (niet Ontvankelijk Verklaard)."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-070",
@@ -1918,14 +2064,26 @@
       "barang milik negara"
     ],
     "answerIndex": 1,
-    "explanation": "Revindikasi: penggugat menuntut kembali barangnya dari penguasaan tergugat.",
+    "explanation": "Menurut buku ajar: Jenis sita jaminan yang lain adalah sita revindicatoir (revindicatoir beslag), yaitu bukan hanya barang-barang tergugat saja yang dapat disita, akan tetapi juga terhadap barang-barang bergerak milik pihak penggugat sendiri yang ada pada penguasaan tergugat juga dapat diletakkan sita jaminan.",
     "source": {
-      "title": "Latihan buatan sendiri (HIR/RBg, UU 49/2009, PERMA terkait)",
-      "reference": "HIR/RBg dan PERMA terkait (belum dicek ke naskah resmi)"
+      "title": "Doktrin (pendapat ahli), bukan peraturan",
+      "reference": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "url": "http://repository.ubharajaya.ac.id/23505/2/Hukum%20Acara%20Perdata%20di%20Indonesia_Watermark_20_Endang%20Hadrian.pdf"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Endang Hadrian & Lukman Hakim, Hukum Acara Perdata di Indonesia: Permasalahan Eksekusi dan Mediasi (repositori Universitas Bhayangkara Jakarta Raya)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-acara-perdata.md",
+          "quote": "Jenis sita jaminan yang lain adalah sita revindicatoir (revindicatoir beslag), yaitu bukan hanya barang-barang tergugat saja yang dapat disita, akan tetapi juga terhadap barang-barang bergerak milik pihak penggugat sendiri yang ada pada penguasaan tergugat juga dapat diletakkan sita jaminan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-gen-077",

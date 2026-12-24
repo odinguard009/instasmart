@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { modeTotal, TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
-import { butirKartu } from '../src/config/kisiSkb';
+import { bolehDoktrin } from '../src/config/kisiSkb';
 import { library } from '@/content';
 import { buildTryout, fromCard, scoreTryout, type TryoutSource } from '@/domain/tryout';
 import { generateTiu, TIU_GENERATOR_COUNT } from '@/domain/tiuGenerator';
@@ -148,12 +148,12 @@ describe('bank soal terkurasi', () => {
     }
   });
 
-  it('setiap mode terisi penuh, dan SKB serta TWK hanya berisi kartu yang kuncinya terbukti (doktrin hanya untuk pembagian hukum)', () => {
+  it('setiap mode terisi penuh, dan SKB serta TWK hanya berisi kartu yang kuncinya terbukti (doktrin hanya untuk butir ajaran)', () => {
     for (const mode of modes) {
       for (let i = 0; i < 5; i++) {
         const qs = buildTryout(source, mode, createRng(`bukti-${mode}-${i}`));
         expect(qs.length).toBe(modeTotal(mode));
-        const doktrin = new Set(library.cards.filter((c) => c.type === 'quiz' && c.doctrine && butirKartu(c).includes('pembagian-hukum')).map((c) => c.id));
+        const doktrin = new Set(library.cards.filter((c) => c.type === 'quiz' && c.doctrine && bolehDoktrin(c)).map((c) => c.id));
         const tanpaBukti = qs.filter((q) => q.section === 'twk' || q.section === 'skb').filter((q) => q.proof !== 'ai' && !(q.section === 'skb' && q.proof === 'doktrin' && doktrin.has(q.id)));
         expect(tanpaBukti.map((q) => q.id)).toEqual([]);
       }

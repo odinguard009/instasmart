@@ -1,7 +1,13 @@
 import { useState } from 'react';
+import { KISI_SKB, type Peluang } from '@/config/kisiSkb';
 import { SECTION_LABEL, TRYOUT_CONFIG, type TryoutMode, type TryoutSection } from '@/config/tryout';
 
 const MODES = Object.keys(TRYOUT_CONFIG.modes) as TryoutMode[];
+const PELUANG: readonly [Peluang, string][] = [
+  ['tinggi', 'Pelajari dulu'],
+  ['sedang', 'Setelah itu'],
+  ['pelengkap', 'Bila sempat'],
+];
 
 export function TryoutStart({ onStart }: { onStart: (mode: TryoutMode, timer: boolean) => void }) {
   const [mode, setMode] = useState<TryoutMode>('gabungan');
@@ -35,10 +41,26 @@ export function TryoutStart({ onStart }: { onStart: (mode: TryoutMode, timer: bo
       <button type="button" onClick={() => onStart(mode, timer)} className="h-12 w-full rounded-xl bg-brand text-base font-black text-white">
         Mulai tryout
       </button>
+      <details className="rounded-xl border border-line p-3 text-sm">
+        <summary className="min-h-11 cursor-pointer content-center font-bold">Prediksi materi SKB 2027 (bukan kisi-kisi resmi)</summary>
+        <p className="mt-1 text-xs text-muted">
+          Disusun dari materi pokok MA tahun 2024, dengan KUHP dan KUHAP yang berlaku sejak 2 Januari 2026. Urutan prioritas adalah perkiraan kami.
+        </p>
+        {PELUANG.map(([peluang, judul]) => (
+          <div key={peluang} className="mt-3">
+            <h2 className="font-bold">{judul}</h2>
+            <ul className="mt-1 list-disc space-y-0.5 pl-4">
+              {KISI_SKB.filter((b) => b.peluang === peluang).map((b) => (
+                <li key={b.id}>{b.label}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </details>
       <section className="space-y-1.5 rounded-xl bg-warn/15 p-3 text-xs text-warn" aria-label="Catatan penting">
         <p className="font-bold">Baca dulu, jujur ya</p>
         <ul className="list-disc space-y-1 pl-4">
-          <li>Soal dibuat dengan AI dan belum ditinjau ahli. Soal SKB dan TWK hanya diambil dari kartu yang kuncinya sudah dicocokkan AI dengan teks sumber; khusus materi pembagian hukum, sumbernya buku pengantar (berlabel doktrin). TKP, TOEFL, TIU, dan psikotes adalah latihan tanpa sumber resmi; skor TKP adalah penilaian AI, bukan kunci resmi.</li>
+          <li>Soal dibuat dengan AI dan belum ditinjau ahli. Soal SKB dan TWK hanya diambil dari kartu yang kuncinya sudah dicocokkan AI dengan teks sumber; khusus pembagian hukum dan istilah acara perdata, sumbernya buku ajar (berlabel doktrin). TKP, TOEFL, TIU, dan psikotes adalah latihan tanpa sumber resmi; skor TKP adalah penilaian AI, bukan kunci resmi.</li>
           <li>SKD resmi 2026 adalah 110 soal (TWK 30, TIU 35, TKP 45; 100 menit). Komposisi 100 soal di sini hanya perkiraan proporsional.</li>
           <li>
             Materi SKB mengacu materi pokok CAT Analis Perkara Peradilan MA 2024 (materi 2026 belum terbit), disesuaikan ke KUHP

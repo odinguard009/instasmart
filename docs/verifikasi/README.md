@@ -70,8 +70,9 @@ Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok 
 
 ## Tahap 6: Formil & Materiil, PHI, Sejarah Hukum (2026-12-24)
 
-- Isi: 12 bab (3 buku), 32 soal baru. Ditulis AI, belum ditinjau ahli.
-- Sumber konsep: modul Universitas Terbuka ISIP4131 (Deliarnoor) dan buku ajar PHI (Sulastri). Keduanya pendapat penulis, diberi label "doktrin", dan tidak masuk tryout. Kutipannya diekstrak otomatis dari PDF; salah ekstraksi (pemenggalan kata, nomor halaman) dirapikan, dan salah ketik penulis dibiarkan.
-- Sumber peraturan: UU 20/2025 Pasal 361, 362, 369 (diketik rapi dari PDF jdih.kemnaker.go.id), UU 12/2011, UU 5/1986, UU 7/1989, UU 31/1997, KUHP, HIR, dan KUHPerdata. Perubahan sesudah undang-undang itu terbit tidak diperiksa; putusan MK atas UU 20/2025 tidak diperiksa.
-- Sejarah hukum hanya bersandar pada satu buku ajar; tanggal dan nomor Staatsblad tidak dibandingkan dengan sumber primer. Sejarah tidak ada di daftar materi SKB 2024, jadi soalnya tidak masuk tryout.
+- Isi: 12 bab (3 buku) dengan soal latihan baru dan lama. Ditulis AI, belum ditinjau ahli.
+- Sumber konsep: modul Universitas Terbuka ISIP4131 (Deliarnoor), buku ajar PHI (Sulastri), dan satu skripsi UIN Suska (bunyi aturan Jepang 1942, sumber tangan kedua). Semuanya diberi label "doktrin" dan tidak masuk tryout. Kutipan diekstrak otomatis dari PDF; salah ekstraksi (pemenggalan kata, nomor halaman) dirapikan, salah ketik penulis dibiarkan.
+- Sumber peraturan: UU 20/2025 (Pasal 4, 361, 362, 369), UU 12/2011, UU 48/2009, UU 5/1986, UU 7/1989, UU 31/1997, KUHP, HIR, KUHPerdata, Aturan Peralihan UUD 1945. Pasal 361, 362, 369 diketik rapi dari PDF jdih.kemnaker.go.id dan dibandingkan kata per kata dengan teks PDF; bedanya hanya salah pindai dan rujukan Lembaran Negara yang dipangkas. Putusan MK atas UU 20/2025 tidak diperiksa.
+- Versi pertama (commit 0468406) sempat dikirim sebelum ringkasan dibandingkan dengan kutipannya. Tinjauan advisor menemukan: status Aturan Peralihan yang salah, beberapa teks melebihi kutipan, kutipan tanpa subjek, asas dan sumber hukum yang belum tercakup, serta soal yang menggandakan kartu lama. Sesudah itu seluruh 12 bab dibaca ulang dan diperbaiki. Belum ada pembacaan oleh ahli.
+- Sejarah hukum terutama bersandar pada satu buku ajar; tanggal dan nomor Staatsblad tidak dibandingkan dengan sumber primer. Sejarah tidak ada di daftar materi SKB 2024, jadi soal barunya tidak masuk tryout.
 - Pasangan materiil-formil untuk TUN, agama, dan militer adalah ringkasan penulis materi, bukan bunyi satu pasal.

@@ -24,6 +24,7 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 
 | Putusan | Pokok | Akibat di instasmart |
 |---|---|---|
+| 24/PUU-XXII/2024 (20 Mar 2024) | UU 5/1986 Pasal 132 (1): pejabat TUN tidak dapat mengajukan PK | 1 kartu diberi catatan |
 | 46/PUU-VIII/2010 dan 69/PUU-XIII/2015 | anak luar kawin; perjanjian kawin selama perkawinan | dinyatakan di buku KUHPerdata; kartu lama sudah sesuai |
 | 182/PUU-XXII/2024 (30 Jan 2026) | UU 17/2023 Pasal 268 (2), 270 a, 291 (2), 311 (1) | kartu Pasal 291 sudah memakai tafsir baru; tidak ditemukan kartu lain yang terdampak |
 | 260/PUU-XXIII/2025 (15 Okt 2026) dan 197/PUU-XXIII/2025 (22 Des 2026) | peradilan militer: UU 31/1997 harus diubah dalam 2 tahun; UU 34/2004 Pasal 74 dan 47 (1) mengikuti putusan 260; UU 3/2025 Pasal 7 (2) b dan (4) berlaku sampai ada UU perbantuan | catatan ditambahkan pada kartu peradilan militer |
@@ -37,6 +38,8 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 | 71/PUU-XXIII/2025, 130/PUU-XXIII/2025, 273/PUU-XXIII/2025, 40/PUU-XXIV/2026, 100/PUU-XXIV/2026, 126/PUU-XXIV/2026 | UU Tipikor Pasal 21, penyandang disabilitas, APBN 2026, UU Advokat, tarif telekomunikasi | tidak ditemukan kartu yang terdampak |
 
 Cakupan penyisiran daftar putusan PUU tahun 2026 di jdih.mkri.id (464 putusan, urut terbaru): yang terbaca hanya urutan 1-90, 101-130, 141-150, 171-190, 261-270, 291-300, 311-320, 331-340, 351-370, 381-400 dan 421-430. Sisanya gagal dimuat situs dan **belum diperiksa**. Selain itu dibaca risalah pengucapan 22 Desember 2026 dan anotasi MK atas UU 1/2023 (sampai sekitar 8 September). Putusan sebelum 2026 tidak disisir, hanya dicek untuk perkara tertentu. Pencarian "tidak ditemukan" memakai pola kata pada kartu dan buku, bukan pembacaan tiap kartu.
+
+Penelusuran per undang-undang (termasuk sebelum 2026), 24 Desember 2026: satu pencarian di mkri.id untuk KUHP, KUHAP, KUH Perdata, UU 1/1974, UU 12/2011, UU 48/2009, UU 5/1986, UU 7/1989, dan UU 31/1997, ditambah anotasi MK untuk KUHAP dan KUH Perdata (mencantumkan MK 383/PUU-XXIV/2026 dan 93/PUU-XX/2022, keduanya sudah dicatat). Hanya hasil teratas pencarian yang dilihat, jadi ini bukan daftar lengkap putusan; putusan lama bisa terlewat.
 
 ## Batas pemeriksaan kutipan
 

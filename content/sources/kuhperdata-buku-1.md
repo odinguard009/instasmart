@@ -1032,7 +1032,11 @@ Bila anak-anak yang masih di bawah umur itu belum berada dalam kekuasaan nyata o
 
 ## Pasal 246b
 
-Berdasarkan keadaan yang timbul setelah putusan pisah meja dan ranjang mendapat kekuatan hukum yang pasti, Pengadilan Negeri boleh mengadakan perubahan pada penetapan-penetapan, yang telah diberikan berdasarkan alinea kedua pasal yang lalu, atas permohonan kedua orang tua atau salah seorang dan mereka, setelah mendengar dan memanggil dengan sah kedua orang tua dan para keluarga sedarah atau semenda dan anak-anak yang masih di bawah umur. Penetapan ini boleh dinyatakan dapat dilaksanakan segera meskipun ada perlawanan atau banding, dengan atau tanpa jaminan. Ketentuan alinea keempat dan kelima Pasal 206 dalam hal ini berlaku. Pasal 247 setelah mempertimbangkan perjanjian yang dibicarakan dalam alinea pertama Pasal 237, Hakim mengabulkan permintaan pisah meja dan ranjang atas permohonan kedua suami isteri, maka pisah meja dam ranjang itu memperoleh segala akibat yang dijanjikan dalam perjanjian itu.
+Berdasarkan keadaan yang timbul setelah putusan pisah meja dan ranjang mendapat kekuatan hukum yang pasti, Pengadilan Negeri boleh mengadakan perubahan pada penetapan-penetapan, yang telah diberikan berdasarkan alinea kedua pasal yang lalu, atas permohonan kedua orang tua atau salah seorang dan mereka, setelah mendengar dan memanggil dengan sah kedua orang tua dan para keluarga sedarah atau semenda dan anak-anak yang masih di bawah umur. Penetapan ini boleh dinyatakan dapat dilaksanakan segera meskipun ada perlawanan atau banding, dengan atau tanpa jaminan. Ketentuan alinea keempat dan kelima Pasal 206 dalam hal ini berlaku.
+
+## Pasal 247
+
+Setelah mempertimbangkan perjanjian yang dibicarakan dalam alinea pertama Pasal 237, Hakim mengabulkan permintaan pisah meja dan ranjang atas permohonan kedua suami isteri, maka pisah meja dam ranjang itu memperoleh segala akibat yang dijanjikan dalam perjanjian itu.
 
 ## Pasal 248
 
@@ -1216,7 +1220,11 @@ Urusan derajat yang satu dengan derajat yang lain disebut garis. Garis lurus ada
 
 ## Pasal 292
 
-Dalam garis lurus, dibedakan garis lurus ke bawah dan garis lurus ke atas. Yang pertama merupakan hubungan antara bapak asal dan keturunannya dan yang terakhir adalah hubungan antara seorang dan mereka yang menurunkannya. Pasal 29 Dalam garis lurus derajat-derajat antara dua orang dihitung menurut banyaknya kelahiran; dengan demikian, dalam garis ke bawah, seorang anak, dalam pertalian dengan bapaknya ada dalam derajat pertama, seorang cucu ada dalam derajat kedua, dan demikianlah seterusnya; sebaliknya dalam garis ke atas, seorang bapak dan seorang kakek, sehubungan dengan anak dan cucu, ada dalam derajat pertama dan kedua, dan demikianlah seterusnya.
+Dalam garis lurus, dibedakan garis lurus ke bawah dan garis lurus ke atas. Yang pertama merupakan hubungan antara bapak asal dan keturunannya dan yang terakhir adalah hubungan antara seorang dan mereka yang menurunkannya.
+
+## Pasal 293
+
+Dalam garis lurus derajat-derajat antara dua orang dihitung menurut banyaknya kelahiran; dengan demikian, dalam garis ke bawah, seorang anak, dalam pertalian dengan bapaknya ada dalam derajat pertama, seorang cucu ada dalam derajat kedua, dan demikianlah seterusnya; sebaliknya dalam garis ke atas, seorang bapak dan seorang kakek, sehubungan dengan anak dan cucu, ada dalam derajat pertama dan kedua, dan demikianlah seterusnya.
 
 ## Pasal 294
 

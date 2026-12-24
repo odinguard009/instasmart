@@ -36,7 +36,7 @@
         {
           "pasal": "5",
           "teks": "Asas pelindungan (nasional pasif): berlaku di luar negeri bagi tindak pidana terhadap kepentingan negara tertentu.",
-          "kutipan": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana terhadap kepentingan Negara Kesatuan Republik Indonesia yang berhubungan dengan: a. keamanan , , , a. keamanan negara atau proses kehidupan ketatanegaraan; b. martabat Presiden, Wakil Presiden, dan/ atau Pejabat Indonesia di luar negeri; c."
+          "kutipan": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana terhadap kepentingan Negara Kesatuan Republik Indonesia yang berhubungan dengan: a. keamanan , , , a. keamanan negara atau proses kehidupan ketatanegaraan; b. martabat Presiden, Wakil Presiden, dan/ atau Pejabat Indonesia di luar negeri"
         },
         {
           "pasal": "6",
@@ -48,6 +48,11 @@
           "teks": "Asas nasional aktif: berlaku bagi WNI yang berbuat di luar negeri, bila perbuatan itu juga tindak pidana di negara tempat dilakukan.",
           "kutipan": "(1) Ketentuan pidana dalam Undang-Undang berlaku bagi setiap warga negara Indonesia yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia. (2) Ketentuan sebagaimana dimaksud pada ayat (1) berlaku jika perbuatan tersebut juga merupakan Tindak Pidana di negara tempat Tindak Pidana dilakukan. (3) Dihapus.",
           "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "9",
+          "teks": "Pengecualian: berlakunya Pasal 4 sampai 8 dibatasi oleh hal yang dikecualikan perjanjian internasional.",
+          "kutipan": "Penerapan ketentuan sebagaimana dimaksud dalam Pasal 4 sampai dengan Pasal 8 dibatasi oleh hal yang dikecualikan menurut pe{anjian internasional yang berlaku."
         },
         {
           "pasal": "10",
@@ -68,6 +73,7 @@
         "pidana-bk-kuhp-1-1-5",
         "pidana-bk-kuhp-1-1-6",
         "pidana-bk-kuhp-1-1-7",
+        "pidana-bk-kuhp-1-1-8",
         "adat-g5-003",
         "pidana-b1-akibat-di-indonesia",
         "pidana-b1-universal",
@@ -84,13 +90,11 @@
         "adat-g8-003",
         "adat-g6-005",
         "adat-gen3-055",
-        "ham-g2-016",
         "adat-lh-sudah-diatur",
-        "adat-lh-pendatang",
-        "adat-lh-arti-hukum-hidup",
         "adat-gen3-004",
         "adat-gen3-017",
         "adat-gen3-047",
+        "adat-gen3-054",
         "pidana-g4-001",
         "pidana-g4-003",
         "pidana-g3-004",
@@ -99,6 +103,12 @@
       ],
       "dari": "1",
       "sampai": "11",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 3, 8.",
+      "dasarStatus": {
+        "sumber": "kuhp-2023-lengkap.md",
+        "pasal": "624",
+        "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan."
+      },
       "contoh": "Andi mengirim program perusak dari luar negeri dan yang rusak adalah sistem di Jakarta. Aturan pidana Indonesia dapat diterapkan karena akibatnya terjadi di wilayah Indonesia (Pasal 4 huruf c)."
     },
     {
@@ -116,6 +126,11 @@
           "pasal": "13",
           "teks": "Permufakatan jahat: dua orang atau lebih bersepakat melakukan tindak pidana. Dipidana hanya bila ditentukan tegas.",
           "kutipan": "(1) Permufakatan jahat terjadi jika 2 (dua) orang atau lebih bersepakat untuk melakukan Tindak Pidana. (2) Permufakatan jahat melakukan Tindak Pidana dipidana jika ditentukan secara tegas dalam Undang-Undang."
+        },
+        {
+          "pasal": "15",
+          "teks": "Persiapan: menyiapkan sarana, informasi, atau rencana untuk menciptakan kondisi dilakukannya tindak pidana.",
+          "kutipan": "(1) Persiapan melakukan Tindak Pidana terjadi jika pelaku berusaha untuk mendapatkan atau menyiapkan sarana berupa alat, mengumpulkan informasi atau men5rusun perencanaan tindakan, atau melakukan tindakan serupa yang dimaksudkan untuk menciptakan kondisi untuk dilakukannya suatu perbuatan yang secara langsung"
         },
         {
           "pasal": "17",
@@ -183,6 +198,22 @@
           "kutipan": "(1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan. (2) Perbuatan yang dapat dipidana merupakan Tindak Pidana yang dilakukan dengan sengaja, sedangkan Tindak Pidana yang dilakukan karena kealpaan dapat dipidana jika secara tegas ditentukan dalam peraturan perundang-undangan."
         },
         {
+          "pasal": "37",
+          "teks": "Pertanggungjawaban tanpa kesalahan atau atas perbuatan orang lain hanya bila ditentukan undang-undang (UU 1/2026 mengubah rumusan).",
+          "kutipan": "Dalam hal ditentukan oleh Undang-Undang, Setiap Orang dapat dipidana semata-mata karena telah dipenuhinya unsur Tindak Pidana tanpa memperhatikan adanya kesalahan.",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "38",
+          "teks": "Disabilitas mental dan/atau intelektual: pidana dapat dikurangi dan/atau dikenai tindakan (kurang mampu bertanggung jawab).",
+          "kutipan": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental dan/atau disabilitas intelektual dapat dikurangi pidananya dan/atau dikenai tindakan."
+        },
+        {
+          "pasal": "39",
+          "teks": "Disabilitas mental kambuh akut dengan gambaran psikotik, atau disabilitas intelektual sedang atau berat: tidak dapat dipidana, dapat dikenai tindakan.",
+          "kutipan": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/ atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan."
+        },
+        {
           "pasal": "40",
           "teks": "Anak yang belum berumur 12 tahun tidak dapat dimintai pertanggungjawaban pidana.",
           "kutipan": "Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun."
@@ -214,6 +245,7 @@
         "pidana-bk-kuhp-1-2-8",
         "pidana-bk-kuhp-1-2-9",
         "pidana-bk-kuhp-1-2-10",
+        "pidana-bk-kuhp-1-2-11",
         "pidana-b1-bentuk-pelaku",
         "pidana-b1-pembantu-maks",
         "pidana-b1-pembantu-ringan",
@@ -245,7 +277,6 @@
         "pidana-pembenar-pemaaf",
         "pidana-plafon-persiapan",
         "pidana-persiapan-kapan-dipidana",
-        "adat-gen3-054",
         "pidana-g4-007",
         "pidana-g4-009",
         "pidana-g4-029",
@@ -260,6 +291,12 @@
       ],
       "dari": "12",
       "sampai": "50",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 37, 49. Hanya penjelasan yang diubah: Pasal 48.",
+      "dasarStatus": {
+        "sumber": "kuhp-2023-lengkap.md",
+        "pasal": "624",
+        "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan."
+      },
       "contoh": "B dipukuli tiba-tiba lalu membalas sekuatnya untuk menghentikan pukulan: itu pembelaan terpaksa (alasan pembenar). Bila B terus memukul karena jiwanya terguncang hebat, yang dipertimbangkan adalah pembelaan melampaui batas (alasan pemaaf)."
     },
     {
@@ -282,6 +319,26 @@
           "pasal": "53",
           "teks": "Bila kepastian hukum dan keadilan bertentangan, hakim wajib mengutamakan keadilan.",
           "kutipan": "(1) Dalam mengadili suatu perkara pidana, hakim wajib menegakkan hukum dan keadilan. (2) Jika dalam menegakkan hukum dan keadilan sebagaimana dimaksud pada ayat (1) terdapat pertentangan antara kepastian hukum dan keadilan, hakim wajib mengutamakan keadilan."
+        },
+        {
+          "pasal": "57",
+          "teks": "Bila pidana pokok diancam alternatif, pidana yang lebih ringan diutamakan bila menunjang tujuan pemidanaan.",
+          "kutipan": "Dalam hal Tindak Pidana diancam dengan pidana pokok secara alternatif, penjatuhan pidana pokok yang lebih ringan harus lebih diutamakan, jika hal itu dipertimbangkan telah sesuai dan dapat menunjang tercapainya tujuan pemidanaan."
+        },
+        {
+          "pasal": "58",
+          "teks": "Faktor pemberat antara lain pejabat yang menyalahgunakan jabatan.",
+          "kutipan": "Faktor yang memperberat pidana meliputi: a. Pejabat yang melakukan Tindak Pidana sehingga melanggar kewajiban jabatan yang khusus atau melakukan Tindak Pidana dengan menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan;"
+        },
+        {
+          "pasal": "59",
+          "teks": "Pemberatan paling banyak ditambah sepertiga dari maksimum ancaman.",
+          "kutipan": "Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat ditambah paling banyak 1/3 (satu per tiga) dari maksimum ancaman pidana."
+        },
+        {
+          "pasal": "60",
+          "teks": "Penjara dan tutupan bagi tahanan mulai berlaku saat putusan berkekuatan hukum tetap.",
+          "kutipan": "(1) Pidana penjara dan pidana tutupan bagi terpidana yang sudah berada di dalam tahanan mulai berlaku pada saat putusan pengadilan telah memperoleh kekuatan hukum tetap."
         },
         {
           "pasal": "64",
@@ -331,9 +388,45 @@
           "sumber": "uu-1-2026-kuhp-lengkap.md"
         },
         {
+          "pasal": "103",
+          "teks": "Tindakan yang dapat dikenakan bersama pidana pokok: konseling, rehabilitasi, pelatihan kerja, perawatan di lembaga, perbaikan akibat tindak pidana.",
+          "kutipan": "(1) Tindakan yang dapat dikenakan dengan pidana pokok berupa: a. konseling; b. rehabilitasi; c. pelatihan kerja; d. perawatan di lembaga; dan/atau e. perbaikan akibat Tindak Pidana.",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "105",
+          "teks": "Rehabilitasi untuk terdakwa yang kecanduan atau menyandang disabilitas mental atau intelektual.",
+          "kutipan": "(1) Tindakan rehabilitasi dikenalan kepada terdakwa yang: a. kecanduan alkohol, narkotika, psikotropika, d.an zat adiktif lainnya; dan/ atau b. menyandang disabilitas mental dan/atau disabilitas intelektual."
+        },
+        {
           "pasal": "112",
           "teks": "Anak yang diancam penjara di bawah 7 tahun dan bukan pengulangan wajib diupayakan diversi.",
           "kutipan": "Anak yang melakukan Tindak Pidana yang diancam dengan pidana penjara di bawah 7 (tujuh) tahun dan bukan merupakan pengulangan Tindak Pidana wajib diupayakan diversi."
+        },
+        {
+          "pasal": "113",
+          "teks": "Tindakan bagi anak antara lain pengembalian kepada orang tua atau wali dan perawatan di lembaga.",
+          "kutipan": "(1) Setiap Anak dapat dikenai tindakan berupa: a. pengembalian kepada Orang Tua/wali; b. penyerahan kepada seseorang; c. perawatan di rumah sakit jiwa; d. perawatan di lembaga;"
+        },
+        {
+          "pasal": "115",
+          "teks": "Pidana pokok anak: peringatan, pidana dengan syarat, pelatihan kerja, pembinaan dalam lembaga, penjara.",
+          "kutipan": "Pidana pokok sebagaimana dimaksud dalam Pasal 114 huruf a terdiri atas: a. pidana peringatan; b. pidana dengan syarat: 1. pembinaan di luar lembaga; 2. pelayanan masyarakat; atau 3. pengawasan. c. pelatihan kerja; d. pembinaan dalam lembaga; dan e. pidana penjara."
+        },
+        {
+          "pasal": "118",
+          "teks": "Pidana bagi korporasi terdiri atas pidana pokok dan pidana tambahan.",
+          "kutipan": "Pidana bagi Korporasi terdiri atas: a. pidana pokok; dan b. pidana tambahan."
+        },
+        {
+          "pasal": "119",
+          "teks": "Pidana pokok korporasi adalah pidana denda.",
+          "kutipan": "Pidana pokok sebagaimana dimaksud dalam Pasal 118 huruf a adalah pidana denda."
+        },
+        {
+          "pasal": "123",
+          "teks": "Tindakan bagi korporasi: pengambilalihan, penempatan di bawah pengawasan, dan penempatan di bawah pengampuan.",
+          "kutipan": "Tindakan yang dapat dikenakan bagi Korporasi: a. pengambilalihanKorporasi; b. penempatan di bawah pengawasan; dan/ atau c. penempatan Korporasi di bawah pengampuan."
         },
         {
           "pasal": "125",
@@ -350,6 +443,8 @@
         "pidana-bk-kuhp-1-3-6",
         "pidana-bk-kuhp-1-3-7",
         "pidana-bk-kuhp-1-3-8",
+        "pidana-bk-kuhp-1-3-9",
+        "pidana-bk-kuhp-1-3-10",
         "pidana-b1-sengaja-ciptakan",
         "pidana-b1-alternatif-ringan",
         "pidana-b1-pemberat",
@@ -381,6 +476,12 @@
       ],
       "dari": "51",
       "sampai": "131",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 66, 69, 76, 77, 82, 83, 84, 90, 91, 95, 99, 100, 101, 103, 120, 121.",
+      "dasarStatus": {
+        "sumber": "kuhp-2023-lengkap.md",
+        "pasal": "624",
+        "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan."
+      },
       "contoh": "Hakim yang menilai pidana penjara terlalu berat untuk pelaku pemula yang sudah memulihkan kerugian dapat mempertimbangkan pidana pengawasan atau kerja sosial bila syarat ancaman pidananya terpenuhi."
     },
     {
@@ -435,6 +536,12 @@
       ],
       "dari": "132",
       "sampai": "143",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 132, 136.",
+      "dasarStatus": {
+        "sumber": "kuhp-2023-lengkap.md",
+        "pasal": "624",
+        "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan."
+      },
       "contoh": "C sudah diputus bebas dan putusannya berkekuatan hukum tetap. Jaksa tidak dapat menuntut C lagi untuk perkara yang sama (ne bis in idem)."
     },
     {
@@ -452,14 +559,53 @@
           "pasal": "147",
           "teks": "Barang mencakup benda berwujud dan tidak berwujud, termasuk uang giral, listrik, gas, data, dan program komputer.",
           "kutipan": "Barang adalah benda berwujud atau tidak berwujud, benda bergerak atau tidak bergerak termasuk air dan uang giral, aliran listrik, gas, data, dan program Komputer."
+        },
+        {
+          "pasal": "148",
+          "teks": "Surat mencakup dokumen kertas dan data yang tersimpan secara elektronik.",
+          "kutipan": "Surat adalah dokumen yang ditulis di atas kertas, termasuk juga dokumen atau data yang tertulis atau tersimpan dalam disket, pita magnetik, atau media penylmpan Komputer atau media penyimpan data elektronik lain."
+        },
+        {
+          "pasal": "149",
+          "teks": "Korban: orang yang menderita fisik, mental, dan/atau kerugian ekonomi akibat tindak pidana.",
+          "kutipan": "Korban adalah orang yang mengalami penderitaan fisik dan mental dan/ atau kerugian ekonomi yang diakibatkan oleh Tindak Pidana."
+        },
+        {
+          "pasal": "150",
+          "teks": "Anak: seseorang yang belum berumur 18 tahun.",
+          "kutipan": "Anak adalah seseorang yang belum berumur 18 (delapan belas) tahun."
+        },
+        {
+          "pasal": "155",
+          "teks": "Luka Berat antara lain luka tanpa harapan sembuh sempurna atau berbahaya maut.",
+          "kutipan": "Luka Berat adalah: a. sakit atau luka yang tidak ada harapan untuk sembuh dengan sempurna atau yang dapat menimbulkan bahaya maut;"
+        },
+        {
+          "pasal": "156",
+          "teks": "Kekerasan mencakup akibat fisik, seksual, psikologis, perampasan kemerdekaan, dan membuat pingsan atau tidak berdaya.",
+          "kutipan": "Kekerasan adalah setiap perbuatan dengan atau tanpa menggunakan kekuatan fisik yang menimbulkan bahaya bagi badan atau nyawa, mengakibatkan penderitaan fisik, seksual, atau psikologis, dan merampas kemerdekaan"
+        },
+        {
+          "pasal": "158",
+          "teks": "Di Muka Umum mencakup ruang yang dapat diakses publik secara langsung maupun lewat media elektronik.",
+          "kutipan": "Di Muka Umum adalah di suatu tempat atau Ruang yang dapat dilihat, didatangi, diketahui, atau disaksikan oleh orang lain baik secara langsung maupun secara tidak langsung melalui media elektronik"
         }
       ],
       "latihan": [
         "pidana-bk-kuhp-1-5-1",
-        "pidana-bk-kuhp-1-5-2"
+        "pidana-bk-kuhp-1-5-2",
+        "pidana-bk-kuhp-1-5-3",
+        "pidana-bk-kuhp-1-5-4",
+        "pidana-bk-kuhp-1-5-5"
       ],
       "dari": "144",
       "sampai": "186",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": {
+        "sumber": "kuhp-2023-lengkap.md",
+        "pasal": "624",
+        "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan."
+      },
       "contoh": "Mencuri data atau aliran listrik tetap menyangkut \"Barang\" karena definisi Pasal 147 memasukkannya."
     },
     {
@@ -479,6 +625,12 @@
       ],
       "dari": "187",
       "sampai": "187",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": {
+        "sumber": "kuhp-2023-lengkap.md",
+        "pasal": "624",
+        "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan."
+      },
       "contoh": "Asas dan aturan percobaan dalam Buku Kesatu dipakai untuk undang-undang pidana khusus selama undang-undang itu tidak mengatur sendiri."
     }
   ]

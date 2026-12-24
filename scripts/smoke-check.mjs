@@ -127,6 +127,10 @@ await visit('22-bab', '/buku/kuhp-1-1', async () => {
   await expectText('soal dari');
 });
 
+await visit('23-latihan-topik', '/latihan/topik/pidana', async () => {
+  await expectText('soal dari');
+});
+
 await visit('11-kuis-detail', '/kartu/perdata-unsur-pmh', async () => {
   await page.getByRole('button', { name: /Ada perjanjian tertulis sebelumnya/ }).click();
   await page.waitForTimeout(300);

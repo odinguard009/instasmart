@@ -23,9 +23,14 @@ def norm(t):
     return ' '.join(t.split())
 
 
+DELETED = {'615', '616'}  # dihapus oleh UU 1/2026
+
+
 def cite(source, pasal, anchor, limit=520):
     """(berkas, kutipan verbatim) untuk pasal; pasal yang diubah UU 1/2026 diambil dari rumusan barunya."""
     name = source
+    if source.startswith('kuhp') and pasal in DELETED:
+        raise ValueError(f'Pasal {pasal} sudah dihapus UU 1/2026')
     if source.startswith('kuhp') and pasal in articles(AMEND):
         name = AMEND
     text = norm(articles(name)[pasal])
@@ -45,6 +50,8 @@ def cite(source, pasal, anchor, limit=520):
         if len(quote) > limit:
             cut = max(quote.rfind(c, 120, limit) for c in ('. ', '; '))
             quote = quote[:cut + 1] if cut > 0 else quote[:quote.rfind(' ', 0, limit)]
+    # jangan berakhir pada huruf rincian yang menggantung ("...; c.")
+    quote = re.sub(r'(?:[ ;,]+(?:dan|atau|dan/atau)?)? [a-z0-9]{1,2}\.$', '', quote) if re.search(r'[;:] [a-z0-9]{1,2}\.$', quote) else quote
     if len(quote) > 790 or len(quote) < 25:
         raise ValueError(f'panjang kutipan {len(quote)}: {name} Pasal {pasal} {anchor!r} :: {quote[:200]}')
     return name, quote
@@ -69,6 +76,9 @@ def ref(book_id, pasal, name):
     if book_id.startswith('kuhp-'):
         return f'UU 1/2023 (KUHP) Pasal {pasal}' + (' jo UU 1/2026' if name == AMEND else '')
     return f'KUH Perdata Pasal {pasal}'
+
+
+PENJELASAN = ('48', '433', '458', '466')  # hanya penjelasannya yang diubah UU 1/2026
 
 
 def num(p):
@@ -105,7 +115,9 @@ def main():
                         chap['dari'], chap['sampai'] = f[3], f[4]
                     book['bab'].append(chap)
                 elif tag == 'S':
-                    chap['status'] = rest
+                    chap['status'] = f[0]
+                    name, quote = cite(f[1], f[2], f[3] if len(f) > 3 else '')
+                    chap['dasarStatus'] = {'sumber': name, 'pasal': f[2], 'kutipan': quote}
                 elif tag == 'R':
                     chap['ringkasan'] = rest
                 elif tag == 'C':
@@ -149,15 +161,45 @@ def main():
         if c['type'] != 'quiz' or not v or c.get('needsVerification'):
             continue
         text = v['standard'] + ' ' + c['source'].get('reference', '')
-        kitab = 'kuhper' if re.search(r'KUH ?Per|Burgerlijk|KUH Perdata', text) else 'kuhp' if re.search(r'UU 1/2023|KUHP (Nasional|Baru)', text) else None
-        m = re.search(r'Pasal (\d+)', text)
-        if not kitab or not m:
+        # hanya nomor pasal yang menempel pada nama kitabnya
+        kitab = None
+        for name, law in (('kuhper', r'(?:KUH ?Perdata|KUHPer|Burgerlijk Wetboek|BW)'), ('kuhp', r'(?:UU 1/2023|UU (?:No\.|Nomor) 1 Tahun 2023|KUHP (?:Nasional|Baru))')):
+            m = re.search(law + r'(?: \(KUHP\))?(?: \([^)]*\))?,? Pasal (\d+)', text) or re.search(r'Pasal (\d+)(?: ayat \(\d+\))?(?: huruf [a-z])? ' + law + r'(?![A-Za-z])', text)
+            if m:
+                kitab = name
+                break
+        if not kitab:
             continue
         for book in books:
             if book['id'].startswith(kitab + '-'):
                 for chap in book['bab']:
                     if 'dari' in chap and num(chap['dari'])[0] <= int(m[1]) <= num(chap['sampai'])[0]:
                         chap['latihan'].append(c['id'])
+    for book in books:
+        if not book['id'].startswith('kuhp-'):
+            continue
+        for chap in book['bab']:
+            low, high = num(chap['dari'])[0], num(chap['sampai'])[0]
+            inside = lambda p: low <= num(p)[0] <= high
+            changed = sorted({p for p in list(articles(AMEND)) if inside(p)}, key=num)
+            notes = [f"Diubah UU 1/2026: Pasal {', '.join(changed)}."] if changed else ['Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.']
+            gone = sorted((p for p in DELETED if inside(p)), key=num)
+            if gone:
+                notes.append(f"Dihapus: Pasal {', '.join(gone)}.")
+            explain = [p for p in PENJELASAN if inside(p)]
+            if explain:
+                notes.append(f"Hanya penjelasan yang diubah: Pasal {', '.join(explain)}.")
+            chap['status'] = ' '.join([chap.get('status', '')] + notes).strip()
+    keys = [c for items in cards.values() for c in items]
+    for c in keys:
+        key = c['options'][c['answerIndex']]
+        k, stem = words(key), words(c['question'])
+        if len(k) >= 2 and len(k & stem) / len(k) >= 0.8:
+            errors.append(f"{c['id']}: kunci terbaca dari pertanyaan: {key!r}")
+    longest = sum(len(c['options'][c['answerIndex']]) > max(len(o) for o in c['options'] if o != c['options'][c['answerIndex']]) for c in keys)
+    print(f'kunci = opsi terpanjang: {longest}/{len(keys)}')
+    if keys and longest / len(keys) > 0.3:
+        errors.append('terlalu banyak kunci yang menjadi opsi terpanjang')
     for e in errors:
         print(e)
     for book in books:

@@ -74,7 +74,7 @@
     "question": "Jika aturan pidana berubah sesudah perbuatan terjadi, ketentuan yang diberlakukan adalah…",
     "options": [
       "yang dipilih penuntut umum berdasarkan berat perbuatan",
-      "selalu yang baru tanpa pengecualian apa pun",
+      "selalu yang baru tanpa pengecualian apa pun, sekalipun lebih memberatkan",
       "yang baru, kecuali ketentuan lama menguntungkan bagi pelaku",
       "selalu yang lama karena berlaku saat perbuatan dilakukan"
     ],
@@ -104,12 +104,12 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Berlakunya ketentuan pidana bagi setiap orang yang berbuat di wilayah NKRI, di Kapal Indonesia, atau Pesawat Udara Indonesia mencerminkan asas teritorial. Ketiganya disebut dalam Pasal 4, yaitu Tindak Pidana di…",
+    "question": "Selain di wilayah NKRI, pidana Indonesia menurut asas wilayah juga berlaku atas tindak pidana yang dilakukan di…",
     "options": [
-      "laut bebas tanpa bendera kapal mana pun",
-      "wilayah Negara Kesatuan Republik Indonesia",
+      "kapal berbendera asing di laut lepas",
+      "Kapal Indonesia atau di Pesawat Udara Indonesia",
       "kantor organisasi internasional di luar negeri",
-      "wilayah negara sahabat yang mengakuinya"
+      "kedutaan negara asing yang ada di Jakarta"
     ],
     "answerIndex": 1,
     "explanation": "UU 1/2023 (KUHP) Pasal 4: Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang melakukan: a. Tindak Pidana di wilayah Negara Kesatuan Republik Indonesia; b. Tindak Pidana di Kapal Indonesia atau di Pesawat Udara Indonesia; atau c. Tindak Pidana di bidang teknologi informasi atau Tindak Pidana lainnya yang akibatnya dialami atau terjadi di wilayah Negara Kesatuan Republik Indonesia atau di Kapal Indonesia dan di Pesawat Udara Indonesia.",
@@ -137,12 +137,12 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Ketentuan pidana Indonesia berlaku bagi orang di luar wilayah NKRI yang melakukan tindak pidana menurut hukum internasional yang telah ditetapkan dalam Undang-Undang. Ini adalah asas universal. Syarat tindak pidananya adalah…",
+    "question": "Orang di luar negeri dapat dikenai pidana Indonesia berdasarkan Pasal 6 bila perbuatannya adalah tindak pidana menurut…",
     "options": [
-      "diadukan oleh pemerintah negara tempat kejadian",
-      "merugikan keuangan negara Indonesia secara langsung saja",
-      "dilakukan oleh warga negara Indonesia di mana pun berada",
-      "menurut hukum internasional yang telah ditetapkan sebagai Tindak Pidana dalam Undang-Undang"
+      "perjanjian ekstradisi bilateral",
+      "hukum negara tempat kejadian",
+      "hukum adat daerah asal pelaku",
+      "hukum internasional"
     ],
     "answerIndex": 3,
     "explanation": "UU 1/2023 (KUHP) Pasal 6: Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang berada di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana menurut hukum internasional yang telah ditetapkan sebagai Tindak Pidana dalam Undang-Undang.",
@@ -174,7 +174,7 @@
     "options": [
       "juga merupakan Tindak Pidana di negara tempat Tindak Pidana dilakukan",
       "dilaporkan lebih dahulu oleh korban kepada kedutaan",
-      "telah diputus pengadilan negara setempat",
+      "telah diputus oleh pengadilan negara tempat perbuatan dan pidananya selesai dijalani",
       "diancam pidana paling singkat lima tahun penjara"
     ],
     "answerIndex": 0,
@@ -207,7 +207,7 @@
     "options": [
       "korban mengadukan perbuatan itu",
       "dilakukannya perbuatan yang dapat dipidana",
-      "penyidik mengetahui perbuatan itu",
+      "penyidik pertama kali mengetahui perbuatan itu",
       "timbulnya akibat dari perbuatan itu"
     ],
     "answerIndex": 1,
@@ -226,6 +226,39 @@
         {
           "sourceFile": "kuhp-2023-lengkap.md",
           "quote": "Waktu Tindak Pidana merupakan saat dilakukannya perbuatan yang dapat dipidana."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-1-1-8",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "asas-umum",
+    "account": "ngopi.kuhp",
+    "question": "Berlakunya ketentuan Pasal 4 sampai Pasal 8 dibatasi oleh hal yang dikecualikan menurut…",
+    "options": [
+      "keputusan menteri luar negeri",
+      "peraturan daerah setempat",
+      "kebiasaan diplomatik tidak tertulis",
+      "perjanjian internasional yang berlaku"
+    ],
+    "answerIndex": 3,
+    "explanation": "UU 1/2023 (KUHP) Pasal 9: Penerapan ketentuan sebagaimana dimaksud dalam Pasal 4 sampai dengan Pasal 8 dibatasi oleh hal yang dikecualikan menurut pe{anjian internasional yang berlaku.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 9"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 9",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Penerapan ketentuan sebagaimana dimaksud dalam Pasal 4 sampai dengan Pasal 8 dibatasi oleh hal yang dikecualikan menurut pe{anjian internasional yang berlaku."
         }
       ]
     }
@@ -502,7 +535,7 @@
     "account": "ngopi.kuhp",
     "question": "Pembelaan terpaksa yang melampaui batas tidak dipidana bila langsung disebabkan…",
     "options": [
-      "keadaan mabuk yang disengaja pelaku",
+      "keadaan mabuk yang disengaja pelaku sebelum serangan terjadi terhadap dirinya",
       "rasa dendam lama terhadap penyerang",
       "perintah atasan yang tidak berwenang",
       "keguncangan jiwa yang hebat karena serangan atau ancaman serangan"
@@ -535,7 +568,7 @@
     "account": "ngopi.kuhp",
     "question": "Selain pengurus dalam struktur, tindak pidana oleh Korporasi dapat dilakukan oleh pemberi perintah, pemegang kendali, atau…",
     "options": [
-      "pelanggan tetap Korporasi yang menerima barang",
+      "pelanggan tetap Korporasi yang menerima barang hasil kegiatan usaha secara terus-menerus",
       "pejabat pemerintah yang memberi izin usaha",
       "pemilik manfaat Korporasi yang berada di luar struktur organisasi",
       "kreditur yang memberi pinjaman kepada Korporasi"
@@ -556,6 +589,39 @@
         {
           "sourceFile": "kuhp-2023-lengkap.md",
           "quote": "Selain ketentuan sebagaimana dimaksud dalam Pasal 46, Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi perintah, pemegang kendali, atau pemilik manfaat Korporasi yang berada di luar struktur organisasi, tetapi dapat mengendalikan Korporasi."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-1-2-11",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "asas-umum",
+    "account": "ngopi.kuhp",
+    "question": "Pelaku dengan disabilitas intelektual derajat sedang atau berat menurut Pasal 39…",
+    "options": [
+      "dipidana penjara dengan pengurangan sepertiga dari maksimum",
+      "tidak dapat dipidana maupun dikenai tindakan dalam bentuk apa pun",
+      "dipidana seperti biasa tanpa pengecualian apa pun",
+      "tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan"
+    ],
+    "answerIndex": 3,
+    "explanation": "UU 1/2023 (KUHP) Pasal 39: Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/ atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 39"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 39",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/ atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan."
         }
       ]
     }
@@ -800,7 +866,7 @@
     "question": "Jika dalam perbarengan dijatuhi pidana mati atau seumur hidup, terdakwa tidak boleh dijatuhi pidana lain, kecuali pidana tambahan berupa…",
     "options": [
       "pelatihan kerja dan pembinaan dalam lembaga",
-      "pidana denda kategori tertinggi dan ganti rugi",
+      "pidana denda kategori tertinggi, pembayaran ganti rugi, dan pemenuhan kewajiban adat setempat",
       "pencabutan hak tertentu, perampasan Barang tertentu, dan/atau pengumuman putusan pengadilan",
       "pidana kerja sosial dan pidana pengawasan"
     ],
@@ -825,6 +891,72 @@
     }
   },
   {
+    "id": "pidana-bk-kuhp-1-3-9",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "asas-umum",
+    "account": "ngopi.kuhp",
+    "question": "Pemberatan pidana menurut Pasal 59 dapat ditambah paling banyak…",
+    "options": [
+      "1/3 (satu per tiga) dari maksimum ancaman pidana",
+      "dua kali lipat dari maksimum ancaman pidana",
+      "1/2 (satu per dua) dari minimum",
+      "2/3 (dua per tiga) dari maksimum ancaman"
+    ],
+    "answerIndex": 0,
+    "explanation": "UU 1/2023 (KUHP) Pasal 59: Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat ditambah paling banyak 1/3 (satu per tiga) dari maksimum ancaman pidana.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 59"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 59",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat ditambah paling banyak 1/3 (satu per tiga) dari maksimum ancaman pidana."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-1-3-10",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "asas-umum",
+    "account": "ngopi.kuhp",
+    "question": "Pidana pokok bagi Korporasi adalah…",
+    "options": [
+      "pidana pengawasan",
+      "pembubaran badan usaha",
+      "pencabutan seluruh izin usaha",
+      "pidana denda"
+    ],
+    "answerIndex": 3,
+    "explanation": "UU 1/2023 (KUHP) Pasal 119: Pidana pokok sebagaimana dimaksud dalam Pasal 118 huruf a adalah pidana denda.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 119"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 119",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Pidana pokok sebagaimana dimaksud dalam Pasal 118 huruf a adalah pidana denda."
+        }
+      ]
+    }
+  },
+  {
     "id": "pidana-bk-kuhp-1-4-1",
     "type": "quiz",
     "topicId": "pidana",
@@ -834,7 +966,7 @@
     "options": [
       "laporan polisi yang telah dicabut oleh pelapor",
       "putusan pengadilan yang telah memperoleh kekuatan hukum tetap",
-      "perdamaian lisan antara pelaku dan korban",
+      "perdamaian lisan antara pelaku dan korban yang diketahui oleh kepala lingkungan setempat",
       "surat dakwaan yang telah didaftarkan penuntut umum"
     ],
     "answerIndex": 1,
@@ -998,7 +1130,7 @@
     "question": "Menurut Pasal 147, yang termasuk Barang adalah…",
     "options": [
       "benda berwujud atau tidak berwujud, termasuk data dan program Komputer",
-      "hanya benda berwujud yang dapat dipindahkan",
+      "hanya benda berwujud yang dapat dipindahkan serta dinilai dengan uang oleh pemiliknya sendiri",
       "hanya benda tidak bergerak yang terdaftar",
       "benda dan jasa yang mempunyai harga pasar"
     ],
@@ -1018,6 +1150,105 @@
         {
           "sourceFile": "kuhp-2023-lengkap.md",
           "quote": "Barang adalah benda berwujud atau tidak berwujud, benda bergerak atau tidak bergerak termasuk air dan uang giral, aliran listrik, gas, data, dan program Komputer."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-1-5-3",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "asas-umum",
+    "account": "ngopi.kuhp",
+    "question": "Menurut Pasal 150, Anak adalah seseorang yang belum berumur…",
+    "options": [
+      "17 (tujuh belas) tahun",
+      "18 (delapan belas) tahun",
+      "21 (dua puluh satu) tahun",
+      "12 (dua belas) tahun"
+    ],
+    "answerIndex": 1,
+    "explanation": "UU 1/2023 (KUHP) Pasal 150: Anak adalah seseorang yang belum berumur 18 (delapan belas) tahun.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 150"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 150",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Anak adalah seseorang yang belum berumur 18 (delapan belas) tahun."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-1-5-4",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "asas-umum",
+    "account": "ngopi.kuhp",
+    "question": "Korban adalah orang yang mengalami penderitaan fisik dan mental dan/atau kerugian ekonomi yang diakibatkan oleh…",
+    "options": [
+      "keputusan pejabat tata usaha negara",
+      "bencana alam",
+      "perbuatan melawan hukum perdata",
+      "Tindak Pidana"
+    ],
+    "answerIndex": 3,
+    "explanation": "UU 1/2023 (KUHP) Pasal 149: Korban adalah orang yang mengalami penderitaan fisik dan mental dan/ atau kerugian ekonomi yang diakibatkan oleh Tindak Pidana.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 149"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 149",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Korban adalah orang yang mengalami penderitaan fisik dan mental dan/ atau kerugian ekonomi yang diakibatkan oleh Tindak Pidana."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-1-5-5",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "asas-umum",
+    "account": "ngopi.kuhp",
+    "question": "Selain dokumen di atas kertas, pengertian Surat juga mencakup dokumen atau data yang…",
+    "options": [
+      "dipahat pada prasasti resmi milik negara",
+      "tersimpan dalam media penyimpan data elektronik",
+      "diumumkan lewat pengeras suara di tempat umum",
+      "hanya diucapkan secara lisan di hadapan saksi"
+    ],
+    "answerIndex": 1,
+    "explanation": "UU 1/2023 (KUHP) Pasal 148: Surat adalah dokumen yang ditulis di atas kertas, termasuk juga dokumen atau data yang tertulis atau tersimpan dalam disket, pita magnetik, atau media penylmpan Komputer atau media penyimpan data elektronik lain.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 148"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 148",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Surat adalah dokumen yang ditulis di atas kertas, termasuk juga dokumen atau data yang tertulis atau tersimpan dalam disket, pita magnetik, atau media penylmpan Komputer atau media penyimpan data elektronik lain."
         }
       ]
     }

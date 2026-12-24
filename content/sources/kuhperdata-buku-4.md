@@ -276,7 +276,11 @@ Sumpah itu hanya dapat diperintahkan untuk suatu perbuatan yang telah dilakukan 
 
 ## Pasal 1932
 
-Barang siapa diperintahkan mengangkat sumpah tetapi enggan mengangkatnya dan enggan mengembalikannya, dan barang siapa memerintahkan pengangkatan sumpah dan enggan mengangkatnya setelah sumpah itu dikembalikan kepadanya, harus dikalahkan dalam tuntutan atau tangkisannya. Pasal 1933 bila perbuatan yang harus dikuatkan dengan sumpah itu bukan perbuatan kedua belah pihak, melainkan hanya perbuatan pihak yang menggantungkan pemutusan perkara pada sumpah itu, maka sumpah tidak dapat dikembalikan.
+Barang siapa diperintahkan mengangkat sumpah tetapi enggan mengangkatnya dan enggan mengembalikannya, dan barang siapa memerintahkan pengangkatan sumpah dan enggan mengangkatnya setelah sumpah itu dikembalikan kepadanya, harus dikalahkan dalam tuntutan atau tangkisannya.
+
+## Pasal 1933
+
+Bila perbuatan yang harus dikuatkan dengan sumpah itu bukan perbuatan kedua belah pihak, melainkan hanya perbuatan pihak yang menggantungkan pemutusan perkara pada sumpah itu, maka sumpah tidak dapat dikembalikan.
 
 ## Pasal 1934
 

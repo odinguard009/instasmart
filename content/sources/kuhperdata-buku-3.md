@@ -568,7 +568,11 @@ Selain itu, orang yang dihina dapat menuntut pula supaya dalam putusan juga diny
 
 ## Pasal 1374
 
-Tanpa mengurangi kewajibannya untuk memberikan ganti rugi, tergugat dapat mencegah pengabulan tuntutan yang disebutkan dalam pasal yang lalu dengan menawarkan dan sungguhsungguh melakukan di muka umum di hadapan Hakim suatu pernyataan yang berbunyi bahwa Ia menyesali perbuatan yang telah ía lakukan, bahwa Ia meminta maaf karenanya, dan menganggap orang yang dihina itu sebagai orang yang terhormat. Pasal 137 Tuntutan-tuntutan yang disebutkan dalam ketiga pasal yang lalu dapat juga diajukan oleh suami atau istri, orangtua, kakek nenek, anak dan cucu, karena penghinaan yang dilakukan terhadap istri atau suami, anak, cucu, orangtua dan kakek nenek mereka, setelah orang-orang yang bersangkutan meninggal.
+Tanpa mengurangi kewajibannya untuk memberikan ganti rugi, tergugat dapat mencegah pengabulan tuntutan yang disebutkan dalam pasal yang lalu dengan menawarkan dan sungguhsungguh melakukan di muka umum di hadapan Hakim suatu pernyataan yang berbunyi bahwa Ia menyesali perbuatan yang telah ía lakukan, bahwa Ia meminta maaf karenanya, dan menganggap orang yang dihina itu sebagai orang yang terhormat.
+
+## Pasal 1375
+
+Tuntutan-tuntutan yang disebutkan dalam ketiga pasal yang lalu dapat juga diajukan oleh suami atau istri, orangtua, kakek nenek, anak dan cucu, karena penghinaan yang dilakukan terhadap istri atau suami, anak, cucu, orangtua dan kakek nenek mereka, setelah orang-orang yang bersangkutan meninggal.
 
 ## Pasal 1376
 
@@ -2476,7 +2480,11 @@ Penerima bunga tidak dapat menagih bunga yang sudah harus dibayar selain dengan 
 
 ## Pasal 1788
 
-Undang-undang tidak memberikan hak untuk menuntut secara hukum dalam hal suatu utang yang terjadi karena perjudian atau pertaruhan. Pasal 1789' Akan tetapi dalam ketentuan tersebut di atas itu tidak termasuk permainan-permainan yang dapat dipergunakan untuk olah raga, seperti, anggar, lari cepat, dan sebagainya. Meskipun demikian, Hakim dapat menolak atau mengurangi tuntutan bila menurut pendapatnya uang taruhan lebih dari yang sepantasnya.
+Undang-undang tidak memberikan hak untuk menuntut secara hukum dalam hal suatu utang yang terjadi karena perjudian atau pertaruhan.
+
+## Pasal 1789
+
+Akan tetapi dalam ketentuan tersebut di atas itu tidak termasuk permainan-permainan yang dapat dipergunakan untuk olah raga, seperti, anggar, lari cepat, dan sebagainya. Meskipun demikian, Hakim dapat menolak atau mengurangi tuntutan bila menurut pendapatnya uang taruhan lebih dari yang sepantasnya.
 
 ## Pasal 1790
 

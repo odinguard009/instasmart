@@ -25,3 +25,5 @@ Catatan: pengecek kutipan hanya mencocokkan kata, bukan makna.
 ## Buku (mulai 24 Desember 2026)
 
 Halaman Buku dibuat dari `content/books-src/*.txt` oleh `scripts/build-books.py`: kutipan diambil langsung dari `content/sources/` (bukan diketik), lalu dicek `npm run verify:quotes`. Rangkuman, contoh, dan pengecoh soal ditulis AI dan tidak terbukti oleh kutipan. Teks sumber KUHP hasil OCR dan KUHPerdata dari Wikisource; keduanya bukan naskah resmi. Daftar bab: `docs/RENCANA-BUKU.md`.
+
+Sampel baca ulang KUHP Buku Kesatu (24 Desember 2026, acak seed 20261224): 9 pokok dan 9 soal dibandingkan dengan kutipannya; tidak ditemukan rangkuman atau kunci yang bertentangan. Ini pemeriksaan sampel oleh AI, bukan jaminan seluruh isi benar. Sebelumnya diperbaiki: pemisahan pasal di berkas sumber KUHP dan KUHPerdata (pasal hilang menempel ke pasal sebelumnya, sebagian halaman terlewat), Pasal 615-616 yang sudah dihapus tidak bisa dikutip, dan soal yang kuncinya terbaca dari pertanyaan.

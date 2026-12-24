@@ -1,10 +1,31 @@
 import { fileURLToPath } from 'node:url';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+import type { Plugin } from 'vite';
 import { defineConfig } from 'vitest/config';
 
 /** Path dasar GitHub Pages: https://<user>.github.io/instasmart/ */
 const BASE = '/instasmart/';
+
+/**
+ * Teks kutipan bukti hanya dipakai pemeriksa (npm run verify:quotes), tidak pernah ditampilkan. Di bundel aplikasi
+ * ia diganti penanda supaya konten tetap di bawah batas precache offline.
+ */
+function rampingkanKutipan(): Plugin {
+  return {
+    name: 'rampingkan-kutipan',
+    apply: 'build',
+    enforce: 'pre',
+    transform(code, id) {
+      if (!/\/content\/cards\/[^/]+\.json$/.test(id)) return null;
+      const cards = JSON.parse(code) as { verification?: { quotes: { sourceFile: string; quote: string }[] } }[];
+      for (const card of cards) {
+        if (card.verification) card.verification.quotes = card.verification.quotes.slice(0, 1).map(({ sourceFile }) => ({ sourceFile, quote: '-' }));
+      }
+      return { code: JSON.stringify(cards), map: null };
+    },
+  };
+}
 
 export default defineConfig({
   base: BASE,
@@ -12,6 +33,7 @@ export default defineConfig({
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
   plugins: [
+    rampingkanKutipan(),
     react(),
     VitePWA({
       registerType: 'autoUpdate',

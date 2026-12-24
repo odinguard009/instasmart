@@ -4,11 +4,11 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## kuhp-1
 
-- [x] kuhp-1-1: Bab I (Pasal 1-11) — Ruang lingkup berlakunya ketentuan pidana, 9 pokok, 35 soal
-- [x] kuhp-1-2: Bab II (Pasal 12-50) — Tindak pidana dan pertanggungjawaban pidana, 19 pokok, 53 soal
-- [x] kuhp-1-3: Bab III (Pasal 51-131) — Pemidanaan, pidana, dan tindakan, 14 pokok, 36 soal
+- [x] kuhp-1-1: Bab I (Pasal 1-11) — Ruang lingkup berlakunya ketentuan pidana, 10 pokok, 34 soal
+- [x] kuhp-1-2: Bab II (Pasal 12-50) — Tindak pidana dan pertanggungjawaban pidana, 23 pokok, 53 soal
+- [x] kuhp-1-3: Bab III (Pasal 51-131) — Pemidanaan, pidana, dan tindakan, 25 pokok, 38 soal
 - [x] kuhp-1-4: Bab IV (Pasal 132-143) — Gugurnya kewenangan penuntutan dan pelaksanaan pidana, 6 pokok, 9 soal
-- [x] kuhp-1-5: Bab V (Pasal 144-186) — Pengertian istilah, 2 pokok, 2 soal
+- [x] kuhp-1-5: Bab V (Pasal 144-186) — Pengertian istilah, 8 pokok, 5 soal
 - [x] kuhp-1-6: Bab VI (Pasal 187-187) — Aturan penutup Buku Kesatu, 1 pokok, 1 soal
 
 ## kuhp-2

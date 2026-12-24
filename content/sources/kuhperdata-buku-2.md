@@ -68,7 +68,11 @@ Istilah 'perkakas rumah' meliputi segala sesuatu yang menurut ketentuan-ketentua
 
 ## Pasal 515
 
-Istilah 'mebel' atau 'perabotan rumah tangga' meliputi segala sesuatu yang menurut pasal yang lalu termasuk dalam istilah 'perkakas rumah', kecuali kuda dan ternak lain, kereta dan perlengkapannya, batu permata, buku dan tulisan, gambar, pigura, lukisan, patung, pening peringatan, perkakas ilmu alam dan ilmu pengetahuan, barang berharga dan barang peli lainnya, pakaian pribadi, senjata, gandum, anggur, dan barang keperluan hidup lainnya. Pasal 516 lstilah 'rumah dan segala sesuatu yang ada di dalamnya' meliputi semua yang menurut Pasal 513 bersifat bergerak dan ditemukan di dalam rumah itu, kecuali uang tunai, piutang dan hak-hak lain yang surat-suratnya diketemukan dalam rumah itu.
+Istilah 'mebel' atau 'perabotan rumah tangga' meliputi segala sesuatu yang menurut pasal yang lalu termasuk dalam istilah 'perkakas rumah', kecuali kuda dan ternak lain, kereta dan perlengkapannya, batu permata, buku dan tulisan, gambar, pigura, lukisan, patung, pening peringatan, perkakas ilmu alam dan ilmu pengetahuan, barang berharga dan barang peli lainnya, pakaian pribadi, senjata, gandum, anggur, dan barang keperluan hidup lainnya.
+
+## Pasal 516
+
+Istilah 'rumah dan segala sesuatu yang ada di dalamnya' meliputi semua yang menurut Pasal 513 bersifat bergerak dan ditemukan di dalam rumah itu, kecuali uang tunai, piutang dan hak-hak lain yang surat-suratnya diketemukan dalam rumah itu.
 
 ## Pasal 517
 
@@ -2508,7 +2512,11 @@ Segala pelepasan hak untuk minta pembatalan suatu pemisahan tidaklah berlaku.
 
 ## Pasal 1121
 
-Para keluarga sedarah dalam garis ke atas boleh melakukan pembagian dan pemisahan harta benda mereka, dengan surat wasiat atau dengan akta Notaris, di antara keturunan mereka atau di antara keturunan mereka ini dan suami atau isteri mereka yang hidup terlama. {{PUU-pasal|pasal=1122|Bila tidak semua barang yang ditinggalkan oleh keluarga dalam garis ke atas itu termasuk dalam pembagian itu, pada waktu dia meninggal, barang-barang yang tidak dibagi itu, harus dibagi menurut undang-undang.
+Para keluarga sedarah dalam garis ke atas boleh melakukan pembagian dan pemisahan harta benda mereka, dengan surat wasiat atau dengan akta Notaris, di antara keturunan mereka atau di antara keturunan mereka ini dan suami atau isteri mereka yang hidup terlama.
+
+## Pasal 1122
+
+Bila tidak semua barang yang ditinggalkan oleh keluarga dalam garis ke atas itu termasuk dalam pembagian itu, pada waktu dia meninggal, barang-barang yang tidak dibagi itu, harus dibagi menurut undang-undang.
 
 ## Pasal 1123
 

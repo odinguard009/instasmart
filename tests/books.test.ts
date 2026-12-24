@@ -5,6 +5,7 @@ import { library } from '../src/content';
 const books = Object.values(import.meta.glob<unknown>('../content/books/*.json', { eager: true, import: 'default' })).map((raw) => bookSchema.parse(raw));
 const sources = import.meta.glob<string>('../content/sources/*.md', { eager: true, query: '?raw', import: 'default' });
 const read = (file: string) => sources[`../content/sources/${file}`];
+const headings = Object.values(import.meta.glob<Record<string, { pasal: string; judul: string }[]>>('../content/sources/judul-bagian.json', { eager: true, import: 'default' }))[0] ?? {};
 const number = (pasal: string) => Number.parseInt(pasal, 10);
 
 describe('Buku', () => {
@@ -28,6 +29,28 @@ describe('Buku', () => {
         expect(gap, chapter.id).toBeGreaterThanOrEqual(0);
         expect(gap, chapter.id).toBeLessThanOrEqual(1);
       });
+    }
+  });
+
+  it('tiap bab punya status berlaku beserta dasarnya', () => {
+    for (const chapter of books.flatMap((b) => b.bab)) {
+      expect(chapter.status, chapter.id).toBeTruthy();
+      expect(chapter.dasarStatus, chapter.id).toBeDefined();
+    }
+  });
+
+  it('setiap Bagian dan Paragraf dalam bab punya setidaknya satu pokok', () => {
+    for (const book of books) {
+      const list = headings[book.sumber ?? ''] ?? [];
+      for (const chapter of book.bab) {
+        if (!chapter.dari) continue;
+        const inside = list.filter((h) => number(h.pasal) >= number(chapter.dari ?? '') && number(h.pasal) <= number(chapter.sampai ?? ''));
+        inside.forEach((heading, i) => {
+          const end = inside[i + 1] ? number(inside[i + 1]?.pasal ?? '') - 1 : number(chapter.sampai ?? '');
+          const covered = chapter.pokok.some((p) => number(p.pasal ?? '') >= number(heading.pasal) && number(p.pasal ?? '') <= Math.max(end, number(heading.pasal)));
+          expect(covered, `${chapter.id}: ${heading.judul} (Pasal ${heading.pasal}-${end})`).toBe(true);
+        });
+      }
     }
   });
 

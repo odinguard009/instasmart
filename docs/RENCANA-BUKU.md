@@ -67,11 +67,11 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [x] kuhper-1-12: Bab XII (Pasal 250-289) — Kebapakan dan asal keturunan anak-anak, 7 pokok, 3 soal
 - [x] kuhper-1-13: Bab XIII (Pasal 290-297) — Kekeluargaan sedarah dan semenda, 5 pokok, 2 soal
 - [x] kuhper-1-14: Bab XIV (Pasal 298-329) — Kekuasaan orang tua, 8 pokok, 3 soal
-- [x] kuhper-1-15: Bab XIVA (Pasal 329-329) — Kebelumdewasaan dan perwalian, 15 pokok, 6 soal
-- [x] kuhper-1-16: Bab XV (Pasal 330-418) — Pendewasaan, 5 pokok, 3 soal
-- [x] kuhper-1-17: Bab XVI (Pasal 419-432) — Pengampuan, 8 pokok, 5 soal
-- [x] kuhper-1-18: Bab XVII (Pasal 433-462) — Ketidakhadiran, 9 pokok, 3 soal
-- [ ] kuhper-1-19: Bab XVIII (Pasal 463-498)
+- [x] kuhper-1-15: Bab XIVA (Pasal 329-329) — Penentuan, perubahan dan pencabutan tunjangan nafkah, 2 pokok, 1 soal
+- [x] kuhper-1-16: Bab XV (Pasal 330-418) — Kebelumdewasaan dan perwalian, 15 pokok, 6 soal
+- [x] kuhper-1-17: Bab XVI (Pasal 419-432) — Pendewasaan, 5 pokok, 3 soal
+- [x] kuhper-1-18: Bab XVII (Pasal 433-462) — Pengampuan, 8 pokok, 5 soal
+- [x] kuhper-1-19: Bab XVIII (Pasal 463-498) — Ketidakhadiran, 9 pokok, 3 soal
 
 ## kuhper-2
 
@@ -159,4 +159,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 114 dari 127 bab.
+Selesai: 115 dari 127 bab.

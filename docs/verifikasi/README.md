@@ -58,3 +58,11 @@ Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok 
 - Pasal 1966 tidak dipakai (teks terpotong di kedua salinan).
 - Belum diperiksa: pasal mana saja dari Buku II yang sudah digeser UUPA; rumusan undang-undang ketenagakerjaan terkini soal upah (dipakai amar MK 67/PUU-XI/2013 dari salinan pihak ketiga); hipotek untuk benda selain tanah; upah dalam Pasal 1968-1969.
 - Sampel baca ulang 22 pokok Buku II: tidak ditemukan yang bertentangan; tinjauan advisor sesudahnya menemukan salah salin di kutipan dan dua contoh yang kurang syarat (sudah diperbaiki). Artinya sampel tidak cukup untuk menjamin seluruh isi.
+
+## KUH Perdata Buku I, tahap 5 (2026-12-24)
+
+- Isi: 19 bab (I-XVIII dan XIVA), Pasal 1-498. Penjelasan per bab, bukan per pasal. Ditulis AI, belum ditinjau ahli.
+- Status keberlakuan per bab hanya seluas sumber yang dibaca (UU 1/1974, UU 23/2006, SEMA 3/1963, putusan MK yang tercatat di bab). Bab yang tidak ditemukan aturan penggantinya ditandai "belum dipastikan".
+- **Koreksi atas kesalahan sendiri:** penggantian "dan" menjadi "dari" yang dilakukan sebelumnya (lihat bagian tahap 5 di atas) sebagian salah, misalnya "keuntungan dan kerugian" menjadi "keuntungan dari kerugian", dan sempat tayang. Seluruh penggantian diperiksa ulang baris per baris; yang salah sudah dikembalikan.
+- Berkas Buku I tidak memuat bunyi Pasal 330; dipakai salinan di `content/sources/kuhperdata-330.md` (sumber pihak ketiga yang sama).
+- Kutipan pokok dibaca ulang terhadap ringkasannya; beberapa yang tidak menopang penuh ringkasannya diperbaiki. Belum ada pembacaan oleh ahli.

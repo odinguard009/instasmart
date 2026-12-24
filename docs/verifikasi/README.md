@@ -40,3 +40,11 @@ Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok 
 
 - Bab PIH 1, 2, 4, 5, 6 ditambahkan. Pasal 433 BW disesuaikan dengan Putusan MK 93/PUU-XX/2022 (teks disalin dari JDIH MA, bukan salinan putusan).
 - Kartu kembar disembunyikan. Kartu yang belum terbukti tetap tersembunyi.
+
+## KUHP Buku Kedua, tahap 4 (2026-12-24)
+
+- Isi: 37 bab (Pasal 188–624), satu pokok atau lebih per Bagian/Paragraf, penjelasan per bab bukan per pasal. Ditulis AI, belum ditinjau ahli.
+- Banding kata per kata antara salinan UU 1/2023 di repo dan anotasi MK 2026 (`content/sources/asal/mk-anotasi-uu-1-2023.txt`), serta rumusan UU 1/2026 dengan salinan kedua (datacenter.ortax.org, id 26832, pihak ketiga). Kesalahan pindai yang ditemukan diperbaiki (mis. "kategori M" menjadi "kategori VI"; kata "menyerahkan" di Pasal 342 dan "memengaruhi" di Pasal 281 yang hilang). Kedua salinan pembanding juga hasil ekstraksi otomatis; beberapa halaman tidak sejajar (mis. Pasal 376–377) sehingga tidak terbanding.
+- Tinjauan advisor menemukan: contoh Pasal 373 yang seharusnya 291, pokok Pasal 318 dan 336 yang tidak sesuai kutipan, dan beberapa delik aduan yang belum dicantumkan. Sudah diperbaiki. Pemeriksaan otomatis tidak menangkap jenis kesalahan ini, jadi masih mungkin ada yang tersisa.
+- Sampel baca ulang 30 pokok (seed 7): tidak ditemukan yang bertentangan dengan kutipannya.
+- Putusan MK yang dipakai: 275/PUU-XXIII/2025, 27/PUU-XXIV/2026, 282/PUU-XXIII/2025 (dari anotasi MK; pencarian putusan sesudahnya tidak menyeluruh).

@@ -1485,6 +1485,39 @@
     }
   },
   {
+    "id": "pidana-bk-kuhp-2-2-4",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "tindak-pidana",
+    "account": "ngopi.kuhp",
+    "question": "Menurut Pasal 220 ayat (2), aduan atas penyerangan kehormatan dalam Pasal 218 dan 219 dapat diajukan secara tertulis oleh…",
+    "options": [
+      "Presiden dan/atau Wakil Presiden",
+      "setiap warga yang mengetahui",
+      "relawan pendukung pemerintah",
+      "Jaksa Agung atas nama negara"
+    ],
+    "answerIndex": 0,
+    "explanation": "UU 1/2023 (KUHP) Pasal 220: (2) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh Presiden dan/atau Wakil Presiden.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 220"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 220",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "(2) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh Presiden dan/atau Wakil Presiden."
+        }
+      ]
+    }
+  },
+  {
     "id": "pidana-bk-kuhp-2-3-1",
     "type": "quiz",
     "topicId": "pidana",
@@ -1622,14 +1655,80 @@
     "topicId": "pidana",
     "subTopicId": "tindak-pidana",
     "account": "ngopi.kuhp",
-    "question": "Kasus: N bersama teman-temannya secara terang-terangan melakukan Kekerasan terhadap seseorang. Perbuatan itu diancam penjara paling lama…",
+    "question": "Status Pasal 240 KUHP (penghinaan terhadap pemerintah atau lembaga negara) setelah putusan MK 282/PUU-XXIII/2025 adalah…",
     "options": [
-      "9 (sembilan) tahun",
-      "12 (dua belas) tahun",
-      "5 (lima) tahun",
-      "1 (satu) tahun"
+      "berlaku hanya sebagai delik aduan",
+      "ditunda berlakunya sampai 2029",
+      "tidak memiliki kekuatan hukum mengikat",
+      "tetap berlaku seperti rumusan asli"
     ],
     "answerIndex": 2,
+    "explanation": "Putusan MK atas Pasal 240 UU 1/2023: Sejak hari Jumat, tanggal 28 Agustus 2026, Pasal 240 UU 1/2023 bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan tidak memiliki kekuatan hukum mengikat, berdasarkan Putusan Mahkamah Konstitusi Nomor 282/PUU-XXIII/2025.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "Putusan MK atas Pasal 240 UU 1/2023"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Putusan MK atas Pasal 240 UU 1/2023",
+      "quotes": [
+        {
+          "sourceFile": "mk-kuhp-2023-putusan.md",
+          "quote": "Sejak hari Jumat, tanggal 28 Agustus 2026, Pasal 240 UU 1/2023 bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan tidak memiliki kekuatan hukum mengikat, berdasarkan Putusan Mahkamah Konstitusi Nomor 282/PUU-XXIII/2025."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-2-5-2",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "tindak-pidana",
+    "account": "ngopi.kuhp",
+    "question": "Di muka umum menghasut orang untuk melakukan tindak pidana diancam penjara paling lama…",
+    "options": [
+      "1 (satu) tahun",
+      "12 (dua belas) tahun",
+      "9 (sembilan) tahun",
+      "4 (empat) tahun"
+    ],
+    "answerIndex": 3,
+    "explanation": "UU 1/2023 (KUHP) Pasal 246: Dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang Di Muka Umum dengan lisan atau tulisan: a. menghasut orang untuk melakukan Tindak Pidana; atau b. menghasut orang untuk melawan penguasa umum dengan Kekerasan.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 246"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 246",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang Di Muka Umum dengan lisan atau tulisan: a. menghasut orang untuk melakukan Tindak Pidana; atau b. menghasut orang untuk melawan penguasa umum dengan Kekerasan."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-2-5-3",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "tindak-pidana",
+    "account": "ngopi.kuhp",
+    "question": "Kasus: N bersama teman-temannya secara terang-terangan melakukan Kekerasan terhadap seseorang. Perbuatan itu diancam penjara paling lama…",
+    "options": [
+      "5 (lima) tahun",
+      "9 (sembilan) tahun",
+      "12 (dua belas) tahun",
+      "1 (satu) tahun"
+    ],
+    "answerIndex": 0,
     "explanation": "UU 1/2023 (KUHP) Pasal 262: (1) Setiap Orang yang dengan terang-terangan atau Di Muka Umum dan dengan tenaga bersama melakukan Kekerasan terhadap orang atau Barang, dipidana dengan pidana penjara paling lama 5 (lima) tahun",
     "source": {
       "title": "UU 1/2023 tentang KUHP",
@@ -1650,16 +1749,16 @@
     }
   },
   {
-    "id": "pidana-bk-kuhp-2-5-2",
+    "id": "pidana-bk-kuhp-2-5-4",
     "type": "quiz",
     "topicId": "pidana",
     "subTopicId": "tindak-pidana",
     "account": "ngopi.kuhp",
     "question": "Menyiarkan berita yang diketahui bohong sehingga terjadi kerusuhan diancam penjara paling lama…",
     "options": [
+      "6 (enam) Bulan",
       "2 (dua) tahun",
       "15 (lima belas) tahun",
-      "6 (enam) Bulan",
       "6 (enam) tahun"
     ],
     "answerIndex": 3,
@@ -1683,19 +1782,19 @@
     }
   },
   {
-    "id": "pidana-bk-kuhp-2-5-3",
+    "id": "pidana-bk-kuhp-2-5-5",
     "type": "quiz",
     "topicId": "pidana",
     "subTopicId": "tindak-pidana",
     "account": "ngopi.kuhp",
     "question": "Unjuk rasa tanpa pemberitahuan baru diancam Pasal 256 bila mengakibatkan…",
     "options": [
-      "terganggunya kepentingan umum, keonaran, atau huru-hara",
       "pemberitaan luas di media massa nasional maupun asing",
+      "terganggunya kepentingan umum, keonaran, atau huru-hara",
       "ketidakhadiran pejabat yang dituju oleh para peserta aksi",
       "berkurangnya pendapatan usaha di sekitar lokasi unjuk rasa"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "UU 1/2023 (KUHP) Pasal 256: Setiap Orang yang tanpa pemberitahuan terlebih dahulu kepada yang berwenang mengadakan pawai, unjuk rasa, atau demonstrasi di jalan umum atau tempat umum yang mengakibatkan terganggunya kepentingan umum, menimbulkan keonaran, atau huru-hara dalam masyarakat, dipidana dengan pidana penjara paling lama 6 (enam) Bulan",
     "source": {
       "title": "UU 1/2023 tentang KUHP",
@@ -1815,6 +1914,39 @@
     }
   },
   {
+    "id": "pidana-bk-kuhp-2-6-4",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "tindak-pidana",
+    "account": "ngopi.kuhp",
+    "question": "Aduan atas sikap tidak hormat terhadap persidangan menurut Pasal 280 dapat diajukan secara tertulis oleh…",
+    "options": [
+      "penuntut umum",
+      "hakim",
+      "advokat lawan",
+      "panitera pengganti"
+    ],
+    "answerIndex": 1,
+    "explanation": "UU 1/2023 (KUHP) Pasal 280: (2) Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf b atau huruf c hanya dapat dituntut berdasarkan aduan. (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh hakim.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 280"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 280",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "(2) Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf b atau huruf c hanya dapat dituntut berdasarkan aduan. (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh hakim."
+        }
+      ]
+    }
+  },
+  {
     "id": "pidana-bk-kuhp-2-7-1",
     "type": "quiz",
     "topicId": "pidana",
@@ -1894,7 +2026,7 @@
       "12 (dua belas) tahun"
     ],
     "answerIndex": 1,
-    "explanation": "UU 1/2023 (KUHP) Pasal 345: Setiap Orang yang dengan alasan apa pun memperjualbelikan: a. organ atau jaringan tubuh manusia, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori M; atau b. darah manusia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun",
+    "explanation": "UU 1/2023 (KUHP) Pasal 345: Setiap Orang yang dengan alasan apa pun memperjualbelikan: a. organ atau jaringan tubuh manusia, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI; atau b. darah manusia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun",
     "source": {
       "title": "UU 1/2023 tentang KUHP",
       "reference": "UU 1/2023 (KUHP) Pasal 345"
@@ -1908,7 +2040,7 @@
       "quotes": [
         {
           "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Setiap Orang yang dengan alasan apa pun memperjualbelikan: a. organ atau jaringan tubuh manusia, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori M; atau b. darah manusia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun"
+          "quote": "Setiap Orang yang dengan alasan apa pun memperjualbelikan: a. organ atau jaringan tubuh manusia, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI; atau b. darah manusia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun"
         }
       ]
     }
@@ -1927,7 +2059,7 @@
       "20 (dua puluh) tahun"
     ],
     "answerIndex": 1,
-    "explanation": "UU 1/2023 (KUHP) Pasal 342: (1) Setiap Orang yang menjual, menawarkan, atau mendistribusikan suatu bahan yang membahayakan nyawa atau kesehatan, padahal diketahui bahwa bahan tersebut dan sifat bahaya bahan tersebut tidak diberitahukan kepada pembeli atau yang memperolehnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
+    "explanation": "UU 1/2023 (KUHP) Pasal 342: (1) Setiap Orang yang menjual, menyerahkan, menawarkan, atau mendistribusikan suatu bahan yang membahayakan nyawa atau kesehatan, padahal diketahui bahwa bahan tersebut dan sifat bahaya bahan tersebut tidak diberitahukan kepada pembeli atau yang memperolehnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
     "source": {
       "title": "UU 1/2023 tentang KUHP",
       "reference": "UU 1/2023 (KUHP) Pasal 342"
@@ -1941,7 +2073,7 @@
       "quotes": [
         {
           "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "(1) Setiap Orang yang menjual, menawarkan, atau mendistribusikan suatu bahan yang membahayakan nyawa atau kesehatan, padahal diketahui bahwa bahan tersebut dan sifat bahaya bahan tersebut tidak diberitahukan kepada pembeli atau yang memperolehnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun."
+          "quote": "(1) Setiap Orang yang menjual, menyerahkan, menawarkan, atau mendistribusikan suatu bahan yang membahayakan nyawa atau kesehatan, padahal diketahui bahwa bahan tersebut dan sifat bahaya bahan tersebut tidak diberitahukan kepada pembeli atau yang memperolehnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun."
         }
       ]
     }
@@ -2554,7 +2686,7 @@
       "perintah dari hakim"
     ],
     "answerIndex": 2,
-    "explanation": "UU 1/2023 (KUHP) Pasal 440: Tindak Pidana sebagairnana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana.",
+    "explanation": "UU 1/2023 (KUHP) Pasal 440: Tindak Pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana.",
     "source": {
       "title": "UU 1/2023 tentang KUHP",
       "reference": "UU 1/2023 (KUHP) Pasal 440"
@@ -2568,7 +2700,7 @@
       "quotes": [
         {
           "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Tindak Pidana sebagairnana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana."
+          "quote": "Tindak Pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana."
         }
       ]
     }
@@ -2579,14 +2711,47 @@
     "topicId": "pidana",
     "subTopicId": "tindak-pidana",
     "account": "ngopi.kuhp",
-    "question": "Pidana penghinaan dapat ditambah 1/3 bila dilakukan dengan…",
+    "question": "Kasus: nama orang yang sudah meninggal dicemarkan. Penuntutan baru dapat dilakukan bila ada pengaduan dari…",
     "options": [
-      "sarana teknologi informasi",
-      "perencanaan lebih dahulu",
-      "senjata tajam atau senjata api",
-      "dua orang atau lebih bersekutu"
+      "suami atau istri, atau keluarga sampai derajat kedua",
+      "pejabat pemerintah daerah setempat",
+      "organisasi tempat almarhum dahulu pernah bekerja",
+      "warga sekitar yang mendengar pencemaran itu"
     ],
     "answerIndex": 0,
+    "explanation": "UU 1/2023 (KUHP) Pasal 439: (3) Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dituntut jika tidak ada pengaduan suami atau istrinya, atau dari salah seorang keluarga sedarah atau semenda dalam garis lurus atau menyamping sampai derajat kedua dari orang yang sudah mati tersebut.",
+    "source": {
+      "title": "UU 1/2023 tentang KUHP",
+      "reference": "UU 1/2023 (KUHP) Pasal 439"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 (KUHP) Pasal 439",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "(3) Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dituntut jika tidak ada pengaduan suami atau istrinya, atau dari salah seorang keluarga sedarah atau semenda dalam garis lurus atau menyamping sampai derajat kedua dari orang yang sudah mati tersebut."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pidana-bk-kuhp-2-17-5",
+    "type": "quiz",
+    "topicId": "pidana",
+    "subTopicId": "tindak-pidana",
+    "account": "ngopi.kuhp",
+    "question": "Pidana penghinaan dapat ditambah 1/3 bila dilakukan dengan…",
+    "options": [
+      "dua orang atau lebih bersekutu",
+      "senjata tajam atau senjata api",
+      "sarana teknologi informasi",
+      "perencanaan lebih dahulu"
+    ],
+    "answerIndex": 2,
     "explanation": "UU 1/2023 (KUHP) Pasal 441: (1) Ketentuan pidana sebagaimana dimaksud dalam Pasal 433 sampai dengan Pasal 439 dapat ditambah 1/3 (satu per tiga) jika dilakukan dengan sarana teknologi informasi.",
     "source": {
       "title": "UU 1/2023 tentang KUHP",

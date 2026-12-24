@@ -42,11 +42,11 @@ def numbers(t):
 def cite(source, pasal, anchor, limit=520):
     """(berkas, kutipan verbatim) untuk pasal; pasal yang diubah UU 1/2026 diambil dari rumusan barunya."""
     name = source
-    if source.startswith('kuhp') and pasal in DELETED:
+    if source.startswith('kuhp-') and pasal in DELETED:
         raise ValueError(f'Pasal {pasal} sudah dihapus UU 1/2026')
-    if source.startswith('kuhp') and pasal in STRUCK:
+    if source.startswith('kuhp-') and pasal in STRUCK:
         raise ValueError(f'Pasal {pasal} sudah dibatalkan MK')
-    if source.startswith('kuhp') and pasal in articles(AMEND):
+    if source.startswith('kuhp-') and pasal in articles(AMEND):
         name = AMEND
     text = norm(articles(name)[pasal])
     start_phrase, _, end_phrase = anchor.partition('~')
@@ -69,7 +69,7 @@ def cite(source, pasal, anchor, limit=520):
     quote = re.sub(r'(?:[ ;,]+(?:dan|atau|dan/atau)?)? [a-z0-9]{1,2}\.$', '', quote) if re.search(r'[;:] [a-z0-9]{1,2}\.$', quote) else quote
     if len(quote) > 790 or len(quote) < 25:
         raise ValueError(f'panjang kutipan {len(quote)}: {name} Pasal {pasal} {anchor!r} :: {quote[:200]}')
-    if source.startswith('kuhp') and pasal in STRUCK_PART and STRUCK_PART[pasal] in quote:
+    if source.startswith('kuhp-') and pasal in STRUCK_PART and STRUCK_PART[pasal] in quote:
         raise ValueError(f'kutipan Pasal {pasal} memuat rumusan yang dibatalkan MK')
     return name, quote
 
@@ -183,9 +183,10 @@ def main():
                 elif tag == 'Q' and book['id'] not in TOPIC:
                     raise ValueError('buku tanpa TOPIC memakai L, bukan Q')
                 elif tag == 'Q':
-                    pasal, anchor, q, key, wrong = f[0], f[1], f[2], f[3], f[4:]
+                    pasal, anchor, q, key, wrong = f[0], f[1], f[2], f[3], f[4:7]
+                    source = f[7] if len(f) > 7 else book['sumber']  # field ke-8: berkas sumber lain (mis. putusan MK)
                     assert len(wrong) == 3, 'perlu 3 pengecoh'
-                    name, quote = cite(book['sumber'], pasal, anchor, 700)
+                    name, quote = cite(source, pasal, anchor, 700)
                     topic, sub = TOPIC[book['id']]
                     cid = f"{topic}-bk-{chap['id']}-{len(chap['latihan']) + 1}"
                     opts = [key] + wrong
@@ -193,7 +194,7 @@ def main():
                     score = overlap(key, quote)
                     if score < 0.6:
                         errors.append(f'{path}:{n}: kunci hanya {score:.0%} di kutipan: {key!r} :: {quote[:300]}')
-                    reference = ref(book['id'], pasal, name)
+                    reference = f'Putusan MK atas Pasal {pasal} UU 1/2023' if name.startswith('mk-') else ref(book['id'], pasal, name)
                     cards[topic].append({
                         'id': cid, 'type': 'quiz', 'topicId': topic, 'subTopicId': sub, 'account': accounts[topic],
                         'question': q, 'options': opts, 'answerIndex': opts.index(key),

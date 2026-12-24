@@ -60,7 +60,7 @@ Permufakatan jahat melakukan Tindak Pidana tidak dipidana, jika pelaku: a. menar
 
 ## Pasal 15
 
-(1) Persiapan melakukan Tindak Pidana terjadi jika pelaku berusaha untuk mendapatkan atau menyiapkan sarana berupa alat, mengumpulkan informasi atau men5rusun perencanaan tindakan, atau melakukan tindakan serupa yang dimaksudkan untuk menciptakan kondisi untuk dilakukannya suatu perbuatan yang secara langsung ditujukan bagi penyelesaian Tindak Pidana. (2) Persiapan melakukan Tindak Pidana dipidana, jika ditentukan secara tegas dalam Undang-Undang. (3) Pidana untuk persiapan melakukan Tindak Pidana paling banyak 1/2 (satu per dua) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan. (4) Persiapan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun. (5) Pidana tambahan untuk persiapan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.
+(1) Persiapan melakukan Tindak Pidana terjadi jika pelaku berusaha untuk mendapatkan atau menyiapkan sarana berupa alat, mengumpulkan informasi atau menyusun perencanaan tindakan, atau melakukan tindakan serupa yang dimaksudkan untuk menciptakan kondisi untuk dilakukannya suatu perbuatan yang secara langsung ditujukan bagi penyelesaian Tindak Pidana. (2) Persiapan melakukan Tindak Pidana dipidana, jika ditentukan secara tegas dalam Undang-Undang. (3) Pidana untuk persiapan melakukan Tindak Pidana paling banyak 1/2 (satu per dua) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan. (4) Persiapan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun. (5) Pidana tambahan untuk persiapan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.
 
 ## Pasal 16
 
@@ -316,7 +316,7 @@ Terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara paling 
 
 ## Pasal 79
 
-(1) Pidana denda paling banyak ditetapkan berdasarkan: a. kategori I, Rp1.000.000,00 (satu juta rupiah); b. kategori II, Rp10.000.000,00 (sepuluh juta rupiah); c. kategori III, Rp50.0O0.000,00 (lima puluh juta rupiah); d. kategori IV, Rp200.000.000,00 (dua ratus juta rupiah); e. kategori V, Rp500.000.000,O0 (lima ratus juta rupiah); f. kategori VI, Rp2.000.000.000,00 (dua miliar rupiah); g. kategori VII, RpS.0O0.000.0O0,O0 (lima miliar rupiah); dan h. kategori VIII, Rp5O.0O0.000.000,00 (lima puluh miliar rupiah). (2) Dalam hal terjadi perubahan nilai uang, ketentuan besarnya pidana denda ditetapkan dengan Peraturan Pemerintah.
+(1) Pidana denda paling banyak ditetapkan berdasarkan: a. kategori I, Rp1.000.000,00 (satu juta rupiah); b. kategori II, Rp10.000.000,00 (sepuluh juta rupiah); c. kategori III, Rp50.0O0.000,00 (lima puluh juta rupiah); d. kategori IV, Rp200.000.000,00 (dua ratus juta rupiah); e. kategori V, Rp500.000.000,O0 (lima ratus juta rupiah); f. kategori VI, Rp2.000.000.000,00 (dua miliar rupiah); g. kategori VII, Rp5.000.000.000,00 (lima miliar rupiah); dan h. kategori VIII, Rp5O.0O0.000.000,00 (lima puluh miliar rupiah). (2) Dalam hal terjadi perubahan nilai uang, ketentuan besarnya pidana denda ditetapkan dengan Peraturan Pemerintah.
 
 ## Pasal 80
 
@@ -388,7 +388,7 @@ Pidana tambahan berupa perampasan Barang tertentu dan/atau tagihan sebagaimana d
 
 ## Pasal 97
 
-Pidana tambahan berupa pemenuhan kewajiban adat setempat dapat dijatuhkan walaupun tidak tercantum dalam perumusan Tindak Pidana dengan tetap memperhatikan ketentuan Pasal 2 ayat(2).
+Pidana tambahan berupa pemenuhan kewajiban adat setempat dapat dijatuhkan walaupun tidak tercantum dalam perumusan Tindak Pidana dengan tetap memperhatikan ketentuan Pasal 2 ayat (2).
 
 ## Pasal 98
 
@@ -416,7 +416,7 @@ Ketentuan lebih lanjut mengenai tata cara pelaksanaan pidana mati diatur dengan 
 
 ## Pasal 104
 
-Da1am menjatuhkan putusan berupa tindakan, hakim wajib memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54.
+Dalam menjatuhkan putusan berupa tindakan, hakim wajib memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54.
 
 ## Pasal 105
 
@@ -524,7 +524,7 @@ Jika dalam perbarengan Tindak Pidana dijatuhi pidana mati atau pidana penjara se
 
 ## Pasal 131
 
-(1) Jika Setiap Orang telah dijatuhi pidana dan kembali dinyatakan bersalah melakukan Tindak Pidana lain sebelum putusan pidana itu dijatuhkan, pidana yang terdahulu diperhitungkan terhadap pidana yang akan dijatuhkan dengan menggunakan aturan perbarengan sebagaimana dimaksud dalam Pasal 125 sampai dengan Pasal l3O, seperti jika Tindak Pidana itu diadili secara bersama. (2) Jika pidana yang dijatuhkan sebagaimana dimaksud pada ayat (1) telah mencapai maksimum pidana, hakim cukup menyatakan bahwa terdakwa bersalah tanpa perlu diikuti pidana.
+(1) Jika Setiap Orang telah dijatuhi pidana dan kembali dinyatakan bersalah melakukan Tindak Pidana lain sebelum putusan pidana itu dijatuhkan, pidana yang terdahulu diperhitungkan terhadap pidana yang akan dijatuhkan dengan menggunakan aturan perbarengan sebagaimana dimaksud dalam Pasal 125 sampai dengan Pasal 130, seperti jika Tindak Pidana itu diadili secara bersama. (2) Jika pidana yang dijatuhkan sebagaimana dimaksud pada ayat (1) telah mencapai maksimum pidana, hakim cukup menyatakan bahwa terdakwa bersalah tanpa perlu diikuti pidana.
 
 ## Pasal 132
 
@@ -704,11 +704,11 @@ Penumpang adalah orang selain Nakhoda dan Anak Buah Kapal yang berada di Kapal a
 
 ## Pasal 176
 
-Anak Buah Ihpal adalah Awak Kapal selain Nakhoda.
+Anak Buah Kapal adalah Awak Kapal selain Nakhoda.
 
 ## Pasal 177
 
-Awak Ikpal adalah orurng yang bekerja atau dipekerjakan di atas Kapal oleh pemilik atau operator Kapal yang melakukan tugas di atas Kapal sesuai dengan jabatannya.
+Awak Kapal adalah orang yang bekerja atau dipekerjakan di atas Kapal oleh pemilik atau operator Kapal yang melakukan tugas di atas Kapal sesuai dengan jabatannya.
 
 ## Pasal 178
 
@@ -740,7 +740,7 @@ Bulan adalah waktu 30 (tiga puluh) Hari.
 
 ## Pasal 185
 
-Hari adalah waktu selama 24 (&ta puluh empat) jam.
+Hari adalah waktu selama 24 (dua puluh empat) jam.
 
 ## Pasal 186
 
@@ -800,7 +800,7 @@ Setiap Orang yang ditugaskan oleh Pemerintah Indonesia untuk mengadakan perundin
 
 ## Pasal 200
 
-Dipidana dengan pidana penjara palin glama 7 (tujuh) tahun, Setiap Orang yang: a. dalam suatu Perang yang tidak melibatkan Indonesia, melakukan perbuatan yang membahayakan sikap kenetralan negara atau melanggar suatu peraturan yang khusus dibuat oleh Pemerintah Indonesia untuk menjaga kenetralan negara; atau b. dalam Waktu Perang, melanggar suatu peraturan yang dikeluarkan dan diumumkan oleh Pemerintah Indonesia untuk kepentingan pertahanan keamanan negara.
+Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun, Setiap Orang yang: a. dalam suatu Perang yang tidak melibatkan Indonesia, melakukan perbuatan yang membahayakan sikap kenetralan negara atau melanggar suatu peraturan yang khusus dibuat oleh Pemerintah Indonesia untuk menjaga kenetralan negara; atau b. dalam Waktu Perang, melanggar suatu peraturan yang dikeluarkan dan diumumkan oleh Pemerintah Indonesia untuk kepentingan pertahanan keamanan negara.
 
 ## Pasal 201
 
@@ -836,7 +836,7 @@ Dipidana dengan pidana penjara paling lama 4 (empat) tahun, Setiap Orang yang: a
 
 ## Pasal 209
 
-Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208 dengan mempergunakan cara curang atau dilakukan dengan cara memberi atau menerima, menimbulkan harapan, atau menjanjikan hadiah, keuntungan, atau upah dalam bentuk apa pun juga atau dilakukan dengan Kekerasan atau Ancaman Kekerasan, dipidana 2 (dua) kali lipat dari pidana sebagaimana dimaksud dalam Pasal 197, Pasal 2O2,Pasal2O1,Pasal2O6, atau Pasal 208.
+Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208 dengan mempergunakan cara curang atau dilakukan dengan cara memberi atau menerima, menimbulkan harapan, atau menjanjikan hadiah, keuntungan, atau upah dalam bentuk apa pun juga atau dilakukan dengan Kekerasan atau Ancaman Kekerasan, dipidana 2 (dua) kali lipat dari pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208.
 
 ## Pasal 210
 
@@ -848,7 +848,7 @@ Warga negara Indonesia yang dengan sukarela menjadi tentara asing yang sedang be
 
 ## Pasal 212
 
-(1) Setiap Orang yang dalam Waktu Perang memberi bantuan kepada Musuh atau merugikan negara untuk kepentingan Musuh, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun. (2) Dipidana dengan pidana penjara paling lama 15 (lima belas) tahun, Setiap Orang sebagaimana dimaksud pada ayat (1), yang: a. memberitahukan atau menyerahkan peta, rencana, gambar, atau uraian dari bangunan tentara atau keterangan tentang gerakan tentara atau rencana tentara kepada Musuh; atau b. bekerja pada Musuh sebagai mata-mata, yang meliputi: 1. memiliki, menguasai, atau memperoleh dengan maksud untuk meneruskannya baik langsung maupun tidak langsung kepada Musuh Negara Kesatuan Republik Indonesia, sesuatu peta, rancangan, gambar, atau tulisan tentang bangunan militer atau rahasia militer ataupun keterangan tentang rahasia pemerintah dalam bidang politik, diFlomasi, atau ekonomi; 2. melakukan penyelidikan untuk Musuh sebagaimana dimaksud dalam huruf a atau menerima dalam pemondokan, menyembunyikan, atau menolong seorang penyelidik Musuh; 3. mengadakan, memudahkan, atau menyebarkan propaganda untuk Musuh; 4. melakukan sesuatu usaha yang bertentangan dengan kepentingan negara sehingga terhadap seseorang dapat dilakukan penyelidikan, penuntutan, perampasan, atau pembatasan kemerdekaan, penjatuhan pidana, atau tindakan lainnya oleh atau atas kekuasaan Musuh; atau 5. memberikan kepada atau menerima dari Musuh atau pembantu Musuh, sesuatu Barang atau uang, atau melakukan sesuatu perbuatan yang menguntungkan Musuh atau pembantu Musuh, atau menyukarkan atau merintangi atau menggagalkan sesuatu tindakan terhadap Musuh atau pembantu Musuh. Dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 (dua puluh) tahun, jika Setiap Orang sebagaimana dimaksud pada ayat (1) yang: a. berkhianat untuk kepentingan Musuh, menyerahkan kepa.da kekuasaan Musuh, menghancurkan atau membuat tidak dapat dipakai lagi suatu tempat atau tempat penjagaan yang diperkuat atau diduduki, suatu alat perhubungan, suatu perbekalan Perang, atau suatu kas Perang, ataupun suatu bagian dari itu atau menghalang-halangi atau menggagalkan suatu usaha tentara yang direncanakan atau diselenggarakan untuk menangkis atau menyerang; atau b. menyebabkan atau memudahkan huru-hara pemberontakan, atau desersi di kalangan tentara.
+(1) Setiap Orang yang dalam Waktu Perang memberi bantuan kepada Musuh atau merugikan negara untuk kepentingan Musuh, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun. (2) Dipidana dengan pidana penjara paling lama 15 (lima belas) tahun, Setiap Orang sebagaimana dimaksud pada ayat (1), yang: a. memberitahukan atau menyerahkan peta, rencana, gambar, atau uraian dari bangunan tentara atau keterangan tentang gerakan tentara atau rencana tentara kepada Musuh; atau b. bekerja pada Musuh sebagai mata-mata, yang meliputi: 1. memiliki, menguasai, atau memperoleh dengan maksud untuk meneruskannya baik langsung maupun tidak langsung kepada Musuh Negara Kesatuan Republik Indonesia, sesuatu peta, rancangan, gambar, atau tulisan tentang bangunan militer atau rahasia militer ataupun keterangan tentang rahasia pemerintah dalam bidang politik, diplomasi, atau ekonomi; 2. melakukan penyelidikan untuk Musuh sebagaimana dimaksud dalam huruf a atau menerima dalam pemondokan, menyembunyikan, atau menolong seorang penyelidik Musuh; 3. mengadakan, memudahkan, atau menyebarkan propaganda untuk Musuh; 4. melakukan sesuatu usaha yang bertentangan dengan kepentingan negara sehingga terhadap seseorang dapat dilakukan penyelidikan, penuntutan, perampasan, atau pembatasan kemerdekaan, penjatuhan pidana, atau tindakan lainnya oleh atau atas kekuasaan Musuh; atau 5. memberikan kepada atau menerima dari Musuh atau pembantu Musuh, sesuatu Barang atau uang, atau melakukan sesuatu perbuatan yang menguntungkan Musuh atau pembantu Musuh, atau menyukarkan atau merintangi atau menggagalkan sesuatu tindakan terhadap Musuh atau pembantu Musuh. Dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 (dua puluh) tahun, jika Setiap Orang sebagaimana dimaksud pada ayat (1) yang: a. berkhianat untuk kepentingan Musuh, menyerahkan kepa.da kekuasaan Musuh, menghancurkan atau membuat tidak dapat dipakai lagi suatu tempat atau tempat penjagaan yang diperkuat atau diduduki, suatu alat perhubungan, suatu perbekalan Perang, atau suatu kas Perang, ataupun suatu bagian dari itu atau menghalang-halangi atau menggagalkan suatu usaha tentara yang direncanakan atau diselenggarakan untuk menangkis atau menyerang; atau b. menyebabkan atau memudahkan huru-hara pemberontakan, atau desersi di kalangan tentara.
 
 ## Pasal 213
 
@@ -880,7 +880,7 @@ Setiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gam
 
 ## Pasal 220
 
-(1) Tindak Pidana sebagaimana dimaksud dalam Pasal 218 dan Pasal 2L9 hanya dapat dituntut berdasarkan aduan. (2) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh Presiden dan/atau Wakil Presiden.
+(1) Tindak Pidana sebagaimana dimaksud dalam Pasal 218 dan Pasal 219 hanya dapat dituntut berdasarkan aduan. (2) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh Presiden dan/atau Wakil Presiden.
 
 ## Pasal 221
 
@@ -892,7 +892,7 @@ Setiap Orang yang melakukan Makar dengan maksud untuk menghapuskan atau mengubah
 
 ## Pasal 223
 
-Setiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 22L danPasal 222 dipidana.
+Setiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 221 dan Pasal 222 dipidana.
 
 ## Pasal 224
 
@@ -912,7 +912,7 @@ Setiap Orang yang Di Muka Umum menyerang kehormatan atau harkat dan martabat dir
 
 ## Pasal 228
 
-(1) Setiap Orang yang menyiarkan, merrrpertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum, memperdengarkan rekaman sehingga terdengar oleh umum, atau menyebarluaskan dengan sarana teknologi informasi yang berisi penyerangan kehormatan atau harkat dan martabat terhadap kepala negara sahabat atau wakil negara sahabat di Negara Kesatuan Republik Indonesia dengan maksud agar isi penyerangan kehormatan atau harkat dan martabat diketahui umum, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV. (2) Jika Setiap Orang sebagaimana dimaksud pada ayat (1) melakukan perbuatan tersebut dalam menjalankan profesinya dan pada waktu itu belum lewat 2 (dua) tahun sejak adanya putusan pemidanaan yang telah memperoleh kekuatan hukum tetap karena melakukan Tindak Pidana yang sama, dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.
+(1) Setiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum, memperdengarkan rekaman sehingga terdengar oleh umum, atau menyebarluaskan dengan sarana teknologi informasi yang berisi penyerangan kehormatan atau harkat dan martabat terhadap kepala negara sahabat atau wakil negara sahabat di Negara Kesatuan Republik Indonesia dengan maksud agar isi penyerangan kehormatan atau harkat dan martabat diketahui umum, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV. (2) Jika Setiap Orang sebagaimana dimaksud pada ayat (1) melakukan perbuatan tersebut dalam menjalankan profesinya dan pada waktu itu belum lewat 2 (dua) tahun sejak adanya putusan pemidanaan yang telah memperoleh kekuatan hukum tetap karena melakukan Tindak Pidana yang sama, dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.
 
 ## Pasal 229
 
@@ -936,7 +936,7 @@ Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan merintangi pimpinan at
 
 ## Pasal 234
 
-Setiap Orang yang merusak, merobek, menginjak-injak, membakar, atau melakukan perbuatan lain terhadap bendera negara dengan maksud menodai, menghina, atau merendahkan kehormatan bendera negara, dipidana dengan pidana penjara paling lama 3 (tiga) tahun ata.u pidana denda paling banyak kategori IV.
+Setiap Orang yang merusak, merobek, menginjak-injak, membakar, atau melakukan perbuatan lain terhadap bendera negara dengan maksud menodai, menghina, atau merendahkan kehormatan bendera negara, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.
 
 ## Pasal 235
 
@@ -960,7 +960,7 @@ Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang menoda
 
 ## Pasal 240
 
-(1) Setiap Orang yang Di Muka Umum dengan lisan atau tulisan menghina pemerintah atau lembaga negara, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori II. (2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) berakibat terjadinya kerusuhan dalam masyarakat, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV. (3) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut berdasarkan aduan pihak yang dihina. (4) Aduan sebagaimana dimaksud pada ayat (3) dilakukan secara tertulis oleh pimpinan pemerintah atau lembaga neSara.
+(1) Setiap Orang yang Di Muka Umum dengan lisan atau tulisan menghina pemerintah atau lembaga negara, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori II. (2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) berakibat terjadinya kerusuhan dalam masyarakat, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV. (3) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut berdasarkan aduan pihak yang dihina. (4) Aduan sebagaimana dimaksud pada ayat (3) dilakukan secara tertulis oleh pimpinan pemerintah atau lembaga negara.
 
 ## Pasal 241
 
@@ -1012,11 +1012,11 @@ Setiap Orang yang Di Muka Umum dengan lisan atau tulisan menawarkan untuk member
 
 ## Pasal 253
 
-Setiap Orang yang mengetahui adanya permufakatan jahat untuk melakukan salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 191 sampai dengan Pasal 194, Pasal 205, Pasal 2O8, Pasal 212, Pasal 308, atau Pasal 310, tidak memberitahukan kepada Pejabat yang berwenang atau kepada orang yang terancam padahal masih ada waktu untuk mencegah dilakukannya Tindak Pidana tersebut, jika Tindak Pidana tersebut benar-benar terjadi, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.
+Setiap Orang yang mengetahui adanya permufakatan jahat untuk melakukan salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 191 sampai dengan Pasal 194, Pasal 205, Pasal 208, Pasal 212, Pasal 308, atau Pasal 310, tidak memberitahukan kepada Pejabat yang berwenang atau kepada orang yang terancam padahal masih ada waktu untuk mencegah dilakukannya Tindak Pidana tersebut, jika Tindak Pidana tersebut benar-benar terjadi, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.
 
 ## Pasal 254
 
-(U Setiap Orang yang mengetahui adanya orang yang berniat untuk melakukan: a. salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 191 sampai dengan Pasal 198, Pasal 200, Pasal 202, Pasal 205, Pasal 206, Pasal 2O8, Pasal 211 sampai dengan Pasal 217; b. desersi pada Waktu Perang atau pengkhianatan tentara; atau c. Tindak Pidana pembunuhan berencana, penculikan, perkosaan, atau salah satu Tindak Pidana yang membahayakan keamanan umum, bagi orang, kesehatan, Barang, dan lingkungan hidup yang berakibat membahayakan nyawa orang, tidak memberitahukan kepada Pejabat yang berwenang atau kepada orang yang terancam padahal masih ada waktu untuk mencegah dilakukannya Tindak Pidana tersebut, jika Tindak Pidana tersebut terjadi, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II. (2) Ketentuan pidana sebagaimana dimaksud pada ayat (1) berlaku juga terhadap orang yang mengetahui salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) telah dilakukan dan telah membahayakan nyawa orang pada saat akibat masih dapat dicegah, tidak memberitahukan kepada Pejabat yang berwenang atau kepada orang yang terancam.
+(1)  Setiap Orang yang mengetahui adanya orang yang berniat untuk melakukan: a. salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 191 sampai dengan Pasal 198, Pasal 200, Pasal 202, Pasal 205, Pasal 206, Pasal 208, Pasal 211 sampai dengan Pasal 217; b. desersi pada Waktu Perang atau pengkhianatan tentara; atau c. Tindak Pidana pembunuhan berencana, penculikan, perkosaan, atau salah satu Tindak Pidana yang membahayakan keamanan umum, bagi orang, kesehatan, Barang, dan lingkungan hidup yang berakibat membahayakan nyawa orang, tidak memberitahukan kepada Pejabat yang berwenang atau kepada orang yang terancam padahal masih ada waktu untuk mencegah dilakukannya Tindak Pidana tersebut, jika Tindak Pidana tersebut terjadi, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II. (2) Ketentuan pidana sebagaimana dimaksud pada ayat (1) berlaku juga terhadap orang yang mengetahui salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) telah dilakukan dan telah membahayakan nyawa orang pada saat akibat masih dapat dicegah, tidak memberitahukan kepada Pejabat yang berwenang atau kepada orang yang terancam.
 
 ## Pasal 255
 
@@ -1032,7 +1032,7 @@ Setiap Orang yang tanpa pemberitahuan terlebih dahulu kepada yang berwenang meng
 
 ## Pasal 258
 
-(1) Setiap Orang yang secara melawan hukum mendengarkan, merekam, membelokkan, mengubah, menghambat, dan/atau mencatat transmisi Informasi Elektronik dan/atau Dokumen Elektronik yang tidak bersifat publik, baik menggunakan jaringan kabel komunikasi maupun jaringan nirkabel, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori M. (2) Setiap Orang yang menyiarkan atau menyebarluaskan hasil pembicaraan atau perekaman sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori M. (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi Setiap Orang yang melaksanakan ketentuan peraturan perundang-undangan atau melaksanakan perintah jabatan sebagaimana dimaksud dalam Pasal 31 dan Pasal 32.
+(1) Setiap Orang yang secara melawan hukum mendengarkan, merekam, membelokkan, mengubah, menghambat, dan/atau mencatat transmisi Informasi Elektronik dan/atau Dokumen Elektronik yang tidak bersifat publik, baik menggunakan jaringan kabel komunikasi maupun jaringan nirkabel, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI. (2) Setiap Orang yang menyiarkan atau menyebarluaskan hasil pembicaraan atau perekaman sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI. (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi Setiap Orang yang melaksanakan ketentuan peraturan perundang-undangan atau melaksanakan perintah jabatan sebagaimana dimaksud dalam Pasal 31 dan Pasal 32.
 
 ## Pasal 259
 
@@ -1092,7 +1092,7 @@ Setiap Orang yang secara melawan hukum menggali atau membongkar makam, mengambil
 
 ## Pasal 273
 
-Setiap Orang yang tanpa izin uang atau Barang dalam bentuk gadai, jual beli dengan boleh dibeli kembali, atau perjanjian komisi sebagai mata pencaharian, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.
+Setiap Orang yang tanpa izin meminjamkan uang atau Barang dalam bentuk gadai, jual beli dengan boleh dibeli kembali, atau perjanjian komisi sebagai mata pencaharian, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.
 
 ## Pasal 274
 
@@ -1208,19 +1208,19 @@ Setiap Orang Di Muka Umum yang: a. melakukan perbuatan yang bersifat permusuhan;
 
 ## Pasal 302
 
-(1) Setiap Orang yang Di Muka Umum menghasut dengan maksud agar seseorang menjadi tidak beragama atau berkepercayaan yang dianut di Indonesia, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III. (2) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seseorang menjadi tidak beragama atau berkepercayaan atau berpindah agama atau kepercayaan yang dianut di Indonesia, dipidana dengan pidana penjara palinglama 4 (empat) tahun atau pidana denda paling banyak kategori IV.
+(1) Setiap Orang yang Di Muka Umum menghasut dengan maksud agar seseorang menjadi tidak beragama atau berkepercayaan yang dianut di Indonesia, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III. (2) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seseorang menjadi tidak beragama atau berkepercayaan atau berpindah agama atau kepercayaan yang dianut di Indonesia, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.
 
 ## Pasal 303
 
-(1) Setiap Orang yang membuat gaduh di dekat tempat untuk menjalankan ibadah pada waktu ibadah sedang berlangsung, dipidana dengan pidana denda paling banyak kategori I. (2) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan mengganggu, merintangi, atau membubarkan pertemuan keagamaan atau kepercayaaa, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III. (3) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan mengganggu, merintangi, atau membubarkan orzrng yang sedang melaksanakan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori IV.
+(1) Setiap Orang yang membuat gaduh di dekat tempat untuk menjalankan ibadah pada waktu ibadah sedang berlangsung, dipidana dengan pidana denda paling banyak kategori I. (2) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan mengganggu, merintangi, atau membubarkan pertemuan keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III. (3) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan mengganggu, merintangi, atau membubarkan orang yang sedang melaksanakan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori IV.
 
 ## Pasal 304
 
-Setiap Orang yang Di Muka Umum melakukan penghinaan terhadap orang yang sedang menjalankan atau memimpin penyelenggaraan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana dcnda paling banyak kategori III.
+Setiap Orang yang Di Muka Umum melakukan penghinaan terhadap orang yang sedang menjalankan atau memimpin penyelenggaraan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.
 
 ## Pasal 305
 
-( 1) Setiap Orang yang menodai bangunan tempat beribadah atau upacara keagamaan atau kepercayaan atau benda yang dipakai untuk beribadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II. (2) Setiap Orang yang secara melawan hukum merusak atau membakar bangunan tempat beribadah atau upacara keagamaan atau kepercayaan atau benda yang dipakai untuk beribadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.
+(1) Setiap Orang yang menodai bangunan tempat beribadah atau upacara keagamaan atau kepercayaan atau benda yang dipakai untuk beribadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II. (2) Setiap Orang yang secara melawan hukum merusak atau membakar bangunan tempat beribadah atau upacara keagamaan atau kepercayaan atau benda yang dipakai untuk beribadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.
 
 ## Pasal 306
 
@@ -1304,7 +1304,7 @@ Setiap Orang yang secara melawan hukum mengambil, memindahkan, merusak, atau men
 
 ## Pasal 326
 
-Setiap Orang yang karena kealpaannya mengakibatkan rambu yang dipasang untuk keselamatan pelayaran menjadi terambil, berpindah, rusak, hancur, atau terhambatnya kerja rambu tersebut, atau terpasangnya rambu yang keliru, dipidana dengan: a. pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III, jika perbuatan tersebut mengakibatkan bahaya lagi pelayaran; b. pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, jika perbuatan tersebut mengakibatkan Kapal tenggelam atau terdampar; c. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan Luka Berat bagi orang; atau d. pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI, jika perbuatan tersebut mengakibatkan matinya orang.
+Setiap Orang yang karena kealpaannya mengakibatkan rambu yang dipasang untuk keselamatan pelayaran menjadi terambil, berpindah, rusak, hancur, atau terhambatnya kerja rambu tersebut, atau terpasangnya rambu yang keliru, dipidana dengan: a. pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III, jika perbuatan tersebut mengakibatkan bahaya bagi pelayaran; b. pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, jika perbuatan tersebut mengakibatkan Kapal tenggelam atau terdampar; c. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan Luka Berat bagi orang; atau d. pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI, jika perbuatan tersebut mengakibatkan matinya orang.
 
 ## Pasal 327
 
@@ -1336,7 +1336,7 @@ Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda pal
 
 ## Pasal 334
 
-Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori M, Setiap Orang yang: a. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik dengan maksud memperoleh keuntungan atau memperoleh informasi keuangan dari bank sentral, lembaga perbankan atau lembaga keuangan, penerbit kartu kredit, atau kartu pembayaran atau yang mengandung data laporan nasabahnya; b. tanpa hak menggunakan data atau mengakses dengan cara apa pun kartu kredit atau kartu pembayaran milik orang lain dalam transaksi elektronik untuk memperoleh keuntungan; c. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan yang dilindungi, dengan maksud menyalahgunakan, atau untuk mendapatkan keuntungan daripadanya; atau d. menyebarkan, memperdagangkan, atau memanfaatkan Kode Akses atau informasi yang serupa dengan hal tersebut yang dapat digunakan menerobos Komputer atau sistem elektronik dengan maksud menyalahgunakan yang akibatnya dapat memengaruhi sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan, serta perniagaan di dalam dan luar negeri.
+Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang: a. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik dengan maksud memperoleh keuntungan atau memperoleh informasi keuangan dari bank sentral, lembaga perbankan atau lembaga keuangan, penerbit kartu kredit, atau kartu pembayaran atau yang mengandung data laporan nasabahnya; b. tanpa hak menggunakan data atau mengakses dengan cara apa pun kartu kredit atau kartu pembayaran milik orang lain dalam transaksi elektronik untuk memperoleh keuntungan; c. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan yang dilindungi, dengan maksud menyalahgunakan, atau untuk mendapatkan keuntungan daripadanya; atau d. menyebarkan, memperdagangkan, atau memanfaatkan Kode Akses atau informasi yang serupa dengan hal tersebut yang dapat digunakan menerobos Komputer atau sistem elektronik dengan maksud menyalahgunakan yang akibatnya dapat memengaruhi sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan, serta perniagaan di dalam dan luar negeri.
 
 ## Pasal 335
 
@@ -1368,7 +1368,7 @@ Setiap Orang yang diwajibkan menjaga anak, membiarkan tanpa pengawasan, atau men
 
 ## Pasal 342
 
-(1) Setiap Orang yang menjual, menawarkan, atau mendistribusikan suatu bahan yang membahayakan nyawa atau kesehatan, padahal diketahui bahwa bahan tersebut dan sifat bahaya bahan tersebut tidak diberitahukan kepada pembeli atau yang memperolehnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun. (3) Bahan berbahaya sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat dirampas untuk negara.
+(1) Setiap Orang yang menjual, menyerahkan, menawarkan, atau mendistribusikan suatu bahan yang membahayakan nyawa atau kesehatan, padahal diketahui bahwa bahan tersebut dan sifat bahaya bahan tersebut tidak diberitahukan kepada pembeli atau yang memperolehnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun. (3) Bahan berbahaya sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat dirampas untuk negara.
 
 ## Pasal 343
 
@@ -1380,7 +1380,7 @@ Setiap Orang yang menjual, menawarkan, menyerahkan, mendistribusikan, atau mempu
 
 ## Pasal 345
 
-Setiap Orang yang dengan alasan apa pun memperjualbelikan: a. organ atau jaringan tubuh manusia, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori M; atau b. darah manusia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.
+Setiap Orang yang dengan alasan apa pun memperjualbelikan: a. organ atau jaringan tubuh manusia, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI; atau b. darah manusia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.
 
 ## Pasal 346
 
@@ -1476,7 +1476,7 @@ Setiap Orang yang dalam masa damai, dengan salah satu cara sebagaimana dimaksud 
 
 ## Pasal 369
 
-Setiap Orang yang dalam masa damai, dengan salah satu cara sebagaimana dimaksud dalam Pasal 20 huruf b menganjurkan supaya terjadi huru-hara atau pemberontakan di kalangan Tentara Nasional Indonesia, atau dengan salah satu cara sebagaimana dimaksud dalam Pasal 2l ayat (1) memudahkan huru-hara atau pemberontakan, dipidana dengan pidana penjara paling lama 6 (enam) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori V.
+Setiap Orang yang dalam masa damai, dengan salah satu cara sebagaimana dimaksud dalam Pasal 20 huruf b menganjurkan supaya terjadi huru-hara atau pemberontakan di kalangan Tentara Nasional Indonesia, atau dengan salah satu cara sebagaimana dimaksud dalam Pasal 21 ayat (1) memudahkan huru-hara atau pemberontakan, dipidana dengan pidana penjara paling lama 6 (enam) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori V.
 
 ## Pasal 370
 
@@ -1508,7 +1508,7 @@ Setiap Orang yang mengurangi nilai mata uang dengan maksud untuk mengedarkan ata
 
 ## Pasal 377
 
-Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori M, Setiap Orang yang: a. mengedarkan mata uang yang nilainya dikurangi atau mengedarkan mata uang yang pada waktu diterimanya diketahui bahwa mata uang tersebut .rr""L s6bagai mata uang yang tidak rusak; atau b. menyimpan, memasukkan ke wilayah Negara Kesatuan Republik Indonesia mata uang sebagaimana dimaksud dalam huruf a, dengan maksud mengedarkan atau meminta mengedarkan sebagai mata uang yang tidak rusak.
+Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang: a. mengedarkan mata uang yang nilainya dikurangi atau mengedarkan mata uang yang pada waktu diterimanya diketahui bahwa mata uang tersebut sebagai mata uang yang tidak rusak; atau b. menyimpan, memasukkan ke wilayah Negara Kesatuan Republik Indonesia mata uang sebagaimana dimaksud dalam huruf a, dengan maksud mengedarkan atau meminta mengedarkan sebagai mata uang yang tidak rusak.
 
 ## Pasal 378
 
@@ -1520,7 +1520,7 @@ Setiap Orang yang menjual, membeli, mendistribusikan, membuat, atau mempunyai pe
 
 ## Pasal 380
 
-(1) Setiap Orang yang tanpa izin Pejabat yang berwenang menyimpan atau memasukkan ke wilayah Negara Kesatuan Republik Indonesia keping atau lembaran perak, baik yang ada cap maupun tidak, atau yang setelah dikerja}an sedikit dapat dianggap sebagai mata uang, padahal tidak digunakan sebagai perhiasan atau tanda peringatan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III (2) Setiap Orang yang membuat, mengedarkan, atau menyediakan untuk dijual atau diedarkan, atau membawa Masuk ke wilayah Negara Kesatuan Republik Indonesia Barang cetakan, potongan logam atau benda lain yang menyerupai uang kertas atau mata uang, atau yang menyerupai emas atau perak yang memakai cap negara, menyerupai meterai, atau pos segel, dipidana dengan pidana denda paling banyak kategori II.
+(1) Setiap Orang yang tanpa izin Pejabat yang berwenang menyimpan atau memasukkan ke wilayah Negara Kesatuan Republik Indonesia keping atau lembaran perak, baik yang ada cap maupun tidak, atau yang setelah dikerjakan sedikit dapat dianggap sebagai mata uang, padahal tidak digunakan sebagai perhiasan atau tanda peringatan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III (2) Setiap Orang yang membuat, mengedarkan, atau menyediakan untuk dijual atau diedarkan, atau membawa Masuk ke wilayah Negara Kesatuan Republik Indonesia Barang cetakan, potongan logam atau benda lain yang menyerupai uang kertas atau mata uang, atau yang menyerupai emas atau perak yang memakai cap negara, menyerupai meterai, atau pos segel, dipidana dengan pidana denda paling banyak kategori II.
 
 ## Pasal 381
 
@@ -1564,7 +1564,7 @@ Dipidana dengan pidana sebagaimana dimaksud dalam Pasal 382, Pasal 384, Pasal 38
 
 ## Pasal 391
 
-(1) Setiap Orang yang membuat secara tidak benar atau memalsu Surat yang dapat menimbulkan suatu hak, perikatan atau pembebasan utang, atau yang diperuntukkan sebagai bukti dari suatu hal, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah isinya benar dan tidak palsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana karena pemalsuan Surat, dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori M. (2) Setiap Orang yang menggunakan Surat yang isinya tidak benar atau yang dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian dipidana dengan pidana yang sama dengan ayat (1).
+(1) Setiap Orang yang membuat secara tidak benar atau memalsu Surat yang dapat menimbulkan suatu hak, perikatan atau pembebasan utang, atau yang diperuntukkan sebagai bukti dari suatu hal, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah isinya benar dan tidak palsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana karena pemalsuan Surat, dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori VI. (2) Setiap Orang yang menggunakan Surat yang isinya tidak benar atau yang dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian dipidana dengan pidana yang sama dengan ayat (1).
 
 ## Pasal 392
 
@@ -1580,7 +1580,7 @@ Setiap Orang yang meminta untuk dimasukkan keterangan palsu ke dalam suatu akta 
 
 ## Pasal 395
 
-(1) Dokter yang memberi Surat keterangan tentang keadaan kesehatan atau kematian seseorang yang tidak sesuai dengan keadaan sebenarnya, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV. (2) Jika keterangan sebagaimana dimaksud pada ayat (1) diberikan dengan maksud untuk memasukkan atau menahan seseorang ke dalam rumah sakit jiwa, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori M. (3) Pidana sebagaimana dimaksud pada ayat (1) dan ayat (2) berlaku juga bagi Setiap Orang yang menggunakan Surat keterangan palsu tersebut seolah-olah isinya sesuai dengan yang sebenarnya.
+(1) Dokter yang memberi Surat keterangan tentang keadaan kesehatan atau kematian seseorang yang tidak sesuai dengan keadaan sebenarnya, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV. (2) Jika keterangan sebagaimana dimaksud pada ayat (1) diberikan dengan maksud untuk memasukkan atau menahan seseorang ke dalam rumah sakit jiwa, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori VI. (3) Pidana sebagaimana dimaksud pada ayat (1) dan ayat (2) berlaku juga bagi Setiap Orang yang menggunakan Surat keterangan palsu tersebut seolah-olah isinya sesuai dengan yang sebenarnya.
 
 ## Pasal 396
 
@@ -1664,7 +1664,7 @@ Dipidana dengan pidana penjara paling lama 9 (sembilan) tahun, Setiap Orang yang
 
 ## Pasal 416
 
-(1) Jika salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 414 dan Pasal 415 mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun. 121 Jika salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 414 dan Pasal 415 mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.
+(1) Jika salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 414 dan Pasal 415 mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun. (2) Jika salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 414 dan Pasal 415 mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.
 
 ## Pasal 417
 
@@ -1740,7 +1740,7 @@ Setiap Orang yang ketika menyaksikan ada orang yang sedang menghadapi bahaya mau
 
 ## Pasal 435
 
-(1) Jika putusan pengadilan yang telah memperoleh kekuatan hukum tetap menyatakan orang yang dihina bersalah atas hal yang dituduhkan sebagaimana dimaksud dalam Pasal 434, tidak dapat dipidana karena fitnah. (2) Jika dengan putusan pengadilan yang telah memperoleh kekuatan hukum tetap orang yang dihina dibebaskan dari hal yang dituduhkan, putusan tersebut dianggap sebagai bukti sempurna bahwa hal yang dituduhkan tersebut tidak benar. (3) Jika penuntutan pidana terhadap yang dihina telah dimulai karena hal yang dituduhkan padanya, penuntutan karena frtnah ditangguhkan sampai ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap mengenai hal yang dituduhkan.
+(1) Jika putusan pengadilan yang telah memperoleh kekuatan hukum tetap menyatakan orang yang dihina bersalah atas hal yang dituduhkan sebagaimana dimaksud dalam Pasal 434, tidak dapat dipidana karena fitnah. (2) Jika dengan putusan pengadilan yang telah memperoleh kekuatan hukum tetap orang yang dihina dibebaskan dari hal yang dituduhkan, putusan tersebut dianggap sebagai bukti sempurna bahwa hal yang dituduhkan tersebut tidak benar. (3) Jika penuntutan pidana terhadap yang dihina telah dimulai karena hal yang dituduhkan padanya, penuntutan karena fitnah ditangguhkan sampai ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap mengenai hal yang dituduhkan.
 
 ## Pasal 436
 
@@ -1760,7 +1760,7 @@ Setiap Orang yang dengan suatu perbuatan menimbulkan persangkaan palsu terhadap 
 
 ## Pasal 440
 
-Tindak Pidana sebagairnana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana.
+Tindak Pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana.
 
 ## Pasal 441
 
@@ -1816,7 +1816,7 @@ Setiap Orang yang menahan orang dengan Kekerasan atau Ancaman Kekerasan dengan m
 
 ## Pasal 454
 
-(1) Setiap Orang yang membawa pergi Anak di luar kemauan Orang T\.ra atau walinya, tetapi dengan persetujuan Anak itu sendiri, dengan maksud untuk memastikan penguasaan terhadap Anak tersebut, baik di dalam maupun di luar perkawinan, dipidana karena melarikan Anak, dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Setiap Orang yang membawa pergi perempuan dengan tipu muslihat, Kekerasan atau Ancaman Kekerasan, dengan maksud untuk memastikan penguasaan terhadap perempuan tersebut, baik di dalam maupun di luar perkawinan, dipidana karena melarikan perempuan dengan pidana penjara paling lama 9 (sembilan) tahun. (3) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut atas pengaduan Anak, Orang Tua, atau walinya. (4) Tindak Pidana sebagaimana dimaksud pada ayat (2) hanya dapat dituntut atas pengaduan perempuan atau suaminya. (5) Jika yang membawa lari mengawini perempuan yang dibawa pergi dan perkawinan tersebut dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan mengenai perkawinan, tidak dapat dijatuhi pidana sebelum perkawinan tersebut dinyatakan batal.
+(1) Setiap Orang yang membawa pergi Anak di luar kemauan Orang Tua atau walinya, tetapi dengan persetujuan Anak itu sendiri, dengan maksud untuk memastikan penguasaan terhadap Anak tersebut, baik di dalam maupun di luar perkawinan, dipidana karena melarikan Anak, dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Setiap Orang yang membawa pergi perempuan dengan tipu muslihat, Kekerasan atau Ancaman Kekerasan, dengan maksud untuk memastikan penguasaan terhadap perempuan tersebut, baik di dalam maupun di luar perkawinan, dipidana karena melarikan perempuan dengan pidana penjara paling lama 9 (sembilan) tahun. (3) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut atas pengaduan Anak, Orang Tua, atau walinya. (4) Tindak Pidana sebagaimana dimaksud pada ayat (2) hanya dapat dituntut atas pengaduan perempuan atau suaminya. (5) Jika yang membawa lari mengawini perempuan yang dibawa pergi dan perkawinan tersebut dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan mengenai perkawinan, tidak dapat dijatuhi pidana sebelum perkawinan tersebut dinyatakan batal.
 
 ## Pasal 455
 
@@ -1860,7 +1860,7 @@ Setiap Orang yang mendorong, membantu, atau memberi sarana kepada orang lain unt
 
 ## Pasal 465
 
-(1) Dokter, bidan, paramedis, atau apoteker yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 464, pidananya dapat ditambah 1/3 (satu per tiga). (2) Dokter, bidan, paramedis, atau apoteker yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a dan huruf f. (3) Dokter, bidan, paramedis, atau apoteker yang melakukan aborsi karena indikasi kedaruratan medis atau terhadap Korban Tindak Pidana perkosaan atau Tindak Pidana kekerasan seksual lain yang menyebabkan kehamilan sebagaimana dimaksud dalam Pasal 463 ayat(2), tidakdipidana.
+(1) Dokter, bidan, paramedis, atau apoteker yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 464, pidananya dapat ditambah 1/3 (satu per tiga). (2) Dokter, bidan, paramedis, atau apoteker yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a dan huruf f. (3) Dokter, bidan, paramedis, atau apoteker yang melakukan aborsi karena indikasi kedaruratan medis atau terhadap Korban Tindak Pidana perkosaan atau Tindak Pidana kekerasan seksual lain yang menyebabkan kehamilan sebagaimana dimaksud dalam Pasal 463 ayat (2), tidak dipidana.
 
 ## Pasal 466
 
@@ -1940,7 +1940,7 @@ Ketentuan sebagaimana dimaksud dalam Pasal 481 berlaku juga bagi Tindak Pidana s
 
 ## Pasal 485
 
-Setiap Orang sebagaimana dimaksud dalam Pasal 482 dar. Pasal 483 dapat dijatuhi pidana tambahan sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d.
+Setiap Orang sebagaimana dimaksud dalam Pasal 482 dan Pasal 483 dapat dijatuhi pidana tambahan sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d.
 
 ## Pasal 486
 
@@ -1956,7 +1956,7 @@ Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 486 dilakukan oleh orang ya
 
 ## Pasal 489
 
-Da1am hal perbuatan sebagaimana dimaksud dalam Pasa1 486 dilakukan oleh orang yang menerima Barang dari orang lain yang karena terpaksa menyerahkan Barang padanya untuk disimpan atau oleh wali, pengampu, pengurus atau pelaksana Surat wasiat, pengurus lembaga sosial atau yayasan terhadap Barang yang dikuasainya, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.
+Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 486 dilakukan oleh orang yang menerima Barang dari orang lain yang karena terpaksa menyerahkan Barang padanya untuk disimpan atau oleh wali, pengampu, pengurus atau pelaksana Surat wasiat, pengurus lembaga sosial atau yayasan terhadap Barang yang dikuasainya, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.
 
 ## Pasal 490
 
@@ -2092,7 +2092,7 @@ Setiap Orang yang secara melawan hukum merusak bangunan gedung untuk sarana, pra
 
 ## Pasal 523
 
-Setiap Orang yang secara melawan hukum atau membuat tidak dapat dipakai bangunan gedung untuk sarana, prasarana, dan/atau fasilitas pelayanan publik, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.
+Setiap Orang yang secara melawan hukum menghancurkan, atau membuat tidak dapat dipakai bangunan gedung untuk sarana, prasarana, dan/atau fasilitas pelayanan publik, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.
 
 ## Pasal 524
 
@@ -2140,7 +2140,7 @@ Kepala Lembaga Pemasyarakatan, Kepala Rumah Tahanan Negara, Kepala Lembaga Pembi
 
 ## Pasal 535
 
-Dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan, Pejabat yang: a. melampaui kewenangannya atau tanpa memperhatikan tata cara sesuai dengan ketentuan peraturan perundang-undangan, memaksa Masuk ke dalam rumah atau ruangan atau pekarangan yang tertutup yang dipakai oleh orang lain, atau secara melawan hukum berada di tempat tersebut, tidak segera pergi setelah ditegur oleh atau atas nama orang yang berhak; atau b. pada waktu menggeledah rumah melampaui kewenangannya atari tanpa memperhatikan tata cara sesuai dengan ketentuan peraturan perundang-undangan, memeriksa, menyita Surat, buku, atau Barang bukti lainnya.
+Dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan, Pejabat yang: a. melampaui kewenangannya atau tanpa memperhatikan tata cara sesuai dengan ketentuan peraturan perundang-undangan, memaksa Masuk ke dalam rumah atau ruangan atau pekarangan yang tertutup yang dipakai oleh orang lain, atau secara melawan hukum berada di tempat tersebut, tidak segera pergi setelah ditegur oleh atau atas nama orang yang berhak; atau b. pada waktu menggeledah rumah melampaui kewenangannya atau tanpa memperhatikan tata cara sesuai dengan ketentuan peraturan perundang-undangan, memeriksa, menyita Surat, buku, atau Barang bukti lainnya.
 
 ## Pasal 536
 
@@ -2224,7 +2224,7 @@ Setiap Orang yang di atas Kapal Indonesia menghasut orang lain supaya melakukan 
 
 ## Pasal 556
 
-(1) Dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, setiap Penumpang Kapal Indonesia yang: a. tidak menurut perintah Nakhoda yang diberikan untuk kepentingan keamanan atau untuk menegakkan ketertiban dan disiplin di atas Kapal; b. tidak memberi pertolongan menurut kemampuannya kepada Nakhoda ketika mengetahui bahwa kemerdekaan Nakhoda untuk bergerak dirampas; atau c. tidak memberitahukan kepada Nakhoda pada saat yang tepat ketika mengetahui ada niat dari orang lain yang berada di atas Kapal untuk melakukan penyerangan di Kapal. (2) Ketentuan sebagaimana dimaksud pada ayat (1) huruf c tidak berlaku jika penyerangan di Kapal tidak tedadi.
+(1) Dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, setiap Penumpang Kapal Indonesia yang: a. tidak menurut perintah Nakhoda yang diberikan untuk kepentingan keamanan atau untuk menegakkan ketertiban dan disiplin di atas Kapal; b. tidak memberi pertolongan menurut kemampuannya kepada Nakhoda ketika mengetahui bahwa kemerdekaan Nakhoda untuk bergerak dirampas; atau c. tidak memberitahukan kepada Nakhoda pada saat yang tepat ketika mengetahui ada niat dari orang lain yang berada di atas Kapal untuk melakukan penyerangan di Kapal. (2) Ketentuan sebagaimana dimaksud pada ayat (1) huruf c tidak berlaku jika penyerangan di Kapal tidak terjadi.
 
 ## Pasal 557
 
@@ -2256,7 +2256,7 @@ Nakhoda Kapal Indonesia yang tidak dalam keadaan terpaksa tidak memberi sesuatu 
 
 ## Pasal 564
 
-Nakhoda Kapal Indonesia yang tidak dalam keadaan terpalsa atau bertentangan dengan hukum yang berlaku baginya membuang Barang muatan Kapalnya, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.
+Nakhoda Kapal Indonesia yang tidak dalam keadaan terpaksa atau bertentangan dengan hukum yang berlaku baginya membuang Barang muatan Kapalnya, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.
 
 ## Pasal 565
 
@@ -2296,7 +2296,7 @@ Dipidana dengan pidana denda paling banyak kategori IV, Setiap Orang yang: a. me
 
 ## Pasal 574
 
-(1) Dipidana dengan pidana denda paling banyak kategori IV, Setiap Orang yang: a. menandatangani tiket perjalanan Penumpang Kapal yang dikeluarkan dengan melanggar ketentuan peraturan perundang-undangan; atau b. berdasarkan kewenangannya menandatangani tiket perjalanan Penumpang Kapal sebagaimana dimaksud dalam huruf a, jika tiket tersebut kemudian dikeluarkan. (2) Tindak Pidana sebagaimana dimaksud pada ayat (1) berlaku juga terhadap Setiap Orang yang memberikan tiket perjalanan Penumpang Kapal yang tidak sesuai dengan ketentuan peraturan penrndang-undangan.
+(1) Dipidana dengan pidana denda paling banyak kategori IV, Setiap Orang yang: a. menandatangani tiket perjalanan Penumpang Kapal yang dikeluarkan dengan melanggar ketentuan peraturan perundang-undangan; atau b. berdasarkan kewenangannya menandatangani tiket perjalanan Penumpang Kapal sebagaimana dimaksud dalam huruf a, jika tiket tersebut kemudian dikeluarkan. (2) Tindak Pidana sebagaimana dimaksud pada ayat (1) berlaku juga terhadap Setiap Orang yang memberikan tiket perjalanan Penumpang Kapal yang tidak sesuai dengan ketentuan peraturan perundang-undangan.
 
 ## Pasal 575
 
@@ -2316,7 +2316,7 @@ Dipidana dengan pidana denda paling banyak kategori IV, Setiap Orang yang: a. me
 
 ## Pasal 579
 
-(1) Dipidana karena melakukan pembajakan di udara dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang: a. merampas atau mempertahankan perampasan; atau b. secara melawan hukum menguasai atau Pesawat Udara Dalam Penerbangan. (2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) dengan Kekerasan, Ancaman Kekerasan, atau ancaman dalam bentuk lainnya, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.
+(1) Dipidana karena melakukan pembajakan di udara dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang: a. merampas atau mempertahankan perampasan; atau b. secara melawan hukum menguasai atau mengendalikan Pesawat Udara Dalam Penerbangan. (2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) dengan Kekerasan, Ancaman Kekerasan, atau ancaman dalam bentuk lainnya, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.
 
 ## Pasal 580
 
@@ -2340,7 +2340,7 @@ Setiap Orang yang mencelakakan, merusak, menghancurkan, atau membuat tidak dapat
 
 ## Pasal 585
 
-Setiap Orang yang di dalam Pesawat Udara nielakukan perbuatan yang membahayakan keselamatan Pesawat Udara Dalam Penerbangan, dipidana dengan pidana penjara paling lama 5 (lima) tahun.
+Setiap Orang yang di dalam Pesawat Udara melakukan perbuatan yang membahayakan keselamatan Pesawat Udara Dalam Penerbangan, dipidana dengan pidana penjara paling lama 5 (lima) tahun.
 
 ## Pasal 586
 
@@ -2376,7 +2376,7 @@ Jika Tindak Pidana sebagaimana dimaksud dalam Pasal 591 yang nilai Barangnya tid
 
 ## Pasal 594
 
-Setiap Orang yang menerbitkan tulisan atau gambar yang menurut sifatnya dapat dipidana, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, jika: orang yEmg meminta menerbitkan tulisan atau gambar tidak diketahui atau pada teguran pertama setelah dimulai penuntutan tidak diberitahukan; atau penerbit mengetahui atau patut menduga bahwa orang yang meminta menerbitkan pada saat penerbitan, tidak dapat dituntut atau menetap di luar negeri.
+Setiap Orang yang menerbitkan tulisan atau gambar yang menurut sifatnya dapat dipidana, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, jika: orang yang meminta menerbitkan tulisan atau gambar tidak diketahui atau pada teguran pertama setelah dimulai penuntutan tidak diberitahukan; atau penerbit mengetahui atau patut menduga bahwa orang yang meminta menerbitkan pada saat penerbitan, tidak dapat dituntut atau menetap di luar negeri.
 
 ## Pasal 595
 
@@ -2440,7 +2440,7 @@ Ketentuan sebagaimana dimaksud dalam Pasal 6O7 ayat (1) huruf c tidak berlaku ba
 
 ## Pasal 610
 
-(1) Setiap Orang yang tanpa hak memproduksi, mengimpor, mengekspor, atau menyalurkan: a. Narkotika Golongan I dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V; b. Narkotika Golongan II dipidana dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V; dan c. Narkotika Golongan III dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V. (2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan terhadap: a. Narkotika Golongan I dalam bentuk tanaman yang beratnya melebihi 1 (satu) kilogram atau melebihi 5 (lima) batang pohon, atau Narkotika Golongan I bukan tanaman yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori M; b. Narkotika Golongan II yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan c. Narkotika Golongan III yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI.
+(1) Setiap Orang yang tanpa hak memproduksi, mengimpor, mengekspor, atau menyalurkan: a. Narkotika Golongan I dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V; b. Narkotika Golongan II dipidana dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V; dan c. Narkotika Golongan III dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V. (2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan terhadap: a. Narkotika Golongan I dalam bentuk tanaman yang beratnya melebihi 1 (satu) kilogram atau melebihi 5 (lima) batang pohon, atau Narkotika Golongan I bukan tanaman yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; b. Narkotika Golongan II yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan c. Narkotika Golongan III yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI.
 
 ## Pasal 611
 

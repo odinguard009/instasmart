@@ -13,43 +13,43 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## kuhp-2
 
-- [ ] kuhp-2-1: Bab I (Pasal 188-216)
-- [ ] kuhp-2-2: Bab II (Pasal 217-220)
-- [ ] kuhp-2-3: Bab III (Pasal 221-231)
-- [ ] kuhp-2-4: Bab IV (Pasal 232-233)
-- [ ] kuhp-2-5: Bab V (Pasal 234-277)
-- [ ] kuhp-2-6: Bab VI (Pasal 278-299)
-- [ ] kuhp-2-7: Bab VII (Pasal 300-305)
-- [ ] kuhp-2-8: Bab VIII (Pasal 306-346)
-- [ ] kuhp-2-9: Bab IX (Pasal 347-372)
-- [ ] kuhp-2-10: Bab X (Pasal 373-373)
-- [ ] kuhp-2-11: Bab XI (Pasal 374-381)
-- [ ] kuhp-2-12: Bab XII (Pasal 382-390)
-- [ ] kuhp-2-13: Bab XIII (Pasal 391-400)
-- [ ] kuhp-2-14: Bab XIV (Pasal 401-405)
-- [ ] kuhp-2-15: Bab XV (Pasal 406-427)
-- [ ] kuhp-2-16: Bab XVI (Pasal 428-432)
-- [ ] kuhp-2-17: Bab XVII (Pasal 433-442)
-- [ ] kuhp-2-18: Bab XVIII (Pasal 443-445)
-- [ ] kuhp-2-19: Bab XIX (Pasal 446-456)
-- [ ] kuhp-2-20: Bab XX (Pasal 457-457)
-- [x] kuhp-2-21: Bab XXI (Pasal 458-465) — Tindak pidana terhadap nyawa dan janin, 10 pokok, 7 soal
+- [x] kuhp-2-1: Bab I (Pasal 188-216) — Tindak pidana terhadap keamanan negara, 8 pokok, 3 soal
+- [x] kuhp-2-2: Bab II (Pasal 217-220) — Tindak pidana terhadap martabat Presiden dan Wakil Presiden, 5 pokok, 3 soal
+- [x] kuhp-2-3: Bab III (Pasal 221-231) — Tindak pidana terhadap negara sahabat, 5 pokok, 3 soal
+- [x] kuhp-2-4: Bab IV (Pasal 232-233) — Gangguan terhadap penyelenggaraan rapat lembaga negara, 2 pokok, 1 soal
+- [x] kuhp-2-5: Bab V (Pasal 234-277) — Tindak pidana terhadap ketertiban umum, 22 pokok, 6 soal
+- [x] kuhp-2-6: Bab VI (Pasal 278-299) — Tindak pidana terhadap proses peradilan, 9 pokok, 3 soal
+- [x] kuhp-2-7: Bab VII (Pasal 300-305) — Tindak pidana terhadap agama dan kehidupan beragama, 2 pokok, 1 soal
+- [x] kuhp-2-8: Bab VIII (Pasal 306-346) — Tindak pidana yang membahayakan keamanan umum, 15 pokok, 5 soal
+- [x] kuhp-2-9: Bab IX (Pasal 347-372) — Tindak pidana terhadap kekuasaan umum dan lembaga negara, 11 pokok, 3 soal
+- [x] kuhp-2-10: Bab X (Pasal 373-373) — Sumpah palsu dan keterangan palsu, 1 pokok, 1 soal
+- [x] kuhp-2-11: Bab XI (Pasal 374-381) — Pemalsuan mata uang, 3 pokok, 2 soal
+- [x] kuhp-2-12: Bab XII (Pasal 382-390) — Pemalsuan meterai, cap negara, dan tera negara, 3 pokok, 1 soal
+- [x] kuhp-2-13: Bab XIII (Pasal 391-400) — Pemalsuan surat, 4 pokok, 3 soal
+- [x] kuhp-2-14: Bab XIV (Pasal 401-405) — Tindak pidana terhadap asal usul dan perkawinan, 2 pokok, 1 soal
+- [x] kuhp-2-15: Bab XV (Pasal 406-427) — Tindak pidana kesusilaan, 14 pokok, 5 soal
+- [x] kuhp-2-16: Bab XVI (Pasal 428-432) — Penelantaran orang, 1 pokok, 1 soal
+- [x] kuhp-2-17: Bab XVII (Pasal 433-442) — Tindak pidana penghinaan, 8 pokok, 9 soal
+- [x] kuhp-2-18: Bab XVIII (Pasal 443-445) — Pembukaan rahasia, 1 pokok, 1 soal
+- [x] kuhp-2-19: Bab XIX (Pasal 446-456) — Tindak pidana terhadap kemerdekaan orang, 8 pokok, 3 soal
+- [x] kuhp-2-20: Bab XX (Pasal 457-457) — Penyelundupan manusia, 1 pokok, 1 soal
+- [x] kuhp-2-21: Bab XXI (Pasal 458-465) — Tindak pidana terhadap nyawa dan janin, 10 pokok, 9 soal
 - [x] kuhp-2-22: Bab XXII (Pasal 466-473) — Tindak pidana terhadap tubuh, 9 pokok, 6 soal
 - [x] kuhp-2-23: Bab XXIII (Pasal 474-475) — Kealpaan yang mengakibatkan mati atau luka, 3 pokok, 2 soal
 - [x] kuhp-2-24: Bab XXIV (Pasal 476-481) — Pencurian, 8 pokok, 8 soal
-- [x] kuhp-2-25: Bab XXV (Pasal 482-485) — Pemerasan dan pengancaman, 3 pokok, 4 soal
-- [x] kuhp-2-26: Bab XXVI (Pasal 486-491) — Penggelapan, 4 pokok, 4 soal
-- [x] kuhp-2-27: Bab XXVII (Pasal 492-510) — Perbuatan curang (penipuan), 3 pokok, 3 soal
+- [x] kuhp-2-25: Bab XXV (Pasal 482-485) — Pemerasan dan pengancaman, 3 pokok, 5 soal
+- [x] kuhp-2-26: Bab XXVI (Pasal 486-491) — Penggelapan, 4 pokok, 5 soal
+- [x] kuhp-2-27: Bab XXVII (Pasal 492-510) — Perbuatan curang (penipuan), 3 pokok, 4 soal
 - [x] kuhp-2-28: Bab XXVIII (Pasal 511-520) — Tindak pidana terhadap kepercayaan dalam menjalankan usaha, 7 pokok, 3 soal
 - [x] kuhp-2-29: Bab XXIX (Pasal 521-526) — Penghancuran dan perusakan barang, 3 pokok, 3 soal
 - [x] kuhp-2-30: Bab XXX (Pasal 527-541) — Tindak pidana jabatan, 4 pokok, 3 soal
-- [x] kuhp-2-31: Bab XXXI (Pasal 542-574) — Tindak pidana pelayaran, 2 pokok, 3 soal
-- [x] kuhp-2-32: Bab XXXII (Pasal 575-589) — Tindak pidana penerbangan dan terhadap sarana penerbangan, 2 pokok, 3 soal
+- [x] kuhp-2-31: Bab XXXI (Pasal 542-574) — Tindak pidana pelayaran, 8 pokok, 3 soal
+- [x] kuhp-2-32: Bab XXXII (Pasal 575-589) — Tindak pidana penerbangan dan terhadap sarana penerbangan, 4 pokok, 3 soal
 - [x] kuhp-2-33: Bab XXXIII (Pasal 590-596) — Penadahan, penerbitan, dan pencetakan, 5 pokok, 3 soal
 - [x] kuhp-2-34: Bab XXXIV (Pasal 597-597) — Tindak pidana berdasarkan hukum yang hidup dalam masyarakat, 2 pokok, 3 soal
-- [x] kuhp-2-35: Bab XXXV (Pasal 598-612) — Tindak pidana khusus, 11 pokok, 15 soal
+- [x] kuhp-2-35: Bab XXXV (Pasal 598-612) — Tindak pidana khusus, 12 pokok, 21 soal
 - [x] kuhp-2-36: Bab XXXVI (Pasal 613-620) — Ketentuan peralihan, 3 pokok, 3 soal
-- [x] kuhp-2-37: Bab XXXVII (Pasal 621-624) — Ketentuan penutup, 4 pokok, 3 soal
+- [x] kuhp-2-37: Bab XXXVII (Pasal 621-624) — Ketentuan penutup, 5 pokok, 5 soal
 
 ## kuhper-1
 
@@ -159,4 +159,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 48 dari 127 bab.
+Selesai: 68 dari 127 bab.

@@ -1448,7 +1448,7 @@ Setiap Orang yang melaporkan atau mengadukan kepada Pejabat yang berwenang bahwa
 
 ## Pasal 362
 
-Setiap Orang yang secara melawan hukum mengenakan tanda kepangkatan yang bukan haknya, melakukan perbuatan jabatan yang tidak dljabatnya, atau melakukan perbuatan jabatan yang sementara dihentikan baginya, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.
+Setiap Orang yang secara melawan hukum mengenakan tanda kepangkatan yang bukan haknya, melakukan perbuatan jabatan yang tidak dijabatnya, atau melakukan perbuatan jabatan yang sementara dihentikan baginya, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.
 
 ## Pasal 363
 
@@ -1536,7 +1536,7 @@ Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda pali
 
 ## Pasal 384
 
-(1) Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. membubuhi Barang emas atau perak dengan cap negara yang palsu menurut Undang-Undang atau memalsu cap negzrra dengan maksud untuk memakai atau meminta orang lain memakai, seolah olah cap tersebut asli atau tidak dipalsu; b. membubuhkan cap negara pada Barang emas atau perak dengan menggunakan cap asli secara melawan hukum dengan maksud untuk memakai atau meminta orang lain memakai; atau c. memberi, menambah atau memindahkan cap negara yang asli menurut Undang-Undang pada Barang emas atau perak yang lain daripada yang semula dibubuhi cap, dengan maksud untuk memakai atau meminta orang lain memakai, seolah-olah cap tersebut sejak semula sudah ada pada Barang emas atau perak. (2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pengumuman putusan hakim sebagaimana dimalsud dalam Pasal 66 ayat (1) huruf c.
+(1) Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. membubuhi Barang emas atau perak dengan cap negara yang palsu menurut Undang-Undang atau memalsu cap negara dengan maksud untuk memakai atau meminta orang lain memakai, seolah olah cap tersebut asli atau tidak dipalsu; b. membubuhkan cap negara pada Barang emas atau perak dengan menggunakan cap asli secara melawan hukum dengan maksud untuk memakai atau meminta orang lain memakai; atau c. memberi, menambah atau memindahkan cap negara yang asli menurut Undang-Undang pada Barang emas atau perak yang lain daripada yang semula dibubuhi cap, dengan maksud untuk memakai atau meminta orang lain memakai, seolah-olah cap tersebut sejak semula sudah ada pada Barang emas atau perak. (2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pengumuman putusan hakim sebagaimana dimalsud dalam Pasal 66 ayat (1) huruf c.
 
 ## Pasal 385
 
@@ -1644,7 +1644,7 @@ Setiap Orang yang tanpa hak secara terang-terangan mempertunjukkan suatu alat un
 
 ## Pasal 411
 
-(1) Setiap Orang yang melakukan persetubuhan dengan orang yang bukan suami atau istrinya, dipidana karena perzinaan, dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II. (2) Terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dilakukan penuntutan kecuali atas pengaduan: a. suami atau istri lagi orang yang terikat perkawinan. b. Orang Tua atau anaknya bagi orang yang tidak terikat perkawinan. (3) Terhadap pengaduan sebagaimana dimaksud pada ayat (2) tidak berlaku ketentuan sebagaimana dimaksud dalam Pasal 25, Pasal 26, dan Pasal 30. (4) Pengaduan dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai.
+(1) Setiap Orang yang melakukan persetubuhan dengan orang yang bukan suami atau istrinya, dipidana karena perzinaan, dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II. (2) Terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dilakukan penuntutan kecuali atas pengaduan: a. suami atau istri bagi orang yang terikat perkawinan. b. Orang Tua atau anaknya bagi orang yang tidak terikat perkawinan. (3) Terhadap pengaduan sebagaimana dimaksud pada ayat (2) tidak berlaku ketentuan sebagaimana dimaksud dalam Pasal 25, Pasal 26, dan Pasal 30. (4) Pengaduan dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai.
 
 ## Pasal 412
 
@@ -1704,7 +1704,7 @@ Tindak Pidana sebagaimana dimaksud dalam Pasal 414 sampai dengan Pasal 422 merup
 
 ## Pasal 426
 
-(1) Dipidana dengan pidana penjara paling lama 9 (sembilan) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang tanpa izirl. a. menawarkan atau memberi kesempatan untuk main judi dan menjadikan sebagai mata pencaharian atau turut serta dalam perusahaan perjudian; b. menawarkan atau memberi kesempatan kepada umum untuk main judi atau turut serta dalam perusahaan perjudian, terlepas dari ada tidaknya suatu syarat atau tata cara yang harus dipenuhi untuk menggunakan kesempatan tersebut; atau c. menjadikan turut serta pada permainan judi sebagai mata pencaharian. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam menjalankan profesi, dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.
+(1) Dipidana dengan pidana penjara paling lama 9 (sembilan) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang tanpa izin: a. menawarkan atau memberi kesempatan untuk main judi dan menjadikan sebagai mata pencaharian atau turut serta dalam perusahaan perjudian; b. menawarkan atau memberi kesempatan kepada umum untuk main judi atau turut serta dalam perusahaan perjudian, terlepas dari ada tidaknya suatu syarat atau tata cara yang harus dipenuhi untuk menggunakan kesempatan tersebut; atau c. menjadikan turut serta pada permainan judi sebagai mata pencaharian. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam menjalankan profesi, dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.
 
 ## Pasal 427
 

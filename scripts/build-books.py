@@ -9,7 +9,7 @@ Jangkar = awal kutipan di dalam pasal (boleh "awal~akhir"); kutipan diambil verb
 import glob, json, random, re, collections
 
 AMEND = 'uu-1-2026-kuhp-lengkap.md'
-TOPIC = {'kuhp-1': ('pidana', 'asas-umum'), 'kuhp-2': ('pidana', 'pemidanaan'), 'kuhper-1': ('perdata', 'orang-benda'),
+TOPIC = {'kuhp-1': ('pidana', 'asas-umum'), 'kuhp-2': ('pidana', 'tindak-pidana'), 'kuhper-1': ('perdata', 'orang-benda'),
          'kuhper-2': ('perdata', 'orang-benda'), 'kuhper-3': ('perdata', 'perjanjian'), 'kuhper-4': ('perdata', 'bukti-daluwarsa')}
 cache = {}
 
@@ -26,6 +26,7 @@ def norm(t):
 
 
 DELETED = {'615', '616'}  # dihapus oleh UU 1/2026
+STRUCK = {'240', '241'}  # dibatalkan MK 282/PUU-XXIII/2025: tidak boleh jadi pokok atau soal
 
 
 def cite(source, pasal, anchor, limit=520):
@@ -33,6 +34,8 @@ def cite(source, pasal, anchor, limit=520):
     name = source
     if source.startswith('kuhp') and pasal in DELETED:
         raise ValueError(f'Pasal {pasal} sudah dihapus UU 1/2026')
+    if source.startswith('kuhp') and pasal in STRUCK:
+        raise ValueError(f'Pasal {pasal} sudah dibatalkan MK')
     if source.startswith('kuhp') and pasal in articles(AMEND):
         name = AMEND
     text = norm(articles(name)[pasal])

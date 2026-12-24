@@ -33,12 +33,12 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] kuhp-2-18: Bab XVIII (Pasal 443-445)
 - [ ] kuhp-2-19: Bab XIX (Pasal 446-456)
 - [ ] kuhp-2-20: Bab XX (Pasal 457-457)
-- [ ] kuhp-2-21: Bab XXI (Pasal 458-465)
-- [ ] kuhp-2-22: Bab XXII (Pasal 466-473)
-- [ ] kuhp-2-23: Bab XXIII (Pasal 474-475)
-- [ ] kuhp-2-24: Bab XXIV (Pasal 476-481)
-- [ ] kuhp-2-25: Bab XXV (Pasal 482-485)
-- [ ] kuhp-2-26: Bab XXVI (Pasal 486-491)
+- [x] kuhp-2-21: Bab XXI (Pasal 458-465) — Tindak pidana terhadap nyawa dan janin, 9 pokok, 7 soal
+- [x] kuhp-2-22: Bab XXII (Pasal 466-473) — Tindak pidana terhadap tubuh, 8 pokok, 6 soal
+- [x] kuhp-2-23: Bab XXIII (Pasal 474-475) — Kealpaan yang mengakibatkan mati atau luka, 3 pokok, 2 soal
+- [x] kuhp-2-24: Bab XXIV (Pasal 476-481) — Pencurian, 5 pokok, 6 soal
+- [x] kuhp-2-25: Bab XXV (Pasal 482-485) — Pemerasan dan pengancaman, 3 pokok, 3 soal
+- [x] kuhp-2-26: Bab XXVI (Pasal 486-491) — Penggelapan, 4 pokok, 3 soal
 - [ ] kuhp-2-27: Bab XXVII (Pasal 492-510)
 - [ ] kuhp-2-28: Bab XXVIII (Pasal 511-520)
 - [ ] kuhp-2-29: Bab XXIX (Pasal 521-526)
@@ -132,7 +132,7 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 ## pih
 
 - [x] pih-1: sumber-hukum — Sumber hukum dan asas hukum, 13 pokok, 22 soal
-- [x] pih-2: subjek-objek — Subjek hukum, objek hukum, peristiwa dan hak, 11 pokok, 20 soal
+- [x] pih-2: subjek-objek — Subjek hukum, objek hukum, peristiwa dan hak, 11 pokok, 19 soal
 - [x] pih-3: penafsiran — Penafsiran dan penemuan hukum, 16 pokok, 16 soal
 - [x] pih-4: aliran — Aliran filsafat hukum, 12 pokok, 14 soal
 - [x] pih-5: kaidah-dan-tujuan — Kaidah sosial dan tujuan hukum, 11 pokok, 12 soal
@@ -159,4 +159,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 31 dari 127 bab.
+Selesai: 37 dari 127 bab.

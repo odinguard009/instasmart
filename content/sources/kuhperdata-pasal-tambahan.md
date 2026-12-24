@@ -73,7 +73,7 @@
 
 ## KUHPerdata Pasal 1404
 
-> Pasal 1404 Jika kreditur menolak pembayaran, maka debitur dapat melakukan penawaran pembayaran tunai atas apa yang harus dibayarnya, dan jika kreditur juga menolaknya,, maka debitur dapat menitipkan uang atau barangnya kepada Pengadilan. Penawaran demikian, yang diikuti dengan penitipan, membebaskan debitur dan berlaku baginya sebagai pembayaran, asal penawaran itu dilakukan menurut undang-undang, sedangkan apa yang dititipkan secara demikian adalah atas tanggungan kreditur.
+> Pasal 1404 Jika kreditur menolak pembayaran, maka debitur dapat melakukan penawaran pembayaran tunai atas apa yang harus dibayarnya, dan jika kreditur juga menolaknya, maka debitur dapat menitipkan uang atau barangnya kepada Pengadilan. Penawaran demikian, yang diikuti dengan penitipan, membebaskan debitur dan berlaku baginya sebagai pembayaran, asal penawaran itu dilakukan menurut undang-undang, sedangkan apa yang dititipkan secara demikian adalah atas tanggungan kreditur.
 
 ## KUHPerdata Pasal 1655
 

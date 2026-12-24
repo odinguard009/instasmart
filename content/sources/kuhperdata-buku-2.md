@@ -956,7 +956,7 @@ Semua ketentuan dalam bab ini hanya berlaku selama dalam perjanjian kedua belah 
 
 ## Pasal 736
 
-Hak guna usaha berakhir menurut cara berakhirnya hak numpang karang sebagaimana ditentukan dalam Pasal 7l8 dan 719.
+Hak guna usaha berakhir menurut cara berakhirnya hak numpang karang sebagaimana ditentukan dalam Pasal 718 dan 719.
 
 ## Pasal 737
 

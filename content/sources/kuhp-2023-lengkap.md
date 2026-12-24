@@ -20,7 +20,7 @@ Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang melakukan: a
 
 ## Pasal 5
 
-Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana terhadap kepentingan Negara Kesatuan Republik Indonesia yang berhubungan dengan: a. keamanan , , , a. keamanan negara atau proses kehidupan ketatanegaraan; b. martabat Presiden, Wakil Presiden, dan/atau Pejabat Indonesia di luar negeri; c. mata uang, segel, cap negara, meterai, atau Surat berharga yang dikeluarkan oleh Pemerintah Indonesia, atau kartu kredit yang dikeluarkan oleh perbankan Indonesia; d. perekonomian, perdagangan, dan perbankan Indonesia; e. keselamatan atau keamanan pelayaran dan penerbangan; f. keselamatan atau keamanan bangunan, peralatan, dan aset nasional atau negara Indonesia; g. keselamatan atau keamanan sistem komunikasi elektronik; h. kepentingan nasional Indonesia sebagaimana ditetapkan dalam Undang-Undang; atau i.. warga negara Indonesia berdasarkan perjanjian internasional dengan negara tempat terjadinya Tindak Pidana.
+Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana terhadap kepentingan Negara Kesatuan Republik Indonesia yang berhubungan dengan: a. keamanan negara atau proses kehidupan ketatanegaraan; b. martabat Presiden, Wakil Presiden, dan/atau Pejabat Indonesia di luar negeri; c. mata uang, segel, cap negara, meterai, atau Surat berharga yang dikeluarkan oleh Pemerintah Indonesia, atau kartu kredit yang dikeluarkan oleh perbankan Indonesia; d. perekonomian, perdagangan, dan perbankan Indonesia; e. keselamatan atau keamanan pelayaran dan penerbangan; f. keselamatan atau keamanan bangunan, peralatan, dan aset nasional atau negara Indonesia; g. keselamatan atau keamanan sistem komunikasi elektronik; h. kepentingan nasional Indonesia sebagaimana ditetapkan dalam Undang-Undang; atau i.. warga negara Indonesia berdasarkan perjanjian internasional dengan negara tempat terjadinya Tindak Pidana.
 
 ## Pasal 6
 
@@ -1884,7 +1884,7 @@ Tindak Pidana sebagaimana dimaksud dalam Pasal 466 sampai dengan Pasal 469, pida
 
 ## Pasal 471
 
-(1) Selain penganiayaan sebagaimana dimaksud dalam Pasal 467 dan Pasal 47O, penganiayaan yang tidak menimbulkan penyakit atau halangan untuk menjalankan profesi jabatan atau mata pencaharian, dipidana karena penganiayaan ringan, dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan terhadap orang yang bekerja padanya atau menjadi bawahannya, pidananya dapat ditambah 1/3 (satu per tiga). (3) Percobaan melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1), tidak dipidana.
+(1) Selain penganiayaan sebagaimana dimaksud dalam Pasal 467 dan Pasal 470, penganiayaan yang tidak menimbulkan penyakit atau halangan untuk menjalankan profesi jabatan atau mata pencaharian, dipidana karena penganiayaan ringan, dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan terhadap orang yang bekerja padanya atau menjadi bawahannya, pidananya dapat ditambah 1/3 (satu per tiga). (3) Percobaan melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1), tidak dipidana.
 
 ## Pasal 472
 

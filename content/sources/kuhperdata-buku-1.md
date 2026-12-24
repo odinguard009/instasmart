@@ -236,7 +236,7 @@ Bila perkawinan itu belum dilangsungkan dalam waktu satu tahun, terhitung dari w
 
 ## Pasal 58
 
-Janji kawin tidak menimbulkan hak untuk menuntut di muka Hakim berlangsungnya perkawinan, juga tidak menimbulkan hak untuk menuntut penggantian biaya, kerugian dan bunga, akibat tidak dipenuhinya janji itu, semua persetujuan untuk ganti rugi dalam hal ini adalah batal. Akan tetapi, jika pemberitahuan kawin ini telah diikuti oleh suatu pengumuman ,, maka hal itu dapat menjadi dasar untuk menuntut penggantian biaya, kerugian dan bunga berdasarkan kerugian-kerugian yang nyata diderita oleh satu pihak atas barang-barangnya sebagai akibat dari penolakan pihak yang lain; dalam pada itu tak boleh diperhitungkan soal kehilangan keuntungan. Tuntutan ini lewat waktu dengan lampaunya waktu delapan belas bulan, terhitung dari pengumuman perkawinan itu.
+Janji kawin tidak menimbulkan hak untuk menuntut di muka Hakim berlangsungnya perkawinan, juga tidak menimbulkan hak untuk menuntut penggantian biaya, kerugian dan bunga, akibat tidak dipenuhinya janji itu, semua persetujuan untuk ganti rugi dalam hal ini adalah batal. Akan tetapi, jika pemberitahuan kawin ini telah diikuti oleh suatu pengumuman, maka hal itu dapat menjadi dasar untuk menuntut penggantian biaya, kerugian dan bunga berdasarkan kerugian-kerugian yang nyata diderita oleh satu pihak atas barang-barangnya sebagai akibat dari penolakan pihak yang lain; dalam pada itu tak boleh diperhitungkan soal kehilangan keuntungan. Tuntutan ini lewat waktu dengan lampaunya waktu delapan belas bulan, terhitung dari pengumuman perkawinan itu.
 
 ## Pasal 59
 

@@ -688,7 +688,7 @@ Subrogasi yang ditetapkan dalam pasal-pasal yang lalu terjadi, baik terhadap ora
 
 ## Pasal 1404
 
-Jika kreditur menolak pembayaran, maka debitur dapat melakukan penawaran pembayaran tunai atas apa yang harus dibayarnya, dan jika kreditur juga menolaknya,, maka debitur dapat menitipkan uang atau barangnya kepada Pengadilan. Penawaran demikian, yang diikuti dengan penitipan, membebaskan debitur dan berlaku baginya sebagai pembayaran, asal penawaran itu dilakukan menurut undang-undang, sedangkan apa yang dititipkan secara demikian adalah atas tanggungan kreditur.
+Jika kreditur menolak pembayaran, maka debitur dapat melakukan penawaran pembayaran tunai atas apa yang harus dibayarnya, dan jika kreditur juga menolaknya, maka debitur dapat menitipkan uang atau barangnya kepada Pengadilan. Penawaran demikian, yang diikuti dengan penitipan, membebaskan debitur dan berlaku baginya sebagai pembayaran, asal penawaran itu dilakukan menurut undang-undang, sedangkan apa yang dititipkan secara demikian adalah atas tanggungan kreditur.
 
 ## Pasal 1405
 

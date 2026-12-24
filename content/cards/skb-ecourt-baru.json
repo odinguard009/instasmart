@@ -1,0 +1,758 @@
+[
+ {
+  "id": "skb-ecourt-baru-01",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Alamat elektronik dan/atau layanan pesan yang terverifikasi milik para pihak dalam e-Court disebut…",
+  "options": [
+   "surat tercatat",
+   "meja e-Court",
+   "dokumen elektronik",
+   "domisili elektronik",
+   "tanda tangan elektronik"
+  ],
+  "answerIndex": 3,
+  "explanation": "Perma 7/2022 Pasal 1 angka 3: Domisili Elektronik adalah alamat elektronik dan/atau layanan pesan (messaging services) yang terverifikasi milik para pihak.",
+  "simpleExplanation": "Domisili elektronik = alamat resmi digital untuk menerima panggilan.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 1 angka 3",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 1 angka 3 (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "3. Domisili Elektronik adalah alamat elektronik dan/atau layanan pesan (messaging services) yang terverifikasi milik para pihak."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-02",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Dalam Perma 7/2022, yang dimaksud dengan 'Hari' adalah…",
+  "options": [
+   "hari kerja",
+   "hari sidang",
+   "hari layanan",
+   "hari kalender",
+   "hari efektif"
+  ],
+  "answerIndex": 3,
+  "explanation": "Perma 7/2022 Pasal 1 angka 12: Hari adalah hari kalender. 13. Surat Tercatat",
+  "simpleExplanation": "Perma 7/2022 mengubah ketentuan sebelumnya menjadi hari kalender. Perma mediasi masih hari kerja.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 1 angka 12",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 1 angka 12 (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "12. Hari adalah hari kalender.\n13. Surat Tercatat"
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-03",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Yang termasuk Pengguna Terdaftar dalam layanan e-Court adalah…",
+  "options": [
+   "jaksa, polisi, atau notaris",
+   "pegawai kementerian atau badan usaha",
+   "perseorangan yang berperkara sendiri",
+   "advokat, kurator, atau pengurus",
+   "hakim, panitera, atau juru sita"
+  ],
+  "answerIndex": 3,
+  "explanation": "Perma 7/2022 Pasal 1 angka 4: Pengguna Terdaftar adalah advokat, kurator, atau pengurus yang memenuhi syarat sebagai pengguna SIP dengan hak dan kewajiban yang diatur oleh Mahkamah Agung.",
+  "simpleExplanation": "Pengguna Terdaftar: advokat, kurator, pengurus. Selain itu disebut Pengguna Lain.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 1 angka 4",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 1 angka 4 (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "4. Pengguna Terdaftar adalah advokat, kurator, atau pengurus yang memenuhi syarat sebagai pengguna SIP dengan hak dan kewajiban yang diatur oleh Mahkamah Agung."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-04",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Perseorangan yang berperkara sendiri tanpa advokat menggunakan e-Court dengan status…",
+  "options": [
+   "Pengguna Khusus",
+   "Pengguna Tamu",
+   "Pengguna Lain",
+   "Pengguna Utama",
+   "Pengguna Terdaftar"
+  ],
+  "answerIndex": 2,
+  "explanation": "Perma 7/2022 Pasal 1 angka 5: Pengguna Lain adalah subjek hukum selain Pengguna Terdaftar yang memenuhi syarat untuk menggunakan SIP dengan hak dan kewajiban yang diatur oleh Mahkamah Agung.",
+  "simpleExplanation": "Subjek hukum selain Pengguna Terdaftar yang memenuhi syarat adalah Pengguna Lain.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 1 angka 5",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 1 angka 5 (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "5. Pengguna Lain adalah subjek hukum selain Pengguna Terdaftar yang memenuhi syarat untuk menggunakan SIP dengan hak dan kewajiban yang diatur oleh Mahkamah Agung."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-05",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Administrasi perkara dan persidangan secara elektronik menurut Perma 7/2022 berlaku pada pengadilan…",
+  "options": [
+   "tingkat pertama dan tingkat banding",
+   "tingkat banding saja",
+   "tingkat kasasi dan peninjauan kembali",
+   "tingkat pertama saja",
+   "khusus tindak pidana korupsi"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perma 7/2022 Pasal 3: Pengaturan administrasi perkara dan Persidangan secara Elektronik berlaku pada Pengadilan tingkat pertama dan tingkat banding untuk jenis perkara perdata, perdata khusus, perdata agama, tata usaha militer, dan tata usaha negara.",
+  "simpleExplanation": "Perma 7/2022 memperluas sampai banding. Kasasi/PK elektronik diatur Perma 6/2022.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 3",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 3 (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "Pengaturan administrasi perkara dan Persidangan secara Elektronik berlaku pada Pengadilan tingkat pertama dan tingkat banding untuk jenis perkara perdata, perdata khusus, perdata agama, tata usaha militer, dan tata usaha negara."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-06",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Tergugat yang tidak memiliki domisili elektronik dipanggil melalui…",
+  "options": [
+   "Surat Tercatat",
+   "kurir penggugat",
+   "papan pengumuman pengadilan",
+   "telepon oleh panitera",
+   "pengumuman surat kabar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perma 7/2022 Pasal 17 ayat (2): Dalam hal Tergugat tidak memiliki Domisili Elektronik, pemanggilan/pemberitahuan disampaikan melalui Surat Tercatat.",
+  "simpleExplanation": "Punya domisili elektronik → dipanggil lewat e-Court. Tidak punya → surat tercatat.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 17 ayat (2)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 17 ayat (2) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(2) Dalam hal Tergugat tidak memiliki Domisili Elektronik, pemanggilan/pemberitahuan disampaikan melalui Surat Tercatat."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-07",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Perkara yang didaftarkan secara elektronik pada prinsipnya…",
+  "options": [
+   "disidangkan secara manual",
+   "disidangkan setelah ada izin tergugat",
+   "disidangkan secara elektronik",
+   "disidangkan di pengadilan tinggi",
+   "disidangkan oleh hakim tunggal"
+  ],
+  "answerIndex": 2,
+  "explanation": "Perma 7/2022 Pasal 20 ayat (1): Perkara yang didaftarkan secara elektronik disidangkan secara elektronik.",
+  "simpleExplanation": "Daftar lewat e-Court berarti sidangnya e-Litigation.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 20 ayat (1)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 20 ayat (1) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(1) Perkara yang didaftarkan secara elektronik disidangkan secara elektronik."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-08",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Persidangan secara elektronik dimulai sejak…",
+  "options": [
+   "panjar biaya dibayar",
+   "jawaban tergugat diterima",
+   "mediasi dinyatakan gagal",
+   "tergugat menyetujui mediator",
+   "gugatan didaftarkan"
+  ],
+  "answerIndex": 2,
+  "explanation": "Perma 7/2022 Pasal 20 ayat (2): Persidangan secara Elektronik sebagaimana dimaksud pada ayat (1), dimulai sejak mediasi dinyatakan gagal, kecuali perkara yang tidak memerlukan mediasi sebagaimana diatur dalam ketentuan peraturan perundang-undangan.",
+  "simpleExplanation": "Mediasi dulu; kalau gagal baru masuk sidang elektronik.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 20 ayat (2)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 20 ayat (2) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(2) Persidangan secara Elektronik sebagaimana dimaksud pada ayat (1), dimulai sejak mediasi dinyatakan gagal, kecuali perkara yang tidak memerlukan mediasi sebagaimana diatur dalam ketentuan peraturan perundang-undangan."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-09",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Persetujuan tergugat untuk bersidang secara elektronik tidak diperlukan dalam perkara…",
+  "options": [
+   "perceraian",
+   "utang piutang",
+   "sengketa tanah",
+   "tata usaha negara",
+   "warisan"
+  ],
+  "answerIndex": 3,
+  "explanation": "Perma 7/2022 Pasal 20 ayat (5): Persetujuan Tergugat sebagaimana dimaksud pada ayat (3), tidak diperlukan dalam perkara tata usaha negara dan perkara Keberatan putusan Komisi Pengawas Persaingan Usaha.",
+  "simpleExplanation": "Tidak perlu persetujuan: perkara TUN dan keberatan atas putusan KPPU.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 20 ayat (5)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 20 ayat (5) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(5) Persetujuan Tergugat sebagaimana dimaksud pada ayat (3), tidak diperlukan dalam perkara tata usaha negara dan perkara Keberatan putusan Komisi Pengawas Persaingan Usaha."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-10",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Apabila tergugat diwakili oleh Pengguna Terdaftar, maka persidangan…",
+  "options": [
+   "dilaksanakan secara manual",
+   "ditunda sampai tergugat hadir",
+   "dilaksanakan setengah elektronik",
+   "dialihkan ke pengadilan lain",
+   "dilaksanakan secara elektronik"
+  ],
+  "answerIndex": 4,
+  "explanation": "Perma 7/2022 Pasal 20 ayat (4): Dalam hal Tergugat diwakili oleh Pengguna Terdaftar, persidangan dilaksanakan secara elektronik.",
+  "simpleExplanation": "Kalau tergugat memakai advokat (Pengguna Terdaftar), sidang otomatis elektronik.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 20 ayat (4)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 20 ayat (4) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(4) Dalam hal Tergugat diwakili oleh Pengguna Terdaftar, persidangan dilaksanakan secara elektronik."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-11",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Dalam sidang elektronik, pengucapan putusan secara hukum dilakukan dengan cara…",
+  "options": [
+   "membacakan putusan di ruang mediasi",
+   "mengirim putusan lewat surat tercatat",
+   "menempelkan putusan di papan pengumuman",
+   "menyerahkan putusan kepada juru sita",
+   "mengunggah salinan putusan ke dalam SIP"
+  ],
+  "answerIndex": 4,
+  "explanation": "Perma 7/2022 Pasal 26 ayat (3): Pengucapan putusan/penetapan sebagaimana dimaksud pada ayat (2), secara hukum dilakukan dengan mengunggah salinan putusan/penetapan ke dalam SIP.",
+  "simpleExplanation": "Unggah ke SIP = putusan dianggap sudah diucapkan.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 26 ayat (3)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 26 ayat (3) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(3) Pengucapan putusan/penetapan sebagaimana dimaksud pada ayat (2), secara hukum dilakukan dengan mengunggah salinan putusan/penetapan ke dalam SIP."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-12",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Pengunggahan salinan putusan ke Sistem Informasi Pengadilan secara hukum telah memenuhi asas…",
+  "options": [
+   "sidang terbuka untuk umum",
+   "hakim pasif",
+   "praduga tidak bersalah",
+   "peradilan cepat",
+   "audi et alteram partem"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perma 7/2022 Pasal 26 ayat (4): Pengunggahan salinan putusan/penetapan sebagaimana dimaksud pada ayat (3), secara hukum telah memenuhi asas sidang terbuka untuk umum.",
+  "simpleExplanation": "Unggahan bisa diakses publik, jadi asas terbuka untuk umum terpenuhi.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 26 ayat (4)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 26 ayat (4) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(4) Pengunggahan salinan putusan/penetapan sebagaimana dimaksud pada ayat (3), secara hukum telah memenuhi asas sidang terbuka untuk umum."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-13",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Pihak yang tidak menyampaikan dokumen elektronik sesuai jadwal tanpa alasan sah…",
+  "options": [
+   "dianggap tidak menggunakan haknya",
+   "diberi perpanjangan otomatis",
+   "dikenai denda oleh panitera",
+   "dipanggil ulang tiga kali",
+   "dinyatakan kalah seluruhnya"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perma 7/2022 Pasal 22 ayat (4): Para pihak yang tidak menyampaikan Dokumen Elektronik atau dokumen cetak bagi Tergugat yang tidak menyetujui Persidangan secara Elektronik sesuai dengan jadwal dan acara persidangan tanpa alasan yang sah dan patut berdasarkan penilaian Majelis Hakim/Hakim dianggap tidak menggunakan haknya.",
+  "simpleExplanation": "Telat unggah tanpa alasan sah = haknya dianggap tidak dipakai.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 22 ayat (4)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 22 ayat (4) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(4) Para pihak yang tidak menyampaikan Dokumen Elektronik atau dokumen cetak bagi Tergugat yang tidak menyetujui Persidangan secara Elektronik sesuai dengan jadwal dan acara persidangan tanpa alasan yang sah dan patut berdasarkan penilaian Majelis Hakim/Hakim dianggap tidak menggunakan haknya."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-14",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Pihak ketiga yang ingin melakukan intervensi dalam perkara yang disidangkan secara elektronik wajib…",
+  "options": [
+   "meminta izin Ketua Mahkamah Agung",
+   "mengajukan gugatan baru ke pengadilan tinggi",
+   "menunggu putusan berkekuatan hukum tetap",
+   "mendaftarkan permohonan secara elektronik",
+   "hadir bersama penggugat asal"
+  ],
+  "answerIndex": 3,
+  "explanation": "Perma 7/2022 Pasal 23 ayat (2): Pihak Ketiga sebagaimana dimaksud pada ayat (1), wajib mendaftarkan permohonan perkara secara elektronik dan mengikuti pemeriksaan Persidangan secara Elektronik.",
+  "simpleExplanation": "Mau ikut perkara elektronik? Daftarnya juga elektronik.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 23 ayat (2)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 23 ayat (2) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(2) Pihak Ketiga sebagaimana dimaksud pada ayat (1), wajib mendaftarkan permohonan perkara secara elektronik dan mengikuti pemeriksaan Persidangan secara Elektronik."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-15",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Pemeriksaan saksi dan/atau ahli dalam sidang elektronik dapat dilaksanakan secara jarak jauh melalui…",
+  "options": [
+   "pesan teks terenkripsi",
+   "rekaman suara",
+   "surat elektronik tertulis",
+   "media komunikasi audiovisual",
+   "sambungan telepon"
+  ],
+  "answerIndex": 3,
+  "explanation": "Perma 7/2022 Pasal 24 ayat (3): Persidangan pembuktian dengan acara pemeriksaan saksi dan/atau ahli dapat dilaksanakan secara jarak jauh melalui media komunikasi audiovisual.",
+  "simpleExplanation": "Saksi diperiksa lewat telekonferensi, dengan prasarana di pengadilan.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 24 ayat (3)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 24 ayat (3) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(3) Persidangan pembuktian dengan acara pemeriksaan saksi dan/atau ahli dapat dilaksanakan secara jarak jauh melalui media komunikasi audiovisual."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-16",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Biaya pemeriksaan saksi jarak jauh dalam persidangan elektronik dibebankan kepada…",
+  "options": [
+   "pihak yang mengajukan saksi",
+   "saksi yang diperiksa",
+   "pihak yang kalah",
+   "anggaran pengadilan",
+   "kedua pihak sama rata"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perma 7/2022 Pasal 24 ayat (5): Segala biaya yang timbul dari persidangan sebagaimana dimaksud pada ayat (3), dibebankan kepada pihak yang mengajukan saksi dan/atau ahli.",
+  "simpleExplanation": "Siapa yang mengajukan saksi, dia yang menanggung biayanya.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 24 ayat (5)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 24 ayat (5) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(5) Segala biaya yang timbul dari persidangan sebagaimana dimaksud pada ayat (3), dibebankan kepada pihak yang mengajukan saksi dan/atau ahli."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-17",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Berkas banding (bundel A dan bundel B) dikirim secara elektronik ke pengadilan tingkat banding paling lambat…",
+  "options": [
+   "60 hari sejak putusan diucapkan",
+   "14 hari sejak permohonan banding",
+   "90 hari sejak putusan diucapkan",
+   "7 hari sejak permohonan banding",
+   "30 hari sejak permohonan banding"
+  ],
+  "answerIndex": 4,
+  "explanation": "Perma 7/2022 Pasal 28D ayat (1): Paling lambat 30 (tiga puluh) Hari terhitung sejak adanya permohonan upaya hukum banding, berkas perkara yang terdiri atas bundel A dan bundel B dikirim secara elektronik ke Pengadilan tingkat banding.",
+  "simpleExplanation": "30 hari kalender sejak ada permohonan banding.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 28D ayat (1)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 28D ayat (1) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(1) Paling lambat 30 (tiga puluh) Hari terhitung sejak adanya permohonan upaya hukum banding, berkas perkara yang terdiri atas bundel A dan bundel B dikirim secara elektronik ke Pengadilan tingkat banding."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-18",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Pemeriksaan berkas perkara oleh para pihak sebelum dikirim ke tingkat banding dikenal dengan istilah…",
+  "options": [
+   "replik",
+   "inzage",
+   "dading",
+   "verzet",
+   "verstek"
+  ],
+  "answerIndex": 1,
+  "explanation": "Perma 7/2022 Pasal 28C ayat (3): Pemeriksaan berkas perkara (inzage) dilakukan secara elektronik melalui SIP.",
+  "simpleExplanation": "Inzage = memeriksa berkas. Di e-Court dilakukan lewat SIP.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 28C ayat (3)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 28C ayat (3) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(3) Pemeriksaan berkas perkara (inzage) dilakukan secara elektronik melalui SIP."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-19",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Tergugat mengajukan verzet atas putusan verstek, sementara penggugat mengajukan banding. Menurut Perma 7/2022…",
+  "options": [
+   "upaya hukum banding penggugat dinyatakan gugur",
+   "verzet menunggu putusan banding",
+   "keduanya dinyatakan tidak dapat diterima",
+   "verzet tergugat dinyatakan gugur",
+   "keduanya diperiksa bersamaan di tingkat banding"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perma 7/2022 Pasal 14 ayat (3): Dalam hal Tergugat mengajukan upaya hukum perlawanan (verzet) terhadap putusan verstek dan Penggugat mengajukan upaya hukum banding, upaya hukum banding yang diajukan oleh Penggugat dinyatakan gugur.",
+  "simpleExplanation": "Verzet didahulukan, banding penggugat gugur.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 7/2022 Pasal 14 ayat (3)",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 7/2022 Pasal 14 ayat (3) (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-7-2022-ecourt.md",
+     "quote": "(3) Dalam hal Tergugat mengajukan upaya hukum perlawanan (verzet) terhadap putusan verstek dan Penggugat mengajukan upaya hukum banding, upaya hukum banding yang diajukan oleh Penggugat dinyatakan gugur."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-20",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Panggilan elektronik merupakan panggilan yang sah dan patut sepanjang…",
+  "options": [
+   "diumumkan melalui surat kabar nasional",
+   "dibaca dan dibalas oleh pihak yang dipanggil",
+   "dikirim dua kali oleh panitera",
+   "ditandatangani oleh kepala kepolisian",
+   "terkirim ke domisili elektronik dalam tenggang waktu undang-undang"
+  ],
+  "answerIndex": 4,
+  "explanation": "Perma 1/2019 Pasal 18: Panggilan/pemberitahuan secara elektronik merupakan panggilan/pemberitahuan yang sah dan patut, sepanjang panggilan/pemberitahuan tersebut terkirim ke domisili elektronik dalam tenggang waktu yang ditentukan undang-undang.",
+  "simpleExplanation": "Yang penting terkirim tepat waktu, tidak harus dibalas.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 1/2019 Pasal 18",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 1/2019 Pasal 18 (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-1-2019-ecourt.md",
+     "quote": "Panggilan/pemberitahuan secara elektronik merupakan panggilan/pemberitahuan yang sah dan patut, sepanjang panggilan/pemberitahuan tersebut terkirim ke domisili elektronik dalam tenggang waktu yang ditentukan undang-undang."
+    }
+   ]
+  }
+ },
+ {
+  "id": "skb-ecourt-baru-21",
+  "type": "quiz",
+  "topicId": "acara-perdata",
+  "subTopicId": "gugatan-kompetensi",
+  "account": "hir.hari.ini",
+  "question": "Pendaftaran perkara secara elektronik diproses kepaniteraan ke tahap selanjutnya setelah…",
+  "options": [
+   "disetujui oleh pihak tergugat",
+   "diumumkan pada papan pengadilan",
+   "dinyatakan lengkap melalui proses verifikasi",
+   "ditandatangani ketua pengadilan tinggi",
+   "melewati masa tunggu tujuh hari"
+  ],
+  "answerIndex": 2,
+  "explanation": "Perma 1/2019 Pasal 13: Pendaftaran perkara secara elektronik diproses oleh kepaniteraan pengadilan ke tahap selanjutnya setelah dinyatakan lengkap melalui proses verifikasi.",
+  "simpleExplanation": "Diverifikasi dulu kelengkapannya.",
+  "source": {
+   "title": "Perma 1/2019 jo. Perma 7/2022 tentang Administrasi Perkara dan Persidangan secara Elektronik",
+   "reference": "Perma 1/2019 Pasal 13",
+   "url": "https://jdih.mahkamahagung.go.id/"
+  },
+  "status": "draft",
+  "createdAt": "2026-12-24",
+  "verification": {
+   "by": "AI",
+   "checkedAt": "2026-12-24",
+   "standard": "Perma 1/2019 Pasal 13 (teks hasil ekstraksi)",
+   "quotes": [
+    {
+     "sourceFile": "perma-1-2019-ecourt.md",
+     "quote": "Pendaftaran perkara secara elektronik diproses oleh kepaniteraan pengadilan ke tahap selanjutnya setelah dinyatakan lengkap melalui proses verifikasi."
+    }
+   ]
+  }
+ }
+]

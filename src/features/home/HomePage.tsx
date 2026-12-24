@@ -76,7 +76,7 @@ export function HomePage() {
       <StoryRow stories={planStories(day.plan)} />
       {total === 0 && (
         <p className="p-6 text-center text-sm text-muted">
-          Tidak ada kartu yang bisa ditampilkan. Nyalakan "Tampilkan kartu yang belum diverifikasi" di Profil, atau setujui kartu di halaman Review.
+          Tidak ada kartu yang bisa ditampilkan. Nyalakan "Tampilkan kartu yang belum terbukti" di Profil, atau setujui kartu di halaman Review.
         </p>
       )}
       {items.map((item, index) => (

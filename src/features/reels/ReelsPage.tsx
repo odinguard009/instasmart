@@ -9,7 +9,7 @@ import { AccountAvatar } from '@/components/AccountAvatar';
 import { Icon } from '@/components/Icon';
 import { topicPaletteOf } from '@/content/lookup';
 import { library } from '@/content';
-import { effectiveStatus, eligibleCards } from '@/domain/moderation';
+import { eligibleCards, PROOF_TEXT, proofLevel } from '@/domain/moderation';
 import { reelQueue, type QueuedReel } from '@/domain/reelQueue';
 import { todayKey } from '@/lib/date';
 import { useInView } from '@/lib/useInView';
@@ -24,7 +24,7 @@ function ReelSlide({ reel }: { reel: QueuedReel & { card: PlanReel['card'] } }) 
   const { card, key, fromPlan } = reel;
   const [ref, inView] = useInView<HTMLElement>(0.7);
   const favorite = useStore((s) => s.favorites[card.id]);
-  const draft = useStore((s) => effectiveStatus(card, s.moderation) !== 'approved');
+  const level = useStore((s) => proofLevel(card, s.moderation));
   const { consumeItem, viewCard, toggleFavorite } = useActions();
 
   useEffect(() => {
@@ -50,7 +50,7 @@ function ReelSlide({ reel }: { reel: QueuedReel & { card: PlanReel['card'] } }) 
           <p className="mt-1 line-clamp-1 text-[11px] opacity-80">
             Sumber: {card.source.title}, {card.source.reference}
           </p>
-          {draft && <p className="mt-0.5 text-[11px] font-bold text-amber-300">Belum diverifikasi: cek sumbernya sebelum dihafal.</p>}
+          <p className={`mt-0.5 text-[11px] font-bold ${level === 'belum' ? 'text-amber-300' : 'opacity-80'}`}>{PROOF_TEXT[level]}</p>
         </div>
         <div className="pointer-events-auto flex flex-col items-center gap-1">
           <button type="button" className="grid h-12 w-12 place-items-center" aria-label={favorite?.liked ? 'Batal suka' : 'Suka (masuk koleksi Profil)'} aria-pressed={favorite?.liked ?? false} onClick={() => toggleFavorite(card.id, 'liked')}>
@@ -107,7 +107,7 @@ export function ReelsPage() {
           <section className="grid h-full w-full place-items-center px-8 text-center text-white">
             <div>
               <h2 className="text-2xl font-black">Belum ada reel yang bisa ditampilkan</h2>
-              <p className="mt-2 text-sm opacity-80">Nyalakan "Tampilkan kartu yang belum diverifikasi" di Profil, atau setujui reel di halaman Review.</p>
+              <p className="mt-2 text-sm opacity-80">Nyalakan "Tampilkan kartu yang belum terbukti" di Profil, atau setujui reel di halaman Review.</p>
               <Link to="/profil" className="mt-5 inline-grid h-12 place-items-center rounded-xl bg-white px-5 font-bold text-black">
                 Buka Profil
               </Link>

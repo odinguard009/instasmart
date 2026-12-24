@@ -5,7 +5,7 @@ import { Icon } from '@/components/Icon';
 import { STORY_SLIDE_MS } from '@/config/feed';
 import type { CardOf } from '@/content/schema';
 import { subTopicName, topicPaletteOf } from '@/content/lookup';
-import { effectiveStatus } from '@/domain/moderation';
+import { PROOF_TEXT, proofLevel } from '@/domain/moderation';
 import { useActions, useStore } from '@/state/store';
 import { VisualView } from '@/visuals/VisualView';
 import { classifyStoryGesture, initialStoryNav, storyNavReducer, type StoryNavAction, type StoryNavState } from './storyNav';
@@ -26,7 +26,7 @@ export function StoryViewer({ stories, startIndex, onClose }: StoryViewerProps) 
   const story = stories[nav.position.story];
   const slide = story?.slides[nav.position.slide];
   const durationMs = slide?.durationMs ?? STORY_SLIDE_MS;
-  const draft = useStore((s) => (story ? effectiveStatus(story, s.moderation) !== 'approved' : false));
+  const level = useStore((s) => (story ? proofLevel(story, s.moderation) : undefined));
   const isLastSlide = story !== undefined && nav.position.slide === story.slides.length - 1;
   const storyId = story?.id;
 
@@ -104,7 +104,7 @@ export function StoryViewer({ stories, startIndex, onClose }: StoryViewerProps) 
           </div>
         </div>
         <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-3 pb-2 pt-8 text-[11px] leading-snug text-white">
-          {draft && <p className="mb-1 font-bold text-amber-300">Belum diverifikasi: cek sumbernya sebelum dihafal.</p>}
+          {level && <p className={`mb-1 font-bold ${level === 'belum' ? 'text-amber-300' : 'opacity-90'}`}>{PROOF_TEXT[level]}</p>}
           <p className="opacity-90">
             Sumber: {story.source.title}, {story.source.reference}
           </p>

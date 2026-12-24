@@ -38,7 +38,7 @@ export function TryoutStart({ onStart }: { onStart: (mode: TryoutMode, timer: bo
       <section className="space-y-1.5 rounded-xl bg-warn/15 p-3 text-xs text-warn" aria-label="Catatan penting">
         <p className="font-bold">Baca dulu, jujur ya</p>
         <ul className="list-disc space-y-1 pl-4">
-          <li>Semua soal adalah draf buatan AI dan belum diverifikasi manusia. Cek pasal ke teks resmi sebelum dihafal.</li>
+          <li>Soal dibuat dengan AI dan belum ditinjau ahli. Soal SKB dan TWK hanya diambil dari kartu yang kuncinya sudah dicocokkan AI dengan teks sumber. TKP, TOEFL, TIU, dan psikotes adalah latihan tanpa sumber resmi; skor TKP adalah penilaian AI, bukan kunci resmi.</li>
           <li>SKD resmi 2026 adalah 110 soal (TWK 30, TIU 35, TKP 45; 100 menit). Komposisi 100 soal di sini hanya perkiraan proporsional.</li>
           <li>
             Materi SKB mengacu materi pokok CAT Analis Perkara Peradilan MA 2024 (materi 2026 belum terbit), disesuaikan ke KUHP

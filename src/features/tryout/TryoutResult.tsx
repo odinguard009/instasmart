@@ -1,4 +1,5 @@
 import { TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
+import { PROOF_TEXT } from '@/domain/moderation';
 import { scoreTryout, type TryoutQuestion } from '@/domain/tryout';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -92,8 +93,8 @@ export function TryoutResult({ mode, seed, questions, answers, save, onRestart, 
               )}
               <p className="text-xs text-muted"><span className="font-bold">Rujukan: </span>{q.explanation}</p>
               <p className="text-xs text-muted">Sumber: {q.sourceLabel}</p>
-              {q.needsVerification && (
-                <p className="rounded-lg bg-warn/15 px-2.5 py-1.5 text-xs font-semibold text-warn">Belum diverifikasi: cek sumbernya sebelum dihafal.</p>
+              {q.proof && (
+                <p className={q.proof === 'belum' ? 'rounded-lg bg-warn/15 px-2.5 py-1.5 text-xs font-semibold text-warn' : 'text-xs text-muted'}>{PROOF_TEXT[q.proof]}.</p>
               )}
             </li>
           );

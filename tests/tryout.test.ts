@@ -49,10 +49,10 @@ describe('buildTryout', () => {
     expect(a).not.toEqual(b);
   });
 
-  it('mode default (gabungan) tidak memakai cadangan: semua soal punya penjelasan bahasa bayi', () => {
+  it('mode default (gabungan): soal di luar SKB punya penjelasan bahasa bayi', () => {
     for (let n = 0; n < 20; n++) {
       const qs = buildTryout(source, 'gabungan', createRng(`s${n}`));
-      expect(qs.filter((q) => !q.simple)).toHaveLength(0);
+      expect(qs.filter((q) => q.section !== 'skb' && !q.simple)).toHaveLength(0);
     }
   });
 
@@ -141,15 +141,19 @@ describe('bank soal terkurasi', () => {
   it.each(['gabungan', 'skd'] as const)('mode %s tidak memakai soal cadangan di 20 seed berbeda', (mode) => {
     for (let i = 0; i < 20; i++) {
       const qs = buildTryout(source, mode, createRng(`bank-${mode}-${i}`));
-      const tanpaSederhana = qs.filter((q) => !q.generated && !q.simple);
+      const tanpaSederhana = qs.filter((q) => !q.generated && q.section !== 'skb' && !q.simple);
       expect(tanpaSederhana.map((q) => q.id)).toEqual([]);
     }
   });
 
-  it('mode skb: soal cadangan hanya menutup selisih bank terkurasi, tidak lebih', () => {
-    const selisih = Math.max(0, TRYOUT_CONFIG.modes.skb.counts.skb - bySection('skb').length);
-    const qs = buildTryout(source, 'skb', createRng('bank-skb'));
-    expect(qs.filter((q) => !q.simple).length).toBeLessThanOrEqual(selisih + 5);
+  it('setiap mode terisi penuh, dan SKB serta TWK hanya berisi kartu yang kuncinya terbukti', () => {
+    for (const mode of modes) {
+      for (let i = 0; i < 5; i++) {
+        const qs = buildTryout(source, mode, createRng(`bukti-${mode}-${i}`));
+        expect(qs.length).toBe(modeTotal(mode));
+        expect(qs.filter((q) => (q.section === 'skb' || q.section === 'twk') && q.proof !== 'ai').map((q) => q.id)).toEqual([]);
+      }
+    }
   });
 
   it('bank terkurasi cukup untuk kebutuhan mode gabungan dan skd per bagian', () => {

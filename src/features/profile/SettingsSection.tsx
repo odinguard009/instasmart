@@ -46,8 +46,8 @@ export function SettingsSection() {
       />
 
       <Toggle
-        label="Tampilkan kartu yang belum diverifikasi"
-        hint="Jika dimatikan, hanya kartu yang sudah kamu setujui di halaman Review yang muncul (mulai rencana feed berikutnya)."
+        label="Tampilkan kartu yang belum terbukti"
+        hint="Jika dimatikan, kartu yang belum dicocokkan dengan sumber disembunyikan (mulai rencana feed berikutnya). Soal latihan TIU, psikotes, TOEFL, dan TKP tetap muncul."
         checked={settings.showUnverified}
         onChange={(showUnverified) => updateSettings({ showUnverified })}
       />

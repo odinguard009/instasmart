@@ -1,6 +1,7 @@
 /** Perakitan dan penilaian Tryout. Fungsi murni: seluruh keacakan datang dari `rng`. */
 import { SECTION_LABEL, TRYOUT_CONFIG, type TryoutMode, type TryoutSection } from '@/config/tryout';
 import type { Card, CardOf } from '@/content/schema';
+import { proofLevel, type ProofLevel } from './moderation';
 import { shuffle, type Rng } from '@/lib/rng';
 import { generatePsikotes } from './psikotesGenerator';
 import { generateTiu, type GeneratedQuestion } from './tiuGenerator';
@@ -20,7 +21,8 @@ export interface TryoutQuestion {
   /** Penjelasan "bahasa bayi". Kosong bila soal berasal dari cadangan tanpa versi sederhana. */
   simple?: string;
   sourceLabel: string;
-  needsVerification: boolean;
+  /** Tingkat bukti kunci jawaban; soal buatan program tidak punya (kuncinya dihitung). */
+  proof?: ProofLevel;
   /** Soal buatan program: kunci dihitung, bukan dari kartu. */
   generated: boolean;
   /** Figural bergambar: data figur untuk dirender (opsi tetap berupa deskripsi teks). */
@@ -72,7 +74,7 @@ export function fromCard(card: QuizCard, section: TryoutSection, rng: Rng): Tryo
     explanation: card.explanation,
     simple: card.simpleExplanation,
     sourceLabel: card.source.reference ? `${card.source.title}, ${card.source.reference}` : card.source.title,
-    needsVerification: card.needsVerification === true || card.status !== 'approved',
+    proof: proofLevel(card),
     generated: false,
   };
 }
@@ -92,7 +94,6 @@ function fromFiguralVisual(n: number, v: FiguralVisual): TryoutQuestion {
     explanation: v.explanation,
     simple: v.simple,
     sourceLabel: 'Figural TIU bergambar buatan program; kunci dihitung dari pola sisi dan warna',
-    needsVerification: false,
     generated: true,
     figure: { stem: v.stem, options: v.options },
   };
@@ -109,10 +110,12 @@ function fromGenerated(section: 'tiu' | 'psikotes', n: number, rng: Rng, g: Gene
     explanation: g.explanation,
     simple: g.simple,
     sourceLabel: GENERATED_SOURCE[section],
-    needsVerification: false,
     generated: true,
   };
 }
+
+/** Bagian yang hanya boleh memakai kartu berkunci terbukti. TKP dan TOEFL tidak punya sumber hukum untuk dikutip. */
+const PROVEN_ONLY: ReadonlySet<TryoutSection> = new Set<TryoutSection>(['twk', 'skb']);
 
 /** Pilih `count` kartu: kartu dengan penjelasan sederhana lebih dulu, cadangan menyusul bila kurang. */
 function drawCards(pool: QuizCard[], count: number, rng: Rng): QuizCard[] {
@@ -127,7 +130,9 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
   for (const card of source.cards) {
     if (!isEligible(card, source.excludeIds)) continue;
     const section = sectionOf(card, source);
-    if (section && section !== 'tiu' && section !== 'psikotes') pools[section].push(card);
+    if (!section || section === 'tiu' || section === 'psikotes') continue;
+    if (PROVEN_ONLY.has(section) && !card.verification) continue;
+    pools[section].push(card);
   }
   const out: TryoutQuestion[] = [];
   for (const section of SECTIONS) {
@@ -141,7 +146,9 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
     } else if (section === 'psikotes') {
       generatePsikotes(need, rng).forEach((g, n) => out.push(fromGenerated('psikotes', n + 1, rng, g)));
     } else {
-      for (const card of drawCards(pools[section], need, rng)) out.push(fromCard(card, section, rng));
+      // SKB diambil acak dari seluruh bank terbukti: bank berpenjelasan sederhananya terlalu kecil, soal akan berulang.
+      const picked = section === 'skb' ? shuffle(pools.skb, rng).slice(0, need) : drawCards(pools[section], need, rng);
+      for (const card of picked) out.push(fromCard(card, section, rng));
     }
   }
   return out;

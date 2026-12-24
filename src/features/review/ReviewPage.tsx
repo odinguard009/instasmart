@@ -13,6 +13,8 @@ import { useActions, useStore } from '@/state/store';
 const STATUS_LABELS: Record<EffectiveStatus, string> = { draft: 'Draft', approved: 'Disetujui', reported: 'Dilaporkan' };
 const STATUS_STYLES: Record<EffectiveStatus, string> = { draft: 'bg-warn/15 text-warn', approved: 'bg-good/15 text-good', reported: 'bg-bad/15 text-bad' };
 type Filter = EffectiveStatus | 'semua';
+/** Merender ribuan baris sekaligus membekukan ponsel, jadi daftar dimuat bertahap. */
+const PAGE_SIZE = 50;
 const FILTERS: Filter[] = ['semua', 'draft', 'approved', 'reported'];
 
 /** Ringkasan isi kartu untuk diperiksa terhadap sumber. */
@@ -87,6 +89,7 @@ export function ReviewPage() {
   const moderation = useStore((s) => s.moderation);
   const [filter, setFilter] = useState<Filter>('semua');
   const [text, setText] = useState('');
+  const [limit, setLimit] = useState(PAGE_SIZE);
   const [reporting, setReporting] = useState<Card | null>(null);
 
   const rows = useMemo(() => library.cards.map((card) => ({ card, status: effectiveStatus(card, moderation) })), [moderation]);
@@ -110,7 +113,7 @@ export function ReviewPage() {
         <p className="px-3 text-xs text-muted">Cocokkan isi kartu dengan sumber resminya. Tandai terverifikasi hanya setelah kamu sendiri memeriksanya.</p>
         <div className="no-scrollbar mt-2 flex gap-2 overflow-x-auto px-3" role="group" aria-label="Filter status">
           {FILTERS.map((key) => (
-            <button key={key} type="button" aria-pressed={filter === key} onClick={() => setFilter(key)} className={`h-11 shrink-0 rounded-full px-3.5 text-sm font-semibold ${filter === key ? 'bg-ink text-bg' : 'bg-raised'}`}>
+            <button key={key} type="button" aria-pressed={filter === key} onClick={() => { setFilter(key); setLimit(PAGE_SIZE); }} className={`h-11 shrink-0 rounded-full px-3.5 text-sm font-semibold ${filter === key ? 'bg-ink text-bg' : 'bg-raised'}`}>
               {key === 'semua' ? 'Semua' : STATUS_LABELS[key]} · {counts[key]}
             </button>
           ))}
@@ -118,17 +121,22 @@ export function ReviewPage() {
         <label className="mx-3 mt-2 flex h-10 items-center gap-2 rounded-xl bg-raised px-3">
           <Icon name="search" className="h-4 w-4 text-muted" />
           <span className="sr-only">Cari kartu</span>
-          <input type="search" value={text} onChange={(event) => setText(event.target.value)} placeholder="Cari kartu" className="h-full w-full bg-transparent text-sm outline-none placeholder:text-muted" />
+          <input type="search" value={text} onChange={(event) => { setText(event.target.value); setLimit(PAGE_SIZE); }} placeholder="Cari kartu" className="h-full w-full bg-transparent text-sm outline-none placeholder:text-muted" />
         </label>
       </header>
       {shown.length === 0 ? (
         <p className="p-8 text-center text-sm text-muted">Tidak ada kartu pada filter ini.</p>
       ) : (
         <ul>
-          {shown.map(({ card, status }) => (
+          {shown.slice(0, limit).map(({ card, status }) => (
             <ReviewItem key={card.id} card={card} status={status} onReport={() => setReporting(card)} />
           ))}
         </ul>
+      )}
+      {shown.length > limit && (
+        <button type="button" className="mx-4 my-3 h-11 w-[calc(100%-2rem)] rounded-xl bg-raised text-sm font-semibold" onClick={() => setLimit(limit + PAGE_SIZE)}>
+          Muat {Math.min(PAGE_SIZE, shown.length - limit)} lagi ({shown.length - limit} tersisa)
+        </button>
       )}
       {reporting && <ReportDialog card={reporting} onClose={() => setReporting(null)} />}
     </div>

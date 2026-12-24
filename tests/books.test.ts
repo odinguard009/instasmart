@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { bookSchema, checkBookQuotes } from '../src/content/books';
 import { library } from '../src/content';
+import { practicePool } from '../src/domain/practice';
 
 const books = Object.values(import.meta.glob<unknown>('../content/books/*.json', { eager: true, import: 'default' })).map((raw) => bookSchema.parse(raw));
 const sources = import.meta.glob<string>('../content/sources/*.md', { eager: true, query: '?raw', import: 'default' });
@@ -51,6 +52,15 @@ describe('Buku', () => {
           expect(covered, `${chapter.id}: ${heading.judul} (Pasal ${heading.pasal}-${end})`).toBe(true);
         });
       }
+    }
+  });
+
+  it('tiap bab punya soal yang benar-benar tampil di latihan', () => {
+    for (const chapter of books.flatMap((b) => b.bab)) {
+      const ids = new Set(chapter.latihan);
+      const pool = practicePool(library.cards.filter((c) => ids.has(c.id)), {});
+      const articles = number(chapter.sampai ?? '') - number(chapter.dari ?? '') + 1;
+      expect(pool.length, chapter.id).toBeGreaterThanOrEqual(articles <= 10 ? 1 : 3);
     }
   });
 

@@ -99,13 +99,13 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## kuhper-3
 
-- [x] kuhper-3-1: Bab I (Pasal 1233-1312) — Perikatan pada umumnya, 15 pokok, 31 soal
-- [x] kuhper-3-2: Bab II (Pasal 1313-1351) — Perikatan yang lahir dari kontrak atau persetujuan, 11 pokok, 30 soal
+- [x] kuhper-3-1: Bab I (Pasal 1233-1312) — Perikatan pada umumnya, 17 pokok, 31 soal
+- [x] kuhper-3-2: Bab II (Pasal 1313-1351) — Perikatan yang lahir dari kontrak atau persetujuan, 14 pokok, 30 soal
 - [x] kuhper-3-3: Bab III (Pasal 1352-1380) — Perikatan yang lahir karena undang-undang, 9 pokok, 34 soal
 - [x] kuhper-3-4: Bab IV (Pasal 1381-1456) — Hapusnya perikatan, 12 pokok, 15 soal
-- [x] kuhper-3-5: Bab V (Pasal 1457-1540) — Jual beli, 10 pokok, 13 soal
+- [x] kuhper-3-5: Bab V (Pasal 1457-1540) — Jual beli, 12 pokok, 13 soal
 - [x] kuhper-3-6: Bab VI (Pasal 1541-1546) — Tukar-menukar, 3 pokok, 3 soal
-- [x] kuhper-3-7: Bab VII (Pasal 1547-1600) — Sewa-menyewa, 6 pokok, 9 soal
+- [x] kuhper-3-7: Bab VII (Pasal 1547-1600) — Sewa-menyewa, 7 pokok, 9 soal
 - [x] kuhper-3-8: Bab VIIA (Pasal 1601-1617) — Persetujuan untuk melakukan pekerjaan, 9 pokok, 3 soal
 - [x] kuhper-3-9: Bab VIII (Pasal 1618-1652) — Perseroan perdata, 6 pokok, 5 soal
 - [x] kuhper-3-10: Bab IX (Pasal 1653-1665) — Badan hukum (perkumpulan), 5 pokok, 4 soal
@@ -113,8 +113,8 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [x] kuhper-3-12: Bab XI (Pasal 1694-1739) — Penitipan barang, 6 pokok, 4 soal
 - [x] kuhper-3-13: Bab XII (Pasal 1740-1753) — Pinjam pakai, 5 pokok, 6 soal
 - [x] kuhper-3-14: Bab XIII (Pasal 1754-1769) — Pinjam pakai habis (verbruiklening), 6 pokok, 4 soal
-- [x] kuhper-3-15: Bab XIV (Pasal 1770-1773) — Bunga tetap atau bunga abadi, 2 pokok, 1 soal
-- [x] kuhper-3-16: Bab XV (Pasal 1774-1791) — Persetujuan untung-untungan, 5 pokok, 2 soal
+- [x] kuhper-3-15: Bab XIV (Pasal 1770-1773) — Bunga tetap atau bunga abadi, 2 pokok, 2 soal
+- [x] kuhper-3-16: Bab XV (Pasal 1774-1791) — Persetujuan untung-untungan, 5 pokok, 3 soal
 - [x] kuhper-3-17: Bab XVI (Pasal 1792-1819) — Pemberian kuasa, 8 pokok, 8 soal
 - [x] kuhper-3-18: Bab XVII (Pasal 1820-1850) — Penanggungan (borgtocht), 7 pokok, 7 soal
 - [x] kuhper-3-19: Bab XVIII (Pasal 1851-1864) — Perdamaian, 6 pokok, 4 soal

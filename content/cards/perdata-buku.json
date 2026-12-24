@@ -306,7 +306,7 @@
     "options": [
       "antara pihak-pihak yang membuatnya",
       "setelah diumumkan dalam berita resmi negara",
-      "terhadap ahli waris dan tetangga para pihak",
+      "terhadap ahli waris dan kenalan para pihak",
       "bagi semua orang yang mengetahui isinya"
     ],
     "answerIndex": 0,
@@ -1688,14 +1688,47 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Dalam perjanjian bunga abadi, pemberi pinjaman menerima bunga atas uang pokok yang…",
+    "question": "Boleh diperjanjikan bahwa pengangsuran bunga abadi tidak dilakukan sebelum waktu tertentu, yang tidak boleh lebih lama dari…",
     "options": [
-      "tidak akan dimintanya kembali",
-      "berkurang setiap kali bunga dibayar",
-      "harus dikembalikan dalam satu tahun",
-      "dijamin dengan hipotek oleh negara"
+      "sepuluh tahun",
+      "lima tahun sejak pembayaran bunga pertama",
+      "dua puluh tahun",
+      "tiga puluh tahun sejak perjanjian"
     ],
     "answerIndex": 0,
+    "explanation": "KUH Perdata Pasal 1771: Bunga ini pada hakikatnya dapat diangsur. Hanya kedua belah pihak dapat mengadakan persetujuan bahwa pengangsuran itu boleh dilakukan sebelum lewat waktu tertentu, yang tidak boleh ditetapkan lebih lama dan sepuluh tahun",
+    "source": {
+      "title": "Kitab Undang-Undang Hukum Perdata",
+      "reference": "KUH Perdata Pasal 1771"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1771",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Bunga ini pada hakikatnya dapat diangsur. Hanya kedua belah pihak dapat mengadakan persetujuan bahwa pengangsuran itu boleh dilakukan sebelum lewat waktu tertentu, yang tidak boleh ditetapkan lebih lama dan sepuluh tahun"
+        }
+      ]
+    }
+  },
+  {
+    "id": "perdata-bk-kuhper-3-15-2",
+    "type": "quiz",
+    "topicId": "perdata",
+    "subTopicId": "perjanjian",
+    "account": "bw.receh",
+    "question": "Dalam perjanjian bunga abadi, pemberi pinjaman menerima bunga atas uang pokok yang…",
+    "options": [
+      "dijamin dengan hipotek oleh negara",
+      "harus dikembalikan dalam satu tahun",
+      "berkurang setiap kali bunga dibayar",
+      "tidak akan dimintanya kembali"
+    ],
+    "answerIndex": 3,
     "explanation": "KUH Perdata Pasal 1770: Perjanjian bunga abadi ialah suatu persetujuan bahwa pihak yang memberikan pinjaman uang akan menerima pembayaran bunga atas sejumlah uang pokok yang tidak akan dimintanya kembali.",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata",
@@ -1754,12 +1787,45 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
+    "question": "Permainan olahraga seperti anggar dan lari cepat dikecualikan, tetapi Hakim dapat menolak atau mengurangi tuntutan bila…",
+    "options": [
+      "pemain yang menang masih belum dewasa menurut hukum",
+      "uang taruhan lebih dari yang sepantasnya",
+      "pertandingan tidak disaksikan oleh pejabat setempat",
+      "taruhan dilakukan tanpa akta di hadapan seorang notaris"
+    ],
+    "answerIndex": 1,
+    "explanation": "KUH Perdata Pasal 1789: Akan tetapi dalam ketentuan tersebut di atas itu tidak termasuk permainan-permainan yang dapat dipergunakan untuk olah raga, seperti, anggar, lari cepat, dan sebagainya. Meskipun demikian, Hakim dapat menolak atau mengurangi tuntutan bila menurut pendapatnya uang taruhan lebih dari yang sepantasnya.",
+    "source": {
+      "title": "Kitab Undang-Undang Hukum Perdata",
+      "reference": "KUH Perdata Pasal 1789"
+    },
+    "status": "draft",
+    "createdAt": "2026-12-24",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1789",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Akan tetapi dalam ketentuan tersebut di atas itu tidak termasuk permainan-permainan yang dapat dipergunakan untuk olah raga, seperti, anggar, lari cepat, dan sebagainya. Meskipun demikian, Hakim dapat menolak atau mengurangi tuntutan bila menurut pendapatnya uang taruhan lebih dari yang sepantasnya."
+        }
+      ]
+    }
+  },
+  {
+    "id": "perdata-bk-kuhper-3-16-3",
+    "type": "quiz",
+    "topicId": "perdata",
+    "subTopicId": "perjanjian",
+    "account": "bw.receh",
     "question": "Orang yang secara sukarela membayar kekalahan taruhan tidak boleh menuntut kembali, kecuali bila pihak yang menang…",
     "options": [
-      "ternyata lebih kaya daripada yang kalah",
+      "berpindah tempat tinggal sesudah menerima",
       "telah melakukan kecurangan atau penipuan",
-      "tidak memberikan tanda terima pembayaran",
-      "berpindah tempat tinggal sesudah menerima"
+      "ternyata lebih kaya daripada yang kalah",
+      "tidak memberikan tanda terima pembayaran"
     ],
     "answerIndex": 1,
     "explanation": "KUH Perdata Pasal 1791: Seorang yang secara sukarela membayar kekalahannya dengan uang, sekali-kali tak boleh menuntut kembali uangnya kecuali bila pihak yang menang itu telah melakukan kecurangan atau penipuan.",

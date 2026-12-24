@@ -10,7 +10,8 @@ import { mergeData, type SyncData } from '@/domain/stateSync';
 import { eligibleCards } from '@/domain/moderation';
 import { sm2Next } from '@/domain/sm2';
 import { bumpStreak } from '@/domain/streak';
-import type { DateKey } from '@/lib/date';
+import type { DateKey  } from '@/lib/date';
+import { addDays } from '@/lib/date';
 import { reviveState } from './persistence';
 import {
   type CardProgress,
@@ -116,7 +117,8 @@ export function recordAnswer(state: UserState, input: AnswerInput, today: DateKe
     ...p,
     correct: p.correct + (input.correct ? 1 : 0),
     wrong: p.wrong + (input.correct ? 0 : 1),
-    sm2: input.quality === undefined ? p.sm2 : sm2Next(p.sm2, input.quality, today),
+    // Jadwal ulang hanya sekali per kartu per hari; latihan berulang tidak boleh memajukannya berkali-kali.
+    sm2: input.quality === undefined || (p.sm2 && addDays(today, p.sm2.intervalDays) === p.sm2.dueDate) ? p.sm2 : sm2Next(p.sm2, input.quality, today),
   }));
   const delta = input.correct ? { correct: 1 } : { wrong: 1 };
   const day = state.day && {

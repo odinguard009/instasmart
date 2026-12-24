@@ -1,9 +1,13 @@
 import { Link, useParams } from 'react-router-dom';
 import { SubPageHeader } from '@/components/SubPageHeader';
+import { library } from '@/content';
+import { practicePool } from '@/domain/practice';
+import { useStore } from '@/state/store';
 import { chapterById } from './data';
 
 export function ChapterPage() {
   const { id = '' } = useParams();
+  const moderation = useStore((s) => s.moderation);
   const found = chapterById.get(id);
   if (!found) {
     return (
@@ -16,6 +20,8 @@ export function ChapterPage() {
   const { book, chapter } = found;
   const i = book.bab.indexOf(chapter);
   const next = book.bab[i + 1];
+  const ids = new Set(chapter.latihan);
+  const available = practicePool(library.cards.filter((card) => ids.has(card.id)), moderation).length;
   return (
     <div>
       <SubPageHeader title={`Bab ${chapter.no}`} fallback="/buku" />
@@ -51,9 +57,9 @@ export function ChapterPage() {
             {chapter.contoh}
           </p>
         )}
-        {chapter.latihan.length > 0 && (
+        {available > 0 && (
           <Link to={`/latihan/bab/${chapter.id}`} className="flex h-12 items-center justify-center rounded-xl bg-brand font-black text-white">
-            Latihan bab ini ({chapter.latihan.length} soal)
+            Latihan bab ini ({available} soal)
           </Link>
         )}
         {next && (

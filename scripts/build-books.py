@@ -140,6 +140,8 @@ def main():
                     if name != book['sumber']:
                         point['sumber'] = name
                     chap['pokok'].append(point)
+                    if len(f[1]) < 35 or f[1].startswith('Pengertian'):
+                        raise ValueError(f'pokok hanya label, jelaskan isinya: {f[1]!r}')
                 elif tag == 'Q':
                     pasal, anchor, q, key, wrong = f[0], f[1], f[2], f[3], f[4:]
                     assert len(wrong) == 3, 'perlu 3 pengecoh'
@@ -201,6 +203,12 @@ def main():
                 notes.append(f"Hanya penjelasan yang diubah: Pasal {', '.join(explain)}.")
             chap['status'] = ' '.join([chap.get('status', '')] + notes).strip()
     keys = [c for items in cards.values() for c in items]
+    conf = open('src/config/tryout.ts').read()
+    filler = re.compile(re.search(r'fillerTail: /(.*)/i,', conf)[1], re.I)
+    old = re.compile(re.search(r'excludedWording: /(.*)/i,', conf)[1], re.I)
+    for c in keys:
+        if any(filler.search(o) for i, o in enumerate(c['options']) if i != c['answerIndex']) or old.search(' '.join([c['question'], *c['options'], c['explanation']])):
+            errors.append(f"{c['id']}: tersaring dari latihan (pengecoh tempelan atau peraturan lama): {c['question']!r}")
     for c in keys:
         key = c['options'][c['answerIndex']]
         k, stem = words(key), words(c['question'])

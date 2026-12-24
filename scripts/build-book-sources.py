@@ -112,6 +112,10 @@ for bad, good in (('Dalarn', 'Dalam'), ('dalarn', 'dalam'), ('ancarnan', 'ancama
                   ('tqjuh', 'tujuh'), ('T\\ra', 'Tua'), ('Ttra', 'Tua'), ('dapat dipertan ggun gj awabkan', 'dapat dipertanggungjawabkan'), ('Permufalatan', 'Permufakatan'),
                   ('Pertanggunglawaban', 'Pertanggungjawaban'), ('pertanggungiawaban', 'pertanggungjawaban'), ('Baglan', 'Bagian'), ('Ketentuan p na ', 'Ketentuan pidana '), ('O0O', '000'), ('.00O,0O', '.000,00'), ('.O00', '.000'), (',0O', ',00')):
     k = k.replace(bad, good)
+# salah baca OCR yang berulang: kategori denda dan nomor ayat
+for pat, good in ((r'kategori IIL\b', 'kategori III'), (r'kategori IL\b', 'kategori II'), (r'kategori VIL\b', 'kategori VII'), (r'kategori VL\b', 'kategori VI'),
+                  (r'\bl3l\b', '(3)'), (r'\bl4l\b', '(4)'), (r'\bl5l\b', '(5)'), (r'\(41(?= )', '(4)'), (r'\(31(?= )', '(3)'), (r'\(s1(?= )', '(5)')):
+    k = re.sub(pat, good, k)
 arts = segment(k, 1, 624, lambda lab: rf'(?m)^Pasal ?{lab}$')
 headings('kuhp-2023-lengkap.md', arts, r'(?m)^(?:[Bg]a ?gian |Bagran |Par[la]?gra[lf]|Paragrad|agral ).*(?:\n.*)?')
 arts = [(lab, ' '.join(re.split(rf'\n(?:BAB [IVXL]+|BUKU |[Bg]a ?gian |Bagran |Par[la]?gra[lf] ?\d?|Paragrad|agral |I? ?TINDAK PIDANA TERHADAP)', t)[0].split()).replace('- ', '-')) for lab, t in arts]

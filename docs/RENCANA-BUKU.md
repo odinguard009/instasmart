@@ -61,17 +61,17 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [x] kuhper-1-6: Bab VI (Pasal 119-138) — Harta bersama menurut undang-undang dan pengurusannya, 5 pokok, 3 soal
 - [x] kuhper-1-7: Bab VII (Pasal 139-179) — Perjanjian kawin, 8 pokok, 4 soal
 - [x] kuhper-1-8: Bab VIII (Pasal 180-185) — Gabungan harta bersama atau perjanjian kawin pada perkawinan kedua atau selanjutnya, 3 pokok, 1 soal
-- [x] kuhper-1-9: Bab IX (Pasal 186-198) — Pemisahan harta benda, 5 pokok, 3 soal
+- [x] kuhper-1-9: Bab IX (Pasal 186-198) — Pemisahan harta benda, 6 pokok, 3 soal
 - [x] kuhper-1-10: Bab X (Pasal 199-232) — Pembubaran perkawinan, 8 pokok, 3 soal
 - [x] kuhper-1-11: Bab XI (Pasal 233-249) — Pisah meja dan ranjang, 5 pokok, 3 soal
 - [x] kuhper-1-12: Bab XII (Pasal 250-289) — Kebapakan dan asal keturunan anak-anak, 7 pokok, 3 soal
 - [x] kuhper-1-13: Bab XIII (Pasal 290-297) — Kekeluargaan sedarah dan semenda, 5 pokok, 2 soal
 - [x] kuhper-1-14: Bab XIV (Pasal 298-329) — Kekuasaan orang tua, 8 pokok, 3 soal
-- [x] kuhper-1-15: Bab XIVA (Pasal 329-329) — Penentuan, perubahan dan pencabutan tunjangan nafkah, 2 pokok, 1 soal
-- [x] kuhper-1-16: Bab XV (Pasal 330-418) — Kebelumdewasaan dan perwalian, 15 pokok, 6 soal
-- [x] kuhper-1-17: Bab XVI (Pasal 419-432) — Pendewasaan, 5 pokok, 3 soal
-- [x] kuhper-1-18: Bab XVII (Pasal 433-462) — Pengampuan, 8 pokok, 5 soal
-- [x] kuhper-1-19: Bab XVIII (Pasal 463-498) — Ketidakhadiran, 9 pokok, 3 soal
+- [x] kuhper-1-14a: Bab XIVA (Pasal 329-329) — Penentuan, perubahan dan pencabutan tunjangan nafkah, 3 pokok, 1 soal
+- [x] kuhper-1-15: Bab XV (Pasal 330-418) — Kebelumdewasaan dan perwalian, 15 pokok, 6 soal
+- [x] kuhper-1-16: Bab XVI (Pasal 419-432) — Pendewasaan, 5 pokok, 3 soal
+- [x] kuhper-1-17: Bab XVII (Pasal 433-462) — Pengampuan, 8 pokok, 5 soal
+- [x] kuhper-1-18: Bab XVIII (Pasal 463-498) — Ketidakhadiran, 9 pokok, 3 soal
 
 ## kuhper-2
 

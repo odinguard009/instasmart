@@ -19,9 +19,15 @@ PLAN_TOPIC = {
     'sejarah': ['kolonial', 'jepang', 'kemerdekaan', 'kodifikasi'],
 }
 
+def cid_of(b, v, i):
+    # Bab XIVA memakai id '14a' supaya id bab (dan id soal) sesudahnya tidak bergeser.
+    at = [x.split(':')[0] for x in v.split()].index('XIVA') if b == 'kuhper-1' else len(v)
+    return f'{b}-{i + 1}' if i < at else f'{b}-{at}a' if i == at else f'{b}-{i}'
+
+
 done = {c['id']: c for f in glob.glob('content/books/*.json') for c in json.load(open(f))['bab']}
 out, total = ['# Rencana Buku', '', 'Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.', ''], [0, 0]
-rows = {b: [(f"{b}-{i + 1}", f"Bab {x.split(':')[0]} (Pasal {x.split(':')[1]})") for i, x in enumerate(v.split())] for b, v in PLAN.items()}
+rows = {b: [(cid_of(b, v, i), f"Bab {x.split(':')[0]} (Pasal {x.split(':')[1]})") for i, x in enumerate(v.split())] for b, v in PLAN.items()}
 rows.update({b: [(f'{b}-{i + 1}', name) for i, name in enumerate(v)] for b, v in PLAN_TOPIC.items()})
 for book, items in rows.items():
     out += [f'## {book}', '']

@@ -812,7 +812,7 @@ Perkawinan bubar: oleh kematian; oleh tidak hadirnya si suami atau si isteri sel
 
 ## Pasal 200
 
-Bila suami isteri pisah meja dan ranjang, baik karena salah satu alasan dan alasan-alasan yang tercantum dalam pasal 233, maupun atas permohonan kedua belah pihak, dan perpisahan itu tetap berlangsung selama lima tahun penuh tanpa perdamaian antara kedua belah pihak. maka mereka masing-masing bebas untuk menghadapkan pihak lain ke pengadilan, dan menuntut agar perkawinan mereka dibubarkan.
+Bila suami isteri pisah meja dan ranjang, baik karena salah satu alasan dari alasan-alasan yang tercantum dalam pasal 233, maupun atas permohonan kedua belah pihak, dan perpisahan itu tetap berlangsung selama lima tahun penuh tanpa perdamaian antara kedua belah pihak. maka mereka masing-masing bebas untuk menghadapkan pihak lain ke pengadilan, dan menuntut agar perkawinan mereka dibubarkan.
 
 ## Pasal 201
 
@@ -972,7 +972,7 @@ Bila suami isteri itu kawin kembali satu sama lain, semua akibat perkawinan itu 
 
 ## Pasal 233
 
-Jika ada hal-hal yang dapat menjadi dasar untuk menuntut perceraian perkawinan, suami atau isteri berhak untuk menuntut pisah meja dan ranjang. Gugatan untuk itu dapat juga diajukan atas dasar perbuatan-perbuatan yang melampaui batas kewajaran, penganiayaan dan penghinaan kasar yang dilakukan oleh salah seorang dari suami isteri itu terhadap yang Iainnya .
+Jika ada hal-hal yang dapat menjadi dasar untuk menuntut perceraian perkawinan, suami atau isteri berhak untuk menuntut pisah meja dan ranjang. Gugatan untuk itu dapat juga diajukan atas dasar perbuatan-perbuatan yang melampaui batas kewajaran, penganiayaan dan penghinaan kasar yang dilakukan oleh salah seorang dari suami isteri itu terhadap yang lainnya .
 
 ## Pasal 234
 
@@ -1384,7 +1384,7 @@ Segala surat-surat permohonan, tuntutan, penetapan. pemberitahuan dan semua sura
 
 ## Pasal 320
 
-Anak tidak berhak menuntut kedudukan yang tetap dan orang tuanya dengan cara menyediakan segala sesuatu untuk itu sebelum ia kawin, atau dengan cara lain.
+Anak tidak berhak menuntut kedudukan yang tetap dari orang tuanya dengan cara menyediakan segala sesuatu untuk itu sebelum ia kawin, atau dengan cara lain.
 
 ## Pasal 321
 

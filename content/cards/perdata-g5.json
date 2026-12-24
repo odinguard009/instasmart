@@ -206,23 +206,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Syarat objektif perjanjian yang tidak terpenuhi menyebabkan perjanjian…",
+    "question": "Menurut Pasal 1335, persetujuan tanpa sebab atau dengan sebab yang palsu atau terlarang…",
     "options": [
       "berlaku tanpa tanda tangan",
       "sah penuh",
-      "batal demi hukum",
+      "tidaklah mempunyai kekuatan (batal)",
       "hanya ditunda",
       "menjadi hibah"
     ],
     "answerIndex": 2,
-    "explanation": "Batal demi hukum (perlu dicek).",
+    "explanation": "KUH Perdata Pasal 1335: Suatu persetujuan tanpa sebab, atau dibuat berdasarkan suatu sebab yang palsu atau yang terlarang, tidaklah mempunyai kekuatan.",
     "source": {
       "title": "Latihan buatan sendiri (KUH Perdata: Pasal 1313, 1320, 1338, 1243, 1365, 1967; daluwarsa)",
-      "reference": "KUH Perdata (BW) Buku III dan IV (perlu dicek naskah resmi)"
+      "reference": "KUH Perdata Pasal 1335"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1335 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Suatu persetujuan tanpa sebab, atau dibuat berdasarkan suatu sebab yang palsu atau yang terlarang, tidaklah mempunyai kekuatan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g5-009",
@@ -265,23 +275,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Overmacht dalam perjanjian berarti…",
+    "question": "Menurut Pasal 1245, bila debitur terhalang karena keadaan memaksa maka…",
     "options": [
       "kesepakatan yang batal",
-      "keadaan memaksa yang membebaskan debitur dari wanprestasi tertentu",
+      "tidak ada penggantian kerugian dan bunga",
       "kesalahan debitur semata",
       "keinginan kreditur",
       "perubahan harga pasar biasa dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Overmacht (perlu dicek).",
+    "explanation": "KUH Perdata Pasal 1245: Tidak ada penggantian biaya. kerugian dan bunga. bila karena keadaan memaksa atau karena hal yang terjadi secara kebetulan, debitur terhalang untuk memberikan atau berbuat sesuatu yang diwajibkan, atau melakukan suatu perbuatan yang terlarang baginya.",
     "source": {
       "title": "Latihan buatan sendiri (KUH Perdata: Pasal 1313, 1320, 1338, 1243, 1365, 1967; daluwarsa)",
-      "reference": "KUH Perdata (BW) Buku III dan IV (perlu dicek naskah resmi)"
+      "reference": "KUH Perdata Pasal 1245"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1245 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Tidak ada penggantian biaya. kerugian dan bunga. bila karena keadaan memaksa atau karena hal yang terjadi secara kebetulan, debitur terhalang untuk memberikan atau berbuat sesuatu yang diwajibkan, atau melakukan suatu perbuatan yang terlarang baginya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g5-011",
@@ -324,23 +344,33 @@
     "topicId": "perdata",
     "subTopicId": "pmh",
     "account": "bw.receh",
-    "question": "Unsur perbuatan melawan hukum menurut Pasal 1365 antara lain…",
+    "question": "Pasal 1365 KUH Perdata mewajibkan orang yang karena kesalahannya menimbulkan kerugian untuk…",
     "options": [
       "hadiah, bunga, dan denda",
       "uang, tanah, dan rumah",
       "gelar, pangkat, dan jabatan",
-      "perbuatan, melawan hukum, kesalahan, kerugian, dan hubungan kausal",
+      "menggantikan kerugian tersebut (perbuatan melanggar hukum)",
       "nama, alamat, dan tanggal lahir dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Unsur PMH (perlu dicek).",
+    "explanation": "KUH Perdata Pasal 1365: Tiap perbuatan yang melanggar hukum dan membawa kerugian kepada orang lain, mewajibkan orang yang menimbulkan kerugian itu karena kesalahannya untuk menggantikan kerugian tersebut.",
     "source": {
       "title": "Latihan buatan sendiri (KUH Perdata: Pasal 1313, 1320, 1338, 1243, 1365, 1967; daluwarsa)",
-      "reference": "KUH Perdata (BW) Buku III dan IV (perlu dicek naskah resmi)"
+      "reference": "KUH Perdata Pasal 1365"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1365 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Tiap perbuatan yang melanggar hukum dan membawa kerugian kepada orang lain, mewajibkan orang yang menimbulkan kerugian itu karena kesalahannya untuk menggantikan kerugian tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g5-013",
@@ -501,23 +531,33 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Alat bukti tulisan dalam hukum perdata yang utama adalah…",
+    "question": "Menurut Pasal 1867, pembuktian dengan tulisan dilakukan dengan…",
     "options": [
-      "akta",
+      "tulisan otentik atau tulisan di bawah tangan",
       "ramalan",
       "ucapan tetangga",
       "gosip",
       "gambar semata"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1867 KUH Perdata (perlu dicek).",
+    "explanation": "KUH Perdata Pasal 1867: Pembuktian dengan tulisan dilakukan dengan tulisan otentik atau dengan tulisan di bawah tangan.",
     "source": {
       "title": "Latihan buatan sendiri (KUH Perdata: Pasal 1313, 1320, 1338, 1243, 1365, 1967; daluwarsa)",
-      "reference": "KUH Perdata (BW) Buku III dan IV (perlu dicek naskah resmi)"
+      "reference": "KUH Perdata Pasal 1867"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1867 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Pembuktian dengan tulisan dilakukan dengan tulisan otentik atau dengan tulisan di bawah tangan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g5-020",
@@ -525,23 +565,33 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Akta otentik memiliki kekuatan pembuktian…",
+    "question": "Menurut Pasal 1870, akta otentik memberikan di antara para pihak suatu…",
     "options": [
       "hanya berlaku bagi saksi",
-      "sempurna sepanjang tidak dibuktikan sebaliknya",
+      "bukti yang sempurna tentang apa yang termuat di dalamnya",
       "hanya sebagai petunjuk semata dalam ketentuan yang berlaku",
       "tidak ada kekuatan",
       "lemah dan tidak mengikat"
     ],
     "answerIndex": 1,
-    "explanation": "Akta otentik (perlu dicek).",
+    "explanation": "KUH Perdata Pasal 1870: Bagi para pihak yang berkepentingan beserta para ahli warisnya ataupun bagi orang-orang yang mendapatkan hak dari mereka, suatu akta otentik memberikan suatu bukti yang sempurna tentang apa yang termuat di dalamnya.",
     "source": {
       "title": "Latihan buatan sendiri (KUH Perdata: Pasal 1313, 1320, 1338, 1243, 1365, 1967; daluwarsa)",
-      "reference": "KUH Perdata (BW) Buku III dan IV (perlu dicek naskah resmi)"
+      "reference": "KUH Perdata Pasal 1870"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1870 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Bagi para pihak yang berkepentingan beserta para ahli warisnya ataupun bagi orang-orang yang mendapatkan hak dari mereka, suatu akta otentik memberikan suatu bukti yang sempurna tentang apa yang termuat di dalamnya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g5-021",
@@ -794,23 +844,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Gadai menurut KUH Perdata adalah hak atas…",
+    "question": "Gadai menurut Pasal 1150 adalah hak kreditur atas…",
     "options": [
       "gedung pemerintah dalam ketentuan yang berlaku",
       "tanah negara",
       "hak paten",
-      "benda bergerak milik debitur atau pihak ketiga",
+      "suatu barang bergerak yang diserahkan sebagai jaminan atas utang",
       "saham negara"
     ],
     "answerIndex": 3,
-    "explanation": "Gadai (perlu dicek).",
+    "explanation": "KUH Perdata Pasal 1150: Gadai adalah suatu hak yang diperoleh kreditur atas suatu barang bergerak, yang diserahkan kepadanya oleh kreditur, atau oleh kuasanya, sebagai jaminan atas utangnya, dan yang memberi wewenang kepada kreditur untuk mengambil pelunasan piutangnya dan barang itu dengan mendahalui kreditur-kreditur lain; dengan pengecualian biaya penjualan sebagai pelaksanaan putusan atas tuntutan mengenai pemilikan atau penguasaan, dan biaya penyelamatan barang itu, yang dikeluarkan setelah",
     "source": {
       "title": "Latihan buatan sendiri (KUH Perdata: Pasal 1313, 1320, 1338, 1243, 1365, 1967; daluwarsa)",
-      "reference": "KUH Perdata (BW) Buku III dan IV (perlu dicek naskah resmi)"
+      "reference": "KUH Perdata Pasal 1150"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1150 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Gadai adalah suatu hak yang diperoleh kreditur atas suatu barang bergerak, yang diserahkan kepadanya oleh kreditur, atau oleh kuasanya, sebagai jaminan atas utangnya, dan yang memberi wewenang kepada kreditur untuk mengambil pelunasan piutangnya dan barang itu dengan mendahalui kreditur-kreditur lain; dengan pengecualian biaya penjualan sebagai pelaksanaan putusan atas tuntutan mengenai pemilikan atau penguasaan, dan biaya penyelamatan barang itu, yang dikeluarkan setelah barang itu sebagai gadai dan yang harus didahulukan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g5-029",
@@ -866,23 +926,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Bunga atas utang dapat dipersyaratkan apabila…",
+    "question": "Menurut Pasal 1765, bunga atas peminjaman uang boleh dikenakan bila…",
     "options": [
       "tidak tercantum sama sekali",
       "ditetapkan hakim semata",
       "ditentukan kepala desa",
-      "diperjanjikan secara sah",
+      "dibuat syarat bahwa atas pinjaman itu akan dibayar bunga",
       "tidak disepakati"
     ],
     "answerIndex": 3,
-    "explanation": "Bunga (perlu dicek).",
+    "explanation": "KUH Perdata Pasal 1765: Untuk peminjaman uang atau barang yang habis dalam pemakaian, diperbolehkan membuat syarat bahwa atas pinjaman itu akan dibayar bunga.",
     "source": {
       "title": "Latihan buatan sendiri (KUH Perdata: Pasal 1313, 1320, 1338, 1243, 1365, 1967; daluwarsa)",
-      "reference": "KUH Perdata (BW) Buku III dan IV (perlu dicek naskah resmi)"
+      "reference": "KUH Perdata Pasal 1765"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1765 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Untuk peminjaman uang atau barang yang habis dalam pemakaian, diperbolehkan membuat syarat bahwa atas pinjaman itu akan dibayar bunga."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g5-032",

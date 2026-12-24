@@ -5,23 +5,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Syarat sah perjanjian menurut Pasal 1320 KUHPerdata antara lain…",
+    "question": "Menurut Pasal 1320 KUH Perdata, syarat sah perjanjian antara lain…",
     "options": [
       "pembayaran di muka",
-      "kesepakatan dan kecakapan para pihak",
+      "kesepakatan dan kecakapan untuk membuat perikatan",
       "materai khusus",
       "persetujuan tetangga dan lainnya",
       "saksi tiga orang"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 1320 memuat empat syarat sah.",
+    "explanation": "KUH Perdata Pasal 1320: Supaya terjadi persetujuan yang sah, perlu dipenuhi empat syarat; kesepakatan mereka yang mengikatkan dirinya; kecakapan untuk membuat suatu perikatan; suatu pokok persoalan tertentu; suatu sebab yang tidak terlarang.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1320"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1320 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Supaya terjadi persetujuan yang sah, perlu dipenuhi empat syarat; kesepakatan mereka yang mengikatkan dirinya; kecakapan untuk membuat suatu perikatan; suatu pokok persoalan tertentu; suatu sebab yang tidak terlarang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-002",
@@ -64,23 +74,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Itikad baik dalam pelaksanaan perjanjian diatur dalam Pasal…",
+    "question": "Persetujuan harus dilaksanakan dengan itikad baik. Ini diatur dalam Pasal…",
     "options": [
-      "1338 ayat (3)",
+      "1338 ayat (3): persetujuan harus dilaksanakan dengan itikad baik",
       "1365 menurut ketentuan lain",
       "1233",
       "1320",
       "1870"
     ],
     "answerIndex": 0,
-    "explanation": "Pasal 1338 ayat (3).",
+    "explanation": "KUH Perdata Pasal 1338 ayat (3): Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya. Persetujuan itu tidak dapat ditarik kembali selain dengan kesepakatan kedua belah pihak, atau karena alasan-alasan yang ditentukan oleh undang-undang. Persetujuan harus dilaksanakan dengan itikad baik.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1338 ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1338 ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya. Persetujuan itu tidak dapat ditarik kembali selain dengan kesepakatan kedua belah pihak, atau karena alasan-alasan yang ditentukan oleh undang-undang. Persetujuan harus dilaksanakan dengan itikad baik."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-004",
@@ -136,23 +156,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Pihak yang lalai dapat dinyatakan lalai melalui…",
+    "question": "Menurut Pasal 1238 KUH Perdata, debitur dinyatakan lalai dengan…",
     "options": [
       "undian",
       "pesan telepon tanpa catatan",
-      "somasi atau surat peringatan",
+      "surat perintah, akta sejenis, atau berdasarkan kekuatan perikatan sendiri",
       "pengumuman di koran tanpa surat",
       "lewat tetangga"
     ],
     "answerIndex": 2,
-    "explanation": "Somasi.",
+    "explanation": "KUH Perdata Pasal 1238: Debitur dinyatakan lalai dengan surat perintah, atau dengan akta sejenis itu, atau berdasarkan kekuatan dari perikatan sendiri, yaitu bila perikatan ini mengakibatkan debitur harus dianggap lalai dengan lewatnya waktu yang ditentukan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1238"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1238 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Debitur dinyatakan lalai dengan surat perintah, atau dengan akta sejenis itu, atau berdasarkan kekuatan dari perikatan sendiri, yaitu bila perikatan ini mengakibatkan debitur harus dianggap lalai dengan lewatnya waktu yang ditentukan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-007",
@@ -302,23 +332,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Asas pacta sunt servanda menekankan bahwa perjanjian…",
+    "question": "Asas pacta sunt servanda: persetujuan yang dibuat sesuai undang-undang…",
     "options": [
       "berlaku sementara",
       "harus dibayar lebih",
       "tidak mengikat",
       "dapat dibatalkan sepihak",
-      "wajib ditaati"
+      "berlaku sebagai undang-undang bagi mereka yang membuatnya"
     ],
     "answerIndex": 4,
-    "explanation": "Pacta sunt servanda.",
+    "explanation": "KUH Perdata Pasal 1338: Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya. Persetujuan itu tidak dapat ditarik kembali selain dengan kesepakatan kedua belah pihak, atau karena alasan-alasan yang ditentukan oleh undang-undang. Persetujuan harus dilaksanakan dengan itikad baik.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1338"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1338 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya. Persetujuan itu tidak dapat ditarik kembali selain dengan kesepakatan kedua belah pihak, atau karena alasan-alasan yang ditentukan oleh undang-undang. Persetujuan harus dilaksanakan dengan itikad baik."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-013",
@@ -326,23 +366,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Perjanjian yang objeknya tidak tertentu dapat…",
+    "question": "Menurut Pasal 1335, persetujuan tanpa sebab atau dengan sebab yang palsu atau terlarang…",
     "options": [
       "diganti secara lisan",
       "dipidana",
       "menjadi undang-undang",
-      "batal demi hukum",
+      "tidaklah mempunyai kekuatan (batal)",
       "berlaku penuh"
     ],
     "answerIndex": 3,
-    "explanation": "Objek tertentu sebagai syarat.",
+    "explanation": "KUH Perdata Pasal 1335: Suatu persetujuan tanpa sebab, atau dibuat berdasarkan suatu sebab yang palsu atau yang terlarang, tidaklah mempunyai kekuatan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1335"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1335 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Suatu persetujuan tanpa sebab, atau dibuat berdasarkan suatu sebab yang palsu atau yang terlarang, tidaklah mempunyai kekuatan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-014",
@@ -490,23 +540,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Perjanjian yang dibuat oleh orang yang belum dewasa dapat…",
+    "question": "Menurut Pasal 1330 KUH Perdata, yang tak cakap untuk membuat persetujuan antara lain…",
     "options": [
       "menjadi wajib",
       "dipidana",
       "dibayar negara",
-      "dimintakan pembatalan",
+      "anak yang belum dewasa dan orang yang ditaruh di bawah pengampuan",
       "berlaku otomatis sesuai ketentuan"
     ],
     "answerIndex": 3,
-    "explanation": "Ketidakcakapan.",
+    "explanation": "KUH Perdata Pasal 1330: Yang tak cakap untuk membuat persetujuan adalah; anak yang belum dewasa; orang yang ditaruh di bawah pengampuan; perempuan yang telah kawin dalam hal-hal yang ditentukan undang-undang dan pada umumnya semua orang yang oleh undang-undang dilarang untuk membuat persetujuan tertentu.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1330"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1330 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Yang tak cakap untuk membuat persetujuan adalah; anak yang belum dewasa; orang yang ditaruh di bawah pengampuan; perempuan yang telah kawin dalam hal-hal yang ditentukan undang-undang dan pada umumnya semua orang yang oleh undang-undang dilarang untuk membuat persetujuan tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-019",
@@ -549,7 +609,7 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Hapusnya perikatan karena pembayaran dinamakan…",
+    "question": "Menurut Pasal 1381, perikatan hapus antara lain karena…",
     "options": [
       "pengalihan utang",
       "kompensasi tanpa dasar",
@@ -558,14 +618,24 @@
       "pembayaran"
     ],
     "answerIndex": 4,
-    "explanation": "Hapusnya perikatan.",
+    "explanation": "KUH Perdata Pasal 1381: Perikatan hapus; karena pembayaran; karena penawaran pembayaran tunai, diikuti dengan penyimpanan atau penitipan; karena pembaruan utang; karena perjumpaan utang atau kompensasi; karena percampuran utang; karena pembebasan utang; karena musnahnya barang yang terutang; karena kebatalan atau pembatalan; karena berlakunya suatu syarat pembatalan, yang diatur dalam Bab I buku ini;dan karena lewat waktu, yang akan diatur dalam suatu bab sendiri.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1381"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1381 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Perikatan hapus; karena pembayaran; karena penawaran pembayaran tunai, diikuti dengan penyimpanan atau penitipan; karena pembaruan utang; karena perjumpaan utang atau kompensasi; karena percampuran utang; karena pembebasan utang; karena musnahnya barang yang terutang; karena kebatalan atau pembatalan; karena berlakunya suatu syarat pembatalan, yang diatur dalam Bab I buku ini;dan karena lewat waktu, yang akan diatur dalam suatu bab sendiri."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-021",
@@ -831,23 +901,33 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Hibah adalah pemberian barang secara cuma-cuma yang berlaku ketika…",
+    "question": "Menurut Pasal 1666, penghibahan adalah penyerahan barang oleh penghibah secara…",
     "options": [
-      "penghibah masih hidup dan dibuat dengan akta",
+      "cuma-cuma, tanpa dapat menariknya kembali",
       "pemberi tidak sadar",
       "penerima sudah meninggal dan lainnya",
       "tanpa akta",
       "penerima tidak setuju"
     ],
     "answerIndex": 0,
-    "explanation": "Hibah.",
+    "explanation": "KUH Perdata Pasal 1666: Penghibahan adalah suatu persetujuan dengan mana seorang penghibah menyerahkan suatu barang secara cuma-cuma, tanpa dapat menariknya kembali, untuk kepentingan seseorang yang menerima penyerahan barang itu. Undang-undang hanya mengakui penghibahanpenghibahan antara orang-orang yang masih hidup.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1666"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1666 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Penghibahan adalah suatu persetujuan dengan mana seorang penghibah menyerahkan suatu barang secara cuma-cuma, tanpa dapat menariknya kembali, untuk kepentingan seseorang yang menerima penyerahan barang itu. Undang-undang hanya mengakui penghibahanpenghibahan antara orang-orang yang masih hidup."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-030",
@@ -1174,23 +1254,33 @@
     "topicId": "perdata",
     "subTopicId": "pmh",
     "account": "bw.receh",
-    "question": "Pelaku PMH yang bersalah wajib…",
+    "question": "Pasal 1365 KUH Perdata mewajibkan orang yang karena kesalahannya menimbulkan kerugian untuk…",
     "options": [
-      "mengganti kerugian",
+      "menggantikan kerugian tersebut (perbuatan melanggar hukum)",
       "meminta maaf di media saja",
       "menyerahkan jabatan",
       "membayar pajak",
       "menjalani pidana penjara saja"
     ],
     "answerIndex": 0,
-    "explanation": "Kewajiban ganti rugi.",
+    "explanation": "KUH Perdata Pasal 1365: Tiap perbuatan yang melanggar hukum dan membawa kerugian kepada orang lain, mewajibkan orang yang menimbulkan kerugian itu karena kesalahannya untuk menggantikan kerugian tersebut.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1365"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1365 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Tiap perbuatan yang melanggar hukum dan membawa kerugian kepada orang lain, mewajibkan orang yang menimbulkan kerugian itu karena kesalahannya untuk menggantikan kerugian tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-042",
@@ -1198,23 +1288,33 @@
     "topicId": "perdata",
     "subTopicId": "pmh",
     "account": "bw.receh",
-    "question": "Perbuatan melawan hukum yang dilakukan dengan sengaja disebut…",
+    "question": "Menurut Pasal 1366, orang bertanggung jawab juga atas kerugian yang disebabkan…",
     "options": [
       "kebetulan",
       "kelalaian",
-      "kesengajaan",
+      "kelalaian atau kesembronoannya",
       "paksaan",
       "kekhilafan sesuai ketentuan"
     ],
     "answerIndex": 2,
-    "explanation": "Kesalahan dalam PMH.",
+    "explanation": "KUH Perdata Pasal 1366: Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1366"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1366 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-043",
@@ -1222,23 +1322,33 @@
     "topicId": "perdata",
     "subTopicId": "pmh",
     "account": "bw.receh",
-    "question": "Kelalaian dalam PMH berarti…",
+    "question": "Menurut Pasal 1366, orang bertanggung jawab juga atas kerugian yang disebabkan…",
     "options": [
       "tidak melakukan apa pun menurut ketentuan lain",
-      "kurang hati-hati sehingga menimbulkan kerugian",
+      "kelalaian atau kesembronoannya",
       "membela diri",
       "menunjukkan bukti",
       "sengaja merugikan"
     ],
     "answerIndex": 1,
-    "explanation": "Kelalaian.",
+    "explanation": "KUH Perdata Pasal 1366: Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1366"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1366 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Setiap orang bertanggung jawab, bukan hanya atas kerugian yang disebabkan perbuatan-perbuatan, melainkan juga atas kerugian yang disebabkan kelalaian atau kesembronoannya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-044",
@@ -1270,23 +1380,33 @@
     "topicId": "perdata",
     "subTopicId": "pmh",
     "account": "bw.receh",
-    "question": "Overmacht (keadaan memaksa) dapat menghapus…",
+    "question": "Menurut Pasal 1245, bila debitur terhalang karena keadaan memaksa maka…",
     "options": [
       "hak pilih dan lainnya",
       "hak waris",
       "hak milik",
       "hak merek",
-      "kewajiban ganti rugi tertentu"
+      "tidak ada penggantian kerugian dan bunga"
     ],
     "answerIndex": 4,
-    "explanation": "Keadaan memaksa.",
+    "explanation": "KUH Perdata Pasal 1245: Tidak ada penggantian biaya. kerugian dan bunga. bila karena keadaan memaksa atau karena hal yang terjadi secara kebetulan, debitur terhalang untuk memberikan atau berbuat sesuatu yang diwajibkan, atau melakukan suatu perbuatan yang terlarang baginya.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1245"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1245 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Tidak ada penggantian biaya. kerugian dan bunga. bila karena keadaan memaksa atau karena hal yang terjadi secara kebetulan, debitur terhalang untuk memberikan atau berbuat sesuatu yang diwajibkan, atau melakukan suatu perbuatan yang terlarang baginya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-046",
@@ -1460,23 +1580,33 @@
     "topicId": "perdata",
     "subTopicId": "pmh",
     "account": "bw.receh",
-    "question": "Ganti rugi karena penghinaan termasuk dalam kategori…",
+    "question": "Menurut Pasal 1372, tuntutan perdata tentang penghinaan diajukan untuk memperoleh…",
     "options": [
       "wanprestasi",
       "novasi",
       "hibah",
       "kompensasi",
-      "PMH"
+      "penggantian kerugian serta pemulihan kehormatan dan nama baik"
     ],
     "answerIndex": 4,
-    "explanation": "Penghinaan sebagai PMH.",
+    "explanation": "KUH Perdata Pasal 1372: Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik. Dalam menilai satu sama lain, hakim harus memperhatikan kasar atau tidaknya penghinaan, begitu pula pangkat, kedudukan dan kemampuan kedua belah pihak dan keadaan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1372"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1372 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik. Dalam menilai satu sama lain, hakim harus memperhatikan kasar atau tidaknya penghinaan, begitu pula pangkat, kedudukan dan kemampuan kedua belah pihak dan keadaan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-053",
@@ -1484,23 +1614,33 @@
     "topicId": "perdata",
     "subTopicId": "pmh",
     "account": "bw.receh",
-    "question": "Pencemaran nama baik dapat digugat secara perdata sebagai…",
+    "question": "Menurut Pasal 1372, tuntutan perdata tentang penghinaan diajukan untuk memperoleh…",
     "options": [
       "wanprestasi",
-      "PMH",
+      "penggantian kerugian serta pemulihan kehormatan dan nama baik",
       "hibah",
       "jual beli",
       "sewa menyewa"
     ],
     "answerIndex": 1,
-    "explanation": "Pencemaran nama baik.",
+    "explanation": "KUH Perdata Pasal 1372: Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik. Dalam menilai satu sama lain, hakim harus memperhatikan kasar atau tidaknya penghinaan, begitu pula pangkat, kedudukan dan kemampuan kedua belah pihak dan keadaan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1372"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1372 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Tuntutan perdata tentang hal penghinaan diajukan untuk memperoleh penggantian kerugian serta pemulihan kehormatan dan nama baik. Dalam menilai satu sama lain, hakim harus memperhatikan kasar atau tidaknya penghinaan, begitu pula pangkat, kedudukan dan kemampuan kedua belah pihak dan keadaan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-054",
@@ -1615,23 +1755,33 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Alat bukti tertulis dalam perkara perdata disebut…",
+    "question": "Menurut Pasal 1867, pembuktian dengan tulisan dilakukan dengan…",
     "options": [
       "bukti kesaksian",
-      "surat",
+      "tulisan otentik atau tulisan di bawah tangan",
       "pengakuan",
       "sumpah",
       "persangkaan"
     ],
     "answerIndex": 1,
-    "explanation": "Alat bukti surat.",
+    "explanation": "KUH Perdata Pasal 1867: Pembuktian dengan tulisan dilakukan dengan tulisan otentik atau dengan tulisan di bawah tangan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1867"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1867 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Pembuktian dengan tulisan dilakukan dengan tulisan otentik atau dengan tulisan di bawah tangan."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-059",
@@ -1708,23 +1858,33 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Kekuatan pembuktian akta otentik adalah…",
+    "question": "Menurut Pasal 1870, akta otentik memberikan di antara para pihak suatu…",
     "options": [
       "tidak berkekuatan sama sekali",
       "bergantung pada pendapat hakim saja",
       "harus didukung saksi",
-      "sempurna dan mengikat",
+      "bukti yang sempurna tentang apa yang termuat di dalamnya",
       "hanya sebagai petunjuk"
     ],
     "answerIndex": 3,
-    "explanation": "Kekuatan akta otentik.",
+    "explanation": "KUH Perdata Pasal 1870: Bagi para pihak yang berkepentingan beserta para ahli warisnya ataupun bagi orang-orang yang mendapatkan hak dari mereka, suatu akta otentik memberikan suatu bukti yang sempurna tentang apa yang termuat di dalamnya.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1870"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1870 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Bagi para pihak yang berkepentingan beserta para ahli warisnya ataupun bagi orang-orang yang mendapatkan hak dari mereka, suatu akta otentik memberikan suatu bukti yang sempurna tentang apa yang termuat di dalamnya."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-062",
@@ -1837,23 +1997,33 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Kesaksian dalam perkara perdata harus…",
+    "question": "Menurut Pasal 1907, tiap kesaksian harus disertai keterangan tentang…",
     "options": [
-      "dari orang yang melihat, mendengar, atau mengalami sendiri",
+      "bagaimana saksi mengetahui kesaksiannya",
       "berdasarkan rekaan",
       "berdasarkan kabar burung dan lainnya",
       "berdasarkan ramalan",
       "berdasarkan hobi"
     ],
     "answerIndex": 0,
-    "explanation": "Kesaksian langsung.",
+    "explanation": "KUH Perdata Pasal 1907: Tiap kesaksian harus disertai keterangan tentang bagaimana saksi mengetahui kesaksiannya. Pendapat maupun dugaan khusus, yang diperoleh dengan memakai pikiran, bukanlah suatu kesaksian.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1907"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1907 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Tiap kesaksian harus disertai keterangan tentang bagaimana saksi mengetahui kesaksiannya. Pendapat maupun dugaan khusus, yang diperoleh dengan memakai pikiran, bukanlah suatu kesaksian."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-066",
@@ -2226,7 +2396,7 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Akta notaris termasuk…",
+    "question": "Menurut Pasal 1868, akta yang dibuat oleh atau di hadapan pejabat umum yang berwenang dalam bentuk yang ditentukan undang-undang disebut…",
     "options": [
       "surat pribadi",
       "catatan tetangga",
@@ -2235,14 +2405,24 @@
       "akta otentik"
     ],
     "answerIndex": 4,
-    "explanation": "Akta notaris.",
+    "explanation": "KUH Perdata Pasal 1868: Suatu akta otentik ialah suatu akta yang dibuat dalam bentuk yang ditentukan undang-undang oleh atau dihadapan pejabat umum yang berwenang untuk itu di tempat akta itu dibuat.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1868"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1868 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Suatu akta otentik ialah suatu akta yang dibuat dalam bentuk yang ditentukan undang-undang oleh atau dihadapan pejabat umum yang berwenang untuk itu di tempat akta itu dibuat."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-079",
@@ -2285,23 +2465,33 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Daluwarsa pada umumnya berlaku terhadap…",
+    "question": "Menurut Pasal 1967, tuntutan hukum hapus karena lewat waktu setelah…",
     "options": [
-      "hak yang dapat dituntut di pengadilan",
+      "tiga puluh tahun",
       "keadaan alamiah atau sejenisnya",
       "kelahiran",
       "kematian semata",
       "cuaca"
     ],
     "answerIndex": 0,
-    "explanation": "Daluwarsa tuntutan.",
+    "explanation": "KUH Perdata Pasal 1967: Semua tuntutan hukum, baik yang bersifat kebendaan maupun yang bersifat perorangan, hapus karena lewat waktu dengan lewatnya waktu tiga puluh tahun, sedangkan orang yang menunjuk adanya lewat waktu itu, tidak usah menunjukkan suatu alas hak, dan terhadapnya tak dapat diajukan suatu tangkisan yang didasarkan pada itikad buruk.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1967"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1967 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Semua tuntutan hukum, baik yang bersifat kebendaan maupun yang bersifat perorangan, hapus karena lewat waktu dengan lewatnya waktu tiga puluh tahun, sedangkan orang yang menunjuk adanya lewat waktu itu, tidak usah menunjukkan suatu alas hak, dan terhadapnya tak dapat diajukan suatu tangkisan yang didasarkan pada itikad buruk."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-081",
@@ -2309,23 +2499,33 @@
     "topicId": "perdata",
     "subTopicId": "bukti-daluwarsa",
     "account": "bw.receh",
-    "question": "Pembuktian dengan persangkaan undang-undang berarti…",
+    "question": "Menurut Pasal 1915, persangkaan adalah kesimpulan yang ditarik oleh…",
     "options": [
       "hakim bebas menebak",
       "saksi memberi ramalan",
       "notaris menulis tebakan dan lainnya",
-      "undang-undang menentukan kesimpulan dari fakta tertentu",
+      "undang-undang atau Hakim dari peristiwa yang diketahui ke yang tidak diketahui",
       "pihak bersumpah sendiri"
     ],
     "answerIndex": 3,
-    "explanation": "Persangkaan undang-undang.",
+    "explanation": "KUH Perdata Pasal 1915: Persangkaan ialah kesimpulan yang oleh undang-undang atau oleh Hakim ditarik dari suatu peristiwa yang diketahui umum ke arah suatu peristiwa yang tidak diketahui umum. Ada dua persangkaan, yaitu persangkaan yang berdasarkan undang-undang dan persangkaan yang tidak berdasarkan undang-undang.",
     "source": {
       "title": "Latihan buatan sendiri (KUHPerdata/BW)",
-      "reference": "KUHPerdata (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1915"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1915 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "Persangkaan ialah kesimpulan yang oleh undang-undang atau oleh Hakim ditarik dari suatu peristiwa yang diketahui umum ke arah suatu peristiwa yang tidak diketahui umum. Ada dua persangkaan, yaitu persangkaan yang berdasarkan undang-undang dan persangkaan yang tidak berdasarkan undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "perdata-g4-082",

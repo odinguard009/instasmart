@@ -148,11 +148,10 @@
     "account": "teori.hukum.santai",
     "question": "Asas hukum adalah…",
     "options": [
-      "surat perjanjian",
-      "kebiasaan pasar",
-      "pikiran dasar yang melatarbelakangi norma hukum",
-      "daftar harga",
-      "aturan teknis sekolah dalam ketentuan yang berlaku"
+      "pasal yang mengancam pelanggar dengan pidana",
+      "putusan hakim atas satu perkara tertentu",
+      "pokok pikiran umum yang menjadi latar belakang peraturan konkret",
+      "perjanjian yang mengikat dua pihak saja"
     ],
     "answerIndex": 2,
     "explanation": "Asas hukum.",
@@ -162,7 +161,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Asas hukum merupakan pokok pikiran yang bersifat umum, menjadi latar belakang diperaturan hukum yang konkret atau komposisi."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-007",
@@ -396,23 +406,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Asas keadilan dalam hukum menuntut…",
+    "question": "Menurut teori etis, hukum semata-mata bertujuan untuk…",
     "options": [
-      "yang kaya selalu menang",
-      "yang miskin selalu kalah",
-      "keputusan sewenang-wenang",
-      "perlakuan yang proporsional dan layak bagi setiap orang",
-      "semua orang diberi hadiah yang sama dalam ketentuan yang berlaku"
+      "menjamin kepastian hukum",
+      "menemukan keadilan",
+      "memberi kebahagiaan kepada banyak orang",
+      "menjaga kekuasaan penguasa"
     ],
-    "answerIndex": 3,
-    "explanation": "Keadilan.",
+    "answerIndex": 1,
+    "explanation": "Menurut teori etis, hukum semata-mata bertujuan untuk menemukan keadilan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Teori Etis, teori ini mengemukakan bahwa hukum itu sematamata bertujuan untuk menemukan keadilan."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-015",
@@ -420,23 +440,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Asas kemanfaatan dalam hukum berarti…",
+    "question": "Teori campuran tentang tujuan hukum adalah teori yang…",
     "options": [
-      "hukum menguntungkan pengusaha saja dalam ketentuan yang berlaku",
-      "hukum memberi manfaat bagi masyarakat",
-      "hukum tanpa tujuan",
-      "hukum menguntungkan pejabat",
-      "hukum memberatkan rakyat"
+      "menolak keadilan sebagai tujuan hukum",
+      "menyamakan hukum dengan perintah penguasa",
+      "menggabungkan teori etis dan utilitas",
+      "memisahkan hukum dari segala nilai"
     ],
-    "answerIndex": 1,
-    "explanation": "Kemanfaatan.",
+    "answerIndex": 2,
+    "explanation": "Teori campuran tentang tujuan hukum adalah teori yang menggabungkan teori etis dan utilitas.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Teori Campuran, teori campuran yang dimaksud oleh Prof. Esmi adalah teori yang menggabungkan teori etis dan utilitas menjadi satu pemahaman."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-016",
@@ -659,13 +689,12 @@
     "account": "teori.hukum.santai",
     "question": "Aliran hukum kodrat berpandangan bahwa hukum bersumber dari…",
     "options": [
-      "perjanjian dagang",
-      "kebiasaan pasar",
-      "kehendak penguasa saja dalam ketentuan yang berlaku",
-      "undian",
-      "alam atau moral yang berlaku universal"
+      "kehendak penguasa yang dituangkan tertulis",
+      "putusan hakim atas perkara konkret",
+      "batin manusia atau masyarakat, lepas dari perundang-undangan",
+      "kesepakatan dalam kontrak dagang"
     ],
-    "answerIndex": 4,
+    "answerIndex": 2,
     "explanation": "Hukum kodrat.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -673,7 +702,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Hukum alam adalah hukum yang berakar pada batin manusia atau masyarakat, dan hukum alam itu lepas dari konvensi, perundang-undangan atau lain-lain alat kelembagaan."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-025",
@@ -729,15 +769,14 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "aliran-filsafat",
     "account": "teori.hukum.santai",
-    "question": "Aliran sosiologis hukum menekankan hukum dalam hubungannya dengan…",
+    "question": "Sociological jurisprudence mempelajari…",
     "options": [
-      "hanya kehendak penguasa",
-      "hanya undian",
-      "masyarakat dan kenyataan sosial",
-      "hanya teks undang-undang dalam ketentuan yang berlaku",
-      "hanya hukum alam"
+      "bunyi teks undang-undang semata",
+      "pengaruh timbal balik antara hukum dan masyarakat",
+      "kehendak penguasa yang berdaulat",
+      "asas moral yang berlaku abadi"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "Sosiologi hukum.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -745,7 +784,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "sociological jurisprudence itu merupakan suatu mazhab dalam filsafat hukum yang mempelajari pengaruh timbal balik antara hukum dan masyarakat dan sebaliknya. Sedangkan sosiologi hukum mempelajari pengaruh masyarakat kepada hukum dan sejauh mana gejala-gejala yang ada dalam masyarakat itu dapat mempengaruhi hukum tersebut di samping juga menyelidiki sebaliknya pengaruh hukum terhadap masyarakat. Yang terpenting adalah, kalau sociological jurisprudence cara pendekatannya bermula dari hukum ke masyarakat, sedangkan sosiologi hukum sebaliknya dari masyarakat ke hukum. Mazhab ini mengetengahkan pentingnya living law-hukum yang hidup dalam masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-028",
@@ -1429,15 +1479,14 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Hukum tertulis dan hukum tidak tertulis di Indonesia meliputi…",
+    "question": "Hukum menurut bentuknya meliputi…",
     "options": [
-      "hanya kebiasaan pasar dalam ketentuan yang berlaku",
-      "hanya perintah RT",
-      "hanya undang-undang",
-      "hanya adat",
-      "undang-undang dan hukum adat"
+      "undang-undang tertulis dan hukum kebiasaan yang tidak tertulis",
+      "undang-undang tertulis saja",
+      "hukum adat saja",
+      "putusan hakim dan pendapat ahli saja"
     ],
-    "answerIndex": 4,
+    "answerIndex": 0,
     "explanation": "Hukum tertulis dan tidak tertulis.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1445,7 +1494,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Hukum Tertulis yaitu hukum yang dicantumkan dalam berbagai UU. Hukum Tidak Tertulis adalah hukum yang masih hidup dalam keyakinan masyarakat dan tidak tertulis namun berlakunya ditaati seperti UU , biasanya disebut hukum kebiasaan."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-054",
@@ -1755,23 +1815,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Norma hukum berbeda dari norma kesusilaan karena norma hukum…",
+    "question": "Norma hukum berbeda dari norma lain karena…",
     "options": [
-      "memiliki sanksi yang dapat dipaksakan oleh negara",
-      "hanya diucapkan",
-      "hanya tertulis di buku dalam ketentuan yang berlaku",
-      "tidak memiliki sanksi",
-      "hanya berisi nasihat"
+      "sanksinya hanya berupa penyesalan batin",
+      "sanksinya hanya datang di akhirat",
+      "pelanggarnya tidak dikenai sanksi apa pun",
+      "sanksinya dilaksanakan oleh aparat negara"
     ],
-    "answerIndex": 0,
-    "explanation": "Perbedaan norma hukum dan kesusilaan.",
+    "answerIndex": 3,
+    "explanation": "Norma hukum berbeda dari norma lain karena sanksinya dilaksanakan oleh aparat negara.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Norma hukum sanksi pidana atau sanksi pemaksa dilaksanakan oleh aparat negara (polisi, jaksa, hakim)."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-066",
@@ -1779,23 +1849,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Norma kesopanan adalah norma yang mengatur…",
+    "question": "Hakikat norma kesopanan adalah…",
     "options": [
-      "lalu lintas",
-      "pajak negara",
-      "tata ruang",
-      "perilaku sopan dalam pergaulan",
-      "pemilu nasional dalam ketentuan yang berlaku"
+      "kepantasan, kepatutan, atau kebiasaan yang berlaku dalam masyarakat",
+      "suara hati sanubari tiap manusia",
+      "perintah dan ajaran Tuhan Yang Maha Esa",
+      "peraturan yang ditegakkan polisi, jaksa, dan hakim"
     ],
-    "answerIndex": 3,
-    "explanation": "Norma kesopanan.",
+    "answerIndex": 0,
+    "explanation": "Hakikat norma kesopanan adalah kepantasan, kepatutan, atau kebiasaan yang berlaku dalam masyarakat.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "hakikat norma kesopanan adalah kepantasan, kepatutan, atau kebiasaan yang berlaku dalam masyarakat"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-067",
@@ -1805,21 +1885,31 @@
     "account": "teori.hukum.santai",
     "question": "Norma agama bersumber dari…",
     "options": [
-      "undangan dalam ketentuan yang berlaku",
-      "undian",
-      "tetangga",
-      "pasar",
-      "kepercayaan dan ajaran agama"
+      "suara hati sanubari manusia",
+      "perintah dan ajaran yang bersumber dari Tuhan Yang Maha Esa",
+      "kepatutan dalam pergaulan masyarakat",
+      "perintah lembaga negara yang berwenang"
     ],
-    "answerIndex": 4,
-    "explanation": "Norma agama.",
+    "answerIndex": 1,
+    "explanation": "Norma agama bersumber dari perintah dan ajaran yang bersumber dari Tuhan Yang Maha Esa.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Norma agama sebagai peraturan hidup yang harus diterima oleh semua umat manusia (kecuali atheis) sebagai perintah-perintah, larangan-larangan dan ajaran-ajaran yang bersumber dari Tuhan Yang Maha Esa."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-068",
@@ -1827,13 +1917,13 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Fungsi hukum sebagai alat pengatur masyarakat berarti…",
+    "question": "Hukum berfungsi antara lain sebagai…",
     "options": [
       "hukum menghapus perbedaan",
       "hukum mengatur harga pasar sewenang-wenang",
       "hukum melarang semua aktivitas",
       "hukum tanpa tujuan",
-      "hukum menjaga ketertiban sosial"
+      "alat ketertiban dan keteraturan masyarakat"
     ],
     "answerIndex": 4,
     "explanation": "Fungsi hukum.",
@@ -1843,7 +1933,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Hukum berfungsi sebagai alat ketertiban dan keteraturan masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-069",
@@ -1851,15 +1952,14 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Fungsi hukum sebagai sarana pembaruan masyarakat berarti…",
+    "question": "Menurut Mochtar Kusumaatmadja, fungsi hukum dalam pembangunan adalah bahwa…",
     "options": [
-      "hukum digunakan untuk mengarahkan perubahan sosial",
-      "hukum melarang perubahan",
-      "hukum menghentikan perubahan",
-      "hukum menutup informasi",
-      "hukum hanya mencatat masa lalu dalam ketentuan yang berlaku"
+      "hukum dipakai untuk mencegah segala perubahan",
+      "hukum hanya mencatat kebiasaan masa lalu",
+      "hukum dipisahkan dari pembangunan",
+      "hukum dapat digunakan sebagai sarana pembaharuan masyarakat"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "Hukum sebagai sarana pembaruan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1867,7 +1967,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Nandang Alamsah Deliarnoor, Ruang Lingkup Pengantar Ilmu Hukum (Modul 1 ISIP4130), Universitas Terbuka",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "hukum itu dapat digunakan sebagai sarana pembaharuan masyarakat"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-070",
@@ -1977,13 +2088,12 @@
     "account": "teori.hukum.santai",
     "question": "Badan hukum privat contohnya adalah…",
     "options": [
-      "pemerintah provinsi",
-      "perseroan terbatas",
-      "Mahkamah Agung",
-      "DPR",
-      "negara"
+      "negara",
+      "pemerintah daerah",
+      "jawatan publik",
+      "koperasi"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "Badan hukum privat.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1991,7 +2101,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Badan hukum perdata yang dapat dibedakan atas: a) Perserikatan dengan tujuan tidak meteriil (perkumpulan gereja) b) Perserikatan dengan tujuan memperoleh laba (perseroan terbatasa, perseroan komanditer, firma). c) Perserikatan dengan tujuan memenuhi kebutuhan para anggotanya (koperasi)"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-075",
@@ -2001,13 +2122,12 @@
     "account": "teori.hukum.santai",
     "question": "Teori fiksi tentang badan hukum menyatakan bahwa badan hukum adalah…",
     "options": [
-      "hewan",
-      "tanaman",
-      "manusia nyata",
-      "benda mati tanpa hak dalam ketentuan yang berlaku",
-      "sesuatu yang dianggap sebagai orang secara hukum"
+      "suatu abstraksi, bukan hal yang konkret",
+      "kenyataan sosial yang konkret seperti manusia",
+      "sekumpulan barang tanpa pemilik",
+      "manusia kodrati yang diberi nama lain"
     ],
-    "answerIndex": 4,
+    "answerIndex": 0,
     "explanation": "Teori fiksi (Savigny).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -2015,7 +2135,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Nandang Alamsah Deliarnoor, Ruang Lingkup Pengantar Ilmu Hukum (Modul 1 ISIP4130), Universitas Terbuka",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Pribadi hukum menurut teori fiksi: merupakan suatu abstraksi (bukan hal yang konkret) di mana suatu hubungan hukum hak-hak dan kewajiban yang timbul memberi kehendak berkuasa(wilsmacht) kepada orang-orang yang menjadi pengurus."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-076",
@@ -2025,13 +2156,12 @@
     "account": "teori.hukum.santai",
     "question": "Teori realitas tentang badan hukum menyatakan bahwa badan hukum adalah…",
     "options": [
-      "gosip pasar",
-      "mimpi pengusaha dalam ketentuan yang berlaku",
-      "kebiasaan RT",
-      "realitas dalam kehidupan sosial yang diakui hukum",
-      "khayalan hakim"
+      "abstraksi yang hanya hidup dalam pikiran",
+      "realitas sosial yang konkret meskipun tidak bisa diraba",
+      "kekayaan tanpa pengurus sama sekali",
+      "nama lain dari seorang pengurusnya"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "Teori realitas (Gierke).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -2039,7 +2169,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Nandang Alamsah Deliarnoor, Ruang Lingkup Pengantar Ilmu Hukum (Modul 1 ISIP4130), Universitas Terbuka",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "badan hukum merupakan suatu realitas sosial, konkret, riel, meskipun tidak bisa diraba."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-077",
@@ -2071,23 +2212,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Sistem common law berkembang terutama di negara…",
+    "question": "Sistem common law berasal dari…",
     "options": [
-      "Korea",
-      "Mesir",
-      "Jepang",
-      "Inggris dan Amerika Serikat",
-      "Indonesia dalam ketentuan yang berlaku"
+      "Prancis, lalu menyebar lewat Code Napoleon",
+      "Romawi Kuno, lalu diterapkan di Eropa Barat",
+      "Jerman, lalu menyebar ke Asia Timur",
+      "Inggris, lalu menjadi dasar perkembangan hukum Amerika"
     ],
     "answerIndex": 3,
-    "explanation": "Common law.",
+    "explanation": "Sistem common law berasal dari Inggris, lalu menjadi dasar perkembangan hukum Amerika.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Sistem ini berasal dari Inggris (dalam sistem ini tidak ada sumber hukum, sumber hukum hanya kebiasaan masyarakat yang dikembangkan di pengadilan/keputusan pengadilan). Hukum Inggris karena keadaan geografis dan perkembangan politik serta sosial yang terus-menerus, dengan pesat berkembang menurut garisnya sendiri, dan pada waktunya menjadi dasar perkembangan hukum Amerika."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-079",
@@ -2095,23 +2246,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Sistem civil law berkembang terutama di negara…",
+    "question": "Sistem hukum civil law saat ini diterapkan antara lain di…",
     "options": [
-      "Eropa Kontinental",
-      "Australia semata",
-      "Amerika Serikat semata",
-      "Kanada semata",
-      "Selandia Baru semata"
+      "sebagian besar negara Eropa Barat dan Amerika Latin",
+      "Inggris dan bekas jajahannya",
+      "Amerika Serikat saja",
+      "negara-negara yang tidak mengenal hukum tertulis"
     ],
     "answerIndex": 0,
-    "explanation": "Civil law.",
+    "explanation": "Sistem hukum civil law saat ini diterapkan antara lain di sebagian besar negara Eropa Barat dan Amerika Latin.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Civil law merujuk pada suatu sistem hukum yang saat ini diterapkan pada sebagian besar Negara Eropa Barat, Amerika Latin, Timur Dekat, sebagian besar Afrika, Indonesia, dan Jepang."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-080",

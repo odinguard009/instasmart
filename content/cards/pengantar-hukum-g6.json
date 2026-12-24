@@ -533,23 +533,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Asas keadilan dalam hukum menuntut…",
+    "question": "Menurut Gustav Radbruch, tujuan hukum ialah…",
     "options": [
-      "hukum hanya untuk orang kaya",
-      "perlakuan yang seimbang dan proporsional terhadap setiap orang",
-      "hukum hanya untuk pejabat",
-      "semua orang diperlakukan sama tanpa melihat keadaan dalam ketentuan yang berlaku",
-      "yang kuat selalu menang"
+      "keadilan, kepastian, dan kemanfaatan",
+      "ketertiban, kekuasaan, dan sanksi",
+      "keadilan saja",
+      "kebahagiaan penguasa dan pejabat"
     ],
-    "answerIndex": 1,
-    "explanation": "Asas keadilan (perlu dicek).",
+    "answerIndex": 0,
+    "explanation": "Menurut Gustav Radbruch, tujuan hukum ialah keadilan, kepastian, dan kemanfaatan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Literatur pengantar ilmu hukum Indonesia (perlu dicek buku teks)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Gustav Radbruch menjelaskan tujuan hukum ialah untuk keadilan, kepastian dan kemanfaatan bagi semua manusia/masyarakat"
+        }
+      ]
+    }
   },
   {
     "id": "peng-g6-022",

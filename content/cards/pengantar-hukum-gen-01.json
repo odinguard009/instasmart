@@ -563,7 +563,7 @@
     "account": "teori.hukum.santai",
     "question": "Hukum privat mengatur hubungan antara…",
     "options": [
-      "orang dengan orang atau badan hukum dalam kepentingan pribadi",
+      "antarorang, seperti hukum perdata dan dagang",
       "negara dengan warga",
       "presiden dan DPR",
       "hakim dan jaksa"
@@ -576,7 +576,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "1. Hukum Privat yaitu hukum yang mengatur hubungan antar orang, seperti hukum perdata dan hukum dagang (bisnis)"
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-022",
@@ -712,7 +723,7 @@
     "account": "teori.hukum.santai",
     "question": "Sistem hukum Eropa Kontinental banyak mengandalkan…",
     "options": [
-      "kodifikasi tertulis",
+      "kode dan undang-undang tertulis",
       "yurisprudensi murni tanpa UU",
       "adat tidak tertulis saja",
       "kebiasaan tanpa catatan"
@@ -725,7 +736,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Civil Law bergantung pada kode dan undang-undang tertulis, sementara Common Law lebih bergantung pada preseden dan keputusan pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-028",
@@ -735,7 +757,7 @@
     "account": "teori.hukum.santai",
     "question": "Sistem hukum Anglo Saxon atau common law mengandalkan…",
     "options": [
-      "yurisprudensi atau putusan hakim",
+      "preseden dan keputusan pengadilan",
       "kodifikasi UU kolonial",
       "naskah agama saja",
       "adat tanpa putusan"
@@ -748,7 +770,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Civil Law bergantung pada kode dan undang-undang tertulis, sementara Common Law lebih bergantung pada preseden dan keputusan pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-029",
@@ -792,7 +825,7 @@
     "account": "teori.hukum.santai",
     "question": "Keadilan komutatif berkaitan dengan…",
     "options": [
-      "keseimbangan dalam hubungan antar individu",
+      "memberikan hak yang sama banyaknya kepada setiap orang",
       "pembagian kekayaan negara",
       "sanksi pidana",
       "pemilihan pejabat"
@@ -805,7 +838,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Keadilan Komutatif atau keadilan korektif/ Justitia commutative/ Justice in Rectification. artinya memberikan kepada seseorang yang sama banyaknya (Mertokusumo. 2002). Dalam keadilan komutatif, dikatakan bahwa setiap orang berhak menerima hak yang sama banyaknya seperti orang lain."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-031",
@@ -836,22 +880,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "aliran-filsafat",
     "account": "teori.hukum.santai",
-    "question": "Kemanfaatan hukum berarti hukum…",
+    "question": "Menurut teori utilitas, hukum harus…",
     "options": [
-      "memberi manfaat bagi masyarakat",
-      "hanya menguntungkan penguasa",
-      "menghukum tanpa tujuan",
-      "menambah beban pajak"
+      "mengutamakan keadilan di atas segalanya",
+      "menjamin kekuasaan pembuatnya",
+      "mengabaikan kesenangan orang banyak",
+      "memberikan rasa kebahagiaan kepada banyak orang"
     ],
-    "answerIndex": 0,
-    "explanation": "Kemanfaatan: hukum berguna bagi masyarakat.",
+    "answerIndex": 3,
+    "explanation": "Menurut teori utilitas, hukum harus memberikan rasa kebahagiaan kepada banyak orang.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Teori Utilitas, teori ini berpendapat bahwa hukum harus memberikan rasa kebahagiaan kepada banyak orang."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-033",
@@ -1488,22 +1543,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "aliran-filsafat",
     "account": "teori.hukum.santai",
-    "question": "Keadilan retributif berkaitan dengan…",
+    "question": "Keadilan vindikatif adalah keadilan dalam hal…",
     "options": [
-      "pemberian hukuman yang sebanding dengan kesalahan",
-      "pembagian kekayaan",
-      "pemberian hadiah",
-      "pembebasan pajak"
+      "pembagian jabatan menurut jasa",
+      "tukar-menukar barang dalam perjanjian",
+      "pembagian harta warisan",
+      "penjatuhan hukuman atau ganti kerugian dalam tindak pidana"
     ],
-    "answerIndex": 0,
-    "explanation": "Retributif: hukuman sebanding kesalahan.",
+    "answerIndex": 3,
+    "explanation": "Keadilan vindikatif adalah keadilan dalam hal penjatuhan hukuman atau ganti kerugian dalam tindak pidana.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "keadilan vindikatif (justisia vindicativa) adalah keadilan dalam hal menjatuhkan hukuman atau ganti kerugian dalam tindak pidana."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-059",

@@ -13,7 +13,7 @@ PLAN = {
 }
 # Materi tanpa rentang pasal (tahap 3 dan 6).
 PLAN_TOPIC = {
-    'pih': ['sumber-hukum', 'subjek-objek', 'penafsiran', 'aliran'],
+    'pih': ['sumber-hukum', 'subjek-objek', 'penafsiran', 'aliran', 'kaidah-dan-tujuan', 'klasifikasi-dan-sistem'],
     'formil-materiil': ['pengertian', 'pidana', 'perdata', 'tun-agama-militer'],
     'phi': ['tata-hukum', 'sumber-nasional', 'pembagian', 'keberlakuan'],
     'sejarah': ['kolonial', 'jepang', 'kemerdekaan', 'kodifikasi'],

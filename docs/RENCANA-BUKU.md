@@ -108,7 +108,7 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [x] kuhper-3-7: Bab VII (Pasal 1547-1600) — Sewa-menyewa, 7 pokok, 9 soal
 - [x] kuhper-3-8: Bab VIIA (Pasal 1601-1617) — Persetujuan untuk melakukan pekerjaan, 9 pokok, 3 soal
 - [x] kuhper-3-9: Bab VIII (Pasal 1618-1652) — Perseroan perdata, 6 pokok, 5 soal
-- [x] kuhper-3-10: Bab IX (Pasal 1653-1665) — Badan hukum (perkumpulan), 5 pokok, 4 soal
+- [x] kuhper-3-10: Bab IX (Pasal 1653-1665) — Badan hukum (perkumpulan), 5 pokok, 5 soal
 - [x] kuhper-3-11: Bab X (Pasal 1666-1693) — Penghibahan, 6 pokok, 6 soal
 - [x] kuhper-3-12: Bab XI (Pasal 1694-1739) — Penitipan barang, 6 pokok, 4 soal
 - [x] kuhper-3-13: Bab XII (Pasal 1740-1753) — Pinjam pakai, 5 pokok, 6 soal
@@ -131,10 +131,12 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## pih
 
-- [ ] pih-1: sumber-hukum
-- [ ] pih-2: subjek-objek
+- [x] pih-1: sumber-hukum — Sumber hukum dan asas hukum, 13 pokok, 22 soal
+- [x] pih-2: subjek-objek — Subjek hukum, objek hukum, peristiwa dan hak, 11 pokok, 20 soal
 - [x] pih-3: penafsiran — Penafsiran dan penemuan hukum, 16 pokok, 16 soal
-- [ ] pih-4: aliran
+- [x] pih-4: aliran — Aliran filsafat hukum, 12 pokok, 14 soal
+- [x] pih-5: kaidah-dan-tujuan — Kaidah sosial dan tujuan hukum, 11 pokok, 12 soal
+- [x] pih-6: klasifikasi-dan-sistem — Klasifikasi dan sistem hukum, 7 pokok, 17 soal
 
 ## formil-materiil
 
@@ -157,4 +159,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 26 dari 125 bab.
+Selesai: 31 dari 127 bab.

@@ -154,149 +154,221 @@ Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyaka
 
 ## upy 26
 
-> Kodifikasi adalah pembukuan jenis hukum tertentu dalam kitab UU secara sistematis dan lengkap.
+> Hukum Tertulis yaitu hukum yang dicantumkan dalam berbagai UU. Hukum Tidak Tertulis adalah hukum yang masih hidup dalam keyakinan masyarakat dan tidak tertulis namun berlakunya ditaati seperti UU , biasanya disebut hukum kebiasaan.
 
 Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024. http://repository.upy.ac.id/12394/1/Bahan-Ajar-Kuliah-PIH.pdf
 
 ## upy 27
 
+> Kodifikasi adalah pembukuan jenis hukum tertentu dalam kitab UU secara sistematis dan lengkap.
+
+Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024. http://repository.upy.ac.id/12394/1/Bahan-Ajar-Kuliah-PIH.pdf
+
+## upy 28
+
 > Hak mutlak adalah hak yang memberikan wewenang kepada seseorang untuk melakukan atau tidak melakukan sesuatu perbuatan, hak ini pada dasarnya dapat diperlakukan terhadap setiap orang dan setiap orang wajib menghormatinya serta tidak mengganggunya.
 
 Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024. http://repository.upy.ac.id/12394/1/Bahan-Ajar-Kuliah-PIH.pdf
 
-## yh 28
+## yh 29
 
 > Hak nisbi ialah hak yang memberikan wewenang kepada seorang tertentu atau beberapa orang tertentu untuk menuntut agar supaya seseorang atau beberapa orang lain tertentu memberikan sesuatu, melakukan sesuatu atau tidak melakukan sesuatu.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## upy 29
+## upy 30
 
 > Subjek Hukum adalah segala sesuatu yang dapat menjadi pembawa hak dan kwajiban dalam hukum meliputi manusia dan badan hukum.
 
 Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024. http://repository.upy.ac.id/12394/1/Bahan-Ajar-Kuliah-PIH.pdf
 
-## upy 30
+## upy 31
 
 > Hubungan Hukum adalah hubungan yang mempunyai akibat hukum, atau hubungan yang oleh peraturan hukum dihubungkan dengan suatu akibat hukum. Pada setiap hubungan hukum terdapat hak dan kewajiban.
 
 Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024. http://repository.upy.ac.id/12394/1/Bahan-Ajar-Kuliah-PIH.pdf
 
-## yh 31
+## yh 32
 
 > Peristiwa hukum adalah peristiwa yang relevan bagi hukum, peristiwa yang oleh hukum dihubungkan dengan akibat hukum atau peristiwa yang oleh hukum dihubungkan dengan timbulnya atau lenyapnya hak dan kewajiban.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## hf 32
+## hf 33
 
 > Perbuatan hukum adalah setiap perbuatn yang akibatnya diatur oleh hukum, karena akibat tersebut dapat dianggap menjadi kehendak dari yang melakukan perbuatan itu.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## yh 33
+## yh 34
 
 > Kebiasaan adalah perbuatan manusia yang tetap dilakukan berulang-ulang dalam hal yang sama. Apabila suatu kebiasaan tertentu diterima oleh masyarakat dan kebiasaan itu selalu berulang-ulang dilakukan sedemikan rupa, sehingga tindakan yang berlawanan dengan kebiasaan itu dirasakan sebagai pelanggaran perasaan hukum, maka dengan demikian timbullah suatu kebiasaan hukum, yang oleh pergaulan hidup dipandang sebagai hukum.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## yh 34
+## yh 35
 
 > dilakukan secara terus-menerus dan masyarakat menerima sebagai aturan (opinio necessitatis)
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## yh 35
+## yh 36
 
 > Adalah keputusan hakim yang terdahulu yag dijadikan dasar pada keputusan hakim lain sehingga kemudian keputusan ini menjelma menjadi keputusan hakim yang tetap terhadap persoalan/peristiwa hukum tertentu.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## hf 36
+## hf 37
 
 > yurisprudensi adalah keputusan hakim yang selalu dijadikan pedoman hakim lain dalam memutuskan kasuskasus yang sama.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## yh 37
+## yh 38
 
 > Traktat adalah perjanjian yang diadakan oleh 2 negara atau lebih yang mengikat tidak saja kepada masing-masing negara itu melainkan mengikat pula warga negara-negara dari negara-negara yang berkepentingan.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## hf 38
+## hf 39
 
 > Doktrin adalah teori-teori yang disampaikan oleh para sarjana hukum yang ternama yang mempunyai kekuasaan dan dijadikan acuan bagi hakim untuk mengambil keputusan.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## hf 39
+## yh 40
+
+> Asas hukum merupakan pokok pikiran yang bersifat umum, menjadi latar belakang diperaturan hukum yang konkret atau komposisi.
+
+Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
+
+## hf 41
 
 > Keadilan distributif/ justitia distributive, artinya memberikan kepada seseorang sesuai dengan jasanya.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## hf 40
+## hf 42
+
+> Keadilan Komutatif atau keadilan korektif/ Justitia commutative/ Justice in Rectification. artinya memberikan kepada seseorang yang sama banyaknya (Mertokusumo. 2002). Dalam keadilan komutatif, dikatakan bahwa setiap orang berhak menerima hak yang sama banyaknya seperti orang lain.
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## hf 43
 
 > Badan hukum publik seperti negara, daerah-daerah swapraja atau daerah swatantra, dan dinas-dinas publik atau jawatanjawatan publik.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## upy 41
+## hf 44
+
+> Badan hukum perdata yang dapat dibedakan atas: a) Perserikatan dengan tujuan tidak meteriil (perkumpulan gereja) b) Perserikatan dengan tujuan memperoleh laba (perseroan terbatasa, perseroan komanditer, firma). c) Perserikatan dengan tujuan memenuhi kebutuhan para anggotanya (koperasi)
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## ut 45
+
+> Pribadi hukum menurut teori fiksi: merupakan suatu abstraksi (bukan hal yang konkret) di mana suatu hubungan hukum hak-hak dan kewajiban yang timbul memberi kehendak berkuasa(wilsmacht) kepada orang-orang yang menjadi pengurus.
+
+Sumber: Nandang Alamsah Deliarnoor, Ruang Lingkup Pengantar Ilmu Hukum (Modul 1 ISIP4130), Universitas Terbuka. https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/ISIP413003-M1.pdf
+
+## ut 46
+
+> badan hukum merupakan suatu realitas sosial, konkret, riel, meskipun tidak bisa diraba.
+
+Sumber: Nandang Alamsah Deliarnoor, Ruang Lingkup Pengantar Ilmu Hukum (Modul 1 ISIP4130), Universitas Terbuka. https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/ISIP413003-M1.pdf
+
+## upy 47
+
+> Civil Law bergantung pada kode dan undang-undang tertulis, sementara Common Law lebih bergantung pada preseden dan keputusan pengadilan.
+
+Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024. http://repository.upy.ac.id/12394/1/Bahan-Ajar-Kuliah-PIH.pdf
+
+## upy 48
 
 > het recht hinkt achter de feiten aan” yang artinya hukum akan selalu tertinggal di belakang perkembangan zaman, hal ini menunjukan bahwa seharusnya hakikat hukum selalu mengikuti dan memfasilitasi perkembangan zaman.
 
 Sumber: Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024. http://repository.upy.ac.id/12394/1/Bahan-Ajar-Kuliah-PIH.pdf
 
-## ump 42
+## ump 49
 
 > John Austin (1790-1859) Hukum adalah perintah dari penguasa Negara. Hakikat hukum sendiri, menurut Austin, terletak pada unsur “perintah” itu.
 
 Sumber: Serlika Aprita dan Rio Adhitya, Filsafat Hukum, Rajawali Pers, 2020. https://repository.um-palembang.ac.id/id/eprint/10854/1/Filsafat%20Hukum.pdf
 
-## ump 43
+## ump 50
 
 > esensi hukum menurut Hart merupakan kombinasi dua tipe aturan yakni aturan primer dan aturan sekunder.
 
 Sumber: Serlika Aprita dan Rio Adhitya, Filsafat Hukum, Rajawali Pers, 2020. https://repository.um-palembang.ac.id/id/eprint/10854/1/Filsafat%20Hukum.pdf
 
-## ump 44
+## ump 51
 
 > Menurut Kelsen, hukum harus dibersihkan dari anasir-anasir yang nonyuridis, seperti unsur sosiologis, politis, historis, bahkan etis.
 
 Sumber: Serlika Aprita dan Rio Adhitya, Filsafat Hukum, Rajawali Pers, 2020. https://repository.um-palembang.ac.id/id/eprint/10854/1/Filsafat%20Hukum.pdf
 
-## fk 45
+## unila 52
+
+> ketentuan yang tertinggi adalah Grundnorm atau norma dasar yang bersifat hipotetis.
+
+Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
+
+## fk 53
+
+> Law is politics, law exists only as an ideology, demikianlah esensi pemikiran Critical Legal Studies (selanjutnya disingkat CLS) karena berdasarkan kenyataan bahwa hukum adalah politik dan berkarakter ideologis.
+
+Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
+
+## fk 54
 
 > Gagasan Hukum Progresif menempati posisi hukum tersendiri. Berbagai kalangan dalam penanganan suatu kasus hukum, khususnya di dalam negeri yang menekankan preposisi teori Hukum Progresif. Terutama penekanan pada unsur kemanfaatan berupa ketentraman manusia dalam masyarakat, berbangsa dan bernegara (Elviandri, et. al, 2017: 23-77). Filsafat Hukum 179 Pemikiran hukum perlu kembali pada filosofi dasarnya, yaitu hukum untuk manusia. Dengan filosofi tersebut, maka manusia menjadi penentu dan titik orientasi hukum. Hukum bertugas melayani manusia, bukan sebaliknya.
 
 Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## unila 46
+## unila 55
 
 > Diilhami oleh teori law as a tool ofsocial engineering, Mochtar Kusumaatmadja mengemukakan pemikiran hukum pembangunan yang dinilai paling tepat untuk diterapkan di Indonesia.
 
 Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## unila 47
+## unila 56
 
 > sociological jurisprudence itu merupakan suatu mazhab dalam filsafat hukum yang mempelajari pengaruh timbal balik antara hukum dan masyarakat dan sebaliknya. Sedangkan sosiologi hukum mempelajari pengaruh masyarakat kepada hukum dan sejauh mana gejala-gejala yang ada dalam masyarakat itu dapat mempengaruhi hukum tersebut di samping juga menyelidiki sebaliknya pengaruh hukum terhadap masyarakat. Yang terpenting adalah, kalau sociological jurisprudence cara pendekatannya bermula dari hukum ke masyarakat, sedangkan sosiologi hukum sebaliknya dari masyarakat ke hukum. Mazhab ini mengetengahkan pentingnya living law-hukum yang hidup dalam masyarakat.
 
 Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## fk 48
+## fk 57
 
 > Thomas Aquinas berpandangan bahwa hukum positif yang bertentangan dengan hukum alam, maka hukum alam yang dimenangkan
 
 Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## unila 49
+## fk 58
+
+> Hukum alam adalah hukum yang berakar pada batin manusia atau masyarakat, dan hukum alam itu lepas dari konvensi, perundang-undangan atau lain-lain alat kelembagaan.
+
+Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
+
+## ut 59
+
+> hukum itu dapat digunakan sebagai sarana pembaharuan masyarakat
+
+Sumber: Nandang Alamsah Deliarnoor, Ruang Lingkup Pengantar Ilmu Hukum (Modul 1 ISIP4130), Universitas Terbuka. https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/ISIP413003-M1.pdf
+
+## yh 60
+
+> Hukum berfungsi sebagai alat ketertiban dan keteraturan masyarakat.
+
+Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
+
+## unila 61
 
 > Penyempitan hukum,kadangkala suatu aturan ruang lingkupnya terlalu luas atau umum, maka kemudian dipersempit untuk dapat diterapkan terhadap peristiwa tertentu. Dalam penyempitan hukum dibuat pengecualian-pengecualian atau penyimpangan-penyimpangan baru dari peraturan-peraturan yang bersifat umum.
 
 Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## juanda 50
+## juanda 62
 
 > Penafsiran Otentik Penafsiran otentik atau penafsiran secara resmi (authentieke interpretatie atau officieele interpretatie) ialah penafsiran secara resmi. Penafsiran yang dilakukan oleh Pembuat Undang-Undang sendiri dapat diikuti dalam penjelasan Undang-Undang sebagai lampiran dan tambahan Lembaran Negara dari Undang-Undang yang bersangkutan.
 
@@ -313,3 +385,93 @@ Sumber: "Interpretasi dan Konstruksi Metode Penemuan Hukum oleh Hakim", MariNews
 > 2. Penghalusan hukum yaitu dengan tidak menerapkan atau menerapakan hukum secara lain daripada ketentuan hukum tertulis yang ada atau memperlakukan hukum sedemikian rupa (secara halus) sehingga seolaholah tidak ada pihak yang disalahkan.
 
 Sumber: Enju Juanda, "Konstruksi Hukum dan Metode Interpretasi Hukum", Jurnal Galuh Justisi 4(2), 2016. https://jurnal.unigal.ac.id/index.php/galuhjustisi/article/viewFile/322/312
+
+## ump 65
+
+> Norma yang paling tinggi, yang menduduki puncak piramida, disebut oleh Kelsen dengan nama grundnorm (norma dasar) atau Upsprungnorm. Teori jenjang dari Kelsen ini kemudian dikembangkan lagi oleh muridnya bernama Hans Nawiasky.
+
+Sumber: Serlika Aprita dan Rio Adhitya, Filsafat Hukum, Rajawali Pers, 2020. https://repository.um-palembang.ac.id/id/eprint/10854/1/Filsafat%20Hukum.pdf
+
+## unila 66
+
+> Pendasar mazhab ini adalah Friedrich Carl von Savigny dan muridnya yang bernama G. Puchta. Ada dua pengaruh terhadap lahirnya mazhab ini, yakni pengaruh Montesqueu (mengemukakan tentang adanya hubungan antara jiwa suatu bangsa dengan hukumnya)
+
+Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
+
+## hf 67
+
+> Jeremy Bentham yang dikenal dengan teori utilitis menjelaskan tujuan hukum ialah untuk menjamin kebahagiaan bagi sebanyak-banyaknya bagi setiap manusia/masyarakat.
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## fk 68
+
+> Hal ini mengingatkan pada penyataan Oliver Wendell Holmes: “…The live of the law has not been logic. It has been experience
+
+Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
+
+## hf 69
+
+> Norma agama sebagai peraturan hidup yang harus diterima oleh semua umat manusia (kecuali atheis) sebagai perintah-perintah, larangan-larangan dan ajaran-ajaran yang bersumber dari Tuhan Yang Maha Esa.
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## hf 70
+
+> hakikat norma kesopanan adalah kepantasan, kepatutan, atau kebiasaan yang berlaku dalam masyarakat
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## hf 71
+
+> Norma hukum sanksi pidana atau sanksi pemaksa dilaksanakan oleh aparat negara (polisi, jaksa, hakim).
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## hf 72
+
+> Civil law merujuk pada suatu sistem hukum yang saat ini diterapkan pada sebagian besar Negara Eropa Barat, Amerika Latin, Timur Dekat, sebagian besar Afrika, Indonesia, dan Jepang.
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## hf 73
+
+> Sistem ini berasal dari Inggris (dalam sistem ini tidak ada sumber hukum, sumber hukum hanya kebiasaan masyarakat yang dikembangkan di pengadilan/keputusan pengadilan). Hukum Inggris karena keadaan geografis dan perkembangan politik serta sosial yang terus-menerus, dengan pesat berkembang menurut garisnya sendiri, dan pada waktunya menjadi dasar perkembangan hukum Amerika.
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## yh 74
+
+> Teori Etis, teori ini mengemukakan bahwa hukum itu sematamata bertujuan untuk menemukan keadilan.
+
+Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
+
+## yh 75
+
+> Teori Campuran, teori campuran yang dimaksud oleh Prof. Esmi adalah teori yang menggabungkan teori etis dan utilitas menjadi satu pemahaman.
+
+Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
+
+## yh 76
+
+> Teori Utilitas, teori ini berpendapat bahwa hukum harus memberikan rasa kebahagiaan kepada banyak orang.
+
+Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
+
+## hf 77
+
+> Gustav Radbruch menjelaskan tujuan hukum ialah untuk keadilan, kepastian dan kemanfaatan bagi semua manusia/masyarakat
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## fk 78
+
+> keadilan vindikatif (justisia vindicativa) adalah keadilan dalam hal menjatuhkan hukuman atau ganti kerugian dalam tindak pidana.
+
+Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
+
+## hf susila
+
+> Norma kesusilaan merupakan norma yang berasal dari suara hati sanubari manusia.
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf

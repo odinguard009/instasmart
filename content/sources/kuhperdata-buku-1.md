@@ -2188,4 +2188,4 @@ Dihapus dengan S. 1927-31 jis. 390, 421.
 
 ## Pasal 498
 
-Dihapus dengan S. 1927-31 jis. 390, 421. Diperoleh dari " https://id.wikisource.org/w/index.php?title=Kitab_Undang-Undang_Hukum_Perdata/Buku_Kesatu&oldid=67924 " Kategori : Kitab Undang-Undang Hukum Perdata Kategori tersembunyi: Subhalaman Halaman ini terakhir diubah pada 26 Maret 2021, pukul 02.55. Halaman dirender menggunakan Parsoid . Teks tersedia di bawah Lisensi Atribusi-BerbagiSerupa Creative Commons ; ketentuan tambahan mungkin berlaku. Lihat Ketentuan Penggunaan untuk rincian. Kebijakan privasi Tentang Wikisumber Penyangkalan Kontak hukum & keamanan Kode Etik Pengembang Statistik Pernyataan kuki Tampilan seluler Pencarian Cari Kitab Undang-Undang Hukum Perdata/
+Dihapus dengan S. 1927-31 jis. 390, 421.

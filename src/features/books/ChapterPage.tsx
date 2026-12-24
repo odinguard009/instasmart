@@ -26,11 +26,11 @@ export function ChapterPage() {
           <p className="rounded-xl bg-raised p-3 text-xs">
             <span className="font-bold">Status berlaku: </span>
             {chapter.status}
-            {chapter.dasarStatus && (
-              <span className="mt-1 block text-muted">
-                Dasar, Pasal {chapter.dasarStatus.pasal}: “{chapter.dasarStatus.kutipan}”
+            {chapter.dasarStatus?.map((basis) => (
+              <span key={basis.label} className="mt-1 block text-muted">
+                Dasar, {basis.label}: “{basis.kutipan}”
               </span>
-            )}
+            ))}
           </p>
         )}
         <p>{chapter.ringkasan}</p>

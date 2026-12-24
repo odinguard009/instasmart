@@ -25,7 +25,9 @@ const bab = z.strictObject({
   /** Status berlaku bab ini. */
   status: z.string().max(700).optional(),
   /** Bunyi pasal yang mendasari status; dicek mesin seperti kutipan lain. */
-  dasarStatus: z.strictObject({ sumber: z.string(), pasal: z.string(), kutipan: z.string().min(25).max(900) }).optional(),
+  dasarStatus: z
+    .array(z.strictObject({ sumber: z.string(), label: z.string(), pasal: z.string().optional(), kutipan: z.string().min(25).max(900) }))
+    .optional(),
   ringkasan: z.string().max(1500),
   pokok: z.array(pokok),
   contoh: z.string().max(900).optional(),
@@ -55,7 +57,7 @@ export function checkBookQuotes(books: readonly Book[], readSource: (file: strin
   const problems: string[] = [];
   for (const book of books) {
     for (const chapter of book.bab) {
-      for (const point of [...chapter.pokok, ...(chapter.dasarStatus ? [chapter.dasarStatus] : [])]) {
+      for (const point of [...chapter.pokok, ...(chapter.dasarStatus ?? [])]) {
         if (!point.kutipan) continue;
         const file = point.sumber ?? book.sumber;
         const source = file ? readSource(file) : undefined;

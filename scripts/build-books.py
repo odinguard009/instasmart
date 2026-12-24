@@ -75,7 +75,7 @@ def overlap(key, quote):
 def ref(book_id, pasal, name):
     if book_id.startswith('kuhp-'):
         return f'UU 1/2023 (KUHP) Pasal {pasal}' + (' jo UU 1/2026' if name == AMEND else '')
-    return f'KUH Perdata Pasal {pasal}'
+    return f'KUH Perdata Pasal {pasal}'  # nomor asli BW
 
 
 PENJELASAN = ('48', '433', '458', '466')  # hanya penjelasannya yang diubah UU 1/2026
@@ -116,8 +116,18 @@ def main():
                     book['bab'].append(chap)
                 elif tag == 'S':
                     chap['status'] = f[0]
-                    name, quote = cite(f[1], f[2], f[3] if len(f) > 3 else '')
-                    chap['dasarStatus'] = {'sumber': name, 'pasal': f[2], 'kutipan': quote}
+                    for basis in ' | '.join(f[1:]).split(' ;; '):
+                        src, pasal, anchor, label = [x.strip() for x in basis.split('|')]
+                        entry = {'sumber': src, 'label': label, 'kutipan': ''}
+                        if pasal == '-':
+                            text = norm(open(f'content/sources/{src}').read())
+                            start, _, end = anchor.partition('~')
+                            i = text.index(start)
+                            entry['kutipan'] = text[i:text.index(end, i) + len(end)]
+                        else:
+                            entry['sumber'], entry['kutipan'] = cite(src, pasal, anchor)
+                            entry['pasal'] = pasal
+                        chap.setdefault('dasarStatus', []).append(entry)
                 elif tag == 'R':
                     chap['ringkasan'] = rest
                 elif tag == 'C':

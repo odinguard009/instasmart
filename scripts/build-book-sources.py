@@ -22,10 +22,15 @@ def segment(text, first, last, pattern):
         label, m = hit
         marks.append((label, m.start(), m.end()))
         pos, n = m.end(), int(label) + 1
+        misses = 0
         for suf in 'abcdefghijklmnopqrstuvwxyz':  # Pasal 232a, 319b, ...
             s = re.compile(pattern(label + suf)).search(text, pos)
             if not s or s.start() - pos > 4000:
-                break
+                misses += 1
+                if misses > 3:
+                    break
+                continue
+            misses = 0
             marks.append((label + suf, s.start(), s.end()))
             pos = s.end()
     return [(lab, text[e:(marks[i + 1][1] if i + 1 < len(marks) else len(text))].strip()) for i, (lab, _, e) in enumerate(marks)]
@@ -56,7 +61,7 @@ s = re.sub(r'\s*\u200b\s*', ' ', s)
 s = ' '.join(s.split())
 for bad, good in (('Pasal 247 setelah', 'Pasal 247 Setelah'), ('Pasal 29 Dalam garis lurus derajat', 'Pasal 293 Dalam garis lurus derajat'),
                   ('Pasal 516 lstilah', 'Pasal 516 Istilah'), ('{{PUU-pasal|pasal=1122|Bila', 'Pasal 1122 Bila'), ('Pasal 137 Tuntutan-tuntutan yang disebutkan', 'Pasal 1375 Tuntutan-tuntutan yang disebutkan'),
-                  ("Pasal 1789' Akan", 'Pasal 1789 Akan'), ('Pasal 1933 bila', 'Pasal 1933 Bila')):
+                  ("Pasal 1789' Akan", 'Pasal 1789 Akan'), ('Pasal 1933 bila', 'Pasal 1933 Bila'), ('Pasal 1603m Bagi majikan, yang dipandang', 'Pasal 1603o Bagi majikan, yang dipandang')):
     assert bad in s, bad
     s = s.replace(bad, good)
 starts = [s.index('BUKU KESATU ORANG'), s.index('BUKU KEDUA BARANG BAB I'), s.index('BUKU KETIGA PERIKATAN BAB I'), s.index('BUKU KEEMPAT PEMBUKTIAN')]
@@ -68,6 +73,7 @@ for i, ((a, b), title) in enumerate(zip(ranges, titles)):
     part = re.split(r' Kitab Undang-Undang Hukum Perdata/Buku \w+ - Wikisumber| Buku \w+ Tambah bahasa', part)[0]
     arts = segment(part, a, b, lambda lab: rf'\bPasal {lab} (?=[A-Z("\'<]|\d\.)')
     headings(f'kuhperdata-buku-{i + 1}.md', arts, r'(?:BAGIAN \d+ |BAGIAN [IVX]+ |Bagian (?:Kesatu|Kedua|Ketiga|Keempat|Kelima|Keenam|Ketujuh|Kedelapan|Kesembilan|Kesepuluh) )')
+    arts = [(lab, t.split(' Diperoleh dari "')[0].strip()) for lab, t in arts]
     arts = [(lab, re.split(rf' (?:BAB {ROMAN} |BAGIAN \d+ |BAGIAN [IVX]+ |Bagian (?:Kesatu|Kedua|Ketiga|Keempat|Kelima|Keenam|Ketujuh|Kedelapan|Kesembilan|Kesepuluh) )', t)[0].strip()) for lab, t in arts]
     write(f'kuhperdata-buku-{i + 1}.md', f'KUHPerdata (Burgerlijk Wetboek) {title}', 'Teks Wikisource (terjemahan tidak resmi), disalin otomatis; salah salin bisa tersisa. Status berlaku tiap bab dijelaskan di halaman Buku.', arts)
 

@@ -14,24 +14,24 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 ## kuhp-2
 
 - [x] kuhp-2-1: Bab I (Pasal 188-216) — Tindak pidana terhadap keamanan negara, 8 pokok, 3 soal
-- [x] kuhp-2-2: Bab II (Pasal 217-220) — Tindak pidana terhadap martabat Presiden dan Wakil Presiden, 5 pokok, 3 soal
-- [x] kuhp-2-3: Bab III (Pasal 221-231) — Tindak pidana terhadap negara sahabat, 5 pokok, 3 soal
+- [x] kuhp-2-2: Bab II (Pasal 217-220) — Tindak pidana terhadap martabat Presiden dan Wakil Presiden, 5 pokok, 4 soal
+- [x] kuhp-2-3: Bab III (Pasal 221-231) — Tindak pidana terhadap negara sahabat, 8 pokok, 3 soal
 - [x] kuhp-2-4: Bab IV (Pasal 232-233) — Gangguan terhadap penyelenggaraan rapat lembaga negara, 2 pokok, 1 soal
-- [x] kuhp-2-5: Bab V (Pasal 234-277) — Tindak pidana terhadap ketertiban umum, 22 pokok, 6 soal
-- [x] kuhp-2-6: Bab VI (Pasal 278-299) — Tindak pidana terhadap proses peradilan, 9 pokok, 3 soal
-- [x] kuhp-2-7: Bab VII (Pasal 300-305) — Tindak pidana terhadap agama dan kehidupan beragama, 2 pokok, 1 soal
+- [x] kuhp-2-5: Bab V (Pasal 234-277) — Tindak pidana terhadap ketertiban umum, 29 pokok, 8 soal
+- [x] kuhp-2-6: Bab VI (Pasal 278-299) — Tindak pidana terhadap proses peradilan, 10 pokok, 4 soal
+- [x] kuhp-2-7: Bab VII (Pasal 300-305) — Tindak pidana terhadap agama dan kehidupan beragama, 5 pokok, 1 soal
 - [x] kuhp-2-8: Bab VIII (Pasal 306-346) — Tindak pidana yang membahayakan keamanan umum, 15 pokok, 5 soal
 - [x] kuhp-2-9: Bab IX (Pasal 347-372) — Tindak pidana terhadap kekuasaan umum dan lembaga negara, 11 pokok, 3 soal
 - [x] kuhp-2-10: Bab X (Pasal 373-373) — Sumpah palsu dan keterangan palsu, 1 pokok, 1 soal
 - [x] kuhp-2-11: Bab XI (Pasal 374-381) — Pemalsuan mata uang, 3 pokok, 2 soal
-- [x] kuhp-2-12: Bab XII (Pasal 382-390) — Pemalsuan meterai, cap negara, dan tera negara, 3 pokok, 1 soal
+- [x] kuhp-2-12: Bab XII (Pasal 382-390) — Pemalsuan meterai, cap negara, dan tera negara, 4 pokok, 1 soal
 - [x] kuhp-2-13: Bab XIII (Pasal 391-400) — Pemalsuan surat, 4 pokok, 3 soal
 - [x] kuhp-2-14: Bab XIV (Pasal 401-405) — Tindak pidana terhadap asal usul dan perkawinan, 2 pokok, 1 soal
-- [x] kuhp-2-15: Bab XV (Pasal 406-427) — Tindak pidana kesusilaan, 14 pokok, 5 soal
+- [x] kuhp-2-15: Bab XV (Pasal 406-427) — Tindak pidana kesusilaan, 16 pokok, 5 soal
 - [x] kuhp-2-16: Bab XVI (Pasal 428-432) — Penelantaran orang, 1 pokok, 1 soal
-- [x] kuhp-2-17: Bab XVII (Pasal 433-442) — Tindak pidana penghinaan, 8 pokok, 9 soal
-- [x] kuhp-2-18: Bab XVIII (Pasal 443-445) — Pembukaan rahasia, 1 pokok, 1 soal
-- [x] kuhp-2-19: Bab XIX (Pasal 446-456) — Tindak pidana terhadap kemerdekaan orang, 8 pokok, 3 soal
+- [x] kuhp-2-17: Bab XVII (Pasal 433-442) — Tindak pidana penghinaan, 11 pokok, 10 soal
+- [x] kuhp-2-18: Bab XVIII (Pasal 443-445) — Pembukaan rahasia, 2 pokok, 1 soal
+- [x] kuhp-2-19: Bab XIX (Pasal 446-456) — Tindak pidana terhadap kemerdekaan orang, 10 pokok, 3 soal
 - [x] kuhp-2-20: Bab XX (Pasal 457-457) — Penyelundupan manusia, 1 pokok, 1 soal
 - [x] kuhp-2-21: Bab XXI (Pasal 458-465) — Tindak pidana terhadap nyawa dan janin, 10 pokok, 9 soal
 - [x] kuhp-2-22: Bab XXII (Pasal 466-473) — Tindak pidana terhadap tubuh, 9 pokok, 6 soal
@@ -75,27 +75,27 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## kuhper-2
 
-- [ ] kuhper-2-1: Bab I (Pasal 499-528)
-- [ ] kuhper-2-2: Bab II (Pasal 529-569)
-- [ ] kuhper-2-3: Bab III (Pasal 570-624)
-- [ ] kuhper-2-4: Bab IV (Pasal 625-672)
-- [ ] kuhper-2-5: Bab V (Pasal 673-673)
-- [ ] kuhper-2-6: Bab VI (Pasal 674-710)
-- [ ] kuhper-2-7: Bab VII (Pasal 711-719)
-- [ ] kuhper-2-8: Bab VIII (Pasal 720-736)
-- [ ] kuhper-2-9: Bab IX (Pasal 737-755)
-- [ ] kuhper-2-10: Bab X (Pasal 756-817)
-- [ ] kuhper-2-11: Bab XI (Pasal 818-829)
-- [ ] kuhper-2-12: Bab XII (Pasal 830-873)
-- [ ] kuhper-2-13: Bab XIII (Pasal 874-1004)
-- [ ] kuhper-2-14: Bab XIV (Pasal 1005-1022)
-- [ ] kuhper-2-15: Bab XV (Pasal 1023-1043)
-- [ ] kuhper-2-16: Bab XVI (Pasal 1044-1065)
-- [ ] kuhper-2-17: Bab XVII (Pasal 1066-1125)
-- [ ] kuhper-2-18: Bab XVIII (Pasal 1126-1130)
-- [ ] kuhper-2-19: Bab XIX (Pasal 1131-1149)
-- [ ] kuhper-2-20: Bab XX (Pasal 1150-1161)
-- [ ] kuhper-2-21: Bab XXI (Pasal 1162-1232)
+- [x] kuhper-2-1: Bab I (Pasal 499-528) — Barang dan pembagiannya, 16 pokok, 17 soal
+- [x] kuhper-2-2: Bab II (Pasal 529-569) — Besit (bezit) dan hak yang timbul karenanya, 22 pokok, 12 soal
+- [x] kuhper-2-3: Bab III (Pasal 570-624) — Hak milik (eigendom), 23 pokok, 13 soal
+- [x] kuhper-2-4: Bab IV (Pasal 625-672) — Hak dan kewajiban pemilik pekarangan bertetangga, 14 pokok, 3 soal
+- [x] kuhper-2-5: Bab V (Pasal 673-673) — Kerja rodi, 1 pokok, 1 soal
+- [x] kuhper-2-6: Bab VI (Pasal 674-710) — Pengabdian pekarangan (servituut), 12 pokok, 3 soal
+- [x] kuhper-2-7: Bab VII (Pasal 711-719) — Hak numpang karang (opstal), 7 pokok, 3 soal
+- [x] kuhper-2-8: Bab VIII (Pasal 720-736) — Hak guna usaha (erfpacht), 8 pokok, 3 soal
+- [x] kuhper-2-9: Bab IX (Pasal 737-755) — Bunga tanah dan sepersepuluhan, 6 pokok, 3 soal
+- [x] kuhper-2-10: Bab X (Pasal 756-817) — Hak pakai hasil, 11 pokok, 3 soal
+- [x] kuhper-2-11: Bab XI (Pasal 818-829) — Hak pakai dan hak mendiami, 6 pokok, 3 soal
+- [x] kuhper-2-12: Bab XII (Pasal 830-873) — Pewarisan karena kematian, 26 pokok, 36 soal
+- [x] kuhper-2-13: Bab XIII (Pasal 874-1004) — Surat wasiat, 28 pokok, 28 soal
+- [x] kuhper-2-14: Bab XIV (Pasal 1005-1022) — Pelaksana wasiat dan pengelola harta peninggalan, 8 pokok, 3 soal
+- [x] kuhper-2-15: Bab XV (Pasal 1023-1043) — Hak berpikir dan hak istimewa merinci harta, 8 pokok, 6 soal
+- [x] kuhper-2-16: Bab XVI (Pasal 1044-1065) — Menerima dan menolak warisan, 12 pokok, 9 soal
+- [x] kuhper-2-17: Bab XVII (Pasal 1066-1125) — Pemisahan harta peninggalan, 12 pokok, 6 soal
+- [x] kuhper-2-18: Bab XVIII (Pasal 1126-1130) — Harta peninggalan yang tak terurus, 4 pokok, 2 soal
+- [x] kuhper-2-19: Bab XIX (Pasal 1131-1149) — Piutang yang didahulukan, 8 pokok, 3 soal
+- [x] kuhper-2-20: Bab XX (Pasal 1150-1161) — Gadai, 8 pokok, 8 soal
+- [x] kuhper-2-21: Bab XXI (Pasal 1162-1232) — Hipotek, 13 pokok, 6 soal
 
 ## kuhper-3
 
@@ -121,13 +121,13 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## kuhper-4
 
-- [ ] kuhper-4-1: Bab I (Pasal 1865-1866)
-- [ ] kuhper-4-2: Bab II (Pasal 1867-1894)
-- [ ] kuhper-4-3: Bab III (Pasal 1895-1914)
-- [ ] kuhper-4-4: Bab IV (Pasal 1915-1922)
-- [ ] kuhper-4-5: Bab V (Pasal 1923-1928)
-- [ ] kuhper-4-6: Bab VI (Pasal 1929-1945)
-- [ ] kuhper-4-7: Bab VII (Pasal 1946-1993)
+- [x] kuhper-4-1: Bab I (Pasal 1865-1866) — Pembuktian pada umumnya, 2 pokok, 8 soal
+- [x] kuhper-4-2: Bab II (Pasal 1867-1894) — Pembuktian dengan tulisan, 16 pokok, 20 soal
+- [x] kuhper-4-3: Bab III (Pasal 1895-1914) — Pembuktian dengan saksi, 10 pokok, 8 soal
+- [x] kuhper-4-4: Bab IV (Pasal 1915-1922) — Persangkaan, 8 pokok, 11 soal
+- [x] kuhper-4-5: Bab V (Pasal 1923-1928) — Pengakuan, 6 pokok, 7 soal
+- [x] kuhper-4-6: Bab VI (Pasal 1929-1945) — Sumpah di muka hakim, 10 pokok, 11 soal
+- [x] kuhper-4-7: Bab VII (Pasal 1946-1993) — Daluwarsa (lewat waktu), 20 pokok, 38 soal
 
 ## pih
 
@@ -159,4 +159,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 68 dari 127 bab.
+Selesai: 96 dari 127 bab.

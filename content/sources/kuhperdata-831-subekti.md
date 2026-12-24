@@ -1,6 +1,6 @@
 # KUH Perdata Pasal 831, rumusan pembanding (disalin 24 Desember 2026)
 
-> Teks Wikisource dan anotasi MK berbunyi "dan terjadi peralihan warisan", tanpa kata "tidak". Itu berlawanan dengan rumusan di bawah ini (terjemahan yang dikutip situs pihak ketiga: https://www.legalkeluarga.id/pembagian-warisan-jika-suami-dan-istri-meninggal-bersamaan/) dan dengan paruh pertama pasal itu sendiri.
+> Teks Wikisource dan anotasi MK berbunyi "dan terjadi peralihan warisan", tanpa kata "tidak". Itu berlawanan dengan rumusan di bawah ini (terjemahan yang dikutip situs pihak ketiga: https://www.legalkeluarga.id/pembagian-warisan-jika-suami-dan-istri-meninggal-bersamaan/) dan dengan paruh pertama pasal itu sendiri; Pasal 894 yang mengatur hal serupa untuk wasiat juga berbunyi "tidak terjadi peralihan".
 
 ## Pasal 831
 

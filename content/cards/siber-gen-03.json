@@ -779,7 +779,7 @@
       "jaksa saja"
     ],
     "answerIndex": 0,
-    "explanation": "Pemutusan akses oleh pemerintah. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b).",
+    "explanation": "Pemutusan akses oleh pemerintah. Dasar: UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b). Sejak Putusan MK 311/PUU-XXIV/2026 (29 September 2026), pemutusan akses menurut ayat (2b) baru boleh dilakukan setelah diterbitkan notifikasi digital atau pemberitahuan tertulis beserta alasannya.",
     "source": {
       "title": "Latihan buatan sendiri (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 (ITE), UU 27/2022 (PDP))",
       "reference": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b)"
@@ -789,12 +789,16 @@
     "createdAt": "2026-12-20",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-24",
       "standard": "UU 11/2008 jo. UU 1/2024 Pasal 40 ayat (2b) (teks hasil ekstraksi)",
       "quotes": [
         {
           "sourceFile": "uu-1-2024-ite-pasal.md",
           "quote": "(2b) Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang melakukan pemutusan Akses dan/atau memerintahkan kepada Penyeleprggara Sistem Elektronik untuk melakukan pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar hukum."
+        },
+        {
+          "sourceFile": "putusan-mk-2026.md",
+          "quote": "Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang melakukan pemutusan Akses dan/atau memerintahkan kepada Penyelenggara Sistem Elektronik untuk melakukan pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar hukum setelah menerbitkan/mengeluarkan notifikasi digital atau pemberitahuan secara tertulis beserta alasannya"
         }
       ]
     }

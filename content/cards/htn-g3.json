@@ -40,23 +40,33 @@
     "topicId": "htn",
     "subTopicId": "lembaga-negara",
     "account": "konstitusi.kece",
-    "question": "Dewan Perwakilan Daerah (DPD) mewakili…",
+    "question": "Anggota DPD dipilih melalui pemilihan umum dari setiap…",
     "options": [
       "buruh",
       "warga desa",
       "partai politik",
-      "daerah provinsi",
+      "provinsi",
       "pengusaha"
     ],
     "answerIndex": 3,
-    "explanation": "UUD 1945 Pasal 22C ayat (1): (1) Anggota Dewan Perwakilan Daerah dipilih dari setiap provinsi melalui pemilihan umum. ***)",
+    "explanation": "UUD 1945 Pasal 22C ayat (1): Anggota Dewan Perwakilan Daerah dipilih dari setiap provinsi melalui pemilihan umum.",
     "source": {
       "title": "UUD 1945",
       "reference": "UUD 1945 Pasal 22C ayat (1)"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 22C ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Anggota Dewan Perwakilan Daerah dipilih dari setiap provinsi melalui pemilihan umum."
+        }
+      ]
+    }
   },
   {
     "id": "htn-g3-003",
@@ -729,23 +739,33 @@
     "topicId": "htn",
     "subTopicId": "perundang-undangan",
     "account": "konstitusi.kece",
-    "question": "Peraturan daerah dibentuk oleh…",
+    "question": "Menurut Pasal 18 ayat (6) UUD 1945, yang berhak menetapkan peraturan daerah adalah…",
     "options": [
       "kepala dusun",
       "camat",
-      "kepala daerah bersama DPRD",
+      "pemerintahan daerah",
       "RT dan RW",
       "kepala desa saja"
     ],
     "answerIndex": 2,
-    "explanation": "UU 12/2011 Pasal 1 jo UU 13/2022: Peraturan Daerah Provinsi adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Provinsi dengan persetujuan bersama Gubernur.",
+    "explanation": "UUD 1945 Pasal 18 ayat (6): Pemerintahan daerah berhak menetapkan peraturan daerah dan peraturan-peraturan lain",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UU 12/2011 Pasal 1 jo UU 13/2022"
+      "reference": "UUD 1945 Pasal 18 ayat (6)"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "needsVerification": true
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 18 ayat (6) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Pemerintahan daerah berhak menetapkan peraturan daerah dan peraturan-peraturan lain"
+        }
+      ]
+    }
   },
   {
     "id": "htn-g3-025",
@@ -1415,23 +1435,33 @@
     "topicId": "htn",
     "subTopicId": "kekuasaan-kehakiman",
     "account": "konstitusi.kece",
-    "question": "Hak untuk memilih dan dipilih dijamin dalam Pasal…",
+    "question": "Hak memperoleh kesempatan yang sama dalam pemerintahan dijamin dalam Pasal…",
     "options": [
       "28B sesuai ketentuan",
-      "28D ayat (3)",
+      "28D ayat (3): kesempatan yang sama dalam pemerintahan",
       "28E",
       "28C",
       "28A"
     ],
     "answerIndex": 1,
-    "explanation": "Pasal 28D ayat (3).",
+    "explanation": "UUD 1945 Pasal 28D ayat (3): Setiap warga negara berhak memperoleh kesempatan yang sama dalam pemerintahan.",
     "source": {
       "title": "Latihan buatan sendiri (UUD 1945 hasil amandemen dan UU terkait)",
-      "reference": "UUD NRI 1945 (teks dicek di id.wikisource.org dan naskah tersimpan)"
+      "reference": "UUD 1945 Pasal 28D ayat (3)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 28D ayat (3) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Setiap warga negara berhak memperoleh kesempatan yang sama dalam pemerintahan."
+        }
+      ]
+    }
   },
   {
     "id": "htn-g3-047",

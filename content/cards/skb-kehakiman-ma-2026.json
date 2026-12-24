@@ -775,23 +775,33 @@
     "topicId": "htn",
     "subTopicId": "kekuasaan-kehakiman",
     "account": "konstitusi.kece",
-    "question": "Dalam proses permohonan grasi, Mahkamah Agung memberikan…",
+    "question": "Menurut Pasal 14 ayat (1) UUD 1945, dalam pemberian grasi Mahkamah Agung memberikan…",
     "options": [
       "putusan akhir yang mengikat Presiden",
       "izin pelaksanaan eksekusi kepada kejaksaan",
       "rekomendasi lisan kepada Komisi Yudisial",
-      "pertimbangan tertulis kepada Presiden"
+      "pertimbangan kepada Presiden"
     ],
     "answerIndex": 3,
-    "explanation": "Mahkamah Agung mengirimkan pertimbangan tertulis kepada Presiden (Pasal 10).",
+    "explanation": "UUD 1945 Pasal 14 ayat (1): Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung.",
     "simpleExplanation": "Mahkamah Agung mengirimkan pertimbangan tertulis kepada Presiden (Pasal 10).",
     "source": {
       "title": "UU No. 22 Tahun 2002 tentang Grasi jo. UU No. 5 Tahun 2010",
-      "reference": "UU 5/2010 (teks peraturan.info), Pasal 10"
+      "reference": "UUD 1945 Pasal 14 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 14 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "skb-pa-kewenangan",

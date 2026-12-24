@@ -186,19 +186,29 @@
     "options": [
       "Usia dua puluh tahun",
       "Menjadi anggota DPR",
-      "Kelahiran",
+      "kelahirannya (warga negara sejak kelahiran)",
       "Lima tahun tinggal di luar negeri"
     ],
     "answerIndex": 2,
-    "explanation": "Syarat calon presiden antara lain warga negara Indonesia sejak kelahiran.",
+    "explanation": "UUD 1945 Pasal 6 ayat (1): harus seorang warga negara Indonesia sejak kelahirannya",
     "simpleExplanation": "Calon presiden harus WNI sejak lahir.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI Tahun 1945 (naskah Wikisumber)"
+      "reference": "UUD 1945 Pasal 6 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 6 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "harus seorang warga negara Indonesia sejak kelahirannya"
+        }
+      ]
+    }
   },
   {
     "id": "twk4-mpr-fungsi",
@@ -275,23 +285,33 @@
     "topicId": "twk",
     "subTopicId": "uud-hak-warga",
     "account": "twk.harian",
-    "question": "Putusan Mahkamah Konstitusi terhadap pengujian undang-undang bersifat…",
+    "question": "Putusan Mahkamah Konstitusi dalam pengujian undang-undang terhadap UUD bersifat…",
     "options": [
       "Sementara sampai diperiksa presiden",
-      "Final dan mengikat",
+      "final, pada tingkat pertama dan terakhir",
       "Hanya berlaku untuk satu daerah",
       "Dapat diajukan banding ke MA"
     ],
     "answerIndex": 1,
-    "explanation": "Putusan MK bersifat final dan mengikat sejak diucapkan.",
+    "explanation": "UUD 1945 Pasal 24C ayat (1): Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final",
     "simpleExplanation": "Putusan MK itu final, tidak ada banding.",
     "source": {
       "title": "Pengetahuan kebangsaan umum (materi TWK)",
-      "reference": "UUD NRI 1945 naskah dalam satu naskah (Wikisumber); pasal disebut pada penjelasan kartu"
+      "reference": "UUD 1945 Pasal 24C ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 24C ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-satu-naskah-mk.md",
+          "quote": "Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final"
+        }
+      ]
+    }
   },
   {
     "id": "twk4-nilai-antikorupsi",

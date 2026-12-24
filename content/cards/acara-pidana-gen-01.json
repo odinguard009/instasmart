@@ -232,22 +232,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Tersangka berhak didampingi penasihat hukum sejak…",
+    "question": "Menurut KUHAP baru, Tersangka atau Terdakwa berhak mendapat pendampingan Advokat dalam…",
     "options": [
-      "tingkat pemeriksaan tertentu sesuai KUHAP",
-      "sebelum ditangkap saja",
-      "setelah putusan",
-      "tidak pernah"
+      "pemeriksaan di pengadilan saja",
+      "pemeriksaan tingkat banding saja",
+      "setiap pemeriksaan",
+      "perkara pidana mati saja"
     ],
-    "answerIndex": 0,
-    "explanation": "KUHAP memberi hak penasihat hukum pada tahap pemeriksaan. Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 2,
+    "explanation": "Ia juga berhak memilih dan menghubungi Advokat.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 142 huruf b"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 142 huruf b (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "memilih, menghubungi, dan mendapat pendampingan Advokat dalam setiap pemeriksaan;"
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-009",
@@ -608,22 +618,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Saksi yang tidak hadir dalam sidang dapat dipanggil…",
+    "question": "Saksi tidak hadir meskipun dipanggil secara sah dan ada cukup alasan menyangka ia tidak akan hadir. Hakim ketua sidang dapat memerintahkan agar Saksi…",
     "options": [
-      "secara patut dan sah menurut hukum acara",
-      "dengan tangkapan paksa tanpa alasan",
-      "tanpa surat",
-      "lewat media"
+      "dihadapkan ke persidangan",
+      "dijatuhi pidana penjara seketika",
+      "dicoret dari berkas perkara",
+      "diperiksa oleh advokat di rumah"
     ],
     "answerIndex": 0,
-    "explanation": "Saksi dipanggil secara sah menurut KUHAP. Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "explanation": "Perintah ini diberikan hakim ketua sidang.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 209 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 209 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Dalam hal Saksi atau Ahli tidak hadir meskipun telah dipanggil dengan sah dan Hakim ketua sidang mempunyai cukup alasan untuk menyangka bahwa Saksi itu tidak akan hadir, Hakim ketua sidang dapat memerintahkan agar Saksi tersebut dihadapkan ke persidangan."
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-022",
@@ -631,22 +651,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Keterangan terdakwa sebagai alat bukti harus…",
+    "question": "Keterangan Terdakwa sebagai alat bukti adalah segala hal yang dinyatakan Terdakwa dalam…",
     "options": [
-      "dinyatakan di sidang dan dapat dinilai bersama alat bukti lain",
-      "hanya diucapkan di luar sidang",
-      "diganti oleh penyidik",
-      "dirahasiakan"
+      "wawancara dengan media",
+      "pemeriksaan di sidang pengadilan",
+      "percakapan dengan penyidik di luar berita acara",
+      "surat pribadi kepada keluarga"
     ],
-    "answerIndex": 0,
-    "explanation": "Keterangan terdakwa dinilai bersama alat bukti lain. Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 1,
+    "explanation": "Isinya mengenai perbuatan yang dilakukan, diketahui, atau dialami sendiri.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 240 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 240 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Pasal 240 (1) Keterangan Terdakwa sebagaimana dimaksud dalam Pasal 235 ayat (l) huruf d merupakan segala hal yang dinyatakan oleh Terdakwa dalam pemeriksaan di sidang pengadilan mengenai perbuatan yang dilakukan atau diketahui sendiri atau dialami sendiri. Keterangan Terdakwa saja tidak cukup untuk membuktikan bahwa Terdakwa bersalah melalukan perbuatan yang didakwakan kepadanya, melainkan harus disertai dengan alat bukti yang sah lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-023",
@@ -826,22 +856,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Rehabilitasi nama baik seseorang yang tidak bersalah diberikan dalam bentuk…",
+    "question": "Menurut KUHAP baru, Rehabilitasi diberikan kepada orang yang oleh pengadilan…",
     "options": [
-      "putusan atau penetapan rehabilitasi",
-      "surat keterangan kepala desa",
-      "kartu pengenal",
-      "pengumuman di koran tanpa putusan"
+      "dijatuhi pidana bersyarat",
+      "dijatuhi pidana denda",
+      "diputus bersalah tanpa pidana tambahan",
+      "diputus bebas atau diputus lepas dari segala tuntutan hukum"
     ],
-    "answerIndex": 0,
-    "explanation": "Rehabilitasi diberikan melalui putusan atau penetapan. Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 3,
+    "explanation": "Putusannya harus telah berkekuatan hukum tetap.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 176 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 176 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Seorang berhak memperoleh Rehabilitasi apabila oleh pengadilan diputus bebas atau diputus lepas dari segala tuntutan hukum yang putusannya telah memperoleh kekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-030",
@@ -1113,22 +1153,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "ruang.anak",
-    "question": "Tersangka yang mengaku dalam pemeriksaan harus tetap…",
+    "question": "Keterangan Terdakwa saja, termasuk pengakuannya, untuk membuktikan ia bersalah…",
     "options": [
-      "diuji dengan alat bukti lain",
-      "langsung dipidana",
-      "dibebaskan",
-      "dibiarkan"
+      "sudah cukup bila diucapkan dua kali",
+      "cukup untuk perkara ringan dan berat",
+      "tidak cukup dan harus disertai alat bukti yang sah lainnya",
+      "menghapus kewajiban membuktikan"
     ],
-    "answerIndex": 0,
-    "explanation": "Pengakuan tidak berdiri sendiri, harus diuji alat bukti lain. Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 2,
+    "explanation": "Pengakuan tetap harus didukung alat bukti lain.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHAP UU 8/1981)",
-      "reference": "UU 8/1981 KUHAP (belum dicek ke naskah)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 240 ayat (4)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 240 ayat (4) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Keterangan Terdakwa saja tidak cukup untuk membuktikan bahwa Terdakwa bersalah melalukan perbuatan yang didakwakan kepadanya, melainkan harus disertai dengan alat bukti yang sah lainnya."
+        }
+      ]
+    }
   },
   {
     "id": "acp-gen-041",

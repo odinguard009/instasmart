@@ -522,23 +522,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Putusan pengadilan dalam perkara pidana harus memuat…",
+    "question": "Semua Putusan Pengadilan hanya sah dan mempunyai kekuatan hukum jika…",
     "options": [
-      "nomor telepon saksi dalam ketentuan yang berlaku",
-      "jadwal hakim",
-      "pertimbangan hukum dan amar putusan",
-      "resep makanan",
-      "daftar harga"
+      "dikirim kepada penyidik",
+      "ditandatangani oleh terdakwa",
+      "diumumkan di surat kabar",
+      "diucapkan dalam sidang terbuka untuk umum"
     ],
-    "answerIndex": 2,
-    "explanation": "Pasal 197 KUHAP (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 3,
+    "explanation": "Ketentuan ini berlaku untuk semua putusan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981: penyelidikan, penyidikan, penuntutan, pemeriksaan sidang, putusan, upaya hukum)",
-      "reference": "KUHAP (UU 8/1981) Pasal 1, 17, 21, 77, 184, 193, 197 (perlu dicek naskah resmi yang berlaku)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 248"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 248 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Semua Putusan Pengadilan hanya sah dan mempunyai kekuatan hukum jika diucapkan dalam sidang terbuka untuk umum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g5-019",
@@ -830,23 +839,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Barang bukti yang tidak diperlukan lagi dalam perkara pidana dapat…",
+    "question": "Pengembalian benda sitaan yang tidak lagi diperlukan dilakukan paling lama…",
     "options": [
-      "dijual oleh penyidik semata",
-      "dibagi kepada warga",
-      "dikembalikan kepada yang berhak atau dimusnahkan sesuai putusan",
-      "dibawa pulang jaksa",
-      "disimpan selamanya tanpa dasar dalam ketentuan yang berlaku"
+      "14 (empat belas) Hari",
+      "7 (tujuh) Hari",
+      "30 (tiga puluh) Hari",
+      "3 (tiga) Hari"
     ],
-    "answerIndex": 2,
-    "explanation": "Pengembalian barang bukti (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 1,
+    "explanation": "Dihitung sejak benda tidak lagi diperlukan untuk kepentingan perkara.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981: penyelidikan, penyidikan, penuntutan, pemeriksaan sidang, putusan, upaya hukum)",
-      "reference": "KUHAP (UU 8/1981) Pasal 1, 17, 21, 77, 184, 193, 197 (perlu dicek naskah resmi yang berlaku)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 134"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 134 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Pengembalian benda sitaan sebagaimana dimaksud dalam Pasal 133 dilakukan paling lama 7 (tujuh) Hari terhitung sejak benda sitaan tidak lagi diperlukan untuk kepentingan Penyidikan, penghentian Penyidikan, Penuntutan, penghentian Penuntutan, perkara tersebut dikesampingkan untuk kepentingan umum, atau perkara ditutup demi hukum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g5-030",

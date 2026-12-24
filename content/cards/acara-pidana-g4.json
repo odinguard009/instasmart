@@ -40,23 +40,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Keterangan saksi sebagai alat bukti harus berupa…",
+    "question": "Menurut KUHAP baru, Saksi memberikan keterangan mengenai peristiwa pidana yang…",
     "options": [
-      "pendapat orang lain yang tidak melihat dalam ketentuan yang berlaku",
-      "apa yang didengar, dilihat, atau dialami sendiri",
-      "ramalan",
-      "kesimpulan hakim sebelum sidang",
-      "desas-desus"
+      "ia dengar dari cerita orang lain",
+      "ia dengar sendiri, ia lihat sendiri, dan ia alami sendiri",
+      "ia perkirakan menurut pendapatnya",
+      "ia baca dari pemberitaan media"
     ],
     "answerIndex": 1,
-    "explanation": "Keterangan saksi (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "explanation": "Pasal 1 angka 47 juga memasukkan orang yang memiliki atau menguasai data/informasi terkait perkara.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 1 angka 47"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 1 angka 47 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Saksi adalah seseorang yang memberikan keterangan mengenai peristiwa pidana yang ia dengar sendiri, ia lihat sendiri, dan ia alami sendiri, atau orang yang memiliki dan/ atau menguasai data dan/ atau informasi yang berkaitan dengan perkara yang sedang diperiksa gu.na kepentingan Penyelidikan, Penyidikan, Penuntutan, dan/ atau pemeriksaan di sidang pengadilan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-003",
@@ -230,23 +239,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "[KUHAP lama, UU 8/1981] Upaya hukum biasa dalam perkara pidana terdiri dari…",
+    "question": "Menurut KUHAP baru, upaya hukum yang dapat diajukan terdakwa atau penuntut umum, selain peninjauan kembali, berupa…",
     "options": [
-      "praperadilan dan eksepsi",
-      "banding dan kasasi",
-      "rehabilitasi dan restitusi",
-      "kasasi demi kepentingan hukum",
-      "peninjauan kembali dan grasi"
+      "gugatan, grasi, dan amnesti",
+      "praperadilan, rehabilitasi, dan remisi",
+      "perlawanan, banding, dan kasasi",
+      "keberatan, abolisi, dan verzet"
     ],
-    "answerIndex": 1,
-    "explanation": "Upaya hukum biasa (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 2,
+    "explanation": "Peninjauan kembali adalah hak terpidana.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 1 angka 20"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 1 angka 20 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Upaya Hukum adalah hak terdakwa atau Penuntut Umum untuk tidak menerima Putusan Pengadilan yang berupa perlawanan, banding, dan kasasi, atau hak terpidana untuk mengajukan permohonan peninjauan kembali dalam hal serta menurut cara yang diatur dalam Undang-Undang ini."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-010",
@@ -254,23 +272,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Peninjauan kembali adalah upaya hukum…",
+    "question": "Terhadap putusan yang telah berkekuatan hukum tetap, peninjauan kembali diajukan kepada…",
     "options": [
-      "luar biasa terhadap penangkapan dalam ketentuan yang berlaku",
-      "biasa terhadap putusan pertama",
-      "biasa terhadap eksepsi",
-      "luar biasa terhadap putusan yang berkekuatan hukum tetap",
-      "biasa terhadap penyidikan"
+      "Mahkamah Agung",
+      "pengadilan tinggi",
+      "Mahkamah Konstitusi",
+      "Komisi Yudisial"
     ],
-    "answerIndex": 3,
-    "explanation": "PK upaya luar biasa (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 0,
+    "explanation": "Permintaan peninjauan kembali diajukan Terpidana kepada Mahkamah Agung.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 318 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 318 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Terhadap Putusan Pengadilan yang telah memperoleh kekuatan hukum tetap, Terpidana dapat mengajukan permintaan peninjauan kembali kepada Mahkamah Agung."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-011",
@@ -431,23 +458,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Penahanan sementara hanya dapat dilakukan jika…",
+    "question": "Menurut KUHAP baru, Penahanan dilakukan terhadap Tersangka yang diduga melakukan tindak pidana berdasarkan minimal…",
     "options": [
-      "penyidik ingin libur",
-      "terdakwa tidak punya rumah dalam ketentuan yang berlaku",
-      "saksi meminta",
-      "ada dugaan kuat dan kekhawatiran tertentu sesuai ketentuan",
-      "terdakwa tidak punya uang"
+      "1 (satu) laporan polisi",
+      "3 (tiga) orang pelapor",
+      "1 (satu) petunjuk penyelidik",
+      "2 (dua) alat bukti yang sah"
     ],
     "answerIndex": 3,
-    "explanation": "Syarat penahanan (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "explanation": "Syarat alat bukti ini disertai alasan penahanan yang dirinci undang-undang.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 100 ayat (5)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 100 ayat (5) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "Eltl=FITEIiN REPUBUK INDONESIA (5) Penahanan sebagaimana dimaksud dalam Pasal 99, dilakukan terhadap Tersangka atau Terdakwa yang diduga melakukan tindak pidana berdasarkan minimal 2 (dua) alat bukti yang sah jika Tersangka atau Terdakwa: a."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-017",
@@ -490,23 +526,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Pemeriksaan terhadap tersangka harus dilakukan dengan…",
+    "question": "Jika penyidik melakukan intimidasi atau mengajukan pertanyaan yang menjerat kepada Tersangka, Advokat dapat…",
     "options": [
-      "ancaman fisik",
-      "penyiksaan",
-      "pemaksaan pengakuan dalam ketentuan yang berlaku",
-      "intimidasi",
-      "tidak ada paksaan atau tekanan"
+      "menghentikan penyidikan",
+      "menyatakan keberatan",
+      "mengambil alih pemeriksaan",
+      "membatalkan penetapan tersangka"
     ],
-    "answerIndex": 4,
-    "explanation": "Hak tersangka (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 1,
+    "explanation": "Hak ini juga dimiliki Pemberi Bantuan Hukum.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 32 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 32 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Dalam hal Penyidik melakukan intimidasi dan/ atau mengajukan pertanyaan yang bersifat menjerat terhadap Tersangka, Advokat atau Pemberi Bantuan Hukum dapat menyatakan keberatan."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-019",
@@ -715,23 +760,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Penyitaan barang bukti dilakukan oleh…",
+    "question": "Sebelum melakukan Penyitaan (di luar keadaan mendesak), Penyidik mengajukan permohonan izin kepada…",
     "options": [
-      "warga yang menemukan dalam ketentuan yang berlaku",
-      "kepala desa semata",
-      "penyidik dengan izin ketua pengadilan jika diperlukan",
-      "jaksa tanpa dasar",
-      "pegawai kantor pos"
+      "kepala kejaksaan negeri",
+      "kepala kepolisian daerah",
+      "ketua pengadilan negeri",
+      "ketua pengadilan tinggi"
     ],
     "answerIndex": 2,
-    "explanation": "Penyitaan (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "explanation": "Yang dituju ketua pengadilan negeri tempat keberadaan benda tersebut.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 119 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 119 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Sebelum melakukan Penyitaan, Penyidik mengajukan permohonan izin kepada ketua pengadilan negeri tempat keberadaan benda tersebut."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-027",
@@ -774,23 +828,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Korban kejahatan berhak atas…",
+    "question": "Menurut KUHAP baru, Restitusi yang diajukan setelah putusan berkekuatan hukum tetap diperoleh korban melalui…",
     "options": [
-      "gaji tambahan dalam ketentuan yang berlaku",
-      "hadiah undian",
-      "restitusi atau kompensasi sesuai ketentuan",
-      "tiket wisata",
-      "bonus kerja"
+      "penetapan pengadilan",
+      "keputusan penyidik",
+      "surat perintah penuntut umum",
+      "kesepakatan lisan para pihak"
     ],
-    "answerIndex": 2,
-    "explanation": "Hak korban (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 0,
+    "explanation": "Hak korban ini diatur dalam Pasal 144.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 144 huruf v"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 144 huruf v (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "v. mendapatkan Restitusi melalui penetapan pengadilan yang diajukan setelah Putusan Pengadilan berkekuatan hukum tetap;"
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-029",
@@ -833,23 +896,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Putusan pengadilan yang tidak diterima oleh para pihak dapat diajukan…",
+    "question": "Menurut KUHAP baru, permohonan banding diajukan ke…",
     "options": [
-      "pengaduan lisan saja",
-      "upaya hukum",
-      "surat kaleng",
-      "protes kepada tetangga",
-      "tuntutan kepada presiden"
+      "Mahkamah Agung",
+      "pengadilan negeri lain",
+      "Mahkamah Konstitusi",
+      "pengadilan tinggi"
     ],
-    "answerIndex": 1,
-    "explanation": "Upaya hukum (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 3,
+    "explanation": "Banding diajukan oleh Terdakwa, Advokatnya, atau Penuntut Umum.",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 285 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 285 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Permohonan banding dapat diajukan ke pengadilan tinggi oleh Terdal<wa atau Advokatnya atau Penuntut Umum."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-031",

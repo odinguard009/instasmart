@@ -357,23 +357,32 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Pada dasarnya keterangan saksi bernilai sebagai alat bukti bila…",
+    "question": "Menurut KUHAP baru, keterangan 1 (satu) orang Saksi untuk membuktikan Terdakwa bersalah…",
     "options": [
-      "hanya ditulis di koran",
-      "hanya diceritakan kepada tetangga",
-      "hanya dicatat oleh pelapor",
-      "saksi hadir dan memberi keterangan di persidangan",
-      "hanya diucapkan di warung"
+      "tidak cukup",
+      "selalu cukup",
+      "cukup bila saksinya pejabat",
+      "cukup bila diberikan di bawah sumpah"
     ],
-    "answerIndex": 3,
-    "explanation": "Keterangan saksi (perlu dicek). Catatan: UU 8/1981 diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "answerIndex": 0,
+    "explanation": "Keterangan satu saksi perlu didukung alat bukti lain.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP UU 8/1981; KUHAP baru UU 1/2023 tentang KUHP dan KUHAP sesuai ketentuan; praperadilan; keadilan restoratif)",
-      "reference": "UU 8/1981 tentang KUHAP; ketentuan peralihan dan KUHAP baru (perlu dicek naskah resmi dan tanggal berlaku)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 237 ayat (1)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 237 ayat (1) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(1) Keterangan I (satu) orang Saksi tidak cukup untuk membuktikan bahwa Terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya."
+        }
+      ]
+    }
   },
   {
     "id": "apidana-g6-013",

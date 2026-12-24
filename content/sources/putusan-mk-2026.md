@@ -19,3 +19,9 @@
 Sumber: daftar putusan JDIH Mahkamah Konstitusi (jdih.mkri.id), amar butir 2 (nomor halaman di tengah teks dibuang).
 
 Menyatakan Pasal 40 ayat (2b) Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua Atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 1, Tambahan Lembaran Negara Republik Indonesia Nomor 6905) bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat secara bersyarat sepanjang tidak dimaknai, “Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang melakukan pemutusan Akses dan/atau memerintahkan kepada Penyelenggara Sistem Elektronik untuk melakukan pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar hukum setelah menerbitkan/mengeluarkan notifikasi digital atau pemberitahuan secara tertulis beserta alasannya”
+
+## Putusan 255/PUU-XXIII/2025 (28 Agustus 2026)
+
+Sumber: daftar putusan JDIH Mahkamah Konstitusi (jdih.mkri.id), amar butir 2.
+
+Menyatakan kata “dihapus” dalam Pasal 4 huruf f dalam Pasal 1 angka 2 Undang-Undang Nomor 65 Tahun 2024 tentang Perubahan Ketiga Atas Undang-Undang Nomor 13 Tahun 2016 tentang Paten (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 251, Tambahan Lembaran Negara Republik Indonesia Nomor 7002) bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat secara bersyarat sepanjang tidak dimaknai, “Pasal 4 f. temuan (discovery) berupa: 1. penggunaan baru untuk produk yang sudah ada dan/atau dikenal; dan/atau 2. bentuk baru dari senyawa yang sudah ada yang tidak menghasilkan peningkatan khasiat bermakna dan terdapat perbedaan struktur kimia terkait yang sudah diketahui dari senyawa”

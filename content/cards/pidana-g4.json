@@ -99,23 +99,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Asas retroaktif dalam hukum pidana pada prinsipnya…",
+    "question": "Jika peraturan berubah sesudah perbuatan terjadi, menurut Pasal 3 KUHP Nasional yang diberlakukan adalah…",
     "options": [
       "berlaku bagi pejabat semata",
       "berlaku bagi semua tindakan sebelumnya dalam ketentuan yang berlaku",
       "berlaku tanpa batas",
       "selalu berlaku surut",
-      "tidak berlaku kecuali menguntungkan terdakwa"
+      "peraturan yang baru, kecuali ketentuan yang lama menguntungkan bagi pelaku"
     ],
     "answerIndex": 4,
-    "explanation": "Asas retroaktif (perlu dicek).",
+    "explanation": "UU 1/2023 Pasal 3: diberlakukan peraturan perundang-undangan yang baru, kecuali ketentuan peraturan perundang-undangan yang lama menguntungkan bagi pelaku",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "diberlakukan peraturan perundang-undangan yang baru, kecuali ketentuan peraturan perundang-undangan yang lama menguntungkan bagi pelaku"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-005",
@@ -265,23 +275,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Alasan pemaaf dalam hukum pidana menghapus kesalahan pelaku, contohnya…",
+    "question": "Pelaku penyandang disabilitas mental dalam keadaan kekambuhan akut disertai gambaran psikotik saat melakukan tindak pidana…",
     "options": [
       "izin hakim",
-      "tidak mampu bertanggung jawab karena gangguan jiwa",
+      "tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan",
       "keadaan darurat",
       "pembelaan terpaksa",
       "perintah undang-undang dalam ketentuan yang berlaku"
     ],
     "answerIndex": 1,
-    "explanation": "Alasan pemaaf (perlu dicek).",
+    "explanation": "UU 1/2023 Pasal 39: tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 Pasal 39"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 39 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-011",
@@ -348,23 +368,33 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana penjara seumur hidup adalah pidana…",
+    "question": "Menurut Pasal 68 KUHP Nasional, pidana penjara dijatuhkan untuk…",
     "options": [
-      "yang berlaku sepanjang hidup terpidana",
+      "seumur hidup atau untuk waktu tertentu",
       "dua tahun",
       "tiga puluh hari dalam ketentuan yang berlaku",
       "lima tahun",
       "sepuluh tahun"
     ],
     "answerIndex": 0,
-    "explanation": "Pidana seumur hidup (perlu dicek).",
+    "explanation": "UU 1/2023 Pasal 68: Pidana penjara dijatuhkan untuk seumur hidup atau untuk waktu tertentu.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 Pasal 68"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 68 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Pidana penjara dijatuhkan untuk seumur hidup atau untuk waktu tertentu."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-014",
@@ -584,23 +614,33 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Teori relatif dalam pemidanaan menekankan pidana sebagai…",
+    "question": "Salah satu tujuan pemidanaan menurut Pasal 51 KUHP Nasional adalah…",
     "options": [
       "pembalasan semata",
       "hadiah",
       "penghapusan dosa",
-      "sarana mencegah kejahatan",
+      "mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum",
       "pengampunan mutlak dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Teori relatif (perlu dicek).",
+    "explanation": "UU 1/2023 Pasal 51: mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 Pasal 51"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 51 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-022",
@@ -774,23 +814,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Asas kesalahan (geen straf zonder schuld) berarti…",
+    "question": "Menurut Pasal 36 KUHP Nasional, orang hanya dapat dimintai pertanggungjawaban atas tindak pidana yang dilakukan…",
     "options": [
       "pidana dijatuhkan tanpa kesalahan dalam ketentuan yang berlaku",
       "pidana dijatuhkan karena status",
       "pidana dijatuhkan karena dugaan",
-      "pidana hanya dijatuhkan bila ada kesalahan pada pelaku",
+      "dengan sengaja atau karena kealpaan",
       "pidana bersifat otomatis"
     ],
     "answerIndex": 3,
-    "explanation": "Asas kesalahan (perlu dicek).",
+    "explanation": "UU 1/2023 Pasal 36: Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan.",
     "source": {
       "title": "Latihan buatan sendiri (hukum pidana: asas legalitas, berlakunya hukum pidana, jenis pidana; KUHP lama dan UU 1/2023)",
-      "reference": "KUHP (WvS) Pasal 1, 2, 5, 10; UU 1/2023 tentang KUHP (berlaku sejak 2 Januari 2026, perlu dicek naskah resmi)"
+      "reference": "UU 1/2023 Pasal 36"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 36 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g4-029",

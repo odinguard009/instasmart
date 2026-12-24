@@ -1645,23 +1645,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Bila setelah perbuatan dilakukan terjadi perubahan peraturan perundang-undangan, yang diterapkan menurut KUHP Nasional adalah…",
+    "question": "Jika peraturan berubah sesudah perbuatan terjadi, menurut Pasal 3 KUHP Nasional yang diberlakukan adalah…",
     "options": [
       "selalu ketentuan yang berlaku saat perbuatan dilakukan",
       "selalu ketentuan baru walau lebih memberatkan",
       "ketentuan yang dipilih penuntut umum",
-      "ketentuan yang paling menguntungkan bagi pelaku, kecuali ditentukan lain"
+      "peraturan yang baru, kecuali ketentuan yang lama menguntungkan bagi pelaku"
     ],
     "answerIndex": 3,
-    "explanation": "Pasal 3 ayat (1) UU 1/2023: dalam hal ada perubahan peraturan setelah perbuatan dilakukan, diterapkan peraturan yang baru, kecuali ketentuan lama menguntungkan pelaku. Dasar: UU 1/2023 Pasal 3 (diubah UU 1/2026).",
+    "explanation": "UU 1/2023 Pasal 3: diberlakukan peraturan perundang-undangan yang baru, kecuali ketentuan peraturan perundang-undangan yang lama menguntungkan bagi pelaku",
     "simpleExplanation": "Kalau hukumannya diganti jadi lebih ringan, pelaku boleh ikut yang ringan. Kalau yang baru lebih berat, ia tetap pakai yang lama. Yang dipilih selalu yang lebih menguntungkan.",
     "source": {
       "title": "UU No. 1 Tahun 2023 tentang KUHP (Nasional)",
-      "reference": "UU 1/2023 Pasal 3 (diubah UU 1/2026)"
+      "reference": "UU 1/2023 Pasal 3"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 3 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "diberlakukan peraturan perundang-undangan yang baru, kecuali ketentuan peraturan perundang-undangan yang lama menguntungkan bagi pelaku"
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhp-pidana-pokok",
@@ -1704,23 +1714,33 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana mati dalam KUHP Nasional diancamkan…",
+    "question": "Menurut Pasal 67 KUHP Nasional, pidana mati merupakan pidana yang bersifat khusus yang selalu diancamkan…",
     "options": [
       "sebagai pidana pokok yang paling utama untuk semua kejahatan berat tanpa masa percobaan atau upaya lain",
-      "secara alternatif, sebagai pidana yang bersifat khusus, dengan masa percobaan 10 tahun",
+      "secara alternatif",
       "tunggal tanpa alternatif untuk setiap pembunuhan",
       "hanya untuk terdakwa di atas 60 tahun"
     ],
     "answerIndex": 1,
-    "explanation": "UU 1/2023: pidana mati bersifat khusus dan selalu diancamkan secara alternatif; dapat dijatuhkan dengan masa percobaan 10 tahun, dan bila terpidana berkelakuan terpuji dapat diubah menjadi penjara seumur hidup.",
+    "explanation": "UU 1/2023 Pasal 67: merupakan pidana mati yang selalu diancamkan secara alternatif.",
     "simpleExplanation": "Pidana mati sekarang \"pilihan terakhir\", bukan satu-satunya. Hakim memberi masa percobaan 10 tahun; kalau terpidana berubah baik, bisa diubah jadi penjara seumur hidup.",
     "source": {
       "title": "UU No. 1 Tahun 2023 tentang KUHP (Nasional)",
-      "reference": "Ketentuan pidana mati"
+      "reference": "UU 1/2023 Pasal 67"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 67 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "merupakan pidana mati yang selalu diancamkan secara alternatif."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhp-anak-12",
@@ -1762,23 +1782,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Dalam KUHP Nasional, korporasi…",
+    "question": "Menurut Pasal 45 KUHP Nasional, korporasi merupakan…",
     "options": [
       "bukan subjek tindak pidana, hanya pengurusnya yang dapat dipidana secara pribadi sesuai perannya",
       "hanya dapat digugat perdata",
       "hanya dikenai sanksi administratif",
-      "merupakan subjek tindak pidana yang dapat dimintai pertanggungjawaban pidana"
+      "subjek Tindak Pidana"
     ],
     "answerIndex": 3,
-    "explanation": "UU 1/2023 mengatur korporasi sebagai subjek tindak pidana beserta pengurus, pemberi perintah, atau pemegang kendali.",
+    "explanation": "UU 1/2023 Pasal 45: Korporasi merupakan subjek Tindak Pidana.",
     "simpleExplanation": "Perusahaan juga bisa \"dihukum\", bukan hanya direkturnya. Misalnya didenda atau izin usahanya dicabut.",
     "source": {
       "title": "UU No. 1 Tahun 2023 tentang KUHP (Nasional)",
-      "reference": "Ketentuan korporasi"
+      "reference": "UU 1/2023 Pasal 45"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-07"
+    "createdAt": "2026-12-07",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 45 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Korporasi merupakan subjek Tindak Pidana."
+        }
+      ]
+    }
   },
   {
     "id": "skb-kuhap-berlaku",

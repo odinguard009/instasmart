@@ -368,7 +368,7 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana tambahan dalam KUHP lama antara lain…",
+    "question": "Menurut Pasal 66 KUHP Nasional, yang termasuk pidana tambahan antara lain…",
     "options": [
       "denda saja",
       "penjara seumur hidup",
@@ -377,14 +377,24 @@
       "pencabutan hak tertentu"
     ],
     "answerIndex": 4,
-    "explanation": "Pencabutan hak tertentu termasuk pidana tambahan.",
+    "explanation": "UU 1/2023 Pasal 66: pencabutan hak tertentu; b. perampasan Barang tertentu dan/atau tagihan; c. pengumuman putusan hakim",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
-      "reference": "Doktrin hukum pidana; KUHP Nasional (UU 1/2023) berlaku sejak 2 Januari 2026, belum dicek per pasal"
+      "reference": "UU 1/2023 Pasal 66"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 66 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "pencabutan hak tertentu; b. perampasan Barang tertentu dan/atau tagihan; c. pengumuman putusan hakim"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-013",
@@ -451,23 +461,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Pembelaan terpaksa (noodweer) termasuk alasan…",
+    "question": "Perbuatan karena pembelaan terhadap serangan seketika yang melawan hukum (noodweer)…",
     "options": [
       "penghapus pidana sementara",
-      "pembenar",
+      "tidak dipidana (pembelaan terhadap serangan yang melawan hukum)",
       "peringan",
       "pemaaf",
       "pemberat"
     ],
     "answerIndex": 1,
-    "explanation": "Noodweer adalah alasan pembenar.",
+    "explanation": "UU 1/2023 Pasal 34: tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
-      "reference": "Doktrin hukum pidana; KUHP Nasional (UU 1/2023) berlaku sejak 2 Januari 2026, belum dicek per pasal"
+      "reference": "UU 1/2023 Pasal 34"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 34 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-016",
@@ -475,23 +495,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Gila (ontoerekeningsvatbaarheid) yang menghapus pidana termasuk alasan…",
+    "question": "Pelaku penyandang disabilitas mental dalam keadaan kekambuhan akut disertai gambaran psikotik saat melakukan tindak pidana…",
     "options": [
       "pemberat",
       "peringan",
       "pembenar",
       "penambah",
-      "pemaaf"
+      "tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan"
     ],
     "answerIndex": 4,
-    "explanation": "Gila sebagai alasan pemaaf.",
+    "explanation": "UU 1/2023 Pasal 39: tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
-      "reference": "Doktrin hukum pidana; KUHP Nasional (UU 1/2023) berlaku sejak 2 Januari 2026, belum dicek per pasal"
+      "reference": "UU 1/2023 Pasal 39"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 39 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-017",
@@ -499,23 +529,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Anak di bawah umur tertentu dalam KUHP lama tidak dapat dipidana karena…",
+    "question": "Menurut Pasal 40 KUHP Nasional, anak yang belum berumur 12 tahun saat melakukan tindak pidana…",
     "options": [
       "pelaku baru",
       "sudah dewasa",
-      "belum mampu bertanggung jawab",
+      "tidak dapat dikenakan pertanggungjawaban pidana",
       "tidak diketahui",
       "memiliki harta"
     ],
     "answerIndex": 2,
-    "explanation": "Usia tertentu berkaitan kemampuan bertanggung jawab.",
+    "explanation": "UU 1/2023 Pasal 40: Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
-      "reference": "Doktrin hukum pidana; KUHP Nasional (UU 1/2023) berlaku sejak 2 Januari 2026, belum dicek per pasal"
+      "reference": "UU 1/2023 Pasal 40"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 40 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-018",
@@ -547,23 +587,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Gugurnya hak menuntut pidana karena terdakwa meninggal dunia dikenal sebagai…",
+    "question": "Menurut Pasal 132 KUHP Nasional, kewenangan penuntutan gugur antara lain jika…",
     "options": [
       "rehabilitasi",
       "deponering",
       "amnesti saja",
       "grasi",
-      "gugurnya hak penuntutan"
+      "tersangka atau terdakwa meninggal dunia"
     ],
     "answerIndex": 4,
-    "explanation": "Kematian terdakwa menggugurkan penuntutan. Dasar: UU 1/2023 Pasal 132.",
+    "explanation": "UU 1/2023 Pasal 132: b. tersangka atau terdakwa meninggal dunia;",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
       "reference": "UU 1/2023 Pasal 132"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 132 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "b. tersangka atau terdakwa meninggal dunia;"
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-020",
@@ -735,23 +785,33 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana pengawasan dalam KUHP baru merupakan…",
+    "question": "Menurut Pasal 65 KUHP Nasional, pidana pengawasan dan pidana kerja sosial termasuk…",
     "options": [
       "pidana seumur hidup",
-      "bentuk pidana non-penjara",
+      "pidana pokok, di samping penjara, tutupan, dan denda",
       "pidana denda saja",
       "pidana mutlak",
       "pidana mati"
     ],
     "answerIndex": 1,
-    "explanation": "Pidana pengawasan termasuk non-penjara.",
+    "explanation": "UU 1/2023 Pasal 65: terdiri atas: a. pidana penjara; b. pidana tutupan; c. pidana pengawasan; d. pidana denda; dan e. pidana kerja sosial.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum KUHP dan asas hukum pidana)",
-      "reference": "Doktrin hukum pidana; KUHP Nasional (UU 1/2023) berlaku sejak 2 Januari 2026, belum dicek per pasal"
+      "reference": "UU 1/2023 Pasal 65"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 65 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "terdiri atas: a. pidana penjara; b. pidana tutupan; c. pidana pengawasan; d. pidana denda; dan e. pidana kerja sosial."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-gen-026",

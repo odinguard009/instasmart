@@ -2,6 +2,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { cardSearchText } from '@/cards/coverVisual';
+import { DraftBadge } from '@/components/DraftBadge';
 import { Icon } from '@/components/Icon';
 import { ReportDialog } from '@/components/ReportDialog';
 import { library } from '@/content';
@@ -59,7 +60,7 @@ function ReviewItem({ card, status, onReport }: { card: Card; status: EffectiveS
         )}
       </p>
       {card.source.quote && <blockquote className="border-l-2 border-line pl-2 text-xs italic text-muted">“{card.source.quote}”</blockquote>}
-      {card.needsVerification && <p className="text-xs font-semibold text-warn">Perlu perhatian: pembuat kartu ragu pada detail atau versi peraturannya.</p>}
+      <DraftBadge card={card} />
       {status === 'reported' && note && <p className="text-xs text-bad">Catatan laporan: {note}</p>}
       <div className="flex flex-wrap gap-2 pt-1">
         <Link to={`/kartu/${card.id}`} className="grid h-11 place-items-center rounded-xl bg-raised px-3 text-sm font-semibold">

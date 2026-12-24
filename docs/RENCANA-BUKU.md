@@ -133,7 +133,7 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 - [ ] pih-1: sumber-hukum
 - [ ] pih-2: subjek-objek
-- [ ] pih-3: penafsiran
+- [x] pih-3: penafsiran — Penafsiran dan penemuan hukum, 12 pokok, 14 soal
 - [ ] pih-4: aliran
 
 ## formil-materiil
@@ -157,4 +157,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 25 dari 125 bab.
+Selesai: 26 dari 125 bab.

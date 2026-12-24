@@ -3,6 +3,7 @@
 Format baris: "== id | kitab | urut | judul | sumber | catatan", "@ id-bab | no | judul | dari | sampai",
 "S status", "R ringkasan", "P pasal | teks | jangkar", "D teks | rujukan", "C contoh",
 "Q pasal | jangkar | pertanyaan | kunci | salah | salah | salah".
+Buku doktrin: "K teks | id-kartu" (kutipan diambil dari kartu itu), "L id id ..." (soal latihan).
 Jangkar = awal kutipan di dalam pasal (boleh "awal~akhir"); kutipan diambil verbatim dari sumber."""
 import glob, json, random, re, collections
 
@@ -116,7 +117,7 @@ def main():
                     book['bab'].append(chap)
                 elif tag == 'S':
                     chap['status'] = f[0]
-                    for basis in ' | '.join(f[1:]).split(' ;; '):
+                    for basis in (' | '.join(f[1:]).split(' ;; ') if f[1:] else []):
                         src, pasal, anchor, label = [x.strip() for x in basis.split('|')]
                         entry = {'sumber': src, 'label': label, 'kutipan': ''}
                         if pasal == '-':
@@ -132,6 +133,19 @@ def main():
                     chap['ringkasan'] = rest
                 elif tag == 'C':
                     chap['contoh'] = rest
+                elif tag == 'K':
+                    c = next((c for c in existing if c['id'] == f[1]), None)
+                    proof = c and (c.get('doctrine') or c.get('verification'))
+                    if not proof:
+                        raise ValueError(f'kartu tanpa kutipan: {f[1]}')
+                    quote = proof['quotes'][0]
+                    chap['pokok'].append({'teks': f[0], 'kutipan': quote['quote'], 'sumber': quote['sourceFile'], 'sitasi': proof['standard']})
+                elif tag == 'L':
+                    by_id = {c['id']: c for c in existing}
+                    for cid in rest.split():
+                        if not (by_id.get(cid, {}).get('doctrine') or by_id.get(cid, {}).get('verification')):
+                            raise ValueError(f'soal latihan belum terbukti: {cid}')
+                        chap['latihan'].append(cid)
                 elif tag == 'D':
                     chap['pokok'].append({'teks': f[0], 'rujukan': f[1]})
                 elif tag == 'P':

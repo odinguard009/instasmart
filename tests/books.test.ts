@@ -36,7 +36,8 @@ describe('Buku', () => {
   it('tiap bab punya status berlaku beserta dasarnya', () => {
     for (const chapter of books.flatMap((b) => b.bab)) {
       expect(chapter.status, chapter.id).toBeTruthy();
-      expect(chapter.dasarStatus, chapter.id).toBeDefined();
+      // Bab doktrin (tanpa rentang pasal) tidak punya "status berlaku" peraturan.
+      if (chapter.dari) expect(chapter.dasarStatus, chapter.id).toBeDefined();
     }
   });
 
@@ -72,7 +73,7 @@ describe('Buku', () => {
       for (const id of chapter.latihan) {
         const card = library.cardById.get(id);
         expect(card?.type, id).toBe('quiz');
-        expect(card?.verification, id).toBeDefined();
+        expect(card?.verification ?? card?.doctrine, id).toBeDefined();
       }
     }
   });

@@ -45,7 +45,10 @@ export function ChapterPage() {
             {point.pasal && <h3 className="font-bold">Pasal {point.pasal}</h3>}
             <p>{point.teks}</p>
             {point.kutipan ? (
-              <blockquote className="border-l-2 border-brand pl-3 text-xs text-muted">{point.kutipan}</blockquote>
+              <blockquote className="border-l-2 border-brand pl-3 text-xs text-muted">
+                {point.kutipan}
+                {point.sitasi && <span className="mt-1 block font-semibold">Menurut: {point.sitasi}</span>}
+              </blockquote>
             ) : (
               <p className="text-xs text-warn">Doktrin (belum dicocokkan dengan teks sumber): {point.rujukan}</p>
             )}

@@ -11,6 +11,8 @@ const pokok = z
     teks: z.string().min(1).max(600),
     /** Kutipan verbatim dari berkas sumber; dicek mesin. */
     kutipan: z.string().min(25).max(900).optional(),
+    /** Buku/artikel asal kutipan bila kutipannya bukan bunyi pasal (doktrin). */
+    sitasi: z.string().max(200).optional(),
     /** Dasar untuk materi yang tidak berupa bunyi pasal (doktrin). */
     rujukan: z.string().max(300).optional(),
   })

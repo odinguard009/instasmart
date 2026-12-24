@@ -245,3 +245,13 @@ describe('bentuk dan panjang kunci TKP', () => {
     expect(shortest.length / tkp.length).toBeLessThan(0.06);
   });
 });
+
+describe('soal kembar', () => {
+  it('satu tryout tidak memuat teks soal yang sama dua kali', () => {
+    const card = library.cards.find((c) => c.type === 'quiz' && skbTopicIds.has(c.topicId) && c.verification);
+    if (!card || card.type !== 'quiz') throw new Error('tidak ada kartu SKB terbukti');
+    const twins: TryoutSource = { ...source, cards: [card, { ...card, id: `${card.id}-kembar` }] };
+    const skb = buildTryout(twins, 'gabungan', createRng('kembar')).filter((q) => q.section === 'skb');
+    expect(skb).toHaveLength(1);
+  });
+});

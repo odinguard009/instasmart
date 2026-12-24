@@ -251,32 +251,22 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Dalam tindak pidana aduan, pelaku hanya dapat dituntut…",
+    "question": "Delik yang hanya dapat dituntut bila ada pengaduan dari pihak yang berhak disebut…",
     "options": [
-      "atas dasar pengaduan",
+      "Delik aduan",
       "Delik khusus",
       "Delik formil",
       "Delik biasa"
     ],
     "answerIndex": 0,
-    "explanation": "UU 1/2023 Pasal 24: pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan.",
+    "explanation": "Delik aduan absolut (selalu perlu aduan) dan relatif (perlu aduan karena hubungan tertentu, mis. pencurian dalam keluarga). Pengaduan dapat ditarik dalam jangka waktu tertentu.",
     "source": {
       "title": "Doktrin hukum pidana",
-      "reference": "UU 1/2023 Pasal 24"
+      "reference": "Doktrin"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 24 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan."
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "pidana-noodweer-meme",

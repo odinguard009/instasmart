@@ -117,11 +117,22 @@ function fromGenerated(section: 'tiu' | 'psikotes', n: number, rng: Rng, g: Gene
 /** Bagian yang hanya boleh memakai kartu berkunci terbukti. TKP dan TOEFL tidak punya sumber hukum untuk dikutip. */
 const PROVEN_ONLY: ReadonlySet<TryoutSection> = new Set<TryoutSection>(['twk', 'skb']);
 
+/** Buang kartu yang teks soalnya sama (bank punya soal kembar), agar satu tryout tidak mengulang soal. */
+function uniqueStems(pool: QuizCard[]): QuizCard[] {
+  const seen = new Set<string>();
+  return pool.filter((c) => {
+    const key = c.question.toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 /** Pilih `count` kartu: kartu dengan penjelasan sederhana lebih dulu, cadangan menyusul bila kurang. */
 function drawCards(pool: QuizCard[], count: number, rng: Rng): QuizCard[] {
   const curated = shuffle(pool.filter((c) => c.simpleExplanation), rng);
   const fallback = shuffle(pool.filter((c) => !c.simpleExplanation), rng);
-  return [...curated, ...fallback].slice(0, count);
+  return uniqueStems([...curated, ...fallback]).slice(0, count);
 }
 
 export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): TryoutQuestion[] {
@@ -147,7 +158,7 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
       generatePsikotes(need, rng).forEach((g, n) => out.push(fromGenerated('psikotes', n + 1, rng, g)));
     } else {
       // Bagian terbukti diambil acak dari seluruh banknya: bank berpenjelasan sederhananya terlalu kecil, soal akan berulang.
-      const picked = PROVEN_ONLY.has(section) ? shuffle(pools[section], rng).slice(0, need) : drawCards(pools[section], need, rng);
+      const picked = PROVEN_ONLY.has(section) ? uniqueStems(shuffle(pools[section], rng)).slice(0, need) : drawCards(pools[section], need, rng);
       for (const card of picked) out.push(fromCard(card, section, rng));
     }
   }

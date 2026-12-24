@@ -40,33 +40,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Menurut KUHP Nasional, suatu perbuatan hanya dapat dikenai pidana atas kekuatan peraturan yang…",
+    "question": "Asas nullum crimen sine lege merupakan bentuk dari…",
     "options": [
       "asas oportunitas",
       "asas praduga tak bersalah semata",
-      "telah ada sebelum perbuatan dilakukan",
+      "asas legalitas",
       "asas ultimum remedium semata",
       "asas nebis in idem semata"
     ],
     "answerIndex": 2,
-    "explanation": "UU 1/2023 Pasal 1: Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan.",
+    "explanation": "Asas legalitas (istilah umum).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 Pasal 1"
+      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 1 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g5-003",
@@ -133,33 +123,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Dalam tindak pidana aduan, pelaku hanya dapat dituntut…",
+    "question": "Tindak pidana yang hanya dapat dituntut atas pengaduan dari korban disebut…",
     "options": [
       "delik kebiasaan",
-      "atas dasar pengaduan",
+      "delik aduan",
       "delik materiil",
       "delik percobaan",
       "delik formil semata"
     ],
     "answerIndex": 1,
-    "explanation": "UU 1/2023 Pasal 24: pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan.",
+    "explanation": "Delik aduan (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 Pasal 24"
+      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 24 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g5-006",
@@ -272,33 +252,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Pelaku penyandang disabilitas mental dalam keadaan kekambuhan akut disertai gambaran psikotik saat melakukan tindak pidana…",
+    "question": "Alasan pemaaf menghapuskan kesalahan pelaku, contohnya…",
     "options": [
       "pembenaran semata",
       "pembelaan terpaksa",
       "keadaan darurat semata",
       "perintah jabatan semata dalam ketentuan yang berlaku",
-      "tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan"
+      "ketidakmampuan bertanggung jawab"
     ],
     "answerIndex": 4,
-    "explanation": "UU 1/2023 Pasal 39: tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan.",
+    "explanation": "Alasan pemaaf (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 Pasal 39"
+      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 39 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g5-010",
@@ -389,33 +359,23 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Syarat umum dalam putusan pidana pengawasan adalah terpidana…",
+    "question": "Pidana pengawasan dalam KUHP baru adalah pidana yang…",
     "options": [
       "berupa pencabutan kewarganegaraan dalam ketentuan yang berlaku",
       "berupa pengasingan di pulau",
-      "tidak akan melakukan Tindak Pidana lagi",
+      "dijalankan di luar lembaga pemasyarakatan dengan pengawasan",
       "berupa denda besar semata",
       "berupa penahanan seumur hidup"
     ],
     "answerIndex": 2,
-    "explanation": "UU 1/2023 Pasal 76: Dalam putusan pidana pengawasan ditetapkan syarat umum, berupa terpidana tidak akan melakukan Tindak Pidana lagi.",
+    "explanation": "Pidana pengawasan (perlu dicek UU 1/2023).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 Pasal 76"
+      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 76 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Dalam putusan pidana pengawasan ditetapkan syarat umum, berupa terpidana tidak akan melakukan Tindak Pidana lagi."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g5-014",
@@ -681,33 +641,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Menurut Pasal 132 KUHP Nasional, lewatnya waktu yang mengakibatkan kewenangan penuntutan gugur disebut…",
+    "question": "Kadaluwarsa penuntutan pidana berarti…",
     "options": [
-      "kewenangan penuntutan gugur karena kedaluwarsa",
+      "hak negara menuntut pidana gugur setelah jangka waktu tertentu",
       "hakim wajib memperpanjang",
       "perkara wajib diulang",
       "pidana otomatis dijatuhkan dalam ketentuan yang berlaku",
       "jaksa wajib membayar denda"
     ],
     "answerIndex": 0,
-    "explanation": "UU 1/2023 Pasal 132: c. kedaluwarsa;",
+    "explanation": "Kadaluwarsa (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 Pasal 132"
+      "reference": "UU 1/2023 tentang KUHP; KUHP lama (perlu dicek naskah resmi dan tanggal berlaku)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 132 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Kewenangan penuntutan dinyatakan gugur jika: a. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama; b. tersangka atau terdakwa meninggal dunia; c. kedaluwarsa;"
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g5-024",
@@ -759,22 +709,21 @@
       "warga negara Indonesia yang melakukan tindak pidana di luar negeri"
     ],
     "answerIndex": 4,
-    "explanation": "Asas nasional aktif. Dasar: UU 1/2023 Pasal 8 ayat (1).",
+    "explanation": "Pasal 8 ayat (1): (1) Ketentuan pidana dalam Undang-Undang berlaku bagi setiap warga negara Indonesia yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP baru UU 1/2023 dan asas-asas hukum pidana umum)",
-      "reference": "UU 1/2023 Pasal 8 ayat (1)"
+      "reference": "UU 1/2023 Pasal 8 ayat (1) sebagaimana diubah UU 1/2026"
     },
-    "needsVerification": false,
     "status": "draft",
     "createdAt": "2026-12-20",
     "verification": {
       "by": "AI",
-      "checkedAt": "2026-12-22",
-      "standard": "UU 1/2023 Pasal 8 ayat (1) (teks hasil ekstraksi)",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 8 ayat (1) sebagaimana diubah UU 1/2026 (teks hasil ekstraksi)",
       "quotes": [
         {
-          "sourceFile": "uu-1-2023-kuhp-teks-pasal.md",
-          "quote": "(1) Ketentuan pidana dalam Undang-Undang berlaku bagi setiap warga negara Indonesia yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia. (21 Ketentuan sebagaimana dimaksud pada ayat (1) berlaku jika perbuatan tersebut juga merupakan Tindak Pidana di negara tempat Tindak Pidana dilakukan. (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku untuk Tindak Pidana yang diancam dengan pidana denda paling banyak kategori III."
+          "sourceFile": "uu-1-2026-kuhp-lengkap.md",
+          "quote": "(1) Ketentuan pidana dalam Undang-Undang berlaku bagi setiap warga negara Indonesia yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia."
         }
       ]
     }

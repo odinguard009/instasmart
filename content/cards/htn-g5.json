@@ -496,33 +496,23 @@
     "topicId": "htn",
     "subTopicId": "perundang-undangan",
     "account": "konstitusi.kece",
-    "question": "Menurut Pasal 18 ayat (6) UUD 1945, yang berhak menetapkan peraturan daerah adalah…",
+    "question": "Peraturan daerah dibentuk oleh…",
     "options": [
       "presiden semata",
       "MA",
       "kepala desa",
       "DPR",
-      "pemerintahan daerah"
+      "DPRD bersama kepala daerah"
     ],
     "answerIndex": 4,
-    "explanation": "UUD 1945 Pasal 18 ayat (6): Pemerintahan daerah berhak menetapkan peraturan daerah dan peraturan-peraturan lain",
+    "explanation": "UU 12/2011 Pasal 1 jo UU 13/2022: Peraturan Daerah Provinsi adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Provinsi dengan persetujuan bersama Gubernur.",
     "source": {
       "title": "Latihan buatan sendiri (HTN: UUD NRI 1945 dan amandemen 1999-2002, lembaga negara, kekuasaan kehakiman)",
-      "reference": "UUD 1945 Pasal 18 ayat (6)"
+      "reference": "UU 12/2011 Pasal 1 jo UU 13/2022"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UUD 1945 Pasal 18 ayat (6) (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "uud-1945-satu-naskah-mk.md",
-          "quote": "Pemerintahan daerah berhak menetapkan peraturan daerah dan peraturan-peraturan lain"
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "htn-g5-017",

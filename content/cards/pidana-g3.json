@@ -5,33 +5,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Asas legalitas dalam KUHP Nasional dirumuskan dalam Pasal…",
+    "question": "Asas legalitas dalam hukum pidana Indonesia dirumuskan dalam Pasal…",
     "options": [
       "2 KUHP",
       "5 KUHP",
-      "1 ayat (1): kekuatan peraturan pidana yang telah ada sebelum perbuatan dilakukan",
+      "1 ayat (1) KUHP",
       "11 KUHP dan lainnya",
       "10 KUHP"
     ],
     "answerIndex": 2,
-    "explanation": "UU 1/2023 Pasal 1: Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan.",
+    "explanation": "Nullum crimen sine lege.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 1"
+      "reference": "UU 1/2023 (KUHP)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 1 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-002",
@@ -73,33 +63,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Menurut KUHP Nasional, suatu perbuatan hanya dapat dikenai pidana atas kekuatan peraturan yang…",
+    "question": "Asas nullum crimen sine lege bersifat…",
     "options": [
       "hanya untuk warga asing menurut ketentuan lain",
       "boleh berlaku surut",
-      "telah ada sebelum perbuatan dilakukan",
+      "tidak boleh berlaku surut",
       "hanya untuk pejabat",
       "hanya untuk anak"
     ],
     "answerIndex": 2,
-    "explanation": "UU 1/2023 Pasal 1: Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan.",
+    "explanation": "Larangan retroaktif.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 1"
+      "reference": "UU 1/2023 (KUHP)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 1 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-004",
@@ -518,33 +498,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Perbuatan karena pembelaan terhadap serangan seketika yang melawan hukum (noodweer)…",
+    "question": "Pembelaan terpaksa (noodweer) termasuk dalam alasan…",
     "options": [
       "pembatalan",
-      "tidak dipidana (pembelaan terhadap serangan yang melawan hukum)",
+      "pembenar",
       "penghapus penuntutan",
       "daluwarsa",
       "pemaaf"
     ],
     "answerIndex": 1,
-    "explanation": "UU 1/2023 Pasal 34: tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum",
+    "explanation": "Noodweer sebagai alasan pembenar.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 34"
+      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 34 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum"
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-019",
@@ -1196,33 +1166,23 @@
     "topicId": "pidana",
     "subTopicId": "pemidanaan",
     "account": "ngopi.kuhp",
-    "question": "Pidana denda menurut Pasal 78 KUHP Nasional adalah…",
+    "question": "Pidana denda sebagai pidana pokok dapat dijatuhkan untuk…",
     "options": [
       "hanya pembunuhan",
       "hanya perkosaan",
       "semua tindak pidana tanpa kecuali atau sejenisnya",
-      "sejumlah uang yang wajib dibayar terpidana berdasarkan putusan pengadilan",
+      "tindak pidana tertentu yang diancam denda",
       "hanya penculikan"
     ],
     "answerIndex": 3,
-    "explanation": "UU 1/2023 Pasal 78: Pidana denda merupakan sejumlah uang yang wajib dibayar oleh terpidana berdasarkan putusan pengadilan.",
+    "explanation": "Pidana denda sebagai pokok.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 78"
+      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 78 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Pidana denda merupakan sejumlah uang yang wajib dibayar oleh terpidana berdasarkan putusan pengadilan."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-041",
@@ -1976,33 +1936,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Menurut Pasal 45 KUHP Nasional, korporasi merupakan…",
+    "question": "Kejahatan yang dilakukan oleh korporasi dalam KUHP baru diatur sebagai…",
     "options": [
       "tanggung jawab pribadi semata atau sejenisnya",
       "tanggung jawab RT",
       "tidak dapat dipidana",
-      "subjek Tindak Pidana",
+      "subjek tindak pidana tersendiri",
       "tanggung jawab kelurahan"
     ],
     "answerIndex": 3,
-    "explanation": "UU 1/2023 Pasal 45: Korporasi merupakan subjek Tindak Pidana.",
+    "explanation": "Korporasi dalam KUHP baru (UU 1/2023).",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 45"
+      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 45 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Korporasi merupakan subjek Tindak Pidana."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-065",
@@ -2068,33 +2018,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Menurut Pasal 33 KUHP Nasional, perbuatan yang dilarang yang dilakukan karena keadaan darurat…",
+    "question": "Pertanggungjawaban pidana terhadap orang yang melakukan tindak pidana karena dipaksa oleh keadaan darurat dapat dibebaskan berdasarkan…",
     "options": [
       "penghapus penuntutan",
       "alasan pembenar",
       "pengaduan",
       "daluwarsa",
-      "tidak dipidana"
+      "alasan pemaaf"
     ],
     "answerIndex": 4,
-    "explanation": "UU 1/2023 Pasal 33: tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+    "explanation": "Keadaan darurat sebagai pemaaf.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 33"
+      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 33 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-068",
@@ -2137,33 +2077,23 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Menurut Pasal 132 KUHP Nasional, lewatnya waktu yang mengakibatkan kewenangan penuntutan gugur disebut…",
+    "question": "Penghapus penuntutan karena daluwarsa berarti penuntutan tidak dapat dilakukan karena…",
     "options": [
       "terdakwa minta maaf dan lainnya",
-      "kewenangan penuntutan gugur karena kedaluwarsa",
+      "telah lewat waktu tertentu",
       "jaksa sakit",
       "saksi tidak datang",
       "hakim lupa"
     ],
     "answerIndex": 1,
-    "explanation": "UU 1/2023 Pasal 132: c. kedaluwarsa;",
+    "explanation": "Daluwarsa penuntutan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "UU 1/2023 Pasal 132"
+      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 132 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "Kewenangan penuntutan dinyatakan gugur jika: a. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama; b. tersangka atau terdakwa meninggal dunia; c. kedaluwarsa;"
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pidana-g3-070",

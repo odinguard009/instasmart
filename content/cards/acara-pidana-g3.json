@@ -329,33 +329,23 @@
     "topicId": "acara-pidana",
     "subTopicId": "praperadilan-upaya-paksa",
     "account": "saksi.cicak",
-    "question": "Perpanjangan penahanan pada tingkat pemeriksaan pengadilan negeri diajukan Hakim kepada ketua pengadilan negeri untuk paling lama…",
+    "question": "Penahanan lanjutan hanya dapat dilakukan oleh…",
     "options": [
       "kepala desa",
       "tetangga",
       "petugas parkir menurut ketentuan lain",
-      "60 (enam puluh) Hari",
+      "penyidik atau penuntut umum sesuai kewenangan dan batas waktu",
       "RT setempat"
     ],
     "answerIndex": 3,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 104: Hakim pengadilan negeri mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 60 (enam puluh) Hari.",
+    "explanation": "Penahanan lanjutan.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 104"
+      "reference": "KUHAP (belum dicek ke naskah resmi)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 20/2025 (KUHAP) Pasal 104 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
-          "quote": "Hakim pengadilan negeri mengajukan permohonan perpanjangan Penahanan kepada ketua pengadilan negeri untuk jangka waktu paling lama 60 (enam puluh) Hari."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "acara-pidana-g3-012",
@@ -891,33 +881,23 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Menurut Pasal 231 ayat (3) KUHAP 2025, replik Penuntut Umum menjawab apa yang terjadi ketika…",
+    "question": "Replik adalah tanggapan penuntut umum atas…",
     "options": [
       "dakwaan panitera atau sejenisnya",
-      "Terdakwa dan/atau Advokat mengajukan pembelaannya",
+      "pembelaan terdakwa",
       "putusan hakim",
       "saksi ahli",
       "pengakuan saksi"
     ],
     "answerIndex": 1,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 231 ayat (3): mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum",
+    "explanation": "UU 20/2025 (KUHAP) Pasal 231 ayat (3): (3) Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum dengan ketentuan bahwa Terdakwa atau Advokatnya selalu mendapat giliran terakhir.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
       "reference": "UU 20/2025 (KUHAP) Pasal 231 ayat (3)"
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 20/2025 (KUHAP) Pasal 231 ayat (3) (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
-          "quote": "Setelah Penuntut Umum mengajukan tuntutan pidana, Terdakwa dan/ atau Advokat mengajukan pembelaannya yang dapat dijawab oleh Penuntut Umum"
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "acara-pidana-g3-029",
@@ -1229,33 +1209,23 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Keterangan satu orang Saksi tidak cukup untuk membuktikan Terdakwa bersalah. Ketentuan ini berarti Saksi tunggal perlu…",
+    "question": "Keterangan seorang saksi saja tidak cukup untuk membuktikan terdakwa bersalah, kecuali…",
     "options": [
       "saksinya pejabat",
-      "didukung alat bukti lain; satu orang Saksi tidak cukup untuk membuktikan Terdakwa bersalah",
+      "diperkuat dengan alat bukti lain",
       "terdakwa tidak membantah",
       "saksinya korban sendiri saja",
       "perkaranya ringan"
     ],
     "answerIndex": 1,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 237 ayat (1): Keterangan I (satu) orang Saksi tidak cukup untuk membuktikan bahwa Terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya.",
+    "explanation": "Pasal 237 ayat (1)-(2). Dasar: UU 20/2025 (KUHAP) Pasal 237 ayat (1)-(2): “(1) Keterangan I (satu) orang Saksi tidak cukup untuk membuktikan bahwa Terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya.”",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 237 ayat (1)"
+      "reference": "UU 20/2025 (KUHAP) Pasal 237 ayat (1)-(2) (teks jdih.kemnaker.go.id)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 20/2025 (KUHAP) Pasal 237 ayat (1) (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
-          "quote": "Keterangan I (satu) orang Saksi tidak cukup untuk membuktikan bahwa Terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "acara-pidana-g3-040",
@@ -1474,33 +1444,23 @@
     "topicId": "acara-pidana",
     "subTopicId": "kuhap-baru",
     "account": "saksi.cicak",
-    "question": "Dalam acara pemeriksaan cepat, pengadilan mengadili dengan…",
+    "question": "Pengadilan negeri berwenang mengadili perkara pidana pada…",
     "options": [
       "tingkat peninjauan kembali",
       "tingkat kasasi",
       "tingkat amnesti",
       "tingkat grasi",
-      "Hakim tunggal pada tingkat pertama dan terakhir"
+      "tingkat pertama"
     ],
     "answerIndex": 4,
-    "explanation": "UU 20/2025 (KUHAP) Pasal 258 ayat (4): pengadilan Mengadili dengan Hakim tunggal pada tingkat pertama dan terakhir.",
+    "explanation": "Kewenangan PN.",
     "source": {
       "title": "Latihan buatan sendiri (KUHAP lama, KUHAP baru (nomor UU belum dicek) dan asas peradilan pidana)",
-      "reference": "UU 20/2025 (KUHAP) Pasal 258 ayat (4)"
+      "reference": "KUHAP (belum dicek ke naskah resmi)"
     },
+    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 20/2025 (KUHAP) Pasal 258 ayat (4) (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
-          "quote": "pengadilan Mengadili dengan Hakim tunggal pada tingkat pertama dan terakhir."
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "acara-pidana-g3-048",

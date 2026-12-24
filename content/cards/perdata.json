@@ -68,32 +68,22 @@
     "topicId": "perdata",
     "subTopicId": "perjanjian",
     "account": "bw.receh",
-    "question": "Menurut Pasal 1330 KUH Perdata, yang tak cakap untuk membuat persetujuan antara lain…",
+    "question": "Perjanjian dibuat oleh orang yang belum cakap. Menurut ajaran yang umum dipakai, apa akibatnya?",
     "options": [
-      "anak yang belum dewasa dan orang yang ditaruh di bawah pengampuan",
+      "Dapat dibatalkan (vernietigbaar)",
       "Tetap sah dan tidak bisa diganggu gugat",
       "Batal demi hukum sejak awal",
       "Otomatis menjadi perbuatan melawan hukum"
     ],
     "answerIndex": 0,
-    "explanation": "KUH Perdata Pasal 1330: Yang tak cakap untuk membuat persetujuan adalah; anak yang belum dewasa; orang yang ditaruh di bawah pengampuan; perempuan yang telah kawin dalam hal-hal yang ditentukan undang-undang dan pada umumnya semua orang yang oleh undang-undang dilarang untuk membuat persetujuan tertentu.",
+    "explanation": "Kecakapan adalah syarat subjektif. Tidak terpenuhinya syarat subjektif (sepakat, cakap) membuat perjanjian dapat dibatalkan atas permintaan pihak yang berkepentingan. Batal demi hukum adalah akibat tidak terpenuhinya syarat objektif (hal tertentu, sebab yang halal).",
     "source": {
       "title": "KUHPerdata (Burgerlijk Wetboek)",
-      "reference": "KUH Perdata Pasal 1330"
+      "reference": "Pasal 1320 jo. doktrin hukum perjanjian"
     },
     "status": "draft",
     "createdAt": "2026-11-11",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "KUH Perdata Pasal 1330 (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhperdata-buku-3.md",
-          "quote": "Yang tak cakap untuk membuat persetujuan adalah; anak yang belum dewasa; orang yang ditaruh di bawah pengampuan; perempuan yang telah kawin dalam hal-hal yang ditentukan undang-undang dan pada umumnya semua orang yang oleh undang-undang dilarang untuk membuat persetujuan tertentu."
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "perdata-asas-1338",

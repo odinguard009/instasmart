@@ -716,7 +716,7 @@
     "options": [
       "Menghapus semua perjanjian yang pernah dibuatnya",
       "Membuat seluruh hartanya beralih kepada negara",
-      "Tidak menghapus hak keperdataannya",
+      "Tidak mengakibatkan kematian perdata atau hilangnya hak-hak kewargaan",
       "Menyebabkan kematian perdata"
     ],
     "answerIndex": 2,
@@ -726,9 +726,19 @@
       "reference": "KUHPerdata Pasal 3",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku I Pasal 3",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-1.md",
+          "quote": "Tiada suatu hukuman pun yang mengakibatkan kematian perdata, atau hilangnya segala hak-hak kewargaan."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so-badan-hukum",
@@ -775,7 +785,7 @@
     "options": [
       "Anggota yang paling lama",
       "Siapa pun anggota yang hadir",
-      "Para pengurusnya",
+      "Para pengurus badan hukum itu",
       "Notaris yang membuat aktanya"
     ],
     "answerIndex": 2,
@@ -785,9 +795,19 @@
       "reference": "KUHPerdata Pasal 1655",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku III Pasal 1655",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Para pengurus badan hukum, bila tidak ditentukan lain dalam akta pendiriannya, dalam surat perjanjian atau dalam reglemen berkuasa untuk bertindak demi dan atas nama badan hukum itu, untuk mengikatkan badan hukum itu kepada pihak ketiga"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so-domisili",
@@ -1044,7 +1064,7 @@
     "options": [
       "Menjadi milik siapa pun yang pertama menempati",
       "Menjadi barang yang bukan milik siapa pun",
-      "Menjadi milik tetangga yang merawatnya",
+      "Menjadi milik orang yang merawatnya",
       "Menjadi milik negara"
     ],
     "answerIndex": 3,
@@ -1110,23 +1130,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Manakah yang TIDAK disebut Pasal 584 sebagai cara memperoleh hak milik?",
+    "question": "Manakah yang disebut Pasal 584 KUH Perdata sebagai cara memperoleh hak milik?",
     "options": [
-      "Pewarisan",
+      "Peminjaman",
       "Perlekatan",
-      "Penyerahan berdasarkan peristiwa perdata",
-      "Penguasaan diam-diam selama sebulan"
+      "Penyewaan",
+      "Penitipan"
     ],
-    "answerIndex": 3,
-    "explanation": "Pasal 584: pengambilan untuk dimiliki, perlekatan, lewat waktu, pewarisan, dan penyerahan berdasarkan peristiwa perdata oleh orang yang berhak. Lewat waktu memang cara memperoleh, tetapi syarat waktunya panjang, bukan sebulan. Dasar: Pasal 584: “Hak milik atas suatu barang tidak dapat diperoleh selain dengan pengambilan untuk dimiliki, dengan perlekatan, dengan lewat waktu, dengan pewarisan, baik menurut undang-undang maupun menurut surat wasiat, dan dengan penunjukan atau penyerahan …”",
+    "answerIndex": 1,
+    "explanation": "Pasal 584: pengambilan untuk dimiliki, perlekatan, lewat waktu, pewarisan, dan penyerahan.",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
       "reference": "KUHPerdata Pasal 584",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 584",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Hak milik atas suatu barang tidak dapat diperoleh selain dengan pengambilan untuk dimiliki, dengan perlekatan, dengan lewat waktu, dengan pewarisan, baik menurut undang-undang maupun menurut surat wasiat, dan dengan penunjukan atau penyerahan berdasarkan suatu peristiwa perdata untuk pemindahan hak milik, yang dilakukan oleh orang yang berhak untuk berbuat terhadap barang itu."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so-levering-bergerak",
@@ -1172,7 +1202,7 @@
     "question": "A menjual piutangnya kepada B dengan akta. Menurut Pasal 613, penyerahan itu berakibat bagi debitur setelah…",
     "options": [
       "Didaftarkan di kantor pertanahan",
-      "Diberitahukan, disetujui, atau diakui debitur",
+      "Diberitahukan kepadanya, disetujuinya, atau diakuinya",
       "Debitur sudah membayar setengah dari utangnya",
       "Disahkan oleh hakim pengadilan negeri tempat debitur"
     ],
@@ -1183,9 +1213,19 @@
       "reference": "KUHPerdata Pasal 613",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 613",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Penyerahan piutang-piutang atas nama dan barang-barang lain yang tidak bertubuh, dilakukan dengan jalan membuat akta otentik atau di bawah tangan yang melimpahkan hak-hak atas barang-barang itu kepada orang lain. Penyerahan ini tidak ada akibatnya bagi yang berutang sebelum penyerahan itu diberitahukan kepadanya atau disetujuinya secara tertulis atau diakuinya."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so-besit",
@@ -1196,7 +1236,7 @@
     "question": "Kedudukan menguasai atau menikmati barang seakan-akan miliknya sendiri, langsung atau lewat orang lain, disebut…",
     "options": [
       "Hak retensi atas barang",
-      "Besit (bezit)",
+      "Besit",
       "Hak pakai",
       "Detensi"
     ],
@@ -1207,9 +1247,19 @@
       "reference": "KUHPerdata Pasal 529",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 529",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Yang dimaksud dengan besit adalah kedudukan menguasai atau menikmati suatu barang yang ada dalam kekuasaan seseorang secara pribadi atau dengan perantaraan orang lain, seakan-akan barang itu miliknya sendiri."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so-humor-nasciturus",
@@ -1871,12 +1921,12 @@
     "account": "teori.hukum.santai",
     "question": "Semboyan hukum progresif Satjipto Rahardjo adalah…",
     "options": [
-      "Hakim adalah corong undang-undang semata",
+      "Hakim adalah corong undang-undang",
+      "Hukum untuk manusia, bukan manusia untuk hukum",
       "Biar langit runtuh, hukum harus tetap ditegakkan",
-      "Hukum adalah perintah penguasa yang berdaulat",
-      "Hukum untuk manusia, bukan manusia untuk hukum"
+      "Hukum adalah perintah penguasa yang berdaulat"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "Hukum progresif menolak cara berhukum yang semata-mata prosedural dan menempatkan manusia serta keadilan substantif di pusat.",
     "source": {
       "title": "Doktrin filsafat hukum",
@@ -1892,7 +1942,7 @@
       "quotes": [
         {
           "sourceFile": "doktrin-pih.md",
-          "quote": "yaitu hukum untuk manusia. Dengan filosofi tersebut, maka manusia menjadi penentu dan titik orientasi hukum. Hukum bertugas melayani manusia, bukan sebaliknya."
+          "quote": "Gagasan Hukum Progresif menempati posisi hukum tersendiri. Berbagai kalangan dalam penanganan suatu kasus hukum, khususnya di dalam negeri yang menekankan preposisi teori Hukum Progresif. Terutama penekanan pada unsur kemanfaatan berupa ketentraman manusia dalam masyarakat, berbangsa dan bernegara (Elviandri, et. al, 2017: 23-77). Filsafat Hukum 179 Pemikiran hukum perlu kembali pada filosofi dasarnya, yaitu hukum untuk manusia. Dengan filosofi tersebut, maka manusia menjadi penentu dan titik orientasi hukum. Hukum bertugas melayani manusia, bukan sebaliknya."
         }
       ]
     }
@@ -2196,18 +2246,29 @@
     "options": [
       "Doktrinal",
       "Analogis",
-      "Autentik",
+      "Otentik",
       "Ekstensif"
     ],
     "answerIndex": 2,
-    "explanation": "Penafsiran autentik (resmi) mengikat karena berasal dari pembentuk undang-undang.",
+    "explanation": "Penafsiran otentik (autentik/resmi) dilakukan oleh pembuat undang-undang sendiri, misalnya dalam penjelasan.",
     "source": {
       "title": "Doktrin ilmu hukum (Pengantar Ilmu Hukum)",
       "reference": "Ajaran penafsiran dan sumber hukum"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Enju Juanda, \"Konstruksi Hukum dan Metode Interpretasi Hukum\", Jurnal Galuh Justisi 4(2), 2016",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Penafsiran Otentik Penafsiran otentik atau penafsiran secara resmi (authentieke interpretatie atau officieele interpretatie) ialah penafsiran secara resmi. Penafsiran yang dilakukan oleh Pembuat Undang-Undang sendiri dapat diikuti dalam penjelasan Undang-Undang sebagai lampiran dan tambahan Lembaran Negara dari Undang-Undang yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-ds-ekstensif",
@@ -2215,7 +2276,7 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "penafsiran",
     "account": "teori.hukum.santai",
-    "question": "Memperluas arti kata dalam undang-undang melampaui arti sehari-hari, tetapi masih dalam batas bunyi kata itu, disebut penafsiran…",
+    "question": "Memperluas arti kata dalam undang-undang sehingga melampaui hasil penafsiran gramatikal disebut penafsiran…",
     "options": [
       "Restriktif",
       "Historis",
@@ -2223,7 +2284,7 @@
       "Ekstensif"
     ],
     "answerIndex": 3,
-    "explanation": "Contoh yang sering dipakai dalam literatur: \"barang\" ditafsirkan mencakup energi listrik. Kebalikannya penafsiran restriktif (mempersempit).",
+    "explanation": "Contoh: kata \"menjual\" dalam Pasal 1576 KUH Perdata diartikan juga mencakup peralihan hak lain. Kebalikannya penafsiran restriktif (mempersempit).",
     "source": {
       "title": "Doktrin ilmu hukum (Pengantar Ilmu Hukum)",
       "reference": "Ajaran penafsiran dan sumber hukum"
@@ -2351,7 +2412,7 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "penafsiran",
     "account": "teori.hukum.santai",
-    "question": "Metode konstruksi hukum yang mempersempit berlakunya aturan umum karena terlalu luas untuk kasus tertentu disebut…",
+    "question": "Metode konstruksi ketika aturan yang ruang lingkupnya terlalu luas dibatasi dengan pengecualian agar cocok untuk peristiwa tertentu disebut…",
     "options": [
       "Penyempitan hukum (rechtsverfijning)",
       "Argumentum a contrario",
@@ -2359,7 +2420,7 @@
       "Penafsiran autentik"
     ],
     "answerIndex": 0,
-    "explanation": "Aturan yang terlalu luas dipersempit dengan pengecualian agar dapat diterapkan pada peristiwa tertentu. Sebagian penulis menyebutnya penghalusan hukum.",
+    "explanation": "Aturan yang terlalu luas dipersempit dengan pengecualian. Sebagian penulis menyebutnya penghalusan hukum atau mengartikannya berbeda.",
     "source": {
       "title": "Doktrin ilmu hukum (Pengantar Ilmu Hukum)",
       "reference": "Ajaran penafsiran dan sumber hukum"
@@ -2821,7 +2882,7 @@
       "Akta notaris",
       "Disimpulkan dari keadaan-keadaannya",
       "Sumpah di depan hakim",
-      "Kesaksian dua orang tetangga di tempat baru"
+      "Kesaksian dua orang warga di tempat baru"
     ],
     "answerIndex": 1,
     "explanation": "Pasal 19: niat dibuktikan dengan pernyataan kepada Kepala Pemerintahan; bila tidak ada, disimpulkan dari keadaan-keadaannya. Dasar: Pasal 19: “Bila tidak ada pernyataan, maka bukti tentang adanya niat itu harus disimpulkan dari keadaan-keadaannya.”",
@@ -3378,8 +3439,8 @@
     "account": "teori.hukum.santai",
     "question": "Penyewa yang memegang rumah untuk pemiliknya lalu berniat menguasainya untuk diri sendiri. Menurut Pasal 536…",
     "options": [
-      "Besitnya berubah bila ia menyatakannya ke tetangga",
-      "Ia tak dapat mengubah dasar besitnya sendiri",
+      "Besitnya berubah bila ia menyatakannya kepada orang lain",
+      "Ia tidak dapat mengubah alasan dan dasarnya untuk diri sendiri",
       "Besitnya berubah bila ia membayar pajak",
       "Besitnya berubah setelah 30 tahun"
     ],
@@ -3390,9 +3451,19 @@
       "reference": "KUHPerdata Pasal 536",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 536",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Baik atas kehendak sendiri maupun karena lewatnya waktu, pemegang besit tidak dapat mengubah alasan dan dasarnya untuk diri sendiri."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so2-besit-perantara",
@@ -3435,23 +3506,33 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Manakah yang BUKAN hak pemegang besit itikad baik menurut Pasal 548?",
+    "question": "Menurut Pasal 548 KUH Perdata, salah satu hak pemegang besit beritikad baik adalah…",
     "options": [
-      "Dianggap pemilik sementara sampai dituntut di muka hakim",
-      "Memperoleh hak milik karena lewat waktu",
       "Menolak semua gugatan pemilik asli selamanya",
-      "Menikmati hasilnya sampai dituntut kembali"
+      "Dianggap sebagai pemilik barang untuk sementara",
+      "Menjual barang itu tanpa risiko apa pun",
+      "Mengubah sendiri dasar besitnya kapan saja"
     ],
-    "answerIndex": 2,
-    "explanation": "Pasal 548 memberi empat hak; tidak ada hak menolak gugatan pemilik selamanya. Dasar: Pasal 548: “Besit dengan itikad baik memberi hak atas suatu barang kepada pemegangnya: untuk dianggap sebagai pemilik barang untuk sementara, sampai saat barang itu dituntut kembali di muka Hakim;”",
+    "answerIndex": 1,
+    "explanation": "Pasal 548: pemegang besit beritikad baik dianggap pemilik sementara sampai barang dituntut di muka hakim, dapat memperoleh hak milik karena lewat waktu, menikmati hasil, dan mempertahankan besitnya.",
     "source": {
       "title": "Kitab Undang-Undang Hukum Perdata (terjemahan, berkas Kejari Sukoharjo)",
       "reference": "KUHPerdata Pasal 548",
       "url": "https://kejari-sukoharjo.kejaksaan.go.id/file/a6d2803a1ea733394063e8f006d31912.pdf"
     },
-    "needsVerification": false,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 548",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Besit dengan itikad baik memberi hak atas suatu barang kepada pemegangnya: untuk dianggap sebagai pemilik barang untuk sementara, sampai saat barang itu dituntut kembali di muka Hakim; untuk dapat memperoleh hak milik atas barang itu karena lewat waktu; untuk menikmati segala hasilnya"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-so2-revindikasi",
@@ -3566,7 +3647,7 @@
     "question": "Menurut Pasal 585, barang bergerak yang bukan milik siapa pun menjadi milik…",
     "options": [
       "Pemilik tanah terdekat",
-      "Kepala desa tempat barang itu ditemukan pertama kali",
+      "Pemerintah daerah tempat barang itu ditemukan",
       "Orang pertama yang mengambilnya untuk dimiliki",
       "Negara"
     ],

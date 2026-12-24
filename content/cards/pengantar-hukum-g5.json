@@ -31,11 +31,10 @@
     "account": "teori.hukum.santai",
     "question": "Sumber hukum material berkaitan dengan…",
     "options": [
-      "bentuk surat keputusan semata dalam ketentuan yang berlaku",
-      "penomoran lembaran negara",
-      "tanda tangan pejabat",
-      "faktor yang memengaruhi pembentukan hukum seperti sosial, politik, dan ekonomi",
-      "bahan kertas peraturan"
+      "bentuk dan penomoran naskah peraturan",
+      "prosedur pengundangan dalam Lembaran Negara",
+      "jenjang peraturan dalam hierarki",
+      "faktor yang memengaruhi pembentukan hukum seperti sosial, politik, dan ekonomi"
     ],
     "answerIndex": 3,
     "explanation": "Sumber hukum material (perlu dicek).",
@@ -114,13 +113,12 @@
     "account": "teori.hukum.santai",
     "question": "Penafsiran gramatikal adalah penafsiran berdasarkan…",
     "options": [
-      "tujuan ekonomi semata",
-      "pendapat warga",
-      "sejarah perang",
-      "niat pembuat peraturan semata dalam ketentuan yang berlaku",
-      "makna kata atau bahasa dalam peraturan"
+      "sejarah pembentukan peraturan",
+      "hubungannya dengan pasal dan peraturan lain",
+      "makna kata atau bahasa dalam peraturan",
+      "tujuan sosial yang hendak dicapai"
     ],
-    "answerIndex": 4,
+    "answerIndex": 2,
     "explanation": "Penafsiran gramatikal (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",
@@ -317,13 +315,12 @@
     "account": "teori.hukum.santai",
     "question": "Aliran sosiologis hukum menekankan hukum sebagai…",
     "options": [
-      "keputusan partai",
-      "kehendak pejabat semata",
-      "ajaran moral semata",
+      "sistem norma yang tertutup dan logis",
       "gejala sosial yang hidup dalam masyarakat",
-      "perintah tertulis semata dalam ketentuan yang berlaku"
+      "perintah penguasa yang disertai sanksi",
+      "asas moral yang berlaku abadi"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "Sosiologis (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",
@@ -401,10 +398,9 @@
     "question": "Tokoh aliran hukum kodrat yang terkenal adalah…",
     "options": [
       "Thomas Aquinas",
-      "Max Weber",
-      "Eugen Ehrlich dalam ketentuan yang berlaku",
+      "John Austin",
       "Hans Kelsen",
-      "John Austin"
+      "Eugen Ehrlich"
     ],
     "answerIndex": 0,
     "explanation": "Aquinas (perlu dicek).",
@@ -459,13 +455,12 @@
     "account": "teori.hukum.santai",
     "question": "Subjek hukum meliputi…",
     "options": [
-      "hanya barang dagangan dalam ketentuan yang berlaku",
-      "hanya tanah",
-      "hanya benda bergerak",
-      "hanya hewan",
-      "manusia dan badan hukum"
+      "hanya manusia kodrati",
+      "hanya badan hukum",
+      "manusia dan badan hukum",
+      "manusia dan benda yang dimilikinya"
     ],
-    "answerIndex": 4,
+    "answerIndex": 2,
     "explanation": "Subjek hukum (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",
@@ -502,30 +497,6 @@
     ],
     "answerIndex": 4,
     "explanation": "Objek hukum (perlu dicek).",
-    "source": {
-      "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",
-      "reference": "Materi dasar pengantar ilmu hukum; rujukan umum buku pengantar hukum (perlu dicek dengan buku teks)"
-    },
-    "needsVerification": true,
-    "status": "draft",
-    "createdAt": "2026-12-20"
-  },
-  {
-    "id": "pengantar-hukum-g5-020",
-    "type": "quiz",
-    "topicId": "pengantar-hukum",
-    "subTopicId": "subjek-objek",
-    "account": "teori.hukum.santai",
-    "question": "Benda yang dapat dipindahtangankan disebut…",
-    "options": [
-      "benda abadi",
-      "benda bergerak",
-      "benda tidak bergerak",
-      "benda tetap",
-      "benda pokok"
-    ],
-    "answerIndex": 1,
-    "explanation": "Benda bergerak (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",
       "reference": "Materi dasar pengantar ilmu hukum; rujukan umum buku pengantar hukum (perlu dicek dengan buku teks)"
@@ -612,23 +583,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Benda tidak bergerak antara lain…",
+    "question": "Menurut Pasal 506 KUH Perdata, yang termasuk barang tak bergerak adalah…",
     "options": [
-      "surat berharga semata dalam ketentuan yang berlaku",
-      "tanah dan bangunan yang melekat pada tanah",
-      "uang tunai",
-      "kendaraan kecil",
-      "perhiasan kecil"
+      "uang tunai dan surat berharga atas tunjuk",
+      "kendaraan bermotor yang terdaftar",
+      "buah pohon yang sudah dipetik",
+      "tanah pekarangan dan apa yang didirikan di atasnya"
     ],
-    "answerIndex": 1,
-    "explanation": "Benda tidak bergerak (perlu dicek).",
+    "answerIndex": 3,
+    "explanation": "Pasal 506 menyebut antara lain tanah pekarangan dan apa yang didirikan di atasnya.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",
       "reference": "Materi dasar pengantar ilmu hukum; rujukan umum buku pengantar hukum (perlu dicek dengan buku teks)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 506",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Barang tak bergerak adalah: tanah pekarangan dan apa yang didirikan di atasnya;"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g5-025",
@@ -684,23 +664,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Kewajiban hukum dapat timbul dari…",
+    "question": "Menurut Pasal 1233 KUH Perdata, perikatan lahir karena…",
     "options": [
-      "pendapat tetangga",
-      "undang-undang atau perjanjian",
-      "gosip warga",
-      "keinginan kepala RT",
-      "kebiasaan pedagang semata dalam ketentuan yang berlaku"
+      "putusan hakim atau keputusan pejabat saja",
+      "kebiasaan atau pendapat para ahli saja",
+      "suatu persetujuan atau karena undang-undang",
+      "akta notaris atau pendaftaran saja"
     ],
-    "answerIndex": 1,
-    "explanation": "Sumber kewajiban (perlu dicek).",
+    "answerIndex": 2,
+    "explanation": "Pasal 1233: perikatan lahir karena persetujuan atau karena undang-undang.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",
       "reference": "Materi dasar pengantar ilmu hukum; rujukan umum buku pengantar hukum (perlu dicek dengan buku teks)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku III Pasal 1233",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Perikatan, lahir karena suatu persetujuan atau karena undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g5-028",
@@ -710,13 +699,12 @@
     "account": "teori.hukum.santai",
     "question": "Peristiwa hukum adalah…",
     "options": [
-      "kejadian yang tidak berakibat apa pun dalam ketentuan yang berlaku",
-      "gosip warga",
-      "kejadian yang menimbulkan akibat hukum",
-      "pendapat pejabat",
-      "perbuatan tanpa akibat"
+      "kejadian yang tidak membawa akibat hukum apa pun",
+      "setiap kejadian alam tanpa kecuali",
+      "aturan yang mengatur suatu kejadian",
+      "kejadian yang menimbulkan akibat hukum"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Peristiwa hukum (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, penafsiran, aliran filsafat hukum, subjek dan objek hukum)",

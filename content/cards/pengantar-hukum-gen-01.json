@@ -245,15 +245,15 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Objek hukum adalah…",
+    "question": "Menurut Pasal 499 KUH Perdata, barang (zaak) adalah…",
     "options": [
-      "sesuatu yang dapat menjadi hak dan kewajiban subjek",
-      "pemilik hak",
-      "hakim",
-      "undang-undang"
+      "tiap benda dan tiap hak yang dapat menjadi obyek hak milik",
+      "hanya benda berwujud yang dapat dipindahkan",
+      "setiap tanah beserta bangunan di atasnya",
+      "segala perbuatan yang menimbulkan akibat hukum"
     ],
     "answerIndex": 0,
-    "explanation": "Objek hukum adalah sesuatu yang menjadi hak dan kewajiban.",
+    "explanation": "Pasal 499 KUH Perdata: barang adalah tiap benda dan tiap hak yang dapat menjadi obyek dari hak milik.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
@@ -263,7 +263,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-24",
-      "standard": "KUH Perdata Buku II Pasal 499 (dicocokkan lewat peta kutipan)",
+      "standard": "KUH Perdata Buku II Pasal 499",
       "quotes": [
         {
           "sourceFile": "kuhperdata-buku-2.md",
@@ -312,22 +312,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Orang pribadi sebagai subjek hukum dimulai sejak…",
+    "question": "Menurut Pasal 2 KUH Perdata, anak yang ada dalam kandungan…",
     "options": [
-      "lahir hidup",
-      "pembuahan",
-      "menikah",
-      "bekerja"
+      "belum diakui sama sekali sampai ia berusia dewasa",
+      "dianggap telah lahir setiap kali kepentingan si anak menghendakinya",
+      "dianggap subjek hukum hanya bila orang tuanya mendaftarkannya",
+      "tetap dianggap pernah ada walaupun mati sewaktu dilahirkan"
     ],
-    "answerIndex": 0,
-    "explanation": "Subjek hukum orang pribadi sejak lahir hidup.",
+    "answerIndex": 1,
+    "explanation": "Pasal 2: anak dalam kandungan dianggap telah lahir bila kepentingannya menghendaki; bila mati sewaktu dilahirkan, dianggap tidak pernah ada.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku I Pasal 2",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-1.md",
+          "quote": "Anak yang ada dalam kandungan seorang perempuan dianggap telah lahir, setiap kali kepentingan si anak menghendakinya."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-013",
@@ -484,22 +494,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "penafsiran",
     "account": "teori.hukum.santai",
-    "question": "Analogi dalam hukum pidana pada dasarnya…",
+    "question": "Menurut KUHP Nasional, analogi dalam hukum pidana…",
     "options": [
-      "dilarang bila merugikan terdakwa",
+      "dilarang untuk menetapkan adanya tindak pidana",
       "selalu boleh",
       "wajib dilakukan",
       "diminta pejabat"
     ],
     "answerIndex": 0,
-    "explanation": "Analogi terhadap pidana merugikan terdakwa dilarang.",
+    "explanation": "Pasal 1 ayat (2) UU 1/2023: dalam menetapkan adanya tindak pidana dilarang digunakan analogi.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUHP (UU 1/2023) Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "(2) Dalam menetapkan adanya Tindak Pidana dilarang digunakan analogi."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-020",
@@ -509,13 +529,13 @@
     "account": "teori.hukum.santai",
     "question": "Hukum publik mengatur hubungan antara…",
     "options": [
-      "negara dengan warga atau antar lembaga negara",
-      "dua orang biasa",
-      "pedagang",
-      "pemilik tanah swasta saja"
+      "negara dengan warga negaranya",
+      "sesama orang dalam urusan harta pribadi",
+      "penjual dengan pembeli dalam jual beli",
+      "anggota keluarga dalam urusan waris"
     ],
     "answerIndex": 0,
-    "explanation": "Hukum publik: negara dengan warga.",
+    "explanation": "Hukum publik mengatur hubungan negara dengan perseorangan (warga negaranya), misalnya hukum pidana dan tata negara.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
@@ -1429,29 +1449,6 @@
     "createdAt": "2026-12-20"
   },
   {
-    "id": "peng-gen-056",
-    "type": "quiz",
-    "topicId": "pengantar-hukum",
-    "subTopicId": "subjek-objek",
-    "account": "teori.hukum.santai",
-    "question": "Perbuatan yang diatur oleh hukum tetapi tidak menimbulkan akibat hukum disebut…",
-    "options": [
-      "bukan peristiwa hukum",
-      "peristiwa hukum",
-      "perbuatan melawan hukum",
-      "perjanjian"
-    ],
-    "answerIndex": 0,
-    "explanation": "Jika tidak ada akibat hukum, bukan peristiwa hukum.",
-    "source": {
-      "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
-      "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
-    },
-    "needsVerification": true,
-    "status": "draft",
-    "createdAt": "2026-12-20"
-  },
-  {
     "id": "peng-gen-057",
     "type": "quiz",
     "topicId": "pengantar-hukum",
@@ -1675,22 +1672,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Pembentuk hukum di Indonesia sesuai UUD 1945 adalah…",
+    "question": "Menurut Pasal 20 ayat (1) UUD 1945, kekuasaan membentuk undang-undang dipegang oleh…",
     "options": [
-      "DPR bersama Presiden",
-      "Mahkamah Agung sendiri",
-      "Kejaksaan Agung",
-      "Komisi Yudisial"
+      "Presiden",
+      "Mahkamah Agung",
+      "Dewan Perwakilan Rakyat",
+      "Majelis Permusyawaratan Rakyat"
     ],
-    "answerIndex": 0,
-    "explanation": "Pembentukan UU oleh DPR bersama Presiden.",
+    "answerIndex": 2,
+    "explanation": "Pasal 20 ayat (1): DPR memegang kekuasaan membentuk UU; tiap RUU dibahas bersama Presiden untuk mendapat persetujuan bersama.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 20 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-lembaga-negara.md",
+          "quote": "(1) Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang."
+        }
+      ]
+    }
   },
   {
     "id": "peng-gen-067",

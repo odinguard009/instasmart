@@ -29,3 +29,9 @@ Halaman Buku dibuat dari `content/books-src/*.txt` oleh `scripts/build-books.py`
 Sampel baca ulang KUHP Buku Kesatu (24 Desember 2026, acak seed 20261224): 9 pokok dan 9 soal dibandingkan dengan kutipannya; tidak ditemukan rangkuman atau kunci yang bertentangan. Ini pemeriksaan sampel oleh AI, bukan jaminan seluruh isi benar. Sebelumnya diperbaiki: pemisahan pasal di berkas sumber KUHP dan KUHPerdata (pasal hilang menempel ke pasal sebelumnya, sebagian halaman terlewat), Pasal 615-616 yang sudah dihapus tidak bisa dikutip, dan soal yang kuncinya terbaca dari pertanyaan.
 
 Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok dan 12 soal dibandingkan dengan kutipannya; tidak ditemukan kunci yang bertentangan. Koreksi sesudah tinjauan: kutipan Pasal 1296 dan 1754 di sampel itu ternyata terpotong sebelum bagian yang mendukung rangkumannya, dan sudah diperbaiki. Catatan: naskah sumber Wikisource kadang menyalin beda dari terjemahan baku (mis. rumusan syarat tertulis di Pasal 1851). Status tiap bab hanya menyebut pengecualian yang punya dasar tersimpan (SEMA 3/1963); perubahan oleh undang-undang lain belum diperiksa pasal demi pasal.
+
+## PIH tahap 3, gelombang 1 (2026-12-24)
+
+- Bukti "doktrin" = kutipan pendek buku ajar/artikel (peta: `content/books-src/doktrin/pih.txt`), bukan peraturan; tidak masuk tryout.
+- Semua pasangan soal-kunci-kutipan gelombang ini dibaca ulang oleh AI; yang salah atau tidak didukung kutipan diperbaiki, dibuang, atau dibiarkan "belum terbukti".
+- Belum ditinjau ahli.

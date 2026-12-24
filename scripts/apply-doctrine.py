@@ -12,11 +12,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MAX = 700
 MIN_OVERLAP = 0.6
-MARK = ' (dicocokkan lewat peta kutipan)'
 PERATURAN = {
     'kuhperdata-buku-1.md': 'KUH Perdata Buku I', 'kuhperdata-buku-2.md': 'KUH Perdata Buku II',
     'kuhperdata-buku-3.md': 'KUH Perdata Buku III', 'kuhp-2023-lengkap.md': 'KUHP (UU 1/2023)',
-    'uu-12-2011-ppp-teks-pasal.md': 'UU 12/2011 jo. UU 13/2022', 'uud-1945.md': 'UUD 1945',
+    'uu-12-2011-ppp-teks-pasal.md': 'UU 12/2011 jo. UU 13/2022', 'uu-48-2009-teks-pasal.md': 'UU 48/2009',
+    'uud-1945-hak-warga.md': 'UUD 1945', 'uud-1945-lembaga-negara.md': 'UUD 1945',
 }
 
 
@@ -30,10 +30,16 @@ def words(t):
     return set(re.findall(r'[a-z0-9]{3,}', t.lower()))
 
 
+def standard(src, pasal):
+    # pasal: nomor (dicari di "## Pasal N"), "-" (cari di seluruh berkas), atau "=label" (seluruh berkas, dengan label)
+    tail = '' if pasal == '-' else f' {pasal[1:]}' if pasal.startswith('=') else f' Pasal {pasal}'
+    return (PERATURAN[src] + tail)[:200]
+
+
 def main():
     mapfile, rawdir = Path(sys.argv[1]), Path(sys.argv[2])
     name = mapfile.stem
-    books, entries, errors = {}, [], []
+    books, urls, entries, errors = {}, {}, [], []
     for no, line in enumerate(mapfile.read_text().splitlines(), 1):
         if not line or line.startswith('#'):
             continue
@@ -41,6 +47,7 @@ def main():
         f = [x.strip() for x in rest.split(' | ')]
         if tag == 'B':
             books[f[0]] = f[1]
+            urls[f[0]] = f[2]
         else:
             entries.append((no, tag, f))
     raw = {k: norm((rawdir / f'{k}.txt').read_text(errors='ignore')) for k in books}
@@ -51,8 +58,11 @@ def main():
     for c in cards.values():
         if c.get('doctrine', {}).get('quotes', [{}])[0].get('sourceFile') == f'doktrin-{name}.md':
             del c['doctrine']
-        if c.get('verification', {}).get('standard', '').endswith(MARK):
-            del c['verification']
+    for _, tag, f in entries:
+        if tag == 'S':
+            for cid in f[4].split():
+                if cards.get(cid, {}).get('verification', {}).get('standard') == standard(f[0], f[1]):
+                    del cards[cid]['verification']
     today = date.today().isoformat()
     excerpts, done = {}, {}
     for no, tag, f in entries:
@@ -62,7 +72,7 @@ def main():
         else:
             src, pasal, start, end, ids = f
             text = (ROOT / 'content/sources' / src).read_text()
-            if pasal != '-':
+            if pasal != '-' and not pasal.startswith('='):
                 m = re.search(rf'(?m)^## (?:[^\n]*Pasal )?{pasal}\b[^\n]*\n(.*?)(?=^## |\Z)', text, re.S)
                 text = m[1] if m else ''
             text = norm(re.sub(r'(?m)^> ?', '', text))
@@ -76,6 +86,9 @@ def main():
         quote = text[a:b + len(end)].strip()
         if not 25 <= len(quote) <= MAX:
             errors.append(f'{no}: panjang kutipan {len(quote)}')
+            continue
+        if ids.startswith('@'):
+            excerpts[(key, quote)] = f'{key} {ids[1:]}'
             continue
         for cid in ids.split():
             c = cards.get(cid)
@@ -94,7 +107,7 @@ def main():
                 c['doctrine'] = {'by': 'AI', 'checkedAt': today, 'standard': books[key][:200],
                                  'quotes': [{'sourceFile': f'doktrin-{name}.md', 'quote': quote}]}
             else:
-                c['verification'] = {'by': 'AI', 'checkedAt': today, 'standard': (PERATURAN[src] + ('' if pasal == '-' else f' Pasal {pasal}') + MARK)[:200],
+                c['verification'] = {'by': 'AI', 'checkedAt': today, 'standard': standard(src, pasal),
                                      'quotes': [{'sourceFile': src, 'quote': quote}]}
             c.pop('needsVerification', None) if tag == 'S' else None
             done[cid] = tag
@@ -102,12 +115,15 @@ def main():
     out = [f'# Kutipan pendek buku ajar ({name.upper()})', '',
            'Kutipan singkat untuk keperluan belajar. Ini pendapat penulis buku (doktrin), bukan peraturan.', '']
     for (key, quote), head in excerpts.items():
-        out += [f'## {head}', '', f'> {quote}', '', f'Sumber: {books[key]}.', '']
+        out += [f'## {head}', '', f'> {quote}', '', f'Sumber: {books[key]}. {urls[key]}', '']
     (ROOT / f'content/sources/doktrin-{name}.md').write_text('\n'.join(out))
     for p, d in files.items():
         new = json.dumps(d, ensure_ascii=False, indent=2) + '\n'
         if new != p.read_text() and any(c['id'] in done for c in d):
             p.write_text(new)
+    mapped = {i for _, t, f in entries for i in f[-1].split() if not i.startswith('@')}
+    left = sorted(i for i in mapped if i in cards and not (cards[i].get('doctrine') or cards[i].get('verification')))
+    print('dipetakan tetapi kutipan tidak memuat kunci:', ' '.join(left) or '-')
     print(f"doktrin {sum(t == 'E' for t in done.values())}, peraturan {sum(t == 'S' for t in done.values())}, "
           f"kutipan {len(excerpts)}, galat {len(errors)}")
     for e in errors:

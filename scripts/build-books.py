@@ -3,7 +3,8 @@
 Format baris: "== id | kitab | urut | judul | sumber | catatan", "@ id-bab | no | judul | dari | sampai",
 "S status", "R ringkasan", "P pasal | teks | jangkar", "D teks | rujukan", "C contoh",
 "Q pasal | jangkar | pertanyaan | kunci | salah | salah | salah".
-Buku doktrin: "K teks | id-kartu" (kutipan diambil dari kartu itu), "L id id ..." (soal latihan).
+Buku doktrin (tanpa sumber di "=="): "K teks | id-kartu" (kutipan diambil dari kartu itu), "M teks | nama" (kutipan
+"## nama" di doktrin-<id>.md), "P pasal | teks | jangkar | berkas" (bunyi pasal), "L id id ..." (soal latihan).
 Jangkar = awal kutipan di dalam pasal (boleh "awal~akhir"); kutipan diambil verbatim dari sumber."""
 import glob, json, random, re, collections
 
@@ -135,11 +136,15 @@ def main():
                     chap['contoh'] = rest
                 elif tag == 'K':
                     c = next((c for c in existing if c['id'] == f[1]), None)
-                    proof = c and (c.get('doctrine') or c.get('verification'))
-                    if not proof:
-                        raise ValueError(f'kartu tanpa kutipan: {f[1]}')
+                    proof = c and c.get('doctrine')
+                    if not proof:  # bunyi peraturan memakai tag P, bukan "menurut penulis"
+                        raise ValueError(f'kartu tanpa kutipan doktrin: {f[1]}')
                     quote = proof['quotes'][0]
                     chap['pokok'].append({'teks': f[0], 'kutipan': quote['quote'], 'sumber': quote['sourceFile'], 'sitasi': proof['standard']})
+                elif tag == 'M':
+                    name = f"doktrin-{book['id']}.md"
+                    m = re.search(rf"(?m)^## {re.escape(f[1])}\n\n> (.*)\n\nSumber: (.*?)\. http", open(f'content/sources/{name}').read())
+                    chap['pokok'].append({'teks': f[0], 'kutipan': m[1], 'sumber': name, 'sitasi': m[2]})
                 elif tag == 'L':
                     by_id = {c['id']: c for c in existing}
                     for cid in rest.split():
@@ -149,13 +154,16 @@ def main():
                 elif tag == 'D':
                     chap['pokok'].append({'teks': f[0], 'rujukan': f[1]})
                 elif tag == 'P':
-                    name, quote = cite(book['sumber'], f[0], f[2] if len(f) > 2 else '')
+                    source = book.get('sumber') or f[3]
+                    name, quote = cite(source, f[0], f[2] if len(f) > 2 else '')
                     point = {'pasal': f[0], 'teks': f[1], 'kutipan': quote}
-                    if name != book['sumber']:
+                    if name != book.get('sumber'):
                         point['sumber'] = name
                     chap['pokok'].append(point)
                     if len(f[1]) < 35 or f[1].startswith('Pengertian'):
                         raise ValueError(f'pokok hanya label, jelaskan isinya: {f[1]!r}')
+                elif tag == 'Q' and book['id'] not in TOPIC:
+                    raise ValueError('buku tanpa TOPIC memakai L, bukan Q')
                 elif tag == 'Q':
                     pasal, anchor, q, key, wrong = f[0], f[1], f[2], f[3], f[4:]
                     assert len(wrong) == 3, 'perlu 3 pengecoh'

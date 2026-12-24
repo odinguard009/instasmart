@@ -7,13 +7,12 @@
     "account": "teori.hukum.santai",
     "question": "Sumber hukum formal yang paling tinggi dalam tata hukum Indonesia adalah…",
     "options": [
-      "doktrin ahli semata",
-      "perjanjian antarwarga",
-      "yurisprudensi semata",
-      "kebiasaan masyarakat",
-      "undang-undang dasar"
+      "peraturan pemerintah",
+      "yurisprudensi Mahkamah Agung",
+      "undang-undang dasar",
+      "doktrin para ahli"
     ],
-    "answerIndex": 4,
+    "answerIndex": 2,
     "explanation": "Hierarki sumber hukum (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -24,7 +23,7 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-24",
-      "standard": "UU 12/2011 jo. UU 13/2022 (dicocokkan lewat peta kutipan)",
+      "standard": "UU 12/2011 jo. UU 13/2022",
       "quotes": [
         {
           "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
@@ -89,11 +88,10 @@
     "account": "teori.hukum.santai",
     "question": "Asas lex superior derogat legi inferiori berarti…",
     "options": [
-      "kebiasaan selalu berlaku di atas UU",
+      "peraturan yang baru mengesampingkan peraturan yang lama",
       "peraturan yang lebih tinggi mengesampingkan peraturan yang lebih rendah",
-      "peraturan daerah selalu berlaku di atas UU",
-      "peraturan baru selalu mengesampingkan yang lama",
-      "peraturan yang lebih rendah mengesampingkan yang lebih tinggi dalam ketentuan yang berlaku"
+      "peraturan yang khusus mengesampingkan peraturan yang umum",
+      "peraturan yang lebih rendah mengesampingkan yang lebih tinggi"
     ],
     "answerIndex": 1,
     "explanation": "Asas lex superior (perlu dicek).",
@@ -124,13 +122,12 @@
     "account": "teori.hukum.santai",
     "question": "Penafsiran gramatikal adalah penafsiran yang dilakukan dengan…",
     "options": [
-      "menanyakan pendapat tetangga",
+      "menelusuri sejarah pembentukan aturan",
+      "menghubungkannya dengan peraturan lain",
       "memperhatikan makna kata menurut bahasa",
-      "mengikuti selera hakim semata",
-      "menghitung jumlah pasal semata",
-      "mengikuti kehendak penguasa semata dalam ketentuan yang berlaku"
+      "memperhatikan tujuan sosial aturan"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Penafsiran gramatikal (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -207,13 +204,12 @@
     "account": "teori.hukum.santai",
     "question": "Analogi dalam hukum berarti…",
     "options": [
+      "menafsirkan kata menurut arti kamusnya",
       "menerapkan peraturan pada peristiwa yang mirip dengan yang diatur",
-      "membuat aturan baru di luar undang-undang pidana dalam ketentuan yang berlaku",
-      "menghapus semua peraturan semata",
-      "menafsirkan sesuai warna baju",
-      "menghukum tanpa aturan semata"
+      "menarik kesimpulan kebalikan dari bunyi aturan",
+      "mempersempit aturan yang terlalu luas"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "explanation": "Analogi (perlu dicek; dalam hukum pidana analogi dilarang).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -408,23 +404,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Benda bergerak dan benda tidak bergerak dibedakan berdasarkan…",
+    "question": "Menurut Pasal 509 KUH Perdata, barang bergerak karena sifatnya adalah barang yang…",
     "options": [
-      "nama pemilik semata dalam ketentuan yang berlaku",
-      "asal negara semata",
-      "warna benda",
-      "sifat dan dapat tidaknya benda dipindahkan",
-      "harga semata"
+      "dapat berpindah sendiri atau dipindahkan",
+      "harganya mudah berubah di pasar",
+      "terdaftar atas nama pemiliknya",
+      "tertancap dalam tanah dengan akarnya"
     ],
-    "answerIndex": 3,
-    "explanation": "Pembedaan benda (perlu dicek KUHPerdata).",
+    "answerIndex": 0,
+    "explanation": "Pasal 509: barang yang dapat berpindah sendiri atau dipindahkan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Literatur pengantar ilmu hukum Indonesia (perlu dicek buku teks)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 509",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Barang bergerak karena sifatnya adalah barang yang dapat berpindah sendiri atau dipindahkan."
+        }
+      ]
+    }
   },
   {
     "id": "peng-g6-017",
@@ -578,13 +583,12 @@
     "account": "teori.hukum.santai",
     "question": "Kodifikasi hukum adalah…",
     "options": [
-      "pembuatan hukum adat semata",
+      "penghapusan seluruh hukum tidak tertulis",
+      "pengumpulan putusan hakim terdahulu",
       "penyusunan peraturan hukum dalam satu kitab secara sistematis",
-      "penghapusan semua hukum semata",
-      "penyimpanan arsip semata",
-      "penyerahan hukum kepada asing semata dalam ketentuan yang berlaku"
+      "penerjemahan peraturan ke bahasa lain"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Kodifikasi (perlu dicek).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",

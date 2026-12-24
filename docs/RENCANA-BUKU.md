@@ -133,7 +133,7 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 - [ ] pih-1: sumber-hukum
 - [ ] pih-2: subjek-objek
-- [x] pih-3: penafsiran — Penafsiran dan penemuan hukum, 12 pokok, 14 soal
+- [x] pih-3: penafsiran — Penafsiran dan penemuan hukum, 16 pokok, 16 soal
 - [ ] pih-4: aliran
 
 ## formil-materiil

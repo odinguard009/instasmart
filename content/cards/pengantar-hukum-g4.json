@@ -29,16 +29,15 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Sumber hukum formal yang paling utama di Indonesia adalah…",
+    "question": "Manakah yang termasuk sumber hukum formal?",
     "options": [
+      "pendapat pribadi seorang warga",
+      "iklan niaga di surat kabar",
       "undang-undang",
-      "pendapat tetangga",
-      "kebiasaan pasar",
-      "kehendak warga",
-      "rumor"
+      "keinginan pribadi hakim"
     ],
-    "answerIndex": 0,
-    "explanation": "Sumber hukum formal.",
+    "answerIndex": 2,
+    "explanation": "Undang-undang adalah sumber hukum formal: peraturan negara yang mengikat.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -208,13 +207,12 @@
     "account": "teori.hukum.santai",
     "question": "Asas lex posterior derogat legi priori berarti…",
     "options": [
-      "hukum internasional selalu menang dalam ketentuan yang berlaku",
       "hukum yang baru mengesampingkan hukum yang lama",
-      "hukum lama selalu menang",
-      "hukum kebiasaan selalu menang",
-      "hukum daerah lebih kuat"
+      "hukum yang lama mengesampingkan hukum yang baru",
+      "hukum yang khusus mengesampingkan hukum yang umum",
+      "hukum yang tinggi mengesampingkan hukum yang rendah"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "Asas lex posterior.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -243,13 +241,12 @@
     "account": "teori.hukum.santai",
     "question": "Asas lex superior derogat legi inferiori berarti…",
     "options": [
-      "semua hukum setara",
-      "hukum adat selalu menang",
-      "hukum pasar selalu menang",
-      "hukum rendah selalu menang dalam ketentuan yang berlaku",
-      "hukum yang lebih tinggi mengesampingkan hukum yang lebih rendah"
+      "hukum yang baru mengesampingkan hukum yang lama",
+      "hukum yang lebih tinggi mengesampingkan hukum yang lebih rendah",
+      "hukum yang khusus mengesampingkan hukum yang umum",
+      "hukum yang lebih rendah mengesampingkan yang lebih tinggi"
     ],
-    "answerIndex": 4,
+    "answerIndex": 1,
     "explanation": "Asas lex superior.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -276,23 +273,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Asas legalitas dalam hukum pidana berarti…",
+    "question": "Asas legalitas dalam Pasal 1 ayat (1) KUHP Nasional berarti…",
     "options": [
-      "hakim bebas memidana",
-      "tidak ada perbuatan dipidana tanpa undang-undang yang mengaturnya terlebih dahulu",
-      "pejabat boleh menentukan pidana dalam ketentuan yang berlaku",
-      "semua perbuatan dapat dipidana",
-      "pidana tidak perlu diatur"
+      "hakim bebas memidana perbuatan yang menurutnya tercela",
+      "sanksi pidana hanya atas peraturan yang telah ada sebelum perbuatan dilakukan",
+      "pejabat boleh menetapkan pidana setelah perbuatan terjadi",
+      "semua perbuatan yang merugikan orang lain dapat dipidana"
     ],
     "answerIndex": 1,
-    "explanation": "Asas legalitas.",
+    "explanation": "Tidak ada perbuatan yang dapat dikenai sanksi pidana kecuali atas kekuatan peraturan yang telah ada sebelum perbuatan dilakukan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUHP (UU 1/2023) Pasal 1",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "(1) Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-011",
@@ -300,23 +306,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Asas praduga tak bersalah berarti…",
+    "question": "Asas praduga tak bersalah menurut UU Kekuasaan Kehakiman berarti…",
     "options": [
-      "tersangka pasti dihukum",
-      "hakim tidak perlu bukti",
-      "setiap orang dianggap tidak bersalah sebelum ada putusan yang berkekuatan hukum tetap",
-      "setiap orang dianggap bersalah",
-      "terdakwa harus membuktikan diri dalam ketentuan yang berlaku"
+      "setiap tersangka harus segera dibebaskan dari segala pemeriksaan",
+      "terdakwa dianggap bersalah sejak perkaranya dilimpahkan",
+      "setiap orang dianggap tidak bersalah sebelum ada putusan pengadilan yang berkekuatan hukum tetap",
+      "penyidik menentukan sendiri kesalahan seseorang secara final"
     ],
     "answerIndex": 2,
-    "explanation": "Praduga tak bersalah.",
+    "explanation": "Pasal 8 ayat (1) UU 48/2009.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 48/2009 Pasal 8 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uu-48-2009-teks-pasal.md",
+          "quote": "Setiap orang yang disangka, ditangkap, ditahan, dituntut, atau dihadapkan di depan pengadilan wajib dianggap tidak bersalah sebelum ada putusan pengadilan yang menyatakan kesalahannya dan telah memperoleh kekuatan hukum tetap."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-012",
@@ -324,23 +339,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "sumber-asas",
     "account": "teori.hukum.santai",
-    "question": "Asas persamaan di hadapan hukum berarti…",
+    "question": "Menurut Pasal 27 ayat (1) UUD 1945, segala warga negara…",
     "options": [
-      "pejabat kebal hukum",
-      "warga kota diutamakan",
-      "semua orang diperlakukan sama oleh hukum",
-      "orang miskin dihukum lebih berat dalam ketentuan yang berlaku",
-      "orang kaya lebih dulu"
+      "berbeda kedudukannya menurut jabatan masing-masing",
+      "dibebaskan dari kewajiban menjunjung pemerintahan",
+      "berkedudukan sama hanya dalam urusan ekonomi",
+      "bersamaan kedudukannya di dalam hukum dan pemerintahan"
     ],
-    "answerIndex": 2,
-    "explanation": "Equality before the law.",
+    "answerIndex": 3,
+    "explanation": "Pasal 27 ayat (1): bersamaan kedudukannya di dalam hukum dan pemerintahan, dan wajib menjunjungnya tanpa kecuali.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UUD 1945 Pasal 27 ayat (1)",
+      "quotes": [
+        {
+          "sourceFile": "uud-1945-hak-warga.md",
+          "quote": "Segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan dan wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-013",
@@ -422,13 +446,12 @@
     "account": "teori.hukum.santai",
     "question": "Penafsiran gramatikal berarti menafsirkan hukum berdasarkan…",
     "options": [
-      "pendapat tetangga",
-      "arti kata-kata dalam undang-undang",
-      "kebiasaan pasar",
-      "kehendak hakim saja dalam ketentuan yang berlaku",
-      "tujuan pribadi"
+      "sejarah pembentukan undang-undang",
+      "kedudukan pasal dalam sistem hukum",
+      "tujuan yang hendak dicapai undang-undang",
+      "arti kata-kata dalam undang-undang"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "Penafsiran gramatikal.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -577,21 +600,32 @@
     "account": "teori.hukum.santai",
     "question": "Penafsiran autentik adalah penafsiran yang dilakukan oleh…",
     "options": [
-      "penjual",
-      "sopir",
-      "pedagang dalam ketentuan yang berlaku",
-      "pembentuk undang-undang",
-      "tetangga"
+      "pembuat undang-undang sendiri",
+      "penjual barang",
+      "hakim tingkat pertama",
+      "penasihat hukum",
+      "penulis buku"
     ],
-    "answerIndex": 3,
-    "explanation": "Penafsiran autentik.",
+    "answerIndex": 0,
+    "explanation": "Penafsiran autentik (resmi) dilakukan oleh pembuat undang-undang sendiri.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Enju Juanda, \"Konstruksi Hukum dan Metode Interpretasi Hukum\", Jurnal Galuh Justisi 4(2), 2016",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Penafsiran Otentik Penafsiran otentik atau penafsiran secara resmi (authentieke interpretatie atau officieele interpretatie) ialah penafsiran secara resmi. Penafsiran yang dilakukan oleh Pembuat Undang-Undang sendiri dapat diikuti dalam penjelasan Undang-Undang sebagai lampiran dan tambahan Lembaran Negara dari Undang-Undang yang bersangkutan."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-023",
@@ -876,13 +910,12 @@
     "account": "teori.hukum.santai",
     "question": "Subjek hukum terdiri dari…",
     "options": [
-      "orang dan badan hukum",
-      "benda mati saja",
-      "tanah dan bangunan dalam ketentuan yang berlaku",
-      "rumah tangga",
-      "hewan dan tumbuhan"
+      "hanya manusia kodrati",
+      "orang dan benda",
+      "badan hukum dan harta warisan",
+      "orang dan badan hukum"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "Subjek hukum.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -933,23 +966,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Badan hukum sebagai subjek hukum memiliki…",
+    "question": "Menurut Pasal 1654 KUH Perdata, badan hukum yang berdiri dengan sah…",
     "options": [
-      "hak pribadi pemilik saja",
-      "hanya kewajiban pajak",
-      "hak dan kewajiban tersendiri",
-      "tidak memiliki hak",
-      "kewajiban pribadi pengurus saja"
+      "hanya boleh bertindak lewat hakim",
+      "berkuasa melakukan perbuatan-perbuatan perdata",
+      "tidak dapat memiliki utang",
+      "disamakan dengan orang yang di bawah pengampuan"
     ],
-    "answerIndex": 2,
-    "explanation": "Badan hukum.",
+    "answerIndex": 1,
+    "explanation": "Pasal 1654: badan hukum yang sah berkuasa melakukan perbuatan perdata, dengan tetap tunduk pada pembatasan peraturan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku III Pasal 1654",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Semua badan hukum yang berdiri dengan sah, begitu pula orang-orang swasta, berkuasa untuk melakukan perbuatan-perbuatan perdata,"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-037",
@@ -973,18 +1015,7 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20",
-    "doctrine": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024",
-      "quotes": [
-        {
-          "sourceFile": "doktrin-pih.md",
-          "quote": "Menurut ilmu pengetahuan benda adalah segala sesuatu yang dapat menjadi objek hukum"
-        }
-      ]
-    }
+    "createdAt": "2026-12-20"
   },
   {
     "id": "pengantar-hukum-g4-038",
@@ -994,11 +1025,10 @@
     "account": "teori.hukum.santai",
     "question": "Benda dalam hukum perdata dibedakan menjadi benda bergerak dan benda…",
     "options": [
-      "tidak bergerak",
-      "bersuara",
-      "berbentuk dalam ketentuan yang berlaku",
-      "berbau",
-      "berwarna"
+      "tak bergerak",
+      "tak berwujud",
+      "tak terdaftar",
+      "tak habis dipakai"
     ],
     "answerIndex": 0,
     "explanation": "Pembedaan benda (KUHPerdata).",
@@ -1006,9 +1036,19 @@
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku II Pasal 504",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-2.md",
+          "quote": "Ada barang yang bergerak dan ada barang yang tak bergerak, menurut ketentuan-ketentuan yang diatur dalam kedua bagian berikut ini."
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-039",
@@ -1042,13 +1082,12 @@
     "account": "teori.hukum.santai",
     "question": "Hak perorangan atau hak relatif adalah hak yang ditujukan kepada…",
     "options": [
-      "tanah saja",
-      "hakim saja",
-      "semua orang dalam ketentuan yang berlaku",
       "orang tertentu",
-      "benda saja"
+      "semua orang tanpa kecuali",
+      "suatu benda di tangan siapa pun",
+      "negara sebagai satu-satunya pihak"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Hak relatif.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1112,13 +1151,12 @@
     "account": "teori.hukum.santai",
     "question": "Perbuatan hukum adalah perbuatan yang…",
     "options": [
+      "menimbulkan akibat hukum yang tidak dikehendaki sama sekali",
+      "tidak membawa akibat hukum apa pun",
       "menimbulkan akibat hukum yang dikehendaki",
-      "tidak sengaja selalu",
-      "hanya kebiasaan pasar",
-      "tidak punya akibat sama sekali dalam ketentuan yang berlaku",
-      "hanya hiburan"
+      "terjadi karena alam tanpa kehendak manusia"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "Perbuatan hukum.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1140,30 +1178,6 @@
     }
   },
   {
-    "id": "pengantar-hukum-g4-043",
-    "type": "quiz",
-    "topicId": "pengantar-hukum",
-    "subTopicId": "subjek-objek",
-    "account": "teori.hukum.santai",
-    "question": "Peristiwa hukum adalah peristiwa yang…",
-    "options": [
-      "hanya cerita",
-      "menimbulkan akibat hukum tanpa kehendak pelakunya",
-      "tidak berhubungan dengan hukum dalam ketentuan yang berlaku",
-      "hanya hiburan",
-      "tidak pernah terjadi"
-    ],
-    "answerIndex": 1,
-    "explanation": "Peristiwa hukum.",
-    "source": {
-      "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
-      "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
-    },
-    "needsVerification": true,
-    "status": "draft",
-    "createdAt": "2026-12-20"
-  },
-  {
     "id": "pengantar-hukum-g4-044",
     "type": "quiz",
     "topicId": "pengantar-hukum",
@@ -1171,13 +1185,12 @@
     "account": "teori.hukum.santai",
     "question": "Hubungan hukum adalah hubungan antara dua pihak yang…",
     "options": [
-      "hanya kebiasaan dalam ketentuan yang berlaku",
       "diatur oleh hukum dengan hak dan kewajiban",
-      "tanpa akibat",
-      "tanpa aturan",
-      "hanya kebetulan"
+      "terikat hanya oleh kebiasaan sopan santun",
+      "tidak membawa akibat apa pun",
+      "hanya memikul kewajiban tanpa ada yang berhak"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "Hubungan hukum.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1230,13 +1243,12 @@
     "account": "teori.hukum.santai",
     "question": "Hukum privat mengatur hubungan antara…",
     "options": [
+      "lembaga negara yang satu dengan yang lain",
+      "negara dengan warganya dalam urusan publik",
       "orang perorangan atau badan hukum dengan kepentingan pribadi",
-      "presiden dengan DPR",
-      "hakim dengan jaksa",
-      "negara dengan rakyat dalam ketentuan yang berlaku",
-      "RT dengan RW"
+      "negara dengan negara lain"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "Hukum privat.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1361,13 +1373,12 @@
     "account": "teori.hukum.santai",
     "question": "Hukum acara mengatur tentang…",
     "options": [
-      "cara berkebun",
-      "cara menanam padi dalam ketentuan yang berlaku",
-      "cara memasak",
+      "isi hak dan kewajiban para warga",
+      "susunan dan wewenang lembaga negara",
       "cara menegakkan hukum materiil di pengadilan",
-      "cara membuat kopi"
+      "perbuatan yang dilarang beserta ancaman pidananya"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "Hukum acara.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1444,13 +1455,12 @@
     "account": "teori.hukum.santai",
     "question": "Hukum positif adalah hukum yang…",
     "options": [
-      "hanya berlaku di luar negeri dalam ketentuan yang berlaku",
-      "hanya berlaku di masa lalu",
-      "tidak pernah berlaku",
-      "hanya ada di pikiran",
-      "berlaku saat ini di suatu negara"
+      "dicita-citakan berlaku pada masa datang",
+      "berlaku saat ini di suatu negara",
+      "pernah berlaku hanya pada masa lampau",
+      "berlaku abadi di semua tempat"
     ],
-    "answerIndex": 4,
+    "answerIndex": 1,
     "explanation": "Hukum positif.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1503,13 +1513,12 @@
     "account": "teori.hukum.santai",
     "question": "Penemuan hukum oleh hakim dilakukan ketika…",
     "options": [
-      "hakim menerima hadiah dalam ketentuan yang berlaku",
-      "undang-undang tidak jelas atau tidak mengatur",
-      "hakim menunggu saksi",
-      "hakim sedang lelah",
-      "hakim ingin libur"
+      "aturannya sudah jelas dan tinggal dibacakan",
+      "para pihak sudah berdamai seluruhnya",
+      "perkara belum didaftarkan ke pengadilan",
+      "undang-undang tidak jelas atau tidak mengatur"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "Rechtsvinding.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1538,13 +1547,12 @@
     "account": "teori.hukum.santai",
     "question": "Hakim tidak boleh menolak perkara dengan alasan…",
     "options": [
-      "para pihak miskin",
-      "perkara kecil",
-      "perkara tidak menarik dalam ketentuan yang berlaku",
       "hukum tidak jelas atau tidak ada",
-      "perkara sudah lama"
+      "biaya perkaranya kecil",
+      "perkaranya tidak menarik perhatian umum",
+      "peristiwanya sudah lama terjadi"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "UU 48/2009 Pasal 10 ayat (1): Pengadilan dilarang menolak untuk memeriksa, mengadili, dan memutus suatu perkara yang diajukan dengan dalih bahwa hukum tidak ada atau kurang jelas, melainkan wajib untuk memeriksa dan mengadilinya.",
     "source": {
       "title": "UU 48/2009",
@@ -1692,13 +1700,12 @@
     "account": "teori.hukum.santai",
     "question": "Lembaga yudikatif di Indonesia berada pada…",
     "options": [
-      "DPR",
-      "kejaksaan",
+      "Dewan Perwakilan Rakyat dan Dewan Perwakilan Daerah",
       "Mahkamah Agung dan Mahkamah Konstitusi",
-      "kepolisian",
-      "kementerian dalam ketentuan yang berlaku"
+      "Kejaksaan dan Kepolisian",
+      "Presiden dan para menteri"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "UUD 1945 Pasal 24 ayat (2): (2) Kekuasaan kehakiman dilakukan oleh sebuah Mahkamah Agung dan badan peradilan yang berada di bawahnya dalam lingkungan peradilan umum, lingkungan peradilan agama, lingkungan peradilan militer, lingkungan peradilan tata usaha negara, dan oleh sebuah Mahkamah Konstitusi.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
@@ -1868,23 +1875,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Subjek hukum yang tidak memiliki kecakapan bertindak disebut…",
+    "question": "Menurut Pasal 433 KUH Perdata, orang dewasa yang selalu dalam keadaan dungu, gila atau mata gelap harus…",
     "options": [
-      "pemilik modal",
-      "belum cakap atau tidak cakap hukum",
-      "pengusaha besar dalam ketentuan yang berlaku",
-      "pejabat utama",
-      "kepala desa"
+      "dinyatakan kehilangan seluruh hak miliknya",
+      "diwakili oleh notaris seumur hidupnya",
+      "dianggap tidak pernah menjadi subjek hukum",
+      "ditempatkan di bawah pengampuan"
     ],
-    "answerIndex": 1,
-    "explanation": "Kecakapan bertindak.",
+    "answerIndex": 3,
+    "explanation": "Pasal 433: harus ditempatkan di bawah pengampuan; orang dewasa juga boleh diampu karena keborosan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku I Pasal 433",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-1.md",
+          "quote": "Setiap orang dewasa, yang selalu berada dalam keadaan dungu, gila atau mata gelap, harus ditempatkan di bawah pengampuan,"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-071",
@@ -1892,47 +1908,32 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Anak yang belum dewasa dianggap belum cakap bertindak dalam perbuatan hukum tertentu karena…",
+    "question": "Menurut Pasal 1330 KUH Perdata, yang tak cakap untuk membuat persetujuan antara lain…",
     "options": [
-      "tidak punya KTP",
-      "tidak punya kendaraan dalam ketentuan yang berlaku",
-      "tidak punya teman",
-      "belum memenuhi syarat usia",
-      "tidak punya rumah"
+      "anak yang belum dewasa",
+      "orang yang sudah dewasa dan sehat akalnya",
+      "orang yang tidak mempunyai harta",
+      "orang yang tinggal di luar daerah"
     ],
-    "answerIndex": 3,
-    "explanation": "Kecakapan (perlu dicek batas usia).",
+    "answerIndex": 0,
+    "explanation": "Pasal 1330 menyebut anak yang belum dewasa dan orang di bawah pengampuan. Ketentuan tentang perempuan kawin dalam pasal itu sudah dikesampingkan SEMA 3/1963.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
-  },
-  {
-    "id": "pengantar-hukum-g4-072",
-    "type": "quiz",
-    "topicId": "pengantar-hukum",
-    "subTopicId": "subjek-objek",
-    "account": "teori.hukum.santai",
-    "question": "Orang dewasa yang berada di bawah pengampuan disebut…",
-    "options": [
-      "pemilik tanah",
-      "pejabat aktif",
-      "pengusaha utama dalam ketentuan yang berlaku",
-      "orang yang berada di bawah pengampuan",
-      "pedagang besar"
-    ],
-    "answerIndex": 3,
-    "explanation": "Pengampuan.",
-    "source": {
-      "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
-      "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
-    },
-    "needsVerification": true,
-    "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Buku III Pasal 1330",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-3.md",
+          "quote": "Yang tak cakap untuk membuat persetujuan adalah; anak yang belum dewasa; orang yang ditaruh di bawah pengampuan;"
+        }
+      ]
+    }
   },
   {
     "id": "pengantar-hukum-g4-073",
@@ -1942,10 +1943,9 @@
     "account": "teori.hukum.santai",
     "question": "Badan hukum publik contohnya adalah…",
     "options": [
-      "koperasi kecil",
-      "usaha dagang perorangan",
+      "koperasi simpan pinjam",
+      "perseroan terbatas swasta",
       "negara dan pemerintah daerah",
-      "perseroan terbatas swasta dalam ketentuan yang berlaku",
       "yayasan keluarga"
     ],
     "answerIndex": 2,
@@ -2121,13 +2121,12 @@
     "account": "teori.hukum.santai",
     "question": "Kodifikasi hukum berarti…",
     "options": [
-      "pembiaran hukum",
-      "penghapusan hukum",
-      "penyebaran hukum tanpa aturan dalam ketentuan yang berlaku",
       "penyusunan hukum secara sistematis dalam satu kitab",
-      "penjualan hukum"
+      "pembiaran hukum berkembang tanpa ditulis",
+      "pengumpulan putusan hakim menurut urutan waktu",
+      "pencabutan seluruh peraturan lama tanpa pengganti"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Kodifikasi.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",

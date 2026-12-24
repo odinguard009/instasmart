@@ -1,12 +1,13 @@
 /**
  * Generator soal TIU (numerik, silogisme, logika). Kunci jawaban DIHITUNG program, bukan ditulis tangan,
  * sehingga tiap Tryout punya soal baru dan kunci tidak mungkin salah ketik.
- * Soal figural (gambar) belum ada karena butuh template visual tersendiri.
+ * Kelompoknya mengikuti kisi-kisi KepmenPANRB 674/2026: verbal (silogisme, induktif, analitis) dan numerik
+ * (berhitung, deret, perbandingan kuantitatif, soal cerita). Analogi kata tidak lagi ada di kisi-kisi 2026.
+ * Figural bergambar dibuat di `figuralVisual.ts`.
  */
 import type { Rng } from '@/lib/rng';
 import { shuffle } from '@/lib/rng';
-import { generateFigural as figural } from './figuralGenerator';
-import { generateAnalogi as analogi } from './analogiGenerator';
+import { analitisJadwal, analitisTim, induktifFaktor, induktifSampel, induktifTren, kuantitatifDua, kuantitatifTiga } from './tiuKisi2026';
 
 export interface GeneratedQuestion {
   question: string;
@@ -234,13 +235,29 @@ function urutan(rng: Rng): GeneratedQuestion {
   };
 }
 
-const GENERATORS = [aritmetika, geometri, selisihBertingkat, selangSeling, persen, perbandingan, kecepatan, umur, pekerjaan, rataRata, silogisme, urutan, figural, analogi] as const;
+type Gen = (rng: Rng) => GeneratedQuestion;
 
-export const TIU_GENERATOR_COUNT = GENERATORS.length;
+/** Satu entri per butir kisi-kisi; tiap butir mendapat jatah sama, variannya diputar acak. */
+const KISI: readonly (readonly Gen[])[] = [
+  [silogisme],
+  [induktifTren, induktifFaktor, induktifSampel],
+  [analitisJadwal, analitisTim, urutan],
+  [persen],
+  [aritmetika, geometri, selisihBertingkat, selangSeling],
+  [kuantitatifDua, kuantitatifTiga],
+  [perbandingan, kecepatan, umur, pekerjaan, rataRata],
+];
 
-/** Menghasilkan n soal; jenis soal diputar acak agar tidak monoton. */
+export const TIU_GENERATOR_COUNT = KISI.reduce((n, g) => n + g.length, 0);
+
+/** Menghasilkan n soal; butir kisi-kisi diputar rata agar tidak ada bentuk yang terlewat. */
 export function generateTiu(count: number, rng: Rng): GeneratedQuestion[] {
-  const order: number[] = [];
-  while (order.length < count) order.push(...shuffle(GENERATORS.map((_, i) => i), rng));
-  return order.slice(0, count).map((i) => (GENERATORS[i] as (r: Rng) => GeneratedQuestion)(rng));
+  const out: GeneratedQuestion[] = [];
+  const isi = KISI.map((g) => shuffle(g, rng));
+  for (let putaran = 0; out.length < count; putaran++) {
+    for (const g of shuffle(isi, rng)) {
+      if (out.length < count) out.push((g[putaran % g.length] as Gen)(rng));
+    }
+  }
+  return out;
 }

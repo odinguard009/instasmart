@@ -1,11 +1,12 @@
 /** Perakitan dan penilaian Tryout. Fungsi murni: seluruh keacakan datang dari `rng`. */
 import { SECTION_LABEL, TRYOUT_CONFIG, type TryoutMode, type TryoutSection } from '@/config/tryout';
+import { butirKartu, jatahButir } from '@/config/kisiSkb';
 import type { Card, CardOf } from '@/content/schema';
 import { proofLevel, type ProofLevel } from './moderation';
 import { shuffle, type Rng } from '@/lib/rng';
 import { generatePsikotes } from './psikotesGenerator';
 import { generateTiu, type GeneratedQuestion } from './tiuGenerator';
-import { describeFigur, generateFiguralVisual, type Figur, type FiguralVisual } from './figuralVisual';
+import { describeFigur, FIGURAL_JENIS, generateFiguralVisual, type FiguralJenis, type Figur, type FiguralVisual } from './figuralVisual';
 
 export interface TryoutQuestion {
   id: string;
@@ -26,7 +27,7 @@ export interface TryoutQuestion {
   /** Soal buatan program: kunci dihitung, bukan dari kartu. */
   generated: boolean;
   /** Figural bergambar: data figur untuk dirender (opsi tetap berupa deskripsi teks). */
-  figure?: { stem: Figur[]; options: Figur[] };
+  figure?: { jenis: FiguralJenis; stem: Figur[]; options: Figur[] };
 }
 
 export interface TryoutSource {
@@ -88,14 +89,14 @@ function fromFiguralVisual(n: number, v: FiguralVisual): TryoutQuestion {
   return {
     id: `tiu-fig-${n}`,
     section: 'tiu',
-    question: 'Figur kelima dari pola berikut adalah…',
+    question: v.question,
     options: v.options.map(describeFigur),
     answerIndex: v.answerIndex,
     explanation: v.explanation,
     simple: v.simple,
-    sourceLabel: 'Figural TIU bergambar buatan program; kunci dihitung dari pola sisi dan warna',
+    sourceLabel: 'Figural TIU bergambar buatan program; kunci dihitung dari pola bentuk, jumlah, dan warna',
     generated: true,
-    figure: { stem: v.stem, options: v.options },
+    figure: { jenis: v.jenis, stem: v.stem, options: v.options },
   };
 }
 
@@ -128,11 +129,55 @@ function uniqueStems(pool: QuizCard[]): QuizCard[] {
   });
 }
 
+/** Doktrin hanya untuk butir pembagian hukum: pada butir itu jawabannya memang ajaran, bukan pasal. */
+function isProvenUsable(card: QuizCard): boolean {
+  const terbukti = card.verification !== undefined || (card.doctrine !== undefined && butirKartu(card).includes('pembagian-hukum'));
+  return terbukti && !card.options.some((o, i) => i !== card.answerIndex && TRYOUT_CONFIG.fillerTail.test(o));
+}
+
+/** Kartu hukum yang boleh masuk soal SKB: terbukti, pilihannya layak, dan soalnya tidak kembar. */
+export function usableSkb(cards: readonly Card[], excluded: ReadonlySet<string> = new Set()): QuizCard[] {
+  return uniqueStems(cards.filter((c): c is QuizCard => isEligible(c, excluded) && isProvenUsable(c)));
+}
+
 /** Pilih `count` kartu: kartu dengan penjelasan sederhana lebih dulu, cadangan menyusul bila kurang. */
 function drawCards(pool: QuizCard[], count: number, rng: Rng): QuizCard[] {
   const curated = shuffle(pool.filter((c) => c.simpleExplanation), rng);
   const fallback = shuffle(pool.filter((c) => !c.simpleExplanation), rng);
   return uniqueStems([...curated, ...fallback]).slice(0, count);
+}
+
+/** Soal SKB dibagi menurut prediksi butir materi; butir yang kartunya kurang ditutup kartu hukum lain. */
+function drawSkb(pool: QuizCard[], count: number, rng: Rng): QuizCard[] {
+  const acak = uniqueStems(shuffle(pool, rng));
+  const sisa = jatahButir(count);
+  const terpilih: QuizCard[] = [];
+  const cadangan: QuizCard[] = [];
+  for (const card of acak) {
+    // Kartu yang cocok dengan beberapa butir mengisi butir yang jatahnya paling banyak tersisa.
+    const butir = butirKartu(card).sort((a, b) => (sisa.get(b) ?? 0) - (sisa.get(a) ?? 0))[0];
+    if (butir !== undefined && (sisa.get(butir) ?? 0) > 0) {
+      sisa.set(butir, (sisa.get(butir) ?? 0) - 1);
+      terpilih.push(card);
+    } else cadangan.push(card);
+  }
+  const prioritas = cadangan.filter((c) => butirKartu(c).length > 0);
+  return shuffle([...terpilih, ...prioritas, ...cadangan].slice(0, count), rng);
+}
+
+/** Mengambil kartu bergiliran per aspek (subtopik), agar semua aspek SKD muncul rata. */
+function drawPerAspek(pool: QuizCard[], count: number, rng: Rng): QuizCard[] {
+  const per = new Map<string, QuizCard[]>();
+  for (const c of drawCards(pool, pool.length, rng)) per.set(c.subTopicId, [...(per.get(c.subTopicId) ?? []), c]);
+  const kelompok = shuffle([...per.values()], rng);
+  const out: QuizCard[] = [];
+  for (let i = 0; out.length < count && kelompok.some((k) => i < k.length); i++) {
+    for (const k of kelompok) {
+      const c = k[i];
+      if (c && out.length < count) out.push(c);
+    }
+  }
+  return shuffle(out, rng);
 }
 
 export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): TryoutQuestion[] {
@@ -142,7 +187,9 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
     if (!isEligible(card, source.excludeIds)) continue;
     const section = sectionOf(card, source);
     if (!section || section === 'tiu' || section === 'psikotes') continue;
-    if (PROVEN_ONLY.has(section) && (!card.verification || card.options.some((o, i) => i !== card.answerIndex && TRYOUT_CONFIG.fillerTail.test(o)))) continue;
+    if (PROVEN_ONLY.has(section) && !isProvenUsable(card)) continue;
+    // TKP memberi skor 1 sampai 5 per pilihan; kartu tanpa skor bukan bentuk TKP.
+    if (section === 'tkp' && !card.scores) continue;
     pools[section].push(card);
   }
   const out: TryoutQuestion[] = [];
@@ -150,15 +197,17 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
     const need = counts[section] ?? 0;
     if (need === 0) continue;
     if (section === 'tiu') {
-      // Sekitar sepertiga soal TIU berupa figural bergambar (satu dari empat), sisanya dari generator teks.
-      const visuals = Math.floor(need / 4);
+      // Kisi-kisi 2026: 3 dari 10 butir TIU adalah figural. Pembagian resmi per butir tidak diumumkan, jadi dibuat rata.
+      const visuals = Math.round((need * 3) / 10);
       generateTiu(need - visuals, rng).forEach((g, n) => out.push(fromGenerated('tiu', n + 1, rng, g)));
-      for (let n = 0; n < visuals; n++) out.push(fromFiguralVisual(n + 1, generateFiguralVisual(rng)));
+      for (let n = 0; n < visuals; n++) out.push(fromFiguralVisual(n + 1, generateFiguralVisual(rng, FIGURAL_JENIS[n % FIGURAL_JENIS.length])));
     } else if (section === 'psikotes') {
       generatePsikotes(need, rng).forEach((g, n) => out.push(fromGenerated('psikotes', n + 1, rng, g)));
     } else {
-      // Bagian terbukti diambil acak dari seluruh banknya: bank berpenjelasan sederhananya terlalu kecil, soal akan berulang.
-      const picked = PROVEN_ONLY.has(section) ? uniqueStems(shuffle(pools[section], rng)).slice(0, need) : drawCards(pools[section], need, rng);
+      const picked =
+        section === 'skb' ? drawSkb(pools.skb, need, rng)
+        : section === 'toefl' ? drawCards(pools.toefl, need, rng)
+        : drawPerAspek(section === 'twk' ? pools.twk.map((c) => ({ ...c, simpleExplanation: undefined })) : pools.tkp, need, rng);
       for (const card of picked) out.push(fromCard(card, section, rng));
     }
   }

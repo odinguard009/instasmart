@@ -36,7 +36,7 @@ export const TRYOUT_CONFIG = {
     },
     skb: {
       label: 'SKB Kehakiman saja',
-      description: '100 soal materi hukum menurut materi pokok SKB Analis Perkara Peradilan (Calon Hakim) MA.',
+      description: '100 soal hukum, dibagi menurut prediksi materi SKB Analis Perkara Peradilan (Calon Hakim) MA. Materi 2026 belum diumumkan.',
       counts: { skb: 100 },
       timerMinutes: 100,
     },

@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { modeTotal, TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
+import { butirKartu } from '../src/config/kisiSkb';
 import { library } from '@/content';
 import { buildTryout, fromCard, scoreTryout, type TryoutSource } from '@/domain/tryout';
 import { generateTiu, TIU_GENERATOR_COUNT } from '@/domain/tiuGenerator';
+import { describeFigur } from '@/domain/figuralVisual';
 import { createRng } from '@/lib/rng';
 
 const skbTopicIds = new Set(library.topics.filter((t) => t.group === TRYOUT_CONFIG.skbGroup).map((t) => t.id));
@@ -146,12 +148,14 @@ describe('bank soal terkurasi', () => {
     }
   });
 
-  it('setiap mode terisi penuh, dan SKB serta TWK hanya berisi kartu yang kuncinya terbukti', () => {
+  it('setiap mode terisi penuh, dan SKB serta TWK hanya berisi kartu yang kuncinya terbukti (doktrin hanya untuk pembagian hukum)', () => {
     for (const mode of modes) {
       for (let i = 0; i < 5; i++) {
         const qs = buildTryout(source, mode, createRng(`bukti-${mode}-${i}`));
         expect(qs.length).toBe(modeTotal(mode));
-        expect(qs.filter((q) => (q.section === 'skb' || q.section === 'twk') && q.proof !== 'ai').map((q) => q.id)).toEqual([]);
+        const doktrin = new Set(library.cards.filter((c) => c.type === 'quiz' && c.doctrine && butirKartu(c).includes('pembagian-hukum')).map((c) => c.id));
+        const tanpaBukti = qs.filter((q) => q.section === 'twk' || q.section === 'skb').filter((q) => q.proof !== 'ai' && !(q.section === 'skb' && q.proof === 'doktrin' && doktrin.has(q.id)));
+        expect(tanpaBukti.map((q) => q.id)).toEqual([]);
       }
     }
   });
@@ -209,7 +213,7 @@ describe('figural bergambar di Tryout', () => {
     expect(figs.length).toBeGreaterThan(0);
     for (const q of figs) {
       expect(q.figure?.options).toHaveLength(q.options.length);
-      expect(q.options[q.answerIndex]).toBe(`segi-${q.figure?.options[q.answerIndex]?.sisi} ${q.figure?.options[q.answerIndex]?.isi}`);
+      expect(q.options[q.answerIndex]).toBe(describeFigur(q.figure?.options[q.answerIndex] ?? { sisi: 0, isi: 'putih' }));
     }
   });
 });

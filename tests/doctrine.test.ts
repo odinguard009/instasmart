@@ -4,6 +4,7 @@ import { checkQuotes } from '../src/content/verification';
 import { eligibleCards, proofLevel } from '../src/domain/moderation';
 import { buildTryout } from '../src/domain/tryout';
 import { TRYOUT_CONFIG } from '../src/config/tryout';
+import { butirKartu } from '../src/config/kisiSkb';
 import { library } from '../src/content';
 import { createRng } from '../src/lib/rng';
 
@@ -26,13 +27,15 @@ describe('kartu doktrin', () => {
     expect(checkQuotes([palsu], readSource)).toHaveLength(1);
   });
 
-  it('tidak pernah masuk tryout bagian yang wajib terbukti', () => {
+  it('hanya boleh masuk tryout SKB untuk butir pembagian hukum, yang jawabannya memang ajaran', () => {
     const skbTopicIds = new Set(library.topics.filter((t) => t.group === TRYOUT_CONFIG.skbGroup).map((t) => t.id));
-    const questions = new Set(doctrineOnly.map((c) => (c.type === 'quiz' ? c.question : '')));
-    const verified = new Set(cards.filter((c) => c.verification && c.type === 'quiz').map((c) => (c.type === 'quiz' ? c.question : '')));
+    const boleh = new Set(doctrineOnly.flatMap((c) => (c.type === 'quiz' && butirKartu(c).includes('pembagian-hukum') ? [c.id] : [])));
+    expect(boleh.size).toBeGreaterThan(0);
+    const dilarang = new Set(doctrineOnly.filter((c) => !boleh.has(c.id)).map((c) => c.id));
+    expect(dilarang.size).toBeGreaterThan(0);
     for (let n = 0; n < 20; n++) {
       const tryout = buildTryout({ cards: library.cards, skbTopicIds, excludeIds: new Set() }, 'skb', createRng(`d${n}`));
-      expect(tryout.filter((q) => questions.has(q.question) && !verified.has(q.question))).toEqual([]);
+      expect(tryout.filter((q) => dilarang.has(q.id))).toEqual([]);
     }
   });
 
@@ -40,5 +43,6 @@ describe('kartu doktrin', () => {
     const sejarah = library.cards.filter((c) => c.id.startsWith('t6-sj-'));
     expect(sejarah.length).toBeGreaterThan(0);
     expect(sejarah.every((c) => c.doctrine && !c.verification)).toBe(true);
+    expect(sejarah.filter((c) => c.type === 'quiz' && butirKartu(c).length > 0)).toEqual([]);
   });
 });

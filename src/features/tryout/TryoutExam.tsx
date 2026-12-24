@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useState } from 'react';
 import { SECTION_LABEL } from '@/config/tryout';
 import type { TryoutQuestion } from '@/domain/tryout';
+import { describeFigur } from '@/domain/figuralVisual';
 import { FigureSvg } from './FigureSvg';
 import { choiceFromKey } from './answerKeys';
 
@@ -81,11 +82,17 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
       {q.passage && <p className="whitespace-pre-line rounded-xl bg-raised p-3 text-sm leading-relaxed">{q.passage}</p>}
       <p className="text-base font-semibold leading-snug">{q.question}</p>
       {q.figure && (
-        <div className="flex flex-wrap items-center gap-2" aria-label="Pola figur">
+        <div
+          className={q.figure.jenis === 'matriks' ? 'grid w-fit grid-cols-3 gap-1' : 'flex flex-wrap items-center gap-2'}
+          aria-label="Pola figur"
+        >
           {q.figure.stem.map((f, i) => (
-            <FigureSvg key={`stem-${i}`} figur={f} size={48} />
+            <span key={`stem-${i}`} className="flex items-center gap-2 rounded-lg bg-white p-1 text-lg font-black text-black">
+              <span className="sr-only">{describeFigur(f)}</span>
+              <FigureSvg figur={f} size={56} />
+            </span>
           ))}
-          <span className="text-lg font-black">?</span>
+          <span className="flex h-16 w-16 items-center justify-center rounded-lg border-2 border-dashed border-line text-lg font-black">?</span>
         </div>
       )}
       <ul className="space-y-2" aria-label="Pilihan jawaban">
@@ -100,7 +107,7 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
                 className={`flex min-h-11 w-full items-start gap-2 rounded-xl border p-3 text-left text-sm ${chosen ? 'border-brand bg-raised font-semibold' : 'border-line'}`}
               >
                 <span className="font-black">{LETTERS[i]}.</span>
-                {q.figure && <FigureSvg figur={q.figure.options[i] ?? { sisi: 3, isi: 'putih' }} size={40} />}
+                {q.figure && <FigureSvg figur={q.figure.options[i] ?? { sisi: 3, isi: 'putih' }} size={48} />}
                 <span>{opt}</span>
               </button>
             </li>

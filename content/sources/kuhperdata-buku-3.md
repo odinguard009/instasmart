@@ -336,7 +336,7 @@ Pada umumnya seseorang tidak dapat mengadakan pengikatan atau perjanjian selain 
 
 ## Pasal 1316
 
-Seseorang boleh menanggung seorang pihak ketiga dan menjanjikan bahwa pihak ketiga mi akan berbuat sesuatu, tetapi hal mi tidak mengurangi tuntutan ganti rugi terhadap penanggung atau orang yang berjanji itu, jika pihak ketiga tersebut menolak untuk memenuhi perjanjian itu.
+Seseorang boleh menanggung seorang pihak ketiga dan menjanjikan bahwa pihak ketiga ini akan berbuat sesuatu, tetapi hal ini tidak mengurangi tuntutan ganti rugi terhadap penanggung atau orang yang berjanji itu, jika pihak ketiga tersebut menolak untuk memenuhi perjanjian itu.
 
 ## Pasal 1317
 
@@ -676,7 +676,7 @@ Subrogasi atau perpindahan hak kreditur kepada seorang pihak ketiga yang membaya
 
 ## Pasal 1401
 
-Perpindahan itu terjadi karena persetujuan: bila kreditur, dengan menerima pembayaran dan pihak ketiga, menetapkan bahwa orang ini akan menggantikannya dalam menggunakan hak-haknya, gugatan-gugatannya, hakhak istimewa dan hipotek-hipoteknya terhadap debitur; Subrogasi mi harus dinyatakan dengan tegas dan dilakukan bersamaan dengan waktu pembayaran. bila debitur menjamin sejumlah uang untuk melunasi utangnya, dan menetapkan bahwa orang yang meminjamkan uang itu akan mengambil alih hak-hak kreditur, agar subrogasi ini sah, baik perjanjian pinjam uang maupun tanda pelunasan, harus dibuat dengan akta otentik, dan dalam surat perjanjian pinjam uang harus diterangkan bahwa uang itu dipinjam guna melunasi utang tersebut; sedangkan dalam surat tanda pelunasan harus diterangkan bahwa pembayaran dilakukan dengan uang yang dipinjamkan oleh kreditur baru. Subrogasi ini dilaksanakan tanpa bantuan kreditur.
+Perpindahan itu terjadi karena persetujuan: bila kreditur, dengan menerima pembayaran dan pihak ketiga, menetapkan bahwa orang ini akan menggantikannya dalam menggunakan hak-haknya, gugatan-gugatannya, hakhak istimewa dan hipotek-hipoteknya terhadap debitur; Subrogasi ini harus dinyatakan dengan tegas dan dilakukan bersamaan dengan waktu pembayaran. bila debitur menjamin sejumlah uang untuk melunasi utangnya, dan menetapkan bahwa orang yang meminjamkan uang itu akan mengambil alih hak-hak kreditur, agar subrogasi ini sah, baik perjanjian pinjam uang maupun tanda pelunasan, harus dibuat dengan akta otentik, dan dalam surat perjanjian pinjam uang harus diterangkan bahwa uang itu dipinjam guna melunasi utang tersebut; sedangkan dalam surat tanda pelunasan harus diterangkan bahwa pembayaran dilakukan dengan uang yang dipinjamkan oleh kreditur baru. Subrogasi ini dilaksanakan tanpa bantuan kreditur.
 
 ## Pasal 1402
 
@@ -1604,7 +1604,7 @@ Bila banyak uang untuk membayar semua atau sebagian upah itu tergantung pada sua
 
 ## Pasal 1602f
 
-Untuk pembayaran upah yang menjadi hak buruh, kuasa termaksud dalam alinea pertama Pasal 1385 haruslah suatu kuasa tertulis. Jika dalam kuasa tertulis termaksud pada Pasal 1602g dimuat syarat bahwa upah yang ditetapkan berupa uang seluruhnya atau bagian, tidak akan dibayar kepada buruh di bawah umur, tetapi harus dibayar kepada wakilnya yang sah, maka orang mi dalam hal pembayaran upah atau bagian yang harus dibayar kepadanya dianggap sebagai buruh. Juga apabila tidak dimuat syarat-syarat seperti itu dalam surat kuasa dan bahkan dalam hal adanya kuasa lisan, upah yang ditetapkan berupa uang, yang harus dibayar kepada buruh yang belum dewasa, harus dibayar kepada wakilnya yang sah bila wakil ini mengajukan surat perlawanan atas pembayaran yang dilakukan kepada butuh di bawah umur. Dalam hal-hal lain dan yang dimaksudkan pada alinea kedua dan alinea ketiga pasal ini, majikan membayar kepada buruh di bawah umur dianggap telah melunasinya dengan sah. Pembayaran kepada pihak ketiga, yang berlawanan dengan ketentuan-ketentuan pasal ini atau pasal berikut adalah batal.
+Untuk pembayaran upah yang menjadi hak buruh, kuasa termaksud dalam alinea pertama Pasal 1385 haruslah suatu kuasa tertulis. Jika dalam kuasa tertulis termaksud pada Pasal 1602g dimuat syarat bahwa upah yang ditetapkan berupa uang seluruhnya atau bagian, tidak akan dibayar kepada buruh di bawah umur, tetapi harus dibayar kepada wakilnya yang sah, maka orang ini dalam hal pembayaran upah atau bagian yang harus dibayar kepadanya dianggap sebagai buruh. Juga apabila tidak dimuat syarat-syarat seperti itu dalam surat kuasa dan bahkan dalam hal adanya kuasa lisan, upah yang ditetapkan berupa uang, yang harus dibayar kepada buruh yang belum dewasa, harus dibayar kepada wakilnya yang sah bila wakil ini mengajukan surat perlawanan atas pembayaran yang dilakukan kepada butuh di bawah umur. Dalam hal-hal lain dan yang dimaksudkan pada alinea kedua dan alinea ketiga pasal ini, majikan membayar kepada buruh di bawah umur dianggap telah melunasinya dengan sah. Pembayaran kepada pihak ketiga, yang berlawanan dengan ketentuan-ketentuan pasal ini atau pasal berikut adalah batal.
 
 ## Pasal 1602g
 
@@ -1908,7 +1908,7 @@ Peserta berhak terhadap perseroan bukan hanya atas uang yang telah ia keluarkan 
 
 ## Pasal 1633
 
-Jika dalam perjanjian perseroan tidak ditetapkan bagian masing-masing peserta dari keuntungan dari kerugian perseroan, maka bagian tiap peserta itu dihitung menurut perbandingan besarnya sumbangan modal yang dimasukkan oleh masing-masing. Bagi peserta yang kegiatannya saja yang dimasukkan ke dalam perseroan, bagiannya dalam laba dan rugi harus dihitung sama banyak dengan bagian peserta yang memasukkan uang atau barang paling sedikit.
+Jika dalam perjanjian perseroan tidak ditetapkan bagian masing-masing peserta dari keuntungan dan kerugian perseroan, maka bagian tiap peserta itu dihitung menurut perbandingan besarnya sumbangan modal yang dimasukkan oleh masing-masing. Bagi peserta yang kegiatannya saja yang dimasukkan ke dalam perseroan, bagiannya dalam laba dan rugi harus dihitung sama banyak dengan bagian peserta yang memasukkan uang atau barang paling sedikit.
 
 ## Pasal 1634
 
@@ -2208,7 +2208,7 @@ Ketentuan dalam pasal di atas ini wajib diterapkan secara lebih teliti: jika pen
 
 ## Pasal 1708
 
-Penerima titipan sekali-kali tidak harus bertanggung jawab atas kejadian-kejadian yang tidak keterelakkan datangnya, kecuali kalau ia telah lalai mengembalikan barang titipan itu. Dalam hal terakhir mi ia tidak bertanggung jawab atas hilang atau rusaknya barang itu, jika barang itu akan musnah juga sekiranya berada di tangan pemberi titipan
+Penerima titipan sekali-kali tidak harus bertanggung jawab atas kejadian-kejadian yang tidak keterelakkan datangnya, kecuali kalau ia telah lalai mengembalikan barang titipan itu. Dalam hal terakhir ini ia tidak bertanggung jawab atas hilang atau rusaknya barang itu, jika barang itu akan musnah juga sekiranya berada di tangan pemberi titipan
 
 ## Pasal 1709
 
@@ -2360,7 +2360,7 @@ Jika barang pinjaman itu musnah karena suatu peristiwa yang tidak disengaja, sed
 
 ## Pasal 1746
 
-Jika barang itu telah ditaksir harganya pada waktu dipinjamkan maka musnahnya barang itu meskipun ha! mi terjadi karena peristiwa yang tak disengaja adalah tanggungan peminjam, kecuali kalau telah dijanjikan sebaliknya.
+Jika barang itu telah ditaksir harganya pada waktu dipinjamkan maka musnahnya barang itu meskipun ha! ini terjadi karena peristiwa yang tak disengaja adalah tanggungan peminjam, kecuali kalau telah dijanjikan sebaliknya.
 
 ## Pasal 1747
 
@@ -2404,7 +2404,7 @@ Utang yang timbul karena peminjaman uang, hanya terdiri dari sejumlah uang yang 
 
 ## Pasal 1757
 
-Ketentuan pasal di atas tidak berlaku jika kedua belah pihak menyepakati dengan tegas bahwa uang pinjaman harus dikembalikan dengan uang logam dan jenis dalam jumlah yang sama seperti semula. Dalam hal demikian pihak yang menerima pinjaman harus mengembalikan uang logam dan jenis dan dalam jumlah yang sama,tidak lebih dari tidak kurang. Jika uang logam sejenis sudah tidak cukup lagi dalam peredaran, maka kekurangannya harus diganti dengan uang dan logam yang sama dan sedapat mungkin mendekati kadar logam uang pinjaman itu, sehingga semuanya mengandung Iogam ash yang beratnya sama dengan yang terdapat dalam uang logam pinjaman semula.
+Ketentuan pasal di atas tidak berlaku jika kedua belah pihak menyepakati dengan tegas bahwa uang pinjaman harus dikembalikan dengan uang logam dan jenis dalam jumlah yang sama seperti semula. Dalam hal demikian pihak yang menerima pinjaman harus mengembalikan uang logam dan jenis dan dalam jumlah yang sama,tidak lebih dan tidak kurang. Jika uang logam sejenis sudah tidak cukup lagi dalam peredaran, maka kekurangannya harus diganti dengan uang dan logam yang sama dan sedapat mungkin mendekati kadar logam uang pinjaman itu, sehingga semuanya mengandung Iogam ash yang beratnya sama dengan yang terdapat dalam uang logam pinjaman semula.
 
 ## Pasal 1758
 

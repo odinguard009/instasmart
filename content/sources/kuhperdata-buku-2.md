@@ -276,7 +276,7 @@ Gugatan untuk penyerahan kembali dan pemulihan besit selalu bermaksud supaya pem
 
 ## Pasal 567
 
-Dalam hubungan dengan gugatan-gugatan ini, bagi pemegang besit, baik yang beritikad baik maupun beritikad buruk, tenggang hak menikmati hasil dari tentang biaya yang dikeluarkan selama memegang besit, berlaku ketentuan-ketentuan yang diatur dalam Bab III tentang hal yang sama untuk penuntutan kembali hak milik.
+Dalam hubungan dengan gugatan-gugatan ini, bagi pemegang besit, baik yang beritikad baik maupun beritikad buruk, tenggang hak menikmati hasil dan tentang biaya yang dikeluarkan selama memegang besit, berlaku ketentuan-ketentuan yang diatur dalam Bab III tentang hal yang sama untuk penuntutan kembali hak milik.
 
 ## Pasal 568
 
@@ -488,7 +488,7 @@ Kepada yang memperoleh barang tidak boleh diberikan akta pemindahtanganan atau a
 
 ## Pasal 620
 
-Dengan mengindahkan ketentuan-ketentuan yang tercanturn dalam tiga pasal yang lalu, pengumuman termaksud di atas dilakukan dengan memindahkan salinan otentik yang lengkap dari akta tersebut atau surat keputusan Hakim ke kantor penyimpan hipotek di lingkungan tempat barang tak bergerak yang harus diserahkan itu berada, dan dengan mendaftarkan salinan ini dalam daftar yang telah ditentukan. Bersama dengan itu, orang yang bersangkutan harus menyampaikan juga salinan otentik yang kedua atau petikan dari akta atau keputusan Hakim, agar penyimpan hipotek mencatat di dalamnya hari pemindahan beserta bagian dari nomor daftar yang bersangkutan.
+Dengan mengindahkan ketentuan-ketentuan yang tercanturn dalam tiga pasal yang lalu, pengumuman termaksud di atas dilakukan dengan memindahkan salinan otentik yang lengkap dari akta tersebut atau surat keputusan Hakim ke kantor penyimpan hipotek di lingkungan tempat barang tak bergerak yang harus diserahkan itu berada, dan dengan mendaftarkan salinan ini dalam daftar yang telah ditentukan. Bersama dengan itu, orang yang bersangkutan harus menyampaikan juga salinan otentik yang kedua atau petikan dari akta atau keputusan Hakim, agar penyimpan hipotek mencatat di dalamnya hari pemindahan beserta bagian dan nomor daftar yang bersangkutan.
 
 ## Pasal 621
 
@@ -1224,7 +1224,7 @@ Pemakai hasil hanya diwajibkan untuk membayar biaya perkara yang menyangkut hak 
 
 ## Pasal 802
 
-Bila semua hak pakai hasil berjalan pihak ketiga melakukan suatu perbuatan yang tidak sah terhadap tanah yang bersangkutan atau dengan cara lain berusaha mengurangi hak pemakai, maka pemakai hasil wajib memberitahukan hal itu kepada pemililc bila mi dilalaikan maka Ia harus bertanggungjawab atas segala kerugian yang timbul karenanya bagi pemilik, seakan-akan perbuatan yang merugikan itu dilakukan oleh pemakai sendiri atau oleh orang-orang yang harus ditanggungnya.
+Bila semua hak pakai hasil berjalan pihak ketiga melakukan suatu perbuatan yang tidak sah terhadap tanah yang bersangkutan atau dengan cara lain berusaha mengurangi hak pemakai, maka pemakai hasil wajib memberitahukan hal itu kepada pemililc bila ini dilalaikan maka Ia harus bertanggungjawab atas segala kerugian yang timbul karenanya bagi pemilik, seakan-akan perbuatan yang merugikan itu dilakukan oleh pemakai sendiri atau oleh orang-orang yang harus ditanggungnya.
 
 ## Pasal 803
 
@@ -1492,7 +1492,7 @@ Bila anak di luar kawin itu meninggal lebih dahulu, maka anak-anaknya dan keturu
 
 ## Pasal 867
 
-Ketentuan-ketentuan tersebut di atas mi tidak berlaku bagi anak-anak yang lahir dan perzinaan atau penodaan darah. Undang-undang hanya memberikan nafkah seperlunya kepada mereka.
+Ketentuan-ketentuan tersebut di atas ini tidak berlaku bagi anak-anak yang lahir dan perzinaan atau penodaan darah. Undang-undang hanya memberikan nafkah seperlunya kepada mereka.
 
 ## Pasal 868
 
@@ -1508,7 +1508,7 @@ Warisan anak di luar kawin yang meninggal tanpa meninggalkan keturunan dan suami
 
 ## Pasal 871
 
-Dalam hal anak luar kawin meninggal dunia tanpa meninggalkan keturunan dan suami atau isteri, sedangkan kedua orangtuanya telah meninggal lebih dahulu, maka barang-barang yang telah diperolehnya dan harta peninggalan orangtuanya bila masih berwujud harta peninggalan, jatuh kembali ke tangan keturunan sah bapaknya atau ibunya, hal mi berlaku juga terhadap hak-hak yang meninggal untuk menuntut kembali sesuatu seandainya sesuatu itu telah dijual dan harga pembeliannya masih terutang. Semua barang selebihnya diwarisi oleh saudara laki-laki atau perempuan anak di luar kawin itu, atau oleh keturunan mereka yang sah menurut undang-undang.
+Dalam hal anak luar kawin meninggal dunia tanpa meninggalkan keturunan dan suami atau isteri, sedangkan kedua orangtuanya telah meninggal lebih dahulu, maka barang-barang yang telah diperolehnya dan harta peninggalan orangtuanya bila masih berwujud harta peninggalan, jatuh kembali ke tangan keturunan sah bapaknya atau ibunya, hal ini berlaku juga terhadap hak-hak yang meninggal untuk menuntut kembali sesuatu seandainya sesuatu itu telah dijual dan harga pembeliannya masih terutang. Semua barang selebihnya diwarisi oleh saudara laki-laki atau perempuan anak di luar kawin itu, atau oleh keturunan mereka yang sah menurut undang-undang.
 
 ## Pasal 872
 

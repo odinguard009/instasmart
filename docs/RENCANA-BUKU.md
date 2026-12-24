@@ -53,10 +53,10 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## kuhper-1
 
-- [ ] kuhper-1-1: Bab I (Pasal 1-3)
-- [ ] kuhper-1-2: Bab II (Pasal 4-16)
-- [ ] kuhper-1-3: Bab III (Pasal 17-25)
-- [ ] kuhper-1-4: Bab IV (Pasal 26-102)
+- [x] kuhper-1-1: Bab I (Pasal 1-3) — Menikmati dan kehilangan hak kewargaan, 3 pokok, 6 soal
+- [x] kuhper-1-2: Bab II (Pasal 4-16) — Akta-akta catatan sipil, 5 pokok, 3 soal
+- [x] kuhper-1-3: Bab III (Pasal 17-25) — Tempat tinggal atau domisili, 5 pokok, 10 soal
+- [x] kuhper-1-4: Bab IV (Pasal 26-102) — Perkawinan, 14 pokok, 4 soal
 - [ ] kuhper-1-5: Bab V (Pasal 103-118)
 - [ ] kuhper-1-6: Bab VI (Pasal 119-138)
 - [ ] kuhper-1-7: Bab VII (Pasal 139-179)
@@ -87,14 +87,14 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [x] kuhper-2-10: Bab X (Pasal 756-817) — Hak pakai hasil, 11 pokok, 3 soal
 - [x] kuhper-2-11: Bab XI (Pasal 818-829) — Hak pakai dan hak mendiami, 6 pokok, 3 soal
 - [x] kuhper-2-12: Bab XII (Pasal 830-873) — Pewarisan karena kematian, 26 pokok, 36 soal
-- [x] kuhper-2-13: Bab XIII (Pasal 874-1004) — Surat wasiat, 28 pokok, 28 soal
+- [x] kuhper-2-13: Bab XIII (Pasal 874-1004) — Surat wasiat, 32 pokok, 28 soal
 - [x] kuhper-2-14: Bab XIV (Pasal 1005-1022) — Pelaksana wasiat dan pengelola harta peninggalan, 8 pokok, 3 soal
 - [x] kuhper-2-15: Bab XV (Pasal 1023-1043) — Hak berpikir dan hak istimewa merinci harta, 8 pokok, 6 soal
 - [x] kuhper-2-16: Bab XVI (Pasal 1044-1065) — Menerima dan menolak warisan, 12 pokok, 9 soal
 - [x] kuhper-2-17: Bab XVII (Pasal 1066-1125) — Pemisahan harta peninggalan, 12 pokok, 6 soal
 - [x] kuhper-2-18: Bab XVIII (Pasal 1126-1130) — Harta peninggalan yang tak terurus, 4 pokok, 2 soal
 - [x] kuhper-2-19: Bab XIX (Pasal 1131-1149) — Piutang yang didahulukan, 8 pokok, 3 soal
-- [x] kuhper-2-20: Bab XX (Pasal 1150-1161) — Gadai, 8 pokok, 8 soal
+- [x] kuhper-2-20: Bab XX (Pasal 1150-1161) — Gadai, 9 pokok, 9 soal
 - [x] kuhper-2-21: Bab XXI (Pasal 1162-1232) — Hipotek, 13 pokok, 6 soal
 
 ## kuhper-3
@@ -159,4 +159,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 96 dari 127 bab.
+Selesai: 100 dari 127 bab.

@@ -116,17 +116,27 @@
       "pesta pernikahan semata dalam ketentuan yang berlaku",
       "iklan produk semata",
       "hiburan publik semata",
-      "perpajakan, penyelesaian piutang, dan peradilan dalam perkara pidana tertentu"
+      "penyelesaian piutang yang sudah diserahkan kepada panitia urusan piutang negara"
     ],
     "answerIndex": 4,
-    "explanation": "Pengecualian rahasia bank (perlu dicek Pasal 41-42).",
+    "explanation": "Pasal 41A UU Perbankan: izin memperoleh keterangan simpanan Nasabah Debitur untuk penyelesaian piutang yang diserahkan ke panitia urusan piutang negara.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK (perlu dicek naskah resmi)"
+      "title": "UU 4/2023 (P2SK), perubahan UU 7/1992 tentang Perbankan",
+      "reference": "Pasal 40A dan 41A UU Perbankan"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU Perbankan setelah diubah UU 4/2023 (P2SK)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-p2sk-perbankan.md",
+          "quote": "Untuk penyelesaian piutang yang sudah diserahkan \nkepada panitia urusan piutang negara, Otoritas Jasa \nKeuangan memberikan izin kepada panitia urusan \npiutang negara untuk memperoleh keterangan dari \nBank mengenai Simpanan Nasabah Debitur."
+        }
+      ]
+    }
   },
   {
     "id": "pbpm-g6-005",

@@ -40,7 +40,7 @@
     "topicId": "perbankan-pasar-modal",
     "subTopicId": "perbankan",
     "account": "saldo.aman",
-    "question": "Bank umum dan Bank Perkreditan Rakyat (BPR) dibedakan berdasarkan…",
+    "question": "Bank umum dan Bank Perekonomian Rakyat (BPR) dibedakan berdasarkan…",
     "options": [
       "jenis kegiatan usaha dan cakupan layanan",
       "jumlah karyawan saja",
@@ -49,7 +49,7 @@
       "tahun berdiri"
     ],
     "answerIndex": 0,
-    "explanation": "Pembedaan jenis bank (UU 10/1998).",
+    "explanation": "UU 4/2023 mengganti nama Bank Perkreditan Rakyat menjadi Bank Perekonomian Rakyat. Bedanya pada jenis kegiatan usaha.",
     "source": {
       "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 (Perbankan), UU 8/1995 (Pasar Modal), UU 21/2011 (OJK))",
       "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
@@ -1396,21 +1396,31 @@
     "account": "saldo.aman",
     "question": "Pengecualian rahasia bank dapat dibuka untuk kepentingan…",
     "options": [
-      "perpajakan, peradilan, dan penyidikan tertentu sesuai UU",
+      "kepentingan peradilan dalam perkara pidana",
       "iklan",
       "hiburan",
       "politik partai",
       "arisan"
     ],
     "answerIndex": 0,
-    "explanation": "Pengecualian rahasia bank.",
+    "explanation": "Pasal 40A ayat (1) UU Perbankan: rahasia bank tidak berlaku antara lain untuk kepentingan peradilan.",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 (Perbankan), UU 8/1995 (Pasar Modal), UU 21/2011 (OJK))",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "title": "UU 4/2023 (P2SK), perubahan UU 7/1992 tentang Perbankan",
+      "reference": "Pasal 40A dan 41A UU Perbankan"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU Perbankan setelah diubah UU 4/2023 (P2SK)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-p2sk-perbankan.md",
+          "quote": "Ketentuan sebagaimana dimaksud dalam Pasal 40 \ntidak berlaku untuk: \na. kepentingan peradilan dalam perkara perdata \nantara Bank dan Nasabah, Nasabah dan \nNasabah, dan terkait dengan Nasabah; \nb. kepentingan peradilan dalam perkara pidana;"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-gen-054",

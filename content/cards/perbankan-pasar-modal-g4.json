@@ -493,18 +493,28 @@
       "gosip",
       "undian",
       "iklan",
-      "perpajakan, peradilan pidana, atau perkara perdata tertentu sesuai UU",
+      "kepentingan peradilan perkara perdata antara bank dan nasabah, atau perkara pidana",
       "hiburan dan lainnya dalam ketentuan yang berlaku"
     ],
     "answerIndex": 3,
-    "explanation": "Pengecualian rahasia bank (perlu dicek).",
+    "explanation": "Pasal 40A ayat (1) UU Perbankan mengecualikan antara lain peradilan perkara perdata terkait nasabah dan perkara pidana (juga kepentingan perpajakan).",
     "source": {
-      "title": "Latihan buatan sendiri (UU 7/1992 jo. UU 10/1998 tentang Perbankan; UU 8/1995 tentang Pasar Modal; UU 21/2011 tentang OJK)",
-      "reference": "UU 7/1992 jo. UU 10/1998; UU 8/1995; UU 21/2011 (belum dicek ke naskah resmi)"
+      "title": "UU 4/2023 (P2SK), perubahan UU 7/1992 tentang Perbankan",
+      "reference": "Pasal 40A dan 41A UU Perbankan"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-23",
+      "standard": "UU Perbankan setelah diubah UU 4/2023 (P2SK)",
+      "quotes": [
+        {
+          "sourceFile": "uu-4-2023-p2sk-perbankan.md",
+          "quote": "Ketentuan sebagaimana dimaksud dalam Pasal 40 \ntidak berlaku untuk: \na. kepentingan peradilan dalam perkara perdata \nantara Bank dan Nasabah, Nasabah dan \nNasabah, dan terkait dengan Nasabah; \nb. kepentingan peradilan dalam perkara pidana;"
+        }
+      ]
+    }
   },
   {
     "id": "perbankan-pasar-modal-g4-018",

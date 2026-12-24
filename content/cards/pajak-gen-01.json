@@ -2224,16 +2224,16 @@
     "topicId": "pajak",
     "subTopicId": "sengketa-pajak",
     "account": "npwp.santai",
-    "question": "Kewajiban pajak tetap berlaku meski wajib pajak mengajukan keberatan kecuali…",
+    "question": "Menurut Pasal 25 ayat (7) UU KUP, jika Wajib Pajak mengajukan keberatan, jangka waktu pelunasan pajak yang belum dibayar saat keberatan diajukan…",
     "options": [
-      "ada pergantian pejabat",
-      "wajib pajak sudah bayar",
-      "keberatan tanpa dokumen",
-      "ditentukan lain oleh putusan atau aturan",
-      "keberatan selalu membatalkan pajak"
+      "tertangguh sampai 1 bulan sejak terbit Surat Keputusan Keberatan",
+      "tetap jatuh tempo seperti semula tanpa penangguhan",
+      "hapus karena keberatan membatalkan utang pajak",
+      "tertangguh sampai 2 tahun sejak keberatan diajukan",
+      "dipercepat menjadi 7 hari sejak keberatan diajukan"
     ],
-    "answerIndex": 3,
-    "explanation": "Pembayaran sementara saat keberatan.",
+    "answerIndex": 0,
+    "explanation": "Pasal 25 ayat (7) UU KUP: pelunasan jumlah yang belum dibayar saat keberatan diajukan tertangguh sampai 1 bulan sejak Surat Keputusan Keberatan terbit.",
     "source": {
       "title": "Latihan buatan sendiri (UU KUP, UU PPh, UU PPN, UU HPP 7/2021, UU 14/2002)",
       "reference": "UU 6/1983 jo. UU 16/2009 (KUP); UU 7/1983 jo. UU 7/2021 (PPh); UU 8/1983 jo. UU 7/2021 (PPN); UU 14/2002 (Pengadilan Pajak) (belum dicek ke naskah resmi)"

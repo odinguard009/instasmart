@@ -136,7 +136,7 @@ Suatu syarat batal adalah syarat yang bila dipenuhi akan menghapuskan perikatan 
 
 ## Pasal 1266
 
-Syarat batal dianggap selalu dicantumkan dalam persetujuan yang timbal balik, andaikata salah satu pihak tidak memenuhi kewajibannya. Dalam hal demikian persetujuan tidak batal demi hukum, tetapi pembatalan harus dimintakan kepada Pengadilan. Permintaan ini juga harus dilakukan, meskipun syarat batal mengenai tidak dipenuhinya kewajiban dinyatakan di dalam persetujuan. Jika syarat batal tidak dinyatakan dalam persetujuan, maka Hakim dengan melihat keadaan, atas permintaan tergugat, leluasa memberikan suatu jangka waktu untuk memenuhi kewajiban, tetapi jangka waktu itu tidak boleh lebih dan satu bulan.
+Syarat batal dianggap selalu dicantumkan dalam persetujuan yang timbal balik, andaikata salah satu pihak tidak memenuhi kewajibannya. Dalam hal demikian persetujuan tidak batal demi hukum, tetapi pembatalan harus dimintakan kepada Pengadilan. Permintaan ini juga harus dilakukan, meskipun syarat batal mengenai tidak dipenuhinya kewajiban dinyatakan di dalam persetujuan. Jika syarat batal tidak dinyatakan dalam persetujuan, maka Hakim dengan melihat keadaan, atas permintaan tergugat, leluasa memberikan suatu jangka waktu untuk memenuhi kewajiban, tetapi jangka waktu itu tidak boleh lebih dari satu bulan.
 
 ## Pasal 1267
 
@@ -156,7 +156,7 @@ Waktu yang ditetapkan selalu ditentukan untuk kepentingan debitur, kecuali jika 
 
 ## Pasal 1271
 
-Debitur tidak dapat lagi menarik manfaat dan suatu ketetapan waktu, jika ia telah dinyatakan pailit, atau jika jaminan yang diberikannya kepada kreditur telah merosot karena kesalahannya sendiri.
+Debitur tidak dapat lagi menarik manfaat dari suatu ketetapan waktu, jika ia telah dinyatakan pailit, atau jika jaminan yang diberikannya kepada kreditur telah merosot karena kesalahannya sendiri.
 
 ## Pasal 1272
 
@@ -480,11 +480,11 @@ Jika dalam suatu persetujuan dinyatakan suatu hal untuk menjelaskan perikatan, h
 
 ## Pasal 1352
 
-Perikatan yang lahir karena undang-undang, timbul dan undang-undang sebagai undangundang atau dan undang-undang sebagai akibat perbuatan orang.
+Perikatan yang lahir karena undang-undang, timbul dari undang-undang sebagai undangundang atau dan undang-undang sebagai akibat perbuatan orang.
 
 ## Pasal 1353
 
-Perikatan yang lahir dan undang-undang sebagai akibat perbuatan orang, muncul dan suatu perbuatan yang sah atau dan perbuatan yang melanggar hukum.
+Perikatan yang lahir dan undang-undang sebagai akibat perbuatan orang, muncul dari suatu perbuatan yang sah atau dan perbuatan yang melanggar hukum.
 
 ## Pasal 1354
 
@@ -616,11 +616,11 @@ Pembayaran harus dilakukan kepada kreditur atau kepada orang yang dikuasakan ole
 
 ## Pasal 1386
 
-Pembayaran dengan itikad baik dilakukan kepada seseorang yang memegang surat piutang ada!ah sah, juga bila piutang tersebut karena suatu hukuman untuk menyerahkannya kepada orang lain, diambil dan penguasaan orang itu.
+Pembayaran dengan itikad baik dilakukan kepada seseorang yang memegang surat piutang ada!ah sah, juga bila piutang tersebut karena suatu hukuman untuk menyerahkannya kepada orang lain, diambil dari penguasaan orang itu.
 
 ## Pasal 1387
 
-Pembayaran yang dilakukan kepada kreditur yang tidak cakap untuk menerimanya adalah tidak sah, kecuali jika debitur membuktikan bahwa kreditur sungguh-sungguh mendapat manfaat dan pembayaran itu.
+Pembayaran yang dilakukan kepada kreditur yang tidak cakap untuk menerimanya adalah tidak sah, kecuali jika debitur membuktikan bahwa kreditur sungguh-sungguh mendapat manfaat dari pembayaran itu.
 
 ## Pasal 1388
 
@@ -724,7 +724,7 @@ Jika apa yang harus dibayar berupa suatu barang yang harus diserahkan di tempat 
 
 ## Pasal 1413
 
-Ada tiga macam jalan untuk pembaruan utang: bila seorang debitur membuat suatu perikatan utang baru untuk kepentingan kreditur yang menggantikan utang lama, yang dihapuskan karenanya; bila seorang debitur baru ditunjuk untuk menggantikan debitur lama, yang oleh kreditur dibebaskan dan perikatannya; bila sebagai akibat suatu persetujuan baru seorang kreditur baru ditunjuk untuk menggantikan kreditur lama, yang terhadapnya debitur dibebaskan dan perikatannya.
+Ada tiga macam jalan untuk pembaruan utang: bila seorang debitur membuat suatu perikatan utang baru untuk kepentingan kreditur yang menggantikan utang lama, yang dihapuskan karenanya; bila seorang debitur baru ditunjuk untuk menggantikan debitur lama, yang oleh kreditur dibebaskan dari perikatannya; bila sebagai akibat suatu persetujuan baru seorang kreditur baru ditunjuk untuk menggantikan kreditur lama, yang terhadapnya debitur dibebaskan dari perikatannya.
 
 ## Pasal 1414
 
@@ -748,7 +748,7 @@ Kreditur yang membebaskan debitur yang melakukan pemindahan, tak dapat menuntut 
 
 ## Pasal 1419
 
-Debitur yang dengan pemindahan telah mengikatkan dininya kepada seorang kreditur baru dan dengan demikian telah dibebaskan dan kreditur lama, tak dapat mengajukan terhadap kreditur baru itu tangkisan-tangkisan yang sebenarnya dapat ia ajukan terhadap kreditur lama, meskipun ini tidak dikatakannya sewaktu membuat perikatan baru; namun dalam hal yang terakhir ini tidaklah berkurang haknya untuk menuntut kreditur lama.
+Debitur yang dengan pemindahan telah mengikatkan dininya kepada seorang kreditur baru dan dengan demikian telah dibebaskan dari kreditur lama, tak dapat mengajukan terhadap kreditur baru itu tangkisan-tangkisan yang sebenarnya dapat ia ajukan terhadap kreditur lama, meskipun ini tidak dikatakannya sewaktu membuat perikatan baru; namun dalam hal yang terakhir ini tidaklah berkurang haknya untuk menuntut kreditur lama.
 
 ## Pasal 1420
 
@@ -764,11 +764,11 @@ Bila pembaruan utang diadakan dengan penunjukan seorang debitur baru yang mengga
 
 ## Pasal 1423
 
-Bila pembaruan utang diadakan antara kreditur dan salah seorang dan para debitur yang berutang secara tanggung-menanggung, maka hak-hak istimewa dan hipotek tidak dapat dipertahankan selain atas barang-barang orang yang membuat perikatan baru itu.
+Bila pembaruan utang diadakan antara kreditur dan salah seorang dari para debitur yang berutang secara tanggung-menanggung, maka hak-hak istimewa dan hipotek tidak dapat dipertahankan selain atas barang-barang orang yang membuat perikatan baru itu.
 
 ## Pasal 1424
 
-Karena adanya pembaruan utang antara kreditur dan salah seorang para debitur yang berutang secara tanggung-menanggung, maka para debitur lainnya dibebaskan dan perikatan. Pembaruan utang yang dilakukan terhadap debitur utama membebaskan para penanggung utang. Meskipun demikian, jika dalam hal yang pertama kreditur telah menuntut para debitur lain itu, atau dalam hal yang kedua ia telah menuntut para penanggung utang supaya turut serta dalam perjanjian baru, tetapi orang-orang itu menolak, maka perikatan utang lama tetap berlaku.
+Karena adanya pembaruan utang antara kreditur dan salah seorang para debitur yang berutang secara tanggung-menanggung, maka para debitur lainnya dibebaskan dari perikatan. Pembaruan utang yang dilakukan terhadap debitur utama membebaskan para penanggung utang. Meskipun demikian, jika dalam hal yang pertama kreditur telah menuntut para debitur lain itu, atau dalam hal yang kedua ia telah menuntut para penanggung utang supaya turut serta dalam perjanjian baru, tetapi orang-orang itu menolak, maka perikatan utang lama tetap berlaku.
 
 ## Pasal 1425
 
@@ -820,7 +820,7 @@ Bila kedudukan sebagai kreditur dan debitur berkumpul pada satu orang, maka terj
 
 ## Pasal 1437
 
-Percampuran Utang yang terjadi pada debitur utama berlaku juga untuk keuntungan para penanggung utangnya. Percampuran yang terjadi pada diri penanggung utang, sekali-kali tidak mengakibatkan hapusnya utang pokok. Percampuran yang terjadi pada diri salah satu dan pada debitur tanggung-menanggung, tidak berlaku untuk keuntungan para debitur tanggung-menanggung lain hingga melebihi bagiannya dalam utang tanggung-menanggung.
+Percampuran Utang yang terjadi pada debitur utama berlaku juga untuk keuntungan para penanggung utangnya. Percampuran yang terjadi pada diri penanggung utang, sekali-kali tidak mengakibatkan hapusnya utang pokok. Percampuran yang terjadi pada diri salah satu dari pada debitur tanggung-menanggung, tidak berlaku untuk keuntungan para debitur tanggung-menanggung lain hingga melebihi bagiannya dalam utang tanggung-menanggung.
 
 ## Pasal 1438
 
@@ -832,7 +832,7 @@ Pengembalian sepucuk surat piutang di bawah tangan yang asli secara sukarela ole
 
 ## Pasal 1440
 
-Pembebasan suatu utang atau pelepasan menurut persetujuan untuk kepentingan salah seorang debitur dalam perikatan tanggung-menanggung, membebaskan semua debitur yang lain, kecuali jika kreditur dengan tegas menyatakan hendak mempertahankan hak-haknya terhadap orang-orang tersebut terakhir; dalam hal itu, ia tidak dapat menagih piutangnya sebelum dikurangkan bagian dan debitur yang telah dibebaskan olehnya.
+Pembebasan suatu utang atau pelepasan menurut persetujuan untuk kepentingan salah seorang debitur dalam perikatan tanggung-menanggung, membebaskan semua debitur yang lain, kecuali jika kreditur dengan tegas menyatakan hendak mempertahankan hak-haknya terhadap orang-orang tersebut terakhir; dalam hal itu, ia tidak dapat menagih piutangnya sebelum dikurangkan bagian dari debitur yang telah dibebaskan olehnya.
 
 ## Pasal 1441
 
@@ -860,7 +860,7 @@ Semua perikatan yang dibuat oleh anak yang belum dewasa, atau orang-orang yang b
 
 ## Pasal 1447
 
-Ketentuan pasal yang lalu tidak berlaku untuk perikatan yang timbul dan suatu kejahatan atau pelanggaran atau dan suatu perbuatan yang telah menimbulkan kerugian bagi orang lain. Begitu juga kebelumdewasaan tidak dapat diajukan sebagai alasan untuk melawan perikatan yang dibuat oleh anak-anak yang belum dewasa dalam perjanjian perkawinan dengan mengindahkan ketentuan Pasal 1601g, atau persetujuan perburuhan yang tunduk pada ketentuan Pasal 1601h.
+Ketentuan pasal yang lalu tidak berlaku untuk perikatan yang timbul dari suatu kejahatan atau pelanggaran atau dari suatu perbuatan yang telah menimbulkan kerugian bagi orang lain. Begitu juga kebelumdewasaan tidak dapat diajukan sebagai alasan untuk melawan perikatan yang dibuat oleh anak-anak yang belum dewasa dalam perjanjian perkawinan dengan mengindahkan ketentuan Pasal 1601g, atau persetujuan perburuhan yang tunduk pada ketentuan Pasal 1601h.
 
 ## Pasal 1448
 
@@ -876,7 +876,7 @@ Dengan alasan telah dirugikan, orang-orang dewasa, dan juga anak-anak yang belum
 
 ## Pasal 1451
 
-Pernyataan batalnya perikatan-perikatan berdasarkan ketidakcakapan orang-orang tersebut dalam Pasal 1330, mengakibatkan pulihnya barang-barang dan orang-orang yang bersangkutan dalam keadaan seperti sebelum perikatan dibuat, dengan pengertian bahwa segala sesuatu yang telah diberikan atau dibayar kepada orang tak berwenang, akibat perikatan itu, hanya dapat dituntut kembali bila barang yang bersangkutan masih berada di tangan orang tak berwenang tadi, atau bila ternyata bahwa orang ini telah mendapatkan keuntungan dan apa yang telah diberikan atau dibayar itu atau bila yang dinikmati telah dipakai bagi kepentingannya.
+Pernyataan batalnya perikatan-perikatan berdasarkan ketidakcakapan orang-orang tersebut dalam Pasal 1330, mengakibatkan pulihnya barang-barang dan orang-orang yang bersangkutan dalam keadaan seperti sebelum perikatan dibuat, dengan pengertian bahwa segala sesuatu yang telah diberikan atau dibayar kepada orang tak berwenang, akibat perikatan itu, hanya dapat dituntut kembali bila barang yang bersangkutan masih berada di tangan orang tak berwenang tadi, atau bila ternyata bahwa orang ini telah mendapatkan keuntungan dari apa yang telah diberikan atau dibayar itu atau bila yang dinikmati telah dipakai bagi kepentingannya.
 
 ## Pasal 1452
 
@@ -1424,7 +1424,7 @@ Jika penyewa sebuah rumah atau ruangan, setelah berakhirnya waktu yang ditentuka
 
 ## Pasal 1588
 
-Jika dalam suatu persetujuan sewa menyewa tanah disebut suatu ukuran luas yang kurang atau lebih dan luas yang sesungguhnya, maka hal itu tidak menjadi alasan untuk menambah atau mengurangi harga sewa, kecuali dalam hal-hal dan menurut ketentuan-ketentuan yang tercantum dalam Bab 5 buku ini.
+Jika dalam suatu persetujuan sewa menyewa tanah disebut suatu ukuran luas yang kurang atau lebih dari luas yang sesungguhnya, maka hal itu tidak menjadi alasan untuk menambah atau mengurangi harga sewa, kecuali dalam hal-hal dan menurut ketentuan-ketentuan yang tercantum dalam Bab 5 buku ini.
 
 ## Pasal 1589
 
@@ -1440,7 +1440,7 @@ Penyewa tanah diwajibkan, atas ancaman penggantian biaya, kerugian dan bunga, un
 
 ## Pasal 1592
 
-Jika dalam suatu sewa untuk beberapa tahun selama waktu sewa, seluruh atau separuh penghasilan setahun hilang karena kejadian-kejadian yang tak dapat dihindarkan, maka penyewa dapat menuntut suatu pengurangan uang sewa, kecuali jika ía telah memperoleh penggantian kerugian karena penghasilan tahun-tahun sebelumnya. Jika ia tidak mendapat ganti rugi, maka perkiraan tentang pengurangan uang sewa tidak dapat dibuat selain pada waktu berakhirnya sewa, bila kenikmatan dan semua tahun telah diperumpamakan satu sama lain. Walaupun demikian, Hakim dapat mengizinkan penyewa menahan sebagian dan uang sewa untuk sementara waktu, menurut kerugian yang telah diderita.
+Jika dalam suatu sewa untuk beberapa tahun selama waktu sewa, seluruh atau separuh penghasilan setahun hilang karena kejadian-kejadian yang tak dapat dihindarkan, maka penyewa dapat menuntut suatu pengurangan uang sewa, kecuali jika ía telah memperoleh penggantian kerugian karena penghasilan tahun-tahun sebelumnya. Jika ia tidak mendapat ganti rugi, maka perkiraan tentang pengurangan uang sewa tidak dapat dibuat selain pada waktu berakhirnya sewa, bila kenikmatan dan semua tahun telah diperumpamakan satu sama lain. Walaupun demikian, Hakim dapat mengizinkan penyewa menahan sebagian dari uang sewa untuk sementara waktu, menurut kerugian yang telah diderita.
 
 ## Pasal 1593
 
@@ -1552,7 +1552,7 @@ Jika jumlah upah telah ditetapkan tetapi berlainan dari yang diperkenankan menur
 
 ## Pasal 1601s
 
-Tiap perjanjian antara majikan atau seorang pegawainya atau kuasanya dan seorang buruh yang bekerja di bawah salah seorang dari mereka itu, yang mengikat diri buruh itu untuk menggunakan upah atau pendapatannya yang lain seluruhnya atau sebagian menurut cara tertentu atau untuk membeli barang-barang keperluannya di tempat tertentu atau dan orang tertentu, tidak diperbolehkan dan adalah batal. Dan ketentuan-ketentuan tersebut, dikecualikan perjanjian yang mengikutsertakan buruh dalam suatu dana, asal dana tersebut memenuhi syarat-syarat yang ditetapkan dalam undang-undang.
+Tiap perjanjian antara majikan atau seorang pegawainya atau kuasanya dan seorang buruh yang bekerja di bawah salah seorang dari mereka itu, yang mengikat diri buruh itu untuk menggunakan upah atau pendapatannya yang lain seluruhnya atau sebagian menurut cara tertentu atau untuk membeli barang-barang keperluannya di tempat tertentu atau dari orang tertentu, tidak diperbolehkan dan adalah batal. Dan ketentuan-ketentuan tersebut, dikecualikan perjanjian yang mengikutsertakan buruh dalam suatu dana, asal dana tersebut memenuhi syarat-syarat yang ditetapkan dalam undang-undang.
 
 ## Pasal 1601t
 
@@ -1908,7 +1908,7 @@ Peserta berhak terhadap perseroan bukan hanya atas uang yang telah ia keluarkan 
 
 ## Pasal 1633
 
-Jika dalam perjanjian perseroan tidak ditetapkan bagian masing-masing peserta dari keuntungan dan kerugian perseroan, maka bagian tiap peserta itu dihitung menurut perbandingan besarnya sumbangan modal yang dimasukkan oleh masing-masing. Bagi peserta yang kegiatannya saja yang dimasukkan ke dalam perseroan, bagiannya dalam laba dan rugi harus dihitung sama banyak dengan bagian peserta yang memasukkan uang atau barang paling sedikit.
+Jika dalam perjanjian perseroan tidak ditetapkan bagian masing-masing peserta dari keuntungan dari kerugian perseroan, maka bagian tiap peserta itu dihitung menurut perbandingan besarnya sumbangan modal yang dimasukkan oleh masing-masing. Bagi peserta yang kegiatannya saja yang dimasukkan ke dalam perseroan, bagiannya dalam laba dan rugi harus dihitung sama banyak dengan bagian peserta yang memasukkan uang atau barang paling sedikit.
 
 ## Pasal 1634
 
@@ -2184,7 +2184,7 @@ Penitipan barang dengan sukarela hanya dapat dilakukan antara orang-orang yang c
 
 ## Pasal 1702
 
-Jika penitipan barang dilakukan oleh seorang yang berhak kepada seorang yang belum cakap untuk membuat perjanjian, maka pemberi titipan, selama barang itu masih di tangan penerima titipan, dapat menuntut pengembalian barang itu; tetapi jika barang itu tidak ada lagi di tangan penerima titipan maka pemberi titipan dapat menuntut ganti rugi sejauh penerima titipan mendapat manfaat dan barang titipan tersebut.
+Jika penitipan barang dilakukan oleh seorang yang berhak kepada seorang yang belum cakap untuk membuat perjanjian, maka pemberi titipan, selama barang itu masih di tangan penerima titipan, dapat menuntut pengembalian barang itu; tetapi jika barang itu tidak ada lagi di tangan penerima titipan maka pemberi titipan dapat menuntut ganti rugi sejauh penerima titipan mendapat manfaat dari barang titipan tersebut.
 
 ## Pasal 1703
 
@@ -2260,7 +2260,7 @@ Ia tidak dapat menuntut orang yang menitipkan barang untuk membuktikan dirinya s
 
 ## Pasal 1721
 
-Bila pemberi titipan meninggal dunia maka barang titipannya itu hanya dapat dikembalikan kepada ahli warisnya. Jika ada lebih dan seorang ahli waris maka barang itu harus dikembalikan kepada semua ahli waris, atau kepada masing-masing menurut ukuran bagian masing-masing. Jika barang titipan tidak dapat dibagi-bagi, maka para ahli waris harus bermufakat tentang siapa yang menerima kembali barang itu.
+Bila pemberi titipan meninggal dunia maka barang titipannya itu hanya dapat dikembalikan kepada ahli warisnya. Jika ada lebih dari seorang ahli waris maka barang itu harus dikembalikan kepada semua ahli waris, atau kepada masing-masing menurut ukuran bagian masing-masing. Jika barang titipan tidak dapat dibagi-bagi, maka para ahli waris harus bermufakat tentang siapa yang menerima kembali barang itu.
 
 ## Pasal 1722
 
@@ -2316,7 +2316,7 @@ Sekestrasi dapat mengenai barang-barang tak bergerak dan barang-barang bergerak.
 
 ## Pasal 1735
 
-Penerima titipan yang ditugaskan melakukan sekestrasi tidak dapat dibebaskan dan kewajiban menyimpan barang titipan itu sebelum sengketa diselesaikan kecuali bila orang-orang yang berkepentingan telah memberi izin untuk itu atau bila ada alasan yang sah.
+Penerima titipan yang ditugaskan melakukan sekestrasi tidak dapat dibebaskan dari kewajiban menyimpan barang titipan itu sebelum sengketa diselesaikan kecuali bila orang-orang yang berkepentingan telah memberi izin untuk itu atau bila ada alasan yang sah.
 
 ## Pasal 1736
 
@@ -2352,7 +2352,7 @@ Semua perjanjian yang lahir dan perjanjian pinjami pakai, beralih kepada ahli wa
 
 ## Pasal 1744
 
-Barangsiapa menerima suatu barang yang dipinjam wajib memelihara barang itu sebagai seorang kepala keluarga yang baik, Ia tidak boleh menggunakan barang itu selain untuk maksud pemakaian yang sesuai dengan sifatnya, atau untuk kepentingan yang telah ditentukan dalam perjanjian. Bila menyimpang dan larangan ini, peminjam dapat dihukum mengganti biaya, kerugian dan bunga, kalau ada alasan untuk itu. Jika peminjam memakai barang itu untuk suatu tujuan lain atau lebih lama dan yang semestinya, maka wajiblah ia bertanggung jawab atas musnahnya barang itu sekalipun musnahnya barang itu disebabkan oleh suatu peristiwa yang tidak disengaja.
+Barangsiapa menerima suatu barang yang dipinjam wajib memelihara barang itu sebagai seorang kepala keluarga yang baik, Ia tidak boleh menggunakan barang itu selain untuk maksud pemakaian yang sesuai dengan sifatnya, atau untuk kepentingan yang telah ditentukan dalam perjanjian. Bila menyimpang dari larangan ini, peminjam dapat dihukum mengganti biaya, kerugian dan bunga, kalau ada alasan untuk itu. Jika peminjam memakai barang itu untuk suatu tujuan lain atau lebih lama dan yang semestinya, maka wajiblah ia bertanggung jawab atas musnahnya barang itu sekalipun musnahnya barang itu disebabkan oleh suatu peristiwa yang tidak disengaja.
 
 ## Pasal 1745
 
@@ -2400,11 +2400,11 @@ Berdasarkan perjanjian tersebut, orang yang menerima pinjaman menjadi pemilik mu
 
 ## Pasal 1756
 
-Utang yang timbul karena peminjaman uang, hanya terdiri dan sejumlah uang yang digariskan dalam perjanjian. Jika sebelum utang dilunasi nilai mata uang naik atau turun, atau terjadi perubahan dalam peredaran uang yang lalu, maka pengembalian uang yang dipinjam itu harus dilakukan dengan uang yang laku pada waktu pelunasannya sebanyak uang yang telah dipinjam, dihitung menurut nilai resmi pada waktu pelunasan itu.
+Utang yang timbul karena peminjaman uang, hanya terdiri dari sejumlah uang yang digariskan dalam perjanjian. Jika sebelum utang dilunasi nilai mata uang naik atau turun, atau terjadi perubahan dalam peredaran uang yang lalu, maka pengembalian uang yang dipinjam itu harus dilakukan dengan uang yang laku pada waktu pelunasannya sebanyak uang yang telah dipinjam, dihitung menurut nilai resmi pada waktu pelunasan itu.
 
 ## Pasal 1757
 
-Ketentuan pasal di atas tidak berlaku jika kedua belah pihak menyepakati dengan tegas bahwa uang pinjaman harus dikembalikan dengan uang logam dan jenis dalam jumlah yang sama seperti semula. Dalam hal demikian pihak yang menerima pinjaman harus mengembalikan uang logam dan jenis dan dalam jumlah yang sama,tidak lebih dan tidak kurang. Jika uang logam sejenis sudah tidak cukup lagi dalam peredaran, maka kekurangannya harus diganti dengan uang dan logam yang sama dan sedapat mungkin mendekati kadar logam uang pinjaman itu, sehingga semuanya mengandung Iogam ash yang beratnya sama dengan yang terdapat dalam uang logam pinjaman semula.
+Ketentuan pasal di atas tidak berlaku jika kedua belah pihak menyepakati dengan tegas bahwa uang pinjaman harus dikembalikan dengan uang logam dan jenis dalam jumlah yang sama seperti semula. Dalam hal demikian pihak yang menerima pinjaman harus mengembalikan uang logam dan jenis dan dalam jumlah yang sama,tidak lebih dari tidak kurang. Jika uang logam sejenis sudah tidak cukup lagi dalam peredaran, maka kekurangannya harus diganti dengan uang dan logam yang sama dan sedapat mungkin mendekati kadar logam uang pinjaman itu, sehingga semuanya mengandung Iogam ash yang beratnya sama dengan yang terdapat dalam uang logam pinjaman semula.
 
 ## Pasal 1758
 
@@ -2452,7 +2452,7 @@ Jika pemberi pinjaman memperjanjikan bunga tanpa menentukan besarnya, maka pener
 
 ## Pasal 1769
 
-Bukti yang menyatakan pembayaran uang pinjaman pokok tanpa menyebutkan sesuatu tentang pembayaran bunga, memberi dugaan bahwa bunganya telah dilunasi dan peminjam dibebaskan dan kewajiban untuk membayarnya.
+Bukti yang menyatakan pembayaran uang pinjaman pokok tanpa menyebutkan sesuatu tentang pembayaran bunga, memberi dugaan bahwa bunganya telah dilunasi dan peminjam dibebaskan dari kewajiban untuk membayarnya.
 
 ## Pasal 1770
 
@@ -2480,7 +2480,7 @@ Bunga cagak hidup dapat diadakan dengan suatu persetujuan atas beban atau dengan
 
 ## Pasal 1776
 
-Bunga cagak hidup dapat diadakan atas diri orang yang memberikan pinjaman atau atas diri orang yang diberi manfaat dan bunga tersebut atau pula atas diri seorang pihak ketiga, meskipun orang ini tidak mendapat manfaat daripadanya.
+Bunga cagak hidup dapat diadakan atas diri orang yang memberikan pinjaman atau atas diri orang yang diberi manfaat dari bunga tersebut atau pula atas diri seorang pihak ketiga, meskipun orang ini tidak mendapat manfaat daripadanya.
 
 ## Pasal 1777
 

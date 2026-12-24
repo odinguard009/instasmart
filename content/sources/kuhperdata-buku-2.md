@@ -8,7 +8,7 @@ Menurut Undang-undang, barang adalah tiap benda dan tiap hak yang dapat menjadi 
 
 ## Pasal 500
 
-Segala sesuatu yang termasuk dalam suatu barang karena hukum perlekatan, begitu pula segala hasilnya, baik hasil alam, maupun hasil usaha kerajinan, selama melekat pada dahan atau akarnya, atau terpaut pada tanah, adalah bagian dan barang itu.
+Segala sesuatu yang termasuk dalam suatu barang karena hukum perlekatan, begitu pula segala hasilnya, baik hasil alam, maupun hasil usaha kerajinan, selama melekat pada dahan atau akarnya, atau terpaut pada tanah, adalah bagian dari barang itu.
 
 ## Pasal 501
 
@@ -48,7 +48,7 @@ Barang bergerak karena sifatnya adalah barang yang dapat berpindah sendiri atau 
 
 ## Pasal 510
 
-Kapal, perahu, sampan tambang, kincir dan tempat penimbunan kayu yang dipasang di perahu atau yang terlepas dan barang semacam itu adalah barang bergerak.
+Kapal, perahu, sampan tambang, kincir dan tempat penimbunan kayu yang dipasang di perahu atau yang terlepas dari barang semacam itu adalah barang bergerak.
 
 ## Pasal 511
 
@@ -64,7 +64,7 @@ Istilah 'barang bergerak', tanpa ada pengecualian, meliputi segala sesuatu yang 
 
 ## Pasal 514
 
-Istilah 'perkakas rumah' meliputi segala sesuatu yang menurut ketentuan-ketentuan di atas dianggap bersifat bergerak, kecuali uang tunai, sero, piutang dan hak-hak lain tersebut dalam Pasal 511, barang perdagangan dan bahan pokok, alat-alat yang bersangkutan dengan pabrik, barang hasil pabrik atau hasil pertanian, bahan bangunan atau bahan yang berasal dan pembongkaran bangunan, begitu pula kapal dan sahamnya.
+Istilah 'perkakas rumah' meliputi segala sesuatu yang menurut ketentuan-ketentuan di atas dianggap bersifat bergerak, kecuali uang tunai, sero, piutang dan hak-hak lain tersebut dalam Pasal 511, barang perdagangan dan bahan pokok, alat-alat yang bersangkutan dengan pabrik, barang hasil pabrik atau hasil pertanian, bahan bangunan atau bahan yang berasal dari pembongkaran bangunan, begitu pula kapal dan sahamnya.
 
 ## Pasal 515
 
@@ -76,7 +76,7 @@ Istilah 'rumah dan segala sesuatu yang ada di dalamnya' meliputi semua yang menu
 
 ## Pasal 517
 
-Istilah 'perhiasan rumah' meliputi segala mebel yang dipakai dan dipergunakan untuk perhiasan ruangan, seperti tirai dan permadani, tempat tidur, kursi, cermin, lonceng, meja, porselen, dan barang lain semacam itu. Lukisan dan patung, yang merupakan bagian dan mebel dalam suatu ruangan, termasuk juga di dalamnya, tetapi tidak termasuk didalamnya koleksi lukisan, gambar patung yang dipasang diserambi atau ruangan khusus. Demikian pula barang dan porselen; semua barang yang merupakan bagian dari perhiasan suatu ruangan, termasuk dalam pengertian 'perhiasan rumah'.
+Istilah 'perhiasan rumah' meliputi segala mebel yang dipakai dan dipergunakan untuk perhiasan ruangan, seperti tirai dan permadani, tempat tidur, kursi, cermin, lonceng, meja, porselen, dan barang lain semacam itu. Lukisan dan patung, yang merupakan bagian dari mebel dalam suatu ruangan, termasuk juga di dalamnya, tetapi tidak termasuk didalamnya koleksi lukisan, gambar patung yang dipasang diserambi atau ruangan khusus. Demikian pula barang dan porselen; semua barang yang merupakan bagian dari perhiasan suatu ruangan, termasuk dalam pengertian 'perhiasan rumah'.
 
 ## Pasal 518
 
@@ -104,7 +104,7 @@ Harus dianggap pula sebagai milik negara; semua tanah dan perkayuan yang termasu
 
 ## Pasal 524
 
-Dalam benteng negara, seluruh tanah yang letaknya seperti di bawah ini, dianggap sebagai tanah militer: 1. dalam benteng yang dilengkapi dengan jalan tersembunyi, dan tanggul terdepan, antara kaki jalan tersembunyi, dan bila ini diperlengkapi dengan parit depan, sampai dengan tepi bagian luar; Jalan kubu dari benteng itu termasuk di dalamnya, menurut garis lurus yang ditarik dari lekum tirai yang satu ke tirai yang lain; dalam benteng tanpa jalan tersembunyi atau tanggul terdepan, mulai dan bagian bawah tembok utama sampai ke seberang parit pertahanan luar; dalam benteng tanpa bangunan luar, mulai dari pangkal sebelah dalam dari jalan koro kubu sampai ke seberang parit yang melingkar; dan akhirnya bila di belakang pangkal sebelah dalam dari jalan kubu ada parit pembatas, tanggul dan sebagainya, maka jalur tanah itu pun serta tanaman-tanaman dan bangunan di atasnya termasuk tanah militer.
+Dalam benteng negara, seluruh tanah yang letaknya seperti di bawah ini, dianggap sebagai tanah militer: 1. dalam benteng yang dilengkapi dengan jalan tersembunyi, dan tanggul terdepan, antara kaki jalan tersembunyi, dan bila ini diperlengkapi dengan parit depan, sampai dengan tepi bagian luar; Jalan kubu dari benteng itu termasuk di dalamnya, menurut garis lurus yang ditarik dari lekum tirai yang satu ke tirai yang lain; dalam benteng tanpa jalan tersembunyi atau tanggul terdepan, mulai dari bagian bawah tembok utama sampai ke seberang parit pertahanan luar; dalam benteng tanpa bangunan luar, mulai dari pangkal sebelah dalam dari jalan koro kubu sampai ke seberang parit yang melingkar; dan akhirnya bila di belakang pangkal sebelah dalam dari jalan kubu ada parit pembatas, tanggul dan sebagainya, maka jalur tanah itu pun serta tanaman-tanaman dan bangunan di atasnya termasuk tanah militer.
 
 ## Pasal 525
 
@@ -276,7 +276,7 @@ Gugatan untuk penyerahan kembali dan pemulihan besit selalu bermaksud supaya pem
 
 ## Pasal 567
 
-Dalam hubungan dengan gugatan-gugatan ini, bagi pemegang besit, baik yang beritikad baik maupun beritikad buruk, tenggang hak menikmati hasil dan tentang biaya yang dikeluarkan selama memegang besit, berlaku ketentuan-ketentuan yang diatur dalam Bab III tentang hal yang sama untuk penuntutan kembali hak milik.
+Dalam hubungan dengan gugatan-gugatan ini, bagi pemegang besit, baik yang beritikad baik maupun beritikad buruk, tenggang hak menikmati hasil dari tentang biaya yang dikeluarkan selama memegang besit, berlaku ketentuan-ketentuan yang diatur dalam Bab III tentang hal yang sama untuk penuntutan kembali hak milik.
 
 ## Pasal 568
 
@@ -488,7 +488,7 @@ Kepada yang memperoleh barang tidak boleh diberikan akta pemindahtanganan atau a
 
 ## Pasal 620
 
-Dengan mengindahkan ketentuan-ketentuan yang tercanturn dalam tiga pasal yang lalu, pengumuman termaksud di atas dilakukan dengan memindahkan salinan otentik yang lengkap dari akta tersebut atau surat keputusan Hakim ke kantor penyimpan hipotek di lingkungan tempat barang tak bergerak yang harus diserahkan itu berada, dan dengan mendaftarkan salinan ini dalam daftar yang telah ditentukan. Bersama dengan itu, orang yang bersangkutan harus menyampaikan juga salinan otentik yang kedua atau petikan dari akta atau keputusan Hakim, agar penyimpan hipotek mencatat di dalamnya hari pemindahan beserta bagian dan nomor daftar yang bersangkutan.
+Dengan mengindahkan ketentuan-ketentuan yang tercanturn dalam tiga pasal yang lalu, pengumuman termaksud di atas dilakukan dengan memindahkan salinan otentik yang lengkap dari akta tersebut atau surat keputusan Hakim ke kantor penyimpan hipotek di lingkungan tempat barang tak bergerak yang harus diserahkan itu berada, dan dengan mendaftarkan salinan ini dalam daftar yang telah ditentukan. Bersama dengan itu, orang yang bersangkutan harus menyampaikan juga salinan otentik yang kedua atau petikan dari akta atau keputusan Hakim, agar penyimpan hipotek mencatat di dalamnya hari pemindahan beserta bagian dari nomor daftar yang bersangkutan.
 
 ## Pasal 621
 
@@ -972,7 +972,7 @@ Beban utang bunga tanah melekat khusus pada tanah itu sendiri, dan dalam hal itu
 
 ## Pasal 740
 
-Beban utang sepersepuluh atau suatu bagian dan hasil dalam perbandingan lain dengan jumlah seluruhnya, harus dilunasi dengan sekian bagian dari hasil seluruhnya, yang akan dibicarakan dalam pasal-pasal berikut.
+Beban utang sepersepuluh atau suatu bagian dari hasil dalam perbandingan lain dengan jumlah seluruhnya, harus dilunasi dengan sekian bagian dari hasil seluruhnya, yang akan dibicarakan dalam pasal-pasal berikut.
 
 ## Pasal 741
 
@@ -1036,7 +1036,7 @@ Ketentuan-ketentuan dalam bab ini hanya berlaku terhadap bunga tanah, sepersepul
 
 ## Pasal 756
 
-Hak pakai hasil adalah hak kebendaan untuk mengambil hasil dan barang milik orang lain, seakan-akan ia sendiri pemiliknya, dengan kewajiban memelihara barang tersebut sebaik-baiknya.
+Hak pakai hasil adalah hak kebendaan untuk mengambil hasil dari barang milik orang lain, seakan-akan ia sendiri pemiliknya, dengan kewajiban memelihara barang tersebut sebaik-baiknya.
 
 ## Pasal 757
 
@@ -1056,11 +1056,11 @@ Alas hak yang melahirkan hak pakai basil atas barang tak bergerak harus diumumka
 
 ## Pasal 761
 
-Pemakai hasil berhak menikmati segala macam hasil dan barang yang bersangkutan, yang timbul karenanya, tidak dibedakan apakah hasil itu hasil alam, hasil kerajinan, atau hasil perdata.
+Pemakai hasil berhak menikmati segala macam hasil dari barang yang bersangkutan, yang timbul karenanya, tidak dibedakan apakah hasil itu hasil alam, hasil kerajinan, atau hasil perdata.
 
 ## Pasal 762
 
-Hasil alam dan hasil kerajinan yang pada permulaan berlakunya hak pakai hasil masih melekat pada pohon atau akar, termasuk milik pemakai hasil. Hasil tersebut di atas yang masih dalam keadaan seperti di atas pada waktu hak pakai basil berakhir, adalah hak pemilik tanah, sedangkan pihak yang satu atau pihak yang lain yang tidak diwajibkan membayar ongkos pengolahan dan pembenihan tanah, tetapi tidak boleh mengurangi bagian dan hasil yang merupakan hak pihak ketiga yang ikut serta sebagai pengusaha, baik pada permulaan, maupun pada akhir hak pakai hasil itu.
+Hasil alam dan hasil kerajinan yang pada permulaan berlakunya hak pakai hasil masih melekat pada pohon atau akar, termasuk milik pemakai hasil. Hasil tersebut di atas yang masih dalam keadaan seperti di atas pada waktu hak pakai basil berakhir, adalah hak pemilik tanah, sedangkan pihak yang satu atau pihak yang lain yang tidak diwajibkan membayar ongkos pengolahan dan pembenihan tanah, tetapi tidak boleh mengurangi bagian dari hasil yang merupakan hak pihak ketiga yang ikut serta sebagai pengusaha, baik pada permulaan, maupun pada akhir hak pakai hasil itu.
 
 ## Pasal 763
 
@@ -1092,7 +1092,7 @@ Pemakai hasil dapat mengambil pancang dan hutan untuk kebun anggur dan bila perl
 
 ## Pasal 770
 
-Tanaman yang berasal dan pembibitan yang dapat dicabut, tanpa merusaknya, termasuk juga dalam hak pakai hasil, asal pemakai hasil menggantinya menurut adat setempat dan kebiasaan pemilik.
+Tanaman yang berasal dari pembibitan yang dapat dicabut, tanpa merusaknya, termasuk juga dalam hak pakai hasil, asal pemakai hasil menggantinya menurut adat setempat dan kebiasaan pemilik.
 
 ## Pasal 771
 
@@ -1104,7 +1104,7 @@ Pemakai hasil boleh menikmati sendiri hak pakai hasilnya, menyewakan atau mengga
 
 ## Pasal 773
 
-Semua sewa atau gadai barang tak bergerak yang ada dalam hak pakai hasil yang dilakukan untuk waktu lebih dan dua tahun, atas permintaan pemilik, dapat dibatalkan, sebelum sewa atau gadai mulai jalan, bila dalam waktu itu hak pihak pemakai hasil berakhir.
+Semua sewa atau gadai barang tak bergerak yang ada dalam hak pakai hasil yang dilakukan untuk waktu lebih dari dua tahun, atas permintaan pemilik, dapat dibatalkan, sebelum sewa atau gadai mulai jalan, bila dalam waktu itu hak pihak pemakai hasil berakhir.
 
 ## Pasal 774
 
@@ -1156,7 +1156,7 @@ Pemakai hasil harus menunjuk penanggung atau barang jaminan yang disahkan oleh H
 
 ## Pasal 785
 
-Pada waktu mengadakan perjanjian tentang hak pakai hasil, pemakai hasil boleh dibebaskan dan kewajiban memberi jaminan. Orangtua yang menurut undang-undang mempunyai hak nikmat hasil atas harta benda anak-anaknya, demikian pula yang menjual atau menghibahkan barangnya dengan memperjanjikan hak pakai hasil, tidak diwajibkan mengadakan jaminan seperti di atas. Hal itu berlaku juga terhadap pemakai hasil atas barang yang kekuasaannya diserahkan kepada orang lain, tanpa mengurangi ketentuan Pasal 789.
+Pada waktu mengadakan perjanjian tentang hak pakai hasil, pemakai hasil boleh dibebaskan dari kewajiban memberi jaminan. Orangtua yang menurut undang-undang mempunyai hak nikmat hasil atas harta benda anak-anaknya, demikian pula yang menjual atau menghibahkan barangnya dengan memperjanjikan hak pakai hasil, tidak diwajibkan mengadakan jaminan seperti di atas. Hal itu berlaku juga terhadap pemakai hasil atas barang yang kekuasaannya diserahkan kepada orang lain, tanpa mengurangi ketentuan Pasal 789.
 
 ## Pasal 786
 
@@ -1164,7 +1164,7 @@ Selama pemakai hasil tidak memberikan jaminan, pemilik berhak mengurus sendiri b
 
 ## Pasal 787
 
-Jika hak pakai hasil seluruhnya atau sebagian terdiri dan barang-barang bergerak, yang karena pemakaian berkurang, maka pemakai hasil tidak kehilangan hak menikmati barang-barang tersebut, sekalipun tidak diadakan jaminan, asal ia menyatakan di bawah sumpah bahwa jaminan tidak dapat diperolehnya, dan berjanji akan mengembalikan barang-barang tersebut bila haknya berakhir. Meskipun demikian, pemilik boleh menuntut agar kepada pemakai hasil hanya diserahkan barang-barang yang perlu dipakainya, sedangkan barang-barang selebihnya harus dijual dan uang pendapatannya dibungakan sama dengan yang dikatakan dalam pasal yang lalu.
+Jika hak pakai hasil seluruhnya atau sebagian terdiri dari barang-barang bergerak, yang karena pemakaian berkurang, maka pemakai hasil tidak kehilangan hak menikmati barang-barang tersebut, sekalipun tidak diadakan jaminan, asal ia menyatakan di bawah sumpah bahwa jaminan tidak dapat diperolehnya, dan berjanji akan mengembalikan barang-barang tersebut bila haknya berakhir. Meskipun demikian, pemilik boleh menuntut agar kepada pemakai hasil hanya diserahkan barang-barang yang perlu dipakainya, sedangkan barang-barang selebihnya harus dijual dan uang pendapatannya dibungakan sama dengan yang dikatakan dalam pasal yang lalu.
 
 ## Pasal 788
 
@@ -1208,7 +1208,7 @@ Mengenai beban luar biasa yang diikatkan pada tanah, selama hak pakai hasil perj
 
 ## Pasal 798
 
-Barangsiapa mempunyai suatu hak pakai hasil secara umum atau suatu hak pakai hasil dengan alas hak umum, harus membayar segala utang bersama dengan dan di samping pemiliki dengan cara berikut: Nilai dari barang yang termasuk dalam hak pakai hasil ditaksir terlebih dahulu, kemudian ditetapkan menurut perbandingan dengan harga tersebut, berapa yang harus dibayar dan utang-utang tersebut. Jika pemakai hasil hendak melunasi lebih dahulu utang-utang itu, maka jumlah pokok, pada saat berakhimya hak pakai hasil, harus dikembalikan kepadanya tanpa bunga. Bila pemakai hasil tidak mau membayar persekot itu, maka pemilik boleh memilih, atau membayar jumlah itu, dalam hal mana pemakai hasil harus membayar bunga selama berlangsungnya hak pakai hasil, atau membebani atau menjual sebagian dan barang-barang yang tunduk pada hak pakai hasil, sampai jumlah yang diperlukan.
+Barangsiapa mempunyai suatu hak pakai hasil secara umum atau suatu hak pakai hasil dengan alas hak umum, harus membayar segala utang bersama dengan dan di samping pemiliki dengan cara berikut: Nilai dari barang yang termasuk dalam hak pakai hasil ditaksir terlebih dahulu, kemudian ditetapkan menurut perbandingan dengan harga tersebut, berapa yang harus dibayar dan utang-utang tersebut. Jika pemakai hasil hendak melunasi lebih dahulu utang-utang itu, maka jumlah pokok, pada saat berakhimya hak pakai hasil, harus dikembalikan kepadanya tanpa bunga. Bila pemakai hasil tidak mau membayar persekot itu, maka pemilik boleh memilih, atau membayar jumlah itu, dalam hal mana pemakai hasil harus membayar bunga selama berlangsungnya hak pakai hasil, atau membebani atau menjual sebagian dari barang-barang yang tunduk pada hak pakai hasil, sampai jumlah yang diperlukan.
 
 ## Pasal 799
 
@@ -1256,7 +1256,7 @@ Tanpa mengurangi ketentuan dalam Bab 14 Buku Pertama kitab undang-undang ini ten
 
 ## Pasal 810
 
-Tidak ada hak pakai hasil yang dapat diberikan kepada suatu perhimpunan untuk suatu jangka waktu lebih dan tiga puluh tahun.
+Tidak ada hak pakai hasil yang dapat diberikan kepada suatu perhimpunan untuk suatu jangka waktu lebih dari tiga puluh tahun.
 
 ## Pasal 811
 
@@ -1264,7 +1264,7 @@ Bila barang yang dikenakan hak pakai hasil hanya sebagian saja yang musnah, maka
 
 ## Pasal 812
 
-Bila hak pakai hasil hanya dikenakan atas gedung, dan gedung hancur karena kebakaran atau rusak tanpa disengaja atau runtuh karena tuanya, maka pemakai hasil tidak berhak menikmati hasil tanahnya, atau memakai bahan-bahan reruntuhan dan gedung tersebut. Bila hak pakai hasil diberikan atas suatu barang, yang sebagian berupa gedung, pemakai hasil tetap berhak menikmati tanah dan menggunakan bahan-bahan reruntuhan gedung itu, baik untuk membangun gedung baru, maupun untuk memperbaiki gedung lain yang juga merupakan bagian dan barang itu.
+Bila hak pakai hasil hanya dikenakan atas gedung, dan gedung hancur karena kebakaran atau rusak tanpa disengaja atau runtuh karena tuanya, maka pemakai hasil tidak berhak menikmati hasil tanahnya, atau memakai bahan-bahan reruntuhan dan gedung tersebut. Bila hak pakai hasil diberikan atas suatu barang, yang sebagian berupa gedung, pemakai hasil tetap berhak menikmati tanah dan menggunakan bahan-bahan reruntuhan gedung itu, baik untuk membangun gedung baru, maupun untuk memperbaiki gedung lain yang juga merupakan bagian dari barang itu.
 
 ## Pasal 813
 
@@ -1288,7 +1288,7 @@ Dengan berakhirya hak pakai hasil, tidaklah berakhir segala perjanjian sewa yang
 
 ## Pasal 818
 
-Hak pakai dan hak mendiami, diperoleh dan berakhir dengan cara yang sama seperti hak pakai hasil.
+Hak pakai dan hak mendiami, diperoleh dari berakhir dengan cara yang sama seperti hak pakai hasil.
 
 ## Pasal 819
 
@@ -1328,7 +1328,7 @@ Hak mendiami tidak boleh diserahkan ataupun disewakan.
 
 ## Pasal 828
 
-Bila pemakai menikmati semua hasil dan pekarangan, atau mendiami seluruh rumah, maka ia, seperti halnya pemakai hasil, wajib menanggung biaya-biaya untuk penanaman dan perbaikan untuk pemeliharaan. demikian pula pajak dan beban lain. Bila ia hanya menikmati sebagian dari hasil-hasil atau mendiami sebagian dan rumah, maka ia harus membayar biaya dan beban itu menurut luas haknya.
+Bila pemakai menikmati semua hasil dari pekarangan, atau mendiami seluruh rumah, maka ia, seperti halnya pemakai hasil, wajib menanggung biaya-biaya untuk penanaman dan perbaikan untuk pemeliharaan. demikian pula pajak dan beban lain. Bila ia hanya menikmati sebagian dari hasil-hasil atau mendiami sebagian dari rumah, maka ia harus membayar biaya dan beban itu menurut luas haknya.
 
 ## Pasal 829
 
@@ -1356,7 +1356,7 @@ Ahli waris berhak mengajukan gugatan untuk memperoleh warisannya terhadap semua 
 
 ## Pasal 835
 
-Tuntutan itu menjadi lewat waktu dengan Iewatnya waktu tiga puluh tahun, terhitung dan hari terbukanya warisan itu.
+Tuntutan itu menjadi lewat waktu dengan Iewatnya waktu tiga puluh tahun, terhitung dari hari terbukanya warisan itu.
 
 ## Pasal 836
 
@@ -1376,7 +1376,7 @@ Ahli waris yang tidak mungkin untuk mendapat warisan karena tidak pantas, wajib 
 
 ## Pasal 840
 
-Bila anak-anak dan orang telah dinyatakan tidak pantas menjadi ahli waris merasa dirinya menjadi ahli waris, maka mereka tidak dikecualikan dan pewarisan karena kesalahan orangtua mereka; tetapi orangtua ini sekali-kali tidak berhak menuntut hak pakai hasil atas harta peninggalan yang menurut undang-undang hak nikmat hasilnya diberikan kepada orangtua.
+Bila anak-anak dari orang telah dinyatakan tidak pantas menjadi ahli waris merasa dirinya menjadi ahli waris, maka mereka tidak dikecualikan dan pewarisan karena kesalahan orangtua mereka; tetapi orangtua ini sekali-kali tidak berhak menuntut hak pakai hasil atas harta peninggalan yang menurut undang-undang hak nikmat hasilnya diberikan kepada orangtua.
 
 ## Pasal 841
 
@@ -1384,7 +1384,7 @@ Penggantian memberikan hak kepada orang yang mengganti untuk bertindak sebagai p
 
 ## Pasal 842
 
-Penggantian yang terjadi dalam garis lurus ke bawah yang sah, berlangsung terus tanpa akhir. Penggantian itu diizinkan dalam segala hat, baik bila anak-anak dan orang yang meninggal menjadi ahli waris bersama-sama dengan keturunan-keturunan dan anak yang meninggal lebih dahulu, maupun bila semua keturunan mereka mewaris bersama-sama, seorang dengan yang lain dalam pertalian keluarga yang berbeda-beda derajatnya.
+Penggantian yang terjadi dalam garis lurus ke bawah yang sah, berlangsung terus tanpa akhir. Penggantian itu diizinkan dalam segala hat, baik bila anak-anak dari orang yang meninggal menjadi ahli waris bersama-sama dengan keturunan-keturunan dan anak yang meninggal lebih dahulu, maupun bila semua keturunan mereka mewaris bersama-sama, seorang dengan yang lain dalam pertalian keluarga yang berbeda-beda derajatnya.
 
 ## Pasal 843
 
@@ -1416,7 +1416,7 @@ Undang-undang tidak memperhatikan sifat atau asal usul barang-barang harta penin
 
 ## Pasal 850
 
-Semua warisan, baik yang seluruhnya maupun sebagian jatuh pada giliran pembagian untuk keluarga dalam garis ke atas atau garis ke samping, harus dibelah menjadi dua bagian yang sama; belahan yang satu dibagikan kepada keluarga sedarah dan garis ayah yang masih ada, dan belahan yang lain kepada garis ibu yang masih ada, tanpa mengurangi ketentuan-ketentuan yang berlaku dalam Pasal 854 dan 859. Warisan itu tidak boleh beralih dan garis yang satu ke garis yang lain, kecuali bila dalam salah satu dan kedua garis itu tidak ada seorang pun keluarga sedarah, baik dalam garis ke atas maupun dalam garis ke samping.
+Semua warisan, baik yang seluruhnya maupun sebagian jatuh pada giliran pembagian untuk keluarga dalam garis ke atas atau garis ke samping, harus dibelah menjadi dua bagian yang sama; belahan yang satu dibagikan kepada keluarga sedarah dan garis ayah yang masih ada, dan belahan yang lain kepada garis ibu yang masih ada, tanpa mengurangi ketentuan-ketentuan yang berlaku dalam Pasal 854 dan 859. Warisan itu tidak boleh beralih dan garis yang satu ke garis yang lain, kecuali bila dalam salah satu dari kedua garis itu tidak ada seorang pun keluarga sedarah, baik dalam garis ke atas maupun dalam garis ke samping.
 
 ## Pasal 851
 
@@ -1428,7 +1428,7 @@ Anak-anak atau keturunan-keturunan, sekalipun dilahirkan dan berbagai perkawinan
 
 ## Pasal 852a
 
-Dalam hal warisan dan seorang suami atau isteri yang telah meninggal lebih dahulu, suami atau isteri yang ditinggal mati, dalam menerapkan ketentuan-ketentuan bab ini, disamakan dengan seorang anak sah dan orang yang meninggal, dengan pengertian bahwa bila perkawinan suami isteri itu adalah perkawinan kedua atau selanjutnya, dan dari perkawinan yang dulu ada anak-anak atau keturunan-keturunan anak-anak itu, suami atau isteri yang baru tidak boleh mewarisi lebih dan bagian terkecil yang diterima oleh salah seorang dan anak-anak itu, atau oleh semua keturunan penggantinya bila ia meninggal lebih dahulu, dan bagaimanapun juga bagian warisan isteri atau suami itu tidak boleh melebihi seperempat dan harta peninggalan si pewaris. Bila untuk kebahagiaan suami atau isteri dan perkawinan kedua atau pekawinan yang berikutnya telah dikeluarkan wasiat, maka bila jumlah bagian yang diperoleh dan pewarisan pada kematian dan bagian yang diperoleh dan wasiat melampaui batas-batas dan jumlah termaktub dalam alinea pertama, bagian dan pewarisan pada kematian harus dikurangi sedemikian, sehingga jumlah bersama itu tetap berada dalam batas-batas itu. Bila penetapan wasiat itu, seluruhnya atau sebagian, terdiri dan hak pakai hasil, maka harga dan hak pakai hasil itu harus ditaksir, dan jumlah bersama termaksud dalam alinea yang lalu harus dihitung berdasarkan harga yang ditaksir itu. Apa yang dinikmati suami atau isteri yang berikut menurut pasal ini harus dikurangkan dalam menghitung apa yang boleh diperoleh suami atau isteri itu atau diperjanjikan menurut Bab VIII Buku Pertama.
+Dalam hal warisan dari seorang suami atau isteri yang telah meninggal lebih dahulu, suami atau isteri yang ditinggal mati, dalam menerapkan ketentuan-ketentuan bab ini, disamakan dengan seorang anak sah dari orang yang meninggal, dengan pengertian bahwa bila perkawinan suami isteri itu adalah perkawinan kedua atau selanjutnya, dan dari perkawinan yang dulu ada anak-anak atau keturunan-keturunan anak-anak itu, suami atau isteri yang baru tidak boleh mewarisi lebih dari bagian terkecil yang diterima oleh salah seorang dari anak-anak itu, atau oleh semua keturunan penggantinya bila ia meninggal lebih dahulu, dan bagaimanapun juga bagian warisan isteri atau suami itu tidak boleh melebihi seperempat dari harta peninggalan si pewaris. Bila untuk kebahagiaan suami atau isteri dan perkawinan kedua atau pekawinan yang berikutnya telah dikeluarkan wasiat, maka bila jumlah bagian yang diperoleh dari pewarisan pada kematian dan bagian yang diperoleh dari wasiat melampaui batas-batas dan jumlah termaktub dalam alinea pertama, bagian dari pewarisan pada kematian harus dikurangi sedemikian, sehingga jumlah bersama itu tetap berada dalam batas-batas itu. Bila penetapan wasiat itu, seluruhnya atau sebagian, terdiri dari hak pakai hasil, maka harga dan hak pakai hasil itu harus ditaksir, dan jumlah bersama termaksud dalam alinea yang lalu harus dihitung berdasarkan harga yang ditaksir itu. Apa yang dinikmati suami atau isteri yang berikut menurut pasal ini harus dikurangkan dalam menghitung apa yang boleh diperoleh suami atau isteri itu atau diperjanjikan menurut Bab VIII Buku Pertama.
 
 ## Pasal 852b
 
@@ -1440,11 +1440,11 @@ Bila yang meninggal itu tidak meninggalkan keturunan, suami atau isteri, saudara
 
 ## Pasal 854
 
-Bila seseorang meninggal dunia tanpa meninggalkan keturunan dan suami atau isteri, maka bapaknya atau ibunya yang masih hidup masing-masing mendapat sepertiga bagian dan harta peninggalannya, bila yang mati itu hanya meninggalkan satu orang saudara laki-laki atau perempuan yang mendapat sisa yang sepertiga bagian. Bapak dan ibunya masing-masing mewarisi seperempat bagian, bila yang mati meninggalkan lebih banyak saudara laki-laki atau perempuan, dan dalam hal itu mereka yang tersebut terakhir mendapat sisanya yang dua perempat bagian.
+Bila seseorang meninggal dunia tanpa meninggalkan keturunan dan suami atau isteri, maka bapaknya atau ibunya yang masih hidup masing-masing mendapat sepertiga bagian dari harta peninggalannya, bila yang mati itu hanya meninggalkan satu orang saudara laki-laki atau perempuan yang mendapat sisa yang sepertiga bagian. Bapak dan ibunya masing-masing mewarisi seperempat bagian, bila yang mati meninggalkan lebih banyak saudara laki-laki atau perempuan, dan dalam hal itu mereka yang tersebut terakhir mendapat sisanya yang dua perempat bagian.
 
 ## Pasal 855
 
-Bila seseorang meninggal tanpa meninggalkan keturunan dan suami atau isteri, dan bapak atau ibunya telah meninggal lebih dahulu daripada dia, maka bapaknya atau ibunya yang hidup terlama mendapat separuh dan harta peninggalannya, bila yang mati itu meninggalkan saudara laki-laki atau perempuan hanya satu orang saja, sepertiga, bila saudara laki-laki atau perempuan yang ditinggalkan dua orang, seperempat bagian, bila saudara laki-laki atau perempuan yang ditinggalkan lebih dan dua. Sisanya menjadi bagian saudara laki-laki dan perempuan tersebut.
+Bila seseorang meninggal tanpa meninggalkan keturunan dan suami atau isteri, dan bapak atau ibunya telah meninggal lebih dahulu daripada dia, maka bapaknya atau ibunya yang hidup terlama mendapat separuh dari harta peninggalannya, bila yang mati itu meninggalkan saudara laki-laki atau perempuan hanya satu orang saja, sepertiga, bila saudara laki-laki atau perempuan yang ditinggalkan dua orang, seperempat bagian, bila saudara laki-laki atau perempuan yang ditinggalkan lebih dari dua. Sisanya menjadi bagian saudara laki-laki dan perempuan tersebut.
 
 ## Pasal 856
 
@@ -1452,11 +1452,11 @@ Bila seseorang meninggal tanpa meninggalkan seorang keturunan ataupun suami dan 
 
 ## Pasal 857
 
-Pembagian dan apa yang menurut pasal-pasal tersebut di atas menjadi bagian saudara perempuan dan laki-laki, dilakukan antara mereka menurut bagian-bagian yang sama, bila mereka berasal dan perkawinan yang sama, bila mereka dilahirkan dan berbagai perkawinan, maka apa yang mereka warisi harus dibagi menjadi dua bagian yang sama, antara garis bapak dengan garis ibu dan orang dan orang yang meninggal itu, saudara-saudara sebapak seibu memperoleh bagian mereka dan kedua garis, dan yang sebapak saja atau yang seibu saja hanya dan garis di mana mereka termasuk. Bila hanya ada saudara tiri laki-laki atau perempuan dan salah satu garis saja, mereka mendapat seluruh harta peninggalan, dengan mengesampingkan semua keluarga sedarah lainnya dan garis yang lain.
+Pembagian dari apa yang menurut pasal-pasal tersebut di atas menjadi bagian saudara perempuan dan laki-laki, dilakukan antara mereka menurut bagian-bagian yang sama, bila mereka berasal dari perkawinan yang sama, bila mereka dilahirkan dan berbagai perkawinan, maka apa yang mereka warisi harus dibagi menjadi dua bagian yang sama, antara garis bapak dengan garis ibu dan orang dan orang yang meninggal itu, saudara-saudara sebapak seibu memperoleh bagian mereka dan kedua garis, dan yang sebapak saja atau yang seibu saja hanya dan garis di mana mereka termasuk. Bila hanya ada saudara tiri laki-laki atau perempuan dan salah satu garis saja, mereka mendapat seluruh harta peninggalan, dengan mengesampingkan semua keluarga sedarah lainnya dan garis yang lain.
 
 ## Pasal 858
 
-Bila tidak ada saudara laki-laki dan perempuan dan juga tidak ada keluarga sedarah yang masih hidup dalam salah satu garis ke atas, maka separuh harta peninggalan itu menjadi bagian dan keluarga sedarah dalam garis ke atas yang masih hidup, sedangkan yang separuh lagi menjadi bagian keluarga sedarah dalam garis ke samping dan garis ke atas lainnya, kecuali dalam hal yang tercantum dalam pasal berikut. Bila tidak ada saudara laki-laki dan perempuan dan keluarga sedarah yang masih hidup dalam kedua garis ke atas, maka keluarga sedarah terdekat dalam tiap-tiap garis ke samping masing-masing mendapat warisan separuhnya. Bila dalam satu garis ke samping terdapat beberapa keluarga sedarah dalam derajat yang sama, maka mereka berbagi antara mereka kepala demi kepala tanpa mengurangi ketentuan dalam Pasal 845.
+Bila tidak ada saudara laki-laki dan perempuan dan juga tidak ada keluarga sedarah yang masih hidup dalam salah satu garis ke atas, maka separuh harta peninggalan itu menjadi bagian dari keluarga sedarah dalam garis ke atas yang masih hidup, sedangkan yang separuh lagi menjadi bagian keluarga sedarah dalam garis ke samping dan garis ke atas lainnya, kecuali dalam hal yang tercantum dalam pasal berikut. Bila tidak ada saudara laki-laki dan perempuan dan keluarga sedarah yang masih hidup dalam kedua garis ke atas, maka keluarga sedarah terdekat dalam tiap-tiap garis ke samping masing-masing mendapat warisan separuhnya. Bila dalam satu garis ke samping terdapat beberapa keluarga sedarah dalam derajat yang sama, maka mereka berbagi antara mereka kepala demi kepala tanpa mengurangi ketentuan dalam Pasal 845.
 
 ## Pasal 859
 
@@ -1476,7 +1476,7 @@ Bila yang meninggal dunia meninggalkan anak-anak di luar kawin yang telah diakui
 
 ## Pasal 863
 
-Bila yang meninggal itu meninggalkan keturunan sah menurut undang-undang atau suami atau isteri, maka anak-anak di luar kawin itu mewarisi sepertiga dan bagian yang sedianya mereka terima, seandainya mereka adalah anak-anak sah menurut undang-undang, mereka mewarisi separuh dan harta peninggalan, bila yang meninggal itu tidak meninggalkan keturunan,suami atau istri, tetapi meninggalkan keluarga sedarah dalam garis ke atas, atau saudara laki-laki dan perempuan atau keturunan-keturunan mereka, dan tiga perempat bila hanya tinggal keluarga sedarah yang masih hidup dalam derajat yang lebih jauh lagi. Bila para ahli waris yang sah menurut undang-undang bertalian dengan yang meninggal dalam derajat-derajat yang tidak sama, maka yang terdekat derajatnya dalam garis yang satu, menentukan besarnya bagian yang harus diberikan kepada anak di luar kawin itu, bahkan terhadap mereka yang ada dalam garis yang lain.
+Bila yang meninggal itu meninggalkan keturunan sah menurut undang-undang atau suami atau isteri, maka anak-anak di luar kawin itu mewarisi sepertiga dari bagian yang sedianya mereka terima, seandainya mereka adalah anak-anak sah menurut undang-undang, mereka mewarisi separuh dari harta peninggalan, bila yang meninggal itu tidak meninggalkan keturunan,suami atau istri, tetapi meninggalkan keluarga sedarah dalam garis ke atas, atau saudara laki-laki dan perempuan atau keturunan-keturunan mereka, dan tiga perempat bila hanya tinggal keluarga sedarah yang masih hidup dalam derajat yang lebih jauh lagi. Bila para ahli waris yang sah menurut undang-undang bertalian dengan yang meninggal dalam derajat-derajat yang tidak sama, maka yang terdekat derajatnya dalam garis yang satu, menentukan besarnya bagian yang harus diberikan kepada anak di luar kawin itu, bahkan terhadap mereka yang ada dalam garis yang lain.
 
 ## Pasal 864
 
@@ -1516,7 +1516,7 @@ Undang-undang tidak memberikan hak apa pun kepada anak di luar kawin atas barang
 
 ## Pasal 873
 
-Bila salah seorang dan keluarga sedarah tersebut meninggal dunia tanpa meninggalkan keluarga sedarah dalam derajat yang diperkenankan mendapat warisan dan tanpa meninggalkan suami atau isteri, maka anak di luar kawin yang diakui berhak menuntut seluruh warisan untuk diri sendiri dengan mengesampingkan negara. Bila anak di luar kawin itu meninggal juga tanpa meninggalkan keturunan, suami atau isteri yang hidup terlama, orangtua, saudara laki-laki atau perempuan di luar kawin atau keturunan mereka ini, maka harta peninggalan anak di luar kawin itu menjadi hak keluarga sedarah terdekat dan bapak atau ibu yang telah memberikan pengakuan kepadanya, dengan mengesampingkan negara bila keduanya telah mengakuinya maka separuh dan harta peninggalannya itu menjadi hak keluarga sedarah bapaknya, dan yang separuh lagi menjadi hak keluarga sedarah ibunya. Pembagian dalam kedua garis dilakukan menurut peraturan mengenai pewarisan biasa.
+Bila salah seorang dari keluarga sedarah tersebut meninggal dunia tanpa meninggalkan keluarga sedarah dalam derajat yang diperkenankan mendapat warisan dan tanpa meninggalkan suami atau isteri, maka anak di luar kawin yang diakui berhak menuntut seluruh warisan untuk diri sendiri dengan mengesampingkan negara. Bila anak di luar kawin itu meninggal juga tanpa meninggalkan keturunan, suami atau isteri yang hidup terlama, orangtua, saudara laki-laki atau perempuan di luar kawin atau keturunan mereka ini, maka harta peninggalan anak di luar kawin itu menjadi hak keluarga sedarah terdekat dan bapak atau ibu yang telah memberikan pengakuan kepadanya, dengan mengesampingkan negara bila keduanya telah mengakuinya maka separuh dari harta peninggalannya itu menjadi hak keluarga sedarah bapaknya, dan yang separuh lagi menjadi hak keluarga sedarah ibunya. Pembagian dalam kedua garis dilakukan menurut peraturan mengenai pewarisan biasa.
 
 ## Pasal 874
 
@@ -1548,7 +1548,7 @@ Dan larangan terhadap pengangkatan ahli waris dengan wasiat tersebut dalam pasal
 
 ## Pasal 881
 
-Ketentuan, bahwa seorang pihak ketiga atau, dalam hal orang itu telah menrnggal , semua anaknya yang sah menurut hukum, baik yang telah lahir maupun yang akan dilahirkan, memperoleh seluruh atau sebagian dan apa yang masih tersisa dan suatu warisan atau hibah wasiat karena belum terjual atau terhabiskan oleh seorang ahli waris atau penerima hibah wasiat, bukanlah suatu pengangkatan ahli waris dengan wasiat yang terlarang. Dengan pengangkatan ahli waris itu atau pemberian hibah wasiat secara demikian, pewaris tidak boleh merugikan para ahli waris, yang berhak atas suatu bagian menurut und ang -undang.
+Ketentuan, bahwa seorang pihak ketiga atau, dalam hal orang itu telah menrnggal , semua anaknya yang sah menurut hukum, baik yang telah lahir maupun yang akan dilahirkan, memperoleh seluruh atau sebagian dari apa yang masih tersisa dari suatu warisan atau hibah wasiat karena belum terjual atau terhabiskan oleh seorang ahli waris atau penerima hibah wasiat, bukanlah suatu pengangkatan ahli waris dengan wasiat yang terlarang. Dengan pengangkatan ahli waris itu atau pemberian hibah wasiat secara demikian, pewaris tidak boleh merugikan para ahli waris, yang berhak atas suatu bagian menurut und ang -undang.
 
 ## Pasal 882
 
@@ -1564,7 +1564,7 @@ Ketentuan di mana diterangkan bahwa harta peninggalan atau hibah wasiat seluruhn
 
 ## Pasal 885
 
-Bila kata-kata sebuah surat wasiat telah jelas, maka surat itu tidak boleh ditafsirkan dengan menyimpang dan kata-kata itu.
+Bila kata-kata sebuah surat wasiat telah jelas, maka surat itu tidak boleh ditafsirkan dengan menyimpang dari kata-kata itu.
 
 ## Pasal 886
 
@@ -1592,7 +1592,7 @@ Penyebutan suatu alasan, baik yang benar maupun yang palsu, namun berlawanan den
 
 ## Pasal 892
 
-Bila suatu beban yang tidak dapat dibagi-bagi dipikulkan kepada beberapa ahli waris atau penerima hibah wasiat, dan satu atau lebih dan mereka melepaskan warisan atau hibah wasiat itu, atau tidak cakap untuk memperolehnya, maka orang yang mau melaksanakan seluruh beban itu boleh menuntut bagian warisan yang untuk dirinya, dan menagih apa yang telah dibayarkan untuk yang lain.
+Bila suatu beban yang tidak dapat dibagi-bagi dipikulkan kepada beberapa ahli waris atau penerima hibah wasiat, dan satu atau lebih dari mereka melepaskan warisan atau hibah wasiat itu, atau tidak cakap untuk memperolehnya, maka orang yang mau melaksanakan seluruh beban itu boleh menuntut bagian warisan yang untuk dirinya, dan menagih apa yang telah dibayarkan untuk yang lain.
 
 ## Pasal 893
 
@@ -1600,7 +1600,7 @@ Surat-surat wasiat yang dibuat akibat paksaan, penipuan atau akal licik adalah b
 
 ## Pasal 894
 
-Bila oleh satu kecelakaan, atau pada hari yang sama, pewaris dan ahli waris atau penerima hibah wasiat atau orang yang sedianya mengganti mereka itu meninggal tanpa diketuahui siapa dan mereka yang meninggal lebih dulu, maka mereka dianggap telah meninggal pada saat yang sama, dan tidak terjadi peralihan hak-hak wasiat itu.
+Bila oleh satu kecelakaan, atau pada hari yang sama, pewaris dan ahli waris atau penerima hibah wasiat atau orang yang sedianya mengganti mereka itu meninggal tanpa diketuahui siapa dari mereka yang meninggal lebih dulu, maka mereka dianggap telah meninggal pada saat yang sama, dan tidak terjadi peralihan hak-hak wasiat itu.
 
 ## Pasal 895
 
@@ -1608,7 +1608,7 @@ Untuk dapat membuat atau menarik kembali suatu wasiat, orang harus mempunyai kem
 
 ## Pasal 896
 
-Setiap orang dapat membuat surat wasiat, dan dapat mengambil keuntungan dan surat wasiat, kecuali mereka yang menurut ketentuan-ketentuan bagian ini dinyatakan tidak cakap untuk itu.
+Setiap orang dapat membuat surat wasiat, dan dapat mengambil keuntungan dari surat wasiat, kecuali mereka yang menurut ketentuan-ketentuan bagian ini dinyatakan tidak cakap untuk itu.
 
 ## Pasal 897
 
@@ -1628,11 +1628,11 @@ Setiap pemberian hibah dengan surat wasiat untuk kepentingan lembaga kemasyaraka
 
 ## Pasal 901
 
-Seorang suami atau isteri tidak dapat memperoleh keuntungan dan wasiat-wasiat isteri atau suaminya, bila perkawinannya dilaksanakan tanpa izin yang sah, dan si pewaris telah meninggal pada waktu keabsahan perkawinan itu masih dapat dipertengkarkan di Pengadilan karena persoalan tersebut.
+Seorang suami atau isteri tidak dapat memperoleh keuntungan dari wasiat-wasiat isteri atau suaminya, bila perkawinannya dilaksanakan tanpa izin yang sah, dan si pewaris telah meninggal pada waktu keabsahan perkawinan itu masih dapat dipertengkarkan di Pengadilan karena persoalan tersebut.
 
 ## Pasal 902
 
-Suami atau isteri yang mempunyai anak dari perkawinan yang terdahulu, dan melakukan perkawinan kedua atau berikutnya, tidak boleh memberikan dengan wasiat kepada suami atau isteri yang kemudian hak milik atas sejumlah barang yang lebih daripada apa yang menurut Bab 12 buku ini diberikan kepada orang yang tersebut terakhir. Bila yang dihibahwasiatkan kepada isteri atau suami yang kemudian itu bukan suatu hak milik atas harta peninggalannya, melainkan hanya hak pakai hasil saja, maka bolehlah hak pakai hasil ini meliputi separuh dan hartanya atau lebih besar dan itu, asal harga taksirannya tidak melampaui batas-batas termaksud dalam alinea yang lalu, dan segala sesuatunya tidak mengurangi apa yang ditentukan dalam Pasal 918. Bila dengan surat wasiat itu hak milik dan hak pakai hasil kedua-duanya diberikan, maka harga hak pakai hasil itu harus ditaksir dulu; bila harga bersama dan apa, yang diberikan dalam bentuk hak milik dan hak pakai hasil berjumlah melebihi batas-batas yang dimaksudkan dalam alinea pertama, terserah pilihan suami atau isteri yang kemudian itu, ia boleh memilih apakah pemberian warisannya atau pemberian hak pakai hasil yang dikurangi sedemikian, sehingga harga bersama tetap ada dalam batas-batas itu. Bila dalam hal ini, karena hak pakai hasil itu, bagian warisan menurut undang-undang dirugikan, maka juga di sini berlaku ketentuan Pasal 918. Apa yang diperoleh suami atau isteri yang kemudian karena pasal ini, harus dikurangkan pada waktu menghitung apa yang boleh menjadi hak suami atau isteri itu atau diperjanjikan berdasarkan Bab 13 Buku Pertama.
+Suami atau isteri yang mempunyai anak dari perkawinan yang terdahulu, dan melakukan perkawinan kedua atau berikutnya, tidak boleh memberikan dengan wasiat kepada suami atau isteri yang kemudian hak milik atas sejumlah barang yang lebih daripada apa yang menurut Bab 12 buku ini diberikan kepada orang yang tersebut terakhir. Bila yang dihibahwasiatkan kepada isteri atau suami yang kemudian itu bukan suatu hak milik atas harta peninggalannya, melainkan hanya hak pakai hasil saja, maka bolehlah hak pakai hasil ini meliputi separuh dari hartanya atau lebih besar dan itu, asal harga taksirannya tidak melampaui batas-batas termaksud dalam alinea yang lalu, dan segala sesuatunya tidak mengurangi apa yang ditentukan dalam Pasal 918. Bila dengan surat wasiat itu hak milik dan hak pakai hasil kedua-duanya diberikan, maka harga hak pakai hasil itu harus ditaksir dulu; bila harga bersama dan apa, yang diberikan dalam bentuk hak milik dan hak pakai hasil berjumlah melebihi batas-batas yang dimaksudkan dalam alinea pertama, terserah pilihan suami atau isteri yang kemudian itu, ia boleh memilih apakah pemberian warisannya atau pemberian hak pakai hasil yang dikurangi sedemikian, sehingga harga bersama tetap ada dalam batas-batas itu. Bila dalam hal ini, karena hak pakai hasil itu, bagian warisan menurut undang-undang dirugikan, maka juga di sini berlaku ketentuan Pasal 918. Apa yang diperoleh suami atau isteri yang kemudian karena pasal ini, harus dikurangkan pada waktu menghitung apa yang boleh menjadi hak suami atau isteri itu atau diperjanjikan berdasarkan Bab 13 Buku Pertama.
 
 ## Pasal 902a
 
@@ -1640,7 +1640,7 @@ Pasal yang lalu tidak berlaku dalam hal suami dan isteri mengadakan kawin rujuk,
 
 ## Pasal 903
 
-Suami atau isteri hanya boleh menghibahwasiatkan barang-barang dan harta bersama, sekedar barang-barang itu termasuk bagian mereka masing-masing dalam harta bersama itu. Akan tetapi bila suatu barang dan harta bersama itu dihibahwasiatkan, penerima hibah wasiat tidak dapat menuntut barang itu dalam wujudnya, bila barang itu tidak diserahkan oleh pewaris kepada ahli waris sebagai bagian mereka. Dalam hal itu, penerima hibah wasiat harus diberi ganti rugi, yang diambil dan bagian harta bersama yang dibagikan kepada para ahli waris si pewaris, dan bila tidak mencukupi, diambil dan barang-barang pribadi para ahli waris.
+Suami atau isteri hanya boleh menghibahwasiatkan barang-barang dari harta bersama, sekedar barang-barang itu termasuk bagian mereka masing-masing dalam harta bersama itu. Akan tetapi bila suatu barang dari harta bersama itu dihibahwasiatkan, penerima hibah wasiat tidak dapat menuntut barang itu dalam wujudnya, bila barang itu tidak diserahkan oleh pewaris kepada ahli waris sebagai bagian mereka. Dalam hal itu, penerima hibah wasiat harus diberi ganti rugi, yang diambil dari bagian harta bersama yang dibagikan kepada para ahli waris si pewaris, dan bila tidak mencukupi, diambil dari barang-barang pribadi para ahli waris.
 
 ## Pasal 904
 
@@ -1652,7 +1652,7 @@ Anak di bawah umur tidak boleh menghibahwasiatkan sesuatu untuk keuntungan penga
 
 ## Pasal 906
 
-Dokter, ahli penyembuhan, ahli obat-obatan dan orang-orang lain yang menjalankan ilmu penyembuhan, yang merawat seseorang selama ia menderita penyakit yang akhirnya menyebabkan ia meninggal, demikian pula pengabdi agama yang telah membantunya selama sakit, tidak boleh mengambil keuntungan dan wasiat-wasiat yang dibuat oleh orang itu selama ia sakit untuk kepentingan mereka. Dari ketentuan ini harus dikecualikan: penetapan-penetapan berbentuk hibah wasiat untuk membalas jasa-jasa yang telah diberikan, seperti yang ditetapkan dalam pasal yang lalu; penetapan-penetapan untuk keuntungan suami atau isteri pewaris; penetapan-penetapan bahkan yang secara umum dibuat untuk keuntungan para keluarga sedarah sampai derajat keempat, bila yang meninggal tidak meninggalkan ahli waris dalam garis lurus; kecuali bila orang yang untuk keuntungannya di buat penetapan itu termasuk bilangan para ahli waris itu.
+Dokter, ahli penyembuhan, ahli obat-obatan dan orang-orang lain yang menjalankan ilmu penyembuhan, yang merawat seseorang selama ia menderita penyakit yang akhirnya menyebabkan ia meninggal, demikian pula pengabdi agama yang telah membantunya selama sakit, tidak boleh mengambil keuntungan dari wasiat-wasiat yang dibuat oleh orang itu selama ia sakit untuk kepentingan mereka. Dari ketentuan ini harus dikecualikan: penetapan-penetapan berbentuk hibah wasiat untuk membalas jasa-jasa yang telah diberikan, seperti yang ditetapkan dalam pasal yang lalu; penetapan-penetapan untuk keuntungan suami atau isteri pewaris; penetapan-penetapan bahkan yang secara umum dibuat untuk keuntungan para keluarga sedarah sampai derajat keempat, bila yang meninggal tidak meninggalkan ahli waris dalam garis lurus; kecuali bila orang yang untuk keuntungannya di buat penetapan itu termasuk bilangan para ahli waris itu.
 
 ## Pasal 907
 
@@ -1660,7 +1660,7 @@ Notaris yang telah membuat wasiat dengan akta umum, dan para saksi yang hadir pa
 
 ## Pasal 908
 
-Bila bapak atau ibu, sewaktu meninggal, meninggalkan anak-anak sah dan anak-anak di luar kawin tetapi telah diakui menurut undang-undang, maka mereka yang terakhir in tak akan boleh menikmati warisan lebih dan apa yang diberikan kepada mereka menurut Bab 12 buku ini.
+Bila bapak atau ibu, sewaktu meninggal, meninggalkan anak-anak sah dan anak-anak di luar kawin tetapi telah diakui menurut undang-undang, maka mereka yang terakhir in tak akan boleh menikmati warisan lebih dari apa yang diberikan kepada mereka menurut Bab 12 buku ini.
 
 ## Pasal 909
 
@@ -1680,7 +1680,7 @@ Orang yang dijatuhi hukuman karena telah membunuh pewaris, orang yang telah meng
 
 ## Pasal 913
 
-Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dan harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat.
+Legitieme portie atau bagian warisan menurut undang-undang ialah bagian dari harta benda yang harus diberikan kepada para ahli waris dalam garis lurus menurut undang-undang, yang terhadapnya orang yang meninggal dunia tidak boleh menetapkan sesuatu, baik sebagai hibah antara orang-orang yang masih hidup, maupun sebagai wasiat.
 
 ## Pasal 914
 
@@ -1712,7 +1712,7 @@ Pemberian-pemberian atau hibah-hibah, baik antara yang masih hidup maupun dengan
 
 ## Pasal 921
 
-Untuk menentukan besarnya legitieme portie, pertama-tama hendaknya dijumlahkan semua harta yang ada pada waktu si pemberi atau pewanis meninggal dunia, kemudian ditambahkan jumlah barang-barang yang telah dihibahkan semasa ia masih hidup, dinilai menurut keadaan pada waktu meninggalnya si penghibah akhirnya, setelah dikurangkan utang-utang dan seluruh harta peninggalan itu, dihitunglah dan seluruh harta itu berapa bagian warisan yang dapat mereka tuntut, sebanding dengan derajat para legitimaris, dan dari bagian-bagian itu dipotong apa yang telah mereka terima dan yang meninggal, pun sekiranya mereka dibebaskan dan perhitungan kembali.
+Untuk menentukan besarnya legitieme portie, pertama-tama hendaknya dijumlahkan semua harta yang ada pada waktu si pemberi atau pewaris meninggal dunia, kemudian ditambahkan jumlah barang-barang yang telah dihibahkan semasa ia masih hidup, dinilai menurut keadaan pada waktu meninggalnya si penghibah akhirnya, setelah dikurangkan utang-utang dari seluruh harta peninggalan itu, dihitunglah dari seluruh harta itu berapa bagian warisan yang dapat mereka tuntut, sebanding dengan derajat para legitimaris, dan dari bagian-bagian itu dipotong apa yang telah mereka terima dan yang meninggal, pun sekiranya mereka dibebaskan dari perhitungan kembali.
 
 ## Pasal 922
 
@@ -1724,7 +1724,7 @@ Bila barang yang dihibahkan telah hilang di luar kesalahan penerima sebelum meni
 
 ## Pasal 924
 
-Hibah-hibah semasa hidup sekali-kali tidak boleh dikurangi, kecuali bila ternyata bahwa semua harta benda yang telah diwasiatkan tidak cukup untuk menjamin legitieme portie. Bila hibah-hibah semasa hidup pewaris harus dikurangi, maka pengurangan harus dimulai dan hibah yang diberikan paling akhir, ke hibah-hibah yang dulu-dulu.
+Hibah-hibah semasa hidup sekali-kali tidak boleh dikurangi, kecuali bila ternyata bahwa semua harta benda yang telah diwasiatkan tidak cukup untuk menjamin legitieme portie. Bila hibah-hibah semasa hidup pewaris harus dikurangi, maka pengurangan harus dimulai dari hibah yang diberikan paling akhir, ke hibah-hibah yang dulu-dulu.
 
 ## Pasal 925
 
@@ -1740,11 +1740,11 @@ Penerima hibah yang menerima barang-barang lebih daripada yang semestinya . haru
 
 ## Pasal 928
 
-Barang-barang tetap yang atas dasar pengurangan harus kembali dalam harta peninggalan, karena pengembalian itu, menjadi bebas dan utang-utang atas hipotek-hipotek yang telah dibebankan kepada barang-barang itu oleh penerima hibah.
+Barang-barang tetap yang atas dasar pengurangan harus kembali dalam harta peninggalan, karena pengembalian itu, menjadi bebas dari utang-utang atas hipotek-hipotek yang telah dibebankan kepada barang-barang itu oleh penerima hibah.
 
 ## Pasal 929
 
-Tuntutan hukum untuk pengurangan atau pengembalian dapat diajukan oleh para ahli waris terhadap pihak ketiga yang memegang besit atas barang-barang tetap yang merupakan bagian dari yang dihibahkan dan telah dipindahtangankan oleh penerima hibah itu, tuntutan itu harus diajukan dengan cara dan menurut urut-urutan yang sama seperti terhadap penerima hibah sendiri. Tuntutan ini harus diajukan menurut urutan hari pemindahtangannya, mulai dari pemindahtangan yang paling akhir. Namun demikian tuntutan hukum untuk pengurangan atau pengembalian terhadap pihak ketiga tidak boleh diajukan, sejauh penerima hibah tidak lagi mempunyai sisa barang-barang yang termasuk barang-barang yang dihibahkan, dan barang-barang itu tidak cukup untuk memenuhi legitieme portie, atau bila harga dan barang-barang yang telah dipindahtangankan tidak dapat ditagih dan barang-barang kepunyaan pihak ketiga sendiri Tuntutan hukum itu, dalam hal apa pun, hapus dengan lampaunya waktu tiga tahun, terhitungdari hari legitimaris menerima warisan itu.
+Tuntutan hukum untuk pengurangan atau pengembalian dapat diajukan oleh para ahli waris terhadap pihak ketiga yang memegang besit atas barang-barang tetap yang merupakan bagian dari yang dihibahkan dan telah dipindahtangankan oleh penerima hibah itu, tuntutan itu harus diajukan dengan cara dan menurut urut-urutan yang sama seperti terhadap penerima hibah sendiri. Tuntutan ini harus diajukan menurut urutan hari pemindahtangannya, mulai dari pemindahtangan yang paling akhir. Namun demikian tuntutan hukum untuk pengurangan atau pengembalian terhadap pihak ketiga tidak boleh diajukan, sejauh penerima hibah tidak lagi mempunyai sisa barang-barang yang termasuk barang-barang yang dihibahkan, dan barang-barang itu tidak cukup untuk memenuhi legitieme portie, atau bila harga dari barang-barang yang telah dipindahtangankan tidak dapat ditagih dari barang-barang kepunyaan pihak ketiga sendiri Tuntutan hukum itu, dalam hal apa pun, hapus dengan lampaunya waktu tiga tahun, terhitungdari hari legitimaris menerima warisan itu.
 
 ## Pasal 930
 
@@ -1884,7 +1884,7 @@ Barang yang dihibahwasiatkan harus diserahkan dengan semua perlengkapannya, dan 
 
 ## Pasal 964
 
-Akan tetapi, setelah pewaris menghibahwasiatkan suatu barang tetap, maka apa yang telah dibeli atau diperoleh untuk memperbesar barang itu tidaklah termasuk dalam hibah wasiat itu, meskipun berbatasan dengan barang yang telah dihibahkan itu, kecuali bila pewaris menetapkan lain. Segala sesuatu yang dilakukan oleh pewaris di atas tanah yang dihibahwasiatkan untuk memperbaiki, memperindah atau membangun kembali tanah itu atau untuk memperluas sebidang tanah yang terjepit, maka jika tidak ada penetapan lain, semuanya harus dianggap termasuk suatu bagian dan hibah wasiat itu.
+Akan tetapi, setelah pewaris menghibahwasiatkan suatu barang tetap, maka apa yang telah dibeli atau diperoleh untuk memperbesar barang itu tidaklah termasuk dalam hibah wasiat itu, meskipun berbatasan dengan barang yang telah dihibahkan itu, kecuali bila pewaris menetapkan lain. Segala sesuatu yang dilakukan oleh pewaris di atas tanah yang dihibahwasiatkan untuk memperbaiki, memperindah atau membangun kembali tanah itu atau untuk memperluas sebidang tanah yang terjepit, maka jika tidak ada penetapan lain, semuanya harus dianggap termasuk suatu bagian dari hibah wasiat itu.
 
 ## Pasal 965
 
@@ -1904,7 +1904,7 @@ Hibah-hibah wasiat mengenai barang-barang tak tentu tetapi dari jenis tertentu, 
 
 ## Pasal 969
 
-Bila hibah wasiatnya terdiri dan barang-barang tak tentu, ahli waris tidak wajib memberikan jenis yang terbaik, namun ia juga tidak boleh memberikan jenis yang terjelek,
+Bila hibah wasiatnya terdiri dari barang-barang tak tentu, ahli waris tidak wajib memberikan jenis yang terbaik, namun ia juga tidak boleh memberikan jenis yang terjelek,
 
 ## Pasal 970
 
@@ -1928,7 +1928,7 @@ Demikian juga, boleh dibuat penetapan wasiat untuk keuntungan satu atau beberapa
 
 ## Pasal 975
 
-Bila ahli waris yang dibebani itu meninggal dengan meninggalkan anak-anak dalam derajat pertama dan keturunan seorang anak yang meninggal lebih dahulu, maka sekalian keturunan ini berhak menikmati bagian dan anak yang meninggal lebih dahulu itu sebagai penggantinya. Ketentuan yang sama berlaku juga dalam hal semua anak dalam derajat pertama telah meninggal lebih dahulu, dan ahli waris yang diperintahkan untuk satu derajat saja dan untuk keuntungan semua anak-anak si pemikul beban, baik yang telah lahir maupun yang belum lahir, tanpa kekecualian atau hak membedakan umur atau jenis kelamin.
+Bila ahli waris yang dibebani itu meninggal dengan meninggalkan anak-anak dalam derajat pertama dan keturunan seorang anak yang meninggal lebih dahulu, maka sekalian keturunan ini berhak menikmati bagian dari anak yang meninggal lebih dahulu itu sebagai penggantinya. Ketentuan yang sama berlaku juga dalam hal semua anak dalam derajat pertama telah meninggal lebih dahulu, dan ahli waris yang diperintahkan untuk satu derajat saja dan untuk keuntungan semua anak-anak si pemikul beban, baik yang telah lahir maupun yang belum lahir, tanpa kekecualian atau hak membedakan umur atau jenis kelamin.
 
 ## Pasal 976
 
@@ -1948,7 +1948,7 @@ Bila pengelola itu meninggal atau tidak ada, atas permohonan si pemikul beban at
 
 ## Pasal 980
 
-Dalam waktu sebulan setelah meninggalnya orang yang membuat penetapan wasiat seperti diatas, maka atas permohonan pengelola yang telah di angkat, atas permintaan orang-orang yang berkepentingan atau atas tuntutan jawatan Kejaksaan, harus dibuat perincian barang-barang yang merupakan harta peninggalan itu. Bila yang diwasiatkan hanya terdiri dan hibah wasiat saja, maka harus dibuat suatu daftar khusus semua barang-barang yang menjadi bagian harta peninggalan itu. Perincian harta ini atau daftar ini harus memuat anggaran biayanya.
+Dalam waktu sebulan setelah meninggalnya orang yang membuat penetapan wasiat seperti diatas, maka atas permohonan pengelola yang telah di angkat, atas permintaan orang-orang yang berkepentingan atau atas tuntutan jawatan Kejaksaan, harus dibuat perincian barang-barang yang merupakan harta peninggalan itu. Bila yang diwasiatkan hanya terdiri dari hibah wasiat saja, maka harus dibuat suatu daftar khusus semua barang-barang yang menjadi bagian harta peninggalan itu. Perincian harta ini atau daftar ini harus memuat anggaran biayanya.
 
 ## Pasal 981
 
@@ -1976,7 +1976,7 @@ Pengangkatan ahli waris dengan wasiat yang pada bagian ini diperkenankan, tidak 
 
 ## Pasal 987
 
-Ahli waris karena undang-undang atau ahli waris karena surat wasiat dan orang yang mengangkat ahli waris dengan wasiat, dalam hal apa pun tidak boleh mengajukan bantahan kepada ahli waris berharapan berdasarkan tidak adanya pengumuman, pendaftaran atau pembubuhan keterangan seperti yang diperintahkan dalam pasal yang lalu.
+Ahli waris karena undang-undang atau ahli waris karena surat wasiat dari orang yang mengangkat ahli waris dengan wasiat, dalam hal apa pun tidak boleh mengajukan bantahan kepada ahli waris berharapan berdasarkan tidak adanya pengumuman, pendaftaran atau pembubuhan keterangan seperti yang diperintahkan dalam pasal yang lalu.
 
 ## Pasal 988
 
@@ -2032,7 +2032,7 @@ Suatu hibah wasiat berupa bunga, piutang atau tagihan utang lain kepada pihak ke
 
 ## Pasal 1001
 
-Suatu penetapan yang dibuat dengan wasiat, gugur bila ahli waris atau penerima hibah yang ditetapkan itu menolak warisan atau hibah wasiat itu, atau ternyata tidak cakap untuk memanfaatkan hal itu. Bila pada penetapan itu diberikan keuntungan kepada pihak ketiga, maka pemberian keuntungan itu tidak gugul orang yang berhak atas warisan atau hibah wasiat itu, tanpa mengurangi wewenangnya untuk melepaskan din secara utuh dan tak bersyarat dan wansan atau hibah wasiat itu, tetap wajib memberi keuntungan kepada pihak ketiga itu.
+Suatu penetapan yang dibuat dengan wasiat, gugur bila ahli waris atau penerima hibah yang ditetapkan itu menolak warisan atau hibah wasiat itu, atau ternyata tidak cakap untuk memanfaatkan hal itu. Bila pada penetapan itu diberikan keuntungan kepada pihak ketiga, maka pemberian keuntungan itu tidak gugul orang yang berhak atas warisan atau hibah wasiat itu, tanpa mengurangi wewenangnya untuk melepaskan diri secara utuh dan tak bersyarat dan warisan atau hibah wasiat itu, tetap wajib memberi keuntungan kepada pihak ketiga itu.
 
 ## Pasal 1002
 
@@ -2044,7 +2044,7 @@ Selanjutnya pewaris juga harus dianggap telah memberikan hibah wasiat kepada beb
 
 ## Pasal 1004
 
-Pernyataan gugurnya surat-surat wasiat dapat diminta setelah meninggalnya pewaris, karena tidak dilaksanakan persyaratan-persyaratannya. Dalam hal ini, mereka yang kepentingannya telah dipenuhi dengan pernyataan gugur itu, akan mengambil kembali barang-barang itu, bebas dan segala beban dan hipotek, yang sekiranya telah ditempatkan atas barang-barang itu oleh para ahli waris atau penerima hibah yang telah dinyatakan gugur. Mereka bahkan boleh melaksanakan hak-hak itu terhadap pihak ketiga yang mengusai barangbarang tetap itu, seperti terhadap ahli waris atau penerima hibah yang diangkat itu.
+Pernyataan gugurnya surat-surat wasiat dapat diminta setelah meninggalnya pewaris, karena tidak dilaksanakan persyaratan-persyaratannya. Dalam hal ini, mereka yang kepentingannya telah dipenuhi dengan pernyataan gugur itu, akan mengambil kembali barang-barang itu, bebas dari segala beban dan hipotek, yang sekiranya telah ditempatkan atas barang-barang itu oleh para ahli waris atau penerima hibah yang telah dinyatakan gugur. Mereka bahkan boleh melaksanakan hak-hak itu terhadap pihak ketiga yang mengusai barangbarang tetap itu, seperti terhadap ahli waris atau penerima hibah yang diangkat itu.
 
 ## Pasal 1005
 
@@ -2332,7 +2332,7 @@ Bila Balai Harta Peninggalan menolak memberikan persetujuannya pada pemisahan ha
 
 ## Pasal 1076
 
-Bila para ahli waris, atau seorang atau beberapa orang dan mereka, berpendapat bahwa barangbarang tetap dan harta peninggalan itu atau beberapa di antaranya harus dijual, baik untuk kepentingan harta peninggalan itu, untuk membayar utang-utang dan sebagainya, maupun untuk dapat menyelenggarakan pembagian yang baik, maka Pengadilan Negeri setelah mendengar pihak-pihak lain yang berkepentingan atau setelah memanggil mereka secukupnya, dapat memerintahkan penjualan itu sesuai dengan ketentuan-ketentuan Reglemen Acara Perdata; namun bila dilakukan di muka umum, penjualan itu harus dihadiri oleh para wali pengawas dan pengampu pengawas, atau setidak-tidaknya setelah mereka dipanggil secukupnya. Bila salah seorang dan para ahli waris membeli suatu barang tetap, maka hal itu mempunyai akibat yang sama terhadapnya seperti jika dia memperolehnya pada waktu pemisahan harta itu.
+Bila para ahli waris, atau seorang atau beberapa orang dan mereka, berpendapat bahwa barangbarang tetap dan harta peninggalan itu atau beberapa di antaranya harus dijual, baik untuk kepentingan harta peninggalan itu, untuk membayar utang-utang dan sebagainya, maupun untuk dapat menyelenggarakan pembagian yang baik, maka Pengadilan Negeri setelah mendengar pihak-pihak lain yang berkepentingan atau setelah memanggil mereka secukupnya, dapat memerintahkan penjualan itu sesuai dengan ketentuan-ketentuan Reglemen Acara Perdata; namun bila dilakukan di muka umum, penjualan itu harus dihadiri oleh para wali pengawas dan pengampu pengawas, atau setidak-tidaknya setelah mereka dipanggil secukupnya. Bila salah seorang dari para ahli waris membeli suatu barang tetap, maka hal itu mempunyai akibat yang sama terhadapnya seperti jika dia memperolehnya pada waktu pemisahan harta itu.
 
 ## Pasal 1077
 
@@ -2344,11 +2344,11 @@ Ahh-ahli tersebut diangkat oleh mereka yang berkepentingan, atau bila ada persel
 
 ## Pasal 1079
 
-Setelah diatur pemasukan dan utang harta peninggalan yang harus dibayar kepada seorang ahli waris atau lebih atas dasar apa pun juga, maka sisa harta peninggalan itu dan bagian dan tiaptiap ahli waris atau pancang ditentukan. Selanjutnya dengan persetujuan bersama antara orang-orang yang berkepentingan, ditetapkan dengan pembagian, barang-barang mana jatuh pada bagian masing-masing dan bila ada alasan, berapa besar jumlah uang yang harus dibayar untuk membuat sama rata semua bagian. Bila orang-orang yang berkepentingan tidak menyetujui pembagian yang demikian itu, maka diadakan kapling-kapling sebanyak ahli waris atau pancang, dan penunjukan bagian masingmasing dilakukan dengan undian. Pembagian lebih lanjut barang-barang yang dibagikan kepada satu pancang, dilakukan dengan cara yang sama. Segala perselisihan tentang pembuatan kapling-kapling dan bagian-bagian lebih lanjut, atas permohonan orang-orang berkepentingan yang paling siap, diputuskan oleh Pengadilan Negeri menurut peraturan pada Pasal 1075 alinea keempat.
+Setelah diatur pemasukan dan utang harta peninggalan yang harus dibayar kepada seorang ahli waris atau lebih atas dasar apa pun juga, maka sisa harta peninggalan itu dan bagian dari tiaptiap ahli waris atau pancang ditentukan. Selanjutnya dengan persetujuan bersama antara orang-orang yang berkepentingan, ditetapkan dengan pembagian, barang-barang mana jatuh pada bagian masing-masing dan bila ada alasan, berapa besar jumlah uang yang harus dibayar untuk membuat sama rata semua bagian. Bila orang-orang yang berkepentingan tidak menyetujui pembagian yang demikian itu, maka diadakan kapling-kapling sebanyak ahli waris atau pancang, dan penunjukan bagian masingmasing dilakukan dengan undian. Pembagian lebih lanjut barang-barang yang dibagikan kepada satu pancang, dilakukan dengan cara yang sama. Segala perselisihan tentang pembuatan kapling-kapling dan bagian-bagian lebih lanjut, atas permohonan orang-orang berkepentingan yang paling siap, diputuskan oleh Pengadilan Negeri menurut peraturan pada Pasal 1075 alinea keempat.
 
 ## Pasal 1080
 
-Setelah undian, para ahli waris berhak untuk bertukar kapling yang dengan undian menjadi bagian mereka, asalkan hal itu terjadi sebelum penutupan akta pemisahan harta peninggalan itu dan pertukaran itu dicantumkan di dalam akta itu. Penukaran ini mempunyai akibat yang sama seperti jika barang-barang yang dipertukarkan itu diperoleh dari pembagian. Pertukaran demikian dapat juga dilakukan mengenai suatu bagian dan barang-barang yang telah dibagikan, dengan cara dan dengan akibat yang sama antara para ahli wanis yang dapat bertindak bebas atas harta benda mereka.
+Setelah undian, para ahli waris berhak untuk bertukar kapling yang dengan undian menjadi bagian mereka, asalkan hal itu terjadi sebelum penutupan akta pemisahan harta peninggalan itu dan pertukaran itu dicantumkan di dalam akta itu. Penukaran ini mempunyai akibat yang sama seperti jika barang-barang yang dipertukarkan itu diperoleh dari pembagian. Pertukaran demikian dapat juga dilakukan mengenai suatu bagian dari barang-barang yang telah dibagikan, dengan cara dan dengan akibat yang sama antara para ahli waris yang dapat bertindak bebas atas harta benda mereka.
 
 ## Pasal 1081
 
@@ -2360,7 +2360,7 @@ Surat-surat umum mengenai harta peninggalan harus tetap disimpan oleh orang yang
 
 ## Pasal 1083
 
-Tiap-tiap ahli waris dianggap langsung menggantikan pewaris dalam hal memiliki barangbarang yang diperolehnya dengan pembagian atau barang-barang yang dibelinya berdasarkan pasal 1076. Dengan demikian tiada seorang pun di antara para ahli waris dianggap pernah mempunyai hak milik atas barang-barang lain dan harta peninggalan itu.
+Tiap-tiap ahli waris dianggap langsung menggantikan pewaris dalam hal memiliki barangbarang yang diperolehnya dengan pembagian atau barang-barang yang dibelinya berdasarkan pasal 1076. Dengan demikian tiada seorang pun di antara para ahli waris dianggap pernah mempunyai hak milik atas barang-barang lain dari harta peninggalan itu.
 
 ## Pasal 1084
 
@@ -2372,7 +2372,7 @@ Bila seorang ahli waris atau lebih berada dalam keadaan tak mampu untuk membayar
 
 ## Pasal 1086
 
-Tanpa mengurangi kewajiban semua ahli waris untuk membayar kepada sesama ahli waris atau memperhitungkan dengan mereka segala utang mereka kepada harta peninggalan, semua hibah yang telah mereka terima dari pewaris semasa hidupnya harus dimasukkan: 1º. oleh para ahli waris dalam garis ke bawah, baik yang sah maupun yang di luar kawin, baik yang menerima warisan secara murni maupun yang menerima dengan hak utama untuk mengadakan pemerincian, baik yang mendapat hak atas bagian menurut undang-undang maupun yang mendapat lebih dari itu, kecuali jika hibah-hibah itu diberikan dengan pembebasan secara tegas dan pemasukan, atau jika penerima hibah itu dengan akta otentik atau surat wasiat dibebaskan dan kewajiban pemasukan. 2º. oleh para ahli waris lain, baik yang karena kematian maupun yang dengan surat wasiat, tetapi hanya dalam hal pewaris atau penghibah dengan tegas memerintahkan atau mensyaratkan pemasukan itu.
+Tanpa mengurangi kewajiban semua ahli waris untuk membayar kepada sesama ahli waris atau memperhitungkan dengan mereka segala utang mereka kepada harta peninggalan, semua hibah yang telah mereka terima dari pewaris semasa hidupnya harus dimasukkan: 1º. oleh para ahli waris dalam garis ke bawah, baik yang sah maupun yang di luar kawin, baik yang menerima warisan secara murni maupun yang menerima dengan hak utama untuk mengadakan pemerincian, baik yang mendapat hak atas bagian menurut undang-undang maupun yang mendapat lebih dari itu, kecuali jika hibah-hibah itu diberikan dengan pembebasan secara tegas dan pemasukan, atau jika penerima hibah itu dengan akta otentik atau surat wasiat dibebaskan dari kewajiban pemasukan. 2º. oleh para ahli waris lain, baik yang karena kematian maupun yang dengan surat wasiat, tetapi hanya dalam hal pewaris atau penghibah dengan tegas memerintahkan atau mensyaratkan pemasukan itu.
 
 ## Pasal 1087
 
@@ -2392,7 +2392,7 @@ Hibah-hibah yang diberikan kepada seorang suami atau isteri oleh mertuanya, sete
 
 ## Pasal 1091
 
-Pemasukan hanya dilakukan ke dalam harta peninggalan si pemberi hibah, pemasukan itu hanya diwajibkan kepada seorang ahli wanis untuk kepentingan ahli waris yang lain. Tiada pemasukan yang dilakukan untuk kepentingan para penerima hibah wasiat, atau para kreditur terhadap harta peninggalan.
+Pemasukan hanya dilakukan ke dalam harta peninggalan si pemberi hibah, pemasukan itu hanya diwajibkan kepada seorang ahli waris untuk kepentingan ahli waris yang lain. Tiada pemasukan yang dilakukan untuk kepentingan para penerima hibah wasiat, atau para kreditur terhadap harta peninggalan.
 
 ## Pasal 1092
 
@@ -2420,7 +2420,7 @@ Yang tidak perlu dimasukkan ialah: biaya-biaya pemeliharaan dan pendidikan; tunj
 
 ## Pasal 1098
 
-Bunga dan hasil dan apa yang harus dimasukkan, baru terutang sejak hari terbukanya suatu warisan.
+Bunga dan hasil dari apa yang harus dimasukkan, baru terutang sejak hari terbukanya suatu warisan.
 
 ## Pasal 1099
 
@@ -2436,7 +2436,7 @@ Kewajiban membayar tersebut dipikul secara perseorangan, masing-masing menurut b
 
 ## Pasal 1102
 
-Bila barang-barang tetap yang termasuk harta peninggalan dibebani dengan hipotek-hipotek, tiap-tiap sesama ahli waris berhak menuntut agar beban-beban itu dilunasi dengan harta peninggalan itu, dan agar barang-barang itu menjadi bebas dan ikatan itu sebelum pemisahan dimulai. Bila para ahli waris membagi warisan itu dalam keadaan seperti waktu ditinggalkan, barang tetap yang dibebani harus ditaksir atas dasar yang sama seperti barang-barang tetap lainnya; jumlah pokok beban-beban itu harus dikurangkan dan seluruh harga barang, dan ahli waris yang menerima barang tetap tersebut sebagai bagiannya, hanya dialah yang wajib melunasi utang itu untuk para sesama ahli waris dan ia harus menjamin mereka terhadap penagihan utang itu. Bila beban-beban itu hanya melekat pada barang-barang tetap tanpa ikatan perseorangan, tiada sesama ahli waris yang dapat menuntut agar beban itu dilunasi, dan dalam keadaan demikian barang tetap itu dimasukkan dalam pembagian setelah dikurangi dengan jumlah pokok beban-beban itu.
+Bila barang-barang tetap yang termasuk harta peninggalan dibebani dengan hipotek-hipotek, tiap-tiap sesama ahli waris berhak menuntut agar beban-beban itu dilunasi dengan harta peninggalan itu, dan agar barang-barang itu menjadi bebas dari ikatan itu sebelum pemisahan dimulai. Bila para ahli waris membagi warisan itu dalam keadaan seperti waktu ditinggalkan, barang tetap yang dibebani harus ditaksir atas dasar yang sama seperti barang-barang tetap lainnya; jumlah pokok beban-beban itu harus dikurangkan dan seluruh harga barang, dan ahli waris yang menerima barang tetap tersebut sebagai bagiannya, hanya dialah yang wajib melunasi utang itu untuk para sesama ahli waris dan ia harus menjamin mereka terhadap penagihan utang itu. Bila beban-beban itu hanya melekat pada barang-barang tetap tanpa ikatan perseorangan, tiada sesama ahli waris yang dapat menuntut agar beban itu dilunasi, dan dalam keadaan demikian barang tetap itu dimasukkan dalam pembagian setelah dikurangi dengan jumlah pokok beban-beban itu.
 
 ## Pasal 1103
 
@@ -2444,7 +2444,7 @@ Seorang ahli waris yang karena suatu hipotek, telah membayar lebih daripada bagi
 
 ## Pasal 1104
 
-Bila salah seorang dan sesama ahli waris jatuh dalam keadaan miskin, maka bagiannya dalam utang hipotek dibebankan kepada para ahli waris lainnya, menurut perbandingan besarnya bagian masing-masing.
+Bila salah seorang dari sesama ahli waris jatuh dalam keadaan miskin, maka bagiannya dalam utang hipotek dibebankan kepada para ahli waris lainnya, menurut perbandingan besarnya bagian masing-masing.
 
 ## Pasal 1105
 
@@ -2456,7 +2456,7 @@ Bila penerima hibah wasiat telah melunasi utang yang telah membebani barang teta
 
 ## Pasal 1107
 
-Para kreditur kepada orang yang meninggal dan para penerima hibah wasiat boleh menuntut dan para kreditur kepada ahli waris, agar harta peninggalan dipisahkan dan harta ahli waris itu.
+Para kreditur kepada orang yang meninggal dan para penerima hibah wasiat boleh menuntut dari para kreditur kepada ahli waris, agar harta peninggalan dipisahkan dari harta ahli waris itu.
 
 ## Pasal 1108
 
@@ -2476,7 +2476,7 @@ Para kreditur terhadap ahli waris tidak berhak menuntut pemisahan harta peningga
 
 ## Pasal 1112
 
-Pemisahan harta peninggalan dapat dibatalkan; dalam hal ada paksaan; dalam hal ada penipuan yang dilakukan oleh seorang peserta atau lebih; dalam hal ada tindakan yang dirugikan lebih dan seperempat bagiannya. Bila terlewat suatu barang atau lebih yang termasuk harta peninggalan, maka hal itu hanya memberi hak untuk menuntut pemisahan lebih lanjut tentang barang itu.
+Pemisahan harta peninggalan dapat dibatalkan; dalam hal ada paksaan; dalam hal ada penipuan yang dilakukan oleh seorang peserta atau lebih; dalam hal ada tindakan yang dirugikan lebih dari seperempat bagiannya. Bila terlewat suatu barang atau lebih yang termasuk harta peninggalan, maka hal itu hanya memberi hak untuk menuntut pemisahan lebih lanjut tentang barang itu.
 
 ## Pasal 1113
 
@@ -2512,7 +2512,7 @@ Segala pelepasan hak untuk minta pembatalan suatu pemisahan tidaklah berlaku.
 
 ## Pasal 1121
 
-Para keluarga sedarah dalam garis ke atas boleh melakukan pembagian dan pemisahan harta benda mereka, dengan surat wasiat atau dengan akta Notaris, di antara keturunan mereka atau di antara keturunan mereka ini dan suami atau isteri mereka yang hidup terlama.
+Para keluarga sedarah dalam garis ke atas boleh melakukan pembagian dari pemisahan harta benda mereka, dengan surat wasiat atau dengan akta Notaris, di antara keturunan mereka atau di antara keturunan mereka ini dan suami atau isteri mereka yang hidup terlama.
 
 ## Pasal 1122
 
@@ -2524,7 +2524,7 @@ Bila pembagian itu dilakukan bukan di antara semua anak-anak yang masih hidup pa
 
 ## Pasal 1124
 
-Pembagian yang telah dibuat sesuai dengan Pasal 1121, dapat dibantah berdasarkan timbulnya kerugian yang besamya melebihi seperempat bagian. Hal itu dapat juga dibantah, bila pembagian itu dan apa yang telah diberikan lebih dahulu dengan dibebaskan dan pemasukan, telah mengurangi legitieme portie untuk seorang keturunan atau lebih. Tuntutan hukum yang diperbolehkan dalam Pasal ini lewat waktu dengan lampaunya jangka waktu tiga tahun, terhitung dari hari meninggalnya pewaris.
+Pembagian yang telah dibuat sesuai dengan Pasal 1121, dapat dibantah berdasarkan timbulnya kerugian yang besamya melebihi seperempat bagian. Hal itu dapat juga dibantah, bila pembagian itu dan apa yang telah diberikan lebih dahulu dengan dibebaskan dari pemasukan, telah mengurangi legitieme portie untuk seorang keturunan atau lebih. Tuntutan hukum yang diperbolehkan dalam Pasal ini lewat waktu dengan lampaunya jangka waktu tiga tahun, terhitung dari hari meninggalnya pewaris.
 
 ## Pasal 1125
 
@@ -2652,7 +2652,7 @@ Dalam hal debitur atau pemberi gadai tidak memenuhi kewajiban-kewajiban, kreditu
 
 ## Pasal 1155
 
-Bila oleh pihak-pihak yang berjanji tidak disepakati lain, maka jika debitur atau pemberi gadai tidak memenuhi kewajibannya, setelah lampaunya jangka waktu yang ditentukan, atau setelah dilakukan peringatan untuk pemenuhan perjanjian dalam hal tidak ada ketentuan tentang jangka waktu yang pasti, kreditur berhak untuk menjual barang gadainya dihadapan umum menurut kebiasaan-kebiasaan setempat dan dengan persyaratan yang lazim berlaku, dengan tujuan agar jumlah utang itu dengan bunga dan biaya dapat dilunasi dengan hasil penjualan itu. Bila gadai itu terdiri dan barang dagangan atau dan efek-efek yang dapat diperdagangkan dalam bursa, maka penjualannya dapat dilakukan di tempat itu juga, asalkan dengan perantaraan dua orang makelar yang ahli dalam bidang itu.
+Bila oleh pihak-pihak yang berjanji tidak disepakati lain, maka jika debitur atau pemberi gadai tidak memenuhi kewajibannya, setelah lampaunya jangka waktu yang ditentukan, atau setelah dilakukan peringatan untuk pemenuhan perjanjian dalam hal tidak ada ketentuan tentang jangka waktu yang pasti, kreditur berhak untuk menjual barang gadainya dihadapan umum menurut kebiasaan-kebiasaan setempat dan dengan persyaratan yang lazim berlaku, dengan tujuan agar jumlah utang itu dengan bunga dan biaya dapat dilunasi dengan hasil penjualan itu. Bila gadai itu terdiri dari barang dagangan atau dari efek-efek yang dapat diperdagangkan dalam bursa, maka penjualannya dapat dilakukan di tempat itu juga, asalkan dengan perantaraan dua orang makelar yang ahli dalam bidang itu.
 
 ## Pasal 1156
 
@@ -2720,7 +2720,7 @@ Hipotek hanya dapat diberikan dengan akta otentik, kecuali dalam hal yang dengan
 
 ## Pasal 1172
 
-Penjualan, penyerahan dan pemberian bagian dan utang hipotek, hanya dapat dilakukan dengan suatu akta otentik.
+Penjualan, penyerahan dan pemberian bagian dari utang hipotek, hanya dapat dilakukan dengan suatu akta otentik.
 
 ## Pasal 1173
 
@@ -2840,7 +2840,7 @@ Jika suatu hipotek diletakkan atas satu barang tak bergerak dan satu atau bebera
 
 ## Pasal 1202
 
-Pihak ketiga yang menguasai barang itu telah melunasi utangnya baik secara paksa maupun secara sukarela, dan dengan demikian berdasarkan undang-undang ía menggantikan tempat kedudukan hukum kreditur, maka setelah bagiannya dikurangkan sebanding dengan jumlah harga barang-barang yang terikat, ia mempunyai wewenang untuk menerapkan hak hipotek selanjutnya untuk piutang ini atas barang-barang yang sama-sama terikat, atau atas bagian dan barang-barang itu.
+Pihak ketiga yang menguasai barang itu telah melunasi utangnya baik secara paksa maupun secara sukarela, dan dengan demikian berdasarkan undang-undang ía menggantikan tempat kedudukan hukum kreditur, maka setelah bagiannya dikurangkan sebanding dengan jumlah harga barang-barang yang terikat, ia mempunyai wewenang untuk menerapkan hak hipotek selanjutnya untuk piutang ini atas barang-barang yang sama-sama terikat, atau atas bagian dari barang-barang itu.
 
 ## Pasal 1203
 
@@ -2892,11 +2892,11 @@ Pada waktu menentukan besarnya pendaftaran-pendaftaran hipotek, bunga-bunga abad
 
 ## Pasal 1215
 
-Pendaftaran barang-barang wali, pengampu dari seorang suami, untuk kepentingan anak di bawah umur, orang yang berada dalam pengampuan, atau wanita yang sudah kawin, dan pada umumnya semua pendaftaran utang-utang yang timbul dan perikatan-perikatan yang bersyarat, atau perikatan yang besarnya tak tentu, sejauh pendaftaran itu sebagian atau seluruhnya mendapat urutan tingkat yang menguntungkan, tetap dipertahankan atas beban persil yang dijual, sampai ternyata setelah hapusnya perwalian itu, setelah bubamya perkawinan itu, atau setelah perhitungan perikatan bersyarat itu atau perikatan yang tidak tentu itu, apakah para kreditur hipotek berhak atas harga pembelian itu dan sampai jumlah berapa hak mereka semuanya tidak mengurangi ketentuan dalam Pasal 337, sejauh mengenai perwalian atau pengampuan.
+Pendaftaran barang-barang wali, pengampu dari seorang suami, untuk kepentingan anak di bawah umur, orang yang berada dalam pengampuan, atau wanita yang sudah kawin, dan pada umumnya semua pendaftaran utang-utang yang timbul dari perikatan-perikatan yang bersyarat, atau perikatan yang besarnya tak tentu, sejauh pendaftaran itu sebagian atau seluruhnya mendapat urutan tingkat yang menguntungkan, tetap dipertahankan atas beban persil yang dijual, sampai ternyata setelah hapusnya perwalian itu, setelah bubamya perkawinan itu, atau setelah perhitungan perikatan bersyarat itu atau perikatan yang tidak tentu itu, apakah para kreditur hipotek berhak atas harga pembelian itu dan sampai jumlah berapa hak mereka semuanya tidak mengurangi ketentuan dalam Pasal 337, sejauh mengenai perwalian atau pengampuan.
 
 ## Pasal 1216
 
-Pembeli tetap memegang uang pembeliannya sampai jumlah yang tetap membebani persil itu menurut pasal yang lalu, bila hal itu tidak ditentukan lain dalam persyaratan lelang, maka ia wajib membayar bunga dan jumlah uang tersebut di atas kepada penjual atau orang-orang lain yang berhak menurut undang-undang sampai pada saat pembayaran terakhir harga pembelian itu.
+Pembeli tetap memegang uang pembeliannya sampai jumlah yang tetap membebani persil itu menurut pasal yang lalu, bila hal itu tidak ditentukan lain dalam persyaratan lelang, maka ia wajib membayar bunga dari jumlah uang tersebut di atas kepada penjual atau orang-orang lain yang berhak menurut undang-undang sampai pada saat pembayaran terakhir harga pembelian itu.
 
 ## Pasal 1217
 
@@ -2932,7 +2932,7 @@ Para juru simpan hipotek wajib memberi kesempatan kepada siapa pun yang berkehen
 
 ## Pasal 1225
 
-Mereka bertanggung jawab atas kerugian-kerugian yang timbul: karena kelalaian mereka dalam menyimpan surat-surat yang disampaikan kepada mereka dan dalam melakukan pembukuan dan pendaftaran pada waktunya dan secara cermat sebagaimana dituntut dari mereka; karena kelalaian untuk menyebutkan satu pendaftaran atau lebih yang ada dalam surat-surat pernyataan mereka, kecuali bila dalam hal yang terakhir ini kesalahan itu timbul dan keterangan yang kurang sempurna, yang tidak dapat dianggap sebagai kesalahan mereka; dan pencoretan-pencoretan yang dilakukan tanpa penyerahan surat-surat tersebut dalam Pasal 1196 kepada mereka.
+Mereka bertanggung jawab atas kerugian-kerugian yang timbul: karena kelalaian mereka dalam menyimpan surat-surat yang disampaikan kepada mereka dan dalam melakukan pembukuan dan pendaftaran pada waktunya dan secara cermat sebagaimana dituntut dari mereka; karena kelalaian untuk menyebutkan satu pendaftaran atau lebih yang ada dalam surat-surat pernyataan mereka, kecuali bila dalam hal yang terakhir ini kesalahan itu timbul dari keterangan yang kurang sempurna, yang tidak dapat dianggap sebagai kesalahan mereka; dan pencoretan-pencoretan yang dilakukan tanpa penyerahan surat-surat tersebut dalam Pasal 1196 kepada mereka.
 
 ## Pasal 1226
 

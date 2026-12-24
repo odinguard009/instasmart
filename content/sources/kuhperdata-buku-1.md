@@ -88,7 +88,7 @@ Mereka yang ditugaskan untuk menjalankan dinas umum, dianggap bertempat tinggal 
 
 ## Pasal 21
 
-Seorang perempuan yang telah kawin dan tidak pisah meja dan ranjang, tidak mempunyai tempat tinggal lain daripada tempat tinggal suaminya; anak-anak di bawah umur mengikuti tempat tinggal salah satu dan kedua orang tua mereka yang melakukan kekuasaan orang tua atas mereka, atau tempat tinggal wali mereka; orang-orang dewasa yang berada di bawah pengampuan mengikuti tempat tinggal pengampuan mereka.
+Seorang perempuan yang telah kawin dan tidak pisah meja dan ranjang, tidak mempunyai tempat tinggal lain daripada tempat tinggal suaminya; anak-anak di bawah umur mengikuti tempat tinggal salah satu dari kedua orang tua mereka yang melakukan kekuasaan orang tua atas mereka, atau tempat tinggal wali mereka; orang-orang dewasa yang berada di bawah pengampuan mengikuti tempat tinggal pengampuan mereka.
 
 ## Pasal 22
 
@@ -104,7 +104,7 @@ Dalam suatu akta dan terhadap suatu soal tertentu, kedua pihak atau salah satu p
 
 ## Pasal 25
 
-Bila hal sebaliknya tidak disepakati, masing-masing pihak boleh mengubah tempat tinggal yang dipilih untuk dirinya, asalkan tempat tinggal yang baru tidak lebih dan sepuluh pal jauhnya dari tempat tinggal yang lama dan perubahan itu diberitahukan kepada pihak yang lain / pihak lawan.
+Bila hal sebaliknya tidak disepakati, masing-masing pihak boleh mengubah tempat tinggal yang dipilih untuk dirinya, asalkan tempat tinggal yang baru tidak lebih dari sepuluh pal jauhnya dari tempat tinggal yang lama dan perubahan itu diberitahukan kepada pihak yang lain / pihak lawan.
 
 ## Pasal 26
 
@@ -144,11 +144,11 @@ Seorang perempuan tidak diperbolehkan melakukan perkawinan baru, kecuali setelah
 
 ## Pasal 35
 
-Untuk melaksanakan perkawinan, anak sah di bawah umur memerlukan izin kedua orang tuanya. Akan tetapi bila hanya salah seorang dan mereka memberi izin dan yang lainnya telah dipecat dan kekuasaan orang tua atau perwalian atas anak itu, maka Pengadilan Negeri di daerah tempat tinggal anak itu, atas permohonannya, berwenang memberi izin melakukan perkawinan itu, setelah mendengar atau memanggil dengan sah mereka yang izinnya menjadi syarat beserta keluarga sedarah atau keluarga-keluarga semenda. Bila salah satu orang tua telah meninggal atau berada dalam keadaan tak mampu menyatakan kehendaknya, maka izin cukup diperoleh dan orang tua yang lain.
+Untuk melaksanakan perkawinan, anak sah di bawah umur memerlukan izin kedua orang tuanya. Akan tetapi bila hanya salah seorang dari mereka memberi izin dan yang lainnya telah dipecat dan kekuasaan orang tua atau perwalian atas anak itu, maka Pengadilan Negeri di daerah tempat tinggal anak itu, atas permohonannya, berwenang memberi izin melakukan perkawinan itu, setelah mendengar atau memanggil dengan sah mereka yang izinnya menjadi syarat beserta keluarga sedarah atau keluarga-keluarga semenda. Bila salah satu orang tua telah meninggal atau berada dalam keadaan tak mampu menyatakan kehendaknya, maka izin cukup diperoleh dari orang tua yang lain.
 
 ## Pasal 36
 
-Selain izin yang diharuskan dalam pasal yang lalu, anak-anak sah yang belum dewasa memerlukan juga izin dan wali mereka, bila yang melakukan perwalian adalah orang lain daripada bapak atau ibu mereka; bila izin itu diperbolehkan untuk kawin dengan wali itu atau dengan salah satu dan keluarga sedarahnya dalam garis lurus, diperlukan izin dan wali pengawas. Bila wali atau wali pengawas atau bapak atau ibu yang telah dipecat dan kekuasaan orang tua atau perwaliannya, menolak memberi izin atau tidak dapat menyatakan kehendaknya, maka berlakulah alinea kedua pasal yang lalu, asalkan orang tua yang tidak dipecat dan kekuasaan orang tua atau perwaliannya atas anaknya telah memberikan izin itu.
+Selain izin yang diharuskan dalam pasal yang lalu, anak-anak sah yang belum dewasa memerlukan juga izin dan wali mereka, bila yang melakukan perwalian adalah orang lain daripada bapak atau ibu mereka; bila izin itu diperbolehkan untuk kawin dengan wali itu atau dengan salah satu dari keluarga sedarahnya dalam garis lurus, diperlukan izin dan wali pengawas. Bila wali atau wali pengawas atau bapak atau ibu yang telah dipecat dan kekuasaan orang tua atau perwaliannya, menolak memberi izin atau tidak dapat menyatakan kehendaknya, maka berlakulah alinea kedua pasal yang lalu, asalkan orang tua yang tidak dipecat dan kekuasaan orang tua atau perwaliannya atas anaknya telah memberikan izin itu.
 
 ## Pasal 37
 
@@ -160,7 +160,7 @@ Bila bapak dan ibu serta kakek dan nenek si anak tidak ada, atau bila mereka sem
 
 ## Pasal 39
 
-Anak luar kawin yang diakui sah, selama masih di bawah umur, tidak boleh melakukan perkawinan tanpa izin bapak dan ibu yang mengakuinya, sejauh kedua-duanya atau salah seorang masih hidup dan tidak berada dalam keadaan tak mampu menyatakan kehendak mereka. Bila semasa hidup bapak atau ibu yang mengakuinya orang lain yang melakukan perwalian atas anak itu, maka harus pula diperoleh izin dari wali itu atau dan wali pengawas bila izin itu diperlukan untuk perkawinan dengan wali itu sendiri atau dengan salah seorang dan keluarga sedarah dalam garis lurus. Bila terjadi perselisihan pendapat antara mereka yang izinnya diperlukan menurut alinea pertama dan kedua, dan salah seorang atau lebih menolak memberi izin itu, maka Pengadilan Negeri di daerah hukum tempat tinggal anak yang di bawah umur itu, atas permohonan si anak, berkuasa memberi izin untuk melakukan perkawinan, setelah mendengar atau memanggil dengan sah mereka yang izinnya diperlukan. Bila baik bapak ataupun ibu yang mengakui anak di bawah umur itu telah meninggal atau berada dalam keadaan tidak mampu menyatakan kehendaknya, diperlukan izin dari wali dan wali pengawas. Bila kedua-duanya atau salah seorang menolak untuk memberi izin, atau tidak menyatakan pendirian, maka berlaku Pasal 38 alinea kedua, kecuali apa yang ditentukan di situ mengenai keluarga sedarah atau keluarga semenda.
+Anak luar kawin yang diakui sah, selama masih di bawah umur, tidak boleh melakukan perkawinan tanpa izin bapak dan ibu yang mengakuinya, sejauh kedua-duanya atau salah seorang masih hidup dan tidak berada dalam keadaan tak mampu menyatakan kehendak mereka. Bila semasa hidup bapak atau ibu yang mengakuinya orang lain yang melakukan perwalian atas anak itu, maka harus pula diperoleh izin dari wali itu atau dan wali pengawas bila izin itu diperlukan untuk perkawinan dengan wali itu sendiri atau dengan salah seorang dari keluarga sedarah dalam garis lurus. Bila terjadi perselisihan pendapat antara mereka yang izinnya diperlukan menurut alinea pertama dan kedua, dan salah seorang atau lebih menolak memberi izin itu, maka Pengadilan Negeri di daerah hukum tempat tinggal anak yang di bawah umur itu, atas permohonan si anak, berkuasa memberi izin untuk melakukan perkawinan, setelah mendengar atau memanggil dengan sah mereka yang izinnya diperlukan. Bila baik bapak ataupun ibu yang mengakui anak di bawah umur itu telah meninggal atau berada dalam keadaan tidak mampu menyatakan kehendaknya, diperlukan izin dari wali dan wali pengawas. Bila kedua-duanya atau salah seorang menolak untuk memberi izin, atau tidak menyatakan pendirian, maka berlaku Pasal 38 alinea kedua, kecuali apa yang ditentukan di situ mengenai keluarga sedarah atau keluarga semenda.
 
 ## Pasal 40
 
@@ -236,7 +236,7 @@ Bila perkawinan itu belum dilangsungkan dalam waktu satu tahun, terhitung dari w
 
 ## Pasal 58
 
-Janji kawin tidak menimbulkan hak untuk menuntut di muka Hakim berlangsungnya perkawinan, juga tidak menimbulkan hak untuk menuntut penggantian biaya, kerugian dan bunga, akibat tidak dipenuhinya janji itu, semua persetujuan untuk ganti rugi dalam hal ini adalah batal. Akan tetapi, jika pemberitahuan kawin ini telah diikuti oleh suatu pengumuman ,, maka hal itu dapat menjadi dasar untuk menuntut penggantian biaya, kerugian dan bunga berdasarkan kerugian-kerugian yang nyata diderita oleh satu pihak atas barang-barangnya sebagai akibat dan penolakan pihak yang lain; dalam pada itu tak boleh diperhitungkan soal kehilangan keuntungan. Tuntutan ini lewat waktu dengan lampaunya waktu delapan belas bulan, terhitung dari pengumuman perkawinan itu.
+Janji kawin tidak menimbulkan hak untuk menuntut di muka Hakim berlangsungnya perkawinan, juga tidak menimbulkan hak untuk menuntut penggantian biaya, kerugian dan bunga, akibat tidak dipenuhinya janji itu, semua persetujuan untuk ganti rugi dalam hal ini adalah batal. Akan tetapi, jika pemberitahuan kawin ini telah diikuti oleh suatu pengumuman ,, maka hal itu dapat menjadi dasar untuk menuntut penggantian biaya, kerugian dan bunga berdasarkan kerugian-kerugian yang nyata diderita oleh satu pihak atas barang-barangnya sebagai akibat dari penolakan pihak yang lain; dalam pada itu tak boleh diperhitungkan soal kehilangan keuntungan. Tuntutan ini lewat waktu dengan lampaunya waktu delapan belas bulan, terhitung dari pengumuman perkawinan itu.
 
 ## Pasal 59
 
@@ -288,7 +288,7 @@ Bila terjadi pencegahan perkawinan. Pegawai Catatan Sipil tidak diperkenankan un
 
 ## Pasal 71
 
-Sebelum melangsungkan perkawinan, Pegawai Catatan Sipil harus meminta agar kepadanya diperlihatkan : akta kelahiran masing-masing calon suami istri akta yang dibuat oleh Pegawai Catatan Sipil dan didaftarkan dalam daftar izin kawin, atau akta otentik lain yang berisi izin bapak, ibu, kakek, nenek, wali atau wali pengawas, ataupun izin yang diperoleh dan Hakim, dalam hal-hal di mana izin itu diperlukan; Izin itu juga dapat diberikan pada akta perkawinan sendiri; dalam hal perkawinan kedua atau perkawinan berikutnya akta perkawinan suami istri yang dulu, atau akta perceraian, atau salinan surat izin dari Hakim yang diberikan dalam hal pihak lain dan suami atau istri tidak ada; akta yang menunjukkan adanya perantaraan Pengadilan Negeri; akta kematian dan mereka yang seharusnya memberikan izin kawin; bukti, bahwa pengumuman perkawinan itu telah berlangsung tanpa pencegahan di tempat yang disyaratkan menurut Pasal 52 dan berikutnya, ataupun bukti bahwa pencegahan yang dilakukan telah dihentikan; dispensasi yang telah diberikan; izin untuk para perwira dan tentara bawahan yang menjadi syarat untuk melakukan perkawinan.
+Sebelum melangsungkan perkawinan, Pegawai Catatan Sipil harus meminta agar kepadanya diperlihatkan : akta kelahiran masing-masing calon suami istri akta yang dibuat oleh Pegawai Catatan Sipil dan didaftarkan dalam daftar izin kawin, atau akta otentik lain yang berisi izin bapak, ibu, kakek, nenek, wali atau wali pengawas, ataupun izin yang diperoleh dari Hakim, dalam hal-hal di mana izin itu diperlukan; Izin itu juga dapat diberikan pada akta perkawinan sendiri; dalam hal perkawinan kedua atau perkawinan berikutnya akta perkawinan suami istri yang dulu, atau akta perceraian, atau salinan surat izin dari Hakim yang diberikan dalam hal pihak lain dan suami atau istri tidak ada; akta yang menunjukkan adanya perantaraan Pengadilan Negeri; akta kematian dan mereka yang seharusnya memberikan izin kawin; bukti, bahwa pengumuman perkawinan itu telah berlangsung tanpa pencegahan di tempat yang disyaratkan menurut Pasal 52 dan berikutnya, ataupun bukti bahwa pencegahan yang dilakukan telah dihentikan; dispensasi yang telah diberikan; izin untuk para perwira dan tentara bawahan yang menjadi syarat untuk melakukan perkawinan.
 
 ## Pasal 72
 
@@ -348,7 +348,7 @@ Batalnya suatu perkawinan hanya dapat dinyatakan oleh Hakim.
 
 ## Pasal 86
 
-Batalnya suatu perkawinan yang dilakukan bertentangan dengan Pasal 27, dapat dituntut oleh orang yang karena perkawinan sebelumnya terikat dengan salah seorang dan suami istri itu, oleh suami istri itu sendiri, oleh keluarga sedarah dalam garis ke atas, oleh siapa pun yang mempunyai kepentingan dengan batalnya perkawinan itu, dan, oleh Kejaksaan. Bila batalnya perkawinan yang terdahulu dipertanyakan, maka terlebih dahulu harus diputuskan ada tidaknya perkawinan terdahulu itu.
+Batalnya suatu perkawinan yang dilakukan bertentangan dengan Pasal 27, dapat dituntut oleh orang yang karena perkawinan sebelumnya terikat dengan salah seorang dari suami istri itu, oleh suami istri itu sendiri, oleh keluarga sedarah dalam garis ke atas, oleh siapa pun yang mempunyai kepentingan dengan batalnya perkawinan itu, dan, oleh Kejaksaan. Bila batalnya perkawinan yang terdahulu dipertanyakan, maka terlebih dahulu harus diputuskan ada tidaknya perkawinan terdahulu itu.
 
 ## Pasal 87
 
@@ -388,7 +388,7 @@ Suatu perkawinan, walaupun telah dinyatakan batal, mempunyai segala akibat perda
 
 ## Pasal 96
 
-Bila itikad baik hanya ada pada salah seorang dan suami isteri, maka perkawinan itu hanya mempunyai akibat-akibat perdata yang menguntungkan pihak yang beritikad baik itu dan bagi anak-anak yang lahir dan perkawinan itu. Suami atau isteri yang beritikad buruk boleh dijatuhi hukuman mengganti biaya, kerugian dan bunga terhadap pihak yang lain.
+Bila itikad baik hanya ada pada salah seorang dari suami isteri, maka perkawinan itu hanya mempunyai akibat-akibat perdata yang menguntungkan pihak yang beritikad baik itu dan bagi anak-anak yang lahir dan perkawinan itu. Suami atau isteri yang beritikad buruk boleh dijatuhi hukuman mengganti biaya, kerugian dan bunga terhadap pihak yang lain.
 
 ## Pasal 97
 
@@ -496,7 +496,7 @@ Berkenaan dengan beban-beban, maka harta bersama itu meliputi semua utang yang d
 
 ## Pasal 122
 
-Semua penghasilan dan pendapatan, begitu pula semua keuntungan-keuntungan dan kerugiankerugian yang diperoleh selama perkawinan, juga menjadi keuntungan dan kerugian harta bersama itu.
+Semua penghasilan dan pendapatan, begitu pula semua keuntungan-keuntungan dari kerugiankerugian yang diperoleh selama perkawinan, juga menjadi keuntungan dari kerugian harta bersama itu.
 
 ## Pasal 123
 
@@ -508,7 +508,7 @@ Hanya suami saja yang boleh mengurus harta bersama itu. Dia boleh menjualnya, me
 
 ## Pasal 125
 
-Bila si suami tidak ada, atau berada dalam keadaan tidak mungkin untuk menyatakan kehendaknya, sedangkan hal ini dibutuhkan segera, maka si isteri boleh mengikatkan atau memindahtangankan barang-barang dan harta bersama itu, setelah dikuasakan untuk itu oleh Pengadilan Negeri.
+Bila si suami tidak ada, atau berada dalam keadaan tidak mungkin untuk menyatakan kehendaknya, sedangkan hal ini dibutuhkan segera, maka si isteri boleh mengikatkan atau memindahtangankan barang-barang dari harta bersama itu, setelah dikuasakan untuk itu oleh Pengadilan Negeri.
 
 ## Pasal 126
 
@@ -516,7 +516,7 @@ Harta bersama bubar demi hukum: karena kematian; karena perkawinan atas izin hak
 
 ## Pasal 127
 
-Setelah salah seorang dan suami isteri meninggal, maka bila ada meninggalkan anak yang masih di bawah umur, pihak yang hidup terlama wajib untuk mengadakan pendaftaran harta benda yang merupakan harta bersama dalam waktu empat bulan. Pendaftaran harta bersama itu boleh dilakukan di bawah tangan, tetapi harus dihadiri oleh wali pengawas. Bila pendaftaran harta bersama itu tidak diadakan, gabungan harta bersama berlangsung terus untuk keuntungan si anak yang masih di bawah umur dan sekali-kali tidak boleh merugikannya.
+Setelah salah seorang dari suami isteri meninggal, maka bila ada meninggalkan anak yang masih di bawah umur, pihak yang hidup terlama wajib untuk mengadakan pendaftaran harta benda yang merupakan harta bersama dalam waktu empat bulan. Pendaftaran harta bersama itu boleh dilakukan di bawah tangan, tetapi harus dihadiri oleh wali pengawas. Bila pendaftaran harta bersama itu tidak diadakan, gabungan harta bersama berlangsung terus untuk keuntungan si anak yang masih di bawah umur dan sekali-kali tidak boleh merugikannya.
 
 ## Pasal 128
 
@@ -536,7 +536,7 @@ Suami atau isteri, setelah pemisahan dan pembagian seluruh harta bersama, tidak 
 
 ## Pasal 132
 
-Isteri berhak melepaskan haknya atas harta bersama; segala perjanjian yang bertentangan dengan ketentuan ini batal; sekali melepaskan haknya, dia tidak boleh menuntut kembali apa pun dari harta bersama, kecuali kain seprai dan pakaian pribadinya. Dengan pelepasan ini dia dibebaskan dan kewajiban untuk ikut membayar utang-utang harta bersama. Tanpa mengurangi hak para kreditur atas harta bersama, si isteri tetap wajib untuk melunasi utang-utang yang dari pihaknya telah jatuh ke dalam harta bersama; hal ini tidak mengurangi haknya untuk minta penggantian seluruhnya kepada suaminya atau ahli warisnya.
+Isteri berhak melepaskan haknya atas harta bersama; segala perjanjian yang bertentangan dengan ketentuan ini batal; sekali melepaskan haknya, dia tidak boleh menuntut kembali apa pun dari harta bersama, kecuali kain seprai dan pakaian pribadinya. Dengan pelepasan ini dia dibebaskan dari kewajiban untuk ikut membayar utang-utang harta bersama. Tanpa mengurangi hak para kreditur atas harta bersama, si isteri tetap wajib untuk melunasi utang-utang yang dari pihaknya telah jatuh ke dalam harta bersama; hal ini tidak mengurangi haknya untuk minta penggantian seluruhnya kepada suaminya atau ahli warisnya.
 
 ## Pasal 133
 
@@ -556,7 +556,7 @@ Isteri yang telah menarik pada dirinya tidak berhak melepaskan diri dari harta b
 
 ## Pasal 137
 
-Isteri yang telah menghilangkan atau menggelapkan barang-barang dan harta bersama, tetap berada dalam penggabungan meskipun telah melepaskan dirinya; hal yang sama berlaku bagi para ahli warisnya.
+Isteri yang telah menghilangkan atau menggelapkan barang-barang dari harta bersama, tetap berada dalam penggabungan meskipun telah melepaskan dirinya; hal yang sama berlaku bagi para ahli warisnya.
 
 ## Pasal 138
 
@@ -564,7 +564,7 @@ Dalam hal gabungan harta bersama berakhir karena kematian si isteri para ahli wa
 
 ## Pasal 139
 
-Para calon suami isteri dengan perjanjian kawin dapat menyimpang dan peraturan undangundang mengenai harta bersama asalkan hal itu tidak bertentangan dengan tata susila yang baik atau dengan tata tertib umum dan diindahkan pula ketentuan-ketentuan berikut.
+Para calon suami isteri dengan perjanjian kawin dapat menyimpang dari peraturan undangundang mengenai harta bersama asalkan hal itu tidak bertentangan dengan tata susila yang baik atau dengan tata tertib umum dan diindahkan pula ketentuan-ketentuan berikut.
 
 ## Pasal 140
 
@@ -584,7 +584,7 @@ Mereka tidak boleh membuat perjanjian dengan kata-kata sepintas lalu, bahwa ikat
 
 ## Pasal 144
 
-Tidak adanya gabungan harta bersama tidak berarti tidak adanya keuntungan dan kerugian bersama, kecuali jika hal mi ditiadakan secara tegas. Penggabungan keuntungan dan kerugian diatur dalam Bagian 2 bab ini.
+Tidak adanya gabungan harta bersama tidak berarti tidak adanya keuntungan dari kerugian bersama, kecuali jika hal mi ditiadakan secara tegas. Penggabungan keuntungan dari kerugian diatur dalam Bagian 2 bab ini.
 
 ## Pasal 145
 
@@ -616,7 +616,7 @@ Anak di bawah umur yang memenuhi syarat-syarat untuk melakukan perkawinan, juga 
 
 ## Pasal 152
 
-Ketentuan yang tercantum dalam perjanjian kawin, yang menyimpang dan harta bersama menurut undang-undang, seluruhnya atau sebagian, tidak akan berlaku bagi pihak ketiga sebelum hari pendaftaran ketentuan-ketentuan itu dalam daftar umum, yang harus diselenggarakan di kepaniteraan pada Pengadilan Negeri, yang di daerah hukumnya perkawinan itu dilangsungkan. atau kepaniteraan di mana akta perkawinan itu didaftarkan, jika perkawinan berlangsung di luar negeri.
+Ketentuan yang tercantum dalam perjanjian kawin, yang menyimpang dari harta bersama menurut undang-undang, seluruhnya atau sebagian, tidak akan berlaku bagi pihak ketiga sebelum hari pendaftaran ketentuan-ketentuan itu dalam daftar umum, yang harus diselenggarakan di kepaniteraan pada Pengadilan Negeri, yang di daerah hukumnya perkawinan itu dilangsungkan. atau kepaniteraan di mana akta perkawinan itu didaftarkan, jika perkawinan berlangsung di luar negeri.
 
 ## Pasal 153
 
@@ -628,19 +628,19 @@ Perjanjian kawin, demikian pula hibah-hibah yang berkenaan dengan perkawinan, ti
 
 ## Pasal 155
 
-Bila para calon suami isteri hanya memperjanjikan, bahwa harus ada gabungan keuntungan dan kerugian, maka persyaratan mi menutup jalan untuk mengadakan gabungan harta bersama secara menyeluruh menurut undang-undang dan segala keuntungan yang diperoleh suami isteri selama perkawinan harus dibagi antara mereka, sedangkan segala kerugian harus dipikul bersama, bila gabungan harta bersama bubar.
+Bila para calon suami isteri hanya memperjanjikan, bahwa harus ada gabungan keuntungan dari kerugian, maka persyaratan mi menutup jalan untuk mengadakan gabungan harta bersama secara menyeluruh menurut undang-undang dan segala keuntungan yang diperoleh suami isteri selama perkawinan harus dibagi antara mereka, sedangkan segala kerugian harus dipikul bersama, bila gabungan harta bersama bubar.
 
 ## Pasal 156
 
-Masing-masing dan suami isteri mendapat separuh keuntungan dan memikul separuh kerugian, bila mengenai hal itu dalam perjanjian kawin tidak ada ketentuan-ketentuan lain.
+Masing-masing dan suami isteri mendapat separuh keuntungan dari memikul separuh kerugian, bila mengenai hal itu dalam perjanjian kawin tidak ada ketentuan-ketentuan lain.
 
 ## Pasal 157
 
-Yang dianggap sebagai keuntungan pada harta bersama suami isteri ialah bertambahnya harta kekayaan mereka, berdua, yang selama perkawinan timbul dan hasil harta kekayaan mereka dan pendapatan masing-masing, dan usaha dan kerajinan masing-masing dan penabungan pendapatan yang tidak dihabiskan, yang dianggap sebagai kerugian ialah berkurangnya harta benda itu akibat pengeluaran yang lebih tinggi dan pendapatan.
+Yang dianggap sebagai keuntungan pada harta bersama suami isteri ialah bertambahnya harta kekayaan mereka, berdua, yang selama perkawinan timbul dari hasil harta kekayaan mereka dan pendapatan masing-masing, dan usaha dan kerajinan masing-masing dan penabungan pendapatan yang tidak dihabiskan, yang dianggap sebagai kerugian ialah berkurangnya harta benda itu akibat pengeluaran yang lebih tinggi dan pendapatan.
 
 ## Pasal 158
 
-Apa saja yang diperoleh seorang suami atau isteri selama perkawinan dan warisan, wasiat atau hibah, entah berasal dan keluarga entah dan orang lain, tidak termasuk keuntungan, dengan tidak mengurangi ketentuan Pasal 167.
+Apa saja yang diperoleh seorang suami atau isteri selama perkawinan dan warisan, wasiat atau hibah, entah berasal dari keluarga entah dan orang lain, tidak termasuk keuntungan, dengan tidak mengurangi ketentuan Pasal 167.
 
 ## Pasal 159
 
@@ -648,7 +648,7 @@ Barang-barang tetap dan efek-efek yang dibeli selama perkawinan, atas nama siapa
 
 ## Pasal 160
 
-Naik atau turunnya harga barang salah seorang dan suami isteri itu, tidak dihitung sebagai keuntungan atau kerugian bersama.
+Naik atau turunnya harga barang salah seorang dari suami isteri itu, tidak dihitung sebagai keuntungan atau kerugian bersama.
 
 ## Pasal 161
 
@@ -660,15 +660,15 @@ Kerusakan atau pengurangan karena kebakaran, kebanjiran, hanyut atau lain sebaga
 
 ## Pasal 163
 
-Semua utang kedua suami isteri itu bersama-sama, yang dibuat selama perkawinan, harus dihitung sebagai kerugian bersama. Apa yang dirampas akibat kejahatan salah seorang dan suami isteri itu, tidak termasuk kerugian bersama itu.
+Semua utang kedua suami isteri itu bersama-sama, yang dibuat selama perkawinan, harus dihitung sebagai kerugian bersama. Apa yang dirampas akibat kejahatan salah seorang dari suami isteri itu, tidak termasuk kerugian bersama itu.
 
 ## Pasal 164
 
-Perjanjian, bahwa antara suami isteri hanya akan ada gabungan penghasilan dan pendapatan saja, mengandung arti secara diam-diam bahwa tiada gabungan harta bersama secara menyeluruh menurut undang-undang dan tiada pula gabungan keuntungan dan kerugian.
+Perjanjian, bahwa antara suami isteri hanya akan ada gabungan penghasilan dan pendapatan saja, mengandung arti secara diam-diam bahwa tiada gabungan harta bersama secara menyeluruh menurut undang-undang dan tiada pula gabungan keuntungan dari kerugian.
 
 ## Pasal 165
 
-Barang-barang bergerak kepunyaan masing-masing suami isteri sewaktu melakukan perkawinan, harus dinyatakan dengan tegas dalam akta perjanjian kawin sendiri, atau dalam surat pertelaan yang ditandatangani oleh Notaris dan para pihak yang berjanji, dan dilekatkan pada akta asli perjanjian kawin, yang di dalamnya harus tercantum hal itu, baik jika gabungan keuntungan dan kerugian saja yang dipersyaratkan, maupun jika dipersyaratkan gabungan penghasilan dan pendapatan seperti yang diuraikan dalam Pasal 155 dan Pasal 164; tanpa bukti ini barang-barang bergerak itu dianggap sebagai keuntungan.
+Barang-barang bergerak kepunyaan masing-masing suami isteri sewaktu melakukan perkawinan, harus dinyatakan dengan tegas dalam akta perjanjian kawin sendiri, atau dalam surat pertelaan yang ditandatangani oleh Notaris dan para pihak yang berjanji, dan dilekatkan pada akta asli perjanjian kawin, yang di dalamnya harus tercantum hal itu, baik jika gabungan keuntungan dari kerugian saja yang dipersyaratkan, maupun jika dipersyaratkan gabungan penghasilan dan pendapatan seperti yang diuraikan dalam Pasal 155 dan Pasal 164; tanpa bukti ini barang-barang bergerak itu dianggap sebagai keuntungan.
 
 ## Pasal 166
 
@@ -696,7 +696,7 @@ Hibah-hibah itu dapat diberikan dengan persyaratan-persyaratan, yang pelaksanaan
 
 ## Pasal 172
 
-Hibah yang terdiri dan barang-barang yang telah ada dan tertentu tidak dapat ditarik kembali, kecuali jika tidak dipenuhi persyaratan-persyaratan Hibah itu.
+Hibah yang terdiri dari barang-barang yang telah ada dan tertentu tidak dapat ditarik kembali, kecuali jika tidak dipenuhi persyaratan-persyaratan Hibah itu.
 
 ## Pasal 173
 
@@ -708,11 +708,11 @@ Hibah yang terdiri dari barang-barang yang telah ada dan terinci secara tertentu
 
 ## Pasal 175
 
-Tiada hibah seluruh atau sebagian dan warisan si penghibah, yang diberikan dalam perjanjian kawin, baik yang diberikan oleh yang seorang dan suami isteri kepada yang lain, maupun yang diberikan secara timbal balik, akan beralih kepada anak-anak yang lahir dan perkawinan mereka, bila yang diberi hibah meninggal sebelum si penghibah.
+Tiada hibah seluruh atau sebagian dari warisan si penghibah, yang diberikan dalam perjanjian kawin, baik yang diberikan oleh yang seorang dan suami isteri kepada yang lain, maupun yang diberikan secara timbal balik, akan beralih kepada anak-anak yang lahir dan perkawinan mereka, bila yang diberi hibah meninggal sebelum si penghibah.
 
 ## Pasal 176
 
-Baik dalam penjanjian kawin, maupun dengan akta Notaris tersendiri, yang dibuat sebelum pelaksanaan perkawinan, pihak ketiga boleh memberikan hibah, yang menurut pendapat mereka pantas diberikan kepada kedua calon suami isteri atau kepada salah seorang dan mereka, dengan tidak mengurangi kemungkinan untuk mengurangi hibah itu bila dengan hibah itu orang yang mempunyai hak atas suatu bagian menurut undang-undang dirugikan.
+Baik dalam penjanjian kawin, maupun dengan akta Notaris tersendiri, yang dibuat sebelum pelaksanaan perkawinan, pihak ketiga boleh memberikan hibah, yang menurut pendapat mereka pantas diberikan kepada kedua calon suami isteri atau kepada salah seorang dari mereka, dengan tidak mengurangi kemungkinan untuk mengurangi hibah itu bila dengan hibah itu orang yang mempunyai hak atas suatu bagian menurut undang-undang dirugikan.
 
 ## Pasal 177
 
@@ -720,7 +720,7 @@ Bila hibah-hibah itu diberikan dalam perjanjian kawin, maka untuk berlakunya sec
 
 ## Pasal 178
 
-Suatu hibah yang terdiri dan seluruh atau sebagian warisan si penghibah, meskipun diberikan hanya untuk kedua suami isteri atau untuk salah seorang dan mereka, selalu dianggap diberikan untuk anak-anak dan keturunan mereka, bila si penghibah hidup lebih lama daripada yang diberi hibah, dan bila dalam akta tidak ditentukan lain. Hibah seperti itu hapus, bila si penghibah hidup lebih lama daripada anak-anak dan keturunan mereka selanjutnya yang diberi hibah.
+Suatu hibah yang terdiri dari seluruh atau sebagian warisan si penghibah, meskipun diberikan hanya untuk kedua suami isteri atau untuk salah seorang dari mereka, selalu dianggap diberikan untuk anak-anak dan keturunan mereka, bila si penghibah hidup lebih lama daripada yang diberi hibah, dan bila dalam akta tidak ditentukan lain. Hibah seperti itu hapus, bila si penghibah hidup lebih lama daripada anak-anak dan keturunan mereka selanjutnya yang diberi hibah.
 
 ## Pasal 179
 
@@ -732,11 +732,11 @@ Juga dalam perkawinan kedua dan berikutnya,menurut hukum ada gabungan harta bend
 
 ## Pasal 181
 
-Akan tetapi pada perkawinan kedua atau berikutnya, bila ada anak dan keturunan dan perkawinan yang sebelumnya, suami atau isteri yang baru, oleh percampuran harta dan utangutang pada suatu gabungan, tidak boleh memperoleh keuntungan yang lebih besar daripada jumlah bagian terkecil yang diperoleh seorang anak atau bila anak itu telah meninggal lebih dahulu, oleh turunannya dalam penggantian ahli waris, dengan ketentuan, bahwa keuntungan ini sekali-kali tidak boleh melebihi seperempat bagian dan harta benda suami atau isteri yang kawin lagi itu. Anak-anak dan perkawinan terdahulu atau keturunan mereka, pada waktu terbukanya warisan dan suami atau isteri yang kawin lagi berhak menuntut pemotongan atau pengurangan; dan apa yang melebihi bagian yang diperkenankan, masuk ke dalam warisan itu.
+Akan tetapi pada perkawinan kedua atau berikutnya, bila ada anak dan keturunan dan perkawinan yang sebelumnya, suami atau isteri yang baru, oleh percampuran harta dan utangutang pada suatu gabungan, tidak boleh memperoleh keuntungan yang lebih besar daripada jumlah bagian terkecil yang diperoleh seorang anak atau bila anak itu telah meninggal lebih dahulu, oleh turunannya dalam penggantian ahli waris, dengan ketentuan, bahwa keuntungan ini sekali-kali tidak boleh melebihi seperempat bagian dari harta benda suami atau isteri yang kawin lagi itu. Anak-anak dari perkawinan terdahulu atau keturunan mereka, pada waktu terbukanya warisan dan suami atau isteri yang kawin lagi berhak menuntut pemotongan atau pengurangan; dan apa yang melebihi bagian yang diperkenankan, masuk ke dalam warisan itu.
 
 ## Pasal 182
 
-Suami atau isteri, yang mempunyai anak-anak dan perkawinan yang terdahulu dan melakukan perkawinan berikutnya, tidak boleh menyediakan kepada suami atau isteri yang baru, dengan perjanjian kawin itu, keuntungan-keuntungan yang lebih daripada yang tersebut dalam pasal sebelum ini.
+Suami atau isteri, yang mempunyai anak-anak dari perkawinan yang terdahulu dan melakukan perkawinan berikutnya, tidak boleh menyediakan kepada suami atau isteri yang baru, dengan perjanjian kawin itu, keuntungan-keuntungan yang lebih daripada yang tersebut dalam pasal sebelum ini.
 
 ## Pasal 183
 
@@ -744,7 +744,7 @@ Suami isteri tidak diperkenankan dengan cara yang berliku-liku saling memberi hi
 
 ## Pasal 184
 
-Yang dimaksud dengan hibah yang diberikan kepada perantara ialah hibah yang diberikan oleh seorang suami atau isteri kepada semua anak atau salah seorang anak dan perkawinan terdahulu isteri atau suaminya, demikian pula hibah yang diberikan kepada keluarga sedarah penghibah dan pada waktu penghibahan diperkirakan akan menjadi warisan isteri atau suami penghibah itu, meskipun suami atau isteri penghibah ini mungkin tidak hidup lebih lama dan penerima hibah.
+Yang dimaksud dengan hibah yang diberikan kepada perantara ialah hibah yang diberikan oleh seorang suami atau isteri kepada semua anak atau salah seorang anak dari perkawinan terdahulu isteri atau suaminya, demikian pula hibah yang diberikan kepada keluarga sedarah penghibah dan pada waktu penghibahan diperkirakan akan menjadi warisan isteri atau suami penghibah itu, meskipun suami atau isteri penghibah ini mungkin tidak hidup lebih lama dan penerima hibah.
 
 ## Pasal 184a
 
@@ -752,7 +752,7 @@ Pasal-pasal 181-184, dalam hal suami isteri yang kawin kembali satu sama lain, t
 
 ## Pasal 185
 
-Juga jika ada anak-anak dan perkawinan yang dulu, maka keuntungan dan kerugian harus dibagi rata antara suami isteri, kecuali bila peraturan tentang itu ditiadakan atau diubah oleh perjanjian kawin.
+Juga jika ada anak-anak dari perkawinan yang dulu, maka keuntungan dari kerugian harus dibagi rata antara suami isteri, kecuali bila peraturan tentang itu ditiadakan atau diubah oleh perjanjian kawin.
 
 ## Pasal 186
 
@@ -820,7 +820,7 @@ Tuntutan itu harus segera ditolak, bila pihak tergugat, setelah tiga kali dan bu
 
 ## Pasal 202
 
-Bila pihak tergugat menyetujui tuntutan, Pengadilan Negeri harus memerintahkan, agar suami isteri itu secara pribadi bersama-sama menghadap seorang atau lebih hakim anggota, yang akan berusaha mendamaikan mereka. Bila usaha itu tidak berhasil, Hakim harus memerintahkan untuk kembali lagi, paling cepat tiga bulan dan paling lambat enam bulan setelah pertama kali menghadap. Bila ada alasan yang sah untuk tidak menghadap maka anggota atau para anggota yang ditunjuk itu harus pergi ke rumah suami isteri itu. Bila salah seorang dari suami isteri, atau kedua-duanya, bertempat tinggal di luar daerah hukum Pengadilan Negeri yang kepadanya permohonan diajukan, maka Pengadilan Negeri itu boleh meminta Pengadilan Negeri yang di daerah hukumnya kedua suami isteri itu bertempat tinggal untuk melakukan tindakan-tindakan tersebut dalam tiga alinea terdahulu. Pengadilan Negeri ini akan membuat berita acara tentang tindakan-tindakan yang dilakukannya dan segera mengirimkannya kepada Pengadilan Negeri tersebut pertama. Bila salah seorang dan suami isteri, atau kedua-duanya bertempat tinggal di luar Indonesia, Pengadilan Negeri boleh meminta kepada seorang pejabat Pengadilan di negara tempat mereka berdiam, untuk melakukan tindakan-tindakan tersebut dalam alinea satu dan dua, atau memerintahkannya kepada Pegawai Perwakilan Indonesia di tempat tinggal suami isteri itu. Berita Acara mengenai hal itu dikirimkan kepada Pengadilan Negeri itu.
+Bila pihak tergugat menyetujui tuntutan, Pengadilan Negeri harus memerintahkan, agar suami isteri itu secara pribadi bersama-sama menghadap seorang atau lebih hakim anggota, yang akan berusaha mendamaikan mereka. Bila usaha itu tidak berhasil, Hakim harus memerintahkan untuk kembali lagi, paling cepat tiga bulan dan paling lambat enam bulan setelah pertama kali menghadap. Bila ada alasan yang sah untuk tidak menghadap maka anggota atau para anggota yang ditunjuk itu harus pergi ke rumah suami isteri itu. Bila salah seorang dari suami isteri, atau kedua-duanya, bertempat tinggal di luar daerah hukum Pengadilan Negeri yang kepadanya permohonan diajukan, maka Pengadilan Negeri itu boleh meminta Pengadilan Negeri yang di daerah hukumnya kedua suami isteri itu bertempat tinggal untuk melakukan tindakan-tindakan tersebut dalam tiga alinea terdahulu. Pengadilan Negeri ini akan membuat berita acara tentang tindakan-tindakan yang dilakukannya dan segera mengirimkannya kepada Pengadilan Negeri tersebut pertama. Bila salah seorang dari suami isteri, atau kedua-duanya bertempat tinggal di luar Indonesia, Pengadilan Negeri boleh meminta kepada seorang pejabat Pengadilan di negara tempat mereka berdiam, untuk melakukan tindakan-tindakan tersebut dalam alinea satu dan dua, atau memerintahkannya kepada Pegawai Perwakilan Indonesia di tempat tinggal suami isteri itu. Berita Acara mengenai hal itu dikirimkan kepada Pengadilan Negeri itu.
 
 ## Pasal 203
 
@@ -836,7 +836,7 @@ Perkawinan itu dibubarkan oleh putusan tersebut dan pendaftarannya dalam daftar-
 
 ## Pasal 206
 
-Pembubaran perkawinan tidak mengurangi akibat-akibat yang diatur dalam Pasal 222 sampai dengan Pasal 228 dan Pasal 231 yang berdasarkan Pasal 246 juga berlaku terhadap pisah meja dan ranjang, dan juga tidak mengurangi syarat-syarat, yang berdasarkan permufakatan berkenaan dengan pasal 237, telah ditetapkan oleh suami isteri itu, baik terhadap diri mereka maupun terhadap pemeliharaan dan pendidikan anak-anak. Pada waktu memutuskan pisah meja dan ranjang itu, Hakim mengangkat salah seorang dan antara orang tua yang telah melakukan kekuasaan orang tua sebagai wali. Atas permohonan kedua orang tua atau salah seorang dan mereka, Pengadilan Negeri berdasarkan keadaan yang timbul setelah putusan pembubaran perkawinan mempunyai kekuatan hukum yang pasti, boleh mengubah penetapan yang telah diberikan berdasarkan alinea yang lalu, dan persyaratan-persyaratan terhadap anak-anak seperti yang termaksud dalam alinea pertama, setelah mendengar atau memanggil dengan sah para orang tua, wali pengawasnya dan keluarga sedarah atau semenda dan anak-anak yang masih di bawah umur. Boleh dinyatakan, bahwa penetapan ini dapat segera dilaksanakan, meskipun ada perlawanan atau banding dengan atau tanpa jaminan. Pemeriksaan terhadap orang tua dan wali pengawas yang bertempat tinggal di luar daerah hukum Pengadilan Negeri itu, boleh dilimpahkan kepada Pengadilan Negeri di tempat tinggal atau tempat kediaman mereka, yang akan menyampaikan berita acara tentang hal itu kepada Pengadilan Negeri tersebut pertama. Pemanggilan para orang tua dan wali pengawas dilakukan dengan cara seperti yang ditentukan dalam Pasal 333 terhadap keluarga sedarah dan semenda. Mereka dapat mewakilkan diri dengan cara seperti yang ditentukan dalam Pasal 334. Salah satu dari kedua orang tua yang tidak mengajukan permohonan dan yang tidak menghadap atas panggilan boleh mengadakan perlawanan dalam waktu tiga puluh hari setelah suatu penetapan atau suatu akta yang dibuat berdasarkan hal itu atau untuk pelaksanaan penetapan itu, disampaikan kepada orang tua itu sendiri, atau setelah dia melakukan suatu perbuatan yang tak dapat tidak memberi kesimpulan, bahwa dia telah mengerti tentang penetapan itu atau tentang pelaksanaannya yang dimulai. Orang tua yang permohonannya telah ditolak, dan orang tua yang kendati melakukan perlawanan telah dinyatakan salah, demikian pula yang perlawanannya telah ditolak, boleh mohon banding dalam waktu tiga puluh hari setelah keputusan diucapkan. Bila anak yang belum dewasa belum benar-benar berada dalam kekuasaan orang yang berdasarkan salah satu ketentuan pasal ini ditugaskan menjadi wali, maka dalam putusan itu atau dalam penetapan harus diperintahkan juga penyerahan anak-anak itu. Ketentuanketentuan alinea kedua, ketiga, keempat dan kelima Pasal 319h berlaku terhadap hal ini.
+Pembubaran perkawinan tidak mengurangi akibat-akibat yang diatur dalam Pasal 222 sampai dengan Pasal 228 dan Pasal 231 yang berdasarkan Pasal 246 juga berlaku terhadap pisah meja dan ranjang, dan juga tidak mengurangi syarat-syarat, yang berdasarkan permufakatan berkenaan dengan pasal 237, telah ditetapkan oleh suami isteri itu, baik terhadap diri mereka maupun terhadap pemeliharaan dan pendidikan anak-anak. Pada waktu memutuskan pisah meja dan ranjang itu, Hakim mengangkat salah seorang dari antara orang tua yang telah melakukan kekuasaan orang tua sebagai wali. Atas permohonan kedua orang tua atau salah seorang dari mereka, Pengadilan Negeri berdasarkan keadaan yang timbul setelah putusan pembubaran perkawinan mempunyai kekuatan hukum yang pasti, boleh mengubah penetapan yang telah diberikan berdasarkan alinea yang lalu, dan persyaratan-persyaratan terhadap anak-anak seperti yang termaksud dalam alinea pertama, setelah mendengar atau memanggil dengan sah para orang tua, wali pengawasnya dan keluarga sedarah atau semenda dan anak-anak yang masih di bawah umur. Boleh dinyatakan, bahwa penetapan ini dapat segera dilaksanakan, meskipun ada perlawanan atau banding dengan atau tanpa jaminan. Pemeriksaan terhadap orang tua dan wali pengawas yang bertempat tinggal di luar daerah hukum Pengadilan Negeri itu, boleh dilimpahkan kepada Pengadilan Negeri di tempat tinggal atau tempat kediaman mereka, yang akan menyampaikan berita acara tentang hal itu kepada Pengadilan Negeri tersebut pertama. Pemanggilan para orang tua dan wali pengawas dilakukan dengan cara seperti yang ditentukan dalam Pasal 333 terhadap keluarga sedarah dan semenda. Mereka dapat mewakilkan diri dengan cara seperti yang ditentukan dalam Pasal 334. Salah satu dari kedua orang tua yang tidak mengajukan permohonan dan yang tidak menghadap atas panggilan boleh mengadakan perlawanan dalam waktu tiga puluh hari setelah suatu penetapan atau suatu akta yang dibuat berdasarkan hal itu atau untuk pelaksanaan penetapan itu, disampaikan kepada orang tua itu sendiri, atau setelah dia melakukan suatu perbuatan yang tak dapat tidak memberi kesimpulan, bahwa dia telah mengerti tentang penetapan itu atau tentang pelaksanaannya yang dimulai. Orang tua yang permohonannya telah ditolak, dan orang tua yang kendati melakukan perlawanan telah dinyatakan salah, demikian pula yang perlawanannya telah ditolak, boleh mohon banding dalam waktu tiga puluh hari setelah keputusan diucapkan. Bila anak yang belum dewasa belum benar-benar berada dalam kekuasaan orang yang berdasarkan salah satu ketentuan pasal ini ditugaskan menjadi wali, maka dalam putusan itu atau dalam penetapan harus diperintahkan juga penyerahan anak-anak itu. Ketentuanketentuan alinea kedua, ketiga, keempat dan kelima Pasal 319h berlaku terhadap hal ini.
 
 ## Pasal 206a
 
@@ -856,11 +856,11 @@ Perceraian perkawinan sekali-kali tidak dapat terjadi hanya dengan persetujuan b
 
 ## Pasal 209
 
-Dasar-dasar yang dapat berakibat perceraian perkawinan hanya sebagai berikut: zina; meninggalkan tempat tinggal bersama dengan itikad buruk; dikenakan hukuman penjara lima tahun atau hukuman yang lebih berat lagi, setelah dilangsungkan perkawinan; pencederaan berat atau penganiayaan, yang dilakukan oleh salah seorang dan suami isteri itu terhadap yang lainnya sedemikian rupa, sehingga membahayakan keselamatan jiwa, atau mendatangkan luka-luka yang berbahaya.
+Dasar-dasar yang dapat berakibat perceraian perkawinan hanya sebagai berikut: zina; meninggalkan tempat tinggal bersama dengan itikad buruk; dikenakan hukuman penjara lima tahun atau hukuman yang lebih berat lagi, setelah dilangsungkan perkawinan; pencederaan berat atau penganiayaan, yang dilakukan oleh salah seorang dari suami isteri itu terhadap yang lainnya sedemikian rupa, sehingga membahayakan keselamatan jiwa, atau mendatangkan luka-luka yang berbahaya.
 
 ## Pasal 210
 
-Bila salah seorang dan suami isteri itu dengan keputusan Hakim dikenakan hukuman karena telah berzina, maka untuk mendapatkan perceraian perkawinan, cukuplah salinan surat putusan itu disampaikan kepada Pengadilan Negeri dengan surat keterangan, bahwa putusan itu telah mempunyai kekuatan hukum yang pasti. Ketentuan ini berlaku juga, bila perceraian perkawinan ini dituntut karena si suami atau si isteri dikenakan hukuman penjara lima tahun atau hukuman yang lebih berat.
+Bila salah seorang dari suami isteri itu dengan keputusan Hakim dikenakan hukuman karena telah berzina, maka untuk mendapatkan perceraian perkawinan, cukuplah salinan surat putusan itu disampaikan kepada Pengadilan Negeri dengan surat keterangan, bahwa putusan itu telah mempunyai kekuatan hukum yang pasti. Ketentuan ini berlaku juga, bila perceraian perkawinan ini dituntut karena si suami atau si isteri dikenakan hukuman penjara lima tahun atau hukuman yang lebih berat.
 
 ## Pasal 211
 
@@ -896,15 +896,15 @@ Gugatan untuk perceraian perkawinan atas dasar meninggalkan tempat tinggal bersa
 
 ## Pasal 219
 
-Dalam kedua hal yang diatur dalam Pasal 210, suami atau isteri yang membiarkan lampau waktu enam bulan terhitung dari hari putusan Hakim mendapatkan kekuatan hukum yang pasti, tidak dapat diterima lagi untuk memulai gugatan perceraian perkawinan. Bila salah seorang dan suami isteri itu berada di luar negeri pada waktu pihak yang lain mendapat putusan hukuman, maka jangka waktu yang ditetapkan adalah enam bulan dihitung mulai dari hari kembalinya ke Indonesia.
+Dalam kedua hal yang diatur dalam Pasal 210, suami atau isteri yang membiarkan lampau waktu enam bulan terhitung dari hari putusan Hakim mendapatkan kekuatan hukum yang pasti, tidak dapat diterima lagi untuk memulai gugatan perceraian perkawinan. Bila salah seorang dari suami isteri itu berada di luar negeri pada waktu pihak yang lain mendapat putusan hukuman, maka jangka waktu yang ditetapkan adalah enam bulan dihitung mulai dari hari kembalinya ke Indonesia.
 
 ## Pasal 220
 
-Gugatan untuk perceraian gugur, bila salah seorang dan kedua suami isteri meninggal sebelum ada putusan.
+Gugatan untuk perceraian gugur, bila salah seorang dari kedua suami isteri meninggal sebelum ada putusan.
 
 ## Pasal 221
 
-Perkawinan dibubarkan oleh keputusan hakim dan pendaftaran perceraian yang ditetapkan dengan putusan itu dalam daftar-daftar Catatan Sipil. Pendaftaran itu harus dilakukan atas permohonan kedua suami isteri atau salah seorang dan mereka di tempat pendaftaran perkawinan itu. Jika perkawinan itu dilaksanakan di luar Indonesia, maka pendaftaran harus dilakukan dalam daftar-daftar Catatan Sipil di Jakarta. Pendaftaran itu harus dilakukan dalam jangka waktu enam bulan, terhitung dari hari putusan itu memperoleh kekuatan hukum yang pasti. Bila pendaftaran itu tidak dilakukan dalam jangka waktu itu, kekuatan putusan perceraian itu hapus, dan perceraian tidak dapat dituntut sekali lagi atas dasar dan alasan yang sama.
+Perkawinan dibubarkan oleh keputusan hakim dan pendaftaran perceraian yang ditetapkan dengan putusan itu dalam daftar-daftar Catatan Sipil. Pendaftaran itu harus dilakukan atas permohonan kedua suami isteri atau salah seorang dari mereka di tempat pendaftaran perkawinan itu. Jika perkawinan itu dilaksanakan di luar Indonesia, maka pendaftaran harus dilakukan dalam daftar-daftar Catatan Sipil di Jakarta. Pendaftaran itu harus dilakukan dalam jangka waktu enam bulan, terhitung dari hari putusan itu memperoleh kekuatan hukum yang pasti. Bila pendaftaran itu tidak dilakukan dalam jangka waktu itu, kekuatan putusan perceraian itu hapus, dan perceraian tidak dapat dituntut sekali lagi atas dasar dan alasan yang sama.
 
 ## Pasal 222
 
@@ -916,7 +916,7 @@ Sebaliknya, suami atau isteri yang dinyatakan kalah dalam putusan perceraian itu
 
 ## Pasal 224
 
-Dengan berlakunya perceraian perkawinan, keuntungan-keuntungan yang dijanjikan akan keluar setelah kematian salah seorang dan suami isteri itu, tidak segera dapat dituntut, pihak yang gugatannya untuk perceraian perkawinan dikabulkan, baru boleh mempergunakan haknya akan keuntungan-keuntungan itu setelah pihak lawannya meninggal.
+Dengan berlakunya perceraian perkawinan, keuntungan-keuntungan yang dijanjikan akan keluar setelah kematian salah seorang dari suami isteri itu, tidak segera dapat dituntut, pihak yang gugatannya untuk perceraian perkawinan dikabulkan, baru boleh mempergunakan haknya akan keuntungan-keuntungan itu setelah pihak lawannya meninggal.
 
 ## Pasal 225
 
@@ -936,7 +936,7 @@ Tunjangan-tunjangan yang dijanjikan oleh pihak ketiga dalam perjanjian perkawina
 
 ## Pasal 229
 
-Setelah memutuskan perceraian, dan setelah mendengar atau memanggil dengan sah para orang tua atau keluarga sedarah atau semenda dan anak-anak yang di bawah umur, Pengadilan Negeri akan menetapkan siapa dan kedua orang tua akan melakukan perwalian atas tiap-tiap anak, kecuali jika kedua orang tua itu dipecat atau dilepaskan dan kekuasaan orang tua, dengan mengindahkan putusan-putusan Hakim terdahulu yang mungkin memecat atau melepas mereka dan kekuasaan orang tua. Penetapan ini tidak berlaku sebelum hari putusan perceraian perkawinan itu memperoleh kekuatan hukum yang pasti. Sebelum itu tidak usah dilakukan pemberitahuan, dan tidak boleh dilakukan perlawanan atau banding. Terhadap penetapan ini, bapak atau ibu yang tidak diangkat menjadi wali boleh melakukan perlawanan, bila dia tidak hadir atas panggilan yang dimaksud dalam alinea pertama. Perlawanan ini harus dilakukan dalam waktu tiga puluh hari setelah penetapan itu diberitahukan kepadanya. Bapak atau ibu yang setelah hadir atas panggilan tidak diangkat menjadi wali,atau yang perlawanannya ditolak, dalam tiga puluh hari setelah hari termasuk dalam alinea kedua, dapat naik banding mengenai penetapan itu. Alinea keempat Pasal 206 berlaku terhadap pemeriksaan para orang tua.
+Setelah memutuskan perceraian, dan setelah mendengar atau memanggil dengan sah para orang tua atau keluarga sedarah atau semenda dan anak-anak yang di bawah umur, Pengadilan Negeri akan menetapkan siapa dari kedua orang tua akan melakukan perwalian atas tiap-tiap anak, kecuali jika kedua orang tua itu dipecat atau dilepaskan dan kekuasaan orang tua, dengan mengindahkan putusan-putusan Hakim terdahulu yang mungkin memecat atau melepas mereka dan kekuasaan orang tua. Penetapan ini tidak berlaku sebelum hari putusan perceraian perkawinan itu memperoleh kekuatan hukum yang pasti. Sebelum itu tidak usah dilakukan pemberitahuan, dan tidak boleh dilakukan perlawanan atau banding. Terhadap penetapan ini, bapak atau ibu yang tidak diangkat menjadi wali boleh melakukan perlawanan, bila dia tidak hadir atas panggilan yang dimaksud dalam alinea pertama. Perlawanan ini harus dilakukan dalam waktu tiga puluh hari setelah penetapan itu diberitahukan kepadanya. Bapak atau ibu yang setelah hadir atas panggilan tidak diangkat menjadi wali,atau yang perlawanannya ditolak, dalam tiga puluh hari setelah hari termasuk dalam alinea kedua, dapat naik banding mengenai penetapan itu. Alinea keempat Pasal 206 berlaku terhadap pemeriksaan para orang tua.
 
 ## Pasal 230
 
@@ -972,7 +972,7 @@ Bila suami isteri itu kawin kembali satu sama lain, semua akibat perkawinan itu 
 
 ## Pasal 233
 
-Jika ada hal-hal yang dapat menjadi dasar untuk menuntut perceraian perkawinan, suami atau isteri berhak untuk menuntut pisah meja dan ranjang. Gugatan untuk itu dapat juga diajukan atas dasar perbuatan-perbuatan yang melampaui batas kewajaran, penganiayaan dan penghinaan kasar yang dilakukan oleh salah seorang dan suami isteri itu terhadap yang Iainnya .
+Jika ada hal-hal yang dapat menjadi dasar untuk menuntut perceraian perkawinan, suami atau isteri berhak untuk menuntut pisah meja dan ranjang. Gugatan untuk itu dapat juga diajukan atas dasar perbuatan-perbuatan yang melampaui batas kewajaran, penganiayaan dan penghinaan kasar yang dilakukan oleh salah seorang dari suami isteri itu terhadap yang Iainnya .
 
 ## Pasal 234
 
@@ -996,7 +996,7 @@ Permintaan kedua suami isteri harus diajukan dengan surat permohonan kepada Peng
 
 ## Pasal 239
 
-Berkenaan dengan itu Pengadilan Negeri akan memerintahkan kedua suami isteri untuk bersama-sama secara pribadi menghadap seorang atau Iebih anggota yang akan memberi wejangan-wejangan seperlunya kepada mereka. Bila suami isteri itu bertahan dengan niat mereka, Hakim akan memerintahkan mereka untuk menghadap lagi setelah lewat enam bulan. Bila ternyata ada alasan sah yang menghalangi mereka untuk menghadap, maka Hakim yang ditunjukkan harus pergi ke rumah suami isteri itu. Bila suami isteri itu bertempat tinggal di luar daerah di mana Pengadilan Negeri itu bertempat kedudukan, Pengadilan Negeri dapat menunjuk kepada kepala daerah setempat untuk melakukan tindakan-tindakan yang dimaksud dalam tiga alinea yang lalu. Pejabat yang telah ditunjuk itu akan membuat berita acara tentang apa yang telah dilakukannya dan mengirimkannya ke Pengadilan Negeri. Bila salah seorang dan suami isteri atau kedua-duanya bertempat tinggal di luar Indonesia, Pengadilan Negeri itu boleh memohon kepada seorang Hakim di negara tempat suami isteri itu berdiam, untuk memanggil kedua suami isteri atau salah seorang menghadap kepadanya dengan tujuan melakukan ikhtiar perdamaian, atau menugaskan hal itu kepada pejabat perwakilan Indonesia di wilayah tempat suami isteri itu berdiam. Berita acara yang dibuat mengenai hal itu harus dikirimkan kepada Pengadilan Negeri itu.
+Berkenaan dengan itu Pengadilan Negeri akan memerintahkan kedua suami isteri untuk bersama-sama secara pribadi menghadap seorang atau Iebih anggota yang akan memberi wejangan-wejangan seperlunya kepada mereka. Bila suami isteri itu bertahan dengan niat mereka, Hakim akan memerintahkan mereka untuk menghadap lagi setelah lewat enam bulan. Bila ternyata ada alasan sah yang menghalangi mereka untuk menghadap, maka Hakim yang ditunjukkan harus pergi ke rumah suami isteri itu. Bila suami isteri itu bertempat tinggal di luar daerah di mana Pengadilan Negeri itu bertempat kedudukan, Pengadilan Negeri dapat menunjuk kepada kepala daerah setempat untuk melakukan tindakan-tindakan yang dimaksud dalam tiga alinea yang lalu. Pejabat yang telah ditunjuk itu akan membuat berita acara tentang apa yang telah dilakukannya dan mengirimkannya ke Pengadilan Negeri. Bila salah seorang dari suami isteri atau kedua-duanya bertempat tinggal di luar Indonesia, Pengadilan Negeri itu boleh memohon kepada seorang Hakim di negara tempat suami isteri itu berdiam, untuk memanggil kedua suami isteri atau salah seorang menghadap kepadanya dengan tujuan melakukan ikhtiar perdamaian, atau menugaskan hal itu kepada pejabat perwakilan Indonesia di wilayah tempat suami isteri itu berdiam. Berita acara yang dibuat mengenai hal itu harus dikirimkan kepada Pengadilan Negeri itu.
 
 ## Pasal 240
 
@@ -1024,7 +1024,7 @@ Putusan-putusan mengenai pisah meja dan ranjang harus diumumkan secara terang-te
 
 ## Pasal 246
 
-Ketentuan - ketentuan Pasal 210 sampai dengan 220, Pasal 222 sampai dengan 228, dan Pasal 231, berlaku juga terhadap pisah meja dan ranjang yang diminta oleh salah seorang dan suami isteri terhadap yang lain. Setelah mengucapkan putusan tentang pisah meja dan ranjang, Pengadilan Negeri setelah mendengar dan memanggil dengan sah orang tua dan keluarga sedarah dan semenda anak-anak yang masih di bawah umur, harus menetapkan siapa dan kedua orang tua itu yang akan melakukan kekuasaan orang tua atas diri tiap-tiap anak, kecuali bila kedua orang tua itu telah dipecat atau dilepaskan dan kekuasaan orang tua, dengan mengindahkan putusan-putusan Hakim yang terdahulu yang mungkin telah memecat atau melepaskan mereka dan kekuasaan orang tua. Ketetapan ini berlaku setelah hari putusan tentang pisah meja dan ranjang memperoleh kekuatan hukum yang pasti. Sebelum hari itu tidak usah dilakukan pemberitahuan, dan perlawanan serta banding pun tidak diperbolehkan. Terhadap penetapan ini, pihak orang tua yang tidak ditugaskan untuk melaksanakan kekuasaan orang tua, boleh melakukan perlawanan, bila atas panggilan termaksud dalam alinea kedua dia tidak menghadap. Perlawanan ini harus dilakukan dalam waktu tiga puluh hari setelah penetapan itu diberitahukan kepadanya. Pihak orang tua yang telah menghadap atas pemanggilan dan tidak ditugaskan untuk melakukan kekuasaan orang tua, atau yang perlawanannya ditolak, boleh mohon banding terhadap penetapan itu dalam waktu tiga puluh hari setelah hari termaksud dalam alinea ketiga. Ketentuan Pasal 230b dan Pasal 230c berlaku sama terhadap bapak dan ibu yang tidak diserahi tugas melakukan kekuasaan orang tua. Terhadap pemeriksaan para orang tua berlaku alinea keempat Pasat 206.
+Ketentuan - ketentuan Pasal 210 sampai dengan 220, Pasal 222 sampai dengan 228, dan Pasal 231, berlaku juga terhadap pisah meja dan ranjang yang diminta oleh salah seorang dari suami isteri terhadap yang lain. Setelah mengucapkan putusan tentang pisah meja dan ranjang, Pengadilan Negeri setelah mendengar dan memanggil dengan sah orang tua dan keluarga sedarah dan semenda anak-anak yang masih di bawah umur, harus menetapkan siapa dari kedua orang tua itu yang akan melakukan kekuasaan orang tua atas diri tiap-tiap anak, kecuali bila kedua orang tua itu telah dipecat atau dilepaskan dan kekuasaan orang tua, dengan mengindahkan putusan-putusan Hakim yang terdahulu yang mungkin telah memecat atau melepaskan mereka dan kekuasaan orang tua. Ketetapan ini berlaku setelah hari putusan tentang pisah meja dan ranjang memperoleh kekuatan hukum yang pasti. Sebelum hari itu tidak usah dilakukan pemberitahuan, dan perlawanan serta banding pun tidak diperbolehkan. Terhadap penetapan ini, pihak orang tua yang tidak ditugaskan untuk melaksanakan kekuasaan orang tua, boleh melakukan perlawanan, bila atas panggilan termaksud dalam alinea kedua dia tidak menghadap. Perlawanan ini harus dilakukan dalam waktu tiga puluh hari setelah penetapan itu diberitahukan kepadanya. Pihak orang tua yang telah menghadap atas pemanggilan dan tidak ditugaskan untuk melakukan kekuasaan orang tua, atau yang perlawanannya ditolak, boleh mohon banding terhadap penetapan itu dalam waktu tiga puluh hari setelah hari termaksud dalam alinea ketiga. Ketentuan Pasal 230b dan Pasal 230c berlaku sama terhadap bapak dan ibu yang tidak diserahi tugas melakukan kekuasaan orang tua. Terhadap pemeriksaan para orang tua berlaku alinea keempat Pasat 206.
 
 ## Pasal 246a
 
@@ -1032,7 +1032,7 @@ Bila anak-anak yang masih di bawah umur itu belum berada dalam kekuasaan nyata o
 
 ## Pasal 246b
 
-Berdasarkan keadaan yang timbul setelah putusan pisah meja dan ranjang mendapat kekuatan hukum yang pasti, Pengadilan Negeri boleh mengadakan perubahan pada penetapan-penetapan, yang telah diberikan berdasarkan alinea kedua pasal yang lalu, atas permohonan kedua orang tua atau salah seorang dan mereka, setelah mendengar dan memanggil dengan sah kedua orang tua dan para keluarga sedarah atau semenda dan anak-anak yang masih di bawah umur. Penetapan ini boleh dinyatakan dapat dilaksanakan segera meskipun ada perlawanan atau banding, dengan atau tanpa jaminan. Ketentuan alinea keempat dan kelima Pasal 206 dalam hal ini berlaku.
+Berdasarkan keadaan yang timbul setelah putusan pisah meja dan ranjang mendapat kekuatan hukum yang pasti, Pengadilan Negeri boleh mengadakan perubahan pada penetapan-penetapan, yang telah diberikan berdasarkan alinea kedua pasal yang lalu, atas permohonan kedua orang tua atau salah seorang dari mereka, setelah mendengar dan memanggil dengan sah kedua orang tua dan para keluarga sedarah atau semenda dan anak-anak yang masih di bawah umur. Penetapan ini boleh dinyatakan dapat dilaksanakan segera meskipun ada perlawanan atau banding, dengan atau tanpa jaminan. Ketentuan alinea keempat dan kelima Pasal 206 dalam hal ini berlaku.
 
 ## Pasal 247
 
@@ -1040,7 +1040,7 @@ Setelah mempertimbangkan perjanjian yang dibicarakan dalam alinea pertama Pasal 
 
 ## Pasal 248
 
-Pisah meja dan ranjang menurut hukum dengan sendirinya batal karena perdamaian suami isteri, dan perdamaian ini menghidupkan kembali segala akibat dan perkawinan mereka, tanpa mengurangi berlangsungnya terus kekuatan perbuatan-perbuatan terhadap pihak-pihak ketiga, yang sekiranya telah dilakukan dalam tenggang waktu antara perpisahan itu dan perdamaiannya. Semua persetujuan suami isteri yang bertentangan dengan ini adalah batal.
+Pisah meja dan ranjang menurut hukum dengan sendirinya batal karena perdamaian suami isteri, dan perdamaian ini menghidupkan kembali segala akibat dari perkawinan mereka, tanpa mengurangi berlangsungnya terus kekuatan perbuatan-perbuatan terhadap pihak-pihak ketiga, yang sekiranya telah dilakukan dalam tenggang waktu antara perpisahan itu dan perdamaiannya. Semua persetujuan suami isteri yang bertentangan dengan ini adalah batal.
 
 ## Pasal 249
 
@@ -1268,7 +1268,7 @@ Bila anak itu tidak menghadap untuk didengar pada hari yang ditentukan, Pengadil
 
 ## Pasal 304
 
-Dengan penetapan Menteri Kehakiman, anak itu sewaktu-waktu boleh dilepaskan dan lembaga seperti yang dimaksud Pasal 302, bila alasan penampungan itu tidak ada lagi atau bila keadaan jasmaninya atau keadaan rohaninya tidak mengizinkan untuk tinggal lebih lama lagi di situ. Orang yang menjalankan kekuasaan orang tua tetap bebas untuk memperpendek waktu penampungan yang ditentukan dalam perintah. Untuk perpanjangan, harus diindahkan lagi apa yang ditentukan dalam Pasal 302 dan 303. Pengadilan Negeri hanya boleh memerintahkan perpanjangan itu setiap kali untuk jangka waktu yang lebih dan enam bulan berturut-turut, perintah itu tidak boleh diberikan sebelum kepala lembaga tempat anak tinggal waktu permohonan untuk perpanjangan diajukan, atau orang yang menggantikannya didengar atas permohonan itu, jika perlu secara tertulis.
+Dengan penetapan Menteri Kehakiman, anak itu sewaktu-waktu boleh dilepaskan dan lembaga seperti yang dimaksud Pasal 302, bila alasan penampungan itu tidak ada lagi atau bila keadaan jasmaninya atau keadaan rohaninya tidak mengizinkan untuk tinggal lebih lama lagi di situ. Orang yang menjalankan kekuasaan orang tua tetap bebas untuk memperpendek waktu penampungan yang ditentukan dalam perintah. Untuk perpanjangan, harus diindahkan lagi apa yang ditentukan dalam Pasal 302 dan 303. Pengadilan Negeri hanya boleh memerintahkan perpanjangan itu setiap kali untuk jangka waktu yang lebih dari enam bulan berturut-turut, perintah itu tidak boleh diberikan sebelum kepala lembaga tempat anak tinggal waktu permohonan untuk perpanjangan diajukan, atau orang yang menggantikannya didengar atas permohonan itu, jika perlu secara tertulis.
 
 ## Pasal 305
 
@@ -1296,7 +1296,7 @@ Dalam hal-hal di mana dia mempunyai kepentingan yang bertentangan dengan kepenti
 
 ## Pasal 311
 
-Bapak atau ibu yang melakukan kekuasaan orang tua atau perwalian, berhak menikmati hasil dan barang-barang anak-anaknya yang belum dewasa. Dalam hal orang tua itu, baik bapak maupun ibu, dilepaskan dari kekuasaan orang tua atau perwalian, kedua orang tua itu berhak untuk menikmati hasil dan kekayaan anak-anak mereka yang masih di bawah umur. Pembebasan bapak atau ibu yang melakukan kekuasaan orang tua atau perwalian, sedang orang tua yang lainnya telah meninggal atau dibebaskan atau dipecat dan kekuasaan orang tua atau perwalian tidak berakibat terhadap hak menikmati hasil.
+Bapak atau ibu yang melakukan kekuasaan orang tua atau perwalian, berhak menikmati hasil dari barang-barang anak-anaknya yang belum dewasa. Dalam hal orang tua itu, baik bapak maupun ibu, dilepaskan dari kekuasaan orang tua atau perwalian, kedua orang tua itu berhak untuk menikmati hasil dari kekayaan anak-anak mereka yang masih di bawah umur. Pembebasan bapak atau ibu yang melakukan kekuasaan orang tua atau perwalian, sedang orang tua yang lainnya telah meninggal atau dibebaskan atau dipecat dan kekuasaan orang tua atau perwalian tidak berakibat terhadap hak menikmati hasil.
 
 ## Pasal 312
 
@@ -1332,11 +1332,11 @@ Bapak atau ibu anak-anak di luar kawin yang diakui secara sah, tidak mempunyai h
 
 ## Pasal 319a
 
-Bapak atau ibu yang melakukan kekuasaan orang tua dapat dibebaskan dan kekuasaan orang tua, baik terhadap semua anak-anak maupun terhadap seorang anak atau lebih, atas permohonan dewan perwalian atau atas tuntutan kejaksaan, bila ternyata bahwa dia tidak cakap atau tidak mampu memenuhi kewajibannya untuk memelihara dan mendidik anakanaknya dan kepentingan anak-anak itu tidak berlawanan dengan pembebasan ini berdasarkan hal lain. Bila Hakim menganggap perlu untuk kepentingan anak-anak, masing-masing dan orang tua, sejauh belum kehilangan kekuasaan orang tua, boleh dipecat dan kekuasaan orang tua, baik terhadap semua anak maupun terhadap seorang anak atau lebih, atas permohonan orang tua yang lainnya atau salah seorang keluarga sedarah atau semenda dan anak-anak itu, sampai dengan derajat keturunan keempat, atau dewan perwalian, atau Kejaksaan atas dasar: menyalahgunakan kekuasaan orang tua atau terlalu mengabaikan kewajiban memelihara dan mendidik seorang anak atau lebih; berkelakuan buruk; dijatuhi hukuman yang tidak dapat ditarik kembali karena sengaja ikut serta dalam suatu kejahatan dengan seorang anak yang masih di bawah umur yang ada dalam kekuasaannya; dijatuhi hukuman yang tidak dapat ditarik kembali karena melakukan kejahatan yang tercantum dalam Bab 13, 14, 15, 18, 19, dan 20, Buku Kedua Kitab Undang-undang Hukum Pidana, terhadap seorang di bawah umur yang ada dalam kekuasaannya; dijatuhi hukuman badan yang tidak dapat ditarik kembali untuk dua tahun atau lebih. Dalam pasal ini pengertian kejahatan meliputi juga keikutsertaan membantu dan percobaan melakukan kejahatan.
+Bapak atau ibu yang melakukan kekuasaan orang tua dapat dibebaskan dari kekuasaan orang tua, baik terhadap semua anak-anak maupun terhadap seorang anak atau lebih, atas permohonan dewan perwalian atau atas tuntutan kejaksaan, bila ternyata bahwa dia tidak cakap atau tidak mampu memenuhi kewajibannya untuk memelihara dan mendidik anakanaknya dan kepentingan anak-anak itu tidak berlawanan dengan pembebasan ini berdasarkan hal lain. Bila Hakim menganggap perlu untuk kepentingan anak-anak, masing-masing dan orang tua, sejauh belum kehilangan kekuasaan orang tua, boleh dipecat dan kekuasaan orang tua, baik terhadap semua anak maupun terhadap seorang anak atau lebih, atas permohonan orang tua yang lainnya atau salah seorang keluarga sedarah atau semenda dan anak-anak itu, sampai dengan derajat keturunan keempat, atau dewan perwalian, atau Kejaksaan atas dasar: menyalahgunakan kekuasaan orang tua atau terlalu mengabaikan kewajiban memelihara dan mendidik seorang anak atau lebih; berkelakuan buruk; dijatuhi hukuman yang tidak dapat ditarik kembali karena sengaja ikut serta dalam suatu kejahatan dengan seorang anak yang masih di bawah umur yang ada dalam kekuasaannya; dijatuhi hukuman yang tidak dapat ditarik kembali karena melakukan kejahatan yang tercantum dalam Bab 13, 14, 15, 18, 19, dan 20, Buku Kedua Kitab Undang-undang Hukum Pidana, terhadap seorang di bawah umur yang ada dalam kekuasaannya; dijatuhi hukuman badan yang tidak dapat ditarik kembali untuk dua tahun atau lebih. Dalam pasal ini pengertian kejahatan meliputi juga keikutsertaan membantu dan percobaan melakukan kejahatan.
 
 ## Pasal 319b
 
-Permohonan atau tuntutan yang dimaksud dalam pasal yang lalu, harus memuat peristiwaperistiwa dan keadaan-keadaan yang menjadi dasarnya, dan diajukan bersama dengan suratsurat yang diperlukan sebagai bukti kepada Pengadilan Negeri di tempat tinggal orang tua yang dimintakan pembebasannya atau pemecatannya, atau bila tidak ada tempat tinggal yang demikian, kepada pengadilan negeri di tempat tinggalnya yang terakhir, atau bila permohonan atau tuntutan itu mengenai pembebasan atau pemecatan salah seorang dan orang tua yang diserahi tugas melakukan kekuasaan orang tua setelah pisah meja dan ranjang. Dalam permohonan atau tuntutan itu oleh Panitera Pengadilan harus dicatat terlebih dahulu pengajuannya. Kemudian salinan permohonan atau tuntutan itu beserta surat-surat tersebut di atas harus disampaikan secepatnya oleh panitera Pengadilan Negeri kepada dewan perwalian, kecuali bila permohonan atau tuntutan untuk pelepasan atau pemecatan itu diajukan oleh dewan perwalian sendiri. Dalam permohonan atau tuntutan akan pembebasan, sedapat-dapatnya diberitahukan juga dengan cara bagaimana kekuasaan orang tua atau perwaliannya harus diatur, dan dalam setiap permohonan atau tuntutan termaksud dalam pasal yang lalu, harus disebut juga nama kedua orang tua, tempat tinggal dan tempat kediaman mereka sejauh hal ini diketahui, nama dan tempat tinggal keluarga sedarah atau semenda, yang menurut Pasal 333 harus dipanggil, demikian pula nama dan tempat tinggal para saksi yang sekiranya dapat membuktikan peristiwa-peristiwa yang dikemukakan dalam permohonan atau tuntutan tersebut. Pembebasan tidak boleh diperintahkan, bila orang yang melakukan kekuasaan orang tua menentangnya.
+Permohonan atau tuntutan yang dimaksud dalam pasal yang lalu, harus memuat peristiwaperistiwa dan keadaan-keadaan yang menjadi dasarnya, dan diajukan bersama dengan suratsurat yang diperlukan sebagai bukti kepada Pengadilan Negeri di tempat tinggal orang tua yang dimintakan pembebasannya atau pemecatannya, atau bila tidak ada tempat tinggal yang demikian, kepada pengadilan negeri di tempat tinggalnya yang terakhir, atau bila permohonan atau tuntutan itu mengenai pembebasan atau pemecatan salah seorang dari orang tua yang diserahi tugas melakukan kekuasaan orang tua setelah pisah meja dan ranjang. Dalam permohonan atau tuntutan itu oleh Panitera Pengadilan harus dicatat terlebih dahulu pengajuannya. Kemudian salinan permohonan atau tuntutan itu beserta surat-surat tersebut di atas harus disampaikan secepatnya oleh panitera Pengadilan Negeri kepada dewan perwalian, kecuali bila permohonan atau tuntutan untuk pelepasan atau pemecatan itu diajukan oleh dewan perwalian sendiri. Dalam permohonan atau tuntutan akan pembebasan, sedapat-dapatnya diberitahukan juga dengan cara bagaimana kekuasaan orang tua atau perwaliannya harus diatur, dan dalam setiap permohonan atau tuntutan termaksud dalam pasal yang lalu, harus disebut juga nama kedua orang tua, tempat tinggal dan tempat kediaman mereka sejauh hal ini diketahui, nama dan tempat tinggal keluarga sedarah atau semenda, yang menurut Pasal 333 harus dipanggil, demikian pula nama dan tempat tinggal para saksi yang sekiranya dapat membuktikan peristiwa-peristiwa yang dikemukakan dalam permohonan atau tuntutan tersebut. Pembebasan tidak boleh diperintahkan, bila orang yang melakukan kekuasaan orang tua menentangnya.
 
 ## Pasal 319c
 
@@ -1348,11 +1348,11 @@ Semua panggilan dilakukan dengan cara seperti yang ditentukan dalam Pasal 333 ba
 
 ## Pasal 319e
 
-Selama pemeriksaan, setiap penduduk Indonesia yang berwenang untuk melakukan perwalian itu dan setiap pengurus perkumpulan, yayasan dan lembaga amal boleh mengajukan permohonan kepada pengadilan negeri supaya ditugaskan memangku perwalian itu. Pengadilan Negeri boleh memerintahkan pemanggilan mereka untuk didengar tentang surat permohonan itu. Alinea keempat Pasal 206 berlaku terhadap pemeriksaan orang-orang tersebut. Jika permohonan atau tuntutan itu dikabulkan, suami atau isteri orang yang dibebaskan atau dipecat dan kekuasaan orang tua, dengan sendirinya menurut hukum harus melakukan kekuasaan orang tua, kecuali bila dia juga telah dibebaskan atau dipecat. Namun demikian, atas permohonan dewan perwalian, atau atas tuntutan Kejaksaan atau karena jabatan, Pengadilan Negeri boleh membebaskannya juga dan kekuasaan orang tua, bila ada alasan untuk itu. Terhadap pembebasan mi berlaku alinea terakhir Pasal 319b. Bila terjadi pembebasan seperti itu, demikian pula bila suami atau isterinya juga telah dibebaskan atau dipecat dan kekuasaan orang tua, maka pengadilan negeri harus mengadakan perwalian bagi anak-anak yang terlepas dan kekuasaan orang tua. Dalam penetapan tentang pembebasan atau pemecatan itu, orang tua yang kehilangan kekuasaan orang tua, harus dijatuhi hukuman memberikan perhitungan dan pertanggungjawaban kepada isterinya atau suaminya, atau kepada dewan perwalian. Bila anak-anak yang diserahkan kepada kekuasaan orang tua atau perwalian beberapa orang, mempunyai hak milik bersama atas barang-barang maka Pengadilan Negeri boleh menunjuk salah seorang dan mereka atau orang lain untuk mengurus barang-barang itu, dengan jaminan-jaminan yang ditetapkan Pengadilan Negeri, sampai diadakan pemisahan dan pembagian menurut Bab 17 Buku Kedua.
+Selama pemeriksaan, setiap penduduk Indonesia yang berwenang untuk melakukan perwalian itu dan setiap pengurus perkumpulan, yayasan dan lembaga amal boleh mengajukan permohonan kepada pengadilan negeri supaya ditugaskan memangku perwalian itu. Pengadilan Negeri boleh memerintahkan pemanggilan mereka untuk didengar tentang surat permohonan itu. Alinea keempat Pasal 206 berlaku terhadap pemeriksaan orang-orang tersebut. Jika permohonan atau tuntutan itu dikabulkan, suami atau isteri orang yang dibebaskan atau dipecat dan kekuasaan orang tua, dengan sendirinya menurut hukum harus melakukan kekuasaan orang tua, kecuali bila dia juga telah dibebaskan atau dipecat. Namun demikian, atas permohonan dewan perwalian, atau atas tuntutan Kejaksaan atau karena jabatan, Pengadilan Negeri boleh membebaskannya juga dan kekuasaan orang tua, bila ada alasan untuk itu. Terhadap pembebasan mi berlaku alinea terakhir Pasal 319b. Bila terjadi pembebasan seperti itu, demikian pula bila suami atau isterinya juga telah dibebaskan atau dipecat dan kekuasaan orang tua, maka pengadilan negeri harus mengadakan perwalian bagi anak-anak yang terlepas dan kekuasaan orang tua. Dalam penetapan tentang pembebasan atau pemecatan itu, orang tua yang kehilangan kekuasaan orang tua, harus dijatuhi hukuman memberikan perhitungan dan pertanggungjawaban kepada isterinya atau suaminya, atau kepada dewan perwalian. Bila anak-anak yang diserahkan kepada kekuasaan orang tua atau perwalian beberapa orang, mempunyai hak milik bersama atas barang-barang maka Pengadilan Negeri boleh menunjuk salah seorang dari mereka atau orang lain untuk mengurus barang-barang itu, dengan jaminan-jaminan yang ditetapkan Pengadilan Negeri, sampai diadakan pemisahan dan pembagian menurut Bab 17 Buku Kedua.
 
 ## Pasal 319f
 
-Pemeriksaan perkara ini berlangsung dalam sidang tertutup. Keputusan beserta alasan-alasannya harus diucapkan di muka umum sesegera mungkin setelah pemeriksaan terakhir; keputusan ini boleh dinyatakan dapat dilaksanakan segera meskipun ada perlawanan atau banding, dengan atau tanpa jaminan, dan semuanya atas naskah aslinya. Bila orang yang dimohon atau dituntut pembebasannya atau pemecatannya itu atas panggilan tidak datang, maka ia boleh mengajukan perlawanan dalam tiga puluh hari setelah keputusan atau akta yang dibuat berdasarkan hal itu atau yang dibuat untuk melaksanakan hal itu disampaikan kepadanya, atau setelah ia melakukan suatu perbuatan yang tak dapat tidak memberi kesimpulan bahwa keputusan atau permulaan pelaksanaannya telah diketahui olehnya. Orang yang permohonannya atau Kejaksaan yang tuntutannya untuk pembebasan atau pemecatan dan kekuasaan orang tua ditolak, dan orang yang dibebaskan atau dipecat dan kekuasaan orang tua kendati telah menghadap setelah dipanggil, demikian pula orang yang perlawanannya ditolak, boleh naik banding dalam waktu tiga puluh hari setelah keputusan diucapkan. Bila tujuan permohonan atau tuntutan itu adalah pembebasan atau pemecatan dan kekuasaan orang tua, maka selama pemeriksaan Pengadilan Negeri bebas untuk menghentikan sementara pelaksanaan, kekuasaan orang tua, seluruhnya atau sebagian dan menyerahkan wewenang atas diri dan barang-barang anak-anak itu, sekiranya Pengadilan Negeri menganggap hal itu perlu, kepada suami atau isteri orang yang digugat, atau kepada orang yang ditunjuk oleh dewan perwalian, atau kepada dewan perwalian. Terhadap penetapan termaksud dalam alinea yang lalu tidak diperkenankan mengajukan perlawanan atau naik banding. Penetapan itu tetap berlaku sampai keputusan tentang pemecatan memperoleh kekuatan hukum yang pasti. Biaya untuk pemeliharaan dan pendidikan anak-anak di bawah umur, yang menurut alinea kelima harus dikeluarkan oleh orang yang ditunjuk oleh pengadilan negeri, atau oleh dewan perwalian, boleh diambil dan harta kekayaan dan pendapatan anak-anak yang masih di bawah umur, dan jika anak-anak itu tidak mampu, dan harta kekayaan dan pendapatan orang tua mereka; kedua orang tua ini bertanggung jawab atas biaya-biaya itu secara tanggung-menanggung. Orang yang mengajukan tuntutan di muka Hakim untuk perhitungan dan pertanggungjawaban demikian, harus dianggap telah mendapat izin dan Hakim untuk beperkara secara cuma-cuma. Ketentuan ini tidak berlaku bagi orang yang pernah mengajukan tuntutan demikian tetapi ditolak tuntutannya.
+Pemeriksaan perkara ini berlangsung dalam sidang tertutup. Keputusan beserta alasan-alasannya harus diucapkan di muka umum sesegera mungkin setelah pemeriksaan terakhir; keputusan ini boleh dinyatakan dapat dilaksanakan segera meskipun ada perlawanan atau banding, dengan atau tanpa jaminan, dan semuanya atas naskah aslinya. Bila orang yang dimohon atau dituntut pembebasannya atau pemecatannya itu atas panggilan tidak datang, maka ia boleh mengajukan perlawanan dalam tiga puluh hari setelah keputusan atau akta yang dibuat berdasarkan hal itu atau yang dibuat untuk melaksanakan hal itu disampaikan kepadanya, atau setelah ia melakukan suatu perbuatan yang tak dapat tidak memberi kesimpulan bahwa keputusan atau permulaan pelaksanaannya telah diketahui olehnya. Orang yang permohonannya atau Kejaksaan yang tuntutannya untuk pembebasan atau pemecatan dan kekuasaan orang tua ditolak, dan orang yang dibebaskan atau dipecat dan kekuasaan orang tua kendati telah menghadap setelah dipanggil, demikian pula orang yang perlawanannya ditolak, boleh naik banding dalam waktu tiga puluh hari setelah keputusan diucapkan. Bila tujuan permohonan atau tuntutan itu adalah pembebasan atau pemecatan dan kekuasaan orang tua, maka selama pemeriksaan Pengadilan Negeri bebas untuk menghentikan sementara pelaksanaan, kekuasaan orang tua, seluruhnya atau sebagian dari menyerahkan wewenang atas diri dan barang-barang anak-anak itu, sekiranya Pengadilan Negeri menganggap hal itu perlu, kepada suami atau isteri orang yang digugat, atau kepada orang yang ditunjuk oleh dewan perwalian, atau kepada dewan perwalian. Terhadap penetapan termaksud dalam alinea yang lalu tidak diperkenankan mengajukan perlawanan atau naik banding. Penetapan itu tetap berlaku sampai keputusan tentang pemecatan memperoleh kekuatan hukum yang pasti. Biaya untuk pemeliharaan dan pendidikan anak-anak di bawah umur, yang menurut alinea kelima harus dikeluarkan oleh orang yang ditunjuk oleh pengadilan negeri, atau oleh dewan perwalian, boleh diambil dari harta kekayaan dan pendapatan anak-anak yang masih di bawah umur, dan jika anak-anak itu tidak mampu, dan harta kekayaan dan pendapatan orang tua mereka; kedua orang tua ini bertanggung jawab atas biaya-biaya itu secara tanggung-menanggung. Orang yang mengajukan tuntutan di muka Hakim untuk perhitungan dan pertanggungjawaban demikian, harus dianggap telah mendapat izin dan Hakim untuk beperkara secara cuma-cuma. Ketentuan ini tidak berlaku bagi orang yang pernah mengajukan tuntutan demikian tetapi ditolak tuntutannya.
 
 ## Pasal 319g
 
@@ -1392,11 +1392,11 @@ Setiap anak wajib memberi nafkah orang tua dan keluarga sedarahnya dalam garis k
 
 ## Pasal 322
 
-Menantu laki-laki dan perempuan juga dalam hal-hal yang sama wajib memberi nafkah kepada mertua mereka, tetapi kewajiban ini berakhir: bila ibu mertua melangsungkan perkawinan kedua. bila suami atau isteri yang menimbulkan hubungan keluarga semenda itu, dan anak-anak dan perkawinan dengan isteri atau suaminya telah meninggal dunia.
+Menantu laki-laki dan perempuan juga dalam hal-hal yang sama wajib memberi nafkah kepada mertua mereka, tetapi kewajiban ini berakhir: bila ibu mertua melangsungkan perkawinan kedua. bila suami atau isteri yang menimbulkan hubungan keluarga semenda itu, dan anak-anak dari perkawinan dengan isteri atau suaminya telah meninggal dunia.
 
 ## Pasal 323
 
-Kewajiban-kewajiban yang timbul dan ketentuan-ketentuan dua pasal yang lalu berlaku timbal balik.
+Kewajiban-kewajiban yang timbul dari ketentuan-ketentuan dua pasal yang lalu berlaku timbal balik.
 
 ## Pasal 324
 
@@ -1440,7 +1440,7 @@ Alinea Pertama dan Kedua Kitab Undang-Undang Hukum Perdata)
 
 ## Pasal 331a
 
-Perwalian mulai berlaku: bila oleh Hakim diangkat seorang wali yang hadir, pada saat pengangkatan itu dilakukan, atau apabila pengangkatan itu dihadirinya, pada waktu pengangkatan diberitahukan kepadanya; bila seorang wali diangkat oleh salah satu dari orang tua, pada saat pengangkatan itu, karena meninggalnya pihak yang mengangkat, memperoleh kekuatan untuk berlaku dan pihak yang diangkat menyatakan kesanggupannya untuk menerima pengangkatan itu; bila seorang perempuan bersuami diangkat menjadi wali oleh Hakim atau oleh salah seorang dan kedua orang tua, pada saat ia, dengan bantuan atau kuasa dari suaminya, atau atas kuasa Hakim, menyatakan sanggup menerima pengangkatan itu; bila suatu perkumpulan, yayasan atau lembaga sosial, bukan atas permintaan sendiri atau pernyataan bersedia, diangkat menjadi wali, pada saat menyatakan sanggup menerima pengangkatan itu; dalam hal termaksud dalam Pasal 358, pada saat Pengesahan; bila seorang menjadi wali demi hukum, pada saat terjadinya peristiwa yang mengakibatkan perwalian itu. Dalam segala hal, bila pemberitahuan tentang pengangkatan wali ditentukan dalam pasal ini atau pasal-pasal yang lain, balai harta peninggalan wajib melaksanakan pemberitahuan ini secepat-cepatnya.
+Perwalian mulai berlaku: bila oleh Hakim diangkat seorang wali yang hadir, pada saat pengangkatan itu dilakukan, atau apabila pengangkatan itu dihadirinya, pada waktu pengangkatan diberitahukan kepadanya; bila seorang wali diangkat oleh salah satu dari orang tua, pada saat pengangkatan itu, karena meninggalnya pihak yang mengangkat, memperoleh kekuatan untuk berlaku dan pihak yang diangkat menyatakan kesanggupannya untuk menerima pengangkatan itu; bila seorang perempuan bersuami diangkat menjadi wali oleh Hakim atau oleh salah seorang dari kedua orang tua, pada saat ia, dengan bantuan atau kuasa dari suaminya, atau atas kuasa Hakim, menyatakan sanggup menerima pengangkatan itu; bila suatu perkumpulan, yayasan atau lembaga sosial, bukan atas permintaan sendiri atau pernyataan bersedia, diangkat menjadi wali, pada saat menyatakan sanggup menerima pengangkatan itu; dalam hal termaksud dalam Pasal 358, pada saat Pengesahan; bila seorang menjadi wali demi hukum, pada saat terjadinya peristiwa yang mengakibatkan perwalian itu. Dalam segala hal, bila pemberitahuan tentang pengangkatan wali ditentukan dalam pasal ini atau pasal-pasal yang lain, balai harta peninggalan wajib melaksanakan pemberitahuan ini secepat-cepatnya.
 
 ## Pasal 331b
 
@@ -1452,7 +1452,7 @@ Kecuali apa yang ditentukan dalam pasal berikut, barangsiapa sehubungan dengan B
 
 ## Pasal 332a
 
-Baik orang yang diangkat menjadi wali oleh salah seorang dari kedua orang tua, maupun wanita bersuami yang diangkat oleh salah seorang dari kedua orang tua, maupun wanita bersuami yang diangkat menjadi wali, tidaklah wajib menerimanya. Pengangkatan itu tidak mengakibatkan suatu apa pun bila mereka tidak menyatakan sanggup menerima. Pernyataan ini harus dilakukan di kepaniteraan Pengadilan Negeri tempat tinggal anak yang belum dewasa dalam waktu enam puluh hari, setelah pengangkatan itu diberitahukan kepada mereka. Bila yang diangkat bertempat tinggal sejauh lebih dan lima belas pal dari kepaniteraan Pengadilan Negeri itu, pernyataan tersebut boleh diajukan secara tertulis di atas kertas tanpa materai. Pemberitahuan ini bila menyangkut wanita bersuami, harus dilakukan baik kepadanya maupun kepada suaminya. Pemberitahuan tidak diwajibkan bila di kepaniteraan Pengadilan Negeri telah dilakukan atau diajukan pernyataan, bahwa pengangkatan itu ditolak. Ketentuanketentuan tersebut di atas berlaku terhadap perkumpulan, yayasan dan lembaga sosial tersebut dalam Pasal 365, kecuali jika perwalian itu diperintahkan atas permintaan atau kesanggupan mereka sendiri.
+Baik orang yang diangkat menjadi wali oleh salah seorang dari kedua orang tua, maupun wanita bersuami yang diangkat oleh salah seorang dari kedua orang tua, maupun wanita bersuami yang diangkat menjadi wali, tidaklah wajib menerimanya. Pengangkatan itu tidak mengakibatkan suatu apa pun bila mereka tidak menyatakan sanggup menerima. Pernyataan ini harus dilakukan di kepaniteraan Pengadilan Negeri tempat tinggal anak yang belum dewasa dalam waktu enam puluh hari, setelah pengangkatan itu diberitahukan kepada mereka. Bila yang diangkat bertempat tinggal sejauh lebih dari lima belas pal dari kepaniteraan Pengadilan Negeri itu, pernyataan tersebut boleh diajukan secara tertulis di atas kertas tanpa materai. Pemberitahuan ini bila menyangkut wanita bersuami, harus dilakukan baik kepadanya maupun kepada suaminya. Pemberitahuan tidak diwajibkan bila di kepaniteraan Pengadilan Negeri telah dilakukan atau diajukan pernyataan, bahwa pengangkatan itu ditolak. Ketentuanketentuan tersebut di atas berlaku terhadap perkumpulan, yayasan dan lembaga sosial tersebut dalam Pasal 365, kecuali jika perwalian itu diperintahkan atas permintaan atau kesanggupan mereka sendiri.
 
 ## Pasal 332b
 
@@ -1564,7 +1564,7 @@ Pengangkatan seorang wali tidak mempunyai akibat apa pun bila orang tua yang mel
 
 ## Pasal 357
 
-Pasal 319g dan Pasal 382d tetap berlaku, juga bila yang berlaku, juga bila yang bertindak sebagai wali adalah orang yang diangkat oleh salah seorang dan kedua orang tua. Bila selama pengampuan salah seorang dari kedua orang tua yang karena sebab lain belum pernah kehilangan kekuasaan orang tua atau perwalian, orang tua yang lain telah mengangkat seorang wali dan meninggal dunia, maka perwalian dari wali yang diangkat itu berakhir demi hukum, dengan berakhirnya pengampuan.
+Pasal 319g dan Pasal 382d tetap berlaku, juga bila yang berlaku, juga bila yang bertindak sebagai wali adalah orang yang diangkat oleh salah seorang dari kedua orang tua. Bila selama pengampuan salah seorang dari kedua orang tua yang karena sebab lain belum pernah kehilangan kekuasaan orang tua atau perwalian, orang tua yang lain telah mengangkat seorang wali dan meninggal dunia, maka perwalian dari wali yang diangkat itu berakhir demi hukum, dengan berakhirnya pengampuan.
 
 ## Pasal 358
 
@@ -1640,7 +1640,7 @@ Bila perwalian kosong atau ditinggalkan karena ketidakhadiran wali, atau bila un
 
 ## Pasal 375
 
-Perwalian pengawas mulai dan berakhir pada saat yang sama dengan mulainya dan berakhirnya perwalian.
+Perwalian pengawas mulai dari berakhir pada saat yang sama dengan mulainya dan berakhirnya perwalian.
 
 ## Pasal 376
 
@@ -1648,7 +1648,7 @@ Dihapus dengan S. 1927-31 jis. 390,421.
 
 ## Pasal 377
 
-Yang boleh melepaskan diri dari perwalian ialah: mereka yang melakukan tugas negara di luar Indonesia; para anggota angkatan darat dan laut; mereka yang melakukan tugas negara di luar keresidenan atau mereka yang karena tugas negara pada saat-saat tertentu ada di luar keresidenan; Orang-orang tersebut dalam tiga nomor di atas ini boleh meminta agar dibebaskan dan perwalian, bila alasan-alasan dimaksud terjadi setelah mereka diangkat menjadi wali; mereka yang telah genap enam puluh tahun; bila mereka diangkat sebelumnya, mereka boleh minta dibebaskan dari perwalian pada waktu berumur 65 tahun;. mereka yang terganggu oleh suatu penyakit atau penderitaan berat yang dapat dibuktikan; Mereka ini boleh minta dibebaskan dari perwalian, bila penyakit atau penderitaan itu timbul setelah mereka diangkat menjadi wali; mereka yang tidak mempunyai anak sendiri, tetapi dibebani tugas memangku dua perwalian; mereka yang ditugaskan memangku satu perwalian, sedangkan mereka sendiri mempunyai seorang anak atau lebih; mereka yang pada waktu diangkat sebagai wali mempunyai lima orang anak sah, termasuk di antaranya anak yang telah meninggal dalam dinas ketentaraan; wanita-wanita; Wanita yang dalam keadaan tidak bersuami telah menerima suatu perwalian boleh minta dibebaskan, bila ia kawin; mereka yang tidak berhubungan keluarga sedarah atau semenda dengan anak belum dewasa, bila dalam daerah hukum Pengadilan Negeri tempat perwalian itu diperintahkan ada keluarga sedarah atau semenda yang cakap memangkunya. Bapak dan ibu tidak diperbolehkan minta dibebaskan dari perwalian anak-anak mereka sendiri, karena salah satu alasan tersebut di atas.
+Yang boleh melepaskan diri dari perwalian ialah: mereka yang melakukan tugas negara di luar Indonesia; para anggota angkatan darat dan laut; mereka yang melakukan tugas negara di luar keresidenan atau mereka yang karena tugas negara pada saat-saat tertentu ada di luar keresidenan; Orang-orang tersebut dalam tiga nomor di atas ini boleh meminta agar dibebaskan dari perwalian, bila alasan-alasan dimaksud terjadi setelah mereka diangkat menjadi wali; mereka yang telah genap enam puluh tahun; bila mereka diangkat sebelumnya, mereka boleh minta dibebaskan dari perwalian pada waktu berumur 65 tahun;. mereka yang terganggu oleh suatu penyakit atau penderitaan berat yang dapat dibuktikan; Mereka ini boleh minta dibebaskan dari perwalian, bila penyakit atau penderitaan itu timbul setelah mereka diangkat menjadi wali; mereka yang tidak mempunyai anak sendiri, tetapi dibebani tugas memangku dua perwalian; mereka yang ditugaskan memangku satu perwalian, sedangkan mereka sendiri mempunyai seorang anak atau lebih; mereka yang pada waktu diangkat sebagai wali mempunyai lima orang anak sah, termasuk di antaranya anak yang telah meninggal dalam dinas ketentaraan; wanita-wanita; Wanita yang dalam keadaan tidak bersuami telah menerima suatu perwalian boleh minta dibebaskan, bila ia kawin; mereka yang tidak berhubungan keluarga sedarah atau semenda dengan anak belum dewasa, bila dalam daerah hukum Pengadilan Negeri tempat perwalian itu diperintahkan ada keluarga sedarah atau semenda yang cakap memangkunya. Bapak dan ibu tidak diperbolehkan minta dibebaskan dari perwalian anak-anak mereka sendiri, karena salah satu alasan tersebut di atas.
 
 ## Pasal 378
 
@@ -1676,7 +1676,7 @@ Selama pemeriksaan, tiap-tiap penduduk di Indonesia yang berhak melakukan perwal
 
 ## Pasal 382
 
-Pemeriksaan perkara berlangsung dalam sidang dengan pintu tertutup. Penetapan disertai dengan alasan-alasannya diucapkan dalam sidang terbuka dalam waktu yang sesingkat-singkatnya setelah berlangsung pemeriksaan terakhir; penetapan ini boleh dinyatakan segera dapat dilaksanakan sekalipun ada perlawanan atau banding dengan atau tanpa jaminan, semua itu atas naskah aslinya. Selama pemeriksaan berjalan, Pengadilan Negeri leluasa untuk menghentikan penunaian perwalian itu seluruhnya atau sebagian dan memberi kekuasaan atas diri anak belum dewasa dan harta kekayaannya menurut pertimbangan Pengadilan Negeri, kepada seorang yang ditunjuknya atau kepada dewan perwalian. Terhadap penetapan termaksud dalam alinea yang lalu tidak boleh dimintakan peradilan yang lebih tinggi. Penetapan itu tetap berlaku sampai keputusan tentang pemecatan memperoleh kekuatan tetap. Ketentuan dalam alinea ketujuh dan kedelapan Pasal 319 f berlaku dalam hal ini.
+Pemeriksaan perkara berlangsung dalam sidang dengan pintu tertutup. Penetapan disertai dengan alasan-alasannya diucapkan dalam sidang terbuka dalam waktu yang sesingkat-singkatnya setelah berlangsung pemeriksaan terakhir; penetapan ini boleh dinyatakan segera dapat dilaksanakan sekalipun ada perlawanan atau banding dengan atau tanpa jaminan, semua itu atas naskah aslinya. Selama pemeriksaan berjalan, Pengadilan Negeri leluasa untuk menghentikan penunaian perwalian itu seluruhnya atau sebagian dari memberi kekuasaan atas diri anak belum dewasa dan harta kekayaannya menurut pertimbangan Pengadilan Negeri, kepada seorang yang ditunjuknya atau kepada dewan perwalian. Terhadap penetapan termaksud dalam alinea yang lalu tidak boleh dimintakan peradilan yang lebih tinggi. Penetapan itu tetap berlaku sampai keputusan tentang pemecatan memperoleh kekuatan tetap. Ketentuan dalam alinea ketujuh dan kedelapan Pasal 319 f berlaku dalam hal ini.
 
 ## Pasal 382a
 
@@ -1752,7 +1752,7 @@ Bila dalam harta kekayaan anak belum dewasa terdapat sertifikat-sertifikat utang
 
 ## Pasal 393
 
-Wali tidak boleh meminjam uang untuk kepentingan anak belum dewasa, juga tidak boleh mengasingkan atau menggadaikan barang-barang tak bergerak, pula tidak boleh menjual atau memindahtangankan surat-surat utang negara, piutang-piutang dan andil-andil, tanpa memperoleh kuasa untuk itu dari Pengadilan Negeri Pengadilan Negeri tidak akan memberikan kuasa ini, kecuali atas dasar keperluan yang mutlak atau bila jelas bermanfaat dan setelah mendengar atau memanggil dengan sah keluarga semenda atau sedarah anak belum dewasa dan wali pengawas.
+Wali tidak boleh meminjam uang untuk kepentingan anak belum dewasa, juga tidak boleh mengasingkan atau menggadaikan barang-barang tak bergerak, pula tidak boleh menjual atau memindahtangankan surat-surat utang negara, piutang-piutang dan andil-andil, tanpa memperoleh kuasa untuk itu dari Pengadilan Negeri Pengadilan Negeri tidak akan memberikan kuasa ini, kecuali atas dasar keperluan yang mutlak atau bila jelas bermanfaat dari setelah mendengar atau memanggil dengan sah keluarga semenda atau sedarah anak belum dewasa dan wali pengawas.
 
 ## Pasal 394
 
@@ -2032,7 +2032,7 @@ Seorang anak belum dewasa yang ada di bawah pengampuan tidak dapat melakukan per
 
 ## Pasal 459
 
-Tiada seorang pun, kecuali suami isteri dan keluarga sedarah dalam garis ke atas atau ke bawah, wajib menjalankan suatu pengampuan lebih dari delapan tahun lamanya setelah waktu itu lewat, pengampu boleh minta dibebaskan dan permintaan ini harus dikabulkan.
+Tiada seorang pun, kecuali suami isteri dan keluarga sedarah dalam garis ke atas atau ke bawah, wajib menjalankan suatu pengampuan lebih dari delapan tahun lamanya setelah waktu itu lewat, pengampu boleh minta dibebaskan dari permintaan ini harus dikabulkan.
 
 ## Pasal 460
 
@@ -2128,11 +2128,11 @@ Bila orang yang dalam keadaan tak hadir itu pulang kembali setelah ada keteranga
 
 ## Pasal 483
 
-Bila orang yang dalam keadaan tidak hadir itu kawin dengan gabungan harta bersama, atau gabungan keuntungan dan kerugian saja, atau gabungan hasil-hasil dan pendapatan, sedangkan isteri atau suaminya memilih membiarkan gabungan itu terus berjalan, maka dia boleh mencegah pengambilan barang-barang dalam penguasaan sementara oleh orang-orang yang diduga sebagai ahli waris, dan mencegah pelaksanaan hak-hak yang mestinya baru akan timbul setelah kematian orang yang dalam keadaan tak hadir itu, dan mengambil atau mempertahankan barang-barang itu dalam pengelolaannya, dengan mendahului yang lain-lain, dengan menunaikan kewajiban akan pendaftaran tersebut dalam Pasal 477. Akan tetapi penghentian pengambilan barang-barang dalam penguasaan dengan segala akibatakibatnya, tidak boleh berlangsung lebih lama daripada sepuluh tahun penuh, terhitung dan hari tersebut dalam putusan Hakim yang menyatakan kematian dugaan itu. Namun bila isteri atau suami tidak menentang pengambilan barang-barang dalam penguasaan itu oleh para ahli waris, maka ia boleh mengambil bagiannya dalam harta bersama itu, atau barang-barang miliknya sendiri yang merupakan haknya, asal saja ia memberikan jaminan untuk barang-barang yang mungkin harus dikembalikan. Isteri yang memilih dilanjutkan gabungan harta bersama, tetap mempunyai hak untuk melepaskan diri dari gabungan harta bersama itu di kemudian hari.
+Bila orang yang dalam keadaan tidak hadir itu kawin dengan gabungan harta bersama, atau gabungan keuntungan dari kerugian saja, atau gabungan hasil-hasil dan pendapatan, sedangkan isteri atau suaminya memilih membiarkan gabungan itu terus berjalan, maka dia boleh mencegah pengambilan barang-barang dalam penguasaan sementara oleh orang-orang yang diduga sebagai ahli waris, dan mencegah pelaksanaan hak-hak yang mestinya baru akan timbul setelah kematian orang yang dalam keadaan tak hadir itu, dan mengambil atau mempertahankan barang-barang itu dalam pengelolaannya, dengan mendahului yang lain-lain, dengan menunaikan kewajiban akan pendaftaran tersebut dalam Pasal 477. Akan tetapi penghentian pengambilan barang-barang dalam penguasaan dengan segala akibatakibatnya, tidak boleh berlangsung lebih lama daripada sepuluh tahun penuh, terhitung dari hari tersebut dalam putusan Hakim yang menyatakan kematian dugaan itu. Namun bila isteri atau suami tidak menentang pengambilan barang-barang dalam penguasaan itu oleh para ahli waris, maka ia boleh mengambil bagiannya dalam harta bersama itu, atau barang-barang miliknya sendiri yang merupakan haknya, asal saja ia memberikan jaminan untuk barang-barang yang mungkin harus dikembalikan. Isteri yang memilih dilanjutkan gabungan harta bersama, tetap mempunyai hak untuk melepaskan diri dari gabungan harta bersama itu di kemudian hari.
 
 ## Pasal 484
 
-Bila telah lampau tiga puluh tahun setelah hari kematian dugaan seperti yang dinyatakan dalam keputusan Hakim, atau bila sebelumnya telah berlalu seratus tahun penuh setelah kelahiran orang yang dalam keadaan tak hadir, maka penjamin-penjamin dibebaskan dan pembagian barang-barang yang ditinggalkan tetap berlaku sejauh pembagian itu telah terjadi, atau bila belum terjadi, para ahli waris dugaan boleh mengadakan pembagian tetap, dan boleh menikmati semua hak atas harta peninggalan itu secara pasti. Maka berhentilah hak istimewa akan pendaftaran harta, dan dapatlah para ahli waris dugaan diwajibkan untuk menerima atau menolak warisan, menurut peraturan-peraturan yang ada tentang hal itu.
+Bila telah lampau tiga puluh tahun setelah hari kematian dugaan seperti yang dinyatakan dalam keputusan Hakim, atau bila sebelumnya telah berlalu seratus tahun penuh setelah kelahiran orang yang dalam keadaan tak hadir, maka penjamin-penjamin dibebaskan dari pembagian barang-barang yang ditinggalkan tetap berlaku sejauh pembagian itu telah terjadi, atau bila belum terjadi, para ahli waris dugaan boleh mengadakan pembagian tetap, dan boleh menikmati semua hak atas harta peninggalan itu secara pasti. Maka berhentilah hak istimewa akan pendaftaran harta, dan dapatlah para ahli waris dugaan diwajibkan untuk menerima atau menolak warisan, menurut peraturan-peraturan yang ada tentang hal itu.
 
 ## Pasal 485
 

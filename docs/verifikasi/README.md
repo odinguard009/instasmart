@@ -48,3 +48,13 @@ Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok 
 - Tinjauan advisor menemukan: contoh Pasal 373 yang seharusnya 291, pokok Pasal 318 dan 336 yang tidak sesuai kutipan, dan beberapa delik aduan yang belum dicantumkan. Sudah diperbaiki. Pemeriksaan otomatis tidak menangkap jenis kesalahan ini, jadi masih mungkin ada yang tersisa.
 - Sampel baca ulang 30 pokok (seed 7): tidak ditemukan yang bertentangan dengan kutipannya.
 - Putusan MK yang dipakai: 275/PUU-XXIII/2025, 27/PUU-XXIV/2026, 282/PUU-XXIII/2025 (dari anotasi MK; pencarian putusan sesudahnya tidak menyeluruh).
+
+## KUH Perdata Buku IV dan II, tahap 5 (2026-12-24)
+
+- Isi: Buku IV 7 bab, Buku II 21 bab. Penjelasan per bab, bukan per pasal. Ditulis AI, belum ditinjau ahli.
+- Teks sumber (Wikisource) dibandingkan otomatis dengan anotasi MK. **Kedua salinan bisa salah di tempat yang sama**, jadi kecocokan keduanya bukan bukti teksnya benar.
+- Kesalahan sumber yang mengubah makna: Pasal 831 (kata "tidak" hilang), 1150 (barang diserahkan "oleh kreditur"), 1152 (asas inbezitstelling terbalik). Untuk ketiganya dipakai rumusan pembanding dari pihak ketiga (`content/sources/kuhperdata-831/1150/1152-subekti.md`). Pasal 1156 juga tampak keliru ("debitur dapat menuntut") dan tidak dijadikan pokok atau soal.
+- Salah salin "dari" menjadi "dan" (sekitar 200 tempat di Buku I-III), serta "pewanis", "wansan", "din", diperbaiki berdasarkan konteks kalimat. Perbaikan ini tidak dibandingkan dengan naskah cetak; mungkin ada yang terlewat.
+- Pasal 1966 tidak dipakai (teks terpotong di kedua salinan).
+- Belum diperiksa: pasal mana saja dari Buku II yang sudah digeser UUPA; rumusan undang-undang ketenagakerjaan terkini soal upah (dipakai amar MK 67/PUU-XI/2013 dari salinan pihak ketiga); hipotek untuk benda selain tanah; upah dalam Pasal 1968-1969.
+- Sampel baca ulang 22 pokok Buku II: tidak ditemukan yang bertentangan; tinjauan advisor sesudahnya menemukan salah salin di kutipan dan dua contoh yang kurang syarat (sudah diperbaiki). Artinya sampel tidak cukup untuk menjamin seluruh isi.

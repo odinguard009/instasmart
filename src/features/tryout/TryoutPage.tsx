@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { TRYOUT_CONFIG, type TryoutMode } from '@/config/tryout';
 import { library } from '@/content';
 import { effectiveStatus } from '@/domain/moderation';
@@ -50,6 +50,11 @@ export function TryoutPage() {
     () => new Set(library.cards.filter((c) => effectiveStatus(c, moderation) === 'reported').map((c) => c.id)),
     [moderation],
   );
+
+  // Menu, ujian, dan hasil berbagi satu area gulir: mulai dari atas setiap kali berganti.
+  useLayoutEffect(() => {
+    if (session) document.querySelector('main')?.scrollTo({ top: 0 });
+  }, [session, answers]);
 
   const start = (mode: TryoutMode, timer: boolean) => {
     const seed = freshSeed();

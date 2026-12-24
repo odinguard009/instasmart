@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useState } from 'react';
 import { SECTION_LABEL } from '@/config/tryout';
 import type { TryoutQuestion } from '@/domain/tryout';
 import { FigureSvg } from './FigureSvg';
@@ -39,6 +39,10 @@ export function TryoutExam({ questions, timer, minutes, onFinish, onQuit }: Prop
   const [confirming, setConfirming] = useState(false);
   const seconds = useElapsedSeconds(timer);
   const q = questions[index];
+  // Tiap pindah soal mulai dari atas, supaya pertanyaannya terlihat.
+  useLayoutEffect(() => {
+    document.querySelector('main')?.scrollTo({ top: 0 });
+  }, [index]);
   const go = (i: number) => {
     setIndex(Math.max(0, Math.min(questions.length - 1, i)));
     setConfirming(false);

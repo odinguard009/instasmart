@@ -131,7 +131,7 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
     if (!isEligible(card, source.excludeIds)) continue;
     const section = sectionOf(card, source);
     if (!section || section === 'tiu' || section === 'psikotes') continue;
-    if (PROVEN_ONLY.has(section) && !card.verification) continue;
+    if (PROVEN_ONLY.has(section) && (!card.verification || card.options.some((o, i) => i !== card.answerIndex && TRYOUT_CONFIG.fillerTail.test(o)))) continue;
     pools[section].push(card);
   }
   const out: TryoutQuestion[] = [];
@@ -146,8 +146,8 @@ export function buildTryout(source: TryoutSource, mode: TryoutMode, rng: Rng): T
     } else if (section === 'psikotes') {
       generatePsikotes(need, rng).forEach((g, n) => out.push(fromGenerated('psikotes', n + 1, rng, g)));
     } else {
-      // SKB diambil acak dari seluruh bank terbukti: bank berpenjelasan sederhananya terlalu kecil, soal akan berulang.
-      const picked = section === 'skb' ? shuffle(pools.skb, rng).slice(0, need) : drawCards(pools[section], need, rng);
+      // Bagian terbukti diambil acak dari seluruh banknya: bank berpenjelasan sederhananya terlalu kecil, soal akan berulang.
+      const picked = PROVEN_ONLY.has(section) ? shuffle(pools[section], rng).slice(0, need) : drawCards(pools[section], need, rng);
       for (const card of picked) out.push(fromCard(card, section, rng));
     }
   }

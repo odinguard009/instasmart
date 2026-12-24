@@ -49,10 +49,10 @@ describe('buildTryout', () => {
     expect(a).not.toEqual(b);
   });
 
-  it('mode default (gabungan): soal di luar SKB punya penjelasan bahasa bayi', () => {
+  it('mode default (gabungan): soal di luar SKB dan TWK punya penjelasan bahasa bayi', () => {
     for (let n = 0; n < 20; n++) {
       const qs = buildTryout(source, 'gabungan', createRng(`s${n}`));
-      expect(qs.filter((q) => q.section !== 'skb' && !q.simple)).toHaveLength(0);
+      expect(qs.filter((q) => q.section !== 'skb' && q.section !== 'twk' && !q.simple)).toHaveLength(0);
     }
   });
 
@@ -141,7 +141,7 @@ describe('bank soal terkurasi', () => {
   it.each(['gabungan', 'skd'] as const)('mode %s tidak memakai soal cadangan di 20 seed berbeda', (mode) => {
     for (let i = 0; i < 20; i++) {
       const qs = buildTryout(source, mode, createRng(`bank-${mode}-${i}`));
-      const tanpaSederhana = qs.filter((q) => !q.generated && q.section !== 'skb' && !q.simple);
+      const tanpaSederhana = qs.filter((q) => !q.generated && q.section !== 'skb' && q.section !== 'twk' && !q.simple);
       expect(tanpaSederhana.map((q) => q.id)).toEqual([]);
     }
   });

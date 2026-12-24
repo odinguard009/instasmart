@@ -86,10 +86,8 @@ export function TryoutResult({ mode, seed, questions, answers, save, onRestart, 
                 Jawabanmu: {picked === undefined ? 'tidak dijawab' : `${LETTERS[picked]}. ${q.options[picked]}${q.scores ? ` (skor ${q.scores[picked]})` : ''}`}
               </p>
               <p><span className="font-bold">Kunci: {LETTERS[q.answerIndex]}.</span> {q.options[q.answerIndex]}</p>
-              {q.simple ? (
+              {q.simple && (
                 <p className="rounded-lg bg-raised p-2"><span className="font-bold">Penjelasan sederhana: </span>{q.simple}</p>
-              ) : (
-                <p className="text-xs text-muted">Soal cadangan: belum ada penjelasan bahasa bayi, memakai penjelasan standar di bawah.</p>
               )}
               <p className="text-xs text-muted"><span className="font-bold">Rujukan: </span>{q.explanation}</p>
               <p className="text-xs text-muted">Sumber: {q.sourceLabel}</p>

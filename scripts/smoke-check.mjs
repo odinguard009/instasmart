@@ -97,14 +97,23 @@ await visit('10-tryout', '/tryout', async () => {
   await page.getByRole('button', { name: 'Mulai tryout' }).click();
   await page.waitForTimeout(400);
   await expectText('Soal 1 / 100');
+  const atas = async (kapan) => {
+    const y = await page.evaluate(() => document.querySelector('main').scrollTop);
+    if (y !== 0) errors.push(`[cek] tryout tidak mulai dari atas ${kapan} (scrollTop ${y})`);
+  };
+  await atas('setelah Mulai tryout');
+  await page.evaluate(() => document.querySelector('main').scrollTo({ top: 9999 }));
   // Pintasan keyboard: huruf A dipilih lalu panah kanan pindah ke soal 2.
   await page.keyboard.press('a');
   await page.keyboard.press('ArrowRight');
   await expectText('Soal 2 / 100');
+  await atas('setelah pindah soal');
+  await page.evaluate(() => document.querySelector('main').scrollTo({ top: 9999 }));
   await page.getByRole('button', { name: 'Selesai' }).click();
   await page.getByRole('button', { name: 'Ya, selesai' }).click();
   await page.waitForTimeout(400);
   await expectText('Kunci jawaban dan penjelasan');
+  await atas('di halaman hasil');
 });
 
 await visit('11-kuis-detail', '/kartu/perdata-unsur-pmh', async () => {

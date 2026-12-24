@@ -12,3 +12,10 @@
 `catatan-manual.csv` berisi temuan hasil membaca (menimpa status otomatis). Status `sumber_ada_belum_terbukti` hanya berarti kartu menyebut peraturan yang kita punya, bukan bahwa pasti bisa dibuktikan.
 
 Catatan: pengecek kutipan hanya mencocokkan kata, bukan makna.
+
+## Audit 24 Desember 2026
+
+- **Sampel 100 kartu belum terbukti** (non-TKP, seed 20261224, dari 5.675): dibaca AI tanpa mencocokkan sumber. Tidak ditemukan kunci yang jelas salah; beberapa soal kabur (mis. adat-g5-053). Artinya kesalahan masih bisa sampai sekitar 3%, bukan nol.
+- **Sampel 100 kartu terbukti SKB/TWK** (seed 424242, dari 4.972): kunci dibandingkan dengan kutipannya, tidak ditemukan yang tidak didukung. Ini tidak membuktikan naskah yang dikutip masih berlaku.
+- **Pasal yang pernah diubah:** 106 kartu terbukti mengutip pasal yang pernah diubah. Ditinjau per undang-undang: kutipan dari naskah konsolidasi (KUP), berlabel "sebelum diubah/dicabut" (tidak dipakai tryout), atau bunyi yang dipakai tidak berubah. Lemah: 23 kartu akad syariah mengutip Penjelasan Pasal 19 UU 21/2008 naskah 2008, sedangkan Pasal 19 diganti UU 4/2023.
+- **Tryout** tidak memakai soal SKB/TWK yang pengecohnya berekor tempelan ("dalam ketentuan yang berlaku" dan sejenisnya) karena jawabannya mudah ditebak. Kartunya tetap ada di Reels dan Ulang.

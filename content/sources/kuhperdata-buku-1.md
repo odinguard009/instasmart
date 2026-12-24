@@ -1052,7 +1052,7 @@ Anak yang dilahirkan atau dibesarkan selama perkawinan, memperoleh suami sebagai
 
 ## Pasal 251
 
-<span id="Pasal Sahnya anak yang dilahirkan sebelum hari keseratus delapan puluh dari perkawinan, dapat diingkari oleh suami. Namun pengingkaran itu tidak boleh dilakukan dalam hal-hal berikut: bila sebelum perkawinan suami telah mengetahui kehamilan itu; bila pada pembuatan akta kelahiran dia hadir, dan akta ini ditandatangani olehnya, atau memuat suatu keterangan darinya yang berisi bahwa dia tidak dapat menandatanganinya; bila anak itu dilahirkan mati. "> Pasal Sahnya anak yang dilahirkan sebelum hari keseratus delapan puluh dari perkawinan, dapat diingkari oleh suami. Namun pengingkaran itu tidak boleh dilakukan dalam hal-hal berikut: bila sebelum perkawinan suami telah mengetahui kehamilan itu; bila pada pembuatan akta kelahiran dia hadir, dan akta ini ditandatangani olehnya, atau memuat suatu keterangan darinya yang berisi bahwa dia tidak dapat menandatanganinya; bila anak itu dilahirkan mati.
+Sahnya anak yang dilahirkan sebelum hari keseratus delapan puluh dari perkawinan, dapat diingkari oleh suami. Namun pengingkaran itu tidak boleh dilakukan dalam hal-hal berikut: bila sebelum perkawinan suami telah mengetahui kehamilan itu; bila pada pembuatan akta kelahiran dia hadir, dan akta ini ditandatangani olehnya, atau memuat suatu keterangan darinya yang berisi bahwa dia tidak dapat menandatanganinya; bila anak itu dilahirkan mati.
 
 ## Pasal 252
 

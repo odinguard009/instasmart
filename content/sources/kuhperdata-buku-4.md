@@ -316,7 +316,7 @@ Ia dapat berbuat demikian, hanya dalam dua hal: jika tuntutan maupun tangkisan i
 
 ## Pasal 1942
 
-Sumpah untuk menetapkan harga barang yang dituntut tidak dapat diperintahkan oleh Hakim kepada penggugat, kecuali bila harga itu tidak dapat ditentukan dengan cara apapun juga selain dengan sumpah. Bahkan dalam hal yang demikian Hakim harus menetapkan sampai sejauh mana penggugat dapat dipercaya berdasarkan sumpahny
+Sumpah untuk menetapkan harga barang yang dituntut tidak dapat diperintahkan oleh Hakim kepada penggugat, kecuali bila harga itu tidak dapat ditentukan dengan cara apapun juga selain dengan sumpah. Bahkan dalam hal yang demikian Hakim harus menetapkan sampai sejauh mana penggugat dapat dipercaya berdasarkan sumpahnya.
 
 ## Pasal 1943
 

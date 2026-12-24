@@ -20,6 +20,24 @@ Kartu hanya boleh ditandai terverifikasi setelah status peraturan yang dirujuk d
 | UU 28/2014 Pasal 23 (5), 87 (1), 113 (2) | Inkonstitusional bersyarat | MK 28/PUU-XXIII/2025, 17 Desember 2025 (sebatas berita dan ringkasan) |
 | Ancaman pidana di UU di luar KUHP | UU 1/2026 Pasal I dan II: minimum khusus dihapus (kecuali HAM berat, terorisme, korupsi, TPPU); penjara dan denda kumulatif menjadi kumulatif alternatif; nilai denda diubah ke kategori (ada pengecualian, lihat ayat 6-11). Kartu yang hanya menyebut angka lama perlu dicek. |
 
+## Putusan MK yang diperiksa pada 24 Desember 2026
+
+| Putusan | Pokok | Akibat di instasmart |
+|---|---|---|
+| 46/PUU-VIII/2010 dan 69/PUU-XIII/2015 | anak luar kawin; perjanjian kawin selama perkawinan | dinyatakan di buku KUHPerdata; kartu lama sudah sesuai |
+| 182/PUU-XXII/2024 (30 Jan 2026) | UU 17/2023 Pasal 268 (2), 270 a, 291 (2), 311 (1) | kartu Pasal 291 sudah memakai tafsir baru; tidak ditemukan kartu lain yang terdampak |
+| 260/PUU-XXIII/2025 (2025) dan 197/PUU-XXIII/2025 (22 Des 2026) | peradilan militer: UU 31/1997 harus diubah dalam 2 tahun; UU 34/2004 Pasal 74 dan 47 (1) mengikuti putusan 260; UU 3/2025 Pasal 7 (2) b dan (4) berlaku sampai ada UU perbantuan | catatan ditambahkan pada kartu peradilan militer |
+| 275/PUU-XXIII/2025 (12 Agu 2026) | KUHP Pasal 220 (1) | sudah dinyatakan di buku KUHP |
+| 255/PUU-XXIII/2025 (28 Agu 2026) | UU 65/2024 Pasal 4 huruf f (paten) | tidak ditemukan kartu yang terdampak |
+| 25/PUU-XXIV/2026 (16 Sep 2026) | KUHD Pasal 304 (isi polis asuransi jiwa) | tidak ditemukan kartu yang terdampak |
+| 311/PUU-XXIV/2026 (29 Sep 2026) | UU ITE Pasal 40 (2b): pemutusan akses didahului notifikasi atau pemberitahuan beralasan | 3 kartu diberi catatan |
+| 280/PUU-XXIV/2026 (29 Okt 2026) | UU 51/2009 Pasal 116 (2) menjadi 14 hari kerja, (3) menjadi 21 hari kerja | kunci satu kartu diperbaiki; kartu lain diberi catatan |
+| 371 dan 383/PUU-XXIV/2026 (29 Okt, 12 Nov 2026) | KUHAP Pasal 326 (1), 215 | tidak ada kartu yang terdampak |
+| 112, 168, 203, 213 (Cipta Kerja), 143, 189, 365 /PUU 2026 | pertanahan untuk kepentingan umum dan Bank Tanah, pendidikan spesialis, anggaran MA/MK, UU 23/2014 Pasal 83 | tidak ditemukan kartu yang terdampak |
+| 71/PUU-XXIII/2025 (2 Mar 2026), 130/PUU-XXIII/2025, 40, 100, 126 dan 273 (2026) | UU Tipikor Pasal 21, penyandang disabilitas, APBN 2026, UU Advokat, tarif telekomunikasi | tidak ditemukan kartu yang terdampak |
+
+Cakupan penyisiran daftar putusan PUU tahun 2026 di jdih.mkri.id (464 putusan, urut terbaru): yang terbaca hanya urutan 1-90, 101-130, 141-150, 171-190, 261-270, 291-300, 311-320, 331-340, 351-370, 381-400 dan 421-430. Sisanya gagal dimuat situs dan **belum diperiksa**. Selain itu dibaca risalah pengucapan 22 Desember 2026 dan anotasi MK atas UU 1/2023 (sampai sekitar 8 September). Putusan sebelum 2026 tidak disisir, hanya dicek untuk perkara tertentu. Pencarian "tidak ditemukan" memakai pola kata pada kartu dan buku, bukan pembacaan tiap kartu.
+
 ## Batas pemeriksaan kutipan
 
 - `verify:quotes` hanya mencocokkan kata antara kunci dan kutipan, dan kutipan ditambahkan ke berkas sumber milik repo ini. Lolos pemeriksaan ini tidak membuktikan kutipan sama dengan naskah UU.

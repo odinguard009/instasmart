@@ -1231,17 +1231,7 @@
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "UU 1/2023 Pasal 132 ayat (1) huruf b (teks hasil ekstraksi)",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "(1) Kewenangan penuntutan dinyatakan gugur jika: a. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama; b. tersangka atau terdakwa meninggal dunia;"
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "acp-gen-045",

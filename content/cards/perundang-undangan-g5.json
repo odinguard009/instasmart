@@ -143,23 +143,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Peraturan Presiden ditetapkan untuk menjalankan…",
+    "question": "Menurut UU 12/2011, Peraturan Presiden ditetapkan Presiden antara lain untuk…",
     "options": [
       "putusan pengadilan negeri dan lainnya",
       "keputusan camat",
       "peraturan RT",
-      "perintah undang-undang atau PP sesuai kewenangan presiden",
+      "menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi",
       "surat tetangga"
     ],
     "answerIndex": 3,
-    "explanation": "Fungsi Perpres. Dasar: UU 12/2011 Pasal 1 angka 6.",
+    "explanation": "UU 12/2011 Pasal 1 angka 6: Peraturan Presiden adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan)",
       "reference": "UU 12/2011 Pasal 1 angka 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Pasal 1 angka 6 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Peraturan Presiden adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g5-006",
@@ -385,23 +395,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Asas keterbukaan dalam pembentukan peraturan menuntut…",
+    "question": "Asas keterbukaan berlaku bagi Pembentukan Peraturan Perundang-undangan mulai dari…",
     "options": [
       "tanpa masukan publik",
-      "partisipasi masyarakat yang bermakna",
+      "perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan",
       "rahasia penuh",
       "dibuat di balik pintu",
       "diumumkan setelah berlaku saja dan lainnya"
     ],
     "answerIndex": 1,
-    "explanation": "Asas keterbukaan.",
+    "explanation": "UU 12/2011 Penjelasan Pasal 5 huruf g: Yang dimaksud dengan \"asas keterbukaan\" adalah bahwa Pembentukan Peraturan Perundang-undangan mulai dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan",
     "source": {
       "title": "Latihan buatan sendiri (UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan)",
-      "reference": "UU 12/2011 (teks DDTC) dicek bersama UU 15/2019"
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf g"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf g (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Yang dimaksud dengan \"asas keterbukaan\" adalah bahwa Pembentukan Peraturan Perundang-undangan mulai dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-g5-014",

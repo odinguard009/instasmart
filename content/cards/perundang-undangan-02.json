@@ -139,22 +139,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Peraturan Daerah kabupaten/kota dibentuk oleh…",
+    "question": "Menurut UU 12/2011, Peraturan Daerah Kabupaten/Kota dibentuk oleh…",
     "options": [
-      "DPRD bersama bupati/wali kota",
+      "DPRD Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota",
       "Gubernur saja",
       "Menteri Dalam Negeri",
       "DPR bersama Presiden"
     ],
     "answerIndex": 0,
-    "explanation": "Perda kabupaten/kota dibentuk DPRD bersama bupati/wali kota. Dasar: UU 12/2011 Pasal 1 angka 8.",
+    "explanation": "UU 12/2011 Pasal 1 angka 8: Peraturan Daerah Kabupaten/Kota adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
       "reference": "UU 12/2011 Pasal 1 angka 8"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Pasal 1 angka 8 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Peraturan Daerah Kabupaten/Kota adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota."
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-006",
@@ -477,22 +487,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Peraturan Presiden (Perpres) ditetapkan untuk…",
+    "question": "Menurut UU 12/2011, Peraturan Presiden ditetapkan Presiden antara lain untuk…",
     "options": [
-      "menjalankan perintah UU atau PP",
+      "menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi",
       "mengganti UUD",
       "membatalkan UU",
       "mengatur pemilu legislatif"
     ],
     "answerIndex": 0,
-    "explanation": "Perpres berisi pengaturan lebih lanjut dari UU atau PP. Dasar: UU 12/2011 Pasal 1 angka 6 (diubah UU 15/2019).",
+    "explanation": "UU 12/2011 Pasal 1 angka 6: Peraturan Presiden adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
-      "reference": "UU 12/2011 Pasal 1 angka 6 (diubah UU 15/2019)"
+      "reference": "UU 12/2011 Pasal 1 angka 6"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Pasal 1 angka 6 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Peraturan Presiden adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi"
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-018",
@@ -906,22 +926,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Penjelasan UU berfungsi untuk…",
+    "question": "Menurut Lampiran II UU 12/2011, Penjelasan berfungsi sebagai…",
     "options": [
-      "memberi penjelasan atas norma dalam batang tubuh",
+      "tafsir resmi pembentuk peraturan atas norma tertentu dalam batang tubuh",
       "menggantikan batang tubuh",
       "menjadi norma baru",
       "menjadi putusan MK"
     ],
     "answerIndex": 0,
-    "explanation": "Penjelasan membantu memahami norma di batang tubuh, tidak menjadi norma baru.",
+    "explanation": "UU 12/2011 Lampiran II angka 176: Penjelasan berfungsi sebagai tafsir resmi pembentuk Peraturan Perundang-undangan atas norma tertentu dalam batang tubuh.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022)",
-      "reference": "UU 12/2011 jo. UU 13/2022 tentang pembentukan peraturan perundang-undangan"
+      "reference": "UU 12/2011 Lampiran II angka 176"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Lampiran II angka 176 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Penjelasan berfungsi sebagai tafsir resmi pembentuk Peraturan Perundang-undangan atas norma tertentu dalam batang tubuh."
+        }
+      ]
+    }
   },
   {
     "id": "uu-gen1-032",

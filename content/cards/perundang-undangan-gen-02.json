@@ -693,22 +693,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Asas keterbukaan mewajibkan pemerintah untuk…",
+    "question": "Asas keterbukaan berlaku bagi Pembentukan Peraturan Perundang-undangan mulai dari…",
     "options": [
-      "memberi kesempatan masyarakat memberi masukan",
+      "perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan",
       "merahasiakan semua rancangan",
       "tidak mengumumkan peraturan",
       "menutup semua sidang"
     ],
     "answerIndex": 0,
-    "explanation": "Keterbukaan memberi kesempatan masyarakat memberi masukan.",
+    "explanation": "UU 12/2011 Penjelasan Pasal 5 huruf g: Yang dimaksud dengan \"asas keterbukaan\" adalah bahwa Pembentukan Peraturan Perundang-undangan mulai dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "UU 12/2011 Penjelasan Pasal 5 huruf g"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Penjelasan Pasal 5 huruf g (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Yang dimaksud dengan \"asas keterbukaan\" adalah bahwa Pembentukan Peraturan Perundang-undangan mulai dari perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan"
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-025",
@@ -819,22 +829,32 @@
     "topicId": "perundang-undangan",
     "subTopicId": "pembentukan-pengujian",
     "account": "hierarki.uu",
-    "question": "Penjelasan pasal dalam peraturan perundang-undangan berfungsi sebagai…",
+    "question": "Menurut Lampiran II UU 12/2011, Penjelasan berfungsi sebagai…",
     "options": [
-      "penjelas maksud norma",
+      "tafsir resmi pembentuk peraturan atas norma tertentu dalam batang tubuh",
       "norma baru",
       "putusan pengadilan",
       "surat perintah"
     ],
     "answerIndex": 0,
-    "explanation": "Penjelasan memberi keterangan norma, bukan norma baru.",
+    "explanation": "UU 12/2011 Lampiran II angka 176: Penjelasan berfungsi sebagai tafsir resmi pembentuk Peraturan Perundang-undangan atas norma tertentu dalam batang tubuh.",
     "source": {
       "title": "Latihan buatan sendiri (rujukan umum UU 12/2011 jo. UU 13/2022 dan UUD 1945)",
-      "reference": "UU 12/2011 jo. UU 13/2022; UUD 1945 (belum dicek ke naskah)"
+      "reference": "UU 12/2011 Lampiran II angka 176"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Lampiran II angka 176 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-lengkap.md",
+          "quote": "Penjelasan berfungsi sebagai tafsir resmi pembentuk Peraturan Perundang-undangan atas norma tertentu dalam batang tubuh."
+        }
+      ]
+    }
   },
   {
     "id": "uu2-gen-030",

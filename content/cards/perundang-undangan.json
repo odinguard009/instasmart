@@ -1305,23 +1305,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Menurut Pasal 1 angka 6 UU 12/2011, Peraturan Presiden ditetapkan untuk…",
+    "question": "Menurut UU 12/2011, Peraturan Presiden ditetapkan Presiden antara lain untuk…",
     "options": [
       "Hanya menjalankan undang-undang sebagaimana mestinya",
-      "Perintah aturan lebih tinggi atau urusan pemerintahan",
+      "menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi",
       "Menggantikan undang-undang dalam keadaan yang genting",
       "Menampung kondisi khusus daerah otonom tertentu"
     ],
     "answerIndex": 1,
-    "explanation": "Bandingkan angka 5: PP ditetapkan untuk menjalankan UU sebagaimana mestinya. Angka 4: Perppu ditetapkan dalam hal ihwal kegentingan yang memaksa. Dasar: UU 12/2011 Pasal 1 (diubah UU 15/2019).",
+    "explanation": "UU 12/2011 Pasal 1 angka 6: Peraturan Presiden adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi",
     "source": {
       "title": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan sebagaimana diubah dengan UU No. 15 Tahun 2019 dan UU No. 13 Tahun 2022",
-      "reference": "UU 12/2011 Pasal 1 (diubah UU 15/2019)",
+      "reference": "UU 12/2011 Pasal 1 angka 6",
       "url": "https://www.datahukum.com/peraturan/UU_12_Tahun_2011.html"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Pasal 1 angka 6 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Peraturan Presiden adalah Peraturan Perundang- undangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundang-undangan yang lebih tinggi"
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-pb-definisi-perda",
@@ -1329,23 +1339,33 @@
     "topicId": "perundang-undangan",
     "subTopicId": "hierarki-asas",
     "account": "hierarki.uu",
-    "question": "Menurut Pasal 1 angka 8 UU 12/2011, Perda Kabupaten/Kota dibentuk oleh…",
+    "question": "Menurut UU 12/2011, Peraturan Daerah Kabupaten/Kota dibentuk oleh…",
     "options": [
-      "DPRD Kab/Kota bersama Bupati/Walikota",
+      "DPRD Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota",
       "Bupati/Walikota sendiri setelah konsultasi",
       "Gubernur atas usul DPRD Kab/Kota",
       "DPRD Kab/Kota sendiri tanpa kepala daerah"
     ],
     "answerIndex": 0,
-    "explanation": "Pola yang sama dengan UU (angka 3: dibentuk DPR dengan persetujuan bersama Presiden) dan Perda Provinsi (angka 7: DPRD Provinsi dengan persetujuan bersama Gubernur). Dasar: UU 12/2011 Pasal 1 (diubah UU 15/2019).",
+    "explanation": "UU 12/2011 Pasal 1 angka 8: Peraturan Daerah Kabupaten/Kota adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota.",
     "source": {
       "title": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan sebagaimana diubah dengan UU No. 15 Tahun 2019 dan UU No. 13 Tahun 2022",
-      "reference": "UU 12/2011 Pasal 1 (diubah UU 15/2019)",
+      "reference": "UU 12/2011 Pasal 1 angka 8",
       "url": "https://www.datahukum.com/peraturan/UU_12_Tahun_2011.html"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 Pasal 1 angka 8 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-pembentukan-peraturan-2.md",
+          "quote": "Peraturan Daerah Kabupaten/Kota adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota."
+        }
+      ]
+    }
   },
   {
     "id": "perundang-undangan-pb-asas-kelembagaan",

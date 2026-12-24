@@ -19,9 +19,19 @@
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Literatur pengantar ilmu hukum Indonesia (perlu dicek buku teks)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 12/2011 jo. UU 13/2022 (dicocokkan lewat peta kutipan)",
+      "quotes": [
+        {
+          "sourceFile": "uu-12-2011-ppp-teks-pasal.md",
+          "quote": "(1) Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: a. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+        }
+      ]
+    }
   },
   {
     "id": "peng-g6-002",
@@ -93,7 +103,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Asas Lex Superiori Derogat Legi Inferiori, yaitu peraturan atau hukum yang lebih tinggi tingkatnya mengalahkan peraturan atau hukum yang lebih rendah tingkatnya."
+        }
+      ]
+    }
   },
   {
     "id": "peng-g6-005",
@@ -117,7 +138,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "\"Interpretasi dan Konstruksi Metode Penemuan Hukum oleh Hakim\", MariNews Mahkamah Agung (marinews.mahkamahagung.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Interpretasi Gramatikal Interpretasi ini menafsirkan kata-kata dalam Undang-Undang sesuai kaidah dan kaidah hukum tata Bahasa, dengan memberikan makna terhadap suatu aturan hukum melalui penalaran hukum terhadap teks yang kabur/tidak jelas."
+        }
+      ]
+    }
   },
   {
     "id": "peng-g6-006",
@@ -189,7 +221,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "\"Interpretasi dan Konstruksi Metode Penemuan Hukum oleh Hakim\", MariNews Mahkamah Agung (marinews.mahkamahagung.go.id)",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Pada metode ini, hakim mencari esensi yang lebih umum pada suatu perbuatan yang diatur oleh undang-undang dengan peristiwa konkret yang dihadapi hakim, peristiwa yang serupa atau sejenis diperlakukan sama."
+        }
+      ]
+    }
   },
   {
     "id": "peng-g6-009",
@@ -549,7 +592,18 @@
     },
     "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "doctrine": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "Febria Gupita, Bahan Ajar Pengantar Ilmu Hukum, Universitas PGRI Yogyakarta, 2024",
+      "quotes": [
+        {
+          "sourceFile": "doktrin-pih.md",
+          "quote": "Kodifikasi adalah pembukuan jenis hukum tertentu dalam kitab UU secara sistematis dan lengkap."
+        }
+      ]
+    }
   },
   {
     "id": "peng-g6-024",

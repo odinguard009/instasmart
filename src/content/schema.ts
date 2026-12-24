@@ -201,6 +201,18 @@ const cardBase = {
       quotes: z.array(z.strictObject({ sourceFile: text(200), quote: text(800) })).min(1),
     })
     .optional(),
+  /**
+   * Kutipan pendek buku ajar/artikel untuk konsep doktrin (bukan peraturan). `standard` berisi sitasinya.
+   * Dicek sama ketatnya dengan `verification`, tetapi diberi label "doktrin" dan tidak masuk tryout.
+   */
+  doctrine: z
+    .strictObject({
+      by: z.literal('AI'),
+      checkedAt: z.iso.date(),
+      standard: text(200),
+      quotes: z.array(z.strictObject({ sourceFile: text(200), quote: text(800) })).min(1),
+    })
+    .optional(),
 };
 
 const question = {

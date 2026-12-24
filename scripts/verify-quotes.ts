@@ -11,6 +11,7 @@ interface Raw {
   options?: string[];
   answerIndex?: number;
   verification?: { quotes: { sourceFile: string; quote: string }[] };
+  doctrine?: { quotes: { sourceFile: string; quote: string }[] };
 }
 const cards = readdirSync(join(root, 'cards'))
   .filter((f) => f.endsWith('.json'))
@@ -18,6 +19,7 @@ const cards = readdirSync(join(root, 'cards'))
   .map((c) => ({
     id: c.id,
     verification: c.verification,
+    doctrine: c.doctrine,
     keyText: c.type === 'quiz' && c.options && c.answerIndex !== undefined ? c.options[c.answerIndex] : undefined,
   }));
 const readSource = (file: string) => {
@@ -25,9 +27,10 @@ const readSource = (file: string) => {
   return existsSync(path) ? readFileSync(path, 'utf8') : undefined;
 };
 
-const problems = checkQuotes(cards, readSource);
+const doctrine = cards.filter((c) => c.doctrine);
+const problems = [...checkQuotes(cards, readSource), ...checkQuotes(doctrine.map((c) => ({ ...c, verification: c.doctrine })), readSource)];
 const verified = cards.filter((c) => c.verification).length;
-console.log(`Kartu terverifikasi AI: ${verified}. Masalah kutipan: ${problems.length}.`);
+console.log(`Kartu terverifikasi AI: ${verified}; doktrin: ${doctrine.length}. Masalah kutipan: ${problems.length}.`);
 for (const p of problems) console.log(`  - ${p.cardId}: ${p.sourceFile} (${p.reason})`);
 const booksDir = join(root, 'books');
 const books = existsSync(booksDir) ? readdirSync(booksDir).map((f) => bookSchema.parse(JSON.parse(readFileSync(join(booksDir, f), 'utf8')))) : [];

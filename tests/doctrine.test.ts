@@ -1,0 +1,38 @@
+import { describe, expect, it } from 'vitest';
+import type { Card } from '../src/content/schema';
+import { checkQuotes } from '../src/content/verification';
+import { eligibleCards, proofLevel } from '../src/domain/moderation';
+import { buildTryout } from '../src/domain/tryout';
+import { TRYOUT_CONFIG } from '../src/config/tryout';
+import { library } from '../src/content';
+import { createRng } from '../src/lib/rng';
+
+const cards = library.cards;
+const doctrineOnly = cards.filter((c) => c.doctrine && !c.verification);
+const sources = import.meta.glob<string>('../content/sources/*.md', { eager: true, query: '?raw', import: 'default' });
+const readSource = (file: string) => sources[`../content/sources/${file}`];
+
+describe('kartu doktrin', () => {
+  it('diberi label doktrin dan boleh muncul di latihan', () => {
+    expect(doctrineOnly.length).toBeGreaterThan(0);
+    for (const card of doctrineOnly) expect(proofLevel(card), card.id).toBe('doktrin');
+    expect(eligibleCards(doctrineOnly, {}, false)).toHaveLength(doctrineOnly.length);
+  });
+
+  it('kutipannya ada di berkas sumber dan memuat kunci; kutipan palsu gagal', () => {
+    const asQuoteCard = (c: Card) => ({ id: c.id, keyText: c.type === 'quiz' ? c.options[c.answerIndex] : undefined, verification: c.doctrine });
+    expect(checkQuotes(doctrineOnly.map(asQuoteCard), readSource)).toEqual([]);
+    const palsu = { id: 'palsu', verification: { quotes: [{ sourceFile: 'doktrin-pih.md', quote: 'Kalimat ini tidak pernah ditulis di buku mana pun.' }] } };
+    expect(checkQuotes([palsu], readSource)).toHaveLength(1);
+  });
+
+  it('tidak pernah masuk tryout bagian yang wajib terbukti', () => {
+    const skbTopicIds = new Set(library.topics.filter((t) => t.group === TRYOUT_CONFIG.skbGroup).map((t) => t.id));
+    const questions = new Set(doctrineOnly.map((c) => (c.type === 'quiz' ? c.question : '')));
+    const verified = new Set(cards.filter((c) => c.verification && c.type === 'quiz').map((c) => (c.type === 'quiz' ? c.question : '')));
+    for (let n = 0; n < 20; n++) {
+      const tryout = buildTryout({ cards: library.cards, skbTopicIds, excludeIds: new Set() }, 'skb', createRng(`d${n}`));
+      expect(tryout.filter((q) => questions.has(q.question) && !verified.has(q.question))).toEqual([]);
+    }
+  });
+});

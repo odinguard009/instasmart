@@ -18,9 +18,14 @@ function rampingkanKutipan(): Plugin {
     enforce: 'pre',
     transform(code, id) {
       if (!/\/content\/cards\/[^/]+\.json$/.test(id)) return null;
-      const cards = JSON.parse(code) as { verification?: { quotes: { sourceFile: string; quote: string }[] } }[];
+      interface Bukti {
+        quotes: { sourceFile: string; quote: string }[];
+      }
+      const cards = JSON.parse(code) as { verification?: Bukti; doctrine?: Bukti }[];
       for (const card of cards) {
-        if (card.verification) card.verification.quotes = card.verification.quotes.slice(0, 1).map(({ sourceFile }) => ({ sourceFile, quote: '-' }));
+        for (const bukti of [card.verification, card.doctrine]) {
+          if (bukti) bukti.quotes = bukti.quotes.slice(0, 1).map(({ sourceFile }) => ({ sourceFile, quote: '-' }));
+        }
       }
       return { code: JSON.stringify(cards), map: null };
     },

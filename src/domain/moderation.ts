@@ -15,22 +15,25 @@ export function effectiveStatus(card: Card, moderation: ModerationMap): Effectiv
  * Seberapa bisa isi kartu dipercaya. `status` di konten selalu `draft`, jadi tingkat ini diturunkan dari `verification`.
  * - `manusia`: disetujui pengguna
  * - `ai`: kunci dicocokkan dengan teks sumber oleh AI, belum ditinjau ahli
+ * - `doktrin`: kunci dicocokkan dengan kutipan buku ajar/artikel (pendapat penulis, bukan peraturan)
  * - `latihan`: soal latihan yang tidak punya dasar hukum untuk dikutip (TIU, psikotes, TOEFL, TKP)
  * - `belum`: belum terbukti
  */
-export type ProofLevel = 'manusia' | 'ai' | 'latihan' | 'belum';
+export type ProofLevel = 'manusia' | 'ai' | 'doktrin' | 'latihan' | 'belum';
 
 const PRACTICE_TOPICS: ReadonlySet<string> = new Set(['tiu', 'psikotes', 'toefl', 'tkp']);
 
 export function proofLevel(card: Card, moderation: ModerationMap = {}): ProofLevel {
   if (effectiveStatus(card, moderation) === 'approved') return 'manusia';
   if (card.verification) return 'ai';
+  if (card.doctrine) return 'doktrin';
   return PRACTICE_TOPICS.has(card.topicId) ? 'latihan' : 'belum';
 }
 
 export const PROOF_TEXT: Record<ProofLevel, string> = {
   manusia: 'Sudah kamu verifikasi',
   ai: 'Dicocokkan dengan teks sumber oleh AI (belum ditinjau ahli)',
+  doktrin: 'Doktrin: dicocokkan dengan buku ajar/artikel oleh AI (pendapat penulis, belum ditinjau ahli)',
   latihan: 'Soal latihan: kunci tidak dicocokkan dengan sumber resmi',
   belum: 'Belum terbukti: cek sumbernya sebelum dihafal',
 };

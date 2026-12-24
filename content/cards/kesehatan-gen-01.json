@@ -327,22 +327,32 @@
     "topicId": "kesehatan",
     "subTopicId": "tanggung-jawab-medis",
     "account": "rekam.medis",
-    "question": "Kode etik kedokteran Indonesia ditetapkan oleh…",
+    "question": "Menurut UU 17/2023, lembaga yang melaksanakan tugas secara independen untuk meningkatkan mutu praktik dan kompetensi teknis keprofesian Tenaga Medis dan Tenaga Kesehatan adalah…",
     "options": [
-      "Konsil Kedokteran Indonesia atau organisasi profesi sesuai ketentuan",
+      "Konsil",
       "Mahkamah Konstitusi",
-      "Presiden langsung",
+      "Presiden",
       "BPK"
     ],
     "answerIndex": 0,
-    "explanation": "Kode etik profesi disusun organisasi profesi; peran Konsil berubah dengan UU 17/2023 (belum dicek ke naskah). Catatan: UU 29/2004, 36/2009, dan 44/2009 sudah dicabut UU 17/2023 (Pasal 454); belum dicek ke UU baru.",
+    "explanation": "UU 17/2023 Pasal 1 angka 25.",
     "source": {
-      "title": "Latihan buatan sendiri (rujukan umum UU Kesehatan, UU Praktik Kedokteran, UU Rumah Sakit)",
-      "reference": "UU 17/2023 tentang Kesehatan, UU 29/2004 tentang Praktik Kedokteran (belum dicek ke naskah)"
+      "title": "UU 17/2023 tentang Kesehatan",
+      "reference": "UU 17/2023 Pasal 1 angka 25"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 17/2023 Pasal 1 angka 25 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-17-2023-kesehatan-lengkap.md",
+          "quote": "Konsil adalah lembaga yang melaksanakan tugas secara     independen dalam rangka meningkatkan mutu praktik     dan kompetensi teknis keprofesian Tenaga Medis dan     Tenaga Kesehatan serta memberikan pelindungan dan     kepastian hukum kepada masyarakat."
+        }
+      ]
+    }
   },
   {
     "id": "kes-gen-012",

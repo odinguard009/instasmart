@@ -15,6 +15,9 @@ const SettingsPage = lazy(() => import('@/features/profile/SettingsPage').then((
 const ReviewPage = lazy(() => import('@/features/review/ReviewPage').then((m) => ({ default: m.ReviewPage })));
 const TryoutPage = lazy(() => import('@/features/tryout/TryoutPage').then((m) => ({ default: m.TryoutPage })));
 const AccountPage = lazy(() => import('@/features/account/AccountPage').then((m) => ({ default: m.AccountPage })));
+const BooksPage = lazy(() => import('@/features/books/BooksPage').then((m) => ({ default: m.BooksPage })));
+const ChapterPage = lazy(() => import('@/features/books/ChapterPage').then((m) => ({ default: m.ChapterPage })));
+const PracticePage = lazy(() => import('@/features/books/PracticePage').then((m) => ({ default: m.PracticePage })));
 const RenderPage = lazy(() => import('@/features/reels/RenderPage').then((m) => ({ default: m.RenderPage })));
 
 /** Menerapkan tema ke <html> dan mengikuti preferensi sistem bila dipilih. */
@@ -116,6 +119,9 @@ export function App() {
           <Route path="profil" element={<ProfilePage />} />
           <Route path="pengaturan" element={<SettingsPage />} />
           <Route path="review" element={<ReviewPage />} />
+          <Route path="buku" element={<BooksPage />} />
+          <Route path="buku/:id" element={<ChapterPage />} />
+          <Route path="latihan/:kind/:id" element={<PracticePage />} />
           <Route path="tryout" element={<TryoutPage />} />
           <Route path="masuk" element={<AccountPage />} />
           <Route path="kartu/:id" element={<CardDetailPage />} />

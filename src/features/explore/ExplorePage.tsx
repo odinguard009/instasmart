@@ -1,6 +1,6 @@
 /** Jelajah: grid seluruh pustaka dengan pencarian teks, filter format, dan filter materi di lembar bawah. */
 import { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { BottomSheet } from '@/components/BottomSheet';
 import { CardGrid } from '@/components/CardGrid';
 import { Icon } from '@/components/Icon';
@@ -75,6 +75,16 @@ export function ExplorePage() {
         <span className="truncate">{filterLabel}</span>
         <span className="shrink-0">{results.length} kartu</span>
       </p>
+      <div className="flex gap-2 px-3 pb-2">
+        <Link to="/buku" className="flex h-11 flex-1 items-center justify-center rounded-xl bg-raised text-sm font-bold">
+          Buku: KUHP, KUH Perdata, PIH
+        </Link>
+        {topicId && (
+          <Link to={`/latihan/topik/${topicId}`} className="flex h-11 flex-1 items-center justify-center rounded-xl bg-brand text-sm font-bold text-white">
+            Latihan topik ini
+          </Link>
+        )}
+      </div>
       {results.length === 0 ? <p className="p-8 text-center text-sm text-muted">Tidak ada kartu yang cocok.</p> : <CardGrid cards={results} resetKey={`${text}|${format}|${group ?? ''}|${topicId ?? ''}`} />}
       {sheetOpen && (
         <BottomSheet title="Filter materi" onClose={() => setSheetOpen(false)}>

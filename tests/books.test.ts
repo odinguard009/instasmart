@@ -1,0 +1,46 @@
+import { describe, expect, it } from 'vitest';
+import { bookSchema, checkBookQuotes } from '../src/content/books';
+import { library } from '../src/content';
+
+const books = Object.values(import.meta.glob<unknown>('../content/books/*.json', { eager: true, import: 'default' })).map((raw) => bookSchema.parse(raw));
+const sources = import.meta.glob<string>('../content/sources/*.md', { eager: true, query: '?raw', import: 'default' });
+const read = (file: string) => sources[`../content/sources/${file}`];
+const number = (pasal: string) => Number.parseInt(pasal, 10);
+
+describe('Buku', () => {
+  it('setiap kutipan ada di sumbernya, di bawah pasal yang disebut', () => {
+    expect(checkBookQuotes(books, read)).toEqual([]);
+  });
+
+  it('kutipan di bawah pasal yang salah ditolak', () => {
+    const book = structuredClone(books.find((b) => b.id === 'kuhp-1'));
+    const point = book?.bab[0]?.pokok[0];
+    if (!book || !point) throw new Error('buku kuhp-1 kosong');
+    point.pasal = '2';
+    expect(checkBookQuotes([book], read)).toHaveLength(1);
+  });
+
+  it('rentang pasal bab bersambung tanpa celah dalam satu buku', () => {
+    for (const book of books) {
+      const ranged = book.bab.filter((c) => c.dari);
+      ranged.slice(1).forEach((chapter, i) => {
+        const gap = number(chapter.dari ?? '') - number(ranged[i]?.sampai ?? '');
+        expect(gap, chapter.id).toBeGreaterThanOrEqual(0);
+        expect(gap, chapter.id).toBeLessThanOrEqual(1);
+      });
+    }
+  });
+
+  it('tiap bab punya isi dan soal latihan yang terbukti', () => {
+    for (const chapter of books.flatMap((b) => b.bab)) {
+      expect(chapter.ringkasan, chapter.id).not.toBe('');
+      expect(chapter.pokok.length, chapter.id).toBeGreaterThan(0);
+      expect(chapter.latihan.length, chapter.id).toBeGreaterThan(0);
+      for (const id of chapter.latihan) {
+        const card = library.cardById.get(id);
+        expect(card?.type, id).toBe('quiz');
+        expect(card?.verification, id).toBeDefined();
+      }
+    }
+  });
+});

@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { checkQuotes } from '../src/content/verification';
+import { bookSchema, checkBookQuotes } from '../src/content/books';
 
 const root = join(import.meta.dirname, '..', 'content');
 interface Raw {
@@ -28,4 +29,9 @@ const problems = checkQuotes(cards, readSource);
 const verified = cards.filter((c) => c.verification).length;
 console.log(`Kartu terverifikasi AI: ${verified}. Masalah kutipan: ${problems.length}.`);
 for (const p of problems) console.log(`  - ${p.cardId}: ${p.sourceFile} (${p.reason})`);
-if (problems.length > 0) process.exit(1);
+const booksDir = join(root, 'books');
+const books = existsSync(booksDir) ? readdirSync(booksDir).map((f) => bookSchema.parse(JSON.parse(readFileSync(join(booksDir, f), 'utf8')))) : [];
+const bookProblems = checkBookQuotes(books, readSource);
+console.log(`Kutipan buku: ${books.flatMap((b) => b.bab).flatMap((c) => c.pokok).filter((p) => p.kutipan).length}. Masalah: ${bookProblems.length}.`);
+for (const p of bookProblems) console.log(`  - ${p}`);
+if (problems.length > 0 || bookProblems.length > 0) process.exit(1);

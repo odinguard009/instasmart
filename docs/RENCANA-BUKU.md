@@ -1,0 +1,160 @@
+# Rencana Buku
+
+Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
+
+## kuhp-1
+
+- [x] kuhp-1-1: Bab I (Pasal 1-11) — Ruang lingkup berlakunya ketentuan pidana, 9 pokok, 35 soal
+- [x] kuhp-1-2: Bab II (Pasal 12-50) — Tindak pidana dan pertanggungjawaban pidana, 19 pokok, 53 soal
+- [x] kuhp-1-3: Bab III (Pasal 51-131) — Pemidanaan, pidana, dan tindakan, 14 pokok, 36 soal
+- [x] kuhp-1-4: Bab IV (Pasal 132-143) — Gugurnya kewenangan penuntutan dan pelaksanaan pidana, 6 pokok, 9 soal
+- [x] kuhp-1-5: Bab V (Pasal 144-186) — Pengertian istilah, 2 pokok, 2 soal
+- [x] kuhp-1-6: Bab VI (Pasal 187-187) — Aturan penutup Buku Kesatu, 1 pokok, 1 soal
+
+## kuhp-2
+
+- [ ] kuhp-2-1: Bab I (Pasal 188-216)
+- [ ] kuhp-2-2: Bab II (Pasal 217-220)
+- [ ] kuhp-2-3: Bab III (Pasal 221-231)
+- [ ] kuhp-2-4: Bab IV (Pasal 232-233)
+- [ ] kuhp-2-5: Bab V (Pasal 234-277)
+- [ ] kuhp-2-6: Bab VI (Pasal 278-299)
+- [ ] kuhp-2-7: Bab VII (Pasal 300-305)
+- [ ] kuhp-2-8: Bab VIII (Pasal 306-346)
+- [ ] kuhp-2-9: Bab IX (Pasal 347-372)
+- [ ] kuhp-2-10: Bab X (Pasal 373-373)
+- [ ] kuhp-2-11: Bab XI (Pasal 374-381)
+- [ ] kuhp-2-12: Bab XII (Pasal 382-390)
+- [ ] kuhp-2-13: Bab XIII (Pasal 391-400)
+- [ ] kuhp-2-14: Bab XIV (Pasal 401-405)
+- [ ] kuhp-2-15: Bab XV (Pasal 406-427)
+- [ ] kuhp-2-16: Bab XVI (Pasal 428-432)
+- [ ] kuhp-2-17: Bab XVII (Pasal 433-442)
+- [ ] kuhp-2-18: Bab XVIII (Pasal 443-445)
+- [ ] kuhp-2-19: Bab XIX (Pasal 446-456)
+- [ ] kuhp-2-20: Bab XX (Pasal 457-457)
+- [ ] kuhp-2-21: Bab XXI (Pasal 458-465)
+- [ ] kuhp-2-22: Bab XXII (Pasal 466-473)
+- [ ] kuhp-2-23: Bab XXIII (Pasal 474-475)
+- [ ] kuhp-2-24: Bab XXIV (Pasal 476-481)
+- [ ] kuhp-2-25: Bab XXV (Pasal 482-485)
+- [ ] kuhp-2-26: Bab XXVI (Pasal 486-491)
+- [ ] kuhp-2-27: Bab XXVII (Pasal 492-510)
+- [ ] kuhp-2-28: Bab XXVIII (Pasal 511-520)
+- [ ] kuhp-2-29: Bab XXIX (Pasal 521-526)
+- [ ] kuhp-2-30: Bab XXX (Pasal 527-541)
+- [ ] kuhp-2-31: Bab XXXI (Pasal 542-574)
+- [ ] kuhp-2-32: Bab XXXII (Pasal 575-589)
+- [ ] kuhp-2-33: Bab XXXIII (Pasal 590-596)
+- [ ] kuhp-2-34: Bab XXXIV (Pasal 597-597)
+- [ ] kuhp-2-35: Bab XXXV (Pasal 598-612)
+- [ ] kuhp-2-36: Bab XXXVI (Pasal 613-620)
+- [ ] kuhp-2-37: Bab XXXVII (Pasal 621-624)
+
+## kuhper-1
+
+- [ ] kuhper-1-1: Bab I (Pasal 1-3)
+- [ ] kuhper-1-2: Bab II (Pasal 4-16)
+- [ ] kuhper-1-3: Bab III (Pasal 17-25)
+- [ ] kuhper-1-4: Bab IV (Pasal 26-102)
+- [ ] kuhper-1-5: Bab V (Pasal 103-118)
+- [ ] kuhper-1-6: Bab VI (Pasal 119-138)
+- [ ] kuhper-1-7: Bab VII (Pasal 139-179)
+- [ ] kuhper-1-8: Bab VIII (Pasal 180-185)
+- [ ] kuhper-1-9: Bab IX (Pasal 186-198)
+- [ ] kuhper-1-10: Bab X (Pasal 199-232)
+- [ ] kuhper-1-11: Bab XI (Pasal 233-249)
+- [ ] kuhper-1-12: Bab XII (Pasal 250-289)
+- [ ] kuhper-1-13: Bab XIII (Pasal 290-297)
+- [ ] kuhper-1-14: Bab XIV (Pasal 298-329)
+- [ ] kuhper-1-15: Bab XIVA (Pasal 329-329)
+- [ ] kuhper-1-16: Bab XV (Pasal 330-418)
+- [ ] kuhper-1-17: Bab XVI (Pasal 419-432)
+- [ ] kuhper-1-18: Bab XVII (Pasal 433-462)
+- [ ] kuhper-1-19: Bab XVIII (Pasal 463-498)
+
+## kuhper-2
+
+- [ ] kuhper-2-1: Bab I (Pasal 499-528)
+- [ ] kuhper-2-2: Bab II (Pasal 529-569)
+- [ ] kuhper-2-3: Bab III (Pasal 570-624)
+- [ ] kuhper-2-4: Bab IV (Pasal 625-672)
+- [ ] kuhper-2-5: Bab V (Pasal 673-673)
+- [ ] kuhper-2-6: Bab VI (Pasal 674-710)
+- [ ] kuhper-2-7: Bab VII (Pasal 711-719)
+- [ ] kuhper-2-8: Bab VIII (Pasal 720-736)
+- [ ] kuhper-2-9: Bab IX (Pasal 737-755)
+- [ ] kuhper-2-10: Bab X (Pasal 756-817)
+- [ ] kuhper-2-11: Bab XI (Pasal 818-829)
+- [ ] kuhper-2-12: Bab XII (Pasal 830-873)
+- [ ] kuhper-2-13: Bab XIII (Pasal 874-1004)
+- [ ] kuhper-2-14: Bab XIV (Pasal 1005-1022)
+- [ ] kuhper-2-15: Bab XV (Pasal 1023-1043)
+- [ ] kuhper-2-16: Bab XVI (Pasal 1044-1065)
+- [ ] kuhper-2-17: Bab XVII (Pasal 1066-1125)
+- [ ] kuhper-2-18: Bab XVIII (Pasal 1126-1130)
+- [ ] kuhper-2-19: Bab XIX (Pasal 1131-1149)
+- [ ] kuhper-2-20: Bab XX (Pasal 1150-1161)
+- [ ] kuhper-2-21: Bab XXI (Pasal 1162-1232)
+
+## kuhper-3
+
+- [ ] kuhper-3-1: Bab I (Pasal 1233-1312)
+- [ ] kuhper-3-2: Bab II (Pasal 1313-1351)
+- [ ] kuhper-3-3: Bab III (Pasal 1352-1380)
+- [ ] kuhper-3-4: Bab IV (Pasal 1381-1456)
+- [ ] kuhper-3-5: Bab V (Pasal 1457-1540)
+- [ ] kuhper-3-6: Bab VI (Pasal 1541-1546)
+- [ ] kuhper-3-7: Bab VII (Pasal 1547-1600)
+- [ ] kuhper-3-8: Bab VIIA (Pasal 1601-1617)
+- [ ] kuhper-3-9: Bab VIII (Pasal 1618-1652)
+- [ ] kuhper-3-10: Bab IX (Pasal 1653-1665)
+- [ ] kuhper-3-11: Bab X (Pasal 1666-1693)
+- [ ] kuhper-3-12: Bab XI (Pasal 1694-1739)
+- [ ] kuhper-3-13: Bab XII (Pasal 1740-1753)
+- [ ] kuhper-3-14: Bab XIII (Pasal 1754-1769)
+- [ ] kuhper-3-15: Bab XIV (Pasal 1770-1773)
+- [ ] kuhper-3-16: Bab XV (Pasal 1774-1791)
+- [ ] kuhper-3-17: Bab XVI (Pasal 1792-1819)
+- [ ] kuhper-3-18: Bab XVII (Pasal 1820-1850)
+- [ ] kuhper-3-19: Bab XVIII (Pasal 1851-1864)
+
+## kuhper-4
+
+- [ ] kuhper-4-1: Bab I (Pasal 1865-1866)
+- [ ] kuhper-4-2: Bab II (Pasal 1867-1894)
+- [ ] kuhper-4-3: Bab III (Pasal 1895-1914)
+- [ ] kuhper-4-4: Bab IV (Pasal 1915-1922)
+- [ ] kuhper-4-5: Bab V (Pasal 1923-1928)
+- [ ] kuhper-4-6: Bab VI (Pasal 1929-1945)
+- [ ] kuhper-4-7: Bab VII (Pasal 1946-1993)
+
+## pih
+
+- [ ] pih-1: sumber-hukum
+- [ ] pih-2: subjek-objek
+- [ ] pih-3: penafsiran
+- [ ] pih-4: aliran
+
+## formil-materiil
+
+- [ ] formil-materiil-1: pengertian
+- [ ] formil-materiil-2: pidana
+- [ ] formil-materiil-3: perdata
+- [ ] formil-materiil-4: tun-agama-militer
+
+## phi
+
+- [ ] phi-1: tata-hukum
+- [ ] phi-2: sumber-nasional
+- [ ] phi-3: pembagian
+- [ ] phi-4: keberlakuan
+
+## sejarah
+
+- [ ] sejarah-1: kolonial
+- [ ] sejarah-2: jepang
+- [ ] sejarah-3: kemerdekaan
+- [ ] sejarah-4: kodifikasi
+
+Selesai: 6 dari 125 bab.

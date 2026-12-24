@@ -21,3 +21,7 @@ Catatan: pengecek kutipan hanya mencocokkan kata, bukan makna.
 - **Keterbatasan sampel:** yang diperiksa hanya apakah kutipan mendukung kunci, bukan apakah hukumnya masih berlaku. Satu soal sampel (htn-g4-006) punya pilihan yang juga bisa dibenarkan; pilihannya sudah diganti.
 - **Tryout** tidak memakai soal SKB/TWK yang pengecohnya berekor tempelan ("dalam ketentuan yang berlaku", "pedagang", "kepala desa", dan sejenisnya) karena jawabannya mudah ditebak. Kartunya tetap ada di Reels dan Ulang.
 - Banyak pengecoh lain tetap lemah, jadi skor tryout cenderung lebih tinggi daripada ujian asli.
+
+## Buku (mulai 24 Desember 2026)
+
+Halaman Buku dibuat dari `content/books-src/*.txt` oleh `scripts/build-books.py`: kutipan diambil langsung dari `content/sources/` (bukan diketik), lalu dicek `npm run verify:quotes`. Rangkuman, contoh, dan pengecoh soal ditulis AI dan tidak terbukti oleh kutipan. Teks sumber KUHP hasil OCR dan KUHPerdata dari Wikisource; keduanya bukan naskah resmi. Daftar bab: `docs/RENCANA-BUKU.md`.

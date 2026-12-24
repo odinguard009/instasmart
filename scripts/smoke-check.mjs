@@ -116,6 +116,17 @@ await visit('10-tryout', '/tryout', async () => {
   await atas('di halaman hasil');
 });
 
+await visit('21-buku', '/buku', async () => {
+  await expectText('KUHP Buku Kesatu');
+});
+
+await visit('22-bab', '/buku/kuhp-1-1', async () => {
+  await expectText('Asas legalitas');
+  await page.getByRole('link', { name: /Latihan bab ini/ }).click();
+  await page.waitForTimeout(600);
+  await expectText('soal dari');
+});
+
 await visit('11-kuis-detail', '/kartu/perdata-unsur-pmh', async () => {
   await page.getByRole('button', { name: /Ada perjanjian tertulis sebelumnya/ }).click();
   await page.waitForTimeout(300);

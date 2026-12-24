@@ -1,5 +1,6 @@
 /** Beranda: baris Stories + feed tanpa batas (paket lanjutan dimuat otomatis) + penanda target harian. */
 import { Fragment, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { CardView } from '@/cards/CardView';
 import { FEED_CONFIG } from '@/config/feed';
 import { library } from '@/content';
@@ -69,6 +70,9 @@ export function HomePage() {
         className={`sticky top-0 z-30 flex h-12 items-center justify-between border-b border-line bg-bg/95 px-4 backdrop-blur transition-transform duration-200 ${headerVisible ? '' : '-translate-y-full'}`}
       >
         <h1 className="text-xl font-black tracking-tight">Instasmart</h1>
+        <Link to="/buku" className="ml-auto mr-2 flex h-9 items-center rounded-full bg-brand px-3 text-xs font-bold text-white">
+          Buku
+        </Link>
         <p className="rounded-full bg-raised px-3 py-1 text-xs font-bold" aria-label={`${day.consumed.length} item dilihat hari ini, target ${target}`}>
           {reached ? `${day.consumed.length} item hari ini` : `${day.consumed.length}/${target} target`}
         </p>

@@ -48,7 +48,7 @@ Barang bergerak karena sifatnya adalah barang yang dapat berpindah sendiri atau 
 
 ## Pasal 510
 
-Kapal, perahu, sampan tambang, kincir dan tempat penimbunan kayu yang dipasang di perahu atau yang terlepas dari barang semacam itu adalah barang bergerak.
+Kapal, perahu, sampan tambang, kincir dan tempat penimbunan kayu yang dipasang di perahu atau yang terlepas dan barang semacam itu adalah barang bergerak.
 
 ## Pasal 511
 
@@ -1288,7 +1288,7 @@ Dengan berakhirya hak pakai hasil, tidaklah berakhir segala perjanjian sewa yang
 
 ## Pasal 818
 
-Hak pakai dan hak mendiami, diperoleh dari berakhir dengan cara yang sama seperti hak pakai hasil.
+Hak pakai dan hak mendiami, diperoleh dan berakhir dengan cara yang sama seperti hak pakai hasil.
 
 ## Pasal 819
 
@@ -2512,7 +2512,7 @@ Segala pelepasan hak untuk minta pembatalan suatu pemisahan tidaklah berlaku.
 
 ## Pasal 1121
 
-Para keluarga sedarah dalam garis ke atas boleh melakukan pembagian dari pemisahan harta benda mereka, dengan surat wasiat atau dengan akta Notaris, di antara keturunan mereka atau di antara keturunan mereka ini dan suami atau isteri mereka yang hidup terlama.
+Para keluarga sedarah dalam garis ke atas boleh melakukan pembagian dan pemisahan harta benda mereka, dengan surat wasiat atau dengan akta Notaris, di antara keturunan mereka atau di antara keturunan mereka ini dan suami atau isteri mereka yang hidup terlama.
 
 ## Pasal 1122
 

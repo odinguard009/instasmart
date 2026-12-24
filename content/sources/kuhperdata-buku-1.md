@@ -240,7 +240,7 @@ Janji kawin tidak menimbulkan hak untuk menuntut di muka Hakim berlangsungnya pe
 
 ## Pasal 59
 
-Hak untuk mencegah berlangsungnya perkawinan hanya ada pada orang-orang dari dalam halhal yang disebut dalam pasal-pasal berikut.
+Hak untuk mencegah berlangsungnya perkawinan hanya ada pada orang-orang dan dalam halhal yang disebut dalam pasal-pasal berikut.
 
 ## Pasal 60
 
@@ -388,7 +388,7 @@ Suatu perkawinan, walaupun telah dinyatakan batal, mempunyai segala akibat perda
 
 ## Pasal 96
 
-Bila itikad baik hanya ada pada salah seorang dari suami isteri, maka perkawinan itu hanya mempunyai akibat-akibat perdata yang menguntungkan pihak yang beritikad baik itu dan bagi anak-anak yang lahir dan perkawinan itu. Suami atau isteri yang beritikad buruk boleh dijatuhi hukuman mengganti biaya, kerugian dan bunga terhadap pihak yang lain.
+Bila itikad baik hanya ada pada salah seorang dari suami isteri, maka perkawinan itu hanya mempunyai akibat-akibat perdata yang menguntungkan pihak yang beritikad baik itu dan bagi anak-anak yang lahir dari perkawinan itu. Suami atau isteri yang beritikad buruk boleh dijatuhi hukuman mengganti biaya, kerugian dan bunga terhadap pihak yang lain.
 
 ## Pasal 97
 
@@ -444,7 +444,7 @@ Seorang isteri, sekalipun ia kawin di luar harta bersama, atau dengan harta bend
 
 ## Pasal 109
 
-Mengenai perbuatan atau perjanjian, yang dibuat oleh seorang isteri karena apa saja yang menyangkut perbelanjaan rumah tangga biasa dan sehari-hari, juga mengenai perjanjian perburuhan yang diadakan olehnya sebagai majikan untuk keperluan rumah tangga, undangundang menganggap bahwa ia telah mendapat persetujuan dan suaminya.
+Mengenai perbuatan atau perjanjian, yang dibuat oleh seorang isteri karena apa saja yang menyangkut perbelanjaan rumah tangga biasa dan sehari-hari, juga mengenai perjanjian perburuhan yang diadakan olehnya sebagai majikan untuk keperluan rumah tangga, undangundang menganggap bahwa ia telah mendapat persetujuan dari suaminya.
 
 ## Pasal 110
 
@@ -500,11 +500,11 @@ Semua penghasilan dan pendapatan, begitu pula semua keuntungan-keuntungan dan ke
 
 ## Pasal 123
 
-Semua utang kematian, yang terjadi setelah seorang meninggal dunia, hanya menjadi beban para ahli waris dan yang meninggal itu.
+Semua utang kematian, yang terjadi setelah seorang meninggal dunia, hanya menjadi beban para ahli waris dari yang meninggal itu.
 
 ## Pasal 124
 
-Hanya suami saja yang boleh mengurus harta bersama itu. Dia boleh menjualnya, memindahtangankannya dan membebaninya tanpa bantuan isterinya, kecuali dalam hal yang diatur dalam Pasal 140. Dia tidak boleh memberikan harta bersama sebagai hibah antara mereka yang sama-sama masih hidup, baik barang-barang tak bergerak maupun keseluruhannya atau suatu bagian atau jumlah yang tertentu dan barang-barang bergerak, bila bukan kepada anak-anak yang lahir dan perkawinan mereka, untuk memberi suatu kedudukan. Bahkan dia tidak boleh menetapkan ketentuan dengan cara hibah mengenai sesuatu barang yang khusus, bila dia memperuntukkan untuk dirinya hak pakai hasil dari barang itu.
+Hanya suami saja yang boleh mengurus harta bersama itu. Dia boleh menjualnya, memindahtangankannya dan membebaninya tanpa bantuan isterinya, kecuali dalam hal yang diatur dalam Pasal 140. Dia tidak boleh memberikan harta bersama sebagai hibah antara mereka yang sama-sama masih hidup, baik barang-barang tak bergerak maupun keseluruhannya atau suatu bagian atau jumlah yang tertentu dari barang-barang bergerak, bila bukan kepada anak-anak yang lahir dari perkawinan mereka, untuk memberi suatu kedudukan. Bahkan dia tidak boleh menetapkan ketentuan dengan cara hibah mengenai sesuatu barang yang khusus, bila dia memperuntukkan untuk dirinya hak pakai hasil dari barang itu.
 
 ## Pasal 125
 
@@ -512,7 +512,7 @@ Bila si suami tidak ada, atau berada dalam keadaan tidak mungkin untuk menyataka
 
 ## Pasal 126
 
-Harta bersama bubar demi hukum: karena kematian; karena perkawinan atas izin hakim setelah suami atau isteri tidak ada; karena perceraian; karena pisah meja dan ranjang; karena pemisahan harta. Akibat-akibat khusus dan pembubaran dalam hal-hal tersebut pada nomor 2°, 3°, 4°, dan 5°pasal ini, diatur dalam bab-bab yang membicarakan soal ini.
+Harta bersama bubar demi hukum: karena kematian; karena perkawinan atas izin hakim setelah suami atau isteri tidak ada; karena perceraian; karena pisah meja dan ranjang; karena pemisahan harta. Akibat-akibat khusus dari pembubaran dalam hal-hal tersebut pada nomor 2°, 3°, 4°, dan 5°pasal ini, diatur dalam bab-bab yang membicarakan soal ini.
 
 ## Pasal 127
 
@@ -520,7 +520,7 @@ Setelah salah seorang dari suami isteri meninggal, maka bila ada meninggalkan an
 
 ## Pasal 128
 
-Setelah bubarnya harta bersama,. kekayaan bersama mereka dibagi dua antara suami dan isteri, atau antara para ahli waris mereka, tanpa mempersoalkan dan pihak mana asal barang-barang itu. Ketentuan-ketentuan yang tercantum dalam Bab XVII Buku Kedua, mengenai pemisahan harta peninggalan, berlaku terhadap pembagian harta bersama menurut undang-undang.
+Setelah bubarnya harta bersama,. kekayaan bersama mereka dibagi dua antara suami dan isteri, atau antara para ahli waris mereka, tanpa mempersoalkan dari pihak mana asal barang-barang itu. Ketentuan-ketentuan yang tercantum dalam Bab XVII Buku Kedua, mengenai pemisahan harta peninggalan, berlaku terhadap pembagian harta bersama menurut undang-undang.
 
 ## Pasal 129
 
@@ -528,7 +528,7 @@ Pakaian, perhiasan dan perkakas untuk mata pencaharian salah seorang dari suami 
 
 ## Pasal 130
 
-Setelah pembubaran harta bersama, suami boleh ditagih atas utang dan harta bersama seluruhnya, tanpa mengurangi haknya untuk minta penggantian setengah dan utang itu kepada isterinya atau kepada para ahli waris si isteri.
+Setelah pembubaran harta bersama, suami boleh ditagih atas utang dari harta bersama seluruhnya, tanpa mengurangi haknya untuk minta penggantian setengah dari utang itu kepada isterinya atau kepada para ahli waris si isteri.
 
 ## Pasal 131
 
@@ -544,7 +544,7 @@ Isteri yang hendak menggunakan hak tersebut dalam pasal yang lalu, wajib untuk m
 
 ## Pasal 134
 
-Bila dalam jangka waktu tersebut di atas isteri meninggal dunia, sebelum menyampaikan akta pelepasan. para ahli warisnya berhak melepaskan hak mereka atas harta bersama itu dalam waktu satu bulan setelah kematian itu, atau setelah mereka mengetahui kematian itu, dan dengan cara seperti yang diuraikan dalam pasal terakhir. Hak isteri untuk menuntut kembali kain seprai dan pakaiannya dan harta bersama itu, tidak dapat diperjuangkan oleh para ahli warisnya.
+Bila dalam jangka waktu tersebut di atas isteri meninggal dunia, sebelum menyampaikan akta pelepasan. para ahli warisnya berhak melepaskan hak mereka atas harta bersama itu dalam waktu satu bulan setelah kematian itu, atau setelah mereka mengetahui kematian itu, dan dengan cara seperti yang diuraikan dalam pasal terakhir. Hak isteri untuk menuntut kembali kain seprai dan pakaiannya dari harta bersama itu, tidak dapat diperjuangkan oleh para ahli warisnya.
 
 ## Pasal 135
 
@@ -568,7 +568,7 @@ Para calon suami isteri dengan perjanjian kawin dapat menyimpang dari peraturan 
 
 ## Pasal 140
 
-Perjanjian itu tidak boleh mengurangi hak-hak yang bersumber pada kekuasaan si suami sebagai suami, dan pada kekuasaan sebagai bapak, tidak pula hak-hak yang oleh undangundang diberikan kepada yang masih hidup paling lama. Demikian pula perjanjian itu tidak boleh mengurangi hak-hak yang diperuntukkan bagi si suami sebagai kepala persatuan suami isteri; namun hal ini tidak mengurangi wewenang isteri untuk mensyaratkañ bagi dirinya pengurusan harta kekayaan pribadi, baik barang-barang bergerak maupun barang-barang tak bergerak di samping penikmatan penghasilannya pribadi secara bebas.Mereka juga berhak untuk membuat perjanjian, bahwa meskipun ada golongan harta bersama, barang-barang tetap, surat-surat pendaftaran dalam buku besar pinjaman-pinjaman negara, surat-surat berharga lainnya dan piutang-piutang yang diperoleh atas nama isteri, atau yang selama perkawinan dan pihak isteri jatuh ke dalam harta bersama, tidak boleh dipindahtangankan atau dibebani oleh suaminya tanpa persetujuan si isteri.
+Perjanjian itu tidak boleh mengurangi hak-hak yang bersumber pada kekuasaan si suami sebagai suami, dan pada kekuasaan sebagai bapak, tidak pula hak-hak yang oleh undangundang diberikan kepada yang masih hidup paling lama. Demikian pula perjanjian itu tidak boleh mengurangi hak-hak yang diperuntukkan bagi si suami sebagai kepala persatuan suami isteri; namun hal ini tidak mengurangi wewenang isteri untuk mensyaratkañ bagi dirinya pengurusan harta kekayaan pribadi, baik barang-barang bergerak maupun barang-barang tak bergerak di samping penikmatan penghasilannya pribadi secara bebas.Mereka juga berhak untuk membuat perjanjian, bahwa meskipun ada golongan harta bersama, barang-barang tetap, surat-surat pendaftaran dalam buku besar pinjaman-pinjaman negara, surat-surat berharga lainnya dan piutang-piutang yang diperoleh atas nama isteri, atau yang selama perkawinan dari pihak isteri jatuh ke dalam harta bersama, tidak boleh dipindahtangankan atau dibebani oleh suaminya tanpa persetujuan si isteri.
 
 ## Pasal 141
 
@@ -588,11 +588,11 @@ Tidak adanya gabungan harta bersama tidak berarti tidak adanya keuntungan dan ke
 
 ## Pasal 145
 
-Juga dalam hal tidak digunakannya atau dibatasinya gabungan harta bersama, boleh ditetapkan dalam jumlah yang harus disumbangkan oleh si isteri setiap tahun dan hartanya untuk biaya rumah tangga dan pendidikan anak-anak.
+Juga dalam hal tidak digunakannya atau dibatasinya gabungan harta bersama, boleh ditetapkan dalam jumlah yang harus disumbangkan oleh si isteri setiap tahun dari hartanya untuk biaya rumah tangga dan pendidikan anak-anak.
 
 ## Pasal 146
 
-Bila tidak ada perjanjian mengenai hal itu, hasil-hasil dan pendapatan dan harta isteri masuk penguasaan suami.
+Bila tidak ada perjanjian mengenai hal itu, hasil-hasil dan pendapatan dari harta isteri masuk penguasaan suami.
 
 ## Pasal 147
 
@@ -632,15 +632,15 @@ Bila para calon suami isteri hanya memperjanjikan, bahwa harus ada gabungan keun
 
 ## Pasal 156
 
-Masing-masing dan suami isteri mendapat separuh keuntungan dan memikul separuh kerugian, bila mengenai hal itu dalam perjanjian kawin tidak ada ketentuan-ketentuan lain.
+Masing-masing dari suami isteri mendapat separuh keuntungan dan memikul separuh kerugian, bila mengenai hal itu dalam perjanjian kawin tidak ada ketentuan-ketentuan lain.
 
 ## Pasal 157
 
-Yang dianggap sebagai keuntungan pada harta bersama suami isteri ialah bertambahnya harta kekayaan mereka, berdua, yang selama perkawinan timbul dari hasil harta kekayaan mereka dan pendapatan masing-masing, dan usaha dan kerajinan masing-masing dan penabungan pendapatan yang tidak dihabiskan, yang dianggap sebagai kerugian ialah berkurangnya harta benda itu akibat pengeluaran yang lebih tinggi dan pendapatan.
+Yang dianggap sebagai keuntungan pada harta bersama suami isteri ialah bertambahnya harta kekayaan mereka, berdua, yang selama perkawinan timbul dari hasil harta kekayaan mereka dan pendapatan masing-masing, dan usaha dan kerajinan masing-masing dan penabungan pendapatan yang tidak dihabiskan, yang dianggap sebagai kerugian ialah berkurangnya harta benda itu akibat pengeluaran yang lebih tinggi dari pendapatan.
 
 ## Pasal 158
 
-Apa saja yang diperoleh seorang suami atau isteri selama perkawinan dan warisan, wasiat atau hibah, entah berasal dari keluarga entah dan orang lain, tidak termasuk keuntungan, dengan tidak mengurangi ketentuan Pasal 167.
+Apa saja yang diperoleh seorang suami atau isteri selama perkawinan dari warisan, wasiat atau hibah, entah berasal dari keluarga entah dari orang lain, tidak termasuk keuntungan, dengan tidak mengurangi ketentuan Pasal 167.
 
 ## Pasal 159
 
@@ -672,7 +672,7 @@ Barang-barang bergerak kepunyaan masing-masing suami isteri sewaktu melakukan pe
 
 ## Pasal 166
 
-Adanya barang-barang bergerak yang diperoleh masing-masing pihak dan suami isteri dengan pewarisan, hibah wasiat atau hibah biasa selama perkawinan harus diperlihatkan dengan surat pertelaan. Bila tidak ada surat pertelaan barang-barang bergerak yang diperoleh si suami selama perkawinan atau bila tidak ada surat yang memperlihatkan apa saja barang-barang itu dan berapa harga masing-masing, istri itu atau para ahli warisnya berwenang untuk membuktikan adanya dan harga barang-barang itu dengan saksi-saksi, dan jika perlu, dengan menunjukkan bahwa umum mengetahuinya.
+Adanya barang-barang bergerak yang diperoleh masing-masing pihak dari suami isteri dengan pewarisan, hibah wasiat atau hibah biasa selama perkawinan harus diperlihatkan dengan surat pertelaan. Bila tidak ada surat pertelaan barang-barang bergerak yang diperoleh si suami selama perkawinan atau bila tidak ada surat yang memperlihatkan apa saja barang-barang itu dan berapa harga masing-masing, istri itu atau para ahli warisnya berwenang untuk membuktikan adanya dan harga barang-barang itu dengan saksi-saksi, dan jika perlu, dengan menunjukkan bahwa umum mengetahuinya.
 
 ## Pasal 167
 
@@ -708,7 +708,7 @@ Hibah yang terdiri dari barang-barang yang telah ada dan terinci secara tertentu
 
 ## Pasal 175
 
-Tiada hibah seluruh atau sebagian dari warisan si penghibah, yang diberikan dalam perjanjian kawin, baik yang diberikan oleh yang seorang dan suami isteri kepada yang lain, maupun yang diberikan secara timbal balik, akan beralih kepada anak-anak yang lahir dan perkawinan mereka, bila yang diberi hibah meninggal sebelum si penghibah.
+Tiada hibah seluruh atau sebagian dari warisan si penghibah, yang diberikan dalam perjanjian kawin, baik yang diberikan oleh yang seorang dari suami isteri kepada yang lain, maupun yang diberikan secara timbal balik, akan beralih kepada anak-anak yang lahir dari perkawinan mereka, bila yang diberi hibah meninggal sebelum si penghibah.
 
 ## Pasal 176
 
@@ -716,7 +716,7 @@ Baik dalam penjanjian kawin, maupun dengan akta Notaris tersendiri, yang dibuat 
 
 ## Pasal 177
 
-Bila hibah-hibah itu diberikan dalam perjanjian kawin, maka untuk berlakunya secara sah tidak perlu ada persetujuan tegas dan yang diberi hibah; sebaliknya bila hibah itu diberikan dengan akta tersendiri, maka hal itu tidak mempunyai akibat kecuali setelah ada persetujuan tegas untuk menerima.
+Bila hibah-hibah itu diberikan dalam perjanjian kawin, maka untuk berlakunya secara sah tidak perlu ada persetujuan tegas dari yang diberi hibah; sebaliknya bila hibah itu diberikan dengan akta tersendiri, maka hal itu tidak mempunyai akibat kecuali setelah ada persetujuan tegas untuk menerima.
 
 ## Pasal 178
 
@@ -732,7 +732,7 @@ Juga dalam perkawinan kedua dan berikutnya,menurut hukum ada gabungan harta bend
 
 ## Pasal 181
 
-Akan tetapi pada perkawinan kedua atau berikutnya, bila ada anak dan keturunan dan perkawinan yang sebelumnya, suami atau isteri yang baru, oleh percampuran harta dan utangutang pada suatu gabungan, tidak boleh memperoleh keuntungan yang lebih besar daripada jumlah bagian terkecil yang diperoleh seorang anak atau bila anak itu telah meninggal lebih dahulu, oleh turunannya dalam penggantian ahli waris, dengan ketentuan, bahwa keuntungan ini sekali-kali tidak boleh melebihi seperempat bagian dari harta benda suami atau isteri yang kawin lagi itu. Anak-anak dari perkawinan terdahulu atau keturunan mereka, pada waktu terbukanya warisan dan suami atau isteri yang kawin lagi berhak menuntut pemotongan atau pengurangan; dan apa yang melebihi bagian yang diperkenankan, masuk ke dalam warisan itu.
+Akan tetapi pada perkawinan kedua atau berikutnya, bila ada anak dan keturunan dari perkawinan yang sebelumnya, suami atau isteri yang baru, oleh percampuran harta dan utangutang pada suatu gabungan, tidak boleh memperoleh keuntungan yang lebih besar daripada jumlah bagian terkecil yang diperoleh seorang anak atau bila anak itu telah meninggal lebih dahulu, oleh turunannya dalam penggantian ahli waris, dengan ketentuan, bahwa keuntungan ini sekali-kali tidak boleh melebihi seperempat bagian dari harta benda suami atau isteri yang kawin lagi itu. Anak-anak dari perkawinan terdahulu atau keturunan mereka, pada waktu terbukanya warisan dari suami atau isteri yang kawin lagi berhak menuntut pemotongan atau pengurangan; dan apa yang melebihi bagian yang diperkenankan, masuk ke dalam warisan itu.
 
 ## Pasal 182
 
@@ -744,11 +744,11 @@ Suami isteri tidak diperkenankan dengan cara yang berliku-liku saling memberi hi
 
 ## Pasal 184
 
-Yang dimaksud dengan hibah yang diberikan kepada perantara ialah hibah yang diberikan oleh seorang suami atau isteri kepada semua anak atau salah seorang anak dari perkawinan terdahulu isteri atau suaminya, demikian pula hibah yang diberikan kepada keluarga sedarah penghibah dan pada waktu penghibahan diperkirakan akan menjadi warisan isteri atau suami penghibah itu, meskipun suami atau isteri penghibah ini mungkin tidak hidup lebih lama dan penerima hibah.
+Yang dimaksud dengan hibah yang diberikan kepada perantara ialah hibah yang diberikan oleh seorang suami atau isteri kepada semua anak atau salah seorang anak dari perkawinan terdahulu isteri atau suaminya, demikian pula hibah yang diberikan kepada keluarga sedarah penghibah dan pada waktu penghibahan diperkirakan akan menjadi warisan isteri atau suami penghibah itu, meskipun suami atau isteri penghibah ini mungkin tidak hidup lebih lama dari penerima hibah.
 
 ## Pasal 184a
 
-Pasal-pasal 181-184, dalam hal suami isteri yang kawin kembali satu sama lain, tidak berlaku bagi anak-anak atau keturunan dan perkawinan mereka yang terdahulu.
+Pasal-pasal 181-184, dalam hal suami isteri yang kawin kembali satu sama lain, tidak berlaku bagi anak-anak atau keturunan dari perkawinan mereka yang terdahulu.
 
 ## Pasal 185
 
@@ -756,7 +756,7 @@ Juga jika ada anak-anak dari perkawinan yang dulu, maka keuntungan dan kerugian 
 
 ## Pasal 186
 
-Selama perkawinan, si isteri boleh mengajukan tuntutan akan pemisahan harta benda kepada Hakim, tetapi hanya dalam hal-hal: 1. bila suami, dengan kelakuan buruk memboroskan barang-barang dan gabungan harta bersama, dan membiarkan rumah tangga terancam bahaya kehancuran. 2. bila karena kekacau-balauan dan keburukan pengurusan harta kekayaan si suami, jaminan untuk harta perkawinan isteri serta untuk apa yang menurut hukum menjadi hak isteri akan hilang, atau jika karena kelalaian besar dalam pengurusan harta perkawinan si isteri, harta itu berada dalam keadaan bahaya. Pemisahan harta benda yang dilakukan hanya atas persetujuan bersama adalah batal.
+Selama perkawinan, si isteri boleh mengajukan tuntutan akan pemisahan harta benda kepada Hakim, tetapi hanya dalam hal-hal: 1. bila suami, dengan kelakuan buruk memboroskan barang-barang dari gabungan harta bersama, dan membiarkan rumah tangga terancam bahaya kehancuran. 2. bila karena kekacau-balauan dan keburukan pengurusan harta kekayaan si suami, jaminan untuk harta perkawinan isteri serta untuk apa yang menurut hukum menjadi hak isteri akan hilang, atau jika karena kelalaian besar dalam pengurusan harta perkawinan si isteri, harta itu berada dalam keadaan bahaya. Pemisahan harta benda yang dilakukan hanya atas persetujuan bersama adalah batal.
 
 ## Pasal 187
 
@@ -776,7 +776,7 @@ Selama penyidangan, isteri boleh melakukan tindakan-tindakan, dengan seizin Haki
 
 ## Pasal 191
 
-Keputusan di mana pemisahan harta benda diizinkan, hapus menurut hukum, bila hal itu tidak dilaksanakan secara sukarela dengan pembagian barang-barang itu, seperti yang ternyata dan akta otentik tentang itu; atau bila dalam waktu satu bulan setelah putusan itu memperoleh kekuatan hukum tetap, si isteri tidak mengajukan tuntutan untuk pelaksanaannya kepada Hakim dan tidak melanjutkan penuntutan secara teratur
+Keputusan di mana pemisahan harta benda diizinkan, hapus menurut hukum, bila hal itu tidak dilaksanakan secara sukarela dengan pembagian barang-barang itu, seperti yang ternyata dari akta otentik tentang itu; atau bila dalam waktu satu bulan setelah putusan itu memperoleh kekuatan hukum tetap, si isteri tidak mengajukan tuntutan untuk pelaksanaannya kepada Hakim dan tidak melanjutkan penuntutan secara teratur
 
 ## Pasal 192
 
@@ -788,11 +788,11 @@ Meskipun ada pemisahan harta benda, si isteri wajib memberi sokongan untuk biaya
 
 ## Pasal 194
 
-Isteri yang berpisah harta benda dengan suaminya, memperoleh kembali kebebasan untuk mengurusnya, dan meskipun ada ketentuan-ketentuan Pasal 108, dia dapat memperoleh izin umum dan hakim untuk menguasai barang-barang bergeraknya.
+Isteri yang berpisah harta benda dengan suaminya, memperoleh kembali kebebasan untuk mengurusnya, dan meskipun ada ketentuan-ketentuan Pasal 108, dia dapat memperoleh izin umum dari hakim untuk menguasai barang-barang bergeraknya.
 
 ## Pasal 195
 
-Suami tidak bertanggung jawab kepada isterinya, bila si isteri setelah berpisah harta bendanya, telah lalai untuk memanfaatkan atau menanamkan kembali uang penjualan barang tetap yang telah dipindahtangankannya atas izin yang diperolehnya dan Hakim, kecuali bila si suami ikut membantu dalam mengadakan kontrak, atau bila dapat dibuktikan, bahwa uang itu telah diterima oleh suami, atau telah dipergunakan untuk kepentingan suami.
+Suami tidak bertanggung jawab kepada isterinya, bila si isteri setelah berpisah harta bendanya, telah lalai untuk memanfaatkan atau menanamkan kembali uang penjualan barang tetap yang telah dipindahtangankannya atas izin yang diperolehnya dari Hakim, kecuali bila si suami ikut membantu dalam mengadakan kontrak, atau bila dapat dibuktikan, bahwa uang itu telah diterima oleh suami, atau telah dipergunakan untuk kepentingan suami.
 
 ## Pasal 196
 

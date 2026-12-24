@@ -140,23 +140,23 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 
 ## formil-materiil
 
-- [ ] formil-materiil-1: pengertian
-- [ ] formil-materiil-2: pidana
-- [ ] formil-materiil-3: perdata
-- [ ] formil-materiil-4: tun-agama-militer
+- [x] formil-materiil-1: pengertian — Pengertian dan cara membedakan, 3 pokok, 5 soal
+- [x] formil-materiil-2: pidana — Pasangan pidana: KUHP dan KUHAP, 4 pokok, 3 soal
+- [x] formil-materiil-3: perdata — Pasangan perdata: BW dan HIR/RBg, 3 pokok, 3 soal
+- [x] formil-materiil-4: tun-agama-militer — Pasangan TUN, agama, dan militer, 3 pokok, 3 soal
 
 ## phi
 
-- [ ] phi-1: tata-hukum
-- [ ] phi-2: sumber-nasional
-- [ ] phi-3: pembagian
-- [ ] phi-4: keberlakuan
+- [x] phi-1: tata-hukum — Tata hukum Indonesia dan hukum positif, 3 pokok, 4 soal
+- [x] phi-2: sumber-nasional — Sumber hukum nasional dan hierarki, 2 pokok, 3 soal
+- [x] phi-3: pembagian — Pembagian hukum, 3 pokok, 3 soal
+- [x] phi-4: keberlakuan — Berlakunya peraturan, 3 pokok, 3 soal
 
 ## sejarah
 
-- [ ] sejarah-1: kolonial
-- [ ] sejarah-2: jepang
-- [ ] sejarah-3: kemerdekaan
-- [ ] sejarah-4: kodifikasi
+- [x] sejarah-1: kolonial — Masa Hindia Belanda, 5 pokok, 4 soal
+- [x] sejarah-2: jepang — Masa pendudukan Jepang (1942-1945), 3 pokok, 3 soal
+- [x] sejarah-3: kemerdekaan — Sesudah kemerdekaan dan aturan peralihan, 4 pokok, 3 soal
+- [x] sejarah-4: kodifikasi — Hukum pidana: dari WvS ke KUHP nasional, 5 pokok, 4 soal
 
-Selesai: 115 dari 127 bab.
+Selesai: 127 dari 127 bab.

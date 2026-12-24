@@ -67,3 +67,11 @@ Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok 
 - Berkas Buku I tidak memuat bunyi Pasal 330; dipakai salinan di `content/sources/kuhperdata-330.md` (sumber pihak ketiga yang sama).
 - Kutipan pokok dibaca ulang terhadap ringkasannya. Pembacaan pertama melewatkan beberapa (ditemukan tinjauan advisor: Pasal 186, 233, 300, 329b, 331a, 355 dan salah pindai "dan" di Pasal 200 dan 320); sudah diperbaiki. Belum ada pembacaan oleh ahli.
 - Buku lain (KUHP, KUHPerdata II-IV) disaring dengan skrip (kata ringkasan yang tidak ada di kutipan); yang tertandai dibaca, dan beberapa kutipan diperpanjang. Saringan kata tidak menangkap semua ketidaksesuaian.
+
+## Tahap 6: Formil & Materiil, PHI, Sejarah Hukum (2026-12-24)
+
+- Isi: 12 bab (3 buku), 32 soal baru. Ditulis AI, belum ditinjau ahli.
+- Sumber konsep: modul Universitas Terbuka ISIP4131 (Deliarnoor) dan buku ajar PHI (Sulastri). Keduanya pendapat penulis, diberi label "doktrin", dan tidak masuk tryout. Kutipannya diekstrak otomatis dari PDF; salah ekstraksi (pemenggalan kata, nomor halaman) dirapikan, dan salah ketik penulis dibiarkan.
+- Sumber peraturan: UU 20/2025 Pasal 361, 362, 369 (diketik rapi dari PDF jdih.kemnaker.go.id), UU 12/2011, UU 5/1986, UU 7/1989, UU 31/1997, KUHP, HIR, dan KUHPerdata. Perubahan sesudah undang-undang itu terbit tidak diperiksa; putusan MK atas UU 20/2025 tidak diperiksa.
+- Sejarah hukum hanya bersandar pada satu buku ajar; tanggal dan nomor Staatsblad tidak dibandingkan dengan sumber primer. Sejarah tidak ada di daftar materi SKB 2024, jadi soalnya tidak masuk tryout.
+- Pasangan materiil-formil untuk TUN, agama, dan militer adalah ringkasan penulis materi, bukan bunyi satu pasal.

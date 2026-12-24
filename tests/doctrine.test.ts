@@ -35,4 +35,10 @@ describe('kartu doktrin', () => {
       expect(tryout.filter((q) => questions.has(q.question) && !verified.has(q.question))).toEqual([]);
     }
   });
+
+  it('soal sejarah hukum (tidak ada di daftar SKB) tidak masuk tryout SKB', () => {
+    const sejarah = library.cards.filter((c) => c.id.startsWith('t6-sj-'));
+    expect(sejarah.length).toBeGreaterThan(0);
+    expect(sejarah.every((c) => c.doctrine && !c.verification)).toBe(true);
+  });
 });

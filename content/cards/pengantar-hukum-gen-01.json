@@ -260,17 +260,7 @@
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "KUH Perdata Buku II Pasal 499",
-      "quotes": [
-        {
-          "sourceFile": "kuhperdata-buku-2.md",
-          "quote": "Menurut Undang-undang, barang adalah tiap benda dan tiap hak yang dapat menjadi obyek dari hak milik."
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "peng-gen-011",
@@ -509,17 +499,7 @@
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "KUHP (UU 1/2023) Pasal 1",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "(2) Dalam menetapkan adanya Tindak Pidana dilarang digunakan analogi."
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "peng-gen-020",
@@ -569,7 +549,7 @@
       "hakim dan jaksa"
     ],
     "answerIndex": 0,
-    "explanation": "Hukum privat: hubungan antar orang.",
+    "explanation": "Hukum privat mengatur hubungan antarorang; contohnya hukum perdata dan hukum dagang.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
@@ -729,7 +709,7 @@
       "kebiasaan tanpa catatan"
     ],
     "answerIndex": 0,
-    "explanation": "Civil law mengandalkan kodifikasi tertulis.",
+    "explanation": "Civil law bertumpu pada kode dan undang-undang tertulis.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
@@ -763,7 +743,7 @@
       "adat tanpa putusan"
     ],
     "answerIndex": 0,
-    "explanation": "Common law mengandalkan putusan hakim.",
+    "explanation": "Common law bertumpu pada preseden dan putusan pengadilan.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"
@@ -831,7 +811,7 @@
       "pemilihan pejabat"
     ],
     "answerIndex": 0,
-    "explanation": "Komutatif: keseimbangan antar individu.",
+    "explanation": "Keadilan komutatif: setiap orang menerima hak yang sama banyaknya, tanpa melihat jasanya.",
     "source": {
       "title": "Latihan buatan sendiri (pengetahuan umum pengantar ilmu hukum)",
       "reference": "Pengantar ilmu hukum umum (belum dicek ke buku rujukan)"

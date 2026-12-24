@@ -154,7 +154,7 @@
       "perjanjian yang mengikat dua pihak saja"
     ],
     "answerIndex": 2,
-    "explanation": "Asas hukum.",
+    "explanation": "Asas hukum adalah pokok pikiran umum yang melatarbelakangi aturan konkret; ia belum berupa aturan yang rinci.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -298,17 +298,7 @@
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "KUHP (UU 1/2023) Pasal 1",
-      "quotes": [
-        {
-          "sourceFile": "kuhp-2023-lengkap.md",
-          "quote": "(1) Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan."
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "pengantar-hukum-g4-011",
@@ -691,11 +681,11 @@
     "options": [
       "kehendak penguasa yang dituangkan tertulis",
       "putusan hakim atas perkara konkret",
-      "batin manusia atau masyarakat, lepas dari perundang-undangan",
+      "hakikat dan penalaran manusia atas kehendak Tuhan",
       "kesepakatan dalam kontrak dagang"
     ],
     "answerIndex": 2,
-    "explanation": "Hukum kodrat.",
+    "explanation": "Aliran hukum alam: hukum lahir dari hakikat manusia dan penalarannya, tidak bergantung pada pembuatan oleh penguasa.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -706,11 +696,11 @@
     "doctrine": {
       "by": "AI",
       "checkedAt": "2026-12-24",
-      "standard": "Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018",
+      "standard": "H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung",
       "quotes": [
         {
           "sourceFile": "doktrin-pih.md",
-          "quote": "Hukum alam adalah hukum yang berakar pada batin manusia atau masyarakat, dan hukum alam itu lepas dari konvensi, perundang-undangan atau lain-lain alat kelembagaan."
+          "quote": "hukum alam adalah suatu jenis peraturan tertentu tentang tingkah laku manusia, berasal dari “alam” yakni lahir dari hakekat kebendaan atau hakekat manusia, dari penalaran manusia atas kehendak Tuhan, inilah esensi dari aliran hukum alam."
         }
       ]
     }
@@ -777,7 +767,7 @@
       "asas moral yang berlaku abadi"
     ],
     "answerIndex": 1,
-    "explanation": "Sosiologi hukum.",
+    "explanation": "Sociological jurisprudence mempelajari pengaruh timbal balik hukum dan masyarakat, bertolak dari hukum ke masyarakat.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -1081,7 +1071,7 @@
       "tak habis dipakai"
     ],
     "answerIndex": 0,
-    "explanation": "Pembedaan benda (KUHPerdata).",
+    "explanation": "Pasal 504 KUH Perdata membagi barang menjadi bergerak dan tak bergerak.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -1487,7 +1477,7 @@
       "putusan hakim dan pendapat ahli saja"
     ],
     "answerIndex": 0,
-    "explanation": "Hukum tertulis dan tidak tertulis.",
+    "explanation": "Hukum tertulis dimuat dalam peraturan; hukum tidak tertulis hidup dalam keyakinan masyarakat (hukum kebiasaan).",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -1926,7 +1916,7 @@
       "alat ketertiban dan keteraturan masyarakat"
     ],
     "answerIndex": 4,
-    "explanation": "Fungsi hukum.",
+    "explanation": "Hukum berfungsi sebagai alat ketertiban dan keteraturan: memberi petunjuk berupa perintah dan larangan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -1960,7 +1950,7 @@
       "hukum dapat digunakan sebagai sarana pembaharuan masyarakat"
     ],
     "answerIndex": 3,
-    "explanation": "Hukum sebagai sarana pembaruan.",
+    "explanation": "Menurut Mochtar Kusumaatmadja, hukum dapat dipakai sebagai sarana pembaharuan masyarakat, bukan hanya menjaga ketertiban.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -1986,15 +1976,15 @@
     "topicId": "pengantar-hukum",
     "subTopicId": "subjek-objek",
     "account": "teori.hukum.santai",
-    "question": "Menurut Pasal 433 KUH Perdata, orang dewasa yang selalu dalam keadaan dungu, gila atau mata gelap harus…",
+    "question": "Sesudah Putusan MK 93/PUU-XX/2022, orang dewasa yang selalu dalam keadaan dungu, sakit otak, atau mata gelap (Pasal 433 KUH Perdata)…",
     "options": [
-      "dinyatakan kehilangan seluruh hak miliknya",
-      "diwakili oleh notaris seumur hidupnya",
-      "dianggap tidak pernah menjadi subjek hukum",
-      "ditempatkan di bawah pengampuan"
+      "harus ditaruh di bawah pengampuan tanpa kecuali",
+      "tidak boleh ditaruh di bawah pengampuan",
+      "dapat ditaruh di bawah pengampuan",
+      "dianggap bukan lagi subjek hukum"
     ],
-    "answerIndex": 3,
-    "explanation": "Pasal 433: harus ditempatkan di bawah pengampuan; orang dewasa juga boleh diampu karena keborosan.",
+    "answerIndex": 2,
+    "explanation": "MK 93/PUU-XX/2022: keadaan itu adalah bagian dari disabilitas mental dan/atau intelektual, dan kata \"harus\" dimaknai \"dapat\". Orang dewasa juga boleh diampu karena keborosan.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -2004,11 +1994,11 @@
     "verification": {
       "by": "AI",
       "checkedAt": "2026-12-24",
-      "standard": "KUH Perdata Buku I Pasal 433",
+      "standard": "Pasal 433 KUH Perdata setelah Putusan MK 93/PUU-XX/2022",
       "quotes": [
         {
-          "sourceFile": "kuhperdata-buku-1.md",
-          "quote": "Setiap orang dewasa, yang selalu berada dalam keadaan dungu, gila atau mata gelap, harus ditempatkan di bawah pengampuan,"
+          "sourceFile": "mk-93-puu-xx-2022.md",
+          "quote": "Setiap orang dewasa, yang selalu berada dalam keadaan dungu, sakit otak atau mata gelap, adalah bagian dari penyandang disabilitas mental dan/atau disabilitas intelektual, dapat ditaruh di bawah pengampuan, pun jika"
         }
       ]
     }
@@ -2034,17 +2024,7 @@
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "KUH Perdata Buku III Pasal 1330",
-      "quotes": [
-        {
-          "sourceFile": "kuhperdata-buku-3.md",
-          "quote": "Yang tak cakap untuk membuat persetujuan adalah; anak yang belum dewasa; orang yang ditaruh di bawah pengampuan;"
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "pengantar-hukum-g4-073",
@@ -2094,7 +2074,7 @@
       "koperasi"
     ],
     "answerIndex": 3,
-    "explanation": "Badan hukum privat.",
+    "explanation": "Koperasi termasuk badan hukum perdata (privat); negara dan pemerintah daerah adalah badan hukum publik.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -2128,7 +2108,7 @@
       "manusia kodrati yang diberi nama lain"
     ],
     "answerIndex": 0,
-    "explanation": "Teori fiksi (Savigny).",
+    "explanation": "Teori fiksi: badan hukum adalah abstraksi, bukan sesuatu yang konkret.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -2162,7 +2142,7 @@
       "nama lain dari seorang pengurusnya"
     ],
     "answerIndex": 1,
-    "explanation": "Teori realitas (Gierke).",
+    "explanation": "Teori realitas: badan hukum adalah kenyataan sosial yang nyata walaupun tidak bisa diraba.",
     "source": {
       "title": "Latihan buatan sendiri (pengantar ilmu hukum: sumber hukum, asas, penafsiran, aliran filsafat, subjek dan objek hukum)",
       "reference": "Teori dan pengantar ilmu hukum (belum dicek ke buku rujukan)"
@@ -2235,7 +2215,7 @@
       "quotes": [
         {
           "sourceFile": "doktrin-pih.md",
-          "quote": "Sistem ini berasal dari Inggris (dalam sistem ini tidak ada sumber hukum, sumber hukum hanya kebiasaan masyarakat yang dikembangkan di pengadilan/keputusan pengadilan). Hukum Inggris karena keadaan geografis dan perkembangan politik serta sosial yang terus-menerus, dengan pesat berkembang menurut garisnya sendiri, dan pada waktunya menjadi dasar perkembangan hukum Amerika."
+          "quote": "Sistem common law memiliki tiga karakter, yaitu yurisprudensi dianut sebagai sumber hukum yang utama, kedua dianutnya prinsip stare decisis, dan ketiga dianutnya adversary system dalam peradilan. Sistem ini berasal dari Inggris (dalam sistem ini tidak ada sumber hukum, sumber hukum hanya kebiasaan masyarakat yang dikembangkan di pengadilan/keputusan pengadilan). Hukum Inggris karena keadaan geografis dan perkembangan politik serta sosial yang terus-menerus, dengan pesat berkembang menurut garisnya sendiri, dan pada waktunya menjadi dasar perkembangan hukum Amerika."
         }
       ]
     }

@@ -419,17 +419,7 @@
     },
     "status": "draft",
     "createdAt": "2026-12-20",
-    "verification": {
-      "by": "AI",
-      "checkedAt": "2026-12-24",
-      "standard": "KUH Perdata Buku II Pasal 509",
-      "quotes": [
-        {
-          "sourceFile": "kuhperdata-buku-2.md",
-          "quote": "Barang bergerak karena sifatnya adalah barang yang dapat berpindah sendiri atau dipindahkan."
-        }
-      ]
-    }
+    "needsVerification": true
   },
   {
     "id": "peng-g6-017",

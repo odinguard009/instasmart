@@ -15,7 +15,7 @@ MIN_OVERLAP = 0.6
 PERATURAN = {
     'kuhperdata-buku-1.md': 'KUH Perdata Buku I', 'kuhperdata-buku-2.md': 'KUH Perdata Buku II',
     'kuhperdata-buku-3.md': 'KUH Perdata Buku III', 'kuhp-2023-lengkap.md': 'KUHP (UU 1/2023)',
-    'uu-12-2011-ppp-teks-pasal.md': 'UU 12/2011 jo. UU 13/2022', 'uu-48-2009-teks-pasal.md': 'UU 48/2009',
+    'uu-12-2011-ppp-teks-pasal.md': 'UU 12/2011 jo. UU 13/2022', 'uu-48-2009-teks-pasal.md': 'UU 48/2009', 'mk-93-puu-xx-2022.md': 'Pasal 433 KUH Perdata setelah Putusan MK 93/PUU-XX/2022',
     'uud-1945-hak-warga.md': 'UUD 1945', 'uud-1945-lembaga-negara.md': 'UUD 1945',
 }
 

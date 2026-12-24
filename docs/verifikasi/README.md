@@ -35,3 +35,8 @@ Sampel baca ulang KUH Perdata Buku III (24 Desember 2026, seed 30303): 14 pokok 
 - Bukti "doktrin" = kutipan pendek buku ajar/artikel (peta: `content/books-src/doktrin/pih.txt`), bukan peraturan; tidak masuk tryout.
 - Semua pasangan soal-kunci-kutipan gelombang ini dibaca ulang oleh AI; yang salah atau tidak didukung kutipan diperbaiki, dibuang, atau dibiarkan "belum terbukti".
 - Belum ditinjau ahli.
+
+## PIH tahap 3, gelombang 2 (2026-12-24)
+
+- Bab PIH 1, 2, 4, 5, 6 ditambahkan. Pasal 433 BW disesuaikan dengan Putusan MK 93/PUU-XX/2022 (teks disalin dari JDIH MA, bukan salinan putusan).
+- Kartu kembar disembunyikan. Kartu yang belum terbukti tetap tersembunyi.

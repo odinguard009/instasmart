@@ -344,31 +344,25 @@ Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http:
 
 Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## fk 58
-
-> Hukum alam adalah hukum yang berakar pada batin manusia atau masyarakat, dan hukum alam itu lepas dari konvensi, perundang-undangan atau lain-lain alat kelembagaan.
-
-Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
-
-## ut 59
+## ut 58
 
 > hukum itu dapat digunakan sebagai sarana pembaharuan masyarakat
 
 Sumber: Nandang Alamsah Deliarnoor, Ruang Lingkup Pengantar Ilmu Hukum (Modul 1 ISIP4130), Universitas Terbuka. https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/ISIP413003-M1.pdf
 
-## yh 60
+## yh 59
 
 > Hukum berfungsi sebagai alat ketertiban dan keteraturan masyarakat.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## unila 61
+## unila 60
 
 > Penyempitan hukum,kadangkala suatu aturan ruang lingkupnya terlalu luas atau umum, maka kemudian dipersempit untuk dapat diterapkan terhadap peristiwa tertentu. Dalam penyempitan hukum dibuat pengecualian-pengecualian atau penyimpangan-penyimpangan baru dari peraturan-peraturan yang bersifat umum.
 
 Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## juanda 62
+## juanda 61
 
 > Penafsiran Otentik Penafsiran otentik atau penafsiran secara resmi (authentieke interpretatie atau officieele interpretatie) ialah penafsiran secara resmi. Penafsiran yang dilakukan oleh Pembuat Undang-Undang sendiri dapat diikuti dalam penjelasan Undang-Undang sebagai lampiran dan tambahan Lembaran Negara dari Undang-Undang yang bersangkutan.
 
@@ -386,85 +380,79 @@ Sumber: "Interpretasi dan Konstruksi Metode Penemuan Hukum oleh Hakim", MariNews
 
 Sumber: Enju Juanda, "Konstruksi Hukum dan Metode Interpretasi Hukum", Jurnal Galuh Justisi 4(2), 2016. https://jurnal.unigal.ac.id/index.php/galuhjustisi/article/viewFile/322/312
 
-## ump 65
+## ump 64
 
 > Norma yang paling tinggi, yang menduduki puncak piramida, disebut oleh Kelsen dengan nama grundnorm (norma dasar) atau Upsprungnorm. Teori jenjang dari Kelsen ini kemudian dikembangkan lagi oleh muridnya bernama Hans Nawiasky.
 
 Sumber: Serlika Aprita dan Rio Adhitya, Filsafat Hukum, Rajawali Pers, 2020. https://repository.um-palembang.ac.id/id/eprint/10854/1/Filsafat%20Hukum.pdf
 
-## unila 66
+## unila 65
 
 > Pendasar mazhab ini adalah Friedrich Carl von Savigny dan muridnya yang bernama G. Puchta. Ada dua pengaruh terhadap lahirnya mazhab ini, yakni pengaruh Montesqueu (mengemukakan tentang adanya hubungan antara jiwa suatu bangsa dengan hukumnya)
 
 Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## hf 67
+## hf 66
 
 > Jeremy Bentham yang dikenal dengan teori utilitis menjelaskan tujuan hukum ialah untuk menjamin kebahagiaan bagi sebanyak-banyaknya bagi setiap manusia/masyarakat.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## fk 68
+## fk 67
 
 > Hal ini mengingatkan pada penyataan Oliver Wendell Holmes: “…The live of the law has not been logic. It has been experience
 
 Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernisme, Kafilah Publishing, 2018. https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20FILSAFAT%20HUKUM.pdf
 
-## hf 69
+## hf 68
 
 > Norma agama sebagai peraturan hidup yang harus diterima oleh semua umat manusia (kecuali atheis) sebagai perintah-perintah, larangan-larangan dan ajaran-ajaran yang bersumber dari Tuhan Yang Maha Esa.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## hf 70
+## hf 69
 
 > hakikat norma kesopanan adalah kepantasan, kepatutan, atau kebiasaan yang berlaku dalam masyarakat
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## hf 71
+## hf 70
 
 > Norma hukum sanksi pidana atau sanksi pemaksa dilaksanakan oleh aparat negara (polisi, jaksa, hakim).
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## hf 72
+## hf 71
 
 > Civil law merujuk pada suatu sistem hukum yang saat ini diterapkan pada sebagian besar Negara Eropa Barat, Amerika Latin, Timur Dekat, sebagian besar Afrika, Indonesia, dan Jepang.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## hf 73
-
-> Sistem ini berasal dari Inggris (dalam sistem ini tidak ada sumber hukum, sumber hukum hanya kebiasaan masyarakat yang dikembangkan di pengadilan/keputusan pengadilan). Hukum Inggris karena keadaan geografis dan perkembangan politik serta sosial yang terus-menerus, dengan pesat berkembang menurut garisnya sendiri, dan pada waktunya menjadi dasar perkembangan hukum Amerika.
-
-Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
-
-## yh 74
+## yh 72
 
 > Teori Etis, teori ini mengemukakan bahwa hukum itu sematamata bertujuan untuk menemukan keadilan.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## yh 75
+## yh 73
 
 > Teori Campuran, teori campuran yang dimaksud oleh Prof. Esmi adalah teori yang menggabungkan teori etis dan utilitas menjadi satu pemahaman.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## yh 76
+## yh 74
 
 > Teori Utilitas, teori ini berpendapat bahwa hukum harus memberikan rasa kebahagiaan kepada banyak orang.
 
 Sumber: Yuhelson, Pengantar Ilmu Hukum, Ideas Publishing, 2017. https://jdih.banyuwangikab.go.id/dokumen/ebook/BUKU%20PENGANTAR%20ILMU%20HUKUM.pdf
 
-## hf 77
+## hf 75
 
 > Gustav Radbruch menjelaskan tujuan hukum ialah untuk keadilan, kepastian dan kemanfaatan bagi semua manusia/masyarakat
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
 
-## fk 78
+## fk 76
 
 > keadilan vindikatif (justisia vindicativa) adalah keadilan dalam hal menjatuhkan hukuman atau ganti kerugian dalam tindak pidana.
 
@@ -473,5 +461,17 @@ Sumber: Farkhani dkk., Filsafat Hukum: Paradigma Modernisme Menuju Post Modernis
 ## hf susila
 
 > Norma kesusilaan merupakan norma yang berasal dari suara hati sanubari manusia.
+
+Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf
+
+## unila 78
+
+> hukum alam adalah suatu jenis peraturan tertentu tentang tingkah laku manusia, berasal dari “alam” yakni lahir dari hakekat kebendaan atau hakekat manusia, dari penalaran manusia atas kehendak Tuhan, inilah esensi dari aliran hukum alam.
+
+Sumber: H.S. Tisnanta dkk., Buku Ajar Filsafat Hukum, Universitas Lampung. http://repository.lppm.unila.ac.id/54534/1/BUKU%20FILSAFAT%20HUKUM.pdf
+
+## hf 79
+
+> Sistem common law memiliki tiga karakter, yaitu yurisprudensi dianut sebagai sumber hukum yang utama, kedua dianutnya prinsip stare decisis, dan ketiga dianutnya adversary system dalam peradilan. Sistem ini berasal dari Inggris (dalam sistem ini tidak ada sumber hukum, sumber hukum hanya kebiasaan masyarakat yang dikembangkan di pengadilan/keputusan pengadilan). Hukum Inggris karena keadaan geografis dan perkembangan politik serta sosial yang terus-menerus, dengan pesat berkembang menurut garisnya sendiri, dan pada waktunya menjadi dasar perkembangan hukum Amerika.
 
 Sumber: Hardi Fardiansyah dkk., Pengantar Ilmu Hukum, Intelektual Manifes Media, 2023. https://staibabussalamsula.ac.id/wp-content/uploads/2025/11/e-Book-Pengantar-Ilmu-Hukum-staibabussalamsula.ac_.id_.pdf

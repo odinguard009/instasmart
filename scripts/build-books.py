@@ -194,11 +194,12 @@ def main():
                     score = overlap(key, quote)
                     if score < 0.6:
                         errors.append(f'{path}:{n}: kunci hanya {score:.0%} di kutipan: {key!r} :: {quote[:300]}')
-                    reference = f'Putusan MK atas Pasal {pasal} UU 1/2023' if name.startswith('mk-') else ref(book['id'], pasal, name)
+                    law = 'UU 1/2023' if book['id'].startswith('kuhp-') else 'KUH Perdata'
+                    reference = f'Putusan MK atas Pasal {pasal.split()[0]} {law}' if name.startswith('mk-') else ref(book['id'], pasal, name)
                     cards[topic].append({
                         'id': cid, 'type': 'quiz', 'topicId': topic, 'subTopicId': sub, 'account': accounts[topic],
                         'question': q, 'options': opts, 'answerIndex': opts.index(key),
-                        'explanation': (f'{reference}: {quote}')[:497] + ('…' if len(f'{reference}: {quote}') > 497 else ''),
+                        'explanation': (f'{reference}: {quote.removeprefix("> ")}')[:497] + ('…' if len(f'{reference}: {quote.removeprefix("> ")}') > 497 else ''),
                         'source': {'title': 'UU 1/2023 tentang KUHP' if book['id'].startswith('kuhp-') else 'Kitab Undang-Undang Hukum Perdata', 'reference': reference},
                         'status': 'draft', 'createdAt': '2026-12-24',
                         'verification': {'by': 'AI', 'checkedAt': '2026-12-24', 'standard': reference, 'quotes': [{'sourceFile': name, 'quote': quote}]},

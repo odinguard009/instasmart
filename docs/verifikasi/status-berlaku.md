@@ -41,6 +41,8 @@ Cakupan penyisiran daftar putusan PUU tahun 2026 di jdih.mkri.id (464 putusan, u
 
 Penelusuran per undang-undang (termasuk sebelum 2026), 24 Desember 2026: satu pencarian di mkri.id untuk KUHP, KUHAP, KUH Perdata, UU 1/1974, UU 12/2011, UU 48/2009, UU 5/1986, UU 7/1989, dan UU 31/1997, ditambah anotasi MK untuk KUHAP dan KUH Perdata (mencantumkan MK 383/PUU-XXIV/2026 dan 93/PUU-XX/2022, keduanya sudah dicatat). Hanya hasil teratas pencarian yang dilihat, jadi ini bukan daftar lengkap putusan; putusan lama bisa terlewat.
 
+Dua petunjuk dari penelusuran itu diperiksa: MK 43/PUU-XIII/2015 (Komisi Yudisial tidak ikut seleksi hakim pengadilan negeri, agama, dan TUN; pencarian kata kunci tidak menemukan kartu atau bab yang menyatakan sebaliknya) dan berita MK tentang salinan putusan PTUN 14 hari kerja (Pasal 51A ayat (2); tidak ada kartu yang mengutip pasal itu).
+
 ## Batas pemeriksaan kutipan
 
 - `verify:quotes` hanya mencocokkan kata antara kunci dan kutipan, dan kutipan ditambahkan ke berkas sumber milik repo ini. Lolos pemeriksaan ini tidak membuktikan kutipan sama dengan naskah UU.

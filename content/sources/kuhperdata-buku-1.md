@@ -816,7 +816,7 @@ Bila suami isteri pisah meja dan ranjang, baik karena salah satu alasan dan alas
 
 ## Pasal 201
 
-Tuntutan itu harus segera ditolak, bila pihak tergugat, setelah tiga kali dan bulan ke bulan dipanggil ke Pengadilan tidak muncul-muncul, atau datang dengan mengadakan perlawanan terhadap tuntutan itu, atau menyatakan bersedia untuk berdamai dengan pihak lawan.
+Tuntutan itu harus segera ditolak, bila pihak tergugat, setelah tiga kali dari bulan ke bulan dipanggil ke Pengadilan tidak muncul-muncul, atau datang dengan mengadakan perlawanan terhadap tuntutan itu, atau menyatakan bersedia untuk berdamai dengan pihak lawan.
 
 ## Pasal 202
 
@@ -920,7 +920,7 @@ Dengan berlakunya perceraian perkawinan, keuntungan-keuntungan yang dijanjikan a
 
 ## Pasal 225
 
-Bila suami atau isteri, yang atas permohonannya dinyatakan perceraian, tidak mempunyai penghasilan yang mencukupi untuk biaya penghidupan, maka Pengadilan Negeri akan menetapkan pembayaran tunjangan hidup baginya dan harta pihak yang lain.
+Bila suami atau isteri, yang atas permohonannya dinyatakan perceraian, tidak mempunyai penghasilan yang mencukupi untuk biaya penghidupan, maka Pengadilan Negeri akan menetapkan pembayaran tunjangan hidup baginya dari harta pihak yang lain.
 
 ## Pasal 226
 
@@ -1016,7 +1016,7 @@ Pisah meja dan ranjang selalu berakibat perpisahan harta, dan akan menimbulkan d
 
 ## Pasal 244
 
-Karena pisah meja dan ranjang, pengurusan suami atas harta isterinya ditangguhkan. Si isteri mendapat kembali kekuasaan untuk mengurus hartanya, dan dapat memperoleh kuasa umum dan Hakim untuk menggunakan barang-barangnya yang bergerak.
+Karena pisah meja dan ranjang, pengurusan suami atas harta isterinya ditangguhkan. Si isteri mendapat kembali kekuasaan untuk mengurus hartanya, dan dapat memperoleh kuasa umum dari Hakim untuk menggunakan barang-barangnya yang bergerak.
 
 ## Pasal 245
 
@@ -1212,7 +1212,7 @@ Tiada seorang anak pun diperkenankan menyelidiki siapa bapak atau ibunya, dalam 
 
 ## Pasal 290
 
-Kekeluargaan sedarah adalah pertalian kekeluargaan antara orang-orang di mana yang seorang adalah keturunan dan yang lain, atau antara orang-orang yang mempunyai bapak asal yang sama. Hubungan kekeluargaan sedarah dihitung dengan jumlah kelahiran, setiap kelahiran disebut derajat.
+Kekeluargaan sedarah adalah pertalian kekeluargaan antara orang-orang di mana yang seorang adalah keturunan dari yang lain, atau antara orang-orang yang mempunyai bapak asal yang sama. Hubungan kekeluargaan sedarah dihitung dengan jumlah kelahiran, setiap kelahiran disebut derajat.
 
 ## Pasal 291
 
@@ -1412,7 +1412,7 @@ Bila orang yang wajib memberi nafkah itu membuktikan bahwa ia tidak mampu menyed
 
 ## Pasal 327
 
-Bila bapak atau ibu menawarkan untuk memberi nafkah dan memelihara dirumahnya anak yang wajib diberinya nafkah, maka ia karena itu terbebas dan keharusan untuk memenuhi kewajiban itu dengan cara lain.
+Bila bapak atau ibu menawarkan untuk memberi nafkah dan memelihara dirumahnya anak yang wajib diberinya nafkah, maka ia karena itu terbebas dari keharusan untuk memenuhi kewajiban itu dengan cara lain.
 
 ## Pasal 328
 

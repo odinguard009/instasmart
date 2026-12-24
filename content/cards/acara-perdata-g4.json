@@ -713,17 +713,27 @@
       "tidak ada",
       "bisa dibantah tanpa dasar",
       "petunjuk saja",
-      "pembuktian sempurna"
+      "bukti yang sempurna"
     ],
     "answerIndex": 4,
-    "explanation": "Akta otentik.",
+    "explanation": "KUH Perdata Pasal 1870: akta otentik memberikan bukti yang sempurna tentang apa yang termuat di dalamnya.",
     "source": {
       "title": "Latihan buatan sendiri (HIR/RBg, Rv, UU 14/1985 jo. UU 3/2009 tentang MA, hukum acara perdata)",
-      "reference": "HIR/RBg; UU 14/1985 jo. UU 3/2009; UU 48/2009 (belum dicek ke naskah resmi)"
+      "reference": "KUH Perdata Pasal 1870"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "KUH Perdata Pasal 1870 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhperdata-buku-4.md",
+          "quote": "suatu akta otentik memberikan suatu bukti yang sempurna tentang apa yang termuat di dalamnya."
+        }
+      ]
+    }
   },
   {
     "id": "acara-perdata-g4-030",

@@ -1617,12 +1617,22 @@
     "explanation": "Salam: pemesanan dengan pembayaran harga terlebih dahulu dengan syarat tertentu. Istishna': pemesanan pembuatan barang tertentu dengan kriteria yang disepakati antara pemesan (mustashni') dan pembuat (shani'). Dasar: UU 21/2008 Penjelasan Pasal 19 (naskah 2008).",
     "source": {
       "title": "UU No. 21 Tahun 2008 tentang Perbankan Syariah",
-      "reference": "UU 21/2008 Penjelasan Pasal 19 (naskah 2008)",
+      "reference": "UU 21/2008 Penjelasan Pasal 19",
       "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-21-tahun-2008"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-11-12"
+    "createdAt": "2026-11-12",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 21/2008 Penjelasan Pasal 19 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-21-2008-perbankan-syariah-teks-pasal.md",
+          "quote": "Yang dimaksud dengan \"Akad salam \" adalah Akad Pembiayaan suatu barang dengan cara pemesanan dan pembayaran harga yang dilakukan terlebih dahulu dengan syarat tertentu yang disepakati. Yang dimaksud dengan \"Akad istishna' \" adalah Akad Pembiayaan barang dalam bentuk pemesanan pembuatan barang tertentu dengan kriteria dan persyaratan tertentu yang disepakati antara pemesan atau pembeli (mustashni')"
+        }
+      ]
+    }
   },
   {
     "id": "peradilan-agama-esy-qardh",

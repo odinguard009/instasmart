@@ -251,6 +251,8 @@
         "pidana-bk-kuhp-2-24-1",
         "pidana-bk-kuhp-2-24-2",
         "pidana-bk-kuhp-2-24-3",
+        "pidana-bk-kuhp-2-24-4",
+        "pidana-bk-kuhp-2-24-5",
         "pidana-gen-002",
         "pidana-gen-007",
         "pidana-g3-049"
@@ -293,6 +295,7 @@
       "latihan": [
         "pidana-bk-kuhp-2-25-1",
         "pidana-bk-kuhp-2-25-2",
+        "pidana-bk-kuhp-2-25-3",
         "pidana-gen-076"
       ],
       "dari": "482",
@@ -322,7 +325,7 @@
         {
           "pasal": "487",
           "teks": "Penggelapan ringan: bukan ternak atau sumber nafkah, nilai tidak lebih dari Rp1 juta, hanya denda kategori II.",
-          "kutipan": "Jika yang digelapkan bukan Ternak atau Barang yang bukan sumber mata pencaharian atau nafkah yang nilainya tidak lebih dari Rp1.0O0.00O,00 (satu juta rupiah), Setiap Orang sebagaimana dimaksud dalam Pasal 486, dipidana karena penggelapan ringan, dengan pidana denda paling banyak kategori II."
+          "kutipan": "Jika yang digelapkan bukan Ternak atau Barang yang bukan sumber mata pencaharian atau nafkah yang nilainya tidak lebih dari Rp1.000.000,00 (satu juta rupiah), Setiap Orang sebagaimana dimaksud dalam Pasal 486, dipidana karena penggelapan ringan, dengan pidana denda paling banyak kategori II."
         },
         {
           "pasal": "488",
@@ -338,6 +341,7 @@
       "latihan": [
         "pidana-bk-kuhp-2-26-1",
         "pidana-bk-kuhp-2-26-2",
+        "pidana-bk-kuhp-2-26-3",
         "pidana-gen-006"
       ],
       "dari": "486",
@@ -352,6 +356,579 @@
         }
       ],
       "contoh": "Kasir yang memakai uang kas yang dipegangnya untuk kepentingan sendiri melakukan penggelapan dalam hubungan kerja (Pasal 488), bukan pencurian."
+    },
+    {
+      "id": "kuhp-2-27",
+      "no": "XXVII",
+      "judul": "Perbuatan curang (penipuan)",
+      "ringkasan": "Inti penipuan: korban menyerahkan sendiri barangnya karena digerakkan dengan nama palsu, kedudukan palsu, tipu muslihat, atau rangkaian kata bohong. Bab ini juga memuat bentuk curang lain, termasuk penipuan penjual terhadap pembeli.",
+      "pokok": [
+        {
+          "pasal": "492",
+          "teks": "Penipuan: dengan nama atau kedudukan palsu, tipu muslihat, atau rangkaian kata bohong menggerakkan orang menyerahkan barang, memberi utang, atau menghapus piutang. Paling lama 4 tahun.",
+          "kutipan": "Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau kedudukan palsu, menggunakan tipu muslihat atau rangkaian kata bohong, menggerakkan orang supaya menyerahkan suatu Barang, memberi utang, membuat pengakuan utang, atau menghapus piutang, dipidana karena penipuan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V."
+        },
+        {
+          "pasal": "493",
+          "teks": "Penjual yang menipu pembeli dengan menyerahkan barang lain atau berbohong soal keadaan, sifat, atau banyaknya: paling lama 2 tahun.",
+          "kutipan": "Dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori IV, penjual yang menipu pembeli: a. dengan menyerahkan Barang lain selain yang telah ditentukan oleh pembeli; atau b. tentang keadaan, sifat, atau banyaknya Barang yang diserahkan."
+        },
+        {
+          "pasal": "494",
+          "teks": "Penipuan ringan: hanya denda kategori II bila nilainya tidak lebih dari Rp1 juta.",
+          "kutipan": "Dipidana karena penipuan ringan dengan pidana denda paling banyak kategori II, jika: a. Barang yang diserahkan sebagaimana dimaksud dalam Pasal 492 bukan Ternak, bukan sumber mata pencaharian, utang, atau piutang yang nilainya tidak lebih dari Rp1.000.000,00 (satu juta rupiah)"
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-27-1",
+        "pidana-bk-kuhp-2-27-2",
+        "pidana-gen-005"
+      ],
+      "dari": "492",
+      "sampai": "510",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "F mengaku petugas bank dan meyakinkan G mentransfer uang: penipuan. Bila F diam-diam mengambil uang dari dompet G: pencurian."
+    },
+    {
+      "id": "kuhp-2-28",
+      "no": "XXVIII",
+      "judul": "Tindak pidana terhadap kepercayaan dalam menjalankan usaha",
+      "ringkasan": "Bab ini melindungi kreditur dan kepercayaan dalam usaha, terutama pada kepailitan. Bedakan perbuatan merugikan karena boros atau lalai menyimpan catatan (511) dengan perbuatan curang (512).",
+      "pokok": [
+        {
+          "pasal": "511",
+          "teks": "Pengusaha pailit dipidana karena merugikan kreditur bila antara lain hidup terlalu boros.",
+          "kutipan": "Pengusaha yang dinyatakan pailit atau yang diizinkan melepaskan harta bendanya menurut putusan pengadilan dipidana karena merugikan kreditur, dengan pidana penjara paling lama I (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III jika: a. hidup terlalu boros;"
+        },
+        {
+          "pasal": "512",
+          "teks": "Merugikan kreditur secara curang, misalnya mengarang utang atau menarik barang dari harta perusahaan: paling lama 7 tahun.",
+          "kutipan": "Pengusaha yang dinyatakan pailit atau yang diizinkan melepaskan harta bendanya berdasarkan putusan pengadilan, dipidana karena merugikan kreditur secara curang, dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI, jika: a. mengarang-ngarang utang, tidak mempertanggungjawabkan keuntungan, atau menarik Barang dari harta benda milik perusahaan;"
+        },
+        {
+          "pasal": "513",
+          "teks": "Tindak pidana dalam Pasal 511 dan 512 dapat juga dilakukan korporasi.",
+          "kutipan": "Tindak Pidana sebagaimana dimaksud dalam Pasal 511 dan Pasal 512 dapat juga dilakukan oleh Korporasi."
+        },
+        {
+          "pasal": "516",
+          "teks": "Pengurus atau komisaris korporasi pailit dipidana bila memudahkan perbuatan yang melanggar anggaran dasar dan merugikan korporasi: paling lama 1 tahun 6 bulan.",
+          "kutipan": "Pengurus atau komisaris suatu Korporasi yang dinyatakan pailit atau yang diperintahkan melakukan pemberesan perusahaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori VI, jika: a. memudahkan atau mengizinkan dilakukannya perbuatan yang bertentangan dengan anggaran dasarnya yang mengakibatkan kerugian Korporasi;"
+        },
+        {
+          "pasal": "517",
+          "teks": "Pengurus atau komisaris yang secara curang mengurangi hak kreditur: paling lama 7 tahun.",
+          "kutipan": "Pengurus atau komisaris Korporasi yang dinyatakan pailit atau yang diperintahkan melakukan pemberesan perusahaan berdasarkan putusan pengadilan secara curang mengurangi hak kreditur dengan cara sebagaimana dimaksud dalam Pasal 512, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI."
+        },
+        {
+          "pasal": "519",
+          "teks": "Kreditur atau debitur yang menyetujui tawaran perdamaian di pengadilan demi keuntungan khusus: paling lama 1 tahun 6 bulan.",
+          "kutipan": "Dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III: c a. kreditur yang menyetujui tawaran perdamaian di sidang pengadilan karena telah mengadakan persetujuan dengan debitur atau dengan pihak ketiga dan meminta keuntungan khusus"
+        },
+        {
+          "pasal": "520",
+          "teks": "Menarik barang dari pemegang gadai, hak menahan, atau hak pakai untuk keperluan pemiliknya: paling lama 3 tahun.",
+          "kutipan": "(1) Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. menarik sebagian atau seluruh Barang miliknya atau Barang milik orang lain untuk keperluan pemiliknya, dari orang lain yang mempunyai hak gadai, hak menahan, hak pungut hasil, atau hak pakai atas Barang tersebut;"
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-28-1",
+        "pidana-bk-kuhp-2-28-2",
+        "pidana-bk-kuhp-2-28-3"
+      ],
+      "dari": "511",
+      "sampai": "520",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Pengusaha yang tahu akan pailit lalu memindahkan barang perusahaan ke kerabatnya merugikan kreditur secara curang."
+    },
+    {
+      "id": "kuhp-2-29",
+      "no": "XXIX",
+      "judul": "Penghancuran dan perusakan barang",
+      "ringkasan": "Melindungi barang milik orang lain dari perusakan, tanpa maksud memiliki. Pasal 521 rumusannya diganti UU 1/2026. Perusakan fasilitas pelayanan publik diancam lebih berat.",
+      "pokok": [
+        {
+          "pasal": "521",
+          "teks": "Merusak, menghancurkan, atau menghilangkan barang orang lain: paling lama 2 tahun 6 bulan atau denda kategori IV.",
+          "kutipan": "(1) Setiap Orang yang secara melawan hukum merusak, menghancurkan, membuat tidak dapat dipakai, atau menghilangkan Barang yang sebagian atau seluruhnya milik orang lain, dipidana dengan pidana penjara paling lama 2 (dua) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori IV.",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "521",
+          "teks": "Bila kerugiannya tidak lebih dari Rp500.000: paling lama 6 bulan atau denda kategori II.",
+          "kutipan": "(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan kerugian yang nilainya tidak lebih dari Rp500.000,00 (lima ratus ribu rupiah), pelaku Tindak Pidana dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "522",
+          "teks": "Merusak bangunan gedung untuk fasilitas pelayanan publik: paling lama 3 tahun.",
+          "kutipan": "Setiap Orang yang secara melawan hukum merusak bangunan gedung untuk sarana, prasarana, dan/atau fasilitas pelayanan publik, dipidana dengan pidana penjara paling lama 3 (tiga) tahun"
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-29-1",
+        "pidana-bk-kuhp-2-29-2",
+        "pidana-bk-kuhp-2-29-3"
+      ],
+      "dari": "521",
+      "sampai": "526",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 521.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Orang yang memecahkan kaca mobil orang lain karena marah, tanpa mengambil apa pun, melakukan perusakan, bukan pencurian."
+    },
+    {
+      "id": "kuhp-2-30",
+      "no": "XXX",
+      "judul": "Tindak pidana jabatan",
+      "ringkasan": "Pelakunya pejabat atau yang bertindak dalam kapasitas pejabat: menolak bantuan, menyalahgunakan permintaan bantuan, memaksa pengakuan, menyiksa, dan membiarkan tahanan lari. Suap ada di bab tindak pidana khusus.",
+      "pokok": [
+        {
+          "pasal": "529",
+          "teks": "Pejabat yang dalam perkara pidana memaksa orang mengaku atau memberi keterangan: paling lama 4 tahun.",
+          "kutipan": "Pejabat yang dalam perkara pidana memaksa seseorang untuk mengaku atau memberi keterangan, dipidana dengan pidana penjara paling lama 4 (empat) tahun."
+        },
+        {
+          "pasal": "530",
+          "teks": "Pejabat yang menimbulkan penderitaan fisik atau mental untuk memperoleh informasi atau pengakuan dipidana (penyiksaan).",
+          "kutipan": "Setiap Pejabat atau orang lain yang bertindak dalam suatu kapasitas Pejabat resmi, atau orang yang bertindak karena digerakkan atau sepengetahuan Pejabat publik melakukan perbuatan yang menimbulkan penderitaan fisik atau mental terhadap seseorang dengan tujuan untuk memperoleh informasi atau pengakuan dari orang tersebut atau orang ketiga, menghukumnya"
+        },
+        {
+          "pasal": "531",
+          "teks": "Pejabat penjaga tahanan yang sengaja membiarkan tahanan lari: paling lama 4 tahun; karena kealpaan: 1 tahun.",
+          "kutipan": "(1) Pejabat yang ditugaskan menjaga orang yang ditahan menurut perintah Pejabat yang berwenang atau putusan atau penetapan pengadilan, membiarkan orang tersebut melarikan diri, melepaskan orang tersebut, atau menolong orang tersebut pada waktu dilepaskan atau melepaskan diri, dipidana dengan pidana penjara paling lama 4 (empat) tahun. (2) Pejabat sebagaimana dimaksud pada ayat (1) yang karena kealpaannya mengakibatkan orang yang ditahan melarikan diri, dipidana dengan pidana penjara paling lama 1 (satu) tahun."
+        },
+        {
+          "pasal": "528",
+          "teks": "Pejabat sipil yang meminta bantuan TNI atau Polri untuk melawan undang-undang atau putusan pengadilan: paling lama 5 tahun.",
+          "kutipan": "(1) Pejabat sipil yang meminta bantuan Tentara Nasional Indonesia atau Kepolisian Negara Republik Indonesia untuk melawan pelaksanaan peraturan perundang-undangan atau perintah yang sah dari Pejabat yang berwenang, putusan pengadilan, atau Surat perintah pengadilan, dipidana dengan pidana penjara paling lama 5 (lima) tahun."
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-30-1",
+        "pidana-bk-kuhp-2-30-2",
+        "pidana-bk-kuhp-2-30-3"
+      ],
+      "dari": "527",
+      "sampai": "541",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Penyidik yang mengancam tersangka agar mengaku melakukan tindak pidana jabatan, terlepas dari benar tidaknya perkara pokok."
+    },
+    {
+      "id": "kuhp-2-31",
+      "no": "XXXI",
+      "judul": "Tindak pidana pelayaran",
+      "ringkasan": "Inti yang sering diuji: pembajakan di laut. Bab ini juga memuat tindak pidana lain terkait kapal, nakhoda, dan awak.",
+      "pokok": [
+        {
+          "pasal": "542",
+          "teks": "Pembajakan di laut: menggunakan kapal untuk melakukan kekerasan di laut lepas atau di luar yurisdiksi negara mana pun untuk menguasai orang, kapal, atau barang. Paling lama 12 tahun.",
+          "kutipan": "Setiap Orang yang menggunakan Kapal untuk menahan atau melakukan Kekerasan atau Ancaman Kekerasan terhadap Kapal lain atau terhadap orang atau Barang yang berada di atas Kapal di laut lepas atau di suatu tempat di luar yurisdiksi negara manapun dengan maksud untuk menguasai orang atau menguasai atau memiliki Kapal atau Barang secara melawan hukum, dipidana karena pembajakan di laut dengan pidana penjara paling lama 12 (dua belas) tahun."
+        },
+        {
+          "pasal": "544",
+          "teks": "Bila pembajakan mengakibatkan luka berat: paling lama 15 tahun; bila mati: seumur hidup atau 20 tahun.",
+          "kutipan": "Setiap Orang yang melakukan perbuatan sebagaimana dimaksud dalam Pasal 542 dan Pasal 543 yang mengakibatkan: a. Luka Berat dipidana dengan pidana penjara paling lama 15 (lima belas) tahun; atau b. matinya orang dipidana dengan pidana penjara seumur hidup atau pidana penjara paling lama 2O (dua puluh) tahun."
+        },
+        {
+          "pasal": "549",
+          "teks": "Nakhoda yang membuat surat keterangan kapal yang diketahuinya tidak benar: paling lama 5 tahun.",
+          "kutipan": "Nakhoda Kapal Indonesia yang membuat atau meminta orang lain untuk membuat Surat keterangan Kapal yang diketahui bahwa isi Surat keterangan tersebut bertentangan dengan yang sebenarnya, dipidana dengan pidana penjara paling lama 5 (lima) tahun."
+        },
+        {
+          "pasal": "554",
+          "teks": "Pelanggaran dalam Pasal 553 yang dilakukan bersekutu oleh dua orang atau lebih disebut pemberontakan di kapal: paling lama 7 tahun.",
+          "kutipan": "(1) Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 553 ayat (1) dilakukan oleh 2 (dua) orang atau lebih dengan bersekutu atau bersama-sama, dipidana karena pemberontakan di Kapal, dengan pidana penjara paling lama 7 (tujuh) tahun."
+        },
+        {
+          "pasal": "558",
+          "teks": "Nakhoda yang demi keuntungan melawan hukum menjual atau menjaminkan kapal: paling lama 7 tahun.",
+          "kutipan": "Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun, Nakhoda Kapal Indonesia yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum atau untuk menyembunyikan keuntungan dengan cara:. a. menjual Kapal;"
+        },
+        {
+          "pasal": "570",
+          "teks": "Merusak muatan, perbekalan, atau barang keperluan di kapal: paling lama 3 tahun.",
+          "kutipan": "Setiap Orang yang secara melawan hukum menghancurkan atau merusak Barang muatan, perbekalan, atau Barang keperluan yang ada di Kapal, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV."
+        },
+        {
+          "pasal": "571",
+          "teks": "Menjalankan profesi nakhoda, juru mudi, atau juru mesin tanpa hak pada kapal Indonesia dapat dipidana.",
+          "kutipan": "Setiap Orang yang tidak dalam keadaan terpaksa tanpa hak melakukan profesi sebagai Nakhoda, juru mudi, atau juru mesin pada Kapal Indonesia"
+        },
+        {
+          "pasal": "573",
+          "teks": "Menandatangani konosemen yang dikeluarkan dengan melanggar peraturan diancam denda.",
+          "kutipan": "Dipidana dengan pidana denda paling banyak kategori IV, Setiap Orang yang: a. menandatangani konosemen yang dikeluarkan dengan melanggar ketentuan peraturan perundang-undangan;"
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-31-1",
+        "pidana-bk-kuhp-2-31-2",
+        "pidana-bk-kuhp-2-31-3"
+      ],
+      "dari": "542",
+      "sampai": "574",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Kelompok bersenjata yang dengan kapalnya merampas muatan kapal lain di laut lepas melakukan pembajakan di laut."
+    },
+    {
+      "id": "kuhp-2-32",
+      "no": "XXXII",
+      "judul": "Tindak pidana penerbangan dan terhadap sarana penerbangan",
+      "ringkasan": "Melindungi keselamatan penerbangan: bangunan pengaman lalu lintas udara dan pesawat. Bedakan yang sengaja (575) dan yang karena kealpaan (576); akibat menaikkan ancaman.",
+      "pokok": [
+        {
+          "pasal": "575",
+          "teks": "Sengaja merusak bangunan pengaman lalu lintas udara: paling lama 7 tahun; menimbulkan bahaya 9 tahun; mengakibatkan mati 15 tahun.",
+          "kutipan": "(1) Setiap Orang yang secara melawan hukum merusak, menghancurkan, atau membuat tidak dapat dipakai bangunan untuk pengamanan lalu lintas udara atau menggagalkan usaha untuk pengamanan bangunan tersebut, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) menimbulkan bahaya bagi keamanan lalu lintas udara, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun. (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun."
+        },
+        {
+          "pasal": "576",
+          "teks": "Karena kealpaan merusak bangunan itu: paling lama 3 tahun; menimbulkan bahaya 5 tahun; mati 7 tahun.",
+          "kutipan": "(1) Setiap Orang yang karena kealpaannya mengakibatkan rusak, hancur, atau tidak dapat dipakai bangunan untuk pengamanan lalu lintas udara atau gagalnya usaha untuk pengamanan bangunan tersebut, dipidana dengan pidana penjara paling lama 3 (tiga) tahun. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan bahaya bagi keamanan lalu lintas udara, dipidana dengan pidana penjara paling lama 5 (lima) tahun. (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun."
+        },
+        {
+          "pasal": "579",
+          "teks": "Pembajakan di udara: merampas atau secara melawan hukum menguasai pesawat dalam penerbangan, paling lama 12 tahun.",
+          "kutipan": "(1) Dipidana karena melakukan pembajakan di udara dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang: a. merampas atau mempertahankan perampasan;"
+        },
+        {
+          "pasal": "581",
+          "teks": "Merusak atau membuat tidak dapat dipakai pesawat udara milik orang lain: paling lama 9 tahun.",
+          "kutipan": "Setiap Orang yang secara melawan hukum merusak, menghancurkan, atau membuat tidak dapat dipakai Pesawat Udara yang sebagian atau seluruhnya milik orang lain, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun."
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-32-1",
+        "pidana-bk-kuhp-2-32-2",
+        "pidana-bk-kuhp-2-32-3"
+      ],
+      "dari": "575",
+      "sampai": "589",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Teknisi yang ceroboh sehingga alat pengaman navigasi rusak dinilai dengan Pasal 576, bukan Pasal 575."
+    },
+    {
+      "id": "kuhp-2-33",
+      "no": "XXXIII",
+      "judul": "Penadahan, penerbitan, dan pencetakan",
+      "ringkasan": "Penadahan adalah menarik untung dari benda hasil tindak pidana yang diketahui atau patut diduga. Penerbit dan pencetak bertanggung jawab atas tulisan yang dapat dipidana bila pemesannya tidak diketahui.",
+      "pokok": [
+        {
+          "pasal": "590",
+          "teks": "Merusak pesawat yang diasuransikan untuk menguntungkan diri atas kerugian penanggung asuransi: paling lama 10 tahun.",
+          "kutipan": "(1) Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum atas kerugian penanggung asuransi menimbulkan kebakaran atau ledakan, kecelakaan, kehancuran, kerusakan, atau membuat tidak dapat dipakai Pesawat Udara yang dipertanggungkan terhadap bahaya tersebut atau yang muatannya atau upah yang akan diterima untuk pengangkutan muatan tersebut dipertanggungkan, atau untuk kepentingan muatan tersebut telah diterima uang tanggungan, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun."
+        },
+        {
+          "pasal": "591",
+          "teks": "Penadahan: membeli, menjual, menyimpan, atau menarik untung dari benda yang diketahui atau patut diduga hasil tindak pidana. Paling lama 4 tahun.",
+          "kutipan": "Dipidana karena penadahan dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. membeli, menawarkan, menyewa, menukarkan, menerima jaminan atau gadai, menerima hadiah atau untuk menarik keuntungan, menjual, menyewakan, menukarkan, menggadaikan, mengangkut, menyimpan atau menyembunyikan suatu benda yang diketahui atau patut diduga bahwa benda tersebut diperoleh dari Tindak Pidana;"
+        },
+        {
+          "pasal": "592",
+          "teks": "Penadahan sebagai kebiasaan diperberat: paling lama 6 tahun.",
+          "kutipan": "(1) Setiap Orang yang menjadikan kebiasaan untuk membeli, menukar, menerima jaminan atau gadai, menyimpan, atau menyembunyikan benda yang diperoleh dari Tindak Pidana, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V."
+        },
+        {
+          "pasal": "593",
+          "teks": "Penadahan ringan: nilai barang tidak lebih dari Rp500.000, hanya denda.",
+          "kutipan": "Jika Tindak Pidana sebagaimana dimaksud dalam Pasal 591 yang nilai Barangnya tidak lebih dari Rp500.000,00 (lima ratus ribu rupiah), dipidana karena penadahan ringan, dengan pidana denda paling banyak kategori II."
+        },
+        {
+          "pasal": "594",
+          "teks": "Penerbit dapat dipidana bila pemesan tulisan yang dapat dipidana tidak diketahui atau tidak diberitahukannya.",
+          "kutipan": "Setiap Orang yang menerbitkan tulisan atau gambar yang menurut sifatnya dapat dipidana, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, jika: orang yEmg meminta menerbitkan tulisan atau gambar tidak diketahui atau pada teguran pertama setelah dimulai penuntutan tidak diberitahukan"
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-33-1",
+        "pidana-bk-kuhp-2-33-2",
+        "pidana-bk-kuhp-2-33-3"
+      ],
+      "dari": "590",
+      "sampai": "596",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Tidak ada pasal dalam bab ini yang rumusannya diubah UU 1/2026.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "J membeli telepon genggam dengan harga sangat murah padahal patut diduga hasil curian: penadahan."
+    },
+    {
+      "id": "kuhp-2-34",
+      "no": "XXXIV",
+      "judul": "Tindak pidana berdasarkan hukum yang hidup dalam masyarakat",
+      "ringkasan": "Perbuatan yang dilarang menurut hukum yang hidup dalam masyarakat diancam pidana berupa pemenuhan kewajiban adat. Rumusannya diganti UU 1/2026. Syarat pengakuannya ada pada Pasal 2 di Buku Kesatu.",
+      "pokok": [
+        {
+          "pasal": "597",
+          "teks": "Perbuatan yang menurut hukum yang hidup dalam masyarakat dilarang, diancam dengan pidana.",
+          "kutipan": "(1) Setiap Orang yang melakukan perbuatan yang menurut hukum yang hidup dalam masyarakat dinyatakan sebagai perbuatan yang dilarang, diancam dengan pidana.",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "597",
+          "teks": "Pidananya berupa pemenuhan kewajiban adat.",
+          "kutipan": "(2) Pidana sebagaimana dimaksud pada ayat (1) berupa pemenuhan kewajiban adat",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-34-1",
+        "pidana-bk-kuhp-2-34-2",
+        "pidana-bk-kuhp-2-34-3"
+      ],
+      "dari": "597",
+      "sampai": "597",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 597.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Pelanggaran adat yang diakui di suatu daerah dapat dikenai pemenuhan kewajiban adat, bukan pidana penjara."
+    },
+    {
+      "id": "kuhp-2-35",
+      "no": "XXXV",
+      "judul": "Tindak pidana khusus",
+      "ringkasan": "Memuat tindak pidana berat terhadap hak asasi manusia, terorisme, korupsi, pencucian uang, dan narkotika. UU sektoralnya tetap penting untuk hukum acara dan ketentuan lain (Pasal 620).",
+      "pokok": [
+        {
+          "pasal": "598",
+          "teks": "Genosida: perbuatan dengan maksud menghancurkan seluruh atau sebagian kelompok bangsa, ras, etnis, agama, atau kepercayaan.",
+          "kutipan": "Dipidana karena genosida, Setiap Orang yang dengan maksud menghancurkan atau memusnahkan seluruh atau sebagian kelompok bangsa, ras, etnis, agama, atau kepercayaan dengan cara: a. membunuh anggota kelompok;"
+        },
+        {
+          "pasal": "599",
+          "teks": "Tindak pidana terhadap kemanusiaan: dilakukan sebagai bagian serangan yang meluas atau sistematis terhadap penduduk sipil.",
+          "kutipan": "Dipidana karena Tindak Pidana terhadap kemanusiaan, Setiap Orang yang melakukan salah satu perbuatan sebagai bagian dari serangan yang meluas atau sistematis yang diketahuinya bahwa serangan tersebut ditujukan terhadap penduduk sipil"
+        },
+        {
+          "pasal": "599A",
+          "teks": "Berlaku surutnya pelanggaran berat HAM mengikuti UU 26/2000 tentang Pengadilan HAM.",
+          "kutipan": "Ketentuan mengenai berlaku surutnya Tindak Pidana berat terhadap hak asasi manusia sebagaimana dimaksud dalam Pasal 598 dan Pasal 599 berlaku sesuai dengan ketentuan dalam Undang-Undang Nomor 26 Tahun 2000 tentang Pengadilan Hak Asasi Manusia.",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "600",
+          "teks": "Terorisme: kekerasan yang menimbulkan teror meluas atau korban massal. Paling singkat 5 tahun, paling lama 20 tahun, seumur hidup, atau mati.",
+          "kutipan": "Setiap Orang yang menggunakan Kekerasan atau Ancaman Kekerasan yang menimbulkan suasana teror atau rasa takut terhadap orang secara meluas, menimbulkan Korban yang bersifat massal dengan cara merampas kemerdekaan atau hilangnya nyawa dan harta benda orang lain, atau mengakibatkan kerusakan atau kehancuran terhadap objek vital yang strategis, lingkungan hidup, fasilitas publik, atau fasilitas internasional, dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun, pidana penjara seumur hidup, atau pidana mati."
+        },
+        {
+          "pasal": "603",
+          "teks": "Korupsi memperkaya diri sendiri, orang lain, atau korporasi secara melawan hukum yang merugikan keuangan atau perekonomian negara: seumur hidup atau 2 sampai 20 tahun.",
+          "kutipan": "Setiap Orang yang secara melawan hukum melakukan perbuatan memperkaya diri sendiri, orang lain, atau Korporasi yang merugikan keuangan negara atau perekonomian negara, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI."
+        },
+        {
+          "pasal": "604",
+          "teks": "Korupsi dengan menyalahgunakan kewenangan, kesempatan, atau sarana karena jabatan atau kedudukan yang merugikan keuangan negara.",
+          "kutipan": "Setiap Orang yang dengan tujuan menguntungkan diri sendiri, orang lain, atau Korporasi menyalahgunakan kewenangan, kesempatan, atau sarana yang ada padanya karena jabatan atau kedudukan yang merugikan keuangan negara atau perekonomian negara"
+        },
+        {
+          "pasal": "605",
+          "teks": "Suap kepada pejabat supaya berbuat atau tidak berbuat yang bertentangan dengan kewajibannya: 1 sampai 5 tahun.",
+          "kutipan": "Dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V, Setiap Orang yang: a. memberi atau menjanjikan sesuatu kepada Pejabat dengan maksud supaya Pejabat tersebut berbuat atau tidak berbuat sesuatu dalam jabatannya, yang bertentangan dengan kewajibannya;",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "606",
+          "teks": "Memberi hadiah mengingat kekuasaan jabatan: paling lama 3 tahun; pejabat penerimanya paling lama 4 tahun.",
+          "kutipan": "(1) Setiap Orang yang memberikan hadiah atau janji kepada Pejabat dengan mengingat kekuasaan atau wewenang yang melekat pada jabatan atau kedudukannya, atau oleh pemberi hadiah atau janji dianggap melekat pada jabatan atau kedudukan tersebut, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan pidana denda paling banyak kategori IV. (2) Pejabat yang menerima hadiah atau janji sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 4 (empat) tahun",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "607",
+          "teks": "Pencucian uang: antara lain mentransfer atau mengubah bentuk harta hasil tindak pidana untuk menyamarkan asal usulnya, paling lama 15 tahun.",
+          "kutipan": "(1) Setiap Orang yang: a. menempatkan, mentransfer, mengalihkan, membelanjakan, membayarkan, menghibahkan, menitipkan, membawa ke luar negeri, mengubah bentuk, menukarkan dengan mata uang atau Surat berharga atau perbuatan lain atas Harta Kekayaan yang diketahuinya atau patut diduganya merupakan hasil Tindak Pidana dengan tujuan menyembunyikan atau menyamarkan asal usul Harta Kekayaan, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan pidana denda paling banyak kategori VII;"
+        },
+        {
+          "pasal": "609",
+          "teks": "Tanpa hak memiliki atau menguasai narkotika golongan I bukan tanaman: paling lama 12 tahun.",
+          "kutipan": "(1) Setiap Orang yang tanpa hak memiliki, menyimpan, menguasai, atau menyediakan: a. Narkotika Golongan I bukan tanaman, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun dan/ atau pidana denda paling banyak kategori VI;",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "610",
+          "teks": "Tanpa hak memproduksi, mengimpor, mengekspor, atau menyalurkan narkotika golongan I: paling lama 15 tahun.",
+          "kutipan": "(1) Setiap Orang yang tanpa hak memproduksi, mengimpor, mengekspor, atau menyalurkan: a. Narkotika Golongan I dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan/atau pidana denda paling banyak kategori V;",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "611",
+          "teks": "Penggolongan dan jumlah narkotika mengacu pada undang-undang tentang narkotika.",
+          "kutipan": "Ketentuan mengenai penggolongan dan jumlah narkotika mengacu pada Undang-Undang yang mengatur mengenai Narkotika."
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-35-1",
+        "pidana-bk-kuhp-2-35-2",
+        "pidana-bk-kuhp-2-35-3",
+        "pidana-khusus-g5-002",
+        "pidana-khusus-g5-003",
+        "pidana-khusus-g5-009",
+        "pidana-khusus-g4-003",
+        "pidana-khusus-g4-007",
+        "pidana-khusus-g4-012",
+        "pidana-khusus-g4-016",
+        "pk-g6-001",
+        "pk-g6-005",
+        "pk-g6-024",
+        "pk-gen-009",
+        "ham-g2-016"
+      ],
+      "dari": "598",
+      "sampai": "612",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 599A, 605, 606, 609, 610.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Pejabat yang mengarahkan proyek ke perusahaan kerabatnya sehingga negara rugi dinilai dengan korupsi penyalahgunaan kewenangan."
+    },
+    {
+      "id": "kuhp-2-36",
+      "no": "XXXVI",
+      "judul": "Ketentuan peralihan",
+      "ringkasan": "Mengatur penyesuaian undang-undang lain dan perkara yang sedang berjalan saat KUHP baru berlaku. Yang penting: asas ketentuan yang lebih menguntungkan.",
+      "pokok": [
+        {
+          "pasal": "613",
+          "teks": "Undang-undang dan perda yang memuat ketentuan pidana harus disesuaikan dengan Buku Kesatu KUHP.",
+          "kutipan": "(1) Pada saat Undang-Undang ini mulai berlaku, setiap Undang-Undang dan Peraturan Daerah yang memuat ketentuan pidana harus menyesuaikan dengan ketentuan Buku Kesatu Undang-Undang ini.",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "618",
+          "teks": "Perkara yang sedang diproses memakai KUHP baru, kecuali ketentuan lama lebih menguntungkan tersangka atau terdakwa.",
+          "kutipan": "Pada saat Undang-Undang ini mulai berlaku, Tindak Pidana yang sedang dalam proses peradilan menggunakan ketentuan Undang-Undang ini, kecuali Undang-Undang yang mengatur Tindak Pidana tersebut lebih menguntungkan bagi tersangka atau terdakwa."
+        },
+        {
+          "pasal": "620",
+          "teks": "Bab tindak pidana khusus dilaksanakan lembaga penegak hukum sesuai kewenangan dalam undang-undang masing-masing.",
+          "kutipan": "Pada saat Undang-Undang ini mulai berlaku, ketentuan dalam Bab tentang Tindak Pidana Khusus dalam Undang-Undang ini dilaksanakan oleh lembaga penegak hukum berdasarkan tugas dan kewenangan yang diatur dalam Undang-Undang masing-masing."
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-36-1",
+        "pidana-bk-kuhp-2-36-2",
+        "pidana-bk-kuhp-2-36-3"
+      ],
+      "dari": "613",
+      "sampai": "620",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 613. Dihapus: Pasal 615, 616.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "Perkara korupsi yang sedang disidik saat KUHP berlaku tetap ditangani lembaga yang berwenang menurut undang-undangnya."
+    },
+    {
+      "id": "kuhp-2-37",
+      "no": "XXXVII",
+      "judul": "Ketentuan penutup",
+      "ringkasan": "Peraturan pelaksanaan, pencabutan aturan lama, nama undang-undang, dan saat berlaku.",
+      "pokok": [
+        {
+          "pasal": "621",
+          "teks": "Peraturan pelaksanaan harus ditetapkan paling lama 2 tahun sejak undang-undang diundangkan.",
+          "kutipan": "Peraturan pelaksanaan dari Undang-Undang ini harus ditetapkan paling lama 2 (dua) tahun terhitung sejak Undang-Undang ini diundangkan."
+        },
+        {
+          "pasal": "622",
+          "teks": "Saat KUHP berlaku, antara lain UU 1/1946 tentang Peraturan Hukum Pidana dicabut.",
+          "kutipan": "(1) Pada saat Undang-Undang ini mulai berlaku, ketentuan dalam: a. Undang-Undang Nomor 1 Tahun 1946 tentang Peraturan Hukum Pidana",
+          "sumber": "uu-1-2026-kuhp-lengkap.md"
+        },
+        {
+          "pasal": "623",
+          "teks": "Sebutan resmi UU 1/2023 adalah KUHP, sehingga cukup dikutip dengan nama itu.",
+          "kutipan": "Undang-Undang ini dapat disebut dengan KUHP."
+        },
+        {
+          "pasal": "624",
+          "teks": "KUHP mulai berlaku 3 tahun setelah diundangkan.",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan."
+        }
+      ],
+      "latihan": [
+        "pidana-bk-kuhp-2-37-1",
+        "pidana-bk-kuhp-2-37-2",
+        "pidana-bk-kuhp-2-37-3"
+      ],
+      "dari": "621",
+      "sampai": "624",
+      "status": "Berlaku sejak 2 Januari 2026, tiga tahun setelah UU 1/2023 diundangkan. Diubah UU 1/2026: Pasal 622.",
+      "dasarStatus": [
+        {
+          "sumber": "kuhp-2023-lengkap.md",
+          "label": "Pasal 624 UU 1/2023",
+          "kutipan": "Undang-Undang ini mulai berlaku setelah 3 (tiga) tahun terhitung sejak tanggal diundangkan.",
+          "pasal": "624"
+        }
+      ],
+      "contoh": "UU 1/2023 diundangkan 2 Januari 2023, sehingga berlaku 2 Januari 2026."
     }
   ]
 }

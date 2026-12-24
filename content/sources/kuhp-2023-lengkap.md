@@ -1948,7 +1948,7 @@ Setiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau 
 
 ## Pasal 487
 
-Jika yang digelapkan bukan Ternak atau Barang yang bukan sumber mata pencaharian atau nafkah yang nilainya tidak lebih dari Rp1.0O0.00O,00 (satu juta rupiah), Setiap Orang sebagaimana dimaksud dalam Pasal 486, dipidana karena penggelapan ringan, dengan pidana denda paling banyak kategori II.
+Jika yang digelapkan bukan Ternak atau Barang yang bukan sumber mata pencaharian atau nafkah yang nilainya tidak lebih dari Rp1.000.000,00 (satu juta rupiah), Setiap Orang sebagaimana dimaksud dalam Pasal 486, dipidana karena penggelapan ringan, dengan pidana denda paling banyak kategori II.
 
 ## Pasal 488
 
@@ -1976,7 +1976,7 @@ Dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda palin
 
 ## Pasal 494
 
-Dipidana karena penipuan ringan dengan pidana denda paling banyak kategori II, jika: a. Barang yang diserahkan sebagaimana dimaksud dalam Pasal 492 bukan Ternak, bukan sumber mata pencaharian, utang, atau piutang yang nilainya tidak lebih dari RpI.00O.0O0,00 (satu juta rupiah); atau b. nilai keuntungan yang diperoleh tidak lebih dari Rpl.000.00O,O0 (satu juta rupiah) bagi pelaku sebagaimana dimaksud dalam Pasal 493.
+Dipidana karena penipuan ringan dengan pidana denda paling banyak kategori II, jika: a. Barang yang diserahkan sebagaimana dimaksud dalam Pasal 492 bukan Ternak, bukan sumber mata pencaharian, utang, atau piutang yang nilainya tidak lebih dari Rp1.000.000,00 (satu juta rupiah); atau b. nilai keuntungan yang diperoleh tidak lebih dari Rp1.000.000,00 (satu juta rupiah) bagi pelaku sebagaimana dimaksud dalam Pasal 493.
 
 ## Pasal 495
 

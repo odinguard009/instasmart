@@ -33,23 +33,23 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] kuhp-2-18: Bab XVIII (Pasal 443-445)
 - [ ] kuhp-2-19: Bab XIX (Pasal 446-456)
 - [ ] kuhp-2-20: Bab XX (Pasal 457-457)
-- [x] kuhp-2-21: Bab XXI (Pasal 458-465) — Tindak pidana terhadap nyawa dan janin, 9 pokok, 7 soal
-- [x] kuhp-2-22: Bab XXII (Pasal 466-473) — Tindak pidana terhadap tubuh, 8 pokok, 6 soal
+- [x] kuhp-2-21: Bab XXI (Pasal 458-465) — Tindak pidana terhadap nyawa dan janin, 10 pokok, 7 soal
+- [x] kuhp-2-22: Bab XXII (Pasal 466-473) — Tindak pidana terhadap tubuh, 9 pokok, 6 soal
 - [x] kuhp-2-23: Bab XXIII (Pasal 474-475) — Kealpaan yang mengakibatkan mati atau luka, 3 pokok, 2 soal
-- [x] kuhp-2-24: Bab XXIV (Pasal 476-481) — Pencurian, 5 pokok, 6 soal
-- [x] kuhp-2-25: Bab XXV (Pasal 482-485) — Pemerasan dan pengancaman, 3 pokok, 3 soal
-- [x] kuhp-2-26: Bab XXVI (Pasal 486-491) — Penggelapan, 4 pokok, 3 soal
-- [ ] kuhp-2-27: Bab XXVII (Pasal 492-510)
-- [ ] kuhp-2-28: Bab XXVIII (Pasal 511-520)
-- [ ] kuhp-2-29: Bab XXIX (Pasal 521-526)
-- [ ] kuhp-2-30: Bab XXX (Pasal 527-541)
-- [ ] kuhp-2-31: Bab XXXI (Pasal 542-574)
-- [ ] kuhp-2-32: Bab XXXII (Pasal 575-589)
-- [ ] kuhp-2-33: Bab XXXIII (Pasal 590-596)
-- [ ] kuhp-2-34: Bab XXXIV (Pasal 597-597)
-- [ ] kuhp-2-35: Bab XXXV (Pasal 598-612)
-- [ ] kuhp-2-36: Bab XXXVI (Pasal 613-620)
-- [ ] kuhp-2-37: Bab XXXVII (Pasal 621-624)
+- [x] kuhp-2-24: Bab XXIV (Pasal 476-481) — Pencurian, 8 pokok, 8 soal
+- [x] kuhp-2-25: Bab XXV (Pasal 482-485) — Pemerasan dan pengancaman, 3 pokok, 4 soal
+- [x] kuhp-2-26: Bab XXVI (Pasal 486-491) — Penggelapan, 4 pokok, 4 soal
+- [x] kuhp-2-27: Bab XXVII (Pasal 492-510) — Perbuatan curang (penipuan), 3 pokok, 3 soal
+- [x] kuhp-2-28: Bab XXVIII (Pasal 511-520) — Tindak pidana terhadap kepercayaan dalam menjalankan usaha, 7 pokok, 3 soal
+- [x] kuhp-2-29: Bab XXIX (Pasal 521-526) — Penghancuran dan perusakan barang, 3 pokok, 3 soal
+- [x] kuhp-2-30: Bab XXX (Pasal 527-541) — Tindak pidana jabatan, 4 pokok, 3 soal
+- [x] kuhp-2-31: Bab XXXI (Pasal 542-574) — Tindak pidana pelayaran, 2 pokok, 3 soal
+- [x] kuhp-2-32: Bab XXXII (Pasal 575-589) — Tindak pidana penerbangan dan terhadap sarana penerbangan, 2 pokok, 3 soal
+- [x] kuhp-2-33: Bab XXXIII (Pasal 590-596) — Penadahan, penerbitan, dan pencetakan, 5 pokok, 3 soal
+- [x] kuhp-2-34: Bab XXXIV (Pasal 597-597) — Tindak pidana berdasarkan hukum yang hidup dalam masyarakat, 2 pokok, 3 soal
+- [x] kuhp-2-35: Bab XXXV (Pasal 598-612) — Tindak pidana khusus, 11 pokok, 15 soal
+- [x] kuhp-2-36: Bab XXXVI (Pasal 613-620) — Ketentuan peralihan, 3 pokok, 3 soal
+- [x] kuhp-2-37: Bab XXXVII (Pasal 621-624) — Ketentuan penutup, 4 pokok, 3 soal
 
 ## kuhper-1
 
@@ -159,4 +159,4 @@ Dibuat otomatis oleh `scripts/books-checklist.py`; jangan diedit.
 - [ ] sejarah-3: kemerdekaan
 - [ ] sejarah-4: kodifikasi
 
-Selesai: 37 dari 127 bab.
+Selesai: 48 dari 127 bab.

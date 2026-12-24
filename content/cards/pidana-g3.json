@@ -1924,23 +1924,33 @@
     "topicId": "pidana",
     "subTopicId": "asas-umum",
     "account": "ngopi.kuhp",
-    "question": "Seseorang yang belum dewasa menurut KUHP lama dianggap belum dewasa jika umurnya di bawah…",
+    "question": "Menurut KUHP Nasional, pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang belum berumur…",
     "options": [
+      "10 tahun",
+      "18 tahun",
       "12 tahun",
-      "25 tahun",
-      "21 tahun",
-      "16 tahun",
-      "30 tahun"
+      "14 tahun",
+      "16 tahun"
     ],
-    "answerIndex": 3,
-    "explanation": "Batas umur KUHP lama Pasal 45 (hati-hati).",
+    "answerIndex": 2,
+    "explanation": "Pasal 40 KUHP Nasional.",
     "source": {
       "title": "Latihan buatan sendiri (KUHP lama dan KUHP baru UU 1/2023)",
-      "reference": "KUHP / UU 1/2023 (belum dicek ke naskah resmi)"
+      "reference": "UU 1/2023 Pasal 40"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 1/2023 Pasal 40 (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "kuhp-2023-lengkap.md",
+          "quote": "Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun."
+        }
+      ]
+    }
   },
   {
     "id": "pidana-g3-067",

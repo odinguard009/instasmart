@@ -219,20 +219,30 @@
     "question": "Program komputer termasuk ciptaan yang dilindungi sebagai…",
     "options": [
       "merek dagang semata",
-      "ciptaan tersendiri yang dilindungi Hak Cipta",
+      "Ciptaan yang memperoleh Pelindungan Hak Cipta",
       "paten sederhana semata",
       "indikasi geografis semata",
       "karya seni rupa semata"
     ],
     "answerIndex": 1,
-    "explanation": "Program Komputer termasuk Ciptaan yang dilindungi (UU 28/2014 Pasal 40 ayat (1)). Frasa \"Ciptaan tersendiri\" di ayat (2) hanya untuk huruf n (karya hasil transformasi), bukan Program Komputer, sehingga rumusan kunci perlu ditinjau.",
+    "explanation": "Program Komputer termasuk Ciptaan yang dilindungi (UU 28/2014 Pasal 40 ayat (1) huruf s).",
     "source": {
       "title": "Latihan buatan sendiri (UU 28/2014 tentang Hak Cipta; UU 13/2016 tentang Paten; UU 20/2016 tentang Merek dan Indikasi Geografis)",
-      "reference": "UU 28/2014 Pasal 40 ayat (1) huruf s"
+      "reference": "UU 28/2014 (masa pelindungan Program Komputer)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 28/2014 (masa pelindungan Program Komputer) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-28-2014-hak-cipta-teks-pasal.md",
+          "quote": "Pelindungan Hak Cipta atas Ciptaan: karya fotografi; Potret; karya sinematografi; permainan video; Program Komputer;"
+        }
+      ]
+    }
   },
   {
     "id": "hki-g9-009",

@@ -1023,23 +1023,33 @@
     "topicId": "acara-pidana",
     "subTopicId": "asas-peradilan-pidana",
     "account": "saksi.cicak",
-    "question": "Berkas perkara dinyatakan lengkap (P21) oleh…",
+    "question": "Jika berkas perkara dari Penyidik dinilai belum lengkap, yang mengembalikannya disertai petunjuk adalah…",
     "options": [
-      "hakim tunggal",
-      "penyidik semata",
+      "hakim",
+      "Penyelidik",
       "advokat",
-      "penuntut umum",
-      "pemohon"
+      "Penuntut Umum",
+      "pelapor"
     ],
     "answerIndex": 3,
-    "explanation": "Tahap P21 (perlu dicek). Catatan: rujukan kartu ini UU 8/1981, diganti UU 20/2025 (KUHAP baru) sejak 2 Januari 2026; belum dicek ke UU baru.",
+    "explanation": "UU 20/2025 Pasal 61 ayat (2).",
     "source": {
       "title": "Latihan buatan sendiri (hukum acara pidana: alat bukti, upaya hukum, praperadilan, putusan)",
-      "reference": "KUHAP (UU 8/1981) dan ketentuan terkait; perlu dicek dengan naskah resmi yang berlaku"
+      "reference": "UU 20/2025 (KUHAP) Pasal 61 ayat (2)"
     },
-    "needsVerification": true,
     "status": "draft",
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "verification": {
+      "by": "AI",
+      "checkedAt": "2026-12-24",
+      "standard": "UU 20/2025 (KUHAP) Pasal 61 ayat (2) (teks hasil ekstraksi)",
+      "quotes": [
+        {
+          "sourceFile": "uu-20-2025-kuhap-teks-pasal.md",
+          "quote": "(2) Dalam hal Penuntut Umum menilai berkas perkara yang diterima dari Penyidik belum lengkap, Penuntut Umum mengembalikan berkas perkara kepada Penyidik disertai dengan petunjuk mengenai hal yang harus dilengkapi berdasarkan hasil koordinasi."
+        }
+      ]
+    }
   },
   {
     "id": "acara-pidana-g4-035",

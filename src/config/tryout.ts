@@ -63,7 +63,7 @@ export const TRYOUT_CONFIG = {
   /** Kartu yang menandai dirinya sebagai peraturan lama dibuang dari Tryout. */
   excludedWording: /versi lama|sudah dicabut|sebelum (dicabut|diubah)/i,
   /** Ekor tempelan yang hanya ada di pengecoh; soal SKB/TWK yang memuatnya terlalu mudah ditebak. */
-  fillerTail: /(dalam ketentuan yang berlaku|menurut ketentuan lain|atau sejenisnya|dan lainnya|sesuai ketentuan)$/i,
+  fillerTail: /(dalam ketentuan yang berlaku|menurut ketentuan lain|atau sejenisnya|dan lainnya|sesuai ketentuan)$|\b(pedagang|sopir|tukang|tetangga|RT|kepala desa|camat|semata)\b/i,
   /** Kelompok topik yang menjadi bahan SKB. */
   skbGroup: 'hukum',
   /** Jumlah riwayat tryout yang disimpan di perangkat; yang lebih lama dibuang. */

@@ -512,7 +512,7 @@ Para pemilik pekarangan yang bertetangga mempunyai hak dan kewajiban satu sama l
 
 ## Pasal 626
 
-Pemilik pekarangan yang lebih rendah letaknya, demi kepentingan pemilik pekarangan yang lebih tinggi, berkewajiban menerima air yang mengalir ke pekarangannya karena alam, lepas dan campur tangan manusia. Pemilik pekarangan yang Iebih rendah tidak boleh membuat tanggul atau bendungan yang menghalang-halangi aliran air tersebut; sebaliknya. pemilik pekarangan yang lebih tinggi tidak boleh berbuat sesuatu yang memburukkan keadaan air bagi pekarangan yang lebih rendah.
+Pemilik pekarangan yang lebih rendah letaknya, demi kepentingan pemilik pekarangan yang lebih tinggi, berkewajiban menerima air yang mengalir ke pekarangannya karena alam, lepas dari campur tangan manusia. Pemilik pekarangan yang lebih rendah tidak boleh membuat tanggul atau bendungan yang menghalang-halangi aliran air tersebut; sebaliknya. pemilik pekarangan yang lebih tinggi tidak boleh berbuat sesuatu yang memburukkan keadaan air bagi pekarangan yang lebih rendah.
 
 ## Pasal 627
 
@@ -576,7 +576,7 @@ Tiada sebuah tembok pun boleh dijadikan milik bersama, tanpa kehendak pemiliknya
 
 ## Pasal 641
 
-Seorang pemilik peserta, tanpa izin dan yang lainnya, tidak boleh membuat liang atau galianbpada tembok bersama atau membuat suatu bangunan yang menyandar pada tembok itu. Dalam hal, sebagaimana diatur dalam Pasal 636 dan Pasal 637, pemilik peserta dapat menuntut supaya oleh ahli-ahli diadakan perencanaan sebelumnya agar pekerjaan baru itu tidak sampai merugikan haknya. Bila hasil pekerjaan yang baru itu ternyata merugikan hak milik tetangga, ia harus memberi ganti rugi, tetapi kerugian sehubungan dengan keindahan tembok tidak boleh diperhitungkan.
+Seorang pemilik peserta, tanpa izin dan yang lainnya, tidak boleh membuat liang atau galian pada tembok bersama atau membuat suatu bangunan yang menyandar pada tembok itu. Dalam hal, sebagaimana diatur dalam Pasal 636 dan Pasal 637, pemilik peserta dapat menuntut supaya oleh ahli-ahli diadakan perencanaan sebelumnya agar pekerjaan baru itu tidak sampai merugikan haknya. Bila hasil pekerjaan yang baru itu ternyata merugikan hak milik tetangga, ia harus memberi ganti rugi, tetapi kerugian sehubungan dengan keindahan tembok tidak boleh diperhitungkan.
 
 ## Pasal 642
 
@@ -596,7 +596,7 @@ Pemilik suatu tembok batas bukan milik bersama yang langsung berbatasan dengan p
 
 ## Pasal 646
 
-Jendela atau lubang ini tidak boleh dibuat lebih rendah dari dua puluh lima telapak di atas lantai kamar yang akan diterangi, bila lantai kamar itu sama tinggi dengan jalan raya dan tidak boleh Iebih rendah dari dua puluh telapak di atas lantai kamar pada tingkat yang lebih tinggi.
+Jendela atau lubang ini tidak boleh dibuat lebih rendah dari dua puluh lima telapak di atas lantai kamar yang akan diterangi, bila lantai kamar itu sama tinggi dengan jalan raya dan tidak boleh lebih rendah dari dua puluh telapak di atas lantai kamar pada tingkat yang lebih tinggi.
 
 ## Pasal 647
 
@@ -804,7 +804,7 @@ Pengabdian pekarangan yang berlangsung terus dan tampak dapat diperoleh karena l
 
 ## Pasal 698
 
-Bagi seseorang yang pekarangannya Iebih rendah letaknya dan menggunakan air sumber dari pekarangan lain yang lebih tinggi tempatnya, tenggang lewat waktu baru mulai pada saat bangunan yang diperuntukkan guna melancarkan terjun dan mengalirnya air ke pekarangannya selesai dibuat.
+Bagi seseorang yang pekarangannya lebih rendah letaknya dan menggunakan air sumber dari pekarangan lain yang lebih tinggi tempatnya, tenggang lewat waktu baru mulai pada saat bangunan yang diperuntukkan guna melancarkan terjun dan mengalirnya air ke pekarangannya selesai dibuat.
 
 ## Pasal 699
 
@@ -988,7 +988,7 @@ Demikan pula tidak ada yang harus diserahkan, bila tanaman gandum dipotong sebel
 
 ## Pasal 744
 
-Mereka yang memikul beban utang menurut Pasal 740 dan berikutnya, pada waktu menuai hasil tanah, wajib mengaturnya secara berjajar dalam tumpukan atau kumpulan yang sama besarnya. Tumpukan-tumpukan atau kumpulan-kumpulan itu dibuat tanpa dipilih-pilih Iebih dulu dan seiring dengan waktu pengambilannya.
+Mereka yang memikul beban utang menurut Pasal 740 dan berikutnya, pada waktu menuai hasil tanah, wajib mengaturnya secara berjajar dalam tumpukan atau kumpulan yang sama besarnya. Tumpukan-tumpukan atau kumpulan-kumpulan itu dibuat tanpa dipilih-pilih lebih dulu dan seiring dengan waktu pengambilannya.
 
 ## Pasal 745
 
@@ -1176,7 +1176,7 @@ Mereka yang diangkat untuk mengurus barang yang termasuk hak pakai hasil, sebelu
 
 ## Pasal 790
 
-Semua pengurus wajib tiap tahun memberikan perhitungan dan pertanggungjawaban, demikian pula penutup perhitungan, kepada pemakai hasil. Pada akhir pengurus, mereka harusbmemberikan perhitungan dan pertanggungjawaban, baik kepada pemilik maupun kepada pemakai hasil. Pemilik yang sehubungan dengan alinea kesatu Pasal 786 mengurus barang, wajib dengan cara yang sama memberikan perhitungan dan pertanggungjawaban kepada pemakai hasil.
+Semua pengurus wajib tiap tahun memberikan perhitungan dan pertanggungjawaban, demikian pula penutup perhitungan, kepada pemakai hasil. Pada akhir pengurus, mereka harus memberikan perhitungan dan pertanggungjawaban, baik kepada pemilik maupun kepada pemakai hasil. Pemilik yang sehubungan dengan alinea kesatu Pasal 786 mengurus barang, wajib dengan cara yang sama memberikan perhitungan dan pertanggungjawaban kepada pemakai hasil.
 
 ## Pasal 791
 
@@ -1348,7 +1348,7 @@ Menurut undang-undang, yang berhak menjadi ahli waris ialah keluarga sedarah, ba
 
 ## Pasal 833
 
-Para ahli waris, dengan sendirinya karena hukum, mendapat hak miik atas semua barang, semua hak dan semua piutang orang yang meninggal. Bila ada perselisihan tentang siapa yang berhak menjadi ahli waris, dan dengan demikian berhak memperoleh hak milik seperti tersebut di atas, maka Hakim dapat memerintahkan agar semua harta peninggalan itu ditaruh lebih dahulu dalam penyimpanan Pengadilan. Negara harus berusaha agar dirinya ditempatkan pada kedudukan besit oleh Hakim, dan berkewajiban untuk memerintahkan penyegelan harta peninggalan itu, dan memerintahkan pembuatan perincian harta itu, dalam bentuk yang ditetapkan untuk penerimaan warisan dengan hak istimewa akan pemerincian harta, dengan ancaman untuk mengganti biaya, kerugian dan bunga.
+Para ahli waris, dengan sendirinya karena hukum, mendapat hak milik atas semua barang, semua hak dan semua piutang orang yang meninggal. Bila ada perselisihan tentang siapa yang berhak menjadi ahli waris, dan dengan demikian berhak memperoleh hak milik seperti tersebut di atas, maka Hakim dapat memerintahkan agar semua harta peninggalan itu ditaruh lebih dahulu dalam penyimpanan Pengadilan. Negara harus berusaha agar dirinya ditempatkan pada kedudukan besit oleh Hakim, dan berkewajiban untuk memerintahkan penyegelan harta peninggalan itu, dan memerintahkan pembuatan perincian harta itu, dalam bentuk yang ditetapkan untuk penerimaan warisan dengan hak istimewa akan pemerincian harta, dengan ancaman untuk mengganti biaya, kerugian dan bunga.
 
 ## Pasal 834
 
@@ -1508,7 +1508,7 @@ Warisan anak di luar kawin yang meninggal tanpa meninggalkan keturunan dan suami
 
 ## Pasal 871
 
-Dalam hal anak luar kawin meninggal dunia tanpa meninggalkan keturunan dan suami atau isteri, sedangkan kedua orangtuanya telah meninggal Iebih dahulu, maka barang-barang yang telah diperolehnya dan harta peninggalan orangtuanya bila masih berwujud harta peninggalan, jatuh kembali ke tangan keturunan sah bapaknya atau ibunya, hal mi berlaku juga terhadap hak-hak yang meninggal untuk menuntut kembali sesuatu seandainya sesuatu itu telah dijual dan harga pembeliannya masih terutang. Semua barang selebihnya diwarisi oleh saudara laki-laki atau perempuan anak di luar kawin itu, atau oleh keturunan mereka yang sah menurut undang-undang.
+Dalam hal anak luar kawin meninggal dunia tanpa meninggalkan keturunan dan suami atau isteri, sedangkan kedua orangtuanya telah meninggal lebih dahulu, maka barang-barang yang telah diperolehnya dan harta peninggalan orangtuanya bila masih berwujud harta peninggalan, jatuh kembali ke tangan keturunan sah bapaknya atau ibunya, hal mi berlaku juga terhadap hak-hak yang meninggal untuk menuntut kembali sesuatu seandainya sesuatu itu telah dijual dan harga pembeliannya masih terutang. Semua barang selebihnya diwarisi oleh saudara laki-laki atau perempuan anak di luar kawin itu, atau oleh keturunan mereka yang sah menurut undang-undang.
 
 ## Pasal 872
 
@@ -1516,7 +1516,7 @@ Undang-undang tidak memberikan hak apa pun kepada anak di luar kawin atas barang
 
 ## Pasal 873
 
-Bila salah seorang dan keluarga sedarah tersebut meninggal dunia tanpa meninggalkan keluarga sedarah dalam derajat yang diperkenankan mendapat warisan dan tanpa meninggalkan suami atau isteri, maka anak di luar kawin yang diakui berhak menuntut seluruh warisan untuk diri sendiri dengan mengesampingkan negara. Bila anak di luar kawm itu meninggal juga tanpa meninggalkan keturunan, suami atau isteri yang hidup terlama, orangtua, saudara laki-laki atau perempuan di luar kawin atau keturunan mereka ini, maka harta peringgalan anak di luar kawin itu menjadi hak keluarga sedarah terdekat dan bapak atau ibu yang telah memberikan pengakuan kepadanya, dengan mengesampingkan negara bila keduanya telah mengakuinya maka separuh dan harta peninggalannya itu menjadi hak keluarga sedarah bapaknya, dan yang separuh lagi menjadi hak keluarga sedarah ibunya. Pembagian dalam kedua garis dilakukan menurut peraturan mengenai pewarisan biasa.
+Bila salah seorang dan keluarga sedarah tersebut meninggal dunia tanpa meninggalkan keluarga sedarah dalam derajat yang diperkenankan mendapat warisan dan tanpa meninggalkan suami atau isteri, maka anak di luar kawin yang diakui berhak menuntut seluruh warisan untuk diri sendiri dengan mengesampingkan negara. Bila anak di luar kawin itu meninggal juga tanpa meninggalkan keturunan, suami atau isteri yang hidup terlama, orangtua, saudara laki-laki atau perempuan di luar kawin atau keturunan mereka ini, maka harta peninggalan anak di luar kawin itu menjadi hak keluarga sedarah terdekat dan bapak atau ibu yang telah memberikan pengakuan kepadanya, dengan mengesampingkan negara bila keduanya telah mengakuinya maka separuh dan harta peninggalannya itu menjadi hak keluarga sedarah bapaknya, dan yang separuh lagi menjadi hak keluarga sedarah ibunya. Pembagian dalam kedua garis dilakukan menurut peraturan mengenai pewarisan biasa.
 
 ## Pasal 874
 
@@ -1632,7 +1632,7 @@ Seorang suami atau isteri tidak dapat memperoleh keuntungan dan wasiat-wasiat is
 
 ## Pasal 902
 
-Suami atau isteri yang mempunyai anak dari perkawinan yang terdahulu, dan melakukan perkawinan kedua atau berikutnya, tidak boleh memberikan dengan wasiat kepada suami atau isteri yang kemudian hak milik atas sejumlah barang yang lebih daripada apa yang menurut Bab 12 buku ini diberikan kepada orang yang tersebut terakhir. Bila yang dihibahwasiatkan kepada isteri atau suami yang kemudian itu bukan suatu hak milik atas harta peninggalannya, melainkan hanya hak pakai hasil saja, maka bolehlah hak pakai hasil ini meliputi separuh dan hartanya atau Iebih besar dan itu, asal harga taksirannya tidak melampaui batas-batas termaksud dalam alinea yang lalu, dan segala sesuatunya tidak mengurangi apa yang ditentukan dalam Pasal 918. Bila dengan surat wasiat itu hak milik dan hak pakai hasil kedua-duanya diberikan, maka harga hak pakai hasil itu harus ditaksir dulu; bila harga bersama dan apa, yang diberikan dalam bentuk hak mulik dan hak pakai hasil berjumlah melebihi batas-batas yang dimaksudkan dalam alinea pertama, terserah pilihan suami atau isteri yang kemudian itu, ia boleh memilih apakah pemberian warisannya atau pemberian hak pakai hasil yang dikurangi sedemikian, sehingga harga bersama tetap ada dalam batas-batas itu. Bila dalam hal ini, karena hak pakai hasil itu, bagian warisan menurut undang-undang dirugikan, maka juga di sini berlaku ketentuan Pasal 918. Apa yang diperoleh suami atau isteri yang kemudian karena pasal ini, harus dikurangkan pada waktu menghitung apa yang boleh menjadi hak suami atau isteri itu atau diperjanjikan berdasarkan Bab 13 Buku Pertama.
+Suami atau isteri yang mempunyai anak dari perkawinan yang terdahulu, dan melakukan perkawinan kedua atau berikutnya, tidak boleh memberikan dengan wasiat kepada suami atau isteri yang kemudian hak milik atas sejumlah barang yang lebih daripada apa yang menurut Bab 12 buku ini diberikan kepada orang yang tersebut terakhir. Bila yang dihibahwasiatkan kepada isteri atau suami yang kemudian itu bukan suatu hak milik atas harta peninggalannya, melainkan hanya hak pakai hasil saja, maka bolehlah hak pakai hasil ini meliputi separuh dan hartanya atau lebih besar dan itu, asal harga taksirannya tidak melampaui batas-batas termaksud dalam alinea yang lalu, dan segala sesuatunya tidak mengurangi apa yang ditentukan dalam Pasal 918. Bila dengan surat wasiat itu hak milik dan hak pakai hasil kedua-duanya diberikan, maka harga hak pakai hasil itu harus ditaksir dulu; bila harga bersama dan apa, yang diberikan dalam bentuk hak milik dan hak pakai hasil berjumlah melebihi batas-batas yang dimaksudkan dalam alinea pertama, terserah pilihan suami atau isteri yang kemudian itu, ia boleh memilih apakah pemberian warisannya atau pemberian hak pakai hasil yang dikurangi sedemikian, sehingga harga bersama tetap ada dalam batas-batas itu. Bila dalam hal ini, karena hak pakai hasil itu, bagian warisan menurut undang-undang dirugikan, maka juga di sini berlaku ketentuan Pasal 918. Apa yang diperoleh suami atau isteri yang kemudian karena pasal ini, harus dikurangkan pada waktu menghitung apa yang boleh menjadi hak suami atau isteri itu atau diperjanjikan berdasarkan Bab 13 Buku Pertama.
 
 ## Pasal 902a
 
@@ -1692,7 +1692,7 @@ Dalam garis ke atas legitieme portie itu selalu sebesar separuh dari apa yang me
 
 ## Pasal 916
 
-Legitieme portie dan anak yang lahir di luar perkawinan tetapi telah diakui dengan sah, ialah seperdua dari bagian yang oleh undang-undang sedianya diberikan kepada anak di luar kawin itu pada pewarisan karena kematian. Pasal 91ba Dalam hal untuk menghitung legitieme portie harus diperhatikan para ahli waris yang menjadi ahli waris karena kematian tetapi bukan legitimaris (ahli waris menurut undang-undang), maka bila kepada orang-orang lain daripada ahli waris termasud itu dihibahkan, baik dengan akta semasa hidup maupun dengan surat wasiat, jumlah yang lebih besar daripada bagian yang dapat dikenakan penetapan bila para ahli waris demikian tidak ada, hibah-hibah yang dimaksud itu harus dipotong sampai sama dengan jumlah yang diperbolehkan tersebut dan tuntutan untuk itu harus dilancarkan oleh dan untuk kepentingan para legitimaris dan para ahli waris mereka atau pengganti mereka.
+Legitieme portie dan anak yang lahir di luar perkawinan tetapi telah diakui dengan sah, ialah seperdua dari bagian yang oleh undang-undang sedianya diberikan kepada anak di luar kawin itu pada pewarisan karena kematian. Pasal 916a Dalam hal untuk menghitung legitieme portie harus diperhatikan para ahli waris yang menjadi ahli waris karena kematian tetapi bukan legitimaris (ahli waris menurut undang-undang), maka bila kepada orang-orang lain daripada ahli waris termasud itu dihibahkan, baik dengan akta semasa hidup maupun dengan surat wasiat, jumlah yang lebih besar daripada bagian yang dapat dikenakan penetapan bila para ahli waris demikian tidak ada, hibah-hibah yang dimaksud itu harus dipotong sampai sama dengan jumlah yang diperbolehkan tersebut dan tuntutan untuk itu harus dilancarkan oleh dan untuk kepentingan para legitimaris dan para ahli waris mereka atau pengganti mereka.
 
 ## Pasal 917
 
@@ -1736,7 +1736,7 @@ Pengurangan terhadap apa yang diwasiatkan, harus dilakukan tanpa membedakan anta
 
 ## Pasal 927
 
-Penerima hibah yang menerima barang-barang Iebih daripada yang semestinya . harus mengembalikan hasil dari kelebihan itu, terhitung dari hari meninggalnya pemberi hibah bila tuntutan akan pengurangan itu diajukan dalam waktu satu tahun sejak hari kematian itu, dan dalam hal-hal lain terhitung dari hari pengajuan tuntutan itu.
+Penerima hibah yang menerima barang-barang lebih daripada yang semestinya . harus mengembalikan hasil dari kelebihan itu, terhitung dari hari meninggalnya pemberi hibah bila tuntutan akan pengurangan itu diajukan dalam waktu satu tahun sejak hari kematian itu, dan dalam hal-hal lain terhitung dari hari pengajuan tuntutan itu.
 
 ## Pasal 928
 
@@ -1756,7 +1756,7 @@ Surat wasiat hanya boleh dibuat, dengan akta olografis atau ditulis tangan sendi
 
 ## Pasal 932
 
-Wasiat olografis harus seluruhnya ditulis tangan dan ditandatangani oleh pewaris. Wasiat ini harus dititipkan oleh pewaris kepada Notaris untuk disimpan. Dibantu cleh dua orang saksi, Notaris itu wajib langsung membuat akta penitipan, yang harus ditandatangani olehnya, oleh pewaris dan oleh para saksi, dan akta itu harus ditulis dibagian bawah wasiat itu bila wasiat itu diserahkan secara terbuka, atau di kertas tersendiri bila itu disampaikan kepadanya dengan disegel, dalam hal terakhir ini, di hadapan Notaris dan para saksi, pewaris harus membubuhkan di atas sampul itu sebuah catatan dengan tanda tangan yang menyatakan bahwa sampul itu berisi surat wasiatnya. Dalam hal pewaris tidak dapat menandatangani sampul wasiat itu atau akta penitipannya, atau kedua-duanya, karena suatu halangan yang timbul setelah penandatangan wasiat atau sampulnya, notaris harus membubuhkan keterangan tentang hal itu dan sebab halangan itu pada sampul atau akta tersebut.
+Wasiat olografis harus seluruhnya ditulis tangan dan ditandatangani oleh pewaris. Wasiat ini harus dititipkan oleh pewaris kepada Notaris untuk disimpan. Dibantu oleh dua orang saksi, Notaris itu wajib langsung membuat akta penitipan, yang harus ditandatangani olehnya, oleh pewaris dan oleh para saksi, dan akta itu harus ditulis dibagian bawah wasiat itu bila wasiat itu diserahkan secara terbuka, atau di kertas tersendiri bila itu disampaikan kepadanya dengan disegel, dalam hal terakhir ini, di hadapan Notaris dan para saksi, pewaris harus membubuhkan di atas sampul itu sebuah catatan dengan tanda tangan yang menyatakan bahwa sampul itu berisi surat wasiatnya. Dalam hal pewaris tidak dapat menandatangani sampul wasiat itu atau akta penitipannya, atau kedua-duanya, karena suatu halangan yang timbul setelah penandatangan wasiat atau sampulnya, notaris harus membubuhkan keterangan tentang hal itu dan sebab halangan itu pada sampul atau akta tersebut.
 
 ## Pasal 933
 
@@ -1848,7 +1848,7 @@ Wasiat pengangkatan ahli waris ialah suatu wasiat, di mana pewaris memberikan ke
 
 ## Pasal 955
 
-Pada waktu pewaris meninggal duma, baik para ahli waris yang diangkat dengan wasiat, maupun mereka yang oleh undang-undang diberi sebagian harta peninggalan itu, demi hukum memperoleh besit atas harta benda yang ditinggalkan. Pasal 834 dan 835 berlaku terhadap mereka.
+Pada waktu pewaris meninggal dunia, baik para ahli waris yang diangkat dengan wasiat, maupun mereka yang oleh undang-undang diberi sebagian harta peninggalan itu, demi hukum memperoleh besit atas harta benda yang ditinggalkan. Pasal 834 dan 835 berlaku terhadap mereka.
 
 ## Pasal 956
 
@@ -1920,7 +1920,7 @@ Bila warisan tidak seluruhnya atau hanya sebagian diterima, atau bila warisan it
 
 ## Pasal 973
 
-Barang-barang yang dikuasai sepenuhnya oleh orangtua, boleh mereka hibah wasiatkan, seluruhnya atau sebagian, kepada seorang anak mereka atau Iebih , dengan perintah untuk menyerahkan barang-barang itu kepada anak-anak mereka masing-masing, baik yang telah lahir maupun yang belum lahir. Bila seorang anak telah meninggal lebih dahulu, maka penetapan wasiat yang sama boleh dibuat untuk keuntungan satu orang cucu mereka atau lebili , dengan perintah menyerahkan barang-barang itu kepada anak-anak mereka masing-masing, baik yang telah lahir maupun yang belum lahir.
+Barang-barang yang dikuasai sepenuhnya oleh orangtua, boleh mereka hibah wasiatkan, seluruhnya atau sebagian, kepada seorang anak mereka atau lebih , dengan perintah untuk menyerahkan barang-barang itu kepada anak-anak mereka masing-masing, baik yang telah lahir maupun yang belum lahir. Bila seorang anak telah meninggal lebih dahulu, maka penetapan wasiat yang sama boleh dibuat untuk keuntungan satu orang cucu mereka atau lebili , dengan perintah menyerahkan barang-barang itu kepada anak-anak mereka masing-masing, baik yang telah lahir maupun yang belum lahir.
 
 ## Pasal 974
 
@@ -1928,7 +1928,7 @@ Demikian juga, boleh dibuat penetapan wasiat untuk keuntungan satu atau beberapa
 
 ## Pasal 975
 
-Bila ahli waris yang dibebani itu meninggal dengan meninggalkan anak-anak dalam derajat pertama dan keturunan seorang anak yang meninggal lebih dahulu, maka sekalian keturunan ini berhak menikmati bagian dan anak yang meninggal lebih dahulu itu sebagai penggantinya. Ketentuan yang sama berlaku juga dalam hal semua anak dalam derajat pertama telah mmeninggal lebih dahulu, dan ahli waris yang diperintahkan untuk satu derajat saja dan untuk keuntungan semua anak-anak si pemikul beban, baik yang telah lahir maupun yang belum lahir, tanpa kekecualian atau hak membedakan umur atau jenis kelamin.
+Bila ahli waris yang dibebani itu meninggal dengan meninggalkan anak-anak dalam derajat pertama dan keturunan seorang anak yang meninggal lebih dahulu, maka sekalian keturunan ini berhak menikmati bagian dan anak yang meninggal lebih dahulu itu sebagai penggantinya. Ketentuan yang sama berlaku juga dalam hal semua anak dalam derajat pertama telah meninggal lebih dahulu, dan ahli waris yang diperintahkan untuk satu derajat saja dan untuk keuntungan semua anak-anak si pemikul beban, baik yang telah lahir maupun yang belum lahir, tanpa kekecualian atau hak membedakan umur atau jenis kelamin.
 
 ## Pasal 976
 
@@ -2156,7 +2156,7 @@ Ahli waris kehilangan hak istimewa pemerincian, dan dianggap sebagai ahli waris 
 
 ## Pasal 1032
 
-Hak istimewa untuk mengadakan pemerincian mempunyai akibat: bahwa ahli waris itu tidak wajib membayar utang-utang dan beban-beban harta peninggalan itu Iebih daripada jumlah harga barang-barang yang termasuk warisan itu, dan bahkan bahwa ia dapat membebaskan diri dari pembayaran itu, dengan menyerahkan semua barang-barang yang termasuk harta peninggalan itu kepada penguasaan para kreditur dan penerima hibah wasiat; bahwa barang-barang para ahli waris sendiri tidak dicampur dengan barang-barang harta peninggalan itu, dan bahwa dia tetap berhak menagih piutang-piutangnya sendiri dari harta peninggalan itu.
+Hak istimewa untuk mengadakan pemerincian mempunyai akibat: bahwa ahli waris itu tidak wajib membayar utang-utang dan beban-beban harta peninggalan itu lebih daripada jumlah harga barang-barang yang termasuk warisan itu, dan bahkan bahwa ia dapat membebaskan diri dari pembayaran itu, dengan menyerahkan semua barang-barang yang termasuk harta peninggalan itu kepada penguasaan para kreditur dan penerima hibah wasiat; bahwa barang-barang para ahli waris sendiri tidak dicampur dengan barang-barang harta peninggalan itu, dan bahwa dia tetap berhak menagih piutang-piutangnya sendiri dari harta peninggalan itu.
 
 ## Pasal 1033
 
@@ -2344,7 +2344,7 @@ Ahh-ahli tersebut diangkat oleh mereka yang berkepentingan, atau bila ada persel
 
 ## Pasal 1079
 
-Setelah diatur pemasukan dan utang harta peninggalan yang harus dibayar kepada seorang ahli waris atau Iebih atas dasar apa pun juga, maka sisa harta peninggalan itu dan bagian dan tiaptiap ahli waris atau pancang ditentukan. Selanjutnya dengan persetujuan bersama antara orang-orang yang berkepentingan, ditetapkan dengan pembagian, barang-barang mana jatuh pada bagian masing-masing dan bila ada alasan, berapa besar jumlah uang yang harus dibayar untuk membuat sama rata semua bagian. Bila orang-orang yang berkepentingan tidak menyetujui pembagian yang demikian itu, maka diadakan kapling-kapling sebanyak ahli waris atau pancang, dan penunjukan bagian masingmasing dilakukan dengan undian. Pembagian lebih lanjut barang-barang yang dibagikan kepada satu pancang, dilakukan dengan cara yang sama. Segala perselisihan tentang pembuatan kapling-kapling dan bagian-bagian lebih lanjut, atas permohonan orang-orang berkepentingan yang paling siap, diputuskan oleh Pengadilan Negeri menurut peraturan pada Pasal 1075 alinea keempat.
+Setelah diatur pemasukan dan utang harta peninggalan yang harus dibayar kepada seorang ahli waris atau lebih atas dasar apa pun juga, maka sisa harta peninggalan itu dan bagian dan tiaptiap ahli waris atau pancang ditentukan. Selanjutnya dengan persetujuan bersama antara orang-orang yang berkepentingan, ditetapkan dengan pembagian, barang-barang mana jatuh pada bagian masing-masing dan bila ada alasan, berapa besar jumlah uang yang harus dibayar untuk membuat sama rata semua bagian. Bila orang-orang yang berkepentingan tidak menyetujui pembagian yang demikian itu, maka diadakan kapling-kapling sebanyak ahli waris atau pancang, dan penunjukan bagian masingmasing dilakukan dengan undian. Pembagian lebih lanjut barang-barang yang dibagikan kepada satu pancang, dilakukan dengan cara yang sama. Segala perselisihan tentang pembuatan kapling-kapling dan bagian-bagian lebih lanjut, atas permohonan orang-orang berkepentingan yang paling siap, diputuskan oleh Pengadilan Negeri menurut peraturan pada Pasal 1075 alinea keempat.
 
 ## Pasal 1080
 
@@ -2388,7 +2388,7 @@ Orangtua tidak perlu memasukkan hibah-hibah yang telah diberikan kepada anak mer
 
 ## Pasal 1090
 
-Hibah-hibah yang diberikan kepada seorang suami atau isteri oleh mertuanya, setengah pun tidak harus dimasukkan, sekalipun barang-barang yang dihibahkan itu menjadi harta bersama. Bila hibah-hibah itu diberikan kepada kedua suami isteri bersama-sama oleh bapak atau ibu salah seorang dari mereka, maka harus dimasukkan seperduanya. Bila hibah-hibah itu diberikan kepada suami atau isterii oleh bapak atau ibunya sendiri, dia harus memasukkan seluruhnya.
+Hibah-hibah yang diberikan kepada seorang suami atau isteri oleh mertuanya, setengah pun tidak harus dimasukkan, sekalipun barang-barang yang dihibahkan itu menjadi harta bersama. Bila hibah-hibah itu diberikan kepada kedua suami isteri bersama-sama oleh bapak atau ibu salah seorang dari mereka, maka harus dimasukkan seperduanya. Bila hibah-hibah itu diberikan kepada suami atau isteri oleh bapak atau ibunya sendiri, dia harus memasukkan seluruhnya.
 
 ## Pasal 1091
 
